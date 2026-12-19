@@ -894,7 +894,7 @@
     "Tempo before Tier 5",
     "Combat-only buff: temporary, so a loss leaves no lasting growth"
    ],
-   "notes": "Community tier is only C (the pack is new, released 2026-12-01), but the math from the card text is the biggest Kickstart number in Mimi's pool. Santa's Little Deliverer and Snow Day Botsitter take the Deliverer and Botsitter slots, so this plan gives up Timely Deliverer and Botsitter Legion."
+   "notes": "Community tier is only C (the pack is new, released 2026-12-01), but the math from the card text is the biggest Kickstart number in Mimi's pool. Santa's Little Deliverer and Snow Day Botsitter take the Deliverer and Botsitter slots, so this plan gives up Timely Deliverer and Botsitter Legion. Golden Snow Day Botsitter gives a Golden Mega-Augment Spell every Start Turn (changed December 2026) plus 2 Modules per MegaMod holder, so it is a strong triple here; whether a Golden MegaMod counts more than once for Ho-Ho-Bro is not confirmed."
   },
   {
    "id": "power-gauntlet-battery",
@@ -936,7 +936,7 @@
    "howItWorks": [
     "MegaMods grow from 'everywhere' buffs: Cookie-Sass Lass 'End Turn: Give your MegaMods everywhere +5/+5', Santa's Little Deliverer 'End Turn: Give your MegaMods everywhere +1/+1 for each MegaMod you have', Rail-Dandy Handy 'When a Gnome ally dies, give your MegaMods everywhere +5/+5', Polar Express '+2/+2'.",
     "Power-Gauntlet MegaMod turns those stats into board stats: 'Kickstart: Give half this MegaMod's stats to Gnomes in my row.' (golden: all its stats).",
-    "Cryo-Core MegaMod ('Hurt: Give your MegaMods everywhere +1/+1') on a Linked Gnome is hurt by every split hit, so it keeps growing the battery during combat."
+    "Cryo-Core MegaMod ('Hurt: Give your MegaMods everywhere +2/+1') on a Linked Gnome is hurt by every split hit, so it keeps growing the battery during combat."
    ],
    "timing": {
     "shopTier": 5,
@@ -3822,6 +3822,10 @@
   {
    "name": "Replica Funicycle",
    "why": "Golden: 'When a different Gnome gains a Module, I also get it. (10 left!)'. The row restriction is removed."
+  },
+  {
+   "name": "Snow Day Botsitter",
+   "why": "Golden: a Golden Mega-Augment Spell every Start Turn and 2 Modules per MegaMod holder at End Turn. Only for MegaMod boards."
   }
  ],
  "gamePlans": [

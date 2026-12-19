@@ -105,6 +105,16 @@ The current season is **Season 9 (December 2026)**. Season numbers are inferred:
   - Nine Gnome MegaMod tokens arrive: Grabber, Power-Gauntlet, Clawbot, Thruster, Wham-Bam, Arc-Saw, Raygun, Stomp-Boot and Cryo-Core. Seven Aztec Paragons arrive too.
   - Festive versions of Xochi, Mimi, Elyra and Jingle Jack.
   - The spell pool for 1–11 December is published. Later December weeks aren't in the data yet.
+- **Between 3 and 20 Dec 2026: card changes without patch notes.** We compared the official card art from both dates. The new art was uploaded on 18 Dec; the exact in-game date is unknown. **[O]/[I]**
+  - [[unit:Mega Jump Scare]] (Mortimer), **nerf**: its Death gives one Undead ally +3/+3 and the ability, where the old card gave 2 allies +2/+2. Golden also went from 2 allies at +2/+2 to one at +3/+3 (ability passed on twice). *Takeaway:* the buff no longer spreads wider with each death, so treat it as an early Taunt, not an engine.
+  - [[unit:Snow Day Botsitter]] (Mimi), **golden buff**: the golden card now gives a Golden Mega-Augment Spell each Start Turn. *Takeaway:* a better triple for MegaMod boards; the normal card is unchanged.
+  - [[unit:Cryo-Core MegaMod]] (Mimi), **buff**: +2/+1 to MegaMods everywhere per Hurt, up from +1/+1 (golden +4/+2, up from +2/+2).
+  - [[unit:Wham-Bam MegaMod]] (Mimi), **rework**: its Death shot deals half the MegaMod's own DMG (golden: all of it) instead of a share of the damage taken. *Takeaway:* buffing MegaMods everywhere now raises this shot too.
+  - [[unit:Barnaby Festivolt]] (Mimi), **nerf or clarification**: the per-Module bonus applies only to Gnomes summoned in combat.
+  - [[unit:Ehecatl Paragon]] (Xochi), **rework**: speeds up the Rituals of the ally to its left (golden: allies in its row) instead of a different unit. Its own growth went from +3/+3 to +4/+4 per reduction (golden +6/+6 to +8/+8). *Takeaway:* position now matters.
+  - [[unit:Matlalcueitl Paragon]] (Xochi), **nerf**: splits half the sacrificed unit's stats, down from all. Golden splits all of them, down from double, but pays 2 Coins instead of 1.
+  - [[unit:Yacatecuhtli Paragon]] (Xochi), **nerf**: the Coin cap is 7, down from 10 (golden 14, down from 20). Normal turns rarely reach it; only full-board wipes lose Coins.
+  - [[hero:Topper Morgayne]] (Elyra), **rework**: copies the first non-summoned **ally** to die, 5 times per game instead of 3. The old text said "first unit to die". *Takeaway:* more copies, and you choose the unit by putting it where it dies first.
 
 ## Dealer arrival order
 

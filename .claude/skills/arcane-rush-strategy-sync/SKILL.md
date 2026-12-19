@@ -7,7 +7,7 @@ description: Update the arcane-rush-guide strategy content to match the latest A
 
 The data refresh tells you *what* changed. This skill decides *what that means for how to play*, and updates the guides so they stop recommending things that no longer work. The guides are only useful if they're current and correct. One confident recommendation of a card that got gutted costs more trust than ten missing tips.
 
-Work from the repo root. Commit or push only when the owner asks, and only with the personal GitHub account `Nguyen-Mau-Anh`.
+Work from the repo root. When the work is finished and the checks pass, commit and push to `main` (the owner's standing instruction), only with the personal GitHub account `Nguyen-Mau-Anh`. First scan the staged files for local absolute paths and private data.
 
 ## 1. Find the change set
 
@@ -68,4 +68,4 @@ Tell the user:
 - Per guide: what you changed and why, in one line each.
 - The tier-list moves.
 - Anything you couldn't resolve (e.g. "the effect text for 3 new cards isn't transcribed yet, so the guide links them but doesn't evaluate them").
-- That the result is local only (nothing committed).
+- The commit that was pushed.

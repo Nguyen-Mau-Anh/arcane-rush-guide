@@ -1,5 +1,135 @@
 [
  {
+  "id": "20261219T183642Z",
+  "from": "20261219T183640Z",
+  "to": "2026-12-19T18:36:42+00:00",
+  "summary": {
+   "unit": {
+    "rework": 6
+   },
+   "hero": {
+    "rework": 1
+   }
+  },
+  "changes": [
+   {
+    "entity": "unit",
+    "id": "M_MD_5",
+    "name": "Wham-Bam MegaMod",
+    "dealer": "mimi",
+    "kind": "rework",
+    "fields": {
+     "effect": [
+      "Death: Deal DMG to a random enemy equal to half the damage I took this combat.",
+      "Death: Deal half this MegaMod's DMG to an enemy."
+     ],
+     "goldenEffect": [
+      "Death: Deal DMG to a random enemy equal to the damage I took this combat.",
+      "Death: Deal this MegaMod's DMG to an enemy."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "M_MD_9",
+    "name": "Cryo-Core MegaMod",
+    "dealer": "mimi",
+    "kind": "rework",
+    "fields": {
+     "effect": [
+      "Hurt: Give your MegaMods everywhere +1/+1.",
+      "Hurt: Give your MegaMods everywhere +2/+1."
+     ],
+     "goldenEffect": [
+      "Hurt: Give your MegaMods everywhere +2/+2.",
+      "Hurt: Give your MegaMods everywhere +4/+2."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "PA_1",
+    "name": "Ehecatl Paragon",
+    "dealer": "xochi",
+    "kind": "rework",
+    "fields": {
+     "effect": [
+      "Ritual(2): Reduce a different unit's Rituals by 1. Has +3/+3 for each time a unit's Ritual has been reduced this game. (Rituals: 0)",
+      "Ritual(2): Reduce the ally to my left's Rituals by 1. Has +4/+4 for each time a unit's Ritual has been reduced this game. (Rituals: 0)"
+     ],
+     "goldenEffect": [
+      "Ritual(2): Reduce a different unit's Rituals by 1. Has +6/+6 for each time a unit's Ritual has been reduced this game. (Rituals: 0)",
+      "Ritual(2): Reduce the allies in my row's Rituals by 1. Has +8/+8 for each time a unit's Ritual has been reduced this game. (Rituals: 0)"
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "PA_2",
+    "name": "Matlalcueitl Paragon",
+    "dealer": "xochi",
+    "kind": "rework",
+    "fields": {
+     "effect": [
+      "Ritual(12): Sacrifice the unit to my left to gain 1 Coin and split its stats evenly among your units. (3 left!)",
+      "Ritual(12): Sacrifice the unit to my left to gain 1 Coin and split half its stats evenly among your units. (3 left!)"
+     ],
+     "goldenEffect": [
+      "Ritual(12): Sacrifice the unit to my left to gain 1 Coin and split double its stats evenly among your units. (3 left!)",
+      "Ritual(12): Sacrifice the unit to my left to gain 2 Coins and split its stats evenly among your units. (3 left!)"
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "PA_7",
+    "name": "Yacatecuhtli Paragon",
+    "dealer": "xochi",
+    "kind": "rework",
+    "fields": {
+     "effect": [
+      "Ritual(6): Sacrifice me. Ongoing: When you sacrifice me, gain 1 Coin for each unit sacrificed this turn, up to 10. (Sacrificed: 0)",
+      "Ritual(6): Sacrifice me. Ongoing: When you sacrifice me, gain 1 Coin for each unit sacrificed this turn, up to 7. (Sacrificed: 0)"
+     ],
+     "goldenEffect": [
+      "Ritual(6): Sacrifice me. Ongoing: When you sacrifice me, gain 2 Coins for each unit sacrificed this turn, up to 20. (Sacrificed: 0)",
+      "Ritual(6): Sacrifice me. Ongoing: When you sacrifice me, gain 2 Coins for each unit sacrificed this turn, up to 14. (Sacrificed: 0)"
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_15_20_6",
+    "name": "Barnaby Festivolt",
+    "dealer": "mimi",
+    "kind": "rework",
+    "fields": {
+     "effect": [
+      "Ongoing: When a Gnome dies, summon its strongest MegaMod when you have space. When you summon a Gnome, give it +2/+2 for each Module your units gained this game. (Modules: 0)",
+      "Ongoing: When a Gnome dies, summon its strongest MegaMod when you have space. When you summon a Gnome in combat, give it +2/+2 for each Module your units gained this game. (Modules: 0)"
+     ],
+     "goldenEffect": [
+      "Ongoing: When a Gnome dies, summon its 2 strongest MegaMods when you have space. When you summon a Gnome, give it +4/+4 for each Module your units gained this game. (Modules: 0)",
+      "Ongoing: When a Gnome dies, summon its 2 strongest MegaMods when you have space. When you summon a Gnome in combat, give it +4/+4 for each Module your units gained this game. (Modules: 0)"
+     ]
+    }
+   },
+   {
+    "entity": "hero",
+    "id": "Commander_SK_17_20",
+    "name": "Topper Morgayne",
+    "dealer": "elyra",
+    "kind": "rework",
+    "fields": {
+     "abilityText": [
+      "Start Turn: Get a plain copy of the first unit to die each combat. (3 left this game!)",
+      "Start Turn: Get a plain copy of the first non-summoned ally to die each combat. (5 left this game!)"
+     ]
+    }
+   }
+  ]
+ },
+ {
   "id": "20261219T175826Z",
   "from": "20261219T175449Z",
   "to": "2026-12-19T17:58:26+00:00",

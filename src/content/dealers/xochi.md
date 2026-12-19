@@ -168,10 +168,10 @@ Paragon and Guardian text below is a card-art transcription (the official wiki p
 
 | Paragon | Tier | Stats | Effect |
 |---|---|---|---|
-| [[unit:Yacatecuhtli Paragon]] | 2 | 15/15 | Ritual(6): Sacrifice me. Ongoing: When you sacrifice me, gain 1 Coin for each unit sacrificed this turn, up to 10. (Sacrificed: 0) |
-| [[unit:Ehecatl Paragon]] | 3 | 15/15 | Ritual(2): Reduce a different unit's Rituals by 1. Has +3/+3 for each time a unit's Ritual has been reduced this game. (Rituals: 0) |
+| [[unit:Yacatecuhtli Paragon]] | 2 | 15/15 | Ritual(6): Sacrifice me. Ongoing: When you sacrifice me, gain 1 Coin for each unit sacrificed this turn, up to 7. (Sacrificed: 0) |
+| [[unit:Ehecatl Paragon]] | 3 | 15/15 | Ritual(2): Reduce the ally to my left's Rituals by 1. Has +4/+4 for each time a unit's Ritual has been reduced this game. (Rituals: 0) |
 | [[unit:Xipe Totec Paragon]] | 4 | 15/15 | Ongoing: When you play a non-Aztec unit, sacrifice it and get an Aztec of the same tier. (2 left!) |
-| [[unit:Matlalcueitl Paragon]] | 5 | 25/25 | Ritual(12): Sacrifice the unit to my left to gain 1 Coin and split its stats evenly among your units. (3 left!) |
+| [[unit:Matlalcueitl Paragon]] | 5 | 25/25 | Ritual(12): Sacrifice the unit to my left to gain 1 Coin and split half its stats evenly among your units. (3 left!) |
 | [[unit:Huitzilopochtli Paragon]] | 5 | 25/25 | Kickstart and Attack: Give an enemy Blood Bond. Death: Deal my DMG to enemies with Blood Bond. |
 | [[unit:Metztli Paragon]] | 5 | 25/25 | Taunt. Mend. Hurt: Give an enemy Blood Bond. Death: Give allies in my row Barrier and Mend. |
 | [[unit:Tonatiuh Paragon]] | 5 | 25/25 | Ongoing: When you sacrifice an ally, give Aztecs everywhere +3/+3 and improve this by +3/+3. |
@@ -183,7 +183,7 @@ Paragon and Guardian text below is a card-art transcription (the official wiki p
 | [[unit:Xolotl Guardian]] | 5 | 25/25 | Ritual(2): Absorb the units in the Shop, keep half of their stats and Refresh it. Attack: Give an enemy Blood Bond, then deal half my DMG to it. |
 | [[unit:Tezcatlipoca Guardian]] | 5 | 25/25 | Kickstart: Gain half the stats of all units you sacrificed this game. |
 
-What stands out (our analysis): [[unit:Tonatiuh Paragon]] grows with every sacrifice and buffs Aztecs everywhere, so it rewards the Sacrifice plan most. [[unit:Yacatecuhtli Paragon]] is an economy piece that pays Coins for a big sacrifice turn. [[unit:Xipe Totec Paragon]] converts off-faction units you play into Aztecs, which helps when your shop shows other factions.
+What stands out (our analysis): [[unit:Tonatiuh Paragon]] grows with every sacrifice and buffs Aztecs everywhere, so it rewards the Sacrifice plan most. [[unit:Yacatecuhtli Paragon]] is an economy piece that pays Coins for a big sacrifice turn (the cap dropped from 10 to 7 Coins in December 2026). [[unit:Ehecatl Paragon]] now speeds up only the ally to its left, so put your best Ritual unit there. [[unit:Matlalcueitl Paragon]] now passes on only half of the sacrificed unit's stats, so don't feed it a carry. [[unit:Xipe Totec Paragon]] converts off-faction units you play into Aztecs, which helps when your shop shows other factions.
 
 ## Best heroes
 

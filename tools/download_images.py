@@ -1,6 +1,8 @@
 """Download every image the official Arcane Rush wiki references, convert to WebP, save into the project.
 
-Usage: python3 -I download_images.py <wiki_raw_dir> <wiki.js> <out_public_img_dir>
+Usage: python3 -I download_images.py <wiki_raw_dir> <wiki.js> <out_public_img_dir> [--recheck]
+Existing files are skipped. --recheck downloads them again and replaces those whose art changed: card art carries the
+official card text, so a changed image often means a balance change. Changed keys are printed as "changed: <key>".
 Writes <out>/_manifest.json mapping original wiki path -> local webp path (only successes).
 """
 import concurrent.futures as cf
@@ -16,6 +18,7 @@ import urllib.request
 from PIL import Image
 
 RAW, BUNDLE, OUT = sys.argv[1], sys.argv[2], sys.argv[3]
+RECHECK = "--recheck" in sys.argv[4:]
 BASE = "https://wiki.arcanerush.geargames.com"
 UA = {"User-Agent": "Mozilla/5.0 (fan-guide image cache)"}
 
@@ -94,7 +97,8 @@ def fetch(url):
 def run(item):
     key, (cands, w) = item
     dest = os.path.join(OUT, key + ".webp")
-    if os.path.exists(dest):
+    exists = os.path.exists(dest)
+    if exists and not RECHECK:
         return key, os.path.relpath(dest, OUT), "cached"
     errored = False
     for path in cands:
@@ -110,11 +114,21 @@ def run(item):
             if im.mode not in ("RGB", "RGBA"):
                 im = im.convert("RGBA")
             im.thumbnail((w, w * 4))
+            buf = io.BytesIO()
+            im.save(buf, "WEBP", quality=78, method=5)
+            if exists:
+                with open(dest, "rb") as f:
+                    if f.read() == buf.getvalue():
+                        return key, os.path.relpath(dest, OUT), "cached"
+                print(f"changed: {key}", flush=True)
             os.makedirs(os.path.dirname(dest), exist_ok=True)
-            im.save(dest, "WEBP", quality=78, method=5)
+            with open(dest, "wb") as f:
+                f.write(buf.getvalue())
             return key, os.path.relpath(dest, OUT), path
         except Exception:
             errored = True
+    if exists:  # never drop a good local copy because the wiki is unavailable
+        return key, os.path.relpath(dest, OUT), "cached"
     return key, None, "error" if errored else "missing"
 
 

@@ -57,7 +57,7 @@ Stats are the slot's base DMG/HP. Golden copies have double stats. "Comm." is th
 
 | Unit | Stats | Comm. | Why it matters |
 |---|---|---|---|
-| [[unit:Mega Jump Scare]] | 3/3 | B | Taunt. Death in combat gives 2 Undead allies +3/+3 **and this Death ability**, so the buff hops down the line as units die. The core of the Death Stack line. |
+| [[unit:Mega Jump Scare]] | 3/3 | C | Taunt. Death in combat gives **one** Undead ally +3/+3 and this Death ability, so a single buff hops down the line. Changed in December 2026: it used to hit 2 allies, and the spread is gone. Still a good Taunt opener for the Death Stack line, no longer its engine. |
 | [[unit:Boogieman Baggins]] | 4/2 | B | Kickstart **and** Death each summon a different Tier 1–3 Undead. Two bodies from one card. |
 | [[unit:Offbeat Skele-tone]] | 2/5 | B | Taunt. Kickstart and Hurt give Cursed units everywhere +3 DMG until next turn. It soaks hits and turns them into Cursed damage. |
 | [[unit:Jammin' Skele-tone]] | 2/5 | C | Ongoing: your Cursed units everywhere have +3 DMG. A simple aura for Cursed boards. |

@@ -7,7 +7,7 @@ description: Pull the latest ARCANE RUSH game data into the arcane-rush-guide si
 
 The site's data is generated, never hand-edited: raw sources go into `tools/.cache/`, build scripts turn them into `src/data/*.json`, and the website reads those files. Refreshing means re-running that pipeline **and keeping a record of what changed**, because the follow-up strategy work depends on that record.
 
-Work from the repo root. Commit or push only when the owner asks, and only with the personal GitHub account `Nguyen-Mau-Anh`. Use the project's `.npmrc` (public npm registry), because the global one points at a work registry.
+Work from the repo root. When the work is finished and the checks pass, commit and push to `main` (the owner's standing instruction), only with the personal GitHub account `Nguyen-Mau-Anh`. First scan the staged files for local absolute paths and private data. Use the project's `.npmrc` (public npm registry), because the global one points at a work registry.
 
 ## Steps
 
@@ -32,7 +32,11 @@ Work from the repo root. Commit or push only when the owner asks, and only with 
    ```bash
    npm run images
    ```
-   Already-downloaded images are skipped, so this only fetches what's new. "missing" counts are normal: the wiki references art that it doesn't host. A large jump in `err` means network trouble, so re-run.
+   Already-downloaded images are skipped, so this only fetches what's new. Then run the slower re-check (about 10 minutes):
+   ```bash
+   npm run images:recheck
+   ```
+   It re-downloads everything and prints `changed: <key>` for art that differs. Card art carries the official text, so this finds balance changes that the planner and the wiki data miss. Compare the old image (`git show HEAD:public/img/<key>.webp`) with the new one by eye. Fix transcribed cards in `card_text.json` `entries`; for planner or wiki text that the art contradicts, add an item to its `overrides`. Then re-run `npm run data`. "missing" counts are normal: the wiki references art that it doesn't host. A large jump in `err` means network trouble, so re-run.
 
 5. **Record what changed.**
    ```bash

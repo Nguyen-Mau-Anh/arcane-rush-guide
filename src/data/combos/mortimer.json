@@ -1158,7 +1158,7 @@
    "id": "mega-jump-scare-relay",
    "name": "Jump Scare Relay",
    "category": "pair",
-   "rating": "B",
+   "rating": "C",
    "pieces": [
     {
      "type": "unit",
@@ -1177,8 +1177,8 @@
     }
    ],
    "howItWorks": [
-    "Mega Jump Scare: 'Taunt. Death: In combat, give 2 Undead allies +3/+3 and this Death ability.'",
-    "Give it to Cursed bodies: Masquerading Spiders and its Cursed Spiders die after every attack, so the ability hops to 2 new allies with each death, stacking +3/+3 on survivors."
+    "Mega Jump Scare: 'Taunt. Death: In combat, give an Undead ally +3/+3 and this Death ability.'",
+    "Cursed bodies keep it moving: Masquerading Spiders and its Cursed Spiders die after every attack, so whichever one holds the ability passes it on quickly. The chain only continues while the current holder dies."
    ],
    "timing": {
     "shopTier": 2,
@@ -1186,11 +1186,11 @@
     "stage": "Group Stage / Final Stage"
    },
    "positioning": "Mega Jump Scare front (Taunt) so it dies first and starts the relay. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
-   "payoff": "+3/+3 to two Undead per death in the chain - in a 6-death early fight, ~+18/+18 spread across your board (combat only).",
+   "payoff": "+3/+3 to one Undead per hop: 3 hops hand out +9/+9 in total (combat only). The target isn't yours to choose, so the chain stalls if it lands on a unit that survives.",
    "counters": [
     "Enemy kills all small bodies at once (no one left to inherit)"
    ],
-   "notes": "Golden: '+2/+2 and this Death ability twice'. Budget: Twofold Jump Scare (Epic, one ally +2/+2) or Re-Jump Scare (Rare, +1/+1)."
+   "notes": "Weaker since the December 2026 change (it used to hit 2 allies, so the relay branched with every death). Golden: '+3/+3 and this Death ability twice', so the next holder passes it on twice. Budget: Twofold Jump Scare (Epic, +2/+2) or Re-Jump Scare (Rare, +1/+1); both also hit one ally, so you now lose only stats and Taunt by using them."
   },
   {
    "id": "zombie-grave-mirror",
@@ -4163,7 +4163,7 @@
   },
   {
    "name": "Cursed Death Stack (Madame + Baron relay)",
-   "opener": "Masquerading Spiders / Malice out of Casket in slot 1 (Viktor Soul's 6 triggers); Tier 2: Zombie Taxman, Mega Jump Scare (Taunt, hops its buff along the Cursed line), Boogieman Baggins.",
+   "opener": "Masquerading Spiders / Malice out of Casket in slot 1 (Viktor Soul's 6 triggers); Tier 2: Zombie Taxman, Mega Jump Scare (Taunt, passes +3/+3 to one ally per hop), Boogieman Baggins.",
    "midgame": "Tier 3: Hatchling-Phobia (triple it early), Review-Bombed Summoner, Jammin' Skele-tone already on board; Revival Scroll on Hatchling. Tier 4: Riptide Reaver in the back row banking +6/+6 per Cursed death, Deathly Invoker, Visceral Fishman; Voidbound Blade.",
    "endgame": "Tier 5: Madame Ghoulish (Review-Bombed -> 20/10 Taunt; Abusive or Hereditary Necro-Daddy Revive) for +10/+10 everywhere per death, Baron Von Buffed relay, Infesting Spider Mama front, Soul Reap Seti, Spider Queen Syphi. Hold Review-Bombed / Abusive in hand until Madame is on the board (Play targets an ally). In Clan War Prep Runs / Gauntlet only, cast the Triggered Demise dealer spell on Madame in the Recruit phase if you draw it.",
    "keyPieces": [
@@ -4223,7 +4223,7 @@
     {
      "card": "Mega Jump Scare",
      "budget": "Twofold Jump Scare",
-     "why": "Taunt; relaying +3/+3 Death"
+     "why": "Taunt opener; relays +3/+3 to one ally"
     },
     {
      "card": "Hatchling-Phobia",

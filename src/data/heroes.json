@@ -14299,7 +14299,7 @@
    "race": "Arcanist",
    "abilityType": "Passive",
    "abilityName": "Vengeful Conjuration",
-   "abilityText": "Start Turn: Get a plain copy of the first unit to die each combat. (3 left this game!)",
+   "abilityText": "Start Turn: Get a plain copy of the first non-summoned ally to die each combat. (5 left this game!)",
    "hasCardPlaceholder": false,
    "goldCost": 0,
    "abilityIcon": "Ability_1",

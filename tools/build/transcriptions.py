@@ -13,6 +13,8 @@ Runs last in tools/build_data.py (after units/heroes/relics_spells/core). Idempo
    (Modules and Treasures were saved under items/).
 4. Provenance: every unit gets effectAsOf / statsAsOf, and units of the factions named in the 30 Nov 2026 balance
    update get a "recheck" flag, because their effect text was captured before it.
+5. Overrides (card_text.json "overrides") correct source text that newer official card art contradicts. Each applies
+   only while the source still has the old "from" text, so it switches itself off once the source catches up.
 """
 import json
 from pathlib import Path
@@ -21,7 +23,8 @@ ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "src" / "data"
 IMG = ROOT / "public" / "img"
 CACHE = ROOT / "tools" / ".cache"
-T = json.loads((ROOT / "tools" / "transcriptions" / "card_text.json").read_text())["entries"]
+CARD_TEXT = json.loads((ROOT / "tools" / "transcriptions" / "card_text.json").read_text())
+T = CARD_TEXT["entries"]
 TX = "card-art transcription"
 
 PLANNER = json.loads((CACHE / "planner_data.json").read_text(encoding="utf-8")) if (CACHE / "planner_data.json").exists() else {}
@@ -65,6 +68,20 @@ def alias_image(i, gold=False):
             return f"/img/{k}.webp"
     return None
 
+
+# ---------------------------------------------------------------- overrides
+for name in ("units", "heroes"):
+    p, d, rows = load(name)
+    by_id = {r["id"]: r for r in rows}
+    for o in (o for o in CARD_TEXT.get("overrides", []) if o["file"] == name):
+        r = by_id.get(o["id"])
+        if r and r.get(o["field"]) == o["from"]:
+            r[o["field"]] = o["to"]
+            if name == "units":
+                r["effectSource"] = TX
+        elif not r or r.get(o["field"]) != o["to"]:
+            print(f"override no longer needed, source changed: {o['id']} {o['field']} (remove it from card_text.json)")
+    save(p, d)
 
 # ---------------------------------------------------------------- units
 up, ud, units = load("units")

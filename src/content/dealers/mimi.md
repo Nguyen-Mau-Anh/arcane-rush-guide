@@ -68,12 +68,12 @@ The official wiki prints Module and MegaMod effects only on the card art, so the
 | 1 | [[unit:Thruster MegaMod]] | 5/5 | End Turn: Give a MegaMod to a Gnome ally that doesn't have one. | End Turn: Give a Golden MegaMod to a Gnome ally that doesn't have one. |
 | 2 | [[unit:Clawbot MegaMod]] | 2/2 | Death: Give a Gnome ally a different MegaMod. | Death: Give a Gnome ally a different Golden MegaMod. |
 | 3 | [[unit:Grabber MegaMod]] | 1/1 | End Turn: Give MegaMods everywhere +3/+3 for each Gnome that died last turn. (Died: 0) | End Turn: Give MegaMods everywhere +6/+6 for each Gnome that died last turn. (Died: 0) |
-| 4 | [[unit:Wham-Bam MegaMod]] | 2/2 | Death: Deal DMG to a random enemy equal to half the damage I took this combat. | Death: Deal DMG to a random enemy equal to the damage I took this combat. |
+| 4 | [[unit:Wham-Bam MegaMod]] | 2/2 | Death: Deal half this MegaMod's DMG to an enemy. | Death: Deal this MegaMod's DMG to an enemy. |
 | 4 | [[unit:Arc-Saw MegaMod]] | 10/10 | Ongoing: When the Gnome I am attached to dies, summon me when you have space. | Ongoing: When the Gnome I am attached to dies, summon me when you have space. |
 | 4 | [[unit:Stomp-Boot MegaMod]] | 3/3 | Ongoing: When you attack with a Gnome, give your MegaMods +1/+1 everywhere. | Ongoing: When you attack with a Gnome, give your MegaMods +2/+2 everywhere. |
 | 5 | [[unit:Power-Gauntlet MegaMod]] | 4/4 | Kickstart: Give half this MegaMod's stats to Gnomes in my row. (+0/+0) | Kickstart: Give this MegaMod's stats to Gnomes in my row. (+0/+0) |
 | 5 | [[unit:Raygun MegaMod]] | 1/1 | Death: Give this +1/+1 everywhere for each Module on your units. (Modules: 0) | Death: Give this +2/+2 everywhere for each Module on your units. (Modules: 0) |
-| 5 | [[unit:Cryo-Core MegaMod]] | 1/1 | Hurt: Give your MegaMods everywhere +1/+1. | Hurt: Give your MegaMods everywhere +2/+2. |
+| 5 | [[unit:Cryo-Core MegaMod]] | 1/1 | Hurt: Give your MegaMods everywhere +2/+1. | Hurt: Give your MegaMods everywhere +4/+2. |
 
 How to read the Module list (our analysis):
 
@@ -81,7 +81,7 @@ How to read the Module list (our analysis):
 - **Modules that make more Modules** keep the count climbing without spending gold: [[unit:Hooked]] (Kickstart: give an ally a Module) and [[unit:Railgun MK-4]] (End Turn: give me a different Module). Each new Module is another Wrenching Outmaneuver trigger.
 - **Permanent stats** come from [[unit:Gold Digger MK-2]], [[unit:GA-3 Avenger]] and [[unit:Zapper MK-5]]. All three need the carrier to die in combat, which fits the Link and Death plans.
 - **Economy:** [[unit:Thermo Burst]] gains a Coin every Start Turn (2 when golden), which makes it the Module to take when your economy is behind (it is Tier 3, so it can show up from Shop Tier 3).
-- **MegaMods do not count as Modules** (official MegaMods keyword), so none of the Module payoffs above see them. They scale each other instead: [[unit:Grabber MegaMod]], [[unit:Stomp-Boot MegaMod]] and [[unit:Cryo-Core MegaMod]] buff MegaMods everywhere, and [[unit:Thruster MegaMod]] and [[unit:Clawbot MegaMod]] spread new ones.
+- **MegaMods do not count as Modules** (official MegaMods keyword), so none of the Module payoffs above see them. They scale each other instead: [[unit:Grabber MegaMod]], [[unit:Stomp-Boot MegaMod]] and [[unit:Cryo-Core MegaMod]] buff MegaMods everywhere, and [[unit:Thruster MegaMod]] and [[unit:Clawbot MegaMod]] spread new ones. Since the December 2026 change, [[unit:Wham-Bam MegaMod]]'s Death shot uses the MegaMod's own DMG, so those DMG buffs feed it directly (it used to depend on damage taken).
 
 ## Key units by tier
 
@@ -142,7 +142,7 @@ Each table picks out the standout versions, so one slot can appear more than onc
 | [[unit:Patented Barnaby]] | 9/5 | A | Death: hands out a Module for each time it gained stats this combat (up to 10) |
 | [[unit:Replica Funicycle]] | 8/6 | B | Copies every Module a Gnome in its row gains (10 uses). Golden copies from any row |
 | [[unit:Do-U-Even-Lift Bro 9000]] | 9/9 | B | Kickstart: pulls half the Modules of its row-mates onto itself, and spreads them again on Death |
-| [[unit:Barnaby Festivolt]] | 9/5 | C | When a Gnome dies, summons its strongest MegaMod; summoned Gnomes grow per Module gained this game |
+| [[unit:Barnaby Festivolt]] | 9/5 | C | When a Gnome dies, summons its strongest MegaMod; Gnomes summoned **in combat** get +2/+2 per Module gained this game (Shop-phase summons no longer count) |
 
 ## Engines & build lines
 
@@ -191,6 +191,8 @@ The Jingle Bell Brawl pack (released 2026-12-01) added a MegaMod version of seve
 
 The official MegaMods keyword says they do **not** count as Modules, so Module payoffs ignore them. Treat this as a separate line. December's [[relic:Polar Express]] supports it with a Mega-Augment Spell and +2/+2 to MegaMods everywhere. [[unit:Ho-Ho-Bro 9000]] (Kickstart: +10/+10 to your units per MegaMod gained this game) is the scaling finisher. Its community tier is only C so far, which may simply reflect how new it is.
 
+Since the December 2026 change, a **golden** [[unit:Snow Day Botsitter]] gives a Golden Mega-Augment Spell every Start Turn (it used to be a normal one) on top of 2 Modules per MegaMod holder. That makes it one of the better triples in this line.
+
 ### 4. Summon swarm
 
 This line works as a sub-plan in either main line:
@@ -238,8 +240,8 @@ Under the overhaul, relics rotate (official FAQ: on a seasonal basis, possibly w
 Mimi's own spells are generated by his cards:
 
 - [[spell:Augment Spell#Spell_Augment]]: official text "Discover a Module to attach to a Gnome".
-- [[spell:Mega-Augment Spell]]: no verified text in our data.
-- [[spell:Link Spell]]: no verified text in our data.
+- [[spell:Mega-Augment Spell]]: "Discover a MegaMod to attach to a Gnome". The golden version discovers a Golden MegaMod.
+- [[spell:Link Spell]]: "Choose a unit and give it Link. If it already has Link, remove it".
 
 All three take hand space (6-card hand, overflow destroyed). Play them the turn you get them unless you are holding them for a [[unit:Wrenching Outmaneuver]] or [[unit:Johnny Octane]] turn.
 

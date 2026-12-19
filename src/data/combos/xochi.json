@@ -2287,7 +2287,7 @@
     }
    ],
    "howItWorks": [
-    "Yacatecuhtli Paragon: 'Ritual(6): Sacrifice me. Ongoing: When you sacrifice me, gain 1 Coin for each unit sacrificed this turn, up to 10.'",
+    "Yacatecuhtli Paragon: 'Ritual(6): Sacrifice me. Ongoing: When you sacrifice me, gain 1 Coin for each unit sacrificed this turn, up to 7.'",
     "Do every other sacrifice first (Playday Oracle at Start Turn, Mazatl, Spear Thrower, Flexing wipes), then sacrifice Yacatecuhtli last (Mazatl Sprite: you also get a Tier 2 Aztec back).",
     "Optional, Clan War prep runs / Gauntlet only: the Frost Purse dealer spell the same turn pays 2 Coins per sacrifice as well."
    ],
@@ -2297,7 +2297,7 @@
     "stage": "Group Stage round 4-5 or Final Stage"
    },
    "positioning": "Not needed.",
-   "payoff": "1 Coin per unit sacrificed that turn (max 10) from the Paragon. A realistic turn (Playday Oracle + Devoted Spear Thrower + Mazatl Sprite eating Yacatecuhtli) is about 3-4 Coins; Flexing wipes (if Shop units count) push it higher. In Clan War prep runs / Gauntlet, Frost Purse the same turn adds 2 Coins per sacrifice (max 12).",
+   "payoff": "1 Coin per unit sacrificed that turn (max 7) from the Paragon. A realistic turn (Playday Oracle + Devoted Spear Thrower + Mazatl Sprite eating Yacatecuhtli) is about 3-4 Coins; Flexing wipes (if Shop units count) push it higher. In Clan War prep runs / Gauntlet, Frost Purse the same turn adds 2 Coins per sacrifice (max 12).",
    "counters": [
     "Random Paragon: Yacatecuhtli comes only from Paragon generators"
    ],

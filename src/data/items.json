@@ -175,8 +175,8 @@
   ],
   "relatedKeyword": "Barrier",
   "keywordText": "The first time this unit takes damage, ignore it.",
-  "keywordNote": "Card text not captured; the official keyword it grants is described in keywordText.",
-  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/)."
+  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/).",
+  "keywordNote": "Card text not captured; the official keyword it grants is described in keywordText."
  },
  {
   "id": "Give_Keyword_Cleave",
@@ -193,8 +193,8 @@
   ],
   "relatedKeyword": "Cleave",
   "keywordText": "This unit also deals damage to enemies adjacent to the target.",
-  "keywordNote": "Card text not captured; the official keyword it grants is described in keywordText.",
-  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/)."
+  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/).",
+  "keywordNote": "Card text not captured; the official keyword it grants is described in keywordText."
  },
  {
   "id": "Give_Keyword_Flying",
@@ -211,8 +211,8 @@
   ],
   "relatedKeyword": "Flying",
   "keywordText": "This unit targets enemies in the back row (if possible).",
-  "keywordNote": "Card text not captured; the official keyword it grants is described in keywordText.",
-  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/)."
+  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/).",
+  "keywordNote": "Card text not captured; the official keyword it grants is described in keywordText."
  },
  {
   "id": "Give_Keyword_Multistrike",
@@ -229,8 +229,8 @@
   ],
   "relatedKeyword": "Multistrike",
   "keywordText": "This unit attacks twice.",
-  "keywordNote": "Card text not captured; the official keyword it grants is described in keywordText.",
-  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/)."
+  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/).",
+  "keywordNote": "Card text not captured; the official keyword it grants is described in keywordText."
  },
  {
   "id": "Give_Keyword_Overwhelm",
@@ -247,8 +247,8 @@
   ],
   "relatedKeyword": "Overwhelm",
   "keywordText": "This unit deals excess damage to a random enemy.",
-  "keywordNote": "Card text not captured; the official keyword it grants is described in keywordText.",
-  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/)."
+  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/).",
+  "keywordNote": "Card text not captured; the official keyword it grants is described in keywordText."
  },
  {
   "id": "Give_Keyword_Revive",
@@ -265,8 +265,8 @@
   ],
   "relatedKeyword": "Revive",
   "keywordText": "Resurrects with 1 HP the first time it dies.",
-  "keywordNote": "Card text not captured; the official keyword it grants is described in keywordText.",
-  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/)."
+  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/).",
+  "keywordNote": "Card text not captured; the official keyword it grants is described in keywordText."
  },
  {
   "id": "Give_Keyword_Stealth",
@@ -283,8 +283,8 @@
   ],
   "relatedKeyword": "Stealth",
   "keywordText": "I cannot be targeted until after I attack.",
-  "keywordNote": "Card text not captured; the official keyword it grants is described in keywordText.",
-  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/)."
+  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/).",
+  "keywordNote": "Card text not captured; the official keyword it grants is described in keywordText."
  },
  {
   "id": "Give_Keyword_Taunt",
@@ -948,9 +948,9 @@
    "attackGold": 4,
    "hpGold": 4
   },
-  "text": "Death: Deal DMG to a random enemy equal to half the damage I took this combat.",
+  "text": "Death: Deal half this MegaMod's DMG to an enemy.",
   "textSource": "card-art transcription",
-  "goldenText": "Death: Deal DMG to a random enemy equal to the damage I took this combat."
+  "goldenText": "Death: Deal this MegaMod's DMG to an enemy."
  },
  {
   "id": "M_MD_6",
@@ -1056,9 +1056,9 @@
    "attackGold": 2,
    "hpGold": 2
   },
-  "text": "Hurt: Give your MegaMods everywhere +1/+1.",
+  "text": "Hurt: Give your MegaMods everywhere +2/+1.",
   "textSource": "card-art transcription",
-  "goldenText": "Hurt: Give your MegaMods everywhere +2/+2."
+  "goldenText": "Hurt: Give your MegaMods everywhere +4/+2."
  },
  {
   "id": "Neutral_21",
@@ -1092,9 +1092,9 @@
    "attackGold": 30,
    "hpGold": 30
   },
-  "text": "Ritual(2): Reduce a different unit's Rituals by 1. Has +3/+3 for each time a unit's Ritual has been reduced this game. (Rituals: 0)",
+  "text": "Ritual(2): Reduce the ally to my left's Rituals by 1. Has +4/+4 for each time a unit's Ritual has been reduced this game. (Rituals: 0)",
   "textSource": "card-art transcription",
-  "goldenText": "Ritual(2): Reduce a different unit's Rituals by 1. Has +6/+6 for each time a unit's Ritual has been reduced this game. (Rituals: 0)"
+  "goldenText": "Ritual(2): Reduce the allies in my row's Rituals by 1. Has +8/+8 for each time a unit's Ritual has been reduced this game. (Rituals: 0)"
  },
  {
   "id": "PA_2",
@@ -1119,9 +1119,9 @@
    "attackGold": 50,
    "hpGold": 50
   },
-  "text": "Ritual(12): Sacrifice the unit to my left to gain 1 Coin and split its stats evenly among your units. (3 left!)",
+  "text": "Ritual(12): Sacrifice the unit to my left to gain 1 Coin and split half its stats evenly among your units. (3 left!)",
   "textSource": "card-art transcription",
-  "goldenText": "Ritual(12): Sacrifice the unit to my left to gain 1 Coin and split double its stats evenly among your units. (3 left!)"
+  "goldenText": "Ritual(12): Sacrifice the unit to my left to gain 2 Coins and split its stats evenly among your units. (3 left!)"
  },
  {
   "id": "PA_3",
@@ -1260,9 +1260,9 @@
    "attackGold": 30,
    "hpGold": 30
   },
-  "text": "Ritual(6): Sacrifice me. Ongoing: When you sacrifice me, gain 1 Coin for each unit sacrificed this turn, up to 10. (Sacrificed: 0)",
+  "text": "Ritual(6): Sacrifice me. Ongoing: When you sacrifice me, gain 1 Coin for each unit sacrificed this turn, up to 7. (Sacrificed: 0)",
   "textSource": "card-art transcription",
-  "goldenText": "Ritual(6): Sacrifice me. Ongoing: When you sacrifice me, gain 2 Coins for each unit sacrificed this turn, up to 20. (Sacrificed: 0)"
+  "goldenText": "Ritual(6): Sacrifice me. Ongoing: When you sacrifice me, gain 2 Coins for each unit sacrificed this turn, up to 14. (Sacrificed: 0)"
  },
  {
   "id": "TC_1",

@@ -903,11 +903,11 @@
   },
   "unit:M_MD_5": {
    "name": "Wham-Bam Megamod",
-   "text": "Death: Deal DMG to a random enemy equal to half the damage I took this combat."
+   "text": "Death: Deal half this MegaMod's DMG to an enemy."
   },
   "unit:M_MD_5_Gold": {
    "name": "Wham-Bam Megamod",
-   "text": "Death: Deal DMG to a random enemy equal to the damage I took this combat."
+   "text": "Death: Deal this MegaMod's DMG to an enemy."
   },
   "unit:M_MD_6": {
    "name": "Arc-Saw Megamod",
@@ -935,27 +935,27 @@
   },
   "unit:M_MD_9": {
    "name": "Cryo-Core Megamod",
-   "text": "Hurt: Give your MegaMods everywhere +1/+1."
+   "text": "Hurt: Give your MegaMods everywhere +2/+1."
   },
   "unit:M_MD_9_Gold": {
    "name": "Cryo-Core Megamod",
-   "text": "Hurt: Give your MegaMods everywhere +2/+2."
+   "text": "Hurt: Give your MegaMods everywhere +4/+2."
   },
   "unit:PA_1": {
    "name": "Ehecatl Paragon",
-   "text": "Ritual(2): Reduce a different unit's Rituals by 1. Has +3/+3 for each time a unit's Ritual has been reduced this game. (Rituals: 0)"
+   "text": "Ritual(2): Reduce the ally to my left's Rituals by 1. Has +4/+4 for each time a unit's Ritual has been reduced this game. (Rituals: 0)"
   },
   "unit:PA_1_Gold": {
    "name": "Ehecatl Paragon",
-   "text": "Ritual(2): Reduce a different unit's Rituals by 1. Has +6/+6 for each time a unit's Ritual has been reduced this game. (Rituals: 0)"
+   "text": "Ritual(2): Reduce the allies in my row's Rituals by 1. Has +8/+8 for each time a unit's Ritual has been reduced this game. (Rituals: 0)"
   },
   "unit:PA_2": {
    "name": "Matlalcueitl Paragon",
-   "text": "Ritual(12): Sacrifice the unit to my left to gain 1 Coin and split its stats evenly among your units. (3 left!)"
+   "text": "Ritual(12): Sacrifice the unit to my left to gain 1 Coin and split half its stats evenly among your units. (3 left!)"
   },
   "unit:PA_2_Gold": {
    "name": "Matlalcueitl Paragon",
-   "text": "Ritual(12): Sacrifice the unit to my left to gain 1 Coin and split double its stats evenly among your units. (3 left!)"
+   "text": "Ritual(12): Sacrifice the unit to my left to gain 2 Coins and split its stats evenly among your units. (3 left!)"
   },
   "unit:PA_3": {
    "name": "Huitzilopochtli Paragon",
@@ -991,11 +991,11 @@
   },
   "unit:PA_7": {
    "name": "Yacatecuhtli Paragon",
-   "text": "Ritual(6): Sacrifice me. Ongoing: When you sacrifice me, gain 1 Coin for each unit sacrificed this turn, up to 10. (Sacrificed: 0)"
+   "text": "Ritual(6): Sacrifice me. Ongoing: When you sacrifice me, gain 1 Coin for each unit sacrificed this turn, up to 7. (Sacrificed: 0)"
   },
   "unit:PA_7_Gold": {
    "name": "Yacatecuhtli Paragon",
-   "text": "Ritual(6): Sacrifice me. Ongoing: When you sacrifice me, gain 2 Coins for each unit sacrificed this turn, up to 20. (Sacrificed: 0)"
+   "text": "Ritual(6): Sacrifice me. Ongoing: When you sacrifice me, gain 2 Coins for each unit sacrificed this turn, up to 14. (Sacrificed: 0)"
   },
   "unit:SK_12_21_2": {
    "name": "Surprise Egg",
@@ -2130,5 +2130,31 @@
    "text": "Augment a Gnome.",
    "note": "Card art wording; the data text 'Discover a Module to attach to a Gnome.' is the official Augment keyword definition."
   }
- }
+ },
+ "overrides": [
+  {
+   "file": "units",
+   "id": "SK_15_20_6",
+   "field": "effect",
+   "from": "Ongoing: When a Gnome dies, summon its strongest MegaMod when you have space. When you summon a Gnome, give it +2/+2 for each Module your units gained this game. (Modules: 0)",
+   "to": "Ongoing: When a Gnome dies, summon its strongest MegaMod when you have space. When you summon a Gnome in combat, give it +2/+2 for each Module your units gained this game. (Modules: 0)",
+   "why": "official art of 2026-12-18"
+  },
+  {
+   "file": "units",
+   "id": "SK_15_20_6",
+   "field": "goldenEffect",
+   "from": "Ongoing: When a Gnome dies, summon its 2 strongest MegaMods when you have space. When you summon a Gnome, give it +4/+4 for each Module your units gained this game. (Modules: 0)",
+   "to": "Ongoing: When a Gnome dies, summon its 2 strongest MegaMods when you have space. When you summon a Gnome in combat, give it +4/+4 for each Module your units gained this game. (Modules: 0)",
+   "why": "official art of 2026-12-18"
+  },
+  {
+   "file": "heroes",
+   "id": "Commander_SK_17_20",
+   "field": "abilityText",
+   "from": "Start Turn: Get a plain copy of the first unit to die each combat. (3 left this game!)",
+   "to": "Start Turn: Get a plain copy of the first non-summoned ally to die each combat. (5 left this game!)",
+   "why": "official art of 2026-12-18"
+  }
+ ]
 }

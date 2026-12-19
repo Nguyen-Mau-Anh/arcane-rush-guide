@@ -11,6 +11,7 @@
     "typecheck": "tsc -b",
     "data": "python3 -I tools/build_data.py",
     "images": "python3 -I tools/download_images.py tools/.cache/wiki_raw tools/.cache/wiki_bundle.js public/img",
+    "images:recheck": "python3 -I tools/download_images.py tools/.cache/wiki_raw tools/.cache/wiki_bundle.js public/img --recheck",
     "sources": "python3 -I tools/fetch_sources.py",
     "refresh": "npm run sources && npm run data && npm run images"
   },
