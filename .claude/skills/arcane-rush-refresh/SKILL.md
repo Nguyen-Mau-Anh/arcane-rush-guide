@@ -20,7 +20,7 @@ Work from the repo root. Commit or push only when the owner asks, and only with 
    ```bash
    npm run sources
    ```
-   This fetches the official wiki's JS bundle and statically extracts its data literals, which is safe because no site code runs. It also decodes the community planner's data payload. If it exits with "layout changed", one of the sites restructured. Open the relevant `index.html`, find the new bundle or payload pattern, and fix the regex in `tools/fetch_sources.py`. Don't continue with stale sources and call it a refresh.
+   This fetches the official wiki's JS bundle and statically extracts its data literals, which is safe because no site code runs. It also decodes the community planner's data payload. If it exits with "layout changed", one of the sites restructured. Open the relevant `index.html`, find the new bundle or payload pattern, and fix the regex in `tools/fetch_sources.py`. Don't continue with stale sources and call it a refresh. If it prints "PARTIAL REFRESH", the wiki itself is serving a broken deploy: the script keeps the previous wiki copy and still updates the planner data. You can continue with steps 3-7, but tell the user the wiki half is not refreshed, and re-run later.
 
 3. **Rebuild datasets.**
    ```bash

@@ -1,0 +1,48 @@
+[
+ {
+  "id": "20261219T175826Z",
+  "from": "20261219T175449Z",
+  "to": "2026-12-19T17:58:26+00:00",
+  "summary": {
+   "unit": {
+    "rework": 2
+   }
+  },
+  "changes": [
+   {
+    "entity": "unit",
+    "id": "SK_15_18_6",
+    "name": "Snow Day Botsitter",
+    "dealer": "mimi",
+    "kind": "rework",
+    "fields": {
+     "goldenEffect": [
+      "Start Turn: Get a Mega-Augment Spell. End Turn: Give 2 random Modules to each of your Gnomes with a MegaMod.",
+      "Start Turn: Get a Golden Mega-Augment Spell. End Turn: Give 2 random Modules to each of your Gnomes with a MegaMod."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_16_7_4",
+    "name": "Mega Jump Scare",
+    "dealer": "mortimer",
+    "kind": "rework",
+    "fields": {
+     "effect": [
+      "Taunt. Death: In combat, give 2 Undead allies +3/+3 and this Death ability.",
+      "Taunt. Death: In combat, give an Undead ally +3/+3 and this Death ability."
+     ],
+     "goldenEffect": [
+      "Taunt. Death: In combat, give 2 Undead allies +2/+2 and this Death ability twice.",
+      "Taunt. Death: In combat, give an Undead ally +3/+3 and this Death ability twice."
+     ],
+     "communityTier": [
+      "B",
+      "C"
+     ]
+    }
+   }
+  ]
+ }
+]
