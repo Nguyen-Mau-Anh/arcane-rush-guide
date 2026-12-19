@@ -1,0 +1,7693 @@
+[
+ {
+  "route": "thunk",
+  "name": "Thunk",
+  "faction": "Orc",
+  "races": [
+   "Orc"
+  ],
+  "neutral": false,
+  "image": "/img/home/dealer/thunk.webp",
+  "raceIcon": "/img/icons/Race_Orc.webp",
+  "dealerNo": 1,
+  "shopkeeperId": "SK_1",
+  "wikiUrl": "https://wiki.arcanerush.geargames.com/dealer/thunk",
+  "poolSize": 117,
+  "unitCount": 117,
+  "familyCount": 20,
+  "tierDistribution": {
+   "1": 3,
+   "2": 4,
+   "3": 4,
+   "4": 4,
+   "5": 5
+  },
+  "unitIds": [
+   "SK_1_1_1",
+   "SK_1_1_2",
+   "SK_1_1_3",
+   "SK_1_1_4",
+   "SK_1_1_5",
+   "SK_1_2_1",
+   "SK_1_2_2",
+   "SK_1_2_3",
+   "SK_1_2_4",
+   "SK_1_2_5",
+   "SK_1_3_1",
+   "SK_1_3_2",
+   "SK_1_3_3",
+   "SK_1_3_4",
+   "SK_1_3_5",
+   "SK_1_4_1",
+   "SK_1_4_2",
+   "SK_1_4_3",
+   "SK_1_4_4",
+   "SK_1_4_5",
+   "SK_1_5_1",
+   "SK_1_5_2",
+   "SK_1_5_3",
+   "SK_1_5_4",
+   "SK_1_5_5",
+   "SK_1_6_1",
+   "SK_1_6_2",
+   "SK_1_6_3",
+   "SK_1_6_4",
+   "SK_1_6_5",
+   "SK_1_7_1",
+   "SK_1_7_2",
+   "SK_1_7_3",
+   "SK_1_7_4",
+   "SK_1_7_5",
+   "SK_1_8_1",
+   "SK_1_8_2",
+   "SK_1_8_3",
+   "SK_1_8_4",
+   "SK_1_8_5",
+   "SK_1_8_6",
+   "SK_1_9_1",
+   "SK_1_9_2",
+   "SK_1_9_3",
+   "SK_1_9_4",
+   "SK_1_9_5",
+   "SK_1_9_6",
+   "SK_1_9_7",
+   "SK_1_10_1",
+   "SK_1_10_2",
+   "SK_1_10_3",
+   "SK_1_10_4",
+   "SK_1_10_5",
+   "SK_1_10_6",
+   "SK_1_11_1",
+   "SK_1_11_2",
+   "SK_1_11_3",
+   "SK_1_11_4",
+   "SK_1_11_5",
+   "SK_1_11_6",
+   "SK_1_12_1",
+   "SK_1_12_2",
+   "SK_1_12_3",
+   "SK_1_12_4",
+   "SK_1_12_5",
+   "SK_1_12_6",
+   "SK_1_12_7",
+   "SK_1_13_1",
+   "SK_1_13_2",
+   "SK_1_13_3",
+   "SK_1_13_4",
+   "SK_1_13_5",
+   "SK_1_13_6",
+   "SK_1_14_1",
+   "SK_1_14_2",
+   "SK_1_14_3",
+   "SK_1_14_4",
+   "SK_1_14_5",
+   "SK_1_14_6",
+   "SK_1_14_7",
+   "SK_1_15_1",
+   "SK_1_15_2",
+   "SK_1_15_3",
+   "SK_1_15_4",
+   "SK_1_15_5",
+   "SK_1_16_1",
+   "SK_1_16_2",
+   "SK_1_16_3",
+   "SK_1_16_4",
+   "SK_1_16_5",
+   "SK_1_16_6",
+   "SK_1_17_1",
+   "SK_1_17_2",
+   "SK_1_17_3",
+   "SK_1_17_4",
+   "SK_1_17_5",
+   "SK_1_17_6",
+   "SK_1_18_1",
+   "SK_1_18_2",
+   "SK_1_18_3",
+   "SK_1_18_4",
+   "SK_1_18_5",
+   "SK_1_18_6",
+   "SK_1_18_7",
+   "SK_1_18_8",
+   "SK_1_19_1",
+   "SK_1_19_2",
+   "SK_1_19_3",
+   "SK_1_19_4",
+   "SK_1_19_5",
+   "SK_1_19_6",
+   "SK_1_20_1",
+   "SK_1_20_2",
+   "SK_1_20_3",
+   "SK_1_20_4",
+   "SK_1_20_5",
+   "SK_1_20_6"
+  ],
+  "families": [
+   {
+    "id": "SK_1_1",
+    "versions": [
+     "SK_1_1_1",
+     "SK_1_1_2",
+     "SK_1_1_3",
+     "SK_1_1_4",
+     "SK_1_1_5"
+    ]
+   },
+   {
+    "id": "SK_1_2",
+    "versions": [
+     "SK_1_2_1",
+     "SK_1_2_2",
+     "SK_1_2_3",
+     "SK_1_2_4",
+     "SK_1_2_5"
+    ]
+   },
+   {
+    "id": "SK_1_3",
+    "versions": [
+     "SK_1_3_1",
+     "SK_1_3_2",
+     "SK_1_3_3",
+     "SK_1_3_4",
+     "SK_1_3_5"
+    ]
+   },
+   {
+    "id": "SK_1_4",
+    "versions": [
+     "SK_1_4_1",
+     "SK_1_4_2",
+     "SK_1_4_3",
+     "SK_1_4_4",
+     "SK_1_4_5"
+    ]
+   },
+   {
+    "id": "SK_1_5",
+    "versions": [
+     "SK_1_5_1",
+     "SK_1_5_2",
+     "SK_1_5_3",
+     "SK_1_5_4",
+     "SK_1_5_5"
+    ]
+   },
+   {
+    "id": "SK_1_6",
+    "versions": [
+     "SK_1_6_1",
+     "SK_1_6_2",
+     "SK_1_6_3",
+     "SK_1_6_4",
+     "SK_1_6_5"
+    ]
+   },
+   {
+    "id": "SK_1_7",
+    "versions": [
+     "SK_1_7_1",
+     "SK_1_7_2",
+     "SK_1_7_3",
+     "SK_1_7_4",
+     "SK_1_7_5"
+    ]
+   },
+   {
+    "id": "SK_1_8",
+    "versions": [
+     "SK_1_8_1",
+     "SK_1_8_2",
+     "SK_1_8_3",
+     "SK_1_8_4",
+     "SK_1_8_5",
+     "SK_1_8_6"
+    ]
+   },
+   {
+    "id": "SK_1_9",
+    "versions": [
+     "SK_1_9_1",
+     "SK_1_9_2",
+     "SK_1_9_3",
+     "SK_1_9_4",
+     "SK_1_9_5",
+     "SK_1_9_6",
+     "SK_1_9_7"
+    ]
+   },
+   {
+    "id": "SK_1_10",
+    "versions": [
+     "SK_1_10_1",
+     "SK_1_10_2",
+     "SK_1_10_3",
+     "SK_1_10_4",
+     "SK_1_10_5",
+     "SK_1_10_6"
+    ]
+   },
+   {
+    "id": "SK_1_11",
+    "versions": [
+     "SK_1_11_1",
+     "SK_1_11_2",
+     "SK_1_11_3",
+     "SK_1_11_4",
+     "SK_1_11_5",
+     "SK_1_11_6"
+    ]
+   },
+   {
+    "id": "SK_1_12",
+    "versions": [
+     "SK_1_12_1",
+     "SK_1_12_2",
+     "SK_1_12_3",
+     "SK_1_12_4",
+     "SK_1_12_5",
+     "SK_1_12_6",
+     "SK_1_12_7"
+    ]
+   },
+   {
+    "id": "SK_1_13",
+    "versions": [
+     "SK_1_13_1",
+     "SK_1_13_2",
+     "SK_1_13_3",
+     "SK_1_13_4",
+     "SK_1_13_5",
+     "SK_1_13_6"
+    ]
+   },
+   {
+    "id": "SK_1_14",
+    "versions": [
+     "SK_1_14_1",
+     "SK_1_14_2",
+     "SK_1_14_3",
+     "SK_1_14_4",
+     "SK_1_14_5",
+     "SK_1_14_6",
+     "SK_1_14_7"
+    ]
+   },
+   {
+    "id": "SK_1_15",
+    "versions": [
+     "SK_1_15_1",
+     "SK_1_15_2",
+     "SK_1_15_3",
+     "SK_1_15_4",
+     "SK_1_15_5"
+    ]
+   },
+   {
+    "id": "SK_1_16",
+    "versions": [
+     "SK_1_16_1",
+     "SK_1_16_2",
+     "SK_1_16_3",
+     "SK_1_16_4",
+     "SK_1_16_5",
+     "SK_1_16_6"
+    ]
+   },
+   {
+    "id": "SK_1_17",
+    "versions": [
+     "SK_1_17_1",
+     "SK_1_17_2",
+     "SK_1_17_3",
+     "SK_1_17_4",
+     "SK_1_17_5",
+     "SK_1_17_6"
+    ]
+   },
+   {
+    "id": "SK_1_18",
+    "versions": [
+     "SK_1_18_1",
+     "SK_1_18_2",
+     "SK_1_18_3",
+     "SK_1_18_4",
+     "SK_1_18_5",
+     "SK_1_18_6",
+     "SK_1_18_7",
+     "SK_1_18_8"
+    ]
+   },
+   {
+    "id": "SK_1_19",
+    "versions": [
+     "SK_1_19_1",
+     "SK_1_19_2",
+     "SK_1_19_3",
+     "SK_1_19_4",
+     "SK_1_19_5",
+     "SK_1_19_6"
+    ]
+   },
+   {
+    "id": "SK_1_20",
+    "versions": [
+     "SK_1_20_1",
+     "SK_1_20_2",
+     "SK_1_20_3",
+     "SK_1_20_4",
+     "SK_1_20_5",
+     "SK_1_20_6"
+    ]
+   }
+  ],
+  "summonIds": [
+   "SK_1_21_1",
+   "SK_1_21_2",
+   "SK_1_21_3",
+   "SK_1_21_4",
+   "SK_1_21_5"
+  ],
+  "otherIds": [],
+  "spellIds": [],
+  "heroIds": [
+   "Commander_S9_53",
+   "Commander_S5_29",
+   "Commander_S6_13",
+   "Commander_S7_8",
+   "Commander_114",
+   "Commander_56",
+   "Commander_S4_55",
+   "Commander_S5_59",
+   "Commander_S7_17",
+   "Commander_S4_57",
+   "Commander_70",
+   "Commander_SK_1_1",
+   "Commander_26",
+   "Commander_S9_7",
+   "Commander_S7_18",
+   "Commander_S7_5",
+   "Commander_87",
+   "Commander_S7_30",
+   "Commander_S8_39",
+   "Commander_S8_32",
+   "Commander_S5_14",
+   "Commander_S5_35",
+   "Commander_80",
+   "Commander_S8_37",
+   "Commander_21",
+   "Commander_17",
+   "Commander_3",
+   "Commander_S5_52",
+   "Commander_102",
+   "Commander_109",
+   "Commander_74",
+   "Commander_S7_34",
+   "Commander_S8_30",
+   "Commander_31",
+   "Commander_S7_54",
+   "Commander_S4_12",
+   "Commander_S4_10",
+   "Commander_S4_13"
+  ],
+  "heroCount": 38,
+  "relicIds": [
+   "Relic_71_lvl5",
+   "Relic_S7_18_lvl5",
+   "Relic_S7_20_lvl5",
+   "Relic_S7_22_lvl5"
+  ],
+  "relicRotationId": "Relic_Seasonal_Dec",
+  "relicRotations": [
+   {
+    "id": "Relic_Seasonal_1",
+    "start": "2026-03-28T00:00:00Z",
+    "end": "2026-05-01T12:00:00Z",
+    "relicIds": [
+     "Relic_S7_22_lvl5",
+     "Relic_S8_9_lvl5",
+     "Relic_S8_12_lvl5",
+     "Relic_S8_15_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_May",
+    "start": "2026-05-01T12:00:00Z",
+    "end": "2026-06-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S5_47_lvl5",
+     "Relic_S7_18_lvl5",
+     "Relic_S8_11_lvl5",
+     "Relic_S8_14_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_June",
+    "start": "2026-06-01T00:00:00Z",
+    "end": "2026-07-01T00:00:00Z",
+    "relicIds": [
+     "Relic_29_lvl5",
+     "Relic_41_lvl5",
+     "Relic_71_lvl5",
+     "Relic_S8_10_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_July",
+    "start": "2026-07-01T00:00:00Z",
+    "end": "2026-08-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S7_18_lvl5",
+     "Relic_S7_20_lvl5",
+     "Relic_S7_21_lvl5",
+     "Relic_SK_1_1"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Aug",
+    "start": "2026-08-01T00:00:00Z",
+    "end": "2026-09-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S8_9_lvl5",
+     "Relic_S8_12_lvl5",
+     "Relic_SK_1_1",
+     "Relic_SK_1_2"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Sep",
+    "start": "2026-09-01T00:00:00Z",
+    "end": "2026-10-01T00:00:00Z",
+    "relicIds": [
+     "Relic_11_lvl5",
+     "Relic_S7_20_lvl5",
+     "Relic_S7_22_lvl5",
+     "Relic_S8_15_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Oct",
+    "start": "2026-10-01T00:00:00Z",
+    "end": "2026-11-01T00:00:00Z",
+    "relicIds": [
+     "Relic_29_lvl5",
+     "Relic_71_lvl5",
+     "Relic_S7_21_lvl5",
+     "Relic_S8_9_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Nov",
+    "start": "2026-11-01T00:00:00Z",
+    "end": "2026-12-01T00:00:00Z",
+    "relicIds": [
+     "Relic_11_lvl5",
+     "Relic_53_lvl5",
+     "Relic_S8_12_lvl5",
+     "Relic_SK_1_1"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Dec",
+    "start": "2026-12-01T00:00:00Z",
+    "end": "2027-01-01T00:00:00Z",
+    "relicIds": [
+     "Relic_71_lvl5",
+     "Relic_S7_18_lvl5",
+     "Relic_S7_20_lvl5",
+     "Relic_S7_22_lvl5"
+    ]
+   }
+  ],
+  "signatureRelicIds": [
+   "Relic_SK_1_1",
+   "Relic_SK_1_2"
+  ],
+  "raceRelicIds": [
+   "Relic_11",
+   "Relic_17",
+   "Relic_23",
+   "Relic_29",
+   "Relic_35",
+   "Relic_41",
+   "Relic_47",
+   "Relic_5",
+   "Relic_53",
+   "Relic_59",
+   "Relic_65",
+   "Relic_71",
+   "Relic_S5_10",
+   "Relic_S5_20",
+   "Relic_S5_29",
+   "Relic_S5_31",
+   "Relic_S5_34",
+   "Relic_S5_4",
+   "Relic_S5_47",
+   "Relic_S5_52",
+   "Relic_S7_17",
+   "Relic_S7_18",
+   "Relic_S7_19",
+   "Relic_S7_20",
+   "Relic_S7_21",
+   "Relic_S7_22",
+   "Relic_S7_23",
+   "Relic_S7_24",
+   "Relic_S8_10",
+   "Relic_S8_11",
+   "Relic_S8_12",
+   "Relic_S8_13",
+   "Relic_S8_14",
+   "Relic_S8_15",
+   "Relic_S8_16",
+   "Relic_S8_9",
+   "Relic_SK_1_1",
+   "Relic_SK_1_2"
+  ],
+  "emoji": "🪓",
+  "communitySummary": {
+   "identity": "An aggressive attack-trigger faction: Orcs get stronger each time one of them swings, and ally deaths feed Avenge payoffs.",
+   "winCondition": "Hand out Rage and Multistrike early (Uruk Captain), let board-wide attack engines such as Tyrranical Tul'Rag and Chillin' Orclops snowball, then finish with self-scaling attackers like Raging Axer.",
+   "positioning": [
+    "Fill all six slots: the side with more units attacks first, and per-Orc buffs scale with board size.",
+    "Seat 'whenever an Orc attacks' engines in the first slots so their buffs land before the rest of the line attacks.",
+    "Avenge attackers such as Twinfang Alpha belong late in the order, after ally deaths have piled up.",
+    "Rage and Taunt bodies hold the front row and protect the back.",
+    "In death-payoff boards, a unit like Trophy-Toasting Grimsnout should die early: Taunt helps it, Rage works against it."
+   ],
+   "source": "community",
+   "sourceUrl": "https://arcanerushed.app",
+   "note": "Written for this guide; strategy opinions, not official text."
+  }
+ },
+ {
+  "route": "roni",
+  "name": "Roni",
+  "faction": "Elf",
+  "races": [
+   "Elf"
+  ],
+  "neutral": false,
+  "image": "/img/home/dealer/roni.webp",
+  "raceIcon": "/img/icons/Race_Elf.webp",
+  "dealerNo": 2,
+  "shopkeeperId": "SK_2",
+  "wikiUrl": "https://wiki.arcanerush.geargames.com/dealer/roni",
+  "poolSize": 112,
+  "unitCount": 112,
+  "familyCount": 20,
+  "tierDistribution": {
+   "1": 3,
+   "2": 4,
+   "3": 4,
+   "4": 4,
+   "5": 5
+  },
+  "unitIds": [
+   "SK_2_1_1",
+   "SK_2_1_2",
+   "SK_2_1_3",
+   "SK_2_1_4",
+   "SK_2_1_5",
+   "SK_2_2_1",
+   "SK_2_2_2",
+   "SK_2_2_3",
+   "SK_2_2_4",
+   "SK_2_2_5",
+   "SK_2_3_1",
+   "SK_2_3_2",
+   "SK_2_3_3",
+   "SK_2_3_4",
+   "SK_2_3_5",
+   "SK_2_4_1",
+   "SK_2_4_2",
+   "SK_2_4_3",
+   "SK_2_4_4",
+   "SK_2_4_5",
+   "SK_2_5_1",
+   "SK_2_5_2",
+   "SK_2_5_3",
+   "SK_2_5_4",
+   "SK_2_5_5",
+   "SK_2_5_6",
+   "SK_2_6_1",
+   "SK_2_6_2",
+   "SK_2_6_3",
+   "SK_2_6_4",
+   "SK_2_6_5",
+   "SK_2_7_1",
+   "SK_2_7_2",
+   "SK_2_7_3",
+   "SK_2_7_4",
+   "SK_2_7_5",
+   "SK_2_8_1",
+   "SK_2_8_2",
+   "SK_2_8_3",
+   "SK_2_8_4",
+   "SK_2_8_5",
+   "SK_2_8_6",
+   "SK_2_9_1",
+   "SK_2_9_2",
+   "SK_2_9_3",
+   "SK_2_9_4",
+   "SK_2_9_5",
+   "SK_2_10_1",
+   "SK_2_10_2",
+   "SK_2_10_3",
+   "SK_2_10_4",
+   "SK_2_10_5",
+   "SK_2_11_1",
+   "SK_2_11_2",
+   "SK_2_11_3",
+   "SK_2_11_4",
+   "SK_2_11_5",
+   "SK_2_11_6",
+   "SK_2_12_1",
+   "SK_2_12_2",
+   "SK_2_12_3",
+   "SK_2_12_4",
+   "SK_2_12_5",
+   "SK_2_13_1",
+   "SK_2_13_2",
+   "SK_2_13_3",
+   "SK_2_13_4",
+   "SK_2_13_5",
+   "SK_2_13_6",
+   "SK_2_13_7",
+   "SK_2_14_1",
+   "SK_2_14_2",
+   "SK_2_14_3",
+   "SK_2_14_4",
+   "SK_2_14_5",
+   "SK_2_15_1",
+   "SK_2_15_2",
+   "SK_2_15_3",
+   "SK_2_15_4",
+   "SK_2_15_5",
+   "SK_2_15_6",
+   "SK_2_16_1",
+   "SK_2_16_2",
+   "SK_2_16_3",
+   "SK_2_16_4",
+   "SK_2_16_5",
+   "SK_2_17_1",
+   "SK_2_17_2",
+   "SK_2_17_3",
+   "SK_2_17_4",
+   "SK_2_17_5",
+   "SK_2_17_6",
+   "SK_2_18_1",
+   "SK_2_18_2",
+   "SK_2_18_3",
+   "SK_2_18_4",
+   "SK_2_18_5",
+   "SK_2_18_6",
+   "SK_2_18_7",
+   "SK_2_18_8",
+   "SK_2_19_1",
+   "SK_2_19_2",
+   "SK_2_19_3",
+   "SK_2_19_4",
+   "SK_2_19_5",
+   "SK_2_20_1",
+   "SK_2_20_2",
+   "SK_2_20_3",
+   "SK_2_20_4",
+   "SK_2_20_5",
+   "SK_2_20_6",
+   "SK_2_20_7"
+  ],
+  "families": [
+   {
+    "id": "SK_2_1",
+    "versions": [
+     "SK_2_1_1",
+     "SK_2_1_2",
+     "SK_2_1_3",
+     "SK_2_1_4",
+     "SK_2_1_5"
+    ]
+   },
+   {
+    "id": "SK_2_2",
+    "versions": [
+     "SK_2_2_1",
+     "SK_2_2_2",
+     "SK_2_2_3",
+     "SK_2_2_4",
+     "SK_2_2_5"
+    ]
+   },
+   {
+    "id": "SK_2_3",
+    "versions": [
+     "SK_2_3_1",
+     "SK_2_3_2",
+     "SK_2_3_3",
+     "SK_2_3_4",
+     "SK_2_3_5"
+    ]
+   },
+   {
+    "id": "SK_2_4",
+    "versions": [
+     "SK_2_4_1",
+     "SK_2_4_2",
+     "SK_2_4_3",
+     "SK_2_4_4",
+     "SK_2_4_5"
+    ]
+   },
+   {
+    "id": "SK_2_5",
+    "versions": [
+     "SK_2_5_1",
+     "SK_2_5_2",
+     "SK_2_5_3",
+     "SK_2_5_4",
+     "SK_2_5_5",
+     "SK_2_5_6"
+    ]
+   },
+   {
+    "id": "SK_2_6",
+    "versions": [
+     "SK_2_6_1",
+     "SK_2_6_2",
+     "SK_2_6_3",
+     "SK_2_6_4",
+     "SK_2_6_5"
+    ]
+   },
+   {
+    "id": "SK_2_7",
+    "versions": [
+     "SK_2_7_1",
+     "SK_2_7_2",
+     "SK_2_7_3",
+     "SK_2_7_4",
+     "SK_2_7_5"
+    ]
+   },
+   {
+    "id": "SK_2_8",
+    "versions": [
+     "SK_2_8_1",
+     "SK_2_8_2",
+     "SK_2_8_3",
+     "SK_2_8_4",
+     "SK_2_8_5",
+     "SK_2_8_6"
+    ]
+   },
+   {
+    "id": "SK_2_9",
+    "versions": [
+     "SK_2_9_1",
+     "SK_2_9_2",
+     "SK_2_9_3",
+     "SK_2_9_4",
+     "SK_2_9_5"
+    ]
+   },
+   {
+    "id": "SK_2_10",
+    "versions": [
+     "SK_2_10_1",
+     "SK_2_10_2",
+     "SK_2_10_3",
+     "SK_2_10_4",
+     "SK_2_10_5"
+    ]
+   },
+   {
+    "id": "SK_2_11",
+    "versions": [
+     "SK_2_11_1",
+     "SK_2_11_2",
+     "SK_2_11_3",
+     "SK_2_11_4",
+     "SK_2_11_5",
+     "SK_2_11_6"
+    ]
+   },
+   {
+    "id": "SK_2_12",
+    "versions": [
+     "SK_2_12_1",
+     "SK_2_12_2",
+     "SK_2_12_3",
+     "SK_2_12_4",
+     "SK_2_12_5"
+    ]
+   },
+   {
+    "id": "SK_2_13",
+    "versions": [
+     "SK_2_13_1",
+     "SK_2_13_2",
+     "SK_2_13_3",
+     "SK_2_13_4",
+     "SK_2_13_5",
+     "SK_2_13_6",
+     "SK_2_13_7"
+    ]
+   },
+   {
+    "id": "SK_2_14",
+    "versions": [
+     "SK_2_14_1",
+     "SK_2_14_2",
+     "SK_2_14_3",
+     "SK_2_14_4",
+     "SK_2_14_5"
+    ]
+   },
+   {
+    "id": "SK_2_15",
+    "versions": [
+     "SK_2_15_1",
+     "SK_2_15_2",
+     "SK_2_15_3",
+     "SK_2_15_4",
+     "SK_2_15_5",
+     "SK_2_15_6"
+    ]
+   },
+   {
+    "id": "SK_2_16",
+    "versions": [
+     "SK_2_16_1",
+     "SK_2_16_2",
+     "SK_2_16_3",
+     "SK_2_16_4",
+     "SK_2_16_5"
+    ]
+   },
+   {
+    "id": "SK_2_17",
+    "versions": [
+     "SK_2_17_1",
+     "SK_2_17_2",
+     "SK_2_17_3",
+     "SK_2_17_4",
+     "SK_2_17_5",
+     "SK_2_17_6"
+    ]
+   },
+   {
+    "id": "SK_2_18",
+    "versions": [
+     "SK_2_18_1",
+     "SK_2_18_2",
+     "SK_2_18_3",
+     "SK_2_18_4",
+     "SK_2_18_5",
+     "SK_2_18_6",
+     "SK_2_18_7",
+     "SK_2_18_8"
+    ]
+   },
+   {
+    "id": "SK_2_19",
+    "versions": [
+     "SK_2_19_1",
+     "SK_2_19_2",
+     "SK_2_19_3",
+     "SK_2_19_4",
+     "SK_2_19_5"
+    ]
+   },
+   {
+    "id": "SK_2_20",
+    "versions": [
+     "SK_2_20_1",
+     "SK_2_20_2",
+     "SK_2_20_3",
+     "SK_2_20_4",
+     "SK_2_20_5",
+     "SK_2_20_6",
+     "SK_2_20_7"
+    ]
+   }
+  ],
+  "summonIds": [
+   "SK_2_21_1"
+  ],
+  "otherIds": [],
+  "spellIds": [],
+  "heroIds": [
+   "Commander_55",
+   "Commander_S7_13",
+   "Commander_S5_50",
+   "Commander_S5_37",
+   "Commander_S5_60",
+   "Commander_143",
+   "Commander_138",
+   "Commander_S4_38",
+   "Commander_S5_55",
+   "Commander_S7_3",
+   "Commander_45",
+   "Commander_S6_10",
+   "Commander_S4_54",
+   "Commander_S7_23",
+   "Commander_S7_25",
+   "Commander_S4_36",
+   "Commander_S5_11",
+   "Commander_S4_52",
+   "Commander_S5_53",
+   "Commander_S7_29",
+   "Commander_S4_30",
+   "Commander_34",
+   "Commander_90",
+   "Commander_S8_33",
+   "Commander_25",
+   "Commander_78",
+   "Commander_S5_7",
+   "Commander_S4_33",
+   "Commander_134",
+   "Commander_50",
+   "Commander_42",
+   "Commander_79",
+   "Commander_9",
+   "Commander_S7_31",
+   "Commander_29",
+   "Commander_62",
+   "Commander_S5_25",
+   "Commander_101",
+   "Commander_27"
+  ],
+  "heroCount": 39,
+  "relicIds": [
+   "Relic_S5_26_lvl5",
+   "Relic_S8_46_lvl5",
+   "Relic_SK_2_2",
+   "Relic_SK_2_3"
+  ],
+  "relicRotationId": "Relic_Seasonal_Dec",
+  "relicRotations": [
+   {
+    "id": "Relic_Seasonal_1",
+    "start": "2026-03-28T00:00:00Z",
+    "end": "2026-05-01T12:00:00Z",
+    "relicIds": [
+     "Relic_S5_9_lvl5",
+     "Relic_S5_33_lvl5",
+     "Relic_S5_54_lvl5",
+     "Relic_S7_28_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_May",
+    "start": "2026-05-01T12:00:00Z",
+    "end": "2026-06-01T00:00:00Z",
+    "relicIds": [
+     "Relic_10_lvl5",
+     "Relic_58_lvl5",
+     "Relic_S5_26_lvl5",
+     "Relic_S8_45_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_June",
+    "start": "2026-06-01T00:00:00Z",
+    "end": "2026-07-01T00:00:00Z",
+    "relicIds": [
+     "Relic_22_lvl5",
+     "Relic_46_lvl5",
+     "Relic_S5_3_lvl5",
+     "Relic_S7_32_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_July",
+    "start": "2026-07-01T00:00:00Z",
+    "end": "2026-08-01T00:00:00Z",
+    "relicIds": [
+     "Relic_4_lvl5",
+     "Relic_S7_28_lvl5",
+     "Relic_S7_32_lvl5",
+     "Relic_S8_45_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Aug",
+    "start": "2026-08-01T00:00:00Z",
+    "end": "2026-09-01T00:00:00Z",
+    "relicIds": [
+     "Relic_10_lvl5",
+     "Relic_S7_27_lvl5",
+     "Relic_S8_45_lvl5",
+     "Relic_SK_2_1"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Sep",
+    "start": "2026-09-01T00:00:00Z",
+    "end": "2026-10-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S5_26_lvl5",
+     "Relic_S8_42_lvl5",
+     "Relic_S8_45_lvl5",
+     "Relic_SK_2_2"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Oct",
+    "start": "2026-10-01T00:00:00Z",
+    "end": "2026-11-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S5_25_lvl5",
+     "Relic_S8_46_lvl5",
+     "Relic_SK_2_3",
+     "Relic_SK_2_4"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Nov",
+    "start": "2026-11-01T00:00:00Z",
+    "end": "2026-12-01T00:00:00Z",
+    "relicIds": [
+     "Relic_10_lvl5",
+     "Relic_S7_27_lvl5",
+     "Relic_S8_45_lvl5",
+     "Relic_SK_2_1"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Dec",
+    "start": "2026-12-01T00:00:00Z",
+    "end": "2027-01-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S5_26_lvl5",
+     "Relic_S8_46_lvl5",
+     "Relic_SK_2_2",
+     "Relic_SK_2_3"
+    ]
+   }
+  ],
+  "signatureRelicIds": [
+   "Relic_SK_2_1",
+   "Relic_SK_2_2",
+   "Relic_SK_2_3",
+   "Relic_SK_2_4"
+  ],
+  "raceRelicIds": [
+   "Relic_10",
+   "Relic_16",
+   "Relic_22",
+   "Relic_28",
+   "Relic_34",
+   "Relic_4",
+   "Relic_40",
+   "Relic_46",
+   "Relic_52",
+   "Relic_58",
+   "Relic_64",
+   "Relic_70",
+   "Relic_S5_25",
+   "Relic_S5_26",
+   "Relic_S5_3",
+   "Relic_S5_32",
+   "Relic_S5_33",
+   "Relic_S5_49",
+   "Relic_S5_54",
+   "Relic_S5_9",
+   "Relic_S7_25",
+   "Relic_S7_26",
+   "Relic_S7_27",
+   "Relic_S7_28",
+   "Relic_S7_29",
+   "Relic_S7_30",
+   "Relic_S7_31",
+   "Relic_S7_32",
+   "Relic_S8_41",
+   "Relic_S8_42",
+   "Relic_S8_43",
+   "Relic_S8_44",
+   "Relic_S8_45",
+   "Relic_S8_46",
+   "Relic_S8_47",
+   "Relic_S8_48",
+   "Relic_SK_2_1",
+   "Relic_SK_2_2",
+   "Relic_SK_2_3",
+   "Relic_SK_2_4"
+  ],
+  "emoji": "🏹",
+  "communitySummary": {
+   "identity": "A Combo engine: an Elf with Combo fires whenever you play a card, from any faction, whose Tier is equal to or higher than its own.",
+   "winCondition": "Play the low-Tier Combo Elves first, then follow with higher-Tier cards to fire several Combos in one turn; permanent scalers such as Faelan Twinspell and the Archivists, plus the Caedrel bounce effects, keep the chain going.",
+   "positioning": [
+    "Combo cares about the order you play cards in the Recruit Phase, not about board slots.",
+    "Keep Ranged damage dealers in the back row, where they are shielded and never take damage back.",
+    "Barrier and Taunt Elves in the front row soak the opening hits.",
+    "End Turn buffers such as Archmage Caedrel and Recurring Archivist go early in the 1-6 order."
+   ],
+   "source": "community",
+   "sourceUrl": "https://arcanerushed.app",
+   "note": "Written for this guide; strategy opinions, not official text."
+  }
+ },
+ {
+  "route": "jingle_jack",
+  "name": "Jingle Jack",
+  "faction": "Neutral",
+  "races": [
+   "Neutral"
+  ],
+  "neutral": true,
+  "image": "/img/home/dealer/jingle_jack.webp",
+  "raceIcon": "/img/icons/Race_Neutral.webp",
+  "dealerNo": 3,
+  "shopkeeperId": "SK_3",
+  "wikiUrl": "https://wiki.arcanerush.geargames.com/dealer/jingle_jack",
+  "poolSize": 103,
+  "unitCount": 103,
+  "familyCount": 20,
+  "tierDistribution": {
+   "1": 3,
+   "2": 4,
+   "3": 4,
+   "4": 4,
+   "5": 5
+  },
+  "unitIds": [
+   "SK_3_1_1",
+   "SK_3_1_2",
+   "SK_3_1_3",
+   "SK_3_1_4",
+   "SK_3_1_5",
+   "SK_3_2_1",
+   "SK_3_2_2",
+   "SK_3_2_3",
+   "SK_3_2_4",
+   "SK_3_2_5",
+   "SK_3_3_1",
+   "SK_3_3_2",
+   "SK_3_3_3",
+   "SK_3_3_4",
+   "SK_3_3_5",
+   "SK_3_4_1",
+   "SK_3_4_2",
+   "SK_3_4_3",
+   "SK_3_4_4",
+   "SK_3_4_5",
+   "SK_3_5_1",
+   "SK_3_5_2",
+   "SK_3_5_3",
+   "SK_3_5_4",
+   "SK_3_5_5",
+   "SK_3_6_1",
+   "SK_3_6_2",
+   "SK_3_6_3",
+   "SK_3_6_4",
+   "SK_3_6_5",
+   "SK_3_6_6",
+   "SK_3_7_1",
+   "SK_3_7_2",
+   "SK_3_7_3",
+   "SK_3_7_4",
+   "SK_3_7_5",
+   "SK_3_8_1",
+   "SK_3_8_2",
+   "SK_3_8_3",
+   "SK_3_8_4",
+   "SK_3_8_5",
+   "SK_3_9_1",
+   "SK_3_9_2",
+   "SK_3_9_3",
+   "SK_3_9_4",
+   "SK_3_9_5",
+   "SK_3_10_1",
+   "SK_3_10_2",
+   "SK_3_10_3",
+   "SK_3_10_4",
+   "SK_3_10_5",
+   "SK_3_10_6",
+   "SK_3_11_1",
+   "SK_3_11_2",
+   "SK_3_11_3",
+   "SK_3_11_4",
+   "SK_3_11_5",
+   "SK_3_12_1",
+   "SK_3_12_2",
+   "SK_3_12_3",
+   "SK_3_12_4",
+   "SK_3_12_5",
+   "SK_3_13_1",
+   "SK_3_13_2",
+   "SK_3_13_3",
+   "SK_3_13_4",
+   "SK_3_13_5",
+   "SK_3_14_1",
+   "SK_3_14_2",
+   "SK_3_14_3",
+   "SK_3_14_4",
+   "SK_3_14_5",
+   "SK_3_15_1",
+   "SK_3_15_2",
+   "SK_3_15_3",
+   "SK_3_15_4",
+   "SK_3_15_5",
+   "SK_3_16_1",
+   "SK_3_16_2",
+   "SK_3_16_3",
+   "SK_3_16_4",
+   "SK_3_16_5",
+   "SK_3_17_1",
+   "SK_3_17_2",
+   "SK_3_17_3",
+   "SK_3_17_4",
+   "SK_3_17_5",
+   "SK_3_17_6",
+   "SK_3_18_1",
+   "SK_3_18_2",
+   "SK_3_18_3",
+   "SK_3_18_4",
+   "SK_3_18_5",
+   "SK_3_19_1",
+   "SK_3_19_2",
+   "SK_3_19_3",
+   "SK_3_19_4",
+   "SK_3_19_5",
+   "SK_3_20_1",
+   "SK_3_20_2",
+   "SK_3_20_3",
+   "SK_3_20_4",
+   "SK_3_20_5"
+  ],
+  "families": [
+   {
+    "id": "SK_3_1",
+    "versions": [
+     "SK_3_1_1",
+     "SK_3_1_2",
+     "SK_3_1_3",
+     "SK_3_1_4",
+     "SK_3_1_5"
+    ]
+   },
+   {
+    "id": "SK_3_2",
+    "versions": [
+     "SK_3_2_1",
+     "SK_3_2_2",
+     "SK_3_2_3",
+     "SK_3_2_4",
+     "SK_3_2_5"
+    ]
+   },
+   {
+    "id": "SK_3_3",
+    "versions": [
+     "SK_3_3_1",
+     "SK_3_3_2",
+     "SK_3_3_3",
+     "SK_3_3_4",
+     "SK_3_3_5"
+    ]
+   },
+   {
+    "id": "SK_3_4",
+    "versions": [
+     "SK_3_4_1",
+     "SK_3_4_2",
+     "SK_3_4_3",
+     "SK_3_4_4",
+     "SK_3_4_5"
+    ]
+   },
+   {
+    "id": "SK_3_5",
+    "versions": [
+     "SK_3_5_1",
+     "SK_3_5_2",
+     "SK_3_5_3",
+     "SK_3_5_4",
+     "SK_3_5_5"
+    ]
+   },
+   {
+    "id": "SK_3_6",
+    "versions": [
+     "SK_3_6_1",
+     "SK_3_6_2",
+     "SK_3_6_3",
+     "SK_3_6_4",
+     "SK_3_6_5",
+     "SK_3_6_6"
+    ]
+   },
+   {
+    "id": "SK_3_7",
+    "versions": [
+     "SK_3_7_1",
+     "SK_3_7_2",
+     "SK_3_7_3",
+     "SK_3_7_4",
+     "SK_3_7_5"
+    ]
+   },
+   {
+    "id": "SK_3_8",
+    "versions": [
+     "SK_3_8_1",
+     "SK_3_8_2",
+     "SK_3_8_3",
+     "SK_3_8_4",
+     "SK_3_8_5"
+    ]
+   },
+   {
+    "id": "SK_3_9",
+    "versions": [
+     "SK_3_9_1",
+     "SK_3_9_2",
+     "SK_3_9_3",
+     "SK_3_9_4",
+     "SK_3_9_5"
+    ]
+   },
+   {
+    "id": "SK_3_10",
+    "versions": [
+     "SK_3_10_1",
+     "SK_3_10_2",
+     "SK_3_10_3",
+     "SK_3_10_4",
+     "SK_3_10_5",
+     "SK_3_10_6"
+    ]
+   },
+   {
+    "id": "SK_3_11",
+    "versions": [
+     "SK_3_11_1",
+     "SK_3_11_2",
+     "SK_3_11_3",
+     "SK_3_11_4",
+     "SK_3_11_5"
+    ]
+   },
+   {
+    "id": "SK_3_12",
+    "versions": [
+     "SK_3_12_1",
+     "SK_3_12_2",
+     "SK_3_12_3",
+     "SK_3_12_4",
+     "SK_3_12_5"
+    ]
+   },
+   {
+    "id": "SK_3_13",
+    "versions": [
+     "SK_3_13_1",
+     "SK_3_13_2",
+     "SK_3_13_3",
+     "SK_3_13_4",
+     "SK_3_13_5"
+    ]
+   },
+   {
+    "id": "SK_3_14",
+    "versions": [
+     "SK_3_14_1",
+     "SK_3_14_2",
+     "SK_3_14_3",
+     "SK_3_14_4",
+     "SK_3_14_5"
+    ]
+   },
+   {
+    "id": "SK_3_15",
+    "versions": [
+     "SK_3_15_1",
+     "SK_3_15_2",
+     "SK_3_15_3",
+     "SK_3_15_4",
+     "SK_3_15_5"
+    ]
+   },
+   {
+    "id": "SK_3_16",
+    "versions": [
+     "SK_3_16_1",
+     "SK_3_16_2",
+     "SK_3_16_3",
+     "SK_3_16_4",
+     "SK_3_16_5"
+    ]
+   },
+   {
+    "id": "SK_3_17",
+    "versions": [
+     "SK_3_17_1",
+     "SK_3_17_2",
+     "SK_3_17_3",
+     "SK_3_17_4",
+     "SK_3_17_5",
+     "SK_3_17_6"
+    ]
+   },
+   {
+    "id": "SK_3_18",
+    "versions": [
+     "SK_3_18_1",
+     "SK_3_18_2",
+     "SK_3_18_3",
+     "SK_3_18_4",
+     "SK_3_18_5"
+    ]
+   },
+   {
+    "id": "SK_3_19",
+    "versions": [
+     "SK_3_19_1",
+     "SK_3_19_2",
+     "SK_3_19_3",
+     "SK_3_19_4",
+     "SK_3_19_5"
+    ]
+   },
+   {
+    "id": "SK_3_20",
+    "versions": [
+     "SK_3_20_1",
+     "SK_3_20_2",
+     "SK_3_20_3",
+     "SK_3_20_4",
+     "SK_3_20_5"
+    ]
+   }
+  ],
+  "summonIds": [
+   "SK_3_21_1",
+   "SK_3_21_2",
+   "SK_3_21_3",
+   "SK_3_21_4",
+   "SK_3_21_5",
+   "SK_3_22_1",
+   "SK_3_22_2",
+   "SK_3_22_3",
+   "SK_3_22_4",
+   "SK_3_22_5"
+  ],
+  "otherIds": [],
+  "spellIds": [],
+  "heroIds": [],
+  "heroCount": 0,
+  "relicIds": [],
+  "relicRotationId": null,
+  "relicRotations": [],
+  "signatureRelicIds": [],
+  "raceRelicIds": [],
+  "emoji": "👑",
+  "communitySummary": {
+   "identity": "The Neutral dealer: his units join every run next to your three faction dealers, and many of his payoffs reward boards that mix several factions.",
+   "winCondition": "Field as many different factions as you can for Sovereign Shakka, double Death triggers with Double-Trouble Bjorn, and let Shay Everlight spread keywords to the team when it dies.",
+   "positioning": [
+    "Double-Trouble Bjorn must survive while others die, so keep it in the back.",
+    "Keyword-spreading Death units such as Shay Everlight work best up front, where they die early.",
+    "Sovereign Shakka buffs at End Turn; protect it in the back so it keeps firing."
+   ],
+   "source": "community",
+   "sourceUrl": "https://arcanerushed.app",
+   "note": "Written for this guide; strategy opinions, not official text."
+  },
+  "notes": [
+   "The Neutral dealer has no heroes or relics (official wiki).",
+   "Every run includes the Neutral dealer next to 3 randomly chosen faction dealers (Overhaul FAQ)."
+  ]
+ },
+ {
+  "route": "barmund",
+  "name": "Barmund",
+  "faction": "Dwarf",
+  "races": [
+   "Dwarf"
+  ],
+  "neutral": false,
+  "image": "/img/home/dealer/barmund.webp",
+  "raceIcon": "/img/icons/Race_Dwarf.webp",
+  "dealerNo": 10,
+  "shopkeeperId": "SK_10",
+  "wikiUrl": "https://wiki.arcanerush.geargames.com/dealer/barmund",
+  "poolSize": 113,
+  "unitCount": 113,
+  "familyCount": 20,
+  "tierDistribution": {
+   "1": 3,
+   "2": 4,
+   "3": 4,
+   "4": 4,
+   "5": 5
+  },
+  "unitIds": [
+   "SK_10_1_1",
+   "SK_10_1_2",
+   "SK_10_1_3",
+   "SK_10_1_4",
+   "SK_10_1_5",
+   "SK_10_2_1",
+   "SK_10_2_2",
+   "SK_10_2_3",
+   "SK_10_2_4",
+   "SK_10_2_5",
+   "SK_10_3_1",
+   "SK_10_3_2",
+   "SK_10_3_3",
+   "SK_10_3_4",
+   "SK_10_3_5",
+   "SK_10_4_1",
+   "SK_10_4_2",
+   "SK_10_4_3",
+   "SK_10_4_4",
+   "SK_10_4_5",
+   "SK_10_5_1",
+   "SK_10_5_2",
+   "SK_10_5_3",
+   "SK_10_5_4",
+   "SK_10_5_5",
+   "SK_10_6_1",
+   "SK_10_6_2",
+   "SK_10_6_3",
+   "SK_10_6_4",
+   "SK_10_6_5",
+   "SK_10_7_1",
+   "SK_10_7_2",
+   "SK_10_7_3",
+   "SK_10_7_4",
+   "SK_10_7_5",
+   "SK_10_8_1",
+   "SK_10_8_2",
+   "SK_10_8_3",
+   "SK_10_8_4",
+   "SK_10_8_5",
+   "SK_10_8_6",
+   "SK_10_9_1",
+   "SK_10_9_2",
+   "SK_10_9_3",
+   "SK_10_9_4",
+   "SK_10_9_5",
+   "SK_10_9_6",
+   "SK_10_10_1",
+   "SK_10_10_2",
+   "SK_10_10_3",
+   "SK_10_10_4",
+   "SK_10_10_5",
+   "SK_10_10_6",
+   "SK_10_11_1",
+   "SK_10_11_2",
+   "SK_10_11_3",
+   "SK_10_11_4",
+   "SK_10_11_5",
+   "SK_10_12_1",
+   "SK_10_12_2",
+   "SK_10_12_3",
+   "SK_10_12_4",
+   "SK_10_12_5",
+   "SK_10_13_1",
+   "SK_10_13_2",
+   "SK_10_13_3",
+   "SK_10_13_4",
+   "SK_10_13_5",
+   "SK_10_13_6",
+   "SK_10_13_7",
+   "SK_10_14_1",
+   "SK_10_14_2",
+   "SK_10_14_3",
+   "SK_10_14_4",
+   "SK_10_14_5",
+   "SK_10_14_6",
+   "SK_10_15_1",
+   "SK_10_15_2",
+   "SK_10_15_3",
+   "SK_10_15_4",
+   "SK_10_15_5",
+   "SK_10_15_6",
+   "SK_10_16_1",
+   "SK_10_16_2",
+   "SK_10_16_3",
+   "SK_10_16_4",
+   "SK_10_16_5",
+   "SK_10_16_6",
+   "SK_10_17_1",
+   "SK_10_17_2",
+   "SK_10_17_3",
+   "SK_10_17_4",
+   "SK_10_17_5",
+   "SK_10_17_6",
+   "SK_10_18_1",
+   "SK_10_18_2",
+   "SK_10_18_3",
+   "SK_10_18_4",
+   "SK_10_18_5",
+   "SK_10_18_6",
+   "SK_10_18_7",
+   "SK_10_19_1",
+   "SK_10_19_2",
+   "SK_10_19_3",
+   "SK_10_19_4",
+   "SK_10_19_5",
+   "SK_10_19_6",
+   "SK_10_20_1",
+   "SK_10_20_2",
+   "SK_10_20_3",
+   "SK_10_20_4",
+   "SK_10_20_5",
+   "SK_10_20_6"
+  ],
+  "families": [
+   {
+    "id": "SK_10_1",
+    "versions": [
+     "SK_10_1_1",
+     "SK_10_1_2",
+     "SK_10_1_3",
+     "SK_10_1_4",
+     "SK_10_1_5"
+    ]
+   },
+   {
+    "id": "SK_10_2",
+    "versions": [
+     "SK_10_2_1",
+     "SK_10_2_2",
+     "SK_10_2_3",
+     "SK_10_2_4",
+     "SK_10_2_5"
+    ]
+   },
+   {
+    "id": "SK_10_3",
+    "versions": [
+     "SK_10_3_1",
+     "SK_10_3_2",
+     "SK_10_3_3",
+     "SK_10_3_4",
+     "SK_10_3_5"
+    ]
+   },
+   {
+    "id": "SK_10_4",
+    "versions": [
+     "SK_10_4_1",
+     "SK_10_4_2",
+     "SK_10_4_3",
+     "SK_10_4_4",
+     "SK_10_4_5"
+    ]
+   },
+   {
+    "id": "SK_10_5",
+    "versions": [
+     "SK_10_5_1",
+     "SK_10_5_2",
+     "SK_10_5_3",
+     "SK_10_5_4",
+     "SK_10_5_5"
+    ]
+   },
+   {
+    "id": "SK_10_6",
+    "versions": [
+     "SK_10_6_1",
+     "SK_10_6_2",
+     "SK_10_6_3",
+     "SK_10_6_4",
+     "SK_10_6_5"
+    ]
+   },
+   {
+    "id": "SK_10_7",
+    "versions": [
+     "SK_10_7_1",
+     "SK_10_7_2",
+     "SK_10_7_3",
+     "SK_10_7_4",
+     "SK_10_7_5"
+    ]
+   },
+   {
+    "id": "SK_10_8",
+    "versions": [
+     "SK_10_8_1",
+     "SK_10_8_2",
+     "SK_10_8_3",
+     "SK_10_8_4",
+     "SK_10_8_5",
+     "SK_10_8_6"
+    ]
+   },
+   {
+    "id": "SK_10_9",
+    "versions": [
+     "SK_10_9_1",
+     "SK_10_9_2",
+     "SK_10_9_3",
+     "SK_10_9_4",
+     "SK_10_9_5",
+     "SK_10_9_6"
+    ]
+   },
+   {
+    "id": "SK_10_10",
+    "versions": [
+     "SK_10_10_1",
+     "SK_10_10_2",
+     "SK_10_10_3",
+     "SK_10_10_4",
+     "SK_10_10_5",
+     "SK_10_10_6"
+    ]
+   },
+   {
+    "id": "SK_10_11",
+    "versions": [
+     "SK_10_11_1",
+     "SK_10_11_2",
+     "SK_10_11_3",
+     "SK_10_11_4",
+     "SK_10_11_5"
+    ]
+   },
+   {
+    "id": "SK_10_12",
+    "versions": [
+     "SK_10_12_1",
+     "SK_10_12_2",
+     "SK_10_12_3",
+     "SK_10_12_4",
+     "SK_10_12_5"
+    ]
+   },
+   {
+    "id": "SK_10_13",
+    "versions": [
+     "SK_10_13_1",
+     "SK_10_13_2",
+     "SK_10_13_3",
+     "SK_10_13_4",
+     "SK_10_13_5",
+     "SK_10_13_6",
+     "SK_10_13_7"
+    ]
+   },
+   {
+    "id": "SK_10_14",
+    "versions": [
+     "SK_10_14_1",
+     "SK_10_14_2",
+     "SK_10_14_3",
+     "SK_10_14_4",
+     "SK_10_14_5",
+     "SK_10_14_6"
+    ]
+   },
+   {
+    "id": "SK_10_15",
+    "versions": [
+     "SK_10_15_1",
+     "SK_10_15_2",
+     "SK_10_15_3",
+     "SK_10_15_4",
+     "SK_10_15_5",
+     "SK_10_15_6"
+    ]
+   },
+   {
+    "id": "SK_10_16",
+    "versions": [
+     "SK_10_16_1",
+     "SK_10_16_2",
+     "SK_10_16_3",
+     "SK_10_16_4",
+     "SK_10_16_5",
+     "SK_10_16_6"
+    ]
+   },
+   {
+    "id": "SK_10_17",
+    "versions": [
+     "SK_10_17_1",
+     "SK_10_17_2",
+     "SK_10_17_3",
+     "SK_10_17_4",
+     "SK_10_17_5",
+     "SK_10_17_6"
+    ]
+   },
+   {
+    "id": "SK_10_18",
+    "versions": [
+     "SK_10_18_1",
+     "SK_10_18_2",
+     "SK_10_18_3",
+     "SK_10_18_4",
+     "SK_10_18_5",
+     "SK_10_18_6",
+     "SK_10_18_7"
+    ]
+   },
+   {
+    "id": "SK_10_19",
+    "versions": [
+     "SK_10_19_1",
+     "SK_10_19_2",
+     "SK_10_19_3",
+     "SK_10_19_4",
+     "SK_10_19_5",
+     "SK_10_19_6"
+    ]
+   },
+   {
+    "id": "SK_10_20",
+    "versions": [
+     "SK_10_20_1",
+     "SK_10_20_2",
+     "SK_10_20_3",
+     "SK_10_20_4",
+     "SK_10_20_5",
+     "SK_10_20_6"
+    ]
+   }
+  ],
+  "summonIds": [],
+  "otherIds": [],
+  "spellIds": [],
+  "heroIds": [
+   "Commander_S9_15",
+   "Commander_S9_10",
+   "Commander_S9_12",
+   "Commander_S7_12",
+   "Commander_S9_8",
+   "Commander_SK_10_1",
+   "Commander_S9_51",
+   "Commander_S5_20",
+   "Commander_S6_1",
+   "Commander_140",
+   "Commander_57",
+   "Commander_S6_5",
+   "Commander_S6_23",
+   "Commander_4",
+   "Commander_85",
+   "Commander_118",
+   "Commander_124",
+   "Commander_S5_36",
+   "Commander_S9_5",
+   "Commander_141",
+   "Commander_S9_26",
+   "Commander_68",
+   "Commander_137",
+   "Commander_38",
+   "Commander_S7_27",
+   "Commander_39",
+   "Commander_S6_27",
+   "Commander_S9_25",
+   "Commander_S7_39",
+   "Commander_S4_27",
+   "Commander_S9_27",
+   "Commander_S8_28",
+   "Commander_S9_55",
+   "Commander_S4_29",
+   "Commander_S4_25",
+   "Commander_67",
+   "Commander_S6_37",
+   "Commander_51",
+   "Commander_S9_31",
+   "Commander_33",
+   "Commander_S6_60",
+   "Commander_S9_48",
+   "Commander_S9_46",
+   "Commander_S9_50"
+  ],
+  "heroCount": 44,
+  "relicIds": [
+   "Relic_33_lvl5",
+   "Relic_S7_5_lvl5",
+   "Relic_S7_7_lvl5",
+   "Relic_SK_10_1"
+  ],
+  "relicRotationId": "Relic_Seasonal_Dec",
+  "relicRotations": [
+   {
+    "id": "Relic_Seasonal_1",
+    "start": "2026-03-28T00:00:00Z",
+    "end": "2026-05-01T12:00:00Z",
+    "relicIds": [
+     "Relic_S5_51_lvl5",
+     "Relic_S7_4_lvl5",
+     "Relic_S7_5_lvl5",
+     "Relic_S9_17_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_May",
+    "start": "2026-05-01T12:00:00Z",
+    "end": "2026-06-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S9_23_lvl5",
+     "Relic_SK_10_1",
+     "Relic_SK_10_2",
+     "Relic_SK_10_3"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_June",
+    "start": "2026-06-01T00:00:00Z",
+    "end": "2026-07-01T00:00:00Z",
+    "relicIds": [
+     "Relic_21_lvl5",
+     "Relic_S5_37_lvl5",
+     "Relic_S7_2_lvl5",
+     "Relic_S7_8_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_July",
+    "start": "2026-07-01T00:00:00Z",
+    "end": "2026-08-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S5_17_lvl5",
+     "Relic_S9_17_lvl5",
+     "Relic_SK_10_3",
+     "Relic_SK_10_4"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Aug",
+    "start": "2026-08-01T00:00:00Z",
+    "end": "2026-09-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S7_4_lvl5",
+     "Relic_S7_7_lvl5",
+     "Relic_SK_10_5",
+     "Relic_SK_10_6"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Sep",
+    "start": "2026-09-01T00:00:00Z",
+    "end": "2026-10-01T00:00:00Z",
+    "relicIds": [
+     "Relic_33_lvl5",
+     "Relic_S7_5_lvl5",
+     "Relic_S9_23_lvl5",
+     "Relic_SK_10_1"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Oct",
+    "start": "2026-10-01T00:00:00Z",
+    "end": "2026-11-01T00:00:00Z",
+    "relicIds": [
+     "Relic_51_lvl5",
+     "Relic_S7_4_lvl5",
+     "Relic_S7_7_lvl5",
+     "Relic_S9_17_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Nov",
+    "start": "2026-11-01T00:00:00Z",
+    "end": "2026-12-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S9_20_lvl5",
+     "Relic_SK_10_3",
+     "Relic_SK_10_4",
+     "Relic_SK_10_6"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Dec",
+    "start": "2026-12-01T00:00:00Z",
+    "end": "2027-01-01T00:00:00Z",
+    "relicIds": [
+     "Relic_33_lvl5",
+     "Relic_S7_5_lvl5",
+     "Relic_S7_7_lvl5",
+     "Relic_SK_10_1"
+    ]
+   }
+  ],
+  "signatureRelicIds": [
+   "Relic_SK_10_1",
+   "Relic_SK_10_2",
+   "Relic_SK_10_3",
+   "Relic_SK_10_4",
+   "Relic_SK_10_5",
+   "Relic_SK_10_6",
+   "Relic_SK_10_7"
+  ],
+  "raceRelicIds": [
+   "Relic_15",
+   "Relic_21",
+   "Relic_27",
+   "Relic_3",
+   "Relic_33",
+   "Relic_39",
+   "Relic_45",
+   "Relic_51",
+   "Relic_57",
+   "Relic_63",
+   "Relic_69",
+   "Relic_9",
+   "Relic_S5_11",
+   "Relic_S5_17",
+   "Relic_S5_27",
+   "Relic_S5_35",
+   "Relic_S5_37",
+   "Relic_S5_51",
+   "Relic_S5_56",
+   "Relic_S5_7",
+   "Relic_S6_1",
+   "Relic_S6_15",
+   "Relic_S6_16",
+   "Relic_S6_2",
+   "Relic_S6_29",
+   "Relic_S6_30",
+   "Relic_S6_43",
+   "Relic_S6_44",
+   "Relic_S7_1",
+   "Relic_S7_2",
+   "Relic_S7_3",
+   "Relic_S7_4",
+   "Relic_S7_5",
+   "Relic_S7_6",
+   "Relic_S7_7",
+   "Relic_S7_8",
+   "Relic_S9_17",
+   "Relic_S9_18",
+   "Relic_S9_19",
+   "Relic_S9_20",
+   "Relic_S9_21",
+   "Relic_S9_22",
+   "Relic_S9_23",
+   "Relic_S9_24",
+   "Relic_SK_10_1",
+   "Relic_SK_10_2",
+   "Relic_SK_10_3",
+   "Relic_SK_10_4",
+   "Relic_SK_10_5",
+   "Relic_SK_10_6",
+   "Relic_SK_10_7"
+  ],
+  "emoji": "🍺",
+  "communitySummary": {
+   "identity": "A Brew faction: playing Brews sets off Cheers payoffs, so the board grows every turn behind a wall of Taunt units.",
+   "winCondition": "Two routes. Cheers: Brew-Mammy Boima passes Brews along, Whirling Gunnar adds more, and Cheerer's Union and Dromlim Smash cash in each Cheers. Hand Brews: Toastmaster Thorim doubles Brews played from hand, Big-Spender Boima refills the hand, and Union Benefactor pays off every Brew.",
+   "positioning": [
+    "End Turn effects resolve in slot order; seat a Dromlim Smash on Brew-Mammy Boima's left so the Brews she passes reach it.",
+    "Taunt tanks such as the Vaultkeepers hold the front row while the brewed carries grow behind them.",
+    "Board-wide End Turn buffs reward a full six-unit board."
+   ],
+   "source": "community",
+   "sourceUrl": "https://arcanerushed.app",
+   "note": "Written for this guide; strategy opinions, not official text."
+  }
+ },
+ {
+  "route": "gorm",
+  "name": "Gorm",
+  "faction": "Nord",
+  "races": [
+   "Nord"
+  ],
+  "neutral": false,
+  "image": "/img/home/dealer/gorm.webp",
+  "raceIcon": "/img/icons/Race_Nord.webp",
+  "dealerNo": 8,
+  "shopkeeperId": "SK_8",
+  "wikiUrl": "https://wiki.arcanerush.geargames.com/dealer/gorm",
+  "poolSize": 109,
+  "unitCount": 109,
+  "familyCount": 20,
+  "tierDistribution": {
+   "1": 3,
+   "2": 4,
+   "3": 4,
+   "4": 4,
+   "5": 5
+  },
+  "unitIds": [
+   "SK_8_1_1",
+   "SK_8_1_2",
+   "SK_8_1_3",
+   "SK_8_1_4",
+   "SK_8_1_5",
+   "SK_8_2_1",
+   "SK_8_2_2",
+   "SK_8_2_3",
+   "SK_8_2_4",
+   "SK_8_2_5",
+   "SK_8_3_1",
+   "SK_8_3_2",
+   "SK_8_3_3",
+   "SK_8_3_4",
+   "SK_8_3_5",
+   "SK_8_4_1",
+   "SK_8_4_2",
+   "SK_8_4_3",
+   "SK_8_4_4",
+   "SK_8_4_5",
+   "SK_8_5_1",
+   "SK_8_5_2",
+   "SK_8_5_3",
+   "SK_8_5_4",
+   "SK_8_5_5",
+   "SK_8_6_1",
+   "SK_8_6_2",
+   "SK_8_6_3",
+   "SK_8_6_4",
+   "SK_8_6_5",
+   "SK_8_7_1",
+   "SK_8_7_2",
+   "SK_8_7_3",
+   "SK_8_7_4",
+   "SK_8_7_5",
+   "SK_8_8_1",
+   "SK_8_8_2",
+   "SK_8_8_3",
+   "SK_8_8_4",
+   "SK_8_8_5",
+   "SK_8_9_1",
+   "SK_8_9_2",
+   "SK_8_9_3",
+   "SK_8_9_4",
+   "SK_8_9_5",
+   "SK_8_9_6",
+   "SK_8_10_1",
+   "SK_8_10_2",
+   "SK_8_10_3",
+   "SK_8_10_4",
+   "SK_8_10_5",
+   "SK_8_11_1",
+   "SK_8_11_2",
+   "SK_8_11_3",
+   "SK_8_11_4",
+   "SK_8_11_5",
+   "SK_8_11_6",
+   "SK_8_12_1",
+   "SK_8_12_2",
+   "SK_8_12_3",
+   "SK_8_12_4",
+   "SK_8_12_5",
+   "SK_8_13_1",
+   "SK_8_13_2",
+   "SK_8_13_3",
+   "SK_8_13_4",
+   "SK_8_13_5",
+   "SK_8_13_6",
+   "SK_8_13_7",
+   "SK_8_14_1",
+   "SK_8_14_2",
+   "SK_8_14_3",
+   "SK_8_14_4",
+   "SK_8_14_5",
+   "SK_8_15_1",
+   "SK_8_15_2",
+   "SK_8_15_3",
+   "SK_8_15_4",
+   "SK_8_15_5",
+   "SK_8_15_6",
+   "SK_8_16_1",
+   "SK_8_16_2",
+   "SK_8_16_3",
+   "SK_8_16_4",
+   "SK_8_16_5",
+   "SK_8_16_6",
+   "SK_8_17_1",
+   "SK_8_17_2",
+   "SK_8_17_3",
+   "SK_8_17_4",
+   "SK_8_17_5",
+   "SK_8_17_6",
+   "SK_8_18_1",
+   "SK_8_18_2",
+   "SK_8_18_3",
+   "SK_8_18_4",
+   "SK_8_18_5",
+   "SK_8_19_1",
+   "SK_8_19_2",
+   "SK_8_19_3",
+   "SK_8_19_4",
+   "SK_8_19_5",
+   "SK_8_19_6",
+   "SK_8_19_7",
+   "SK_8_20_1",
+   "SK_8_20_2",
+   "SK_8_20_3",
+   "SK_8_20_4",
+   "SK_8_20_5"
+  ],
+  "families": [
+   {
+    "id": "SK_8_1",
+    "versions": [
+     "SK_8_1_1",
+     "SK_8_1_2",
+     "SK_8_1_3",
+     "SK_8_1_4",
+     "SK_8_1_5"
+    ]
+   },
+   {
+    "id": "SK_8_2",
+    "versions": [
+     "SK_8_2_1",
+     "SK_8_2_2",
+     "SK_8_2_3",
+     "SK_8_2_4",
+     "SK_8_2_5"
+    ]
+   },
+   {
+    "id": "SK_8_3",
+    "versions": [
+     "SK_8_3_1",
+     "SK_8_3_2",
+     "SK_8_3_3",
+     "SK_8_3_4",
+     "SK_8_3_5"
+    ]
+   },
+   {
+    "id": "SK_8_4",
+    "versions": [
+     "SK_8_4_1",
+     "SK_8_4_2",
+     "SK_8_4_3",
+     "SK_8_4_4",
+     "SK_8_4_5"
+    ]
+   },
+   {
+    "id": "SK_8_5",
+    "versions": [
+     "SK_8_5_1",
+     "SK_8_5_2",
+     "SK_8_5_3",
+     "SK_8_5_4",
+     "SK_8_5_5"
+    ]
+   },
+   {
+    "id": "SK_8_6",
+    "versions": [
+     "SK_8_6_1",
+     "SK_8_6_2",
+     "SK_8_6_3",
+     "SK_8_6_4",
+     "SK_8_6_5"
+    ]
+   },
+   {
+    "id": "SK_8_7",
+    "versions": [
+     "SK_8_7_1",
+     "SK_8_7_2",
+     "SK_8_7_3",
+     "SK_8_7_4",
+     "SK_8_7_5"
+    ]
+   },
+   {
+    "id": "SK_8_8",
+    "versions": [
+     "SK_8_8_1",
+     "SK_8_8_2",
+     "SK_8_8_3",
+     "SK_8_8_4",
+     "SK_8_8_5"
+    ]
+   },
+   {
+    "id": "SK_8_9",
+    "versions": [
+     "SK_8_9_1",
+     "SK_8_9_2",
+     "SK_8_9_3",
+     "SK_8_9_4",
+     "SK_8_9_5",
+     "SK_8_9_6"
+    ]
+   },
+   {
+    "id": "SK_8_10",
+    "versions": [
+     "SK_8_10_1",
+     "SK_8_10_2",
+     "SK_8_10_3",
+     "SK_8_10_4",
+     "SK_8_10_5"
+    ]
+   },
+   {
+    "id": "SK_8_11",
+    "versions": [
+     "SK_8_11_1",
+     "SK_8_11_2",
+     "SK_8_11_3",
+     "SK_8_11_4",
+     "SK_8_11_5",
+     "SK_8_11_6"
+    ]
+   },
+   {
+    "id": "SK_8_12",
+    "versions": [
+     "SK_8_12_1",
+     "SK_8_12_2",
+     "SK_8_12_3",
+     "SK_8_12_4",
+     "SK_8_12_5"
+    ]
+   },
+   {
+    "id": "SK_8_13",
+    "versions": [
+     "SK_8_13_1",
+     "SK_8_13_2",
+     "SK_8_13_3",
+     "SK_8_13_4",
+     "SK_8_13_5",
+     "SK_8_13_6",
+     "SK_8_13_7"
+    ]
+   },
+   {
+    "id": "SK_8_14",
+    "versions": [
+     "SK_8_14_1",
+     "SK_8_14_2",
+     "SK_8_14_3",
+     "SK_8_14_4",
+     "SK_8_14_5"
+    ]
+   },
+   {
+    "id": "SK_8_15",
+    "versions": [
+     "SK_8_15_1",
+     "SK_8_15_2",
+     "SK_8_15_3",
+     "SK_8_15_4",
+     "SK_8_15_5",
+     "SK_8_15_6"
+    ]
+   },
+   {
+    "id": "SK_8_16",
+    "versions": [
+     "SK_8_16_1",
+     "SK_8_16_2",
+     "SK_8_16_3",
+     "SK_8_16_4",
+     "SK_8_16_5",
+     "SK_8_16_6"
+    ]
+   },
+   {
+    "id": "SK_8_17",
+    "versions": [
+     "SK_8_17_1",
+     "SK_8_17_2",
+     "SK_8_17_3",
+     "SK_8_17_4",
+     "SK_8_17_5",
+     "SK_8_17_6"
+    ]
+   },
+   {
+    "id": "SK_8_18",
+    "versions": [
+     "SK_8_18_1",
+     "SK_8_18_2",
+     "SK_8_18_3",
+     "SK_8_18_4",
+     "SK_8_18_5"
+    ]
+   },
+   {
+    "id": "SK_8_19",
+    "versions": [
+     "SK_8_19_1",
+     "SK_8_19_2",
+     "SK_8_19_3",
+     "SK_8_19_4",
+     "SK_8_19_5",
+     "SK_8_19_6",
+     "SK_8_19_7"
+    ]
+   },
+   {
+    "id": "SK_8_20",
+    "versions": [
+     "SK_8_20_1",
+     "SK_8_20_2",
+     "SK_8_20_3",
+     "SK_8_20_4",
+     "SK_8_20_5"
+    ]
+   }
+  ],
+  "summonIds": [],
+  "otherIds": [],
+  "spellIds": [],
+  "heroIds": [
+   "Commander_S5_2",
+   "Commander_SK_8_1",
+   "Commander_S4_58",
+   "Commander_S5_33",
+   "Commander_S6_17",
+   "Commander_115",
+   "Commander_6",
+   "Commander_S5_58",
+   "Commander_S4_43",
+   "Commander_S9_18",
+   "Commander_S4_60",
+   "Commander_111",
+   "Commander_S8_5",
+   "Commander_S5_48",
+   "Commander_S9_9",
+   "Commander_110",
+   "Commander_129",
+   "Commander_142",
+   "Commander_S4_46",
+   "Commander_126",
+   "Commander_S4_19",
+   "Commander_105",
+   "Commander_52",
+   "Commander_S8_35",
+   "Commander_S9_56",
+   "Commander_131",
+   "Commander_S5_28",
+   "Commander_103",
+   "Commander_75",
+   "Commander_135",
+   "Commander_130",
+   "Commander_S5_32",
+   "Commander_107",
+   "Commander_S5_51",
+   "Commander_98",
+   "Commander_S5_30",
+   "Commander_97",
+   "Commander_100",
+   "Commander_S7_60"
+  ],
+  "heroCount": 39,
+  "relicIds": [
+   "Relic_S3_9_lvl5",
+   "Relic_S6_50_lvl5",
+   "Relic_S8_20_lvl5",
+   "Relic_SK_8_1"
+  ],
+  "relicRotationId": "Relic_Seasonal_Dec",
+  "relicRotations": [
+   {
+    "id": "Relic_Seasonal_1",
+    "start": "2026-03-28T00:00:00Z",
+    "end": "2026-05-01T12:00:00Z",
+    "relicIds": [
+     "Relic_S5_13_lvl5",
+     "Relic_S6_36_lvl5",
+     "Relic_S6_50_lvl5",
+     "Relic_S8_19_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_May",
+    "start": "2026-05-01T12:00:00Z",
+    "end": "2026-06-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S8_17_lvl5",
+     "Relic_S8_20_lvl5",
+     "Relic_S8_21_lvl5",
+     "Relic_S8_24_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_June",
+    "start": "2026-06-01T00:00:00Z",
+    "end": "2026-07-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S5_28_lvl5",
+     "Relic_S5_38_lvl5",
+     "Relic_S6_8_lvl5",
+     "Relic_S6_49_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_July",
+    "start": "2026-07-01T00:00:00Z",
+    "end": "2026-08-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S6_8_lvl5",
+     "Relic_S6_36_lvl5",
+     "Relic_S6_50_lvl5",
+     "Relic_S8_20_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Aug",
+    "start": "2026-08-01T00:00:00Z",
+    "end": "2026-09-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S8_19_lvl5",
+     "Relic_S8_21_lvl5",
+     "Relic_S8_24_lvl5",
+     "Relic_SK_8_1"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Sep",
+    "start": "2026-09-01T00:00:00Z",
+    "end": "2026-10-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S6_8_lvl5",
+     "Relic_S6_50_lvl5",
+     "Relic_S8_20_lvl5",
+     "Relic_SK_8_2"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Oct",
+    "start": "2026-10-01T00:00:00Z",
+    "end": "2026-11-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S3_9_lvl5",
+     "Relic_S8_19_lvl5",
+     "Relic_S8_24_lvl5",
+     "Relic_SK_8_1"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Nov",
+    "start": "2026-11-01T00:00:00Z",
+    "end": "2026-12-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S6_8_lvl5",
+     "Relic_S6_49_lvl5",
+     "Relic_S8_20_lvl5",
+     "Relic_S8_21_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Dec",
+    "start": "2026-12-01T00:00:00Z",
+    "end": "2027-01-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S3_9_lvl5",
+     "Relic_S6_50_lvl5",
+     "Relic_S8_20_lvl5",
+     "Relic_SK_8_1"
+    ]
+   }
+  ],
+  "signatureRelicIds": [
+   "Relic_SK_8_1",
+   "Relic_SK_8_2"
+  ],
+  "raceRelicIds": [
+   "Relic_S3_1",
+   "Relic_S3_10",
+   "Relic_S3_11",
+   "Relic_S3_12",
+   "Relic_S3_2",
+   "Relic_S3_3",
+   "Relic_S3_4",
+   "Relic_S3_5",
+   "Relic_S3_6",
+   "Relic_S3_7",
+   "Relic_S3_8",
+   "Relic_S3_9",
+   "Relic_S5_13",
+   "Relic_S5_21",
+   "Relic_S5_28",
+   "Relic_S5_38",
+   "Relic_S5_39",
+   "Relic_S5_44",
+   "Relic_S5_45",
+   "Relic_S5_6",
+   "Relic_S6_21",
+   "Relic_S6_22",
+   "Relic_S6_35",
+   "Relic_S6_36",
+   "Relic_S6_49",
+   "Relic_S6_50",
+   "Relic_S6_7",
+   "Relic_S6_8",
+   "Relic_S8_17",
+   "Relic_S8_18",
+   "Relic_S8_19",
+   "Relic_S8_20",
+   "Relic_S8_21",
+   "Relic_S8_22",
+   "Relic_S8_23",
+   "Relic_S8_24",
+   "Relic_SK_8_1",
+   "Relic_SK_8_2"
+  ],
+  "emoji": "🧊",
+  "communitySummary": {
+   "identity": "A Frostbite control faction: a Frostbitten enemy deals no damage until it attacks or takes damage, and Nords profit from every Frostbite applied.",
+   "winCondition": "Apply several Frostbites each turn, then attack with Nords whose Warcry payoffs (Glacial Gains) scale with the Frostbites applied that turn; Avenge Yetis grow from allied deaths.",
+   "positioning": [
+    "Frostbite sources go early in the order so the payoffs can count them.",
+    "Yeti Chonker variants with Taunt hold the front row.",
+    "Avenge Yetis sit later in the order so deaths accumulate first."
+   ],
+   "source": "community",
+   "sourceUrl": "https://arcanerushed.app",
+   "note": "Written for this guide; strategy opinions, not official text."
+  }
+ },
+ {
+  "route": "saya",
+  "name": "Saya",
+  "faction": "Ninja",
+  "races": [
+   "Ninja"
+  ],
+  "neutral": false,
+  "image": "/img/home/dealer/saya.webp",
+  "raceIcon": "/img/icons/Race_Ninja.webp",
+  "dealerNo": 7,
+  "shopkeeperId": "SK_7",
+  "wikiUrl": "https://wiki.arcanerush.geargames.com/dealer/saya",
+  "poolSize": 109,
+  "unitCount": 108,
+  "familyCount": 20,
+  "tierDistribution": {
+   "1": 3,
+   "2": 4,
+   "3": 4,
+   "4": 4,
+   "5": 5
+  },
+  "unitIds": [
+   "SK_7_1_1",
+   "SK_7_1_2",
+   "SK_7_1_3",
+   "SK_7_1_4",
+   "SK_7_1_5",
+   "SK_7_2_1",
+   "SK_7_2_2",
+   "SK_7_2_3",
+   "SK_7_2_4",
+   "SK_7_2_5",
+   "SK_7_3_1",
+   "SK_7_3_2",
+   "SK_7_3_3",
+   "SK_7_3_4",
+   "SK_7_3_5",
+   "SK_7_4_1",
+   "SK_7_4_2",
+   "SK_7_4_3",
+   "SK_7_4_4",
+   "SK_7_4_5",
+   "SK_7_5_1",
+   "SK_7_5_2",
+   "SK_7_5_3",
+   "SK_7_5_4",
+   "SK_7_5_5",
+   "SK_7_6_1",
+   "SK_7_6_2",
+   "SK_7_6_3",
+   "SK_7_6_4",
+   "SK_7_6_5",
+   "SK_7_7_1",
+   "SK_7_7_2",
+   "SK_7_7_3",
+   "SK_7_7_4",
+   "SK_7_7_5",
+   "SK_7_8_1",
+   "SK_7_8_2",
+   "SK_7_8_3",
+   "SK_7_8_4",
+   "SK_7_8_5",
+   "SK_7_9_1",
+   "SK_7_9_2",
+   "SK_7_9_3",
+   "SK_7_9_4",
+   "SK_7_9_5",
+   "SK_7_9_6",
+   "SK_7_10_1",
+   "SK_7_10_2",
+   "SK_7_10_3",
+   "SK_7_10_4",
+   "SK_7_10_5",
+   "SK_7_11_1",
+   "SK_7_11_2",
+   "SK_7_11_3",
+   "SK_7_11_4",
+   "SK_7_11_5",
+   "SK_7_12_1",
+   "SK_7_12_2",
+   "SK_7_12_3",
+   "SK_7_12_4",
+   "SK_7_12_5",
+   "SK_7_13_1",
+   "SK_7_13_2",
+   "SK_7_13_3",
+   "SK_7_13_4",
+   "SK_7_13_5",
+   "SK_7_14_1",
+   "SK_7_14_2",
+   "SK_7_14_3",
+   "SK_7_14_4",
+   "SK_7_14_5",
+   "SK_7_14_6",
+   "SK_7_15_1",
+   "SK_7_15_2",
+   "SK_7_15_3",
+   "SK_7_15_4",
+   "SK_7_15_5",
+   "SK_7_16_1",
+   "SK_7_16_2",
+   "SK_7_16_3",
+   "SK_7_16_4",
+   "SK_7_16_5",
+   "SK_7_17_1",
+   "SK_7_17_2",
+   "SK_7_17_3",
+   "SK_7_17_4",
+   "SK_7_17_5",
+   "SK_7_17_6",
+   "SK_7_17_7",
+   "SK_7_18_1",
+   "SK_7_18_2",
+   "SK_7_18_3",
+   "SK_7_18_4",
+   "SK_7_18_5",
+   "SK_7_18_6",
+   "SK_7_18_7",
+   "SK_7_19_1",
+   "SK_7_19_2",
+   "SK_7_19_3",
+   "SK_7_19_4",
+   "SK_7_19_5",
+   "SK_7_20_1",
+   "SK_7_20_2",
+   "SK_7_20_3",
+   "SK_7_20_4",
+   "SK_7_20_5",
+   "SK_7_20_6",
+   "SK_7_20_7"
+  ],
+  "families": [
+   {
+    "id": "SK_7_1",
+    "versions": [
+     "SK_7_1_1",
+     "SK_7_1_2",
+     "SK_7_1_3",
+     "SK_7_1_4",
+     "SK_7_1_5"
+    ]
+   },
+   {
+    "id": "SK_7_2",
+    "versions": [
+     "SK_7_2_1",
+     "SK_7_2_2",
+     "SK_7_2_3",
+     "SK_7_2_4",
+     "SK_7_2_5"
+    ]
+   },
+   {
+    "id": "SK_7_3",
+    "versions": [
+     "SK_7_3_1",
+     "SK_7_3_2",
+     "SK_7_3_3",
+     "SK_7_3_4",
+     "SK_7_3_5"
+    ]
+   },
+   {
+    "id": "SK_7_4",
+    "versions": [
+     "SK_7_4_1",
+     "SK_7_4_2",
+     "SK_7_4_3",
+     "SK_7_4_4",
+     "SK_7_4_5"
+    ]
+   },
+   {
+    "id": "SK_7_5",
+    "versions": [
+     "SK_7_5_1",
+     "SK_7_5_2",
+     "SK_7_5_3",
+     "SK_7_5_4",
+     "SK_7_5_5"
+    ]
+   },
+   {
+    "id": "SK_7_6",
+    "versions": [
+     "SK_7_6_1",
+     "SK_7_6_2",
+     "SK_7_6_3",
+     "SK_7_6_4",
+     "SK_7_6_5"
+    ]
+   },
+   {
+    "id": "SK_7_7",
+    "versions": [
+     "SK_7_7_1",
+     "SK_7_7_2",
+     "SK_7_7_3",
+     "SK_7_7_4",
+     "SK_7_7_5"
+    ]
+   },
+   {
+    "id": "SK_7_8",
+    "versions": [
+     "SK_7_8_1",
+     "SK_7_8_2",
+     "SK_7_8_3",
+     "SK_7_8_4",
+     "SK_7_8_5"
+    ]
+   },
+   {
+    "id": "SK_7_9",
+    "versions": [
+     "SK_7_9_1",
+     "SK_7_9_2",
+     "SK_7_9_3",
+     "SK_7_9_4",
+     "SK_7_9_5",
+     "SK_7_9_6"
+    ]
+   },
+   {
+    "id": "SK_7_10",
+    "versions": [
+     "SK_7_10_1",
+     "SK_7_10_2",
+     "SK_7_10_3",
+     "SK_7_10_4",
+     "SK_7_10_5"
+    ]
+   },
+   {
+    "id": "SK_7_11",
+    "versions": [
+     "SK_7_11_1",
+     "SK_7_11_2",
+     "SK_7_11_3",
+     "SK_7_11_4",
+     "SK_7_11_5"
+    ]
+   },
+   {
+    "id": "SK_7_12",
+    "versions": [
+     "SK_7_12_1",
+     "SK_7_12_2",
+     "SK_7_12_3",
+     "SK_7_12_4",
+     "SK_7_12_5"
+    ]
+   },
+   {
+    "id": "SK_7_13",
+    "versions": [
+     "SK_7_13_1",
+     "SK_7_13_2",
+     "SK_7_13_3",
+     "SK_7_13_4",
+     "SK_7_13_5"
+    ]
+   },
+   {
+    "id": "SK_7_14",
+    "versions": [
+     "SK_7_14_1",
+     "SK_7_14_2",
+     "SK_7_14_3",
+     "SK_7_14_4",
+     "SK_7_14_5",
+     "SK_7_14_6"
+    ]
+   },
+   {
+    "id": "SK_7_15",
+    "versions": [
+     "SK_7_15_1",
+     "SK_7_15_2",
+     "SK_7_15_3",
+     "SK_7_15_4",
+     "SK_7_15_5"
+    ]
+   },
+   {
+    "id": "SK_7_16",
+    "versions": [
+     "SK_7_16_1",
+     "SK_7_16_2",
+     "SK_7_16_3",
+     "SK_7_16_4",
+     "SK_7_16_5"
+    ]
+   },
+   {
+    "id": "SK_7_17",
+    "versions": [
+     "SK_7_17_1",
+     "SK_7_17_2",
+     "SK_7_17_3",
+     "SK_7_17_4",
+     "SK_7_17_5",
+     "SK_7_17_6",
+     "SK_7_17_7"
+    ]
+   },
+   {
+    "id": "SK_7_18",
+    "versions": [
+     "SK_7_18_1",
+     "SK_7_18_2",
+     "SK_7_18_3",
+     "SK_7_18_4",
+     "SK_7_18_5",
+     "SK_7_18_6",
+     "SK_7_18_7"
+    ]
+   },
+   {
+    "id": "SK_7_19",
+    "versions": [
+     "SK_7_19_1",
+     "SK_7_19_2",
+     "SK_7_19_3",
+     "SK_7_19_4",
+     "SK_7_19_5"
+    ]
+   },
+   {
+    "id": "SK_7_20",
+    "versions": [
+     "SK_7_20_1",
+     "SK_7_20_2",
+     "SK_7_20_3",
+     "SK_7_20_4",
+     "SK_7_20_5",
+     "SK_7_20_6",
+     "SK_7_20_7"
+    ]
+   }
+  ],
+  "summonIds": [
+   "SK_7_21_1"
+  ],
+  "otherIds": [],
+  "spellIds": [],
+  "heroIds": [
+   "Commander_S6_11",
+   "Commander_112",
+   "Commander_S7_21",
+   "Commander_S6_25",
+   "Commander_S6_7",
+   "Commander_S6_3",
+   "Commander_S6_15",
+   "Commander_S7_10",
+   "Commander_119",
+   "Commander_S6_12",
+   "Commander_S7_9",
+   "Commander_S6_16",
+   "Commander_S6_4",
+   "Commander_S6_9",
+   "Commander_S6_20",
+   "Commander_S6_19",
+   "Commander_S8_25",
+   "Commander_S7_16",
+   "Commander_S6_42",
+   "Commander_S6_40",
+   "Commander_S6_31",
+   "Commander_S6_43",
+   "Commander_S6_32",
+   "Commander_S8_34",
+   "Commander_S6_26",
+   "Commander_S6_29",
+   "Commander_24",
+   "Commander_S4_35",
+   "Commander_S4_18",
+   "Commander_S6_8",
+   "Commander_S6_35",
+   "Commander_S4_32",
+   "Commander_S6_44",
+   "Commander_S6_33",
+   "Commander_40",
+   "Commander_S6_51",
+   "Commander_S6_46",
+   "Commander_S7_50",
+   "Commander_S6_56",
+   "Commander_S6_52"
+  ],
+  "heroCount": 40,
+  "relicIds": [
+   "Relic_S6_4_lvl5",
+   "Relic_S6_31_lvl5",
+   "Relic_S8_28_lvl5",
+   "Relic_SK_7_1"
+  ],
+  "relicRotationId": "Relic_Seasonal_Dec",
+  "relicRotations": [
+   {
+    "id": "Relic_Seasonal_1",
+    "start": "2026-03-28T00:00:00Z",
+    "end": "2026-05-01T12:00:00Z",
+    "relicIds": [
+     "Relic_S6_4_lvl5",
+     "Relic_S6_18_lvl5",
+     "Relic_S6_45_lvl5",
+     "Relic_S7_37_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_May",
+    "start": "2026-05-01T12:00:00Z",
+    "end": "2026-06-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S7_35_lvl5",
+     "Relic_S8_26_lvl5",
+     "Relic_S8_30_lvl5",
+     "Relic_S8_31_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_June",
+    "start": "2026-06-01T00:00:00Z",
+    "end": "2026-07-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S6_17_lvl5",
+     "Relic_S6_31_lvl5",
+     "Relic_S7_33_lvl5",
+     "Relic_S8_32_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_July",
+    "start": "2026-07-01T00:00:00Z",
+    "end": "2026-08-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S6_4_lvl5",
+     "Relic_S7_37_lvl5",
+     "Relic_S8_28_lvl5",
+     "Relic_S8_31_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Aug",
+    "start": "2026-08-01T00:00:00Z",
+    "end": "2026-09-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S7_33_lvl5",
+     "Relic_SK_7_1",
+     "Relic_SK_7_2",
+     "Relic_SK_7_3"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Sep",
+    "start": "2026-09-01T00:00:00Z",
+    "end": "2026-10-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S6_4_lvl5",
+     "Relic_S6_31_lvl5",
+     "Relic_S7_35_lvl5",
+     "Relic_SK_7_1"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Oct",
+    "start": "2026-10-01T00:00:00Z",
+    "end": "2026-11-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S7_33_lvl5",
+     "Relic_S7_37_lvl5",
+     "Relic_S7_40_lvl5",
+     "Relic_SK_7_3"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Nov",
+    "start": "2026-11-01T00:00:00Z",
+    "end": "2026-12-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S6_4_lvl5",
+     "Relic_S8_32_lvl5",
+     "Relic_SK_7_2",
+     "Relic_SK_7_3"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Dec",
+    "start": "2026-12-01T00:00:00Z",
+    "end": "2027-01-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S6_4_lvl5",
+     "Relic_S6_31_lvl5",
+     "Relic_S8_28_lvl5",
+     "Relic_SK_7_1"
+    ]
+   }
+  ],
+  "signatureRelicIds": [
+   "Relic_SK_7_1",
+   "Relic_SK_7_2",
+   "Relic_SK_7_3"
+  ],
+  "raceRelicIds": [
+   "Relic_S6_17",
+   "Relic_S6_18",
+   "Relic_S6_3",
+   "Relic_S6_31",
+   "Relic_S6_32",
+   "Relic_S6_4",
+   "Relic_S6_45",
+   "Relic_S6_46",
+   "Relic_S7_33",
+   "Relic_S7_34",
+   "Relic_S7_35",
+   "Relic_S7_36",
+   "Relic_S7_37",
+   "Relic_S7_38",
+   "Relic_S7_39",
+   "Relic_S7_40",
+   "Relic_S8_25",
+   "Relic_S8_26",
+   "Relic_S8_27",
+   "Relic_S8_28",
+   "Relic_S8_29",
+   "Relic_S8_30",
+   "Relic_S8_31",
+   "Relic_S8_32",
+   "Relic_SK_7_1",
+   "Relic_SK_7_2",
+   "Relic_SK_7_3"
+  ],
+  "emoji": "🗡️",
+  "communitySummary": {
+   "identity": "A hand-based faction: Ambush units enter mid-combat and scale with the units waiting in your hand, while Stealth and Revive keep key attackers alive.",
+   "winCondition": "Hold a hand of high-DMG units so Kunoichi Twinblade's Ambush converts it into damage, with Revive giving it a second entry; buffing cards in hand raises every Ambush payoff.",
+   "positioning": [
+    "Ambush units deploy from reserve, so a full hand of strong units matters more than exact slots.",
+    "Stealth carries are safest in the back until they strike.",
+    "One durable front-liner buys time for the Ambush entries.",
+    "The Kabu summoners pull your highest-DMG Ninja from hand, so make sure that unit is your carry."
+   ],
+   "source": "community",
+   "sourceUrl": "https://arcanerushed.app",
+   "note": "Written for this guide; strategy opinions, not official text."
+  }
+ },
+ {
+  "route": "tuck",
+  "name": "Tuck",
+  "faction": "Pirate",
+  "races": [
+   "Pirate"
+  ],
+  "neutral": false,
+  "image": "/img/home/dealer/tuck.webp",
+  "raceIcon": "/img/icons/Race_Pirate.webp",
+  "dealerNo": 9,
+  "shopkeeperId": "SK_9",
+  "wikiUrl": "https://wiki.arcanerush.geargames.com/dealer/tuck",
+  "poolSize": 118,
+  "unitCount": 118,
+  "familyCount": 20,
+  "tierDistribution": {
+   "1": 3,
+   "2": 4,
+   "3": 4,
+   "4": 4,
+   "5": 5
+  },
+  "unitIds": [
+   "SK_9_1_1",
+   "SK_9_1_2",
+   "SK_9_1_3",
+   "SK_9_1_4",
+   "SK_9_1_5",
+   "SK_9_2_1",
+   "SK_9_2_2",
+   "SK_9_2_3",
+   "SK_9_2_4",
+   "SK_9_2_5",
+   "SK_9_2_6",
+   "SK_9_3_1",
+   "SK_9_3_2",
+   "SK_9_3_3",
+   "SK_9_3_4",
+   "SK_9_3_5",
+   "SK_9_4_1",
+   "SK_9_4_2",
+   "SK_9_4_3",
+   "SK_9_4_4",
+   "SK_9_4_5",
+   "SK_9_4_6",
+   "SK_9_5_1",
+   "SK_9_5_2",
+   "SK_9_5_3",
+   "SK_9_5_4",
+   "SK_9_5_5",
+   "SK_9_6_1",
+   "SK_9_6_2",
+   "SK_9_6_3",
+   "SK_9_6_4",
+   "SK_9_6_5",
+   "SK_9_7_1",
+   "SK_9_7_2",
+   "SK_9_7_3",
+   "SK_9_7_4",
+   "SK_9_7_5",
+   "SK_9_8_1",
+   "SK_9_8_2",
+   "SK_9_8_3",
+   "SK_9_8_4",
+   "SK_9_8_5",
+   "SK_9_9_1",
+   "SK_9_9_2",
+   "SK_9_9_3",
+   "SK_9_9_4",
+   "SK_9_9_5",
+   "SK_9_9_6",
+   "SK_9_9_7",
+   "SK_9_10_1",
+   "SK_9_10_2",
+   "SK_9_10_3",
+   "SK_9_10_4",
+   "SK_9_10_5",
+   "SK_9_10_6",
+   "SK_9_11_1",
+   "SK_9_11_2",
+   "SK_9_11_3",
+   "SK_9_11_4",
+   "SK_9_11_5",
+   "SK_9_12_1",
+   "SK_9_12_2",
+   "SK_9_12_3",
+   "SK_9_12_4",
+   "SK_9_12_5",
+   "SK_9_12_6",
+   "SK_9_13_1",
+   "SK_9_13_2",
+   "SK_9_13_3",
+   "SK_9_13_4",
+   "SK_9_13_5",
+   "SK_9_13_6",
+   "SK_9_14_1",
+   "SK_9_14_2",
+   "SK_9_14_3",
+   "SK_9_14_4",
+   "SK_9_14_5",
+   "SK_9_14_6",
+   "SK_9_15_1",
+   "SK_9_15_2",
+   "SK_9_15_3",
+   "SK_9_15_4",
+   "SK_9_15_5",
+   "SK_9_15_6",
+   "SK_9_15_7",
+   "SK_9_15_8",
+   "SK_9_16_1",
+   "SK_9_16_2",
+   "SK_9_16_3",
+   "SK_9_16_4",
+   "SK_9_16_5",
+   "SK_9_16_6",
+   "SK_9_16_7",
+   "SK_9_16_8",
+   "SK_9_17_1",
+   "SK_9_17_2",
+   "SK_9_17_3",
+   "SK_9_17_4",
+   "SK_9_17_5",
+   "SK_9_18_1",
+   "SK_9_18_2",
+   "SK_9_18_3",
+   "SK_9_18_4",
+   "SK_9_18_5",
+   "SK_9_18_6",
+   "SK_9_19_1",
+   "SK_9_19_2",
+   "SK_9_19_3",
+   "SK_9_19_4",
+   "SK_9_19_5",
+   "SK_9_19_6",
+   "SK_9_19_7",
+   "SK_9_20_1",
+   "SK_9_20_2",
+   "SK_9_20_3",
+   "SK_9_20_4",
+   "SK_9_20_5",
+   "SK_9_20_6"
+  ],
+  "families": [
+   {
+    "id": "SK_9_1",
+    "versions": [
+     "SK_9_1_1",
+     "SK_9_1_2",
+     "SK_9_1_3",
+     "SK_9_1_4",
+     "SK_9_1_5"
+    ]
+   },
+   {
+    "id": "SK_9_2",
+    "versions": [
+     "SK_9_2_1",
+     "SK_9_2_2",
+     "SK_9_2_3",
+     "SK_9_2_4",
+     "SK_9_2_5",
+     "SK_9_2_6"
+    ]
+   },
+   {
+    "id": "SK_9_3",
+    "versions": [
+     "SK_9_3_1",
+     "SK_9_3_2",
+     "SK_9_3_3",
+     "SK_9_3_4",
+     "SK_9_3_5"
+    ]
+   },
+   {
+    "id": "SK_9_4",
+    "versions": [
+     "SK_9_4_1",
+     "SK_9_4_2",
+     "SK_9_4_3",
+     "SK_9_4_4",
+     "SK_9_4_5",
+     "SK_9_4_6"
+    ]
+   },
+   {
+    "id": "SK_9_5",
+    "versions": [
+     "SK_9_5_1",
+     "SK_9_5_2",
+     "SK_9_5_3",
+     "SK_9_5_4",
+     "SK_9_5_5"
+    ]
+   },
+   {
+    "id": "SK_9_6",
+    "versions": [
+     "SK_9_6_1",
+     "SK_9_6_2",
+     "SK_9_6_3",
+     "SK_9_6_4",
+     "SK_9_6_5"
+    ]
+   },
+   {
+    "id": "SK_9_7",
+    "versions": [
+     "SK_9_7_1",
+     "SK_9_7_2",
+     "SK_9_7_3",
+     "SK_9_7_4",
+     "SK_9_7_5"
+    ]
+   },
+   {
+    "id": "SK_9_8",
+    "versions": [
+     "SK_9_8_1",
+     "SK_9_8_2",
+     "SK_9_8_3",
+     "SK_9_8_4",
+     "SK_9_8_5"
+    ]
+   },
+   {
+    "id": "SK_9_9",
+    "versions": [
+     "SK_9_9_1",
+     "SK_9_9_2",
+     "SK_9_9_3",
+     "SK_9_9_4",
+     "SK_9_9_5",
+     "SK_9_9_6",
+     "SK_9_9_7"
+    ]
+   },
+   {
+    "id": "SK_9_10",
+    "versions": [
+     "SK_9_10_1",
+     "SK_9_10_2",
+     "SK_9_10_3",
+     "SK_9_10_4",
+     "SK_9_10_5",
+     "SK_9_10_6"
+    ]
+   },
+   {
+    "id": "SK_9_11",
+    "versions": [
+     "SK_9_11_1",
+     "SK_9_11_2",
+     "SK_9_11_3",
+     "SK_9_11_4",
+     "SK_9_11_5"
+    ]
+   },
+   {
+    "id": "SK_9_12",
+    "versions": [
+     "SK_9_12_1",
+     "SK_9_12_2",
+     "SK_9_12_3",
+     "SK_9_12_4",
+     "SK_9_12_5",
+     "SK_9_12_6"
+    ]
+   },
+   {
+    "id": "SK_9_13",
+    "versions": [
+     "SK_9_13_1",
+     "SK_9_13_2",
+     "SK_9_13_3",
+     "SK_9_13_4",
+     "SK_9_13_5",
+     "SK_9_13_6"
+    ]
+   },
+   {
+    "id": "SK_9_14",
+    "versions": [
+     "SK_9_14_1",
+     "SK_9_14_2",
+     "SK_9_14_3",
+     "SK_9_14_4",
+     "SK_9_14_5",
+     "SK_9_14_6"
+    ]
+   },
+   {
+    "id": "SK_9_15",
+    "versions": [
+     "SK_9_15_1",
+     "SK_9_15_2",
+     "SK_9_15_3",
+     "SK_9_15_4",
+     "SK_9_15_5",
+     "SK_9_15_6",
+     "SK_9_15_7",
+     "SK_9_15_8"
+    ]
+   },
+   {
+    "id": "SK_9_16",
+    "versions": [
+     "SK_9_16_1",
+     "SK_9_16_2",
+     "SK_9_16_3",
+     "SK_9_16_4",
+     "SK_9_16_5",
+     "SK_9_16_6",
+     "SK_9_16_7",
+     "SK_9_16_8"
+    ]
+   },
+   {
+    "id": "SK_9_17",
+    "versions": [
+     "SK_9_17_1",
+     "SK_9_17_2",
+     "SK_9_17_3",
+     "SK_9_17_4",
+     "SK_9_17_5"
+    ]
+   },
+   {
+    "id": "SK_9_18",
+    "versions": [
+     "SK_9_18_1",
+     "SK_9_18_2",
+     "SK_9_18_3",
+     "SK_9_18_4",
+     "SK_9_18_5",
+     "SK_9_18_6"
+    ]
+   },
+   {
+    "id": "SK_9_19",
+    "versions": [
+     "SK_9_19_1",
+     "SK_9_19_2",
+     "SK_9_19_3",
+     "SK_9_19_4",
+     "SK_9_19_5",
+     "SK_9_19_6",
+     "SK_9_19_7"
+    ]
+   },
+   {
+    "id": "SK_9_20",
+    "versions": [
+     "SK_9_20_1",
+     "SK_9_20_2",
+     "SK_9_20_3",
+     "SK_9_20_4",
+     "SK_9_20_5",
+     "SK_9_20_6"
+    ]
+   }
+  ],
+  "summonIds": [],
+  "otherIds": [],
+  "spellIds": [],
+  "heroIds": [
+   "Commander_125",
+   "Commander_SK_9_1",
+   "Commander_S9_2",
+   "Commander_SK_9_2",
+   "Commander_S10_1",
+   "Commander_S8_20",
+   "Commander_S9_14",
+   "Commander_S5_1",
+   "Commander_7",
+   "Commander_89",
+   "Commander_122",
+   "Commander_113",
+   "Commander_S5_42",
+   "Commander_92",
+   "Commander_146",
+   "Commander_S5_56",
+   "Commander_S5_46",
+   "Commander_S4_49",
+   "Commander_S4_23",
+   "Commander_S4_31",
+   "Commander_S5_15",
+   "Commander_S7_33",
+   "Commander_95",
+   "Commander_S4_24",
+   "Commander_S9_30",
+   "Commander_S7_36",
+   "Commander_1",
+   "Commander_136",
+   "Commander_61",
+   "Commander_73",
+   "Commander_S9_58",
+   "Commander_S9_60",
+   "Commander_S9_29",
+   "Commander_S8_38",
+   "Commander_S4_34",
+   "Commander_11",
+   "Commander_S4_14",
+   "Commander_S7_46",
+   "Commander_96",
+   "Commander_S8_50"
+  ],
+  "heroCount": 40,
+  "relicIds": [
+   "Relic_S6_44_lvl7",
+   "Relic_S9_27_lvl5",
+   "Relic_SK_9_1",
+   "Relic_SK_9_3"
+  ],
+  "relicRotationId": "Relic_Seasonal_Dec",
+  "relicRotations": [
+   {
+    "id": "Relic_Seasonal_1",
+    "start": "2026-03-28T00:00:00Z",
+    "end": "2026-05-01T12:00:00Z",
+    "relicIds": [
+     "Relic_S5_12_lvl5",
+     "Relic_S5_43_lvl5",
+     "Relic_S7_52_lvl5",
+     "Relic_S9_31_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_May",
+    "start": "2026-05-01T12:00:00Z",
+    "end": "2026-06-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S6_44_lvl7",
+     "Relic_SK_9_1",
+     "Relic_SK_9_2",
+     "Relic_SK_9_3"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_June",
+    "start": "2026-06-01T00:00:00Z",
+    "end": "2026-07-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S2_5_lvl5",
+     "Relic_S5_55_lvl5",
+     "Relic_S7_49_lvl5",
+     "Relic_S7_53_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_July",
+    "start": "2026-07-01T00:00:00Z",
+    "end": "2026-08-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S2_1_lvl5",
+     "Relic_S7_54_lvl5",
+     "Relic_S7_55_lvl5",
+     "Relic_S9_27_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Aug",
+    "start": "2026-08-01T00:00:00Z",
+    "end": "2026-09-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S2_11_lvl5",
+     "Relic_SK_9_1",
+     "Relic_SK_9_3",
+     "Relic_SK_9_4"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Sep",
+    "start": "2026-09-01T00:00:00Z",
+    "end": "2026-10-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S7_54_lvl5",
+     "Relic_SK_9_2",
+     "Relic_SK_9_5",
+     "Relic_SK_9_6"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Oct",
+    "start": "2026-10-01T00:00:00Z",
+    "end": "2026-11-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S9_31_lvl5",
+     "Relic_SK_9_4",
+     "Relic_SK_9_7",
+     "Relic_SK_9_8"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Nov",
+    "start": "2026-11-01T00:00:00Z",
+    "end": "2026-12-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S2_1_lvl5",
+     "Relic_S2_11_lvl5",
+     "Relic_S7_53_lvl5",
+     "Relic_SK_9_2"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Dec",
+    "start": "2026-12-01T00:00:00Z",
+    "end": "2027-01-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S6_44_lvl7",
+     "Relic_S9_27_lvl5",
+     "Relic_SK_9_1",
+     "Relic_SK_9_3"
+    ]
+   }
+  ],
+  "signatureRelicIds": [
+   "Relic_SK_9_1",
+   "Relic_SK_9_2",
+   "Relic_SK_9_3",
+   "Relic_SK_9_4",
+   "Relic_SK_9_5",
+   "Relic_SK_9_6",
+   "Relic_SK_9_7",
+   "Relic_SK_9_8"
+  ],
+  "raceRelicIds": [
+   "Relic_S2_1",
+   "Relic_S2_10",
+   "Relic_S2_11",
+   "Relic_S2_12",
+   "Relic_S2_2",
+   "Relic_S2_3",
+   "Relic_S2_4",
+   "Relic_S2_5",
+   "Relic_S2_6",
+   "Relic_S2_7",
+   "Relic_S2_8",
+   "Relic_S2_9",
+   "Relic_S5_12",
+   "Relic_S5_14",
+   "Relic_S5_22",
+   "Relic_S5_24",
+   "Relic_S5_42",
+   "Relic_S5_43",
+   "Relic_S5_50",
+   "Relic_S5_55",
+   "Relic_S6_44",
+   "Relic_S7_49",
+   "Relic_S7_50",
+   "Relic_S7_51",
+   "Relic_S7_52",
+   "Relic_S7_53",
+   "Relic_S7_54",
+   "Relic_S7_55",
+   "Relic_S7_56",
+   "Relic_S9_25",
+   "Relic_S9_26",
+   "Relic_S9_27",
+   "Relic_S9_28",
+   "Relic_S9_29",
+   "Relic_S9_30",
+   "Relic_S9_31",
+   "Relic_S9_32",
+   "Relic_SK_9_1",
+   "Relic_SK_9_2",
+   "Relic_SK_9_3",
+   "Relic_SK_9_4",
+   "Relic_SK_9_5",
+   "Relic_SK_9_6",
+   "Relic_SK_9_7",
+   "Relic_SK_9_8"
+  ],
+  "emoji": "🏴‍☠️",
+  "communitySummary": {
+   "identity": "A Treasure economy: Pirates open Treasures and collect Bounty drops from slain enemies to advance Plunder, which pays out across the board.",
+   "winCondition": "Mark enemies with Bounty, open Treasures and trigger Plunder repeatedly; Admiral Booty Bill turns every Plunder into permanent stats for the whole team.",
+   "positioning": [
+    "Board-wide Plunder rewards favour a full six-unit board.",
+    "Taunt in front; Ranged Pirates in the back.",
+    "Keep the Plunder engine alive in the back so it keeps stacking.",
+    "Exception: a Bodacious Booty carrying Treasure Death effects is meant to die, so give it Taunt."
+   ],
+   "source": "community",
+   "sourceUrl": "https://arcanerushed.app",
+   "note": "Written for this guide; strategy opinions, not official text."
+  }
+ },
+ {
+  "route": "brimlet",
+  "name": "Brimlet",
+  "faction": "Demon",
+  "races": [
+   "Demon"
+  ],
+  "neutral": false,
+  "image": "/img/home/dealer/brimlet.webp",
+  "raceIcon": "/img/icons/Race_Demon.webp",
+  "dealerNo": 5,
+  "shopkeeperId": "SK_5",
+  "wikiUrl": "https://wiki.arcanerush.geargames.com/dealer/brimlet",
+  "poolSize": 117,
+  "unitCount": 117,
+  "familyCount": 20,
+  "tierDistribution": {
+   "1": 3,
+   "2": 4,
+   "3": 4,
+   "4": 4,
+   "5": 5
+  },
+  "unitIds": [
+   "SK_5_1_1",
+   "SK_5_1_2",
+   "SK_5_1_3",
+   "SK_5_1_4",
+   "SK_5_1_5",
+   "SK_5_2_1",
+   "SK_5_2_2",
+   "SK_5_2_3",
+   "SK_5_2_4",
+   "SK_5_2_5",
+   "SK_5_3_1",
+   "SK_5_3_2",
+   "SK_5_3_3",
+   "SK_5_3_4",
+   "SK_5_3_5",
+   "SK_5_4_1",
+   "SK_5_4_2",
+   "SK_5_4_3",
+   "SK_5_4_4",
+   "SK_5_4_5",
+   "SK_5_4_6",
+   "SK_5_5_1",
+   "SK_5_5_2",
+   "SK_5_5_3",
+   "SK_5_5_4",
+   "SK_5_5_5",
+   "SK_5_5_6",
+   "SK_5_6_1",
+   "SK_5_6_2",
+   "SK_5_6_3",
+   "SK_5_6_4",
+   "SK_5_6_5",
+   "SK_5_7_1",
+   "SK_5_7_2",
+   "SK_5_7_3",
+   "SK_5_7_4",
+   "SK_5_7_5",
+   "SK_5_7_6",
+   "SK_5_8_1",
+   "SK_5_8_2",
+   "SK_5_8_3",
+   "SK_5_8_4",
+   "SK_5_8_5",
+   "SK_5_9_1",
+   "SK_5_9_2",
+   "SK_5_9_3",
+   "SK_5_9_4",
+   "SK_5_9_5",
+   "SK_5_9_6",
+   "SK_5_9_7",
+   "SK_5_10_1",
+   "SK_5_10_2",
+   "SK_5_10_3",
+   "SK_5_10_4",
+   "SK_5_10_5",
+   "SK_5_11_1",
+   "SK_5_11_2",
+   "SK_5_11_3",
+   "SK_5_11_4",
+   "SK_5_11_5",
+   "SK_5_11_6",
+   "SK_5_12_1",
+   "SK_5_12_2",
+   "SK_5_12_3",
+   "SK_5_12_4",
+   "SK_5_12_5",
+   "SK_5_12_6",
+   "SK_5_12_7",
+   "SK_5_13_1",
+   "SK_5_13_2",
+   "SK_5_13_3",
+   "SK_5_13_4",
+   "SK_5_13_5",
+   "SK_5_13_6",
+   "SK_5_14_1",
+   "SK_5_14_2",
+   "SK_5_14_3",
+   "SK_5_14_4",
+   "SK_5_14_5",
+   "SK_5_15_1",
+   "SK_5_15_2",
+   "SK_5_15_3",
+   "SK_5_15_4",
+   "SK_5_15_5",
+   "SK_5_15_6",
+   "SK_5_16_1",
+   "SK_5_16_2",
+   "SK_5_16_3",
+   "SK_5_16_4",
+   "SK_5_16_5",
+   "SK_5_16_6",
+   "SK_5_17_1",
+   "SK_5_17_2",
+   "SK_5_17_3",
+   "SK_5_17_4",
+   "SK_5_17_5",
+   "SK_5_17_6",
+   "SK_5_18_1",
+   "SK_5_18_2",
+   "SK_5_18_3",
+   "SK_5_18_4",
+   "SK_5_18_5",
+   "SK_5_18_6",
+   "SK_5_18_7",
+   "SK_5_19_1",
+   "SK_5_19_2",
+   "SK_5_19_3",
+   "SK_5_19_4",
+   "SK_5_19_5",
+   "SK_5_19_6",
+   "SK_5_19_7",
+   "SK_5_20_1",
+   "SK_5_20_2",
+   "SK_5_20_3",
+   "SK_5_20_4",
+   "SK_5_20_5",
+   "SK_5_20_6"
+  ],
+  "families": [
+   {
+    "id": "SK_5_1",
+    "versions": [
+     "SK_5_1_1",
+     "SK_5_1_2",
+     "SK_5_1_3",
+     "SK_5_1_4",
+     "SK_5_1_5"
+    ]
+   },
+   {
+    "id": "SK_5_2",
+    "versions": [
+     "SK_5_2_1",
+     "SK_5_2_2",
+     "SK_5_2_3",
+     "SK_5_2_4",
+     "SK_5_2_5"
+    ]
+   },
+   {
+    "id": "SK_5_3",
+    "versions": [
+     "SK_5_3_1",
+     "SK_5_3_2",
+     "SK_5_3_3",
+     "SK_5_3_4",
+     "SK_5_3_5"
+    ]
+   },
+   {
+    "id": "SK_5_4",
+    "versions": [
+     "SK_5_4_1",
+     "SK_5_4_2",
+     "SK_5_4_3",
+     "SK_5_4_4",
+     "SK_5_4_5",
+     "SK_5_4_6"
+    ]
+   },
+   {
+    "id": "SK_5_5",
+    "versions": [
+     "SK_5_5_1",
+     "SK_5_5_2",
+     "SK_5_5_3",
+     "SK_5_5_4",
+     "SK_5_5_5",
+     "SK_5_5_6"
+    ]
+   },
+   {
+    "id": "SK_5_6",
+    "versions": [
+     "SK_5_6_1",
+     "SK_5_6_2",
+     "SK_5_6_3",
+     "SK_5_6_4",
+     "SK_5_6_5"
+    ]
+   },
+   {
+    "id": "SK_5_7",
+    "versions": [
+     "SK_5_7_1",
+     "SK_5_7_2",
+     "SK_5_7_3",
+     "SK_5_7_4",
+     "SK_5_7_5",
+     "SK_5_7_6"
+    ]
+   },
+   {
+    "id": "SK_5_8",
+    "versions": [
+     "SK_5_8_1",
+     "SK_5_8_2",
+     "SK_5_8_3",
+     "SK_5_8_4",
+     "SK_5_8_5"
+    ]
+   },
+   {
+    "id": "SK_5_9",
+    "versions": [
+     "SK_5_9_1",
+     "SK_5_9_2",
+     "SK_5_9_3",
+     "SK_5_9_4",
+     "SK_5_9_5",
+     "SK_5_9_6",
+     "SK_5_9_7"
+    ]
+   },
+   {
+    "id": "SK_5_10",
+    "versions": [
+     "SK_5_10_1",
+     "SK_5_10_2",
+     "SK_5_10_3",
+     "SK_5_10_4",
+     "SK_5_10_5"
+    ]
+   },
+   {
+    "id": "SK_5_11",
+    "versions": [
+     "SK_5_11_1",
+     "SK_5_11_2",
+     "SK_5_11_3",
+     "SK_5_11_4",
+     "SK_5_11_5",
+     "SK_5_11_6"
+    ]
+   },
+   {
+    "id": "SK_5_12",
+    "versions": [
+     "SK_5_12_1",
+     "SK_5_12_2",
+     "SK_5_12_3",
+     "SK_5_12_4",
+     "SK_5_12_5",
+     "SK_5_12_6",
+     "SK_5_12_7"
+    ]
+   },
+   {
+    "id": "SK_5_13",
+    "versions": [
+     "SK_5_13_1",
+     "SK_5_13_2",
+     "SK_5_13_3",
+     "SK_5_13_4",
+     "SK_5_13_5",
+     "SK_5_13_6"
+    ]
+   },
+   {
+    "id": "SK_5_14",
+    "versions": [
+     "SK_5_14_1",
+     "SK_5_14_2",
+     "SK_5_14_3",
+     "SK_5_14_4",
+     "SK_5_14_5"
+    ]
+   },
+   {
+    "id": "SK_5_15",
+    "versions": [
+     "SK_5_15_1",
+     "SK_5_15_2",
+     "SK_5_15_3",
+     "SK_5_15_4",
+     "SK_5_15_5",
+     "SK_5_15_6"
+    ]
+   },
+   {
+    "id": "SK_5_16",
+    "versions": [
+     "SK_5_16_1",
+     "SK_5_16_2",
+     "SK_5_16_3",
+     "SK_5_16_4",
+     "SK_5_16_5",
+     "SK_5_16_6"
+    ]
+   },
+   {
+    "id": "SK_5_17",
+    "versions": [
+     "SK_5_17_1",
+     "SK_5_17_2",
+     "SK_5_17_3",
+     "SK_5_17_4",
+     "SK_5_17_5",
+     "SK_5_17_6"
+    ]
+   },
+   {
+    "id": "SK_5_18",
+    "versions": [
+     "SK_5_18_1",
+     "SK_5_18_2",
+     "SK_5_18_3",
+     "SK_5_18_4",
+     "SK_5_18_5",
+     "SK_5_18_6",
+     "SK_5_18_7"
+    ]
+   },
+   {
+    "id": "SK_5_19",
+    "versions": [
+     "SK_5_19_1",
+     "SK_5_19_2",
+     "SK_5_19_3",
+     "SK_5_19_4",
+     "SK_5_19_5",
+     "SK_5_19_6",
+     "SK_5_19_7"
+    ]
+   },
+   {
+    "id": "SK_5_20",
+    "versions": [
+     "SK_5_20_1",
+     "SK_5_20_2",
+     "SK_5_20_3",
+     "SK_5_20_4",
+     "SK_5_20_5",
+     "SK_5_20_6"
+    ]
+   }
+  ],
+  "summonIds": [
+   "SK_5_21_1",
+   "SK_5_21_2",
+   "SK_5_21_3",
+   "SK_5_21_4",
+   "SK_5_21_5"
+  ],
+  "otherIds": [],
+  "spellIds": [],
+  "heroIds": [
+   "Commander_20",
+   "Commander_47",
+   "Commander_S9_1",
+   "Commander_S7_20",
+   "Commander_120",
+   "Commander_S9_52",
+   "Commander_SK_5_1",
+   "Commander_S6_18",
+   "Commander_S5_4",
+   "Commander_S8_1",
+   "Commander_S8_22",
+   "Commander_S5_47",
+   "Commander_S5_3",
+   "Commander_S9_20",
+   "Commander_S7_2",
+   "Commander_S6_2",
+   "Commander_86",
+   "Commander_123",
+   "Commander_S5_6",
+   "Commander_69",
+   "Commander_S5_44",
+   "Commander_12",
+   "Commander_S7_35",
+   "Commander_S7_32",
+   "Commander_S7_43",
+   "Commander_16",
+   "Commander_37",
+   "Commander_S7_45",
+   "Commander_S7_44",
+   "Commander_72",
+   "Commander_8",
+   "Commander_S8_27",
+   "Commander_S5_9",
+   "Commander_S9_59",
+   "Commander_127",
+   "Commander_S6_54",
+   "Commander_S7_48",
+   "Commander_S9_39",
+   "Commander_S7_51",
+   "Commander_59"
+  ],
+  "heroCount": 40,
+  "relicIds": [
+   "Relic_S6_53_lvl5",
+   "Relic_S9_9_lvl5",
+   "Relic_S9_12_lvl5",
+   "Relic_S9_14_lvl5"
+  ],
+  "relicRotationId": "Relic_Seasonal_Dec",
+  "relicRotations": [
+   {
+    "id": "Relic_Seasonal_1",
+    "start": "2026-03-28T00:00:00Z",
+    "end": "2026-05-01T12:00:00Z",
+    "relicIds": [
+     "Relic_S6_12_lvl5",
+     "Relic_S6_53_lvl5",
+     "Relic_S9_12_lvl5",
+     "Relic_S9_13_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_May",
+    "start": "2026-05-01T12:00:00Z",
+    "end": "2026-06-01T00:00:00Z",
+    "relicIds": [
+     "Relic_19_lvl5",
+     "Relic_37_lvl5",
+     "Relic_S6_11_lvl5",
+     "Relic_S6_54_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_June",
+    "start": "2026-06-01T00:00:00Z",
+    "end": "2026-07-01T00:00:00Z",
+    "relicIds": [
+     "Relic_31_lvl5",
+     "Relic_S7_16_lvl5",
+     "Relic_S9_10_lvl5",
+     "Relic_S9_14_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_July",
+    "start": "2026-07-01T00:00:00Z",
+    "end": "2026-08-01T00:00:00Z",
+    "relicIds": [
+     "Relic_37_lvl5",
+     "Relic_S6_53_lvl5",
+     "Relic_S7_12_lvl5",
+     "Relic_S9_9_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Aug",
+    "start": "2026-08-01T00:00:00Z",
+    "end": "2026-09-01T00:00:00Z",
+    "relicIds": [
+     "Relic_31_lvl5",
+     "Relic_S6_12_lvl5",
+     "Relic_S7_13_lvl5",
+     "Relic_SK_5_1"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Sep",
+    "start": "2026-09-01T00:00:00Z",
+    "end": "2026-10-01T00:00:00Z",
+    "relicIds": [
+     "Relic_13_lvl5",
+     "Relic_67_lvl5",
+     "Relic_S9_12_lvl5",
+     "Relic_S9_13_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Oct",
+    "start": "2026-10-01T00:00:00Z",
+    "end": "2026-11-01T00:00:00Z",
+    "relicIds": [
+     "Relic_37_lvl5",
+     "Relic_S7_12_lvl5",
+     "Relic_S9_9_lvl5",
+     "Relic_SK_5_2"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Nov",
+    "start": "2026-11-01T00:00:00Z",
+    "end": "2026-12-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S6_12_lvl5",
+     "Relic_S6_54_lvl5",
+     "Relic_S7_12_lvl5",
+     "Relic_S7_13_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Dec",
+    "start": "2026-12-01T00:00:00Z",
+    "end": "2027-01-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S6_53_lvl5",
+     "Relic_S9_9_lvl5",
+     "Relic_S9_12_lvl5",
+     "Relic_S9_14_lvl5"
+    ]
+   }
+  ],
+  "signatureRelicIds": [
+   "Relic_SK_5_1",
+   "Relic_SK_5_2"
+  ],
+  "raceRelicIds": [
+   "Relic_1",
+   "Relic_13",
+   "Relic_19",
+   "Relic_25",
+   "Relic_31",
+   "Relic_37",
+   "Relic_43",
+   "Relic_49",
+   "Relic_55",
+   "Relic_61",
+   "Relic_67",
+   "Relic_7",
+   "Relic_S6_11",
+   "Relic_S6_12",
+   "Relic_S6_25",
+   "Relic_S6_26",
+   "Relic_S6_39",
+   "Relic_S6_40",
+   "Relic_S6_53",
+   "Relic_S6_54",
+   "Relic_S7_10",
+   "Relic_S7_11",
+   "Relic_S7_12",
+   "Relic_S7_13",
+   "Relic_S7_14",
+   "Relic_S7_15",
+   "Relic_S7_16",
+   "Relic_S7_9",
+   "Relic_S9_10",
+   "Relic_S9_11",
+   "Relic_S9_12",
+   "Relic_S9_13",
+   "Relic_S9_14",
+   "Relic_S9_15",
+   "Relic_S9_16",
+   "Relic_S9_9",
+   "Relic_SK_5_1",
+   "Relic_SK_5_2"
+  ],
+  "emoji": "😈",
+  "communitySummary": {
+   "identity": "A discard faction: throwing cards away triggers Discarded effects that buff Demons in hand and on board, and Fading cards discard themselves.",
+   "winCondition": "Loop discards to inflate your Demons, then fetch high-Tier Demons with Balrock the Fallen so each cycle summons a bigger board.",
+   "positioning": [
+    "Go wide with your discard-buffed Demons.",
+    "A sturdy Demon up front shields the pumped carries.",
+    "Protect summon engines such as Balrock the Fallen so each cycle refills bigger."
+   ],
+   "source": "community",
+   "sourceUrl": "https://arcanerushed.app",
+   "note": "Written for this guide; strategy opinions, not official text."
+  }
+ },
+ {
+  "route": "mimi",
+  "name": "Mimi",
+  "faction": "Gnome",
+  "races": [
+   "Gnome"
+  ],
+  "neutral": false,
+  "image": "/img/home/dealer/mimi.webp",
+  "raceIcon": "/img/icons/Race_Gnome.webp",
+  "dealerNo": 15,
+  "shopkeeperId": "SK_15",
+  "wikiUrl": "https://wiki.arcanerush.geargames.com/dealer/mimi",
+  "poolSize": 115,
+  "unitCount": 115,
+  "familyCount": 20,
+  "tierDistribution": {
+   "1": 3,
+   "2": 4,
+   "3": 4,
+   "4": 4,
+   "5": 5
+  },
+  "unitIds": [
+   "SK_15_1_1",
+   "SK_15_1_2",
+   "SK_15_1_3",
+   "SK_15_1_4",
+   "SK_15_1_5",
+   "SK_15_2_1",
+   "SK_15_2_2",
+   "SK_15_2_3",
+   "SK_15_2_4",
+   "SK_15_2_5",
+   "SK_15_3_1",
+   "SK_15_3_2",
+   "SK_15_3_3",
+   "SK_15_3_4",
+   "SK_15_3_5",
+   "SK_15_4_1",
+   "SK_15_4_2",
+   "SK_15_4_3",
+   "SK_15_4_4",
+   "SK_15_4_5",
+   "SK_15_5_1",
+   "SK_15_5_2",
+   "SK_15_5_3",
+   "SK_15_5_4",
+   "SK_15_5_5",
+   "SK_15_6_1",
+   "SK_15_6_2",
+   "SK_15_6_3",
+   "SK_15_6_4",
+   "SK_15_6_5",
+   "SK_15_6_6",
+   "SK_15_7_1",
+   "SK_15_7_2",
+   "SK_15_7_3",
+   "SK_15_7_4",
+   "SK_15_7_5",
+   "SK_15_8_1",
+   "SK_15_8_2",
+   "SK_15_8_3",
+   "SK_15_8_4",
+   "SK_15_8_5",
+   "SK_15_9_1",
+   "SK_15_9_2",
+   "SK_15_9_3",
+   "SK_15_9_4",
+   "SK_15_9_5",
+   "SK_15_10_1",
+   "SK_15_10_2",
+   "SK_15_10_3",
+   "SK_15_10_4",
+   "SK_15_10_5",
+   "SK_15_10_6",
+   "SK_15_10_7",
+   "SK_15_11_1",
+   "SK_15_11_2",
+   "SK_15_11_3",
+   "SK_15_11_4",
+   "SK_15_11_5",
+   "SK_15_12_1",
+   "SK_15_12_2",
+   "SK_15_12_3",
+   "SK_15_12_4",
+   "SK_15_12_5",
+   "SK_15_12_6",
+   "SK_15_12_7",
+   "SK_15_13_1",
+   "SK_15_13_2",
+   "SK_15_13_3",
+   "SK_15_13_4",
+   "SK_15_13_5",
+   "SK_15_13_6",
+   "SK_15_13_7",
+   "SK_15_14_1",
+   "SK_15_14_2",
+   "SK_15_14_3",
+   "SK_15_14_4",
+   "SK_15_14_5",
+   "SK_15_15_1",
+   "SK_15_15_2",
+   "SK_15_15_3",
+   "SK_15_15_4",
+   "SK_15_15_5",
+   "SK_15_15_6",
+   "SK_15_16_1",
+   "SK_15_16_2",
+   "SK_15_16_3",
+   "SK_15_16_4",
+   "SK_15_16_5",
+   "SK_15_16_6",
+   "SK_15_17_1",
+   "SK_15_17_2",
+   "SK_15_17_3",
+   "SK_15_17_4",
+   "SK_15_17_5",
+   "SK_15_17_6",
+   "SK_15_17_7",
+   "SK_15_18_1",
+   "SK_15_18_2",
+   "SK_15_18_3",
+   "SK_15_18_4",
+   "SK_15_18_5",
+   "SK_15_18_6",
+   "SK_15_19_1",
+   "SK_15_19_2",
+   "SK_15_19_3",
+   "SK_15_19_4",
+   "SK_15_19_5",
+   "SK_15_19_6",
+   "SK_15_20_1",
+   "SK_15_20_2",
+   "SK_15_20_3",
+   "SK_15_20_4",
+   "SK_15_20_5",
+   "SK_15_20_6",
+   "SK_15_20_7"
+  ],
+  "families": [
+   {
+    "id": "SK_15_1",
+    "versions": [
+     "SK_15_1_1",
+     "SK_15_1_2",
+     "SK_15_1_3",
+     "SK_15_1_4",
+     "SK_15_1_5"
+    ]
+   },
+   {
+    "id": "SK_15_2",
+    "versions": [
+     "SK_15_2_1",
+     "SK_15_2_2",
+     "SK_15_2_3",
+     "SK_15_2_4",
+     "SK_15_2_5"
+    ]
+   },
+   {
+    "id": "SK_15_3",
+    "versions": [
+     "SK_15_3_1",
+     "SK_15_3_2",
+     "SK_15_3_3",
+     "SK_15_3_4",
+     "SK_15_3_5"
+    ]
+   },
+   {
+    "id": "SK_15_4",
+    "versions": [
+     "SK_15_4_1",
+     "SK_15_4_2",
+     "SK_15_4_3",
+     "SK_15_4_4",
+     "SK_15_4_5"
+    ]
+   },
+   {
+    "id": "SK_15_5",
+    "versions": [
+     "SK_15_5_1",
+     "SK_15_5_2",
+     "SK_15_5_3",
+     "SK_15_5_4",
+     "SK_15_5_5"
+    ]
+   },
+   {
+    "id": "SK_15_6",
+    "versions": [
+     "SK_15_6_1",
+     "SK_15_6_2",
+     "SK_15_6_3",
+     "SK_15_6_4",
+     "SK_15_6_5",
+     "SK_15_6_6"
+    ]
+   },
+   {
+    "id": "SK_15_7",
+    "versions": [
+     "SK_15_7_1",
+     "SK_15_7_2",
+     "SK_15_7_3",
+     "SK_15_7_4",
+     "SK_15_7_5"
+    ]
+   },
+   {
+    "id": "SK_15_8",
+    "versions": [
+     "SK_15_8_1",
+     "SK_15_8_2",
+     "SK_15_8_3",
+     "SK_15_8_4",
+     "SK_15_8_5"
+    ]
+   },
+   {
+    "id": "SK_15_9",
+    "versions": [
+     "SK_15_9_1",
+     "SK_15_9_2",
+     "SK_15_9_3",
+     "SK_15_9_4",
+     "SK_15_9_5"
+    ]
+   },
+   {
+    "id": "SK_15_10",
+    "versions": [
+     "SK_15_10_1",
+     "SK_15_10_2",
+     "SK_15_10_3",
+     "SK_15_10_4",
+     "SK_15_10_5",
+     "SK_15_10_6",
+     "SK_15_10_7"
+    ]
+   },
+   {
+    "id": "SK_15_11",
+    "versions": [
+     "SK_15_11_1",
+     "SK_15_11_2",
+     "SK_15_11_3",
+     "SK_15_11_4",
+     "SK_15_11_5"
+    ]
+   },
+   {
+    "id": "SK_15_12",
+    "versions": [
+     "SK_15_12_1",
+     "SK_15_12_2",
+     "SK_15_12_3",
+     "SK_15_12_4",
+     "SK_15_12_5",
+     "SK_15_12_6",
+     "SK_15_12_7"
+    ]
+   },
+   {
+    "id": "SK_15_13",
+    "versions": [
+     "SK_15_13_1",
+     "SK_15_13_2",
+     "SK_15_13_3",
+     "SK_15_13_4",
+     "SK_15_13_5",
+     "SK_15_13_6",
+     "SK_15_13_7"
+    ]
+   },
+   {
+    "id": "SK_15_14",
+    "versions": [
+     "SK_15_14_1",
+     "SK_15_14_2",
+     "SK_15_14_3",
+     "SK_15_14_4",
+     "SK_15_14_5"
+    ]
+   },
+   {
+    "id": "SK_15_15",
+    "versions": [
+     "SK_15_15_1",
+     "SK_15_15_2",
+     "SK_15_15_3",
+     "SK_15_15_4",
+     "SK_15_15_5",
+     "SK_15_15_6"
+    ]
+   },
+   {
+    "id": "SK_15_16",
+    "versions": [
+     "SK_15_16_1",
+     "SK_15_16_2",
+     "SK_15_16_3",
+     "SK_15_16_4",
+     "SK_15_16_5",
+     "SK_15_16_6"
+    ]
+   },
+   {
+    "id": "SK_15_17",
+    "versions": [
+     "SK_15_17_1",
+     "SK_15_17_2",
+     "SK_15_17_3",
+     "SK_15_17_4",
+     "SK_15_17_5",
+     "SK_15_17_6",
+     "SK_15_17_7"
+    ]
+   },
+   {
+    "id": "SK_15_18",
+    "versions": [
+     "SK_15_18_1",
+     "SK_15_18_2",
+     "SK_15_18_3",
+     "SK_15_18_4",
+     "SK_15_18_5",
+     "SK_15_18_6"
+    ]
+   },
+   {
+    "id": "SK_15_19",
+    "versions": [
+     "SK_15_19_1",
+     "SK_15_19_2",
+     "SK_15_19_3",
+     "SK_15_19_4",
+     "SK_15_19_5",
+     "SK_15_19_6"
+    ]
+   },
+   {
+    "id": "SK_15_20",
+    "versions": [
+     "SK_15_20_1",
+     "SK_15_20_2",
+     "SK_15_20_3",
+     "SK_15_20_4",
+     "SK_15_20_5",
+     "SK_15_20_6",
+     "SK_15_20_7"
+    ]
+   }
+  ],
+  "summonIds": [
+   "SK_15_21_2",
+   "SK_15_22_1",
+   "SK_15_22_2",
+   "SK_15_22_3",
+   "SK_15_22_4",
+   "SK_15_22_5"
+  ],
+  "otherIds": [],
+  "spellIds": [],
+  "heroIds": [
+   "Commander_SK_15_1",
+   "Commander_S9_13",
+   "Commander_S8_6",
+   "Commander_S8_11",
+   "Commander_S7_24",
+   "Commander_S7_6",
+   "Commander_S4_48",
+   "Commander_S5_45",
+   "Commander_S9_17",
+   "Commander_S4_51",
+   "Commander_S4_45",
+   "Commander_S4_41",
+   "Commander_S4_50",
+   "Commander_S8_24",
+   "Commander_88",
+   "Commander_S4_40",
+   "Commander_S4_53",
+   "Commander_S4_44",
+   "Commander_S5_12",
+   "Commander_S4_17",
+   "Commander_S9_35",
+   "Commander_104",
+   "Commander_S6_38",
+   "Commander_S9_34",
+   "Commander_54",
+   "Commander_S9_33",
+   "Commander_S4_21",
+   "Commander_S4_22",
+   "Commander_S8_45",
+   "Commander_S5_31",
+   "Commander_53",
+   "Commander_S6_30",
+   "Commander_S4_16",
+   "Commander_41",
+   "Commander_S6_57",
+   "Commander_S4_5",
+   "Commander_S4_8",
+   "Commander_S4_9",
+   "Commander_S4_2"
+  ],
+  "heroCount": 39,
+  "relicIds": [
+   "Relic_S5_15_lvl5",
+   "Relic_SK_15_4",
+   "Relic_SK_15_6",
+   "Relic_SK_15_7"
+  ],
+  "relicRotationId": "Relic_Seasonal_Dec",
+  "relicRotations": [
+   {
+    "id": "Relic_Seasonal_1",
+    "start": "2026-03-28T00:00:00Z",
+    "end": "2026-05-01T12:00:00Z",
+    "relicIds": [
+     "Relic_S5_23_lvl5",
+     "Relic_S5_48_lvl5",
+     "Relic_S6_33_lvl5",
+     "Relic_S8_34_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_May",
+    "start": "2026-05-01T12:00:00Z",
+    "end": "2026-06-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S6_20_lvl5",
+     "Relic_S6_34_lvl5",
+     "Relic_S9_34_lvl5",
+     "Relic_S9_39_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_June",
+    "start": "2026-06-01T00:00:00Z",
+    "end": "2026-07-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S5_15_lvl5",
+     "Relic_S6_48_lvl5",
+     "Relic_S8_36_lvl5",
+     "Relic_S8_38_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_July",
+    "start": "2026-07-01T00:00:00Z",
+    "end": "2026-08-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S5_23_lvl5",
+     "Relic_S6_33_lvl5",
+     "Relic_S8_34_lvl5",
+     "Relic_S8_40_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Aug",
+    "start": "2026-08-01T00:00:00Z",
+    "end": "2026-09-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S8_40_lvl5",
+     "Relic_S9_34_lvl5",
+     "Relic_S9_35_lvl5",
+     "Relic_SK_15_2"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Sep",
+    "start": "2026-09-01T00:00:00Z",
+    "end": "2026-10-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S4_4_lvl5",
+     "Relic_S6_34_lvl5",
+     "Relic_SK_15_3",
+     "Relic_SK_15_4"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Oct",
+    "start": "2026-10-01T00:00:00Z",
+    "end": "2026-11-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S4_4_lvl5",
+     "Relic_SK_15_2",
+     "Relic_SK_15_4",
+     "Relic_SK_15_5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Nov",
+    "start": "2026-11-01T00:00:00Z",
+    "end": "2026-12-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S5_15_lvl5",
+     "Relic_S8_36_lvl5",
+     "Relic_S8_40_lvl5",
+     "Relic_SK_15_2"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Dec",
+    "start": "2026-12-01T00:00:00Z",
+    "end": "2027-01-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S5_15_lvl5",
+     "Relic_SK_15_4",
+     "Relic_SK_15_6",
+     "Relic_SK_15_7"
+    ]
+   }
+  ],
+  "signatureRelicIds": [
+   "Relic_SK_15_1",
+   "Relic_SK_15_2",
+   "Relic_SK_15_3",
+   "Relic_SK_15_4",
+   "Relic_SK_15_5",
+   "Relic_SK_15_6",
+   "Relic_SK_15_7"
+  ],
+  "raceRelicIds": [
+   "Relic_S4_1",
+   "Relic_S4_10",
+   "Relic_S4_11",
+   "Relic_S4_12",
+   "Relic_S4_2",
+   "Relic_S4_3",
+   "Relic_S4_4",
+   "Relic_S4_5",
+   "Relic_S4_6",
+   "Relic_S4_7",
+   "Relic_S4_8",
+   "Relic_S4_9",
+   "Relic_S5_15",
+   "Relic_S5_18",
+   "Relic_S5_2",
+   "Relic_S5_23",
+   "Relic_S5_40",
+   "Relic_S5_41",
+   "Relic_S5_48",
+   "Relic_S5_53",
+   "Relic_S6_19",
+   "Relic_S6_20",
+   "Relic_S6_33",
+   "Relic_S6_34",
+   "Relic_S6_47",
+   "Relic_S6_48",
+   "Relic_S6_5",
+   "Relic_S6_6",
+   "Relic_S8_33",
+   "Relic_S8_34",
+   "Relic_S8_35",
+   "Relic_S8_36",
+   "Relic_S8_37",
+   "Relic_S8_38",
+   "Relic_S8_39",
+   "Relic_S8_40",
+   "Relic_S9_33",
+   "Relic_S9_34",
+   "Relic_S9_35",
+   "Relic_S9_36",
+   "Relic_S9_37",
+   "Relic_S9_38",
+   "Relic_S9_39",
+   "Relic_S9_40",
+   "Relic_SK_15_1",
+   "Relic_SK_15_2",
+   "Relic_SK_15_3",
+   "Relic_SK_15_4",
+   "Relic_SK_15_5",
+   "Relic_SK_15_6",
+   "Relic_SK_15_7"
+  ],
+  "emoji": "⚙️",
+  "communitySummary": {
+   "identity": "Link and Modules: Linked Gnomes share incoming damage and stat gains, Augment bolts Modules onto Gnomes, and Death summons refill the line.",
+   "winCondition": "Link as many Gnomes as possible so buffs spread across the board; Botsitter Gamba buffs Gnomes and leaves more Linked bodies when it dies.",
+   "positioning": [
+    "A sturdy Linked Gnome in front soaks hits, because damage is split across the Link.",
+    "Spread Linked units so the chain survives losses.",
+    "Keep Death-summon engines such as Botsitter Gamba alive.",
+    "Replica Funicycle and Do-U-Even-Lift Bro 9000 share Modules only within their own row, so group the Module receivers in that row."
+   ],
+   "source": "community",
+   "sourceUrl": "https://arcanerushed.app",
+   "note": "Written for this guide; strategy opinions, not official text."
+  }
+ },
+ {
+  "route": "xochi",
+  "name": "Xochi",
+  "faction": "Aztec",
+  "races": [
+   "Aztec"
+  ],
+  "neutral": false,
+  "image": "/img/home/dealer/xochi.webp",
+  "raceIcon": "/img/icons/Race_Aztec.webp",
+  "dealerNo": 14,
+  "shopkeeperId": "SK_14",
+  "wikiUrl": "https://wiki.arcanerush.geargames.com/dealer/xochi",
+  "poolSize": 123,
+  "unitCount": 123,
+  "familyCount": 20,
+  "tierDistribution": {
+   "1": 3,
+   "2": 4,
+   "3": 4,
+   "4": 4,
+   "5": 5
+  },
+  "unitIds": [
+   "SK_14_1_1",
+   "SK_14_1_2",
+   "SK_14_1_3",
+   "SK_14_1_4",
+   "SK_14_1_5",
+   "SK_14_2_1",
+   "SK_14_2_2",
+   "SK_14_2_3",
+   "SK_14_2_4",
+   "SK_14_2_5",
+   "SK_14_3_1",
+   "SK_14_3_2",
+   "SK_14_3_3",
+   "SK_14_3_4",
+   "SK_14_3_5",
+   "SK_14_4_1",
+   "SK_14_4_2",
+   "SK_14_4_3",
+   "SK_14_4_4",
+   "SK_14_4_5",
+   "SK_14_5_1",
+   "SK_14_5_2",
+   "SK_14_5_3",
+   "SK_14_5_4",
+   "SK_14_5_5",
+   "SK_14_5_6",
+   "SK_14_6_1",
+   "SK_14_6_2",
+   "SK_14_6_3",
+   "SK_14_6_4",
+   "SK_14_6_5",
+   "SK_14_6_6",
+   "SK_14_6_7",
+   "SK_14_7_1",
+   "SK_14_7_2",
+   "SK_14_7_3",
+   "SK_14_7_4",
+   "SK_14_7_5",
+   "SK_14_8_1",
+   "SK_14_8_2",
+   "SK_14_8_3",
+   "SK_14_8_4",
+   "SK_14_8_5",
+   "SK_14_9_1",
+   "SK_14_9_2",
+   "SK_14_9_3",
+   "SK_14_9_4",
+   "SK_14_9_5",
+   "SK_14_10_1",
+   "SK_14_10_2",
+   "SK_14_10_3",
+   "SK_14_10_4",
+   "SK_14_10_5",
+   "SK_14_10_6",
+   "SK_14_10_7",
+   "SK_14_11_1",
+   "SK_14_11_2",
+   "SK_14_11_3",
+   "SK_14_11_4",
+   "SK_14_11_5",
+   "SK_14_11_6",
+   "SK_14_11_7",
+   "SK_14_11_8",
+   "SK_14_11_9",
+   "SK_14_12_1",
+   "SK_14_12_2",
+   "SK_14_12_3",
+   "SK_14_12_4",
+   "SK_14_12_5",
+   "SK_14_12_6",
+   "SK_14_13_1",
+   "SK_14_13_2",
+   "SK_14_13_3",
+   "SK_14_13_4",
+   "SK_14_13_5",
+   "SK_14_13_6",
+   "SK_14_13_7",
+   "SK_14_14_1",
+   "SK_14_14_2",
+   "SK_14_14_3",
+   "SK_14_14_4",
+   "SK_14_14_5",
+   "SK_14_14_6",
+   "SK_14_14_7",
+   "SK_14_14_8",
+   "SK_14_15_1",
+   "SK_14_15_2",
+   "SK_14_15_3",
+   "SK_14_15_4",
+   "SK_14_15_5",
+   "SK_14_16_1",
+   "SK_14_16_2",
+   "SK_14_16_3",
+   "SK_14_16_4",
+   "SK_14_16_5",
+   "SK_14_17_1",
+   "SK_14_17_2",
+   "SK_14_17_3",
+   "SK_14_17_4",
+   "SK_14_17_5",
+   "SK_14_17_6",
+   "SK_14_18_1",
+   "SK_14_18_2",
+   "SK_14_18_3",
+   "SK_14_18_4",
+   "SK_14_18_5",
+   "SK_14_18_6",
+   "SK_14_18_7",
+   "SK_14_18_8",
+   "SK_14_19_1",
+   "SK_14_19_2",
+   "SK_14_19_3",
+   "SK_14_19_4",
+   "SK_14_19_5",
+   "SK_14_19_6",
+   "SK_14_19_7",
+   "SK_14_20_1",
+   "SK_14_20_2",
+   "SK_14_20_3",
+   "SK_14_20_4",
+   "SK_14_20_5",
+   "SK_14_20_6",
+   "SK_14_20_7"
+  ],
+  "families": [
+   {
+    "id": "SK_14_1",
+    "versions": [
+     "SK_14_1_1",
+     "SK_14_1_2",
+     "SK_14_1_3",
+     "SK_14_1_4",
+     "SK_14_1_5"
+    ]
+   },
+   {
+    "id": "SK_14_2",
+    "versions": [
+     "SK_14_2_1",
+     "SK_14_2_2",
+     "SK_14_2_3",
+     "SK_14_2_4",
+     "SK_14_2_5"
+    ]
+   },
+   {
+    "id": "SK_14_3",
+    "versions": [
+     "SK_14_3_1",
+     "SK_14_3_2",
+     "SK_14_3_3",
+     "SK_14_3_4",
+     "SK_14_3_5"
+    ]
+   },
+   {
+    "id": "SK_14_4",
+    "versions": [
+     "SK_14_4_1",
+     "SK_14_4_2",
+     "SK_14_4_3",
+     "SK_14_4_4",
+     "SK_14_4_5"
+    ]
+   },
+   {
+    "id": "SK_14_5",
+    "versions": [
+     "SK_14_5_1",
+     "SK_14_5_2",
+     "SK_14_5_3",
+     "SK_14_5_4",
+     "SK_14_5_5",
+     "SK_14_5_6"
+    ]
+   },
+   {
+    "id": "SK_14_6",
+    "versions": [
+     "SK_14_6_1",
+     "SK_14_6_2",
+     "SK_14_6_3",
+     "SK_14_6_4",
+     "SK_14_6_5",
+     "SK_14_6_6",
+     "SK_14_6_7"
+    ]
+   },
+   {
+    "id": "SK_14_7",
+    "versions": [
+     "SK_14_7_1",
+     "SK_14_7_2",
+     "SK_14_7_3",
+     "SK_14_7_4",
+     "SK_14_7_5"
+    ]
+   },
+   {
+    "id": "SK_14_8",
+    "versions": [
+     "SK_14_8_1",
+     "SK_14_8_2",
+     "SK_14_8_3",
+     "SK_14_8_4",
+     "SK_14_8_5"
+    ]
+   },
+   {
+    "id": "SK_14_9",
+    "versions": [
+     "SK_14_9_1",
+     "SK_14_9_2",
+     "SK_14_9_3",
+     "SK_14_9_4",
+     "SK_14_9_5"
+    ]
+   },
+   {
+    "id": "SK_14_10",
+    "versions": [
+     "SK_14_10_1",
+     "SK_14_10_2",
+     "SK_14_10_3",
+     "SK_14_10_4",
+     "SK_14_10_5",
+     "SK_14_10_6",
+     "SK_14_10_7"
+    ]
+   },
+   {
+    "id": "SK_14_11",
+    "versions": [
+     "SK_14_11_1",
+     "SK_14_11_2",
+     "SK_14_11_3",
+     "SK_14_11_4",
+     "SK_14_11_5",
+     "SK_14_11_6",
+     "SK_14_11_7",
+     "SK_14_11_8",
+     "SK_14_11_9"
+    ]
+   },
+   {
+    "id": "SK_14_12",
+    "versions": [
+     "SK_14_12_1",
+     "SK_14_12_2",
+     "SK_14_12_3",
+     "SK_14_12_4",
+     "SK_14_12_5",
+     "SK_14_12_6"
+    ]
+   },
+   {
+    "id": "SK_14_13",
+    "versions": [
+     "SK_14_13_1",
+     "SK_14_13_2",
+     "SK_14_13_3",
+     "SK_14_13_4",
+     "SK_14_13_5",
+     "SK_14_13_6",
+     "SK_14_13_7"
+    ]
+   },
+   {
+    "id": "SK_14_14",
+    "versions": [
+     "SK_14_14_1",
+     "SK_14_14_2",
+     "SK_14_14_3",
+     "SK_14_14_4",
+     "SK_14_14_5",
+     "SK_14_14_6",
+     "SK_14_14_7",
+     "SK_14_14_8"
+    ]
+   },
+   {
+    "id": "SK_14_15",
+    "versions": [
+     "SK_14_15_1",
+     "SK_14_15_2",
+     "SK_14_15_3",
+     "SK_14_15_4",
+     "SK_14_15_5"
+    ]
+   },
+   {
+    "id": "SK_14_16",
+    "versions": [
+     "SK_14_16_1",
+     "SK_14_16_2",
+     "SK_14_16_3",
+     "SK_14_16_4",
+     "SK_14_16_5"
+    ]
+   },
+   {
+    "id": "SK_14_17",
+    "versions": [
+     "SK_14_17_1",
+     "SK_14_17_2",
+     "SK_14_17_3",
+     "SK_14_17_4",
+     "SK_14_17_5",
+     "SK_14_17_6"
+    ]
+   },
+   {
+    "id": "SK_14_18",
+    "versions": [
+     "SK_14_18_1",
+     "SK_14_18_2",
+     "SK_14_18_3",
+     "SK_14_18_4",
+     "SK_14_18_5",
+     "SK_14_18_6",
+     "SK_14_18_7",
+     "SK_14_18_8"
+    ]
+   },
+   {
+    "id": "SK_14_19",
+    "versions": [
+     "SK_14_19_1",
+     "SK_14_19_2",
+     "SK_14_19_3",
+     "SK_14_19_4",
+     "SK_14_19_5",
+     "SK_14_19_6",
+     "SK_14_19_7"
+    ]
+   },
+   {
+    "id": "SK_14_20",
+    "versions": [
+     "SK_14_20_1",
+     "SK_14_20_2",
+     "SK_14_20_3",
+     "SK_14_20_4",
+     "SK_14_20_5",
+     "SK_14_20_6",
+     "SK_14_20_7"
+    ]
+   }
+  ],
+  "summonIds": [],
+  "otherIds": [],
+  "spellIds": [],
+  "heroIds": [
+   "Commander_S9_16",
+   "Commander_S8_10",
+   "Commander_S9_3",
+   "Commander_S8_12",
+   "Commander_S8_23",
+   "Commander_S8_2",
+   "Commander_S8_8",
+   "Commander_S8_7",
+   "Commander_S8_14",
+   "Commander_S8_18",
+   "Commander_S8_3",
+   "Commander_S8_9",
+   "Commander_S8_21",
+   "Commander_S8_16",
+   "Commander_S8_15",
+   "Commander_S8_17",
+   "Commander_S8_4",
+   "Commander_S9_28",
+   "Commander_S8_41",
+   "Commander_S8_31",
+   "Commander_S7_42",
+   "Commander_S8_26",
+   "Commander_S8_43",
+   "Commander_S8_44",
+   "Commander_43",
+   "Commander_S8_40",
+   "Commander_S8_36",
+   "Commander_S5_34",
+   "Commander_S6_36",
+   "Commander_S8_42",
+   "Commander_S5_21",
+   "Commander_S7_26",
+   "Commander_S9_57",
+   "Commander_S7_37",
+   "Commander_28",
+   "Commander_S9_37",
+   "Commander_S8_48",
+   "Commander_S8_57",
+   "Commander_S5_43"
+  ],
+  "heroCount": 39,
+  "relicIds": [
+   "Relic_S8_54_lvl5",
+   "Relic_SK_14_3",
+   "Relic_SK_14_4",
+   "Relic_SK_14_5"
+  ],
+  "relicRotationId": "Relic_Seasonal_Dec",
+  "relicRotations": [
+   {
+    "id": "Relic_Seasonal_1",
+    "start": "2026-03-28T00:00:00Z",
+    "end": "2026-05-01T12:00:00Z",
+    "relicIds": [
+     "Relic_S8_50_lvl5",
+     "Relic_S9_51_lvl5",
+     "Relic_S9_53_lvl5",
+     "Relic_S9_55_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_May",
+    "start": "2026-05-01T12:00:00Z",
+    "end": "2026-06-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S8_51_lvl5",
+     "Relic_S8_53_lvl5",
+     "Relic_S9_50_lvl5",
+     "Relic_S9_55_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_June",
+    "start": "2026-06-01T00:00:00Z",
+    "end": "2026-07-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S8_55_lvl5",
+     "Relic_S9_49_lvl5",
+     "Relic_S9_52_lvl5",
+     "Relic_S9_54_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_July",
+    "start": "2026-07-01T00:00:00Z",
+    "end": "2026-08-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S8_51_lvl5",
+     "Relic_S8_56_lvl5",
+     "Relic_S9_53_lvl5",
+     "Relic_SK_14_1"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Aug",
+    "start": "2026-08-01T00:00:00Z",
+    "end": "2026-09-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S8_50_lvl5",
+     "Relic_S8_54_lvl5",
+     "Relic_S9_52_lvl5",
+     "Relic_SK_14_2"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Sep",
+    "start": "2026-09-01T00:00:00Z",
+    "end": "2026-10-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S9_51_lvl5",
+     "Relic_S9_53_lvl5",
+     "Relic_SK_14_1",
+     "Relic_SK_14_2"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Oct",
+    "start": "2026-10-01T00:00:00Z",
+    "end": "2026-11-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S8_54_lvl5",
+     "Relic_S9_50_lvl5",
+     "Relic_S9_52_lvl5",
+     "Relic_S9_55_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Nov",
+    "start": "2026-11-01T00:00:00Z",
+    "end": "2026-12-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S8_50_lvl5",
+     "Relic_S8_51_lvl5",
+     "Relic_S9_53_lvl5",
+     "Relic_SK_14_2"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Dec",
+    "start": "2026-12-01T00:00:00Z",
+    "end": "2027-01-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S8_54_lvl5",
+     "Relic_SK_14_3",
+     "Relic_SK_14_4",
+     "Relic_SK_14_5"
+    ]
+   }
+  ],
+  "signatureRelicIds": [
+   "Relic_SK_14_1",
+   "Relic_SK_14_2",
+   "Relic_SK_14_3",
+   "Relic_SK_14_4",
+   "Relic_SK_14_5"
+  ],
+  "raceRelicIds": [
+   "Relic_S8_49",
+   "Relic_S8_50",
+   "Relic_S8_51",
+   "Relic_S8_52",
+   "Relic_S8_53",
+   "Relic_S8_54",
+   "Relic_S8_55",
+   "Relic_S8_56",
+   "Relic_S9_49",
+   "Relic_S9_50",
+   "Relic_S9_51",
+   "Relic_S9_52",
+   "Relic_S9_53",
+   "Relic_S9_54",
+   "Relic_S9_55",
+   "Relic_S9_56",
+   "Relic_SK_14_1",
+   "Relic_SK_14_2",
+   "Relic_SK_14_3",
+   "Relic_SK_14_4",
+   "Relic_SK_14_5"
+  ],
+  "emoji": "🌞",
+  "communitySummary": {
+   "identity": "Ritual countdowns: Rituals tick down each turn (and through Sacrifice), pay out at zero and reset; the rewards revolve around large Guardian units.",
+   "winCondition": "Speed up Rituals with extra plays and Sacrifice for repeated payouts, with Altar of Quetzal finding Guardians on each reset. The core line buffs the Shop (Primordial Exorcist, Flexing Cuicapicqui) and lets the Xolotl Guardian's Ritual absorb those buffed units.",
+   "positioning": [
+    "Guardians are big bodies for the front row.",
+    "Ritual accelerators on Kickstart or End Turn go early in the order.",
+    "A wide board keeps the action count, and Ritual progress, high."
+   ],
+   "source": "community",
+   "sourceUrl": "https://arcanerushed.app",
+   "note": "Written for this guide; strategy opinions, not official text."
+  }
+ },
+ {
+  "route": "gulfang",
+  "name": "Gulfang",
+  "faction": "Dragon",
+  "races": [
+   "Dragon"
+  ],
+  "neutral": false,
+  "image": "/img/home/dealer/gulfang.webp",
+  "raceIcon": "/img/icons/Race_Dragon.webp",
+  "dealerNo": 12,
+  "shopkeeperId": "SK_12",
+  "wikiUrl": "https://wiki.arcanerush.geargames.com/dealer/gulfang",
+  "poolSize": 124,
+  "unitCount": 124,
+  "familyCount": 20,
+  "tierDistribution": {
+   "1": 3,
+   "2": 4,
+   "3": 4,
+   "4": 4,
+   "5": 5
+  },
+  "unitIds": [
+   "SK_12_1_1",
+   "SK_12_1_2",
+   "SK_12_1_3",
+   "SK_12_1_4",
+   "SK_12_1_5",
+   "SK_12_1_6",
+   "SK_12_1_7",
+   "SK_12_2_1",
+   "SK_12_2_2",
+   "SK_12_2_3",
+   "SK_12_2_4",
+   "SK_12_2_5",
+   "SK_12_3_1",
+   "SK_12_3_2",
+   "SK_12_3_3",
+   "SK_12_3_4",
+   "SK_12_3_5",
+   "SK_12_4_1",
+   "SK_12_4_2",
+   "SK_12_4_3",
+   "SK_12_4_4",
+   "SK_12_4_5",
+   "SK_12_4_6",
+   "SK_12_5_1",
+   "SK_12_5_2",
+   "SK_12_5_3",
+   "SK_12_5_4",
+   "SK_12_5_5",
+   "SK_12_5_6",
+   "SK_12_6_1",
+   "SK_12_6_2",
+   "SK_12_6_3",
+   "SK_12_6_4",
+   "SK_12_6_5",
+   "SK_12_7_1",
+   "SK_12_7_2",
+   "SK_12_7_3",
+   "SK_12_7_4",
+   "SK_12_7_5",
+   "SK_12_7_6",
+   "SK_12_8_1",
+   "SK_12_8_2",
+   "SK_12_8_3",
+   "SK_12_8_4",
+   "SK_12_8_5",
+   "SK_12_8_6",
+   "SK_12_8_7",
+   "SK_12_9_1",
+   "SK_12_9_2",
+   "SK_12_9_3",
+   "SK_12_9_4",
+   "SK_12_9_5",
+   "SK_12_10_1",
+   "SK_12_10_2",
+   "SK_12_10_3",
+   "SK_12_10_4",
+   "SK_12_10_5",
+   "SK_12_10_6",
+   "SK_12_10_7",
+   "SK_12_11_1",
+   "SK_12_11_2",
+   "SK_12_11_3",
+   "SK_12_11_4",
+   "SK_12_11_5",
+   "SK_12_11_6",
+   "SK_12_11_7",
+   "SK_12_11_8",
+   "SK_12_12_1",
+   "SK_12_12_2",
+   "SK_12_12_3",
+   "SK_12_12_4",
+   "SK_12_12_5",
+   "SK_12_12_6",
+   "SK_12_13_1",
+   "SK_12_13_2",
+   "SK_12_13_3",
+   "SK_12_13_4",
+   "SK_12_13_5",
+   "SK_12_13_6",
+   "SK_12_14_1",
+   "SK_12_14_2",
+   "SK_12_14_3",
+   "SK_12_14_4",
+   "SK_12_14_5",
+   "SK_12_14_6",
+   "SK_12_15_1",
+   "SK_12_15_2",
+   "SK_12_15_3",
+   "SK_12_15_4",
+   "SK_12_15_5",
+   "SK_12_15_6",
+   "SK_12_16_1",
+   "SK_12_16_2",
+   "SK_12_16_3",
+   "SK_12_16_4",
+   "SK_12_16_5",
+   "SK_12_16_6",
+   "SK_12_17_1",
+   "SK_12_17_2",
+   "SK_12_17_3",
+   "SK_12_17_4",
+   "SK_12_17_5",
+   "SK_12_17_6",
+   "SK_12_17_7",
+   "SK_12_18_1",
+   "SK_12_18_2",
+   "SK_12_18_3",
+   "SK_12_18_4",
+   "SK_12_18_5",
+   "SK_12_18_6",
+   "SK_12_18_7",
+   "SK_12_19_1",
+   "SK_12_19_2",
+   "SK_12_19_3",
+   "SK_12_19_4",
+   "SK_12_19_5",
+   "SK_12_19_6",
+   "SK_12_19_7",
+   "SK_12_20_1",
+   "SK_12_20_2",
+   "SK_12_20_3",
+   "SK_12_20_4",
+   "SK_12_20_5",
+   "SK_12_20_6"
+  ],
+  "families": [
+   {
+    "id": "SK_12_1",
+    "versions": [
+     "SK_12_1_1",
+     "SK_12_1_2",
+     "SK_12_1_3",
+     "SK_12_1_4",
+     "SK_12_1_5",
+     "SK_12_1_6",
+     "SK_12_1_7"
+    ]
+   },
+   {
+    "id": "SK_12_2",
+    "versions": [
+     "SK_12_2_1",
+     "SK_12_2_2",
+     "SK_12_2_3",
+     "SK_12_2_4",
+     "SK_12_2_5"
+    ]
+   },
+   {
+    "id": "SK_12_3",
+    "versions": [
+     "SK_12_3_1",
+     "SK_12_3_2",
+     "SK_12_3_3",
+     "SK_12_3_4",
+     "SK_12_3_5"
+    ]
+   },
+   {
+    "id": "SK_12_4",
+    "versions": [
+     "SK_12_4_1",
+     "SK_12_4_2",
+     "SK_12_4_3",
+     "SK_12_4_4",
+     "SK_12_4_5",
+     "SK_12_4_6"
+    ]
+   },
+   {
+    "id": "SK_12_5",
+    "versions": [
+     "SK_12_5_1",
+     "SK_12_5_2",
+     "SK_12_5_3",
+     "SK_12_5_4",
+     "SK_12_5_5",
+     "SK_12_5_6"
+    ]
+   },
+   {
+    "id": "SK_12_6",
+    "versions": [
+     "SK_12_6_1",
+     "SK_12_6_2",
+     "SK_12_6_3",
+     "SK_12_6_4",
+     "SK_12_6_5"
+    ]
+   },
+   {
+    "id": "SK_12_7",
+    "versions": [
+     "SK_12_7_1",
+     "SK_12_7_2",
+     "SK_12_7_3",
+     "SK_12_7_4",
+     "SK_12_7_5",
+     "SK_12_7_6"
+    ]
+   },
+   {
+    "id": "SK_12_8",
+    "versions": [
+     "SK_12_8_1",
+     "SK_12_8_2",
+     "SK_12_8_3",
+     "SK_12_8_4",
+     "SK_12_8_5",
+     "SK_12_8_6",
+     "SK_12_8_7"
+    ]
+   },
+   {
+    "id": "SK_12_9",
+    "versions": [
+     "SK_12_9_1",
+     "SK_12_9_2",
+     "SK_12_9_3",
+     "SK_12_9_4",
+     "SK_12_9_5"
+    ]
+   },
+   {
+    "id": "SK_12_10",
+    "versions": [
+     "SK_12_10_1",
+     "SK_12_10_2",
+     "SK_12_10_3",
+     "SK_12_10_4",
+     "SK_12_10_5",
+     "SK_12_10_6",
+     "SK_12_10_7"
+    ]
+   },
+   {
+    "id": "SK_12_11",
+    "versions": [
+     "SK_12_11_1",
+     "SK_12_11_2",
+     "SK_12_11_3",
+     "SK_12_11_4",
+     "SK_12_11_5",
+     "SK_12_11_6",
+     "SK_12_11_7",
+     "SK_12_11_8"
+    ]
+   },
+   {
+    "id": "SK_12_12",
+    "versions": [
+     "SK_12_12_1",
+     "SK_12_12_2",
+     "SK_12_12_3",
+     "SK_12_12_4",
+     "SK_12_12_5",
+     "SK_12_12_6"
+    ]
+   },
+   {
+    "id": "SK_12_13",
+    "versions": [
+     "SK_12_13_1",
+     "SK_12_13_2",
+     "SK_12_13_3",
+     "SK_12_13_4",
+     "SK_12_13_5",
+     "SK_12_13_6"
+    ]
+   },
+   {
+    "id": "SK_12_14",
+    "versions": [
+     "SK_12_14_1",
+     "SK_12_14_2",
+     "SK_12_14_3",
+     "SK_12_14_4",
+     "SK_12_14_5",
+     "SK_12_14_6"
+    ]
+   },
+   {
+    "id": "SK_12_15",
+    "versions": [
+     "SK_12_15_1",
+     "SK_12_15_2",
+     "SK_12_15_3",
+     "SK_12_15_4",
+     "SK_12_15_5",
+     "SK_12_15_6"
+    ]
+   },
+   {
+    "id": "SK_12_16",
+    "versions": [
+     "SK_12_16_1",
+     "SK_12_16_2",
+     "SK_12_16_3",
+     "SK_12_16_4",
+     "SK_12_16_5",
+     "SK_12_16_6"
+    ]
+   },
+   {
+    "id": "SK_12_17",
+    "versions": [
+     "SK_12_17_1",
+     "SK_12_17_2",
+     "SK_12_17_3",
+     "SK_12_17_4",
+     "SK_12_17_5",
+     "SK_12_17_6",
+     "SK_12_17_7"
+    ]
+   },
+   {
+    "id": "SK_12_18",
+    "versions": [
+     "SK_12_18_1",
+     "SK_12_18_2",
+     "SK_12_18_3",
+     "SK_12_18_4",
+     "SK_12_18_5",
+     "SK_12_18_6",
+     "SK_12_18_7"
+    ]
+   },
+   {
+    "id": "SK_12_19",
+    "versions": [
+     "SK_12_19_1",
+     "SK_12_19_2",
+     "SK_12_19_3",
+     "SK_12_19_4",
+     "SK_12_19_5",
+     "SK_12_19_6",
+     "SK_12_19_7"
+    ]
+   },
+   {
+    "id": "SK_12_20",
+    "versions": [
+     "SK_12_20_1",
+     "SK_12_20_2",
+     "SK_12_20_3",
+     "SK_12_20_4",
+     "SK_12_20_5",
+     "SK_12_20_6"
+    ]
+   }
+  ],
+  "summonIds": [
+   "SK_12_21_2"
+  ],
+  "otherIds": [],
+  "spellIds": [],
+  "heroIds": [
+   "Commander_SK_12_1",
+   "Commander_116",
+   "Commander_76",
+   "Commander_44",
+   "Commander_S7_4",
+   "Commander_84",
+   "Commander_83",
+   "Commander_S6_22",
+   "Commander_S9_21",
+   "Commander_S7_1",
+   "Commander_13",
+   "Commander_S9_19",
+   "Commander_S4_37",
+   "Commander_91",
+   "Commander_S7_19",
+   "Commander_65",
+   "Commander_S6_21",
+   "Commander_71",
+   "Commander_S7_41",
+   "Commander_15",
+   "Commander_S6_41",
+   "Commander_S6_39",
+   "Commander_S6_45",
+   "Commander_23",
+   "Commander_106",
+   "Commander_5",
+   "Commander_S9_54",
+   "Commander_S7_28",
+   "Commander_S4_26",
+   "Commander_S5_13",
+   "Commander_S9_32",
+   "Commander_S4_42",
+   "Commander_S7_40",
+   "Commander_108",
+   "Commander_S6_48",
+   "Commander_S8_46",
+   "Commander_S7_53",
+   "Commander_S9_43",
+   "Commander_S4_7"
+  ],
+  "heroCount": 39,
+  "relicIds": [
+   "Relic_38_lvl5",
+   "Relic_S6_10_lvl5",
+   "Relic_SK_12_2",
+   "Relic_SK_12_3"
+  ],
+  "relicRotationId": "Relic_Seasonal_Dec",
+  "relicRotations": [
+   {
+    "id": "Relic_Seasonal_1",
+    "start": "2026-03-28T00:00:00Z",
+    "end": "2026-05-01T12:00:00Z",
+    "relicIds": [
+     "Relic_S6_10_lvl5",
+     "Relic_S6_37_lvl5",
+     "Relic_S6_52_lvl5",
+     "Relic_S7_43_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_May",
+    "start": "2026-05-01T12:00:00Z",
+    "end": "2026-06-01T00:00:00Z",
+    "relicIds": [
+     "Relic_8_lvl5",
+     "Relic_20_lvl5",
+     "Relic_38_lvl5",
+     "Relic_S7_47_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_June",
+    "start": "2026-06-01T00:00:00Z",
+    "end": "2026-07-01T00:00:00Z",
+    "relicIds": [
+     "Relic_32_lvl5",
+     "Relic_S7_41_lvl5",
+     "Relic_S7_45_lvl5",
+     "Relic_S9_47_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_July",
+    "start": "2026-07-01T00:00:00Z",
+    "end": "2026-08-01T00:00:00Z",
+    "relicIds": [
+     "Relic_38_lvl5",
+     "Relic_S6_10_lvl5",
+     "Relic_S6_23_lvl5",
+     "Relic_S6_52_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Aug",
+    "start": "2026-08-01T00:00:00Z",
+    "end": "2026-09-01T00:00:00Z",
+    "relicIds": [
+     "Relic_8_lvl5",
+     "Relic_S6_23_lvl5",
+     "Relic_S7_44_lvl5",
+     "Relic_SK_12_1"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Sep",
+    "start": "2026-09-01T00:00:00Z",
+    "end": "2026-10-01T00:00:00Z",
+    "relicIds": [
+     "Relic_14_lvl5",
+     "Relic_S6_37_lvl5",
+     "Relic_S6_52_lvl5",
+     "Relic_SK_12_2"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Oct",
+    "start": "2026-10-01T00:00:00Z",
+    "end": "2026-11-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S6_10_lvl5",
+     "Relic_S7_45_lvl5",
+     "Relic_SK_12_2",
+     "Relic_SK_12_3"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Nov",
+    "start": "2026-11-01T00:00:00Z",
+    "end": "2026-12-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S6_10_lvl5",
+     "Relic_S6_23_lvl5",
+     "Relic_S6_37_lvl5",
+     "Relic_S7_44_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Dec",
+    "start": "2026-12-01T00:00:00Z",
+    "end": "2027-01-01T00:00:00Z",
+    "relicIds": [
+     "Relic_38_lvl5",
+     "Relic_S6_10_lvl5",
+     "Relic_SK_12_2",
+     "Relic_SK_12_3"
+    ]
+   }
+  ],
+  "signatureRelicIds": [
+   "Relic_SK_12_1",
+   "Relic_SK_12_2",
+   "Relic_SK_12_3"
+  ],
+  "raceRelicIds": [
+   "Relic_14",
+   "Relic_2",
+   "Relic_20",
+   "Relic_26",
+   "Relic_32",
+   "Relic_38",
+   "Relic_44",
+   "Relic_50",
+   "Relic_56",
+   "Relic_62",
+   "Relic_68",
+   "Relic_8",
+   "Relic_S6_10",
+   "Relic_S6_23",
+   "Relic_S6_24",
+   "Relic_S6_37",
+   "Relic_S6_38",
+   "Relic_S6_51",
+   "Relic_S6_52",
+   "Relic_S6_9",
+   "Relic_S7_41",
+   "Relic_S7_42",
+   "Relic_S7_43",
+   "Relic_S7_44",
+   "Relic_S7_45",
+   "Relic_S7_46",
+   "Relic_S7_47",
+   "Relic_S7_48",
+   "Relic_S9_41",
+   "Relic_S9_42",
+   "Relic_S9_43",
+   "Relic_S9_44",
+   "Relic_S9_45",
+   "Relic_S9_46",
+   "Relic_S9_47",
+   "Relic_S9_48",
+   "Relic_SK_12_1",
+   "Relic_SK_12_2",
+   "Relic_SK_12_3"
+  ],
+  "emoji": "🐉",
+  "communitySummary": {
+   "identity": "A Devour faction: Dragons eat allies to take their stats, and Death effects spawn new Dragons that carry the power forward.",
+   "winCondition": "Feed weak units to one Dragon until it dominates; Ancestral Noxious Drake replaces itself on death with a new Dragon that inherits part of its DMG.",
+   "positioning": [
+    "Place fodder where it will be eaten and keep the growing Dragon in the back until it is huge.",
+    "Leave free slots: a summon with no empty slot fizzles, and a dying unit frees only its own slot.",
+    "Death-summon chains pair well with Double-Trouble Bjorn from the Neutral dealer.",
+    "One front-line body shields the Dragon you are feeding."
+   ],
+   "source": "community",
+   "sourceUrl": "https://arcanerushed.app",
+   "note": "Written for this guide; strategy opinions, not official text."
+  }
+ },
+ {
+  "route": "mortimer",
+  "name": "Mortimer",
+  "faction": "Undead",
+  "races": [
+   "Undead"
+  ],
+  "neutral": false,
+  "image": "/img/home/dealer/mortimer.webp",
+  "raceIcon": "/img/icons/Race_Undead.webp",
+  "dealerNo": 16,
+  "shopkeeperId": "SK_16",
+  "wikiUrl": "https://wiki.arcanerush.geargames.com/dealer/mortimer",
+  "poolSize": 111,
+  "unitCount": 111,
+  "familyCount": 20,
+  "tierDistribution": {
+   "1": 3,
+   "2": 4,
+   "3": 4,
+   "4": 4,
+   "5": 5
+  },
+  "unitIds": [
+   "SK_16_1_1",
+   "SK_16_1_2",
+   "SK_16_1_3",
+   "SK_16_1_4",
+   "SK_16_1_5",
+   "SK_16_2_1",
+   "SK_16_2_2",
+   "SK_16_2_3",
+   "SK_16_2_4",
+   "SK_16_2_5",
+   "SK_16_3_1",
+   "SK_16_3_2",
+   "SK_16_3_3",
+   "SK_16_3_4",
+   "SK_16_3_5",
+   "SK_16_4_1",
+   "SK_16_4_2",
+   "SK_16_4_3",
+   "SK_16_4_4",
+   "SK_16_4_5",
+   "SK_16_5_1",
+   "SK_16_5_2",
+   "SK_16_5_3",
+   "SK_16_5_4",
+   "SK_16_5_5",
+   "SK_16_6_1",
+   "SK_16_6_2",
+   "SK_16_6_3",
+   "SK_16_6_4",
+   "SK_16_6_5",
+   "SK_16_7_1",
+   "SK_16_7_2",
+   "SK_16_7_3",
+   "SK_16_7_4",
+   "SK_16_7_5",
+   "SK_16_8_1",
+   "SK_16_8_2",
+   "SK_16_8_3",
+   "SK_16_8_4",
+   "SK_16_8_5",
+   "SK_16_9_1",
+   "SK_16_9_2",
+   "SK_16_9_3",
+   "SK_16_9_4",
+   "SK_16_9_5",
+   "SK_16_9_6",
+   "SK_16_10_1",
+   "SK_16_10_2",
+   "SK_16_10_3",
+   "SK_16_10_4",
+   "SK_16_10_5",
+   "SK_16_10_6",
+   "SK_16_11_1",
+   "SK_16_11_2",
+   "SK_16_11_3",
+   "SK_16_11_4",
+   "SK_16_11_5",
+   "SK_16_11_6",
+   "SK_16_12_1",
+   "SK_16_12_2",
+   "SK_16_12_3",
+   "SK_16_12_4",
+   "SK_16_12_5",
+   "SK_16_13_1",
+   "SK_16_13_2",
+   "SK_16_13_3",
+   "SK_16_13_4",
+   "SK_16_13_5",
+   "SK_16_13_6",
+   "SK_16_13_7",
+   "SK_16_14_1",
+   "SK_16_14_2",
+   "SK_16_14_3",
+   "SK_16_14_4",
+   "SK_16_14_5",
+   "SK_16_15_1",
+   "SK_16_15_2",
+   "SK_16_15_3",
+   "SK_16_15_4",
+   "SK_16_15_5",
+   "SK_16_15_6",
+   "SK_16_16_1",
+   "SK_16_16_2",
+   "SK_16_16_3",
+   "SK_16_16_4",
+   "SK_16_16_5",
+   "SK_16_16_6",
+   "SK_16_16_7",
+   "SK_16_17_1",
+   "SK_16_17_2",
+   "SK_16_17_3",
+   "SK_16_17_4",
+   "SK_16_17_5",
+   "SK_16_17_6",
+   "SK_16_17_7",
+   "SK_16_18_1",
+   "SK_16_18_2",
+   "SK_16_18_3",
+   "SK_16_18_4",
+   "SK_16_18_5",
+   "SK_16_18_6",
+   "SK_16_19_1",
+   "SK_16_19_2",
+   "SK_16_19_3",
+   "SK_16_19_4",
+   "SK_16_19_5",
+   "SK_16_20_1",
+   "SK_16_20_2",
+   "SK_16_20_3",
+   "SK_16_20_4",
+   "SK_16_20_5"
+  ],
+  "families": [
+   {
+    "id": "SK_16_1",
+    "versions": [
+     "SK_16_1_1",
+     "SK_16_1_2",
+     "SK_16_1_3",
+     "SK_16_1_4",
+     "SK_16_1_5"
+    ]
+   },
+   {
+    "id": "SK_16_2",
+    "versions": [
+     "SK_16_2_1",
+     "SK_16_2_2",
+     "SK_16_2_3",
+     "SK_16_2_4",
+     "SK_16_2_5"
+    ]
+   },
+   {
+    "id": "SK_16_3",
+    "versions": [
+     "SK_16_3_1",
+     "SK_16_3_2",
+     "SK_16_3_3",
+     "SK_16_3_4",
+     "SK_16_3_5"
+    ]
+   },
+   {
+    "id": "SK_16_4",
+    "versions": [
+     "SK_16_4_1",
+     "SK_16_4_2",
+     "SK_16_4_3",
+     "SK_16_4_4",
+     "SK_16_4_5"
+    ]
+   },
+   {
+    "id": "SK_16_5",
+    "versions": [
+     "SK_16_5_1",
+     "SK_16_5_2",
+     "SK_16_5_3",
+     "SK_16_5_4",
+     "SK_16_5_5"
+    ]
+   },
+   {
+    "id": "SK_16_6",
+    "versions": [
+     "SK_16_6_1",
+     "SK_16_6_2",
+     "SK_16_6_3",
+     "SK_16_6_4",
+     "SK_16_6_5"
+    ]
+   },
+   {
+    "id": "SK_16_7",
+    "versions": [
+     "SK_16_7_1",
+     "SK_16_7_2",
+     "SK_16_7_3",
+     "SK_16_7_4",
+     "SK_16_7_5"
+    ]
+   },
+   {
+    "id": "SK_16_8",
+    "versions": [
+     "SK_16_8_1",
+     "SK_16_8_2",
+     "SK_16_8_3",
+     "SK_16_8_4",
+     "SK_16_8_5"
+    ]
+   },
+   {
+    "id": "SK_16_9",
+    "versions": [
+     "SK_16_9_1",
+     "SK_16_9_2",
+     "SK_16_9_3",
+     "SK_16_9_4",
+     "SK_16_9_5",
+     "SK_16_9_6"
+    ]
+   },
+   {
+    "id": "SK_16_10",
+    "versions": [
+     "SK_16_10_1",
+     "SK_16_10_2",
+     "SK_16_10_3",
+     "SK_16_10_4",
+     "SK_16_10_5",
+     "SK_16_10_6"
+    ]
+   },
+   {
+    "id": "SK_16_11",
+    "versions": [
+     "SK_16_11_1",
+     "SK_16_11_2",
+     "SK_16_11_3",
+     "SK_16_11_4",
+     "SK_16_11_5",
+     "SK_16_11_6"
+    ]
+   },
+   {
+    "id": "SK_16_12",
+    "versions": [
+     "SK_16_12_1",
+     "SK_16_12_2",
+     "SK_16_12_3",
+     "SK_16_12_4",
+     "SK_16_12_5"
+    ]
+   },
+   {
+    "id": "SK_16_13",
+    "versions": [
+     "SK_16_13_1",
+     "SK_16_13_2",
+     "SK_16_13_3",
+     "SK_16_13_4",
+     "SK_16_13_5",
+     "SK_16_13_6",
+     "SK_16_13_7"
+    ]
+   },
+   {
+    "id": "SK_16_14",
+    "versions": [
+     "SK_16_14_1",
+     "SK_16_14_2",
+     "SK_16_14_3",
+     "SK_16_14_4",
+     "SK_16_14_5"
+    ]
+   },
+   {
+    "id": "SK_16_15",
+    "versions": [
+     "SK_16_15_1",
+     "SK_16_15_2",
+     "SK_16_15_3",
+     "SK_16_15_4",
+     "SK_16_15_5",
+     "SK_16_15_6"
+    ]
+   },
+   {
+    "id": "SK_16_16",
+    "versions": [
+     "SK_16_16_1",
+     "SK_16_16_2",
+     "SK_16_16_3",
+     "SK_16_16_4",
+     "SK_16_16_5",
+     "SK_16_16_6",
+     "SK_16_16_7"
+    ]
+   },
+   {
+    "id": "SK_16_17",
+    "versions": [
+     "SK_16_17_1",
+     "SK_16_17_2",
+     "SK_16_17_3",
+     "SK_16_17_4",
+     "SK_16_17_5",
+     "SK_16_17_6",
+     "SK_16_17_7"
+    ]
+   },
+   {
+    "id": "SK_16_18",
+    "versions": [
+     "SK_16_18_1",
+     "SK_16_18_2",
+     "SK_16_18_3",
+     "SK_16_18_4",
+     "SK_16_18_5",
+     "SK_16_18_6"
+    ]
+   },
+   {
+    "id": "SK_16_19",
+    "versions": [
+     "SK_16_19_1",
+     "SK_16_19_2",
+     "SK_16_19_3",
+     "SK_16_19_4",
+     "SK_16_19_5"
+    ]
+   },
+   {
+    "id": "SK_16_20",
+    "versions": [
+     "SK_16_20_1",
+     "SK_16_20_2",
+     "SK_16_20_3",
+     "SK_16_20_4",
+     "SK_16_20_5"
+    ]
+   }
+  ],
+  "summonIds": [
+   "SK_16_21_1",
+   "SK_16_21_2",
+   "SK_16_21_3",
+   "SK_16_21_4",
+   "SK_16_21_5",
+   "SK_16_22_1",
+   "SK_16_22_2",
+   "SK_16_22_3",
+   "SK_16_22_4",
+   "SK_16_22_5",
+   "SK_16_23_1",
+   "SK_16_23_2",
+   "SK_16_23_3",
+   "SK_16_23_4",
+   "SK_16_23_5",
+   "SK_16_24_1",
+   "SK_16_24_2",
+   "SK_16_24_3",
+   "SK_16_24_4",
+   "SK_16_24_5",
+   "SK_16_25_1",
+   "SK_16_25_2",
+   "SK_16_25_3",
+   "SK_16_25_4",
+   "SK_16_25_5",
+   "SK_16_26_1",
+   "SK_16_26_2",
+   "SK_16_26_3",
+   "SK_16_26_4",
+   "SK_16_26_5",
+   "SK_16_27_2"
+  ],
+  "otherIds": [],
+  "spellIds": [],
+  "heroIds": [
+   "Commander_121",
+   "Commander_S8_19",
+   "Commander_139",
+   "Commander_S5_38",
+   "Commander_S9_4",
+   "Commander_14",
+   "Commander_S4_59",
+   "Commander_58",
+   "Commander_S9_22",
+   "Commander_S5_57",
+   "Commander_S7_11",
+   "Commander_S9_11",
+   "Commander_S5_27",
+   "Commander_S7_14",
+   "Commander_S4_39",
+   "Commander_81",
+   "Commander_S6_14",
+   "Commander_S9_23",
+   "Commander_S8_29",
+   "Commander_64",
+   "Commander_S5_54",
+   "Commander_77",
+   "Commander_132",
+   "Commander_S5_16",
+   "Commander_S5_49",
+   "Commander_128",
+   "Commander_18",
+   "Commander_49",
+   "Commander_S6_34",
+   "Commander_10",
+   "Commander_30",
+   "Commander_S6_28",
+   "Commander_S7_38",
+   "Commander_66",
+   "Commander_S8_54",
+   "Commander_32",
+   "Commander_S9_40",
+   "Commander_S5_41"
+  ],
+  "heroCount": 38,
+  "relicIds": [
+   "Relic_S5_19_lvl5",
+   "Relic_S6_14_lvl5",
+   "Relic_S8_5_lvl5",
+   "Relic_SK_16_3"
+  ],
+  "relicRotationId": "Relic_Seasonal_Dec",
+  "relicRotations": [
+   {
+    "id": "Relic_Seasonal_1",
+    "start": "2026-03-28T00:00:00Z",
+    "end": "2026-05-01T12:00:00Z",
+    "relicIds": [
+     "Relic_S6_27_lvl5",
+     "Relic_S6_41_lvl5",
+     "Relic_S6_55_lvl5",
+     "Relic_S9_2_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_May",
+    "start": "2026-05-01T12:00:00Z",
+    "end": "2026-06-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S6_14_lvl5",
+     "Relic_S8_8_lvl5",
+     "Relic_S9_3_lvl5",
+     "Relic_S9_5_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_June",
+    "start": "2026-06-01T00:00:00Z",
+    "end": "2026-07-01T00:00:00Z",
+    "relicIds": [
+     "Relic_12_lvl5",
+     "Relic_36_lvl5",
+     "Relic_S6_56_lvl5",
+     "Relic_S8_5_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_July",
+    "start": "2026-07-01T00:00:00Z",
+    "end": "2026-08-01T00:00:00Z",
+    "relicIds": [
+     "Relic_60_lvl5",
+     "Relic_S5_19_lvl5",
+     "Relic_S8_2_lvl5",
+     "Relic_S8_5_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Aug",
+    "start": "2026-08-01T00:00:00Z",
+    "end": "2026-09-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S6_42_lvl5",
+     "Relic_S6_55_lvl5",
+     "Relic_SK_16_1",
+     "Relic_SK_16_2"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Sep",
+    "start": "2026-09-01T00:00:00Z",
+    "end": "2026-10-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S5_19_lvl5",
+     "Relic_S8_8_lvl5",
+     "Relic_S9_2_lvl5",
+     "Relic_S9_5_lvl5"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Oct",
+    "start": "2026-10-01T00:00:00Z",
+    "end": "2026-11-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S8_5_lvl5",
+     "Relic_S9_2_lvl5",
+     "Relic_SK_16_3",
+     "Relic_SK_16_4"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Nov",
+    "start": "2026-11-01T00:00:00Z",
+    "end": "2026-12-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S6_27_lvl5",
+     "Relic_S6_41_lvl5",
+     "Relic_S6_55_lvl5",
+     "Relic_SK_16_2"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Dec",
+    "start": "2026-12-01T00:00:00Z",
+    "end": "2027-01-01T00:00:00Z",
+    "relicIds": [
+     "Relic_S5_19_lvl5",
+     "Relic_S6_14_lvl5",
+     "Relic_S8_5_lvl5",
+     "Relic_SK_16_3"
+    ]
+   }
+  ],
+  "signatureRelicIds": [
+   "Relic_SK_16_1",
+   "Relic_SK_16_2",
+   "Relic_SK_16_3",
+   "Relic_SK_16_4"
+  ],
+  "raceRelicIds": [
+   "Relic_12",
+   "Relic_18",
+   "Relic_24",
+   "Relic_30",
+   "Relic_36",
+   "Relic_42",
+   "Relic_48",
+   "Relic_54",
+   "Relic_6",
+   "Relic_60",
+   "Relic_66",
+   "Relic_72",
+   "Relic_S5_1",
+   "Relic_S5_16",
+   "Relic_S5_19",
+   "Relic_S5_30",
+   "Relic_S5_36",
+   "Relic_S5_46",
+   "Relic_S5_5",
+   "Relic_S5_8",
+   "Relic_S6_13",
+   "Relic_S6_14",
+   "Relic_S6_27",
+   "Relic_S6_28",
+   "Relic_S6_41",
+   "Relic_S6_42",
+   "Relic_S6_55",
+   "Relic_S6_56",
+   "Relic_S8_1",
+   "Relic_S8_2",
+   "Relic_S8_3",
+   "Relic_S8_4",
+   "Relic_S8_5",
+   "Relic_S8_6",
+   "Relic_S8_7",
+   "Relic_S8_8",
+   "Relic_S9_1",
+   "Relic_S9_2",
+   "Relic_S9_3",
+   "Relic_S9_4",
+   "Relic_S9_5",
+   "Relic_S9_6",
+   "Relic_S9_7",
+   "Relic_S9_8",
+   "Relic_SK_16_1",
+   "Relic_SK_16_2",
+   "Relic_SK_16_3",
+   "Relic_SK_16_4"
+  ],
+  "emoji": "💀",
+  "communitySummary": {
+   "identity": "A death-chain faction: each Undead death buffs all of your Undead, even in the shop and in hand, and Cursed units die after attacking to trigger it on purpose.",
+   "winCondition": "Chain deaths in combat; Baron Von Buffed keeps the chain going because each death brings another Cursed Baron that attacks, dies and buffs again.",
+   "positioning": [
+    "Cursed units go first in the order so their death buff resolves before the rest attacks.",
+    "Keep a durable unit in the back to bank the stacked buffs.",
+    "Zombie builds: keep summoners such as Zombie Spider Mama and Zombie Baron in the back so they live long enough to summon.",
+    "Hurt builds: a unit that hands its stats away on death (Riptide Reaver) should die first; Taunt or Cursed gets it there."
+   ],
+   "source": "community",
+   "sourceUrl": "https://arcanerushed.app",
+   "note": "Written for this guide; strategy opinions, not official text."
+  }
+ },
+ {
+  "route": "fiddle",
+  "name": "Fiddle",
+  "faction": "Goblin",
+  "races": [
+   "Goblin"
+  ],
+  "neutral": false,
+  "image": "/img/home/dealer/fiddle.webp",
+  "raceIcon": "/img/icons/Race_Goblin.webp",
+  "dealerNo": 4,
+  "shopkeeperId": "SK_4",
+  "wikiUrl": "https://wiki.arcanerush.geargames.com/dealer/fiddle",
+  "poolSize": 102,
+  "unitCount": 101,
+  "familyCount": 20,
+  "tierDistribution": {
+   "1": 3,
+   "2": 4,
+   "3": 4,
+   "4": 4,
+   "5": 5
+  },
+  "unitIds": [
+   "SK_4_1_1",
+   "SK_4_1_2",
+   "SK_4_1_3",
+   "SK_4_1_4",
+   "SK_4_1_5",
+   "SK_4_2_1",
+   "SK_4_2_2",
+   "SK_4_2_3",
+   "SK_4_2_4",
+   "SK_4_3_1",
+   "SK_4_3_2",
+   "SK_4_3_3",
+   "SK_4_3_4",
+   "SK_4_3_5",
+   "SK_4_4_1",
+   "SK_4_4_2",
+   "SK_4_4_3",
+   "SK_4_4_4",
+   "SK_4_5_1",
+   "SK_4_5_2",
+   "SK_4_5_3",
+   "SK_4_5_4",
+   "SK_4_6_1",
+   "SK_4_6_2",
+   "SK_4_6_3",
+   "SK_4_6_4",
+   "SK_4_6_5",
+   "SK_4_7_1",
+   "SK_4_7_2",
+   "SK_4_7_3",
+   "SK_4_7_4",
+   "SK_4_7_5",
+   "SK_4_8_1",
+   "SK_4_8_2",
+   "SK_4_8_3",
+   "SK_4_8_4",
+   "SK_4_8_5",
+   "SK_4_9_1",
+   "SK_4_9_2",
+   "SK_4_9_3",
+   "SK_4_9_4",
+   "SK_4_9_5",
+   "SK_4_9_6",
+   "SK_4_10_1",
+   "SK_4_10_2",
+   "SK_4_10_3",
+   "SK_4_10_4",
+   "SK_4_10_5",
+   "SK_4_11_1",
+   "SK_4_11_2",
+   "SK_4_11_3",
+   "SK_4_11_4",
+   "SK_4_12_1",
+   "SK_4_12_2",
+   "SK_4_12_3",
+   "SK_4_12_4",
+   "SK_4_12_5",
+   "SK_4_12_6",
+   "SK_4_13_1",
+   "SK_4_13_2",
+   "SK_4_13_3",
+   "SK_4_13_4",
+   "SK_4_13_5",
+   "SK_4_14_1",
+   "SK_4_14_2",
+   "SK_4_14_3",
+   "SK_4_14_4",
+   "SK_4_14_5",
+   "SK_4_15_1",
+   "SK_4_15_2",
+   "SK_4_15_3",
+   "SK_4_15_4",
+   "SK_4_16_1",
+   "SK_4_16_2",
+   "SK_4_16_3",
+   "SK_4_16_4",
+   "SK_4_16_5",
+   "SK_4_16_6",
+   "SK_4_17_1",
+   "SK_4_17_2",
+   "SK_4_17_3",
+   "SK_4_17_4",
+   "SK_4_17_5",
+   "SK_4_17_6",
+   "SK_4_18_1",
+   "SK_4_18_2",
+   "SK_4_18_3",
+   "SK_4_18_4",
+   "SK_4_18_5",
+   "SK_4_18_6",
+   "SK_4_19_1",
+   "SK_4_19_2",
+   "SK_4_19_3",
+   "SK_4_19_4",
+   "SK_4_19_5",
+   "SK_4_19_6",
+   "SK_4_19_7",
+   "SK_4_20_1",
+   "SK_4_20_2",
+   "SK_4_20_3",
+   "SK_4_20_4"
+  ],
+  "families": [
+   {
+    "id": "SK_4_1",
+    "versions": [
+     "SK_4_1_1",
+     "SK_4_1_2",
+     "SK_4_1_3",
+     "SK_4_1_4",
+     "SK_4_1_5"
+    ]
+   },
+   {
+    "id": "SK_4_2",
+    "versions": [
+     "SK_4_2_1",
+     "SK_4_2_2",
+     "SK_4_2_3",
+     "SK_4_2_4"
+    ]
+   },
+   {
+    "id": "SK_4_3",
+    "versions": [
+     "SK_4_3_1",
+     "SK_4_3_2",
+     "SK_4_3_3",
+     "SK_4_3_4",
+     "SK_4_3_5"
+    ]
+   },
+   {
+    "id": "SK_4_4",
+    "versions": [
+     "SK_4_4_1",
+     "SK_4_4_2",
+     "SK_4_4_3",
+     "SK_4_4_4"
+    ]
+   },
+   {
+    "id": "SK_4_5",
+    "versions": [
+     "SK_4_5_1",
+     "SK_4_5_2",
+     "SK_4_5_3",
+     "SK_4_5_4"
+    ]
+   },
+   {
+    "id": "SK_4_6",
+    "versions": [
+     "SK_4_6_1",
+     "SK_4_6_2",
+     "SK_4_6_3",
+     "SK_4_6_4",
+     "SK_4_6_5"
+    ]
+   },
+   {
+    "id": "SK_4_7",
+    "versions": [
+     "SK_4_7_1",
+     "SK_4_7_2",
+     "SK_4_7_3",
+     "SK_4_7_4",
+     "SK_4_7_5"
+    ]
+   },
+   {
+    "id": "SK_4_8",
+    "versions": [
+     "SK_4_8_1",
+     "SK_4_8_2",
+     "SK_4_8_3",
+     "SK_4_8_4",
+     "SK_4_8_5"
+    ]
+   },
+   {
+    "id": "SK_4_9",
+    "versions": [
+     "SK_4_9_1",
+     "SK_4_9_2",
+     "SK_4_9_3",
+     "SK_4_9_4",
+     "SK_4_9_5",
+     "SK_4_9_6"
+    ]
+   },
+   {
+    "id": "SK_4_10",
+    "versions": [
+     "SK_4_10_1",
+     "SK_4_10_2",
+     "SK_4_10_3",
+     "SK_4_10_4",
+     "SK_4_10_5"
+    ]
+   },
+   {
+    "id": "SK_4_11",
+    "versions": [
+     "SK_4_11_1",
+     "SK_4_11_2",
+     "SK_4_11_3",
+     "SK_4_11_4"
+    ]
+   },
+   {
+    "id": "SK_4_12",
+    "versions": [
+     "SK_4_12_1",
+     "SK_4_12_2",
+     "SK_4_12_3",
+     "SK_4_12_4",
+     "SK_4_12_5",
+     "SK_4_12_6"
+    ]
+   },
+   {
+    "id": "SK_4_13",
+    "versions": [
+     "SK_4_13_1",
+     "SK_4_13_2",
+     "SK_4_13_3",
+     "SK_4_13_4",
+     "SK_4_13_5"
+    ]
+   },
+   {
+    "id": "SK_4_14",
+    "versions": [
+     "SK_4_14_1",
+     "SK_4_14_2",
+     "SK_4_14_3",
+     "SK_4_14_4",
+     "SK_4_14_5"
+    ]
+   },
+   {
+    "id": "SK_4_15",
+    "versions": [
+     "SK_4_15_1",
+     "SK_4_15_2",
+     "SK_4_15_3",
+     "SK_4_15_4"
+    ]
+   },
+   {
+    "id": "SK_4_16",
+    "versions": [
+     "SK_4_16_1",
+     "SK_4_16_2",
+     "SK_4_16_3",
+     "SK_4_16_4",
+     "SK_4_16_5",
+     "SK_4_16_6"
+    ]
+   },
+   {
+    "id": "SK_4_17",
+    "versions": [
+     "SK_4_17_1",
+     "SK_4_17_2",
+     "SK_4_17_3",
+     "SK_4_17_4",
+     "SK_4_17_5",
+     "SK_4_17_6"
+    ]
+   },
+   {
+    "id": "SK_4_18",
+    "versions": [
+     "SK_4_18_1",
+     "SK_4_18_2",
+     "SK_4_18_3",
+     "SK_4_18_4",
+     "SK_4_18_5",
+     "SK_4_18_6"
+    ]
+   },
+   {
+    "id": "SK_4_19",
+    "versions": [
+     "SK_4_19_1",
+     "SK_4_19_2",
+     "SK_4_19_3",
+     "SK_4_19_4",
+     "SK_4_19_5",
+     "SK_4_19_6",
+     "SK_4_19_7"
+    ]
+   },
+   {
+    "id": "SK_4_20",
+    "versions": [
+     "SK_4_20_1",
+     "SK_4_20_2",
+     "SK_4_20_3",
+     "SK_4_20_4"
+    ]
+   }
+  ],
+  "summonIds": [
+   "SK_4_21_1"
+  ],
+  "otherIds": [
+   "SK_4_21_2",
+   "SK_4_21_3",
+   "SK_4_21_4"
+  ],
+  "spellIds": [],
+  "heroIds": [
+   "Commander_S7_15",
+   "Commander_SK_4_1",
+   "Commander_S7_22",
+   "Commander_S7_7",
+   "Commander_145",
+   "Commander_46",
+   "Commander_S9_6",
+   "Commander_S6_6",
+   "Commander_82",
+   "Commander_S4_47",
+   "Commander_S8_13",
+   "Commander_36",
+   "Commander_S6_24",
+   "Commander_117",
+   "Commander_144",
+   "Commander_S4_56",
+   "Commander_S9_24",
+   "Commander_2",
+   "Commander_S5_5",
+   "Commander_22",
+   "Commander_48",
+   "Commander_19",
+   "Commander_S4_28",
+   "Commander_60",
+   "Commander_S4_20",
+   "Commander_133",
+   "Commander_S4_4",
+   "Commander_S4_15",
+   "Commander_35",
+   "Commander_S8_56",
+   "Commander_S9_47"
+  ],
+  "heroCount": 31,
+  "relicIds": [
+   "Relic_SK_4_1",
+   "Relic_SK_4_3",
+   "Relic_SK_4_4",
+   "Relic_SK_4_6"
+  ],
+  "relicRotationId": "Relic_Seasonal_Dec",
+  "relicRotations": [
+   {
+    "id": "Relic_Seasonal_June",
+    "start": "2026-06-01T00:00:00Z",
+    "end": "2026-07-01T00:00:00Z",
+    "relicIds": [
+     "Relic_SK_4_1",
+     "Relic_SK_4_2",
+     "Relic_SK_4_3",
+     "Relic_SK_4_4"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_July",
+    "start": "2026-07-01T00:00:00Z",
+    "end": "2026-08-01T00:00:00Z",
+    "relicIds": [
+     "Relic_SK_4_1",
+     "Relic_SK_4_5",
+     "Relic_SK_4_6",
+     "Relic_SK_4_7"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Aug",
+    "start": "2026-08-01T00:00:00Z",
+    "end": "2026-09-01T00:00:00Z",
+    "relicIds": [
+     "Relic_SK_4_3",
+     "Relic_SK_4_6",
+     "Relic_SK_4_7",
+     "Relic_SK_4_8"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Sep",
+    "start": "2026-09-01T00:00:00Z",
+    "end": "2026-10-01T00:00:00Z",
+    "relicIds": [
+     "Relic_SK_4_1",
+     "Relic_SK_4_5",
+     "Relic_SK_4_9",
+     "Relic_SK_4_10"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Oct",
+    "start": "2026-10-01T00:00:00Z",
+    "end": "2026-11-01T00:00:00Z",
+    "relicIds": [
+     "Relic_SK_4_3",
+     "Relic_SK_4_4",
+     "Relic_SK_4_8",
+     "Relic_SK_4_9"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Nov",
+    "start": "2026-11-01T00:00:00Z",
+    "end": "2026-12-01T00:00:00Z",
+    "relicIds": [
+     "Relic_SK_4_1",
+     "Relic_SK_4_5",
+     "Relic_SK_4_9",
+     "Relic_SK_4_10"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Dec",
+    "start": "2026-12-01T00:00:00Z",
+    "end": "2027-01-01T00:00:00Z",
+    "relicIds": [
+     "Relic_SK_4_1",
+     "Relic_SK_4_3",
+     "Relic_SK_4_4",
+     "Relic_SK_4_6"
+    ]
+   }
+  ],
+  "signatureRelicIds": [
+   "Relic_SK_4_1",
+   "Relic_SK_4_2",
+   "Relic_SK_4_3",
+   "Relic_SK_4_4",
+   "Relic_SK_4_5",
+   "Relic_SK_4_6",
+   "Relic_SK_4_7",
+   "Relic_SK_4_8",
+   "Relic_SK_4_9",
+   "Relic_SK_4_10"
+  ],
+  "raceRelicIds": [
+   "Relic_SK_4_1",
+   "Relic_SK_4_10",
+   "Relic_SK_4_2",
+   "Relic_SK_4_3",
+   "Relic_SK_4_4",
+   "Relic_SK_4_5",
+   "Relic_SK_4_6",
+   "Relic_SK_4_7",
+   "Relic_SK_4_8",
+   "Relic_SK_4_9"
+  ],
+  "emoji": "🎲",
+  "communitySummary": {
+   "identity": "A Trap and sabotage faction: Goblins summon Traps that punish attackers, recycle them with Revive, and use Confused and Poisoned to hurt the enemy line.",
+   "winCondition": "Build a front of Reviving Traps boosted by Apex Dodo, while Confused and Poisoned wear the enemy down.",
+   "positioning": [
+    "Traps only work when they are attacked, so they belong in the front row.",
+    "Confused and Poisoned debuffers can sit behind the Trap wall.",
+    "With the Naughty Spanker relic, a Death summoner such as a golden Prize-Winning Shroomer in the front-left slot is destroyed at Kickstart and its Death effect fires."
+   ],
+   "source": "community",
+   "sourceUrl": "https://arcanerushed.app",
+   "note": "Written for this guide; strategy opinions, not official text."
+  }
+ },
+ {
+  "route": "elyra",
+  "name": "Elyra",
+  "faction": "Arcanist",
+  "races": [
+   "Arcanist"
+  ],
+  "neutral": false,
+  "image": "/img/home/dealer/elyra.webp",
+  "raceIcon": "/img/icons/Race_Arcanist.webp",
+  "dealerNo": 17,
+  "shopkeeperId": "SK_17",
+  "wikiUrl": "https://wiki.arcanerush.geargames.com/dealer/elyra",
+  "poolSize": 100,
+  "unitCount": 100,
+  "familyCount": 20,
+  "tierDistribution": {
+   "1": 3,
+   "2": 4,
+   "3": 4,
+   "4": 4,
+   "5": 5
+  },
+  "unitIds": [
+   "SK_17_1_1",
+   "SK_17_1_2",
+   "SK_17_1_3",
+   "SK_17_1_4",
+   "SK_17_1_5",
+   "SK_17_2_1",
+   "SK_17_2_2",
+   "SK_17_2_3",
+   "SK_17_2_4",
+   "SK_17_2_5",
+   "SK_17_3_1",
+   "SK_17_3_2",
+   "SK_17_3_3",
+   "SK_17_3_4",
+   "SK_17_3_5",
+   "SK_17_4_1",
+   "SK_17_4_2",
+   "SK_17_4_3",
+   "SK_17_4_4",
+   "SK_17_4_5",
+   "SK_17_5_1",
+   "SK_17_5_2",
+   "SK_17_5_3",
+   "SK_17_5_4",
+   "SK_17_5_5",
+   "SK_17_6_1",
+   "SK_17_6_2",
+   "SK_17_6_3",
+   "SK_17_6_4",
+   "SK_17_6_5",
+   "SK_17_7_1",
+   "SK_17_7_2",
+   "SK_17_7_3",
+   "SK_17_7_4",
+   "SK_17_7_5",
+   "SK_17_8_1",
+   "SK_17_8_2",
+   "SK_17_8_3",
+   "SK_17_8_4",
+   "SK_17_8_5",
+   "SK_17_9_1",
+   "SK_17_9_2",
+   "SK_17_9_3",
+   "SK_17_9_4",
+   "SK_17_9_5",
+   "SK_17_10_1",
+   "SK_17_10_2",
+   "SK_17_10_3",
+   "SK_17_10_4",
+   "SK_17_10_5",
+   "SK_17_11_1",
+   "SK_17_11_2",
+   "SK_17_11_3",
+   "SK_17_11_4",
+   "SK_17_11_5",
+   "SK_17_12_1",
+   "SK_17_12_2",
+   "SK_17_12_3",
+   "SK_17_12_4",
+   "SK_17_12_5",
+   "SK_17_13_1",
+   "SK_17_13_2",
+   "SK_17_13_3",
+   "SK_17_13_4",
+   "SK_17_13_5",
+   "SK_17_14_1",
+   "SK_17_14_2",
+   "SK_17_14_3",
+   "SK_17_14_4",
+   "SK_17_14_5",
+   "SK_17_15_2",
+   "SK_17_15_3",
+   "SK_17_15_4",
+   "SK_17_15_5",
+   "SK_17_15_6",
+   "SK_17_16_1",
+   "SK_17_16_2",
+   "SK_17_16_3",
+   "SK_17_16_4",
+   "SK_17_16_5",
+   "SK_17_17_1",
+   "SK_17_17_2",
+   "SK_17_17_3",
+   "SK_17_17_4",
+   "SK_17_17_5",
+   "SK_17_18_1",
+   "SK_17_18_2",
+   "SK_17_18_3",
+   "SK_17_18_4",
+   "SK_17_18_5",
+   "SK_17_19_1",
+   "SK_17_19_2",
+   "SK_17_19_3",
+   "SK_17_19_4",
+   "SK_17_19_5",
+   "SK_17_20_1",
+   "SK_17_20_2",
+   "SK_17_20_3",
+   "SK_17_20_4",
+   "SK_17_20_5"
+  ],
+  "families": [
+   {
+    "id": "SK_17_1",
+    "versions": [
+     "SK_17_1_1",
+     "SK_17_1_2",
+     "SK_17_1_3",
+     "SK_17_1_4",
+     "SK_17_1_5"
+    ]
+   },
+   {
+    "id": "SK_17_2",
+    "versions": [
+     "SK_17_2_1",
+     "SK_17_2_2",
+     "SK_17_2_3",
+     "SK_17_2_4",
+     "SK_17_2_5"
+    ]
+   },
+   {
+    "id": "SK_17_3",
+    "versions": [
+     "SK_17_3_1",
+     "SK_17_3_2",
+     "SK_17_3_3",
+     "SK_17_3_4",
+     "SK_17_3_5"
+    ]
+   },
+   {
+    "id": "SK_17_4",
+    "versions": [
+     "SK_17_4_1",
+     "SK_17_4_2",
+     "SK_17_4_3",
+     "SK_17_4_4",
+     "SK_17_4_5"
+    ]
+   },
+   {
+    "id": "SK_17_5",
+    "versions": [
+     "SK_17_5_1",
+     "SK_17_5_2",
+     "SK_17_5_3",
+     "SK_17_5_4",
+     "SK_17_5_5"
+    ]
+   },
+   {
+    "id": "SK_17_6",
+    "versions": [
+     "SK_17_6_1",
+     "SK_17_6_2",
+     "SK_17_6_3",
+     "SK_17_6_4",
+     "SK_17_6_5"
+    ]
+   },
+   {
+    "id": "SK_17_7",
+    "versions": [
+     "SK_17_7_1",
+     "SK_17_7_2",
+     "SK_17_7_3",
+     "SK_17_7_4",
+     "SK_17_7_5"
+    ]
+   },
+   {
+    "id": "SK_17_8",
+    "versions": [
+     "SK_17_8_1",
+     "SK_17_8_2",
+     "SK_17_8_3",
+     "SK_17_8_4",
+     "SK_17_8_5"
+    ]
+   },
+   {
+    "id": "SK_17_9",
+    "versions": [
+     "SK_17_9_1",
+     "SK_17_9_2",
+     "SK_17_9_3",
+     "SK_17_9_4",
+     "SK_17_9_5"
+    ]
+   },
+   {
+    "id": "SK_17_10",
+    "versions": [
+     "SK_17_10_1",
+     "SK_17_10_2",
+     "SK_17_10_3",
+     "SK_17_10_4",
+     "SK_17_10_5"
+    ]
+   },
+   {
+    "id": "SK_17_11",
+    "versions": [
+     "SK_17_11_1",
+     "SK_17_11_2",
+     "SK_17_11_3",
+     "SK_17_11_4",
+     "SK_17_11_5"
+    ]
+   },
+   {
+    "id": "SK_17_12",
+    "versions": [
+     "SK_17_12_1",
+     "SK_17_12_2",
+     "SK_17_12_3",
+     "SK_17_12_4",
+     "SK_17_12_5"
+    ]
+   },
+   {
+    "id": "SK_17_13",
+    "versions": [
+     "SK_17_13_1",
+     "SK_17_13_2",
+     "SK_17_13_3",
+     "SK_17_13_4",
+     "SK_17_13_5"
+    ]
+   },
+   {
+    "id": "SK_17_14",
+    "versions": [
+     "SK_17_14_1",
+     "SK_17_14_2",
+     "SK_17_14_3",
+     "SK_17_14_4",
+     "SK_17_14_5"
+    ]
+   },
+   {
+    "id": "SK_17_15",
+    "versions": [
+     "SK_17_15_2",
+     "SK_17_15_3",
+     "SK_17_15_4",
+     "SK_17_15_5",
+     "SK_17_15_6"
+    ]
+   },
+   {
+    "id": "SK_17_16",
+    "versions": [
+     "SK_17_16_1",
+     "SK_17_16_2",
+     "SK_17_16_3",
+     "SK_17_16_4",
+     "SK_17_16_5"
+    ]
+   },
+   {
+    "id": "SK_17_17",
+    "versions": [
+     "SK_17_17_1",
+     "SK_17_17_2",
+     "SK_17_17_3",
+     "SK_17_17_4",
+     "SK_17_17_5"
+    ]
+   },
+   {
+    "id": "SK_17_18",
+    "versions": [
+     "SK_17_18_1",
+     "SK_17_18_2",
+     "SK_17_18_3",
+     "SK_17_18_4",
+     "SK_17_18_5"
+    ]
+   },
+   {
+    "id": "SK_17_19",
+    "versions": [
+     "SK_17_19_1",
+     "SK_17_19_2",
+     "SK_17_19_3",
+     "SK_17_19_4",
+     "SK_17_19_5"
+    ]
+   },
+   {
+    "id": "SK_17_20",
+    "versions": [
+     "SK_17_20_1",
+     "SK_17_20_2",
+     "SK_17_20_3",
+     "SK_17_20_4",
+     "SK_17_20_5"
+    ]
+   }
+  ],
+  "summonIds": [],
+  "otherIds": [],
+  "spellIds": [
+   "SK_17_2_1_FS",
+   "SK_17_2_2_FS",
+   "SK_17_2_3_FS",
+   "SK_17_2_4_FS",
+   "SK_17_2_5_FS",
+   "SK_17_4_1_FS",
+   "SK_17_4_2_FS",
+   "SK_17_4_3_FS",
+   "SK_17_4_4_FS",
+   "SK_17_4_5_FS",
+   "SK_17_7_1_FS",
+   "SK_17_7_2_FS",
+   "SK_17_7_3_FS",
+   "SK_17_7_4_FS",
+   "SK_17_7_5_FS",
+   "SK_17_11_1_FS",
+   "SK_17_11_2_FS",
+   "SK_17_11_3_FS",
+   "SK_17_11_4_FS",
+   "SK_17_11_5_FS",
+   "SK_17_14_1_FS",
+   "SK_17_14_2_FS",
+   "SK_17_14_3_FS",
+   "SK_17_14_4_FS",
+   "SK_17_14_5_FS",
+   "SK_17_15_2_FS",
+   "SK_17_15_3_FS",
+   "SK_17_15_4_FS",
+   "SK_17_15_5_FS",
+   "SK_17_15_6_FS",
+   "SK_17_20_1_FS",
+   "SK_17_20_2_FS",
+   "SK_17_20_3_FS",
+   "SK_17_20_4_FS",
+   "SK_17_20_5_FS"
+  ],
+  "heroIds": [
+   "Commander_SK_17_28",
+   "Commander_SK_17_31",
+   "Commander_SK_17_29",
+   "Commander_SK_17_30",
+   "Commander_SK_17_26",
+   "Commander_SK_17_27",
+   "Commander_SK_17_21",
+   "Commander_SK_17_22",
+   "Commander_SK_17_19",
+   "Commander_SK_17_18",
+   "Commander_SK_17_25",
+   "Commander_SK_17_23",
+   "Commander_SK_17_16",
+   "Commander_SK_17_20",
+   "Commander_SK_17_17",
+   "Commander_SK_17_24",
+   "Commander_SK_17_8",
+   "Commander_SK_17_10",
+   "Commander_SK_17_15",
+   "Commander_SK_17_13",
+   "Commander_SK_17_12",
+   "Commander_SK_17_6",
+   "Commander_SK_17_14",
+   "Commander_SK_17_7",
+   "Commander_SK_17_11",
+   "Commander_SK_17_9",
+   "Commander_SK_17_5",
+   "Commander_SK_17_4",
+   "Commander_SK_17_1",
+   "Commander_SK_17_3",
+   "Commander_SK_17_2"
+  ],
+  "heroCount": 31,
+  "relicIds": [
+   "Relic_SK_17_1",
+   "Relic_SK_17_2",
+   "Relic_SK_17_3",
+   "Relic_SK_17_4"
+  ],
+  "relicRotationId": "Relic_Seasonal_Dec",
+  "relicRotations": [
+   {
+    "id": "Relic_Seasonal_Nov",
+    "start": "2026-11-01T00:00:00Z",
+    "end": "2026-12-01T00:00:00Z",
+    "relicIds": [
+     "Relic_SK_17_1",
+     "Relic_SK_17_2",
+     "Relic_SK_17_3",
+     "Relic_SK_17_4"
+    ]
+   },
+   {
+    "id": "Relic_Seasonal_Dec",
+    "start": "2026-12-01T00:00:00Z",
+    "end": "2027-01-01T00:00:00Z",
+    "relicIds": [
+     "Relic_SK_17_1",
+     "Relic_SK_17_2",
+     "Relic_SK_17_3",
+     "Relic_SK_17_4"
+    ]
+   }
+  ],
+  "signatureRelicIds": [
+   "Relic_SK_17_1",
+   "Relic_SK_17_2",
+   "Relic_SK_17_3",
+   "Relic_SK_17_4"
+  ],
+  "raceRelicIds": [
+   "Relic_SK_17_1",
+   "Relic_SK_17_2",
+   "Relic_SK_17_3",
+   "Relic_SK_17_4"
+  ],
+  "emoji": "📖",
+  "communitySummary": {
+   "identity": "A spell-casting faction: Focus units hand you their Focus Spell when played and again at each Start Turn, and casting spells feeds Channel (X) and spell-count payoffs.",
+   "winCondition": "Cast as many Focus Spells per turn as you can: Spellweaver Beatrix and Harmonic Astrolabe repeat their buffs per cast, Core-Crystal Astrolabe makes casts permanent, and Strix and Auraweaver grow with spells cast this game.",
+   "positioning": [
+    "Piercing hits every enemy in the target's column, so aim Strix, Talos and Lightweaver Ambrose where enemies line up.",
+    "Row buffers want their payoff and its targets in the same row.",
+    "Taunt Talos and Binder Ambrose hold the front; Seeker and August Ambrose pass DMG to your weakest unit, so keep that unit worth buffing."
+   ],
+   "source": "community",
+   "sourceUrl": "https://arcanerushed.app",
+   "note": "Written for this guide; strategy opinions, not official text."
+  }
+ }
+]

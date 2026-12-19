@@ -1,0 +1,3970 @@
+{
+ "dealer": "saya",
+ "faction": "Ninja",
+ "asOfSeason": 9,
+ "summary": "Saya's Ninjas win by summoning units in the middle of combat: every Ambush entry, Death summon, hand pull or Capture release fires payoffs that make the board permanently bigger (Shuriken Savant +6/+6 to allies per Ninja summoned, Nightclaw Posse +8/+8 per summon at End Turn, Saya's Fist, Sensei Oni-chan, Iron-Grip Ambushido). The three combo axes are summon count (Waylayer Lotus, Straw Hat Outcast, Purr-fect Phantom, Front-loaded Shadybunny with Personal Trainer), Ambush stacking (Whirling Raijin, Iron-Grip Ambushido, Shinobro Alliance, Saya's Deep-Squat Disciple, Oni Spirit captures) and the hand carry (Kunoichi Twinblade kept in hand and copied onto the board by Scarlet Ruse and Kabukingpin).",
+ "triggers": [
+  {
+   "trigger": "Ambush",
+   "enablers": [
+    "Purr-fect Phantom",
+    "Tekko Master",
+    "Phantom",
+    "Phantom Call",
+    "Phantom High-Five",
+    "Phantom Invoker",
+    "Phantom Strike",
+    "Straw Hat Outcast",
+    "Waylayer",
+    "Hidden Waylayer",
+    "Waylayer Acolyte",
+    "Waylayer Lotus",
+    "Kabukiller",
+    "Kabuslayer",
+    "Kabuboss",
+    "Kabutitan",
+    "Kabukingpin",
+    "Scarlet Ruse",
+    "Descending Nightclaw",
+    "Shadybunny Paragon",
+    "Saya's Deep-Squat Disciple",
+    "Saya's Push-Up Prodigy",
+    "Tekko Assassin",
+    "Tekko Infiltrator",
+    "Tekko Reaper",
+    "Tekko Phantom",
+    "Intrepid Kunoichi",
+    "Personal Trainer",
+    "Front-loaded Shadybunny",
+    "Flex-Appeal Shadybunny",
+    "Drop-Set Tekko",
+    "Plate-Stacker Tekko",
+    "Gym-Rat Shuriken",
+    "Gladiator Drak",
+    "Yaguchi Oota",
+    "Oni Spirit",
+    "Trojan Shapeshifter"
+   ],
+   "payoffs": [
+    "Kunoichi Twinblade",
+    "Whirling Raijin",
+    "Shinobro Alliance",
+    "She-nobi Elite",
+    "Skilled She-nobi",
+    "She-nobi Operative",
+    "Zen Protocol",
+    "Zen Script",
+    "Zen Code",
+    "Shadybunny Alpha",
+    "Prime Shadybunny",
+    "Shadybunny",
+    "Shadybunny Paragon",
+    "Saya's Shadow",
+    "Saya's Disciple",
+    "Saya's Harbinger",
+    "Saya's Chosen",
+    "Saya's Deep-Squat Disciple",
+    "Saya's Push-Up Prodigy",
+    "Purr-fect Phantom",
+    "Purr-fect Ninja",
+    "Purr-fect Infiltrator",
+    "Purr-fect Asssassin",
+    "Purr-fect Maven",
+    "Straw Hat Ronin",
+    "Ambushido Ripple",
+    "Ambushido Skimmer",
+    "Ambushido Echo",
+    "Ambushido Aftershock",
+    "Raijin Thunder",
+    "Shuriken Thrower",
+    "Shuriken Volley",
+    "Shuriken Offering",
+    "Shuriken Rising",
+    "Gym-Rat Shuriken",
+    "Jade Kunoichi",
+    "Emerald Kunoichi",
+    "Flawless Kunoichi",
+    "Intrepid Kunoichi",
+    "Tekko Master",
+    "Personal Trainer",
+    "Iron-Grip Ambushido"
+   ],
+   "notes": "Ambush fires only when the unit is SUMMONED in combat, never when you play it from the shop. Sources: hand pulls (Phantom, Kabu, Tekko, Gladiator Drak), self-deploy from hand (Purr-fect Phantom, Tekko Master), 'Summon a Ninja with Ambush' Death/Kickstart effects (Waylayer, Straw Hat Outcast), copies (Scarlet Ruse, Kabukingpin, Personal Trainer) and Capture releases (Oni Spirit, Drop-Set Tekko, Gym-Rat Shuriken, Trojan Shapeshifter). Kabuslayer/Kabuboss/Kabutitan pick the HIGHEST-DMG Ninja in hand. Iron-Grip Ambushido counts Ambush triggers; Whirling Raijin counts Ambush UNITS in hand and on board."
+  },
+  {
+   "trigger": "Summon (Ongoing)",
+   "enablers": [
+    "Waylayer Lotus",
+    "Straw Hat Outcast",
+    "Straw Hat Warrior",
+    "Straw Hat Wanderer",
+    "Purr-fect Phantom",
+    "Shanubros",
+    "Phantom Strike",
+    "Scarlet Echo",
+    "Intrepid Kunoichi",
+    "Front-loaded Shadybunny",
+    "Personal Trainer",
+    "Tekko Infiltrator",
+    "Yaguchi Oota",
+    "Oni Spirit",
+    "Double-Trouble Bjorn",
+    "Dogsitter"
+   ],
+   "payoffs": [
+    "Shuriken Savant",
+    "Saya's Fist",
+    "Sensei Oni-chan",
+    "Mentor Oni-chan",
+    "Leaping Oni-chan",
+    "Oni-chan",
+    "Tempest Oni-chan",
+    "Nightclaw Posse",
+    "Lurking Nightclaw",
+    "Nightclaw",
+    "Shinobro Gang",
+    "Shanubros",
+    "Waylayer Vanguard",
+    "Raijin Warrior",
+    "Raijin Spark",
+    "Raijin Surge",
+    "Lady Snowshade",
+    "Master Owlbert",
+    "Tekko-sama",
+    "Jingle-Go-Round",
+    "Keychain Kunai"
+   ],
+   "notes": "Read each payoff's wording: 'a Ninja is summoned' (Shuriken Savant, Saya's Fist, Tempest Oni-chan), 'you summon a Ninja' (Sensei Oni-chan, Raijin Warrior/Surge) and 'each Ninja you summoned' (Nightclaw family) ignore Neutral Doggos; 'you summon a unit' (Oni-chan, Leaping/Mentor Oni-chan, Shinobro Gang, Shanubros, Waylayer Vanguard, Lady Snowshade, Master Owlbert) count anything. Only Savant, Fist and Sensei's improvement are explicitly permanent; Posse's End Turn buff is a Recruit-phase gain, so it is permanent too. Wording lawyer: 'a Ninja is summoned' (Savant, Fist, Tempest) and Iron-Grip's 'When a Ninja attacks' are passive and don't say 'you' or 'your'; in a Saya mirror they may also count the enemy's Ninjas (untested). In-combat gains are temporary unless the card says permanently (official Game Terminology): Leaping/Mentor Oni-chan, Shinobro Gang and Waylayer Vanguard buffs reset after the fight. Jingle-Go-Round is a dealer spell, drawn only in Clan War prep runs and Gauntlet (not in standard runs)."
+  },
+  {
+   "trigger": "Kickstart",
+   "enablers": [
+    "Cool Boots",
+    "Temporal Catalyst",
+    "Vengeful Shakka"
+   ],
+   "payoffs": [
+    "Waylayer Lotus",
+    "Phantom",
+    "Phantom Call",
+    "Phantom Invoker",
+    "Phantom Strike",
+    "Shanubros",
+    "Shinobros",
+    "Shinobro Crew",
+    "Pouncing Nightclaw",
+    "Shadybunny Haretrigger",
+    "Front-loaded Shadybunny",
+    "Flex-Appeal Shadybunny",
+    "Tekko Assassin",
+    "Tekko Reaper",
+    "Time-Tested Shade",
+    "Sudden Shade",
+    "Ephemeral Shade",
+    "Rin Shadowstrike",
+    "Vargul Boneweaver",
+    "Gladiator Drak",
+    "Crimson Hayate",
+    "Kenshin Oniblade",
+    "Gai Ozaki",
+    "Oni Spirit"
+   ],
+   "notes": "Kickstart fires at the start of every combat in slot order 1 to 6. Put a unit that creates summons or captures BEFORE (left of) the units that react. In Clan War a defense team's Kickstart only fires against its first attacker, so defense teams should lean on permanent and End Turn buffs (Savant, Iron-Grip, Posse, Alliance). Cool Boots and Temporal Catalyst are dealer spells, drawn only in Clan War prep runs and Gauntlet (not in standard runs)."
+  },
+  {
+   "trigger": "Death",
+   "enablers": [
+    "Double-Trouble Bjorn",
+    "Booker Bjorn",
+    "Triggered Demise",
+    "Cursed Heartstone",
+    "Countess Rinako",
+    "Ambushido Echo",
+    "Charging Unity",
+    "Kabukingpin",
+    "Lady Snowshade"
+   ],
+   "payoffs": [
+    "Waylayer Lotus",
+    "Waylayer",
+    "Hidden Waylayer",
+    "Waylayer Acolyte",
+    "Straw Hat Outcast",
+    "Straw Hat",
+    "Straw Hat Wanderer",
+    "Straw Hat Warrior",
+    "Straw Hat Ronin",
+    "Kabukiller",
+    "Kabuslayer",
+    "Kabuboss",
+    "Kabutitan",
+    "Kabukingpin",
+    "Scarlet Ruse",
+    "Scarlet Echo",
+    "Phantom High-Five",
+    "Phantom Invoker",
+    "She-nobi Operative",
+    "Ambushido",
+    "Ambushido Ripple",
+    "Ambushido Skimmer",
+    "Ambushido Aftershock",
+    "Shinobro Crew",
+    "Raijin Thunder",
+    "Descending Nightclaw",
+    "Shadybunny Paragon",
+    "Saya's Deep-Squat Disciple",
+    "Saya's Push-Up Prodigy",
+    "Tekko Assassin",
+    "Tekko Infiltrator",
+    "Tekko Reaper"
+   ],
+   "notes": "Saya's Death units mostly SUMMON, so every death is also a summon trigger. Taunt (Kabukingpin, Lady Snowshade summons) decides who dies first. Revive (Countess Rinako on the first death, Ambushido Echo, Charging Unity, plus the dealer spell Cursed Heartstone on a random ally in Clan War prep runs and Gauntlet) makes a Death unit die twice. The dealer spell Triggered Demise (Clan War prep runs and Gauntlet only) used in Recruit gives the Death effect without combat (no Ambush)."
+  },
+  {
+   "trigger": "Play",
+   "enablers": [
+    "Undercover Mastermind",
+    "Undercover Collector",
+    "Black Lotus Yumi",
+    "Rebounding Trinket",
+    "Triggered Squire",
+    "Forceful Replay"
+   ],
+   "payoffs": [
+    "Shinobro Alliance",
+    "She-nobi Elite",
+    "She-nobi",
+    "Skilled She-nobi",
+    "She-nobi Operative",
+    "Zen",
+    "Zen Script",
+    "Zen Code",
+    "Zen Protocol",
+    "Zen Insight",
+    "Undercover Assailant",
+    "Undercover Agent",
+    "Scarlet Bladedancer",
+    "Scarlet Dervish",
+    "Scarlet Equalizer",
+    "Drop-Set Tekko",
+    "Plate-Stacker Tekko",
+    "Raijin Spark",
+    "Daisuke Wada",
+    "Tekko-sama"
+   ],
+   "notes": "Play buffs happen in Recruit, so they are permanent. Returning a unit to hand (Mastermind returns its whole row) both replays Play and stocks the hand for Ambush pulls. Rebounding Trinket and Forceful Replay are dealer spells, drawn only in Clan War prep runs and Gauntlet (not in standard runs)."
+  },
+  {
+   "trigger": "Attack",
+   "enablers": [
+    "Fury Strike Gloves",
+    "Oaken Edge",
+    "Blade of Fury",
+    "Saya's Chosen",
+    "Phantom Strike",
+    "Kabuboss",
+    "Kabutitan",
+    "Gym-Rat Shuriken",
+    "Sudden Shade"
+   ],
+   "payoffs": [
+    "Iron-Grip Ambushido",
+    "Whirling Raijin",
+    "Drop-Set Tekko",
+    "Ephemeral Shade",
+    "Time-Tested Shade",
+    "Bloodied Shade",
+    "Purr-fect Ninja",
+    "Purr-fect Infiltrator",
+    "Purr-fect Asssassin",
+    "Purr-fect Maven",
+    "Takumi Stormreaver"
+   ],
+   "notes": "Attack fires the moment before the unit attacks. Multistrike (2 attacks) and 'attacks immediately' effects add attacks. Iron-Grip Ambushido fires on ANY Ninja attack and multiplies by Ambush triggers this combat. Oaken Edge and Blade of Fury are dealer spells, drawn only in Clan War prep runs and Gauntlet (not in standard runs)."
+  },
+  {
+   "trigger": "Avenge",
+   "enablers": [
+    "Straw Hat Outcast",
+    "Waylayer Lotus",
+    "Personal Trainer",
+    "Shade",
+    "Lady Snowshade"
+   ],
+   "payoffs": [
+    "Pouncing Nightclaw",
+    "She-nobi Master",
+    "Undercover Reaper",
+    "Shadybunny Haretrigger",
+    "Tekko Phantom",
+    "Musashi Yasuo",
+    "Kenshin Oniblade"
+   ],
+   "notes": "Avenge(X) fires every X ally deaths it sees. Saya's cheap self-replacing bodies (3/1 Waylayers, 1/2 Straw Hats, 3/1 Personal Trainer) die fast and feed it."
+  },
+  {
+   "trigger": "Slay",
+   "enablers": [
+    "Kabutitan",
+    "Kabuboss",
+    "Rin Shadowstrike",
+    "She-nobi Elite",
+    "Waylayer Lotus"
+   ],
+   "payoffs": [
+    "Saya's Shadow",
+    "Saya's Harbinger",
+    "Saya's Chosen",
+    "Hobo Hudson"
+   ],
+   "notes": "Slay(1) needs a kill. First Strike grants (She-nobi Elite, Lotus summons) and 'attacks immediately' pulls (Kabutitan) help. Harbinger and Chosen buff 'your Saya's Disciples', which only clearly covers copies of that slot, so Saya's Shadow (self-doubling) is the Slay version to equip."
+  },
+  {
+   "trigger": "End Turn",
+   "enablers": [
+    "Waylayer Lotus",
+    "Straw Hat Outcast",
+    "Purr-fect Phantom",
+    "Personal Trainer"
+   ],
+   "payoffs": [
+    "Nightclaw Posse",
+    "Lurking Nightclaw",
+    "Nightclaw",
+    "Straw Hat Jin",
+    "Sovereign Shakka",
+    "Trojan Shapeshifter"
+   ],
+   "notes": "The Nightclaw family reads 'each Ninja you summoned last combat', so every in-combat Ninja summon is banked and paid out permanently at the next End Turn, even after a loss."
+  },
+  {
+   "trigger": "Capture",
+   "enablers": [
+    "Oni Spirit",
+    "Drop-Set Tekko",
+    "Plate-Stacker Tekko",
+    "Gym-Rat Shuriken",
+    "Trojan Shapeshifter",
+    "Not-Yet-Adventurous Couple"
+   ],
+   "payoffs": [
+    "Whirling Raijin",
+    "Shinobro Alliance",
+    "She-nobi Elite",
+    "Kunoichi Twinblade",
+    "Saya's Deep-Squat Disciple"
+   ],
+   "notes": "Capture: 'Remove a unit. When I die, summon it.' The release is an in-combat summon, so it fires Ambush and the summon payoffs. Not-Yet-Adventurous Couple is different: after (3) turns it summons a Golden copy, outside combat. Official Capture example: damage the capturer takes is also dealt to the captured unit, which can die before release; Barrier on the captured unit still applies."
+  },
+  {
+   "trigger": "Hand",
+   "enablers": [
+    "Shinobro Alliance",
+    "Ambushido Aftershock",
+    "Ambushido Ripple",
+    "Ambushido Skimmer",
+    "Ambushido",
+    "Phantom Call",
+    "Mentor Oni-chan",
+    "Leaping Oni-chan",
+    "Oni-chan",
+    "Shadybunny",
+    "Prime Shadybunny",
+    "Shadybunny Paragon",
+    "Shadybunny Alpha",
+    "Nightclaw Posse",
+    "Lurking Nightclaw",
+    "Vargul Boneweaver",
+    "Daisuke Wada",
+    "Akali Kitsune",
+    "Zen Protocol",
+    "Scarlet Echo",
+    "Spyglass",
+    "Arcane Contract",
+    "Scrolling Jutsu"
+   ],
+   "payoffs": [
+    "Kunoichi Twinblade",
+    "Flawless Kunoichi",
+    "Emerald Kunoichi",
+    "Jade Kunoichi",
+    "Raijin Surge",
+    "Raijin Spark",
+    "Raijin Warrior",
+    "Mentor Oni-chan",
+    "Shadybunny Alpha",
+    "Whirling Raijin",
+    "Purr-fect Phantom",
+    "Tekko Master"
+   ],
+   "notes": "The 6-card hand (units AND spells) is Saya's second board. Anything you receive at 6 cards is destroyed, so cast spells quickly and avoid hand-filling spells like the dealer spell Yule Express (Clan War prep runs and Gauntlet). The data never says whether a unit pulled from hand in combat is back in your hand next turn. Copy effects (Scarlet Ruse, Kabukingpin, the hand-copy Oni Spirit) leave the original in hand either way, which is why the Twinblade line copies instead of pulling. Spyglass and Arcane Contract are dealer spells, drawn only in Clan War prep runs and Gauntlet (not in standard runs)."
+  },
+  {
+   "trigger": "Start Turn / Sell",
+   "enablers": [
+    "Unstable Shapeshifter",
+    "Thrashing Death Metal"
+   ],
+   "payoffs": [
+    "Hana Uchita",
+    "Unyielding Helmet",
+    "Hodler's Fallacy",
+    "Frost Purse",
+    "The Yojimbo",
+    "Tengu Yoshi",
+    "Unity Unleashed"
+   ],
+   "notes": "Saya has no Sell or Start Turn units of its own; economy comes from heroes (Hana Uchita, The Yojimbo, Tengu Yoshi) and Jingle Jack units. The Dec week 1 dealer coin spells listed here add coins only in Clan War prep runs and Gauntlet."
+  }
+ ],
+ "combos": [
+  {
+   "id": "summon-storm",
+   "name": "Summon Storm",
+   "category": "engine",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Shuriken Savant",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Nightclaw Posse",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Saya's Fist",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Waylayer Lotus",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Straw Hat Outcast",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Purr-fect Phantom",
+     "role": "enabler"
+    },
+    {
+     "type": "keyword",
+     "name": "Ambush",
+     "role": "trigger"
+    }
+   ],
+   "howItWorks": [
+    "Count Ninja summons, not units. Shuriken Savant: 'When a Ninja is summoned in combat, give allies +6/+6 permanently.' Saya's Fist: 'When a Ninja is summoned in combat, give me +5/+5 permanently and a random keyword.' Nightclaw Posse pays at End Turn 'for each Ninja you summoned last combat'.",
+    "Purr-fect Phantom never needs a board slot in Recruit: 'While I'm in your hand, summon me at the start of combat.' That is one free summon every fight, and its Ambush grows it (+2/+1, improving by +2/+1 this game).",
+    "Waylayer Lotus is two summons on one card: 'Kickstart and Death: Summon a Ninja with Ambush and give it First Strike.' At 3/1 it dies to the first hit, so the Death half fires reliably.",
+    "Straw Hat Outcast adds 'Death: Summon a Ninja with Ambush.' Every summoned Ninja's own Ambush fires on entry (official Ambush note: they trigger 'as soon as they are summoned').",
+    "Nightclaw Posse converts the count in the next Recruit phase: 'End Turn: Give +8/+8 to your units and +4/+4 to units in hand for each Ninja you summoned last combat.' Recruit-phase gains are permanent."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6-9 (Savant at T4, Posse and Fist at T5)",
+    "stage": "Final Stage (seed it in the Group Stage with Lotus, Outcast and Purr-fect Phantom)"
+   },
+   "positioning": "Lotus and Outcast in the front row (slots 1-3) so they are hit and die early; Nightclaw Posse (5/8 Taunt) in front as the wall. Savant and Saya's Fist in the back row (slots 4-6) behind living front units. Start combat with at least one empty slot so the Purr-fect Phantom and Lotus Kickstart summons have room; dying front units open slots for the Death summons.",
+   "payoff": "4 Ninja summons in one fight = +24/+24 permanently on every ally (Savant) and +20/+20 plus 4 random keywords on Saya's Fist; then +32/+32 to every board unit and +16/+16 to every hand unit at End Turn (Posse). Golden Posse doubles that to +64/+64 and +32/+32.",
+   "counters": [
+    "A full board at combat start: summons with nowhere to go are lost",
+    "Cleave (Cael Splitshot, Cleaving Cerberus) and Overwhelm spill (Heavy Axer) reach Savant in the back row",
+    "Fast burst that kills Savant before your Death summons happen"
+   ],
+   "notes": "Savant, Fist and Posse say 'permanently' or pay in Recruit, so the board grows even in a lost fight. Triggered Doggos (Dogsitter) do NOT count: these payoffs say Ninja. F2P: Waylayer Acolyte (Death only) and Straw Hat Warrior ('Summon a different Ninja', no Ambush guarantee) still add Ninja summons; Lurking Nightclaw (Epic) is the budget Posse."
+  },
+  {
+   "id": "twinblade-hand-carry",
+   "name": "Twinblade Hand Carry",
+   "category": "engine",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Kunoichi Twinblade",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Scarlet Ruse",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Kabukingpin",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Raijin Surge",
+     "role": "ammo"
+    },
+    {
+     "type": "unit",
+     "name": "Shinobro Alliance",
+     "role": "hand buff"
+    },
+    {
+     "type": "hero",
+     "name": "Vargul Boneweaver",
+     "role": "hand buff"
+    }
+   ],
+   "howItWorks": [
+    "Kunoichi Twinblade: 'Revive. Ambush: Gain DMG equal to the total DMG of units in your hand.' The hand units do not have to be Ninjas; any unit counts.",
+    "Keep the original Twinblade in hand and put COPIES on the board. Scarlet Ruse: 'Death: Summon an exact copy of a unit with Ambush from your hand.' Kabukingpin: 'Death: Summon a plain copy of a different Ninja in your hand and give it half of my DMG.' The hand is never emptied, so each copy's Ambush still counts the original Twinblade plus every other hand unit.",
+    "Grow the hand: Shinobro Alliance gives units in hand and on board +2/+2 permanently (improving each time); Raijin Surge 'While I am in your hand, I gain +2/+2 for each Ninja in your hand when you summon Ninja'; Vargul Boneweaver 'Kickstart: Give a unit in your hand +4/+4 permanently' every combat.",
+    "Kabukingpin has Taunt, so it is hit first and dies early, firing the first copy; Scarlet Ruse (3/5) dies later for the second."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Kabukingpin in the front row (Taunt pulls the hits); Scarlet Ruse in the front row so it dies mid-fight. Leave 1-2 slots open for the copies. Nothing valuable has to sit in slot 6 unless you also run Rin Shadowstrike.",
+   "payoff": "Example hand: Twinblade 3 + Raijin Surge 4 + Tekko Reaper 7 + Shadybunny Alpha 10 + Saya's Fist 12 = 36 DMG before buffs. Each copy enters with 3 + 36 = 39 DMG and Revive (golden Twinblade: 3 + 72). Kingpin's copy also gets +3 (half of its 6 DMG). Two copies per fight.",
+   "counters": [
+    "Hand clog: spells, Discovers and other dealers' 'get' cards fill the 6-card hand and lower the count",
+    "Teams that kill the copy before it swings; Twinblade has no Stealth, only Revive",
+    "Board full at combat start: the copies need a free slot"
+   ],
+   "notes": "Ruse needs the hand target to have Ambush (Twinblade does). Kingpin's copy is 'plain' (base card, buffs lost), but its Ambush reads the hand, so little is lost. Golden Ruse summons 2 exact copies; golden Kingpin gives its full DMG. F2P: Emerald Kunoichi (Epic: gain stats of the strongest unit in hand) as the carry, Kabukiller (Common) pulls the Ninja itself instead of copying it."
+  },
+  {
+   "id": "raijin-trainer-loop",
+   "name": "Raijin Trainer Loop",
+   "category": "engine",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Front-loaded Shadybunny",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Personal Trainer",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Whirling Raijin",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Iron-Grip Ambushido",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Saya's Deep-Squat Disciple",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Zen Protocol",
+     "role": "Ambush ammo in hand"
+    }
+   ],
+   "howItWorks": [
+    "Put Whirling Raijin directly left of Front-loaded Shadybunny. Kickstart: 'Destroy the Ninja ally to my left and give half its DMG to your units, then replace it with a Personal Trainer when you have space.'",
+    "Personal Trainer is a Ninja summoned in combat, so Savant, Fist and Posse count it. Its text: 'Ambush: Summon an exact copy of the different ally I replaced and give it half my DMG when you have space. (1 left!)' An exact Whirling Raijin copy, keeping all permanent stats, enters and its Ambush fires.",
+    "Whirling Raijin: 'Ambush and Attack: Give allies +4/+4 permanently for each unit with Ambush in your hand and on the board.' The Trainer, Raijin itself and every Ambush unit parked in hand (Zen Protocol, Kunoichi Twinblade, Shinobro Alliance) raise the multiplier, and it fires again on every Raijin attack.",
+    "Iron-Grip Ambushido: 'When a Ninja attacks, give allies +4/+4 permanently. Repeat for each time you triggered Ambush this combat.' The loop has fired 2 Ambush (Trainer, Raijin copy) before the first attack.",
+    "Saya's Deep-Squat Disciple, if summoned: 'Ambush: Trigger a different ally's Ambush ability and gain half its DMG.' Aim it at Raijin for another full payout."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+ (Raijin at T4, Shadybunny at T5)",
+    "stage": "Final Stage"
+   },
+   "positioning": "Raijin and Shadybunny adjacent in the same row with Raijin on the left: slots 4-5 or 5-6 in the back row are safest. The Trainer has Taunt and soaks hits wherever it lands. If your board is full, leave one slot so the 'when you have space' summons resolve. Iron-Grip in the back row.",
+   "payoff": "With 4 Ambush units in hand and on board, the Raijin copy's entry gives +16/+16 permanently to all allies, then again on each Raijin attack. Iron-Grip then gives +12/+12 per Ninja attack (once + 2 repeats), more with every further Ambush. Shadybunny also gives half of Raijin's DMG to all your units at Kickstart.",
+   "counters": [
+    "A board of 6 at combat start: the Trainer and the copy fizzle on 'when you have space'",
+    "Burst that kills Iron-Grip before your Ninjas attack",
+    "Kaito Yami (an enemy Saya hero) deals 1 DMG to the first unit you summon each fight; the 3/1 Personal Trainer is the usual victim"
+   ],
+   "notes": "Personal Trainer's Ambush is one use '(1 left!)'. Golden Front-loaded Shadybunny destroys every Ninja ally in its row, gives their full DMG and replaces each with a Golden Personal Trainer. Budget: Flex-Appeal Shadybunny (Epic) does the destroy and Trainer without the DMG share. The card doesn't say destroying counts as dying, so don't plan on the destroyed unit's Death effect."
+  },
+  {
+   "id": "alliance-replay",
+   "name": "Alliance Replay",
+   "category": "engine",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Shinobro Alliance",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Undercover Mastermind",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "She-nobi Elite",
+     "role": "payoff"
+    },
+    {
+     "type": "hero",
+     "name": "Black Lotus Yumi",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Phantom Invoker",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Shinobro Alliance: 'Play and Ambush: Give your units in hand and on board +2/+2 permanently and improve this by +2/+2 everywhere.' Every trigger, from any source, makes the next one bigger for the rest of the run.",
+    "Play Alliance and She-nobi Elite in the same row, then play Undercover Mastermind: 'Give different allies in my row Stealth and return them to your hand. (1 left!)' Replay both: Alliance fires again (now +4/+4) and Elite gives 'your units +3/+3' again.",
+    "Black Lotus Yumi (active, starts at 0 coins, cost +1 per use): 'Choose a unit to return to your hand.' Return Alliance each turn for another Play.",
+    "Whatever stays in hand is Ambush ammo. Phantom Invoker: 'Kickstart and Death: Give a unit in your hand +3/+1, then summon it.' That re-fires Alliance or Elite as Ambush in combat. Alliance's buff is permanent there too; Elite's in-combat buff is temporary."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 4-6",
+    "stage": "Group Stage -> Final Stage"
+   },
+   "positioning": "Recruit trick: Mastermind only returns allies in ITS row, so place Alliance and Elite in the same row before you play Mastermind. In combat Alliance can sit anywhere; it is a stat engine, not a carry.",
+   "payoff": "The n-th Alliance trigger gives +2n/+2n to every unit in hand and on board permanently: 5 triggers in a run = +30/+30 on every unit that saw all of them. She-nobi Elite adds +3/+3 to your units per Play (golden +6/+6).",
+   "counters": [
+    "Tempo loss: replaying costs coins and actions while you are behind on board",
+    "Hand clog: returned units take hand slots (6 max)"
+   ],
+   "notes": "Mastermind is one use '(1 left!)'; Undercover Collector (Epic) is the single-target budget. Triggered Squire (Jingle Jack) is an extra replay, and so is the dealer spell Rebounding Trinket (Dec week 1) in Clan War prep runs and Gauntlet. Alliance is the best golden target in the dealer (+4/+4, improving by +4/+4)."
+  },
+  {
+   "id": "capture-release",
+   "name": "Capture and Release",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Oni Spirit",
+     "role": "enabler",
+     "id": "Relic_SK_7_1"
+    },
+    {
+     "type": "unit",
+     "name": "Drop-Set Tekko",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Gym-Rat Shuriken",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Whirling Raijin",
+     "role": "payoff"
+    },
+    {
+     "type": "keyword",
+     "name": "Capture",
+     "role": "mechanic"
+    }
+   ],
+   "howItWorks": [
+    "Capture means 'Remove a unit. When I die, summon it.' Releasing a captured Ninja is an in-combat summon: its Ambush fires and Savant, Fist and Posse count it. No hand slot is needed.",
+    "Oni Spirit (Saya's signature T5 relic, in the December rotation): 'Kickstart: Your front-left unit captures the ally to its right.' Slot 1 grabs slot 2.",
+    "Drop-Set Tekko: 'Stealth. Play and Attack: Capture an ally with Ambush and give it half my DMG. If there's none, get 1 instead.' It captures in Recruit (Play) and again in combat (Attack), and gives the captured unit half of Tekko's DMG (3-4 from the base 7; rounding isn't stated).",
+    "Gym-Rat Shuriken: 'Revive. Ambush: Capture a different ally to gain its DMG and attack immediately. (1 left!)'"
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Oni Spirit: slot 1 = a Taunt unit that dies early (Kabukingpin), slot 2 = the Ambush payoff (Whirling Raijin, Shinobro Alliance, She-nobi Elite). Slot 2 is empty after the capture, so slot 5 loses its column cover: put Drop-Set Tekko (Stealth) or a sturdy body in slot 5.",
+   "payoff": "Each release = 1 Ambush trigger + 1 Ninja summon. Whirling Raijin released = +4/+4 permanently to allies per Ambush unit in hand and on board; with Shuriken Savant also +6/+6 per release; Iron-Grip gets +1 repeat.",
+   "counters": [
+    "Opponents slow to kill the capturer delay the release (put the capturer where it is hit: front row or Taunt)",
+    "Damage the capturer takes is also dealt to the captured unit (official Capture example), so a big killing blow on the capturer can kill the captured unit before it is released"
+   ],
+   "notes": "Do not confuse the December Oni Spirit (capture) with Saya's other relic also named Oni Spirit (Kickstart: summon plain copies of a unit in hand; June and November rotations). Plate-Stacker Tekko (Epic) is the Play-only budget Drop-Set. Official Capture example (Maw): 'The damage Maw takes is also dealt to the captured unit which can kill the captured unit before it is released. If the captured unit has Barrier it is still applied while being captured.' If your capturer dies to a big hit, a low-HP captured unit can die inside with it: capture a unit with more HP than the capturer, or one with Barrier (Shay the Warden, or the dealer spell Safeguard in Clan War prep runs and Gauntlet), and do not count on the release against heavy hitters."
+  },
+  {
+   "id": "death-chain-pouncing",
+   "name": "Pouncing Death Chain",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Pouncing Nightclaw",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Waylayer Lotus",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Straw Hat Outcast",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Kabukingpin",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Double-Trouble Bjorn",
+     "role": "enabler"
+    },
+    {
+     "type": "keyword",
+     "name": "Avenge (X)",
+     "role": "trigger"
+    }
+   ],
+   "howItWorks": [
+    "Pouncing Nightclaw: 'Kickstart and Avenge(1): Give an ally Ninja First Strike until next turn and give your units +5/+5 permanently.' Avenge repeats every X deaths (official example: 'Every time 3 other ally units die'), so with X=1 every ally death is another +5/+5.",
+    "Feed it bodies that die and replace themselves: Waylayer Lotus (3/1, Death: summon an Ambush Ninja), Straw Hat Outcast (1/2, Death: summon an Ambush Ninja), Kabukingpin (6/2 Taunt, Death: summon a copy from hand).",
+    "Double-Trouble Bjorn (Jingle Jack): 'Ongoing: Your Death abilities trigger twice in combat. (5 left!)' Each replacement summon is doubled, so more bodies die and more Avenge fire."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Pouncing Nightclaw (5/8) in the back row; it must stay alive to keep seeing deaths. Chaff in slots 1-3; Bjorn in the back row.",
+   "payoff": "Kickstart +5/+5 permanently, then +5/+5 permanently per ally death: 6 deaths in a fight = +35/+35 on every surviving unit for the rest of the run (golden Pouncing: +70/+70).",
+   "counters": [
+    "Flying attackers aim at the back row and can kill Pouncing first",
+    "Slow, tanky boards that don't kill many of your units"
+   ],
+   "notes": "Bjorn's '(5 left!)' caps the doubling at 5 Death triggers. Budget: She-nobi Master (Avenge(1): gain +4/+4, only itself)."
+  },
+  {
+   "id": "hand-buff-snowball",
+   "name": "Hand Buff Snowball",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Mentor Oni-chan",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Ambushido Aftershock",
+     "role": "hand buff"
+    },
+    {
+     "type": "unit",
+     "name": "Shadybunny Alpha",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Tekko Reaper",
+     "role": "puller"
+    },
+    {
+     "type": "unit",
+     "name": "Shinobro Alliance",
+     "role": "hand buff"
+    },
+    {
+     "type": "hero",
+     "name": "Daisuke Wada",
+     "role": "hand buff"
+    }
+   ],
+   "howItWorks": [
+    "Mentor Oni-chan: 'Ongoing: When you summon a unit in combat, give +2/+1 to your Ninjas in hand and on the board for every Ninja in your hand.'",
+    "Ambushido Aftershock: 'Ambush and Death: Give a unit in your hand First Strike, and units in your hand +3/+3.'",
+    "Shadybunny Alpha: 'Ambush: Give me and a random unit in your hand +3/+3 permanently for each Ninja in your hand and on the board.'",
+    "Tekko Reaper: 'Kickstart and Death: When you have space, summon a unit from your hand.' It pulls the buffed units out at full size. Daisuke Wada adds 'When you play a unit, give units in your hand +1/+1' every Recruit phase (permanent)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Mentor Oni-chan at T4 (turns 6-7); Shadybunny Alpha and Tekko Reaper at T5 (turns 8+)",
+    "stage": "Final Stage"
+   },
+   "positioning": "Mentor Oni-chan (3/8) in the back row; Tekko Reaper in the front row so its Death pull fires mid-fight; keep a slot free for its Kickstart pull.",
+   "payoff": "Alpha with 5 Ninjas in hand + 4 on board = +27/+27 permanently to itself and one hand unit per entry. Mentor with 5 Ninjas in hand = +10/+5 per summon to every Ninja in hand and on board (combat-only: it doesn't say permanently).",
+   "counters": [
+    "Hand clog",
+    "Opponents who end the fight before your pulls happen"
+   ],
+   "notes": "The same buffs inflate Kunoichi Twinblade's hand count, so this engine doubles as Twinblade support. Budget: Leaping Oni-chan (+4/+2 flat per summon), Ambushido Ripple (+3/+2 to one hand unit), Prime Shadybunny (+6/+4 to hand and board)."
+  },
+  {
+   "id": "lotus-savant",
+   "name": "Lotus into Savant",
+   "category": "pair",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Waylayer Lotus",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Shuriken Savant",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Waylayer Lotus fires at Kickstart AND on Death: 'Summon a Ninja with Ambush and give it First Strike.' That is 2 Ninja summons per fight from one T2 card.",
+    "Shuriken Savant: 'When a Ninja is summoned in combat, give allies +6/+6 permanently.'",
+    "The summoned Ninjas have First Strike, so they take no return hit when they kill and keep attacking."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6-7",
+    "stage": "Final Stage"
+   },
+   "positioning": "Lotus in the front row (it must die for its second summon); Savant in the back row behind a living front unit; keep one slot empty for the Kickstart summon.",
+   "payoff": "+12/+12 permanently to every ally every combat (golden Lotus: 4 summons = +24/+24), plus whatever the two Ambush Ninjas do on entry.",
+   "counters": [
+    "Back-row reach (Flying, Cleave) killing Savant",
+    "Full board: the Kickstart summon needs a free slot"
+   ],
+   "notes": "Budget: Waylayer Acolyte (Epic) has only the Death half (+6/+6 per fight). Waylayer Vanguard (Ongoing: +3 DMG to Ninja everywhere until next turn per summon) is the alternative payoff in the same slot, but you can only equip one Waylayer."
+  },
+  {
+   "id": "ruse-twinblade",
+   "name": "Ruse Copies Twinblade",
+   "category": "pair",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Scarlet Ruse",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Kunoichi Twinblade",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Scarlet Ruse: 'Death: Summon an exact copy of a unit with Ambush from your hand.' The original stays in hand.",
+    "Keep Kunoichi Twinblade in hand: the exact copy enters, its Ambush 'Gain DMG equal to the total DMG of units in your hand' counts the hand, which still includes the original Twinblade.",
+    "'Exact copy' keeps every permanent buff the hand Twinblade has collected (Alliance, Posse, Vargul)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Ruse in the front row so it dies mid-fight; one free slot.",
+   "payoff": "Every fight: one Revive carry with DMG = its own DMG + all hand DMG. Golden Ruse: 2 exact copies.",
+   "counters": [
+    "Fights that end before Ruse dies",
+    "Hand clog lowers the count"
+   ],
+   "notes": "Repeatable forever: nothing leaves your hand. Ruse also works on any other Ambush unit in hand (Whirling Raijin, Shinobro Alliance, Shadybunny Alpha)."
+  },
+  {
+   "id": "kingpin-twinblade",
+   "name": "Kingpin Copies Twinblade",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Kabukingpin",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Kunoichi Twinblade",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Kabukingpin: 'Taunt. Death: Summon a plain copy of a different Ninja in your hand and give it half of my DMG.'",
+    "Taunt draws attacks so Kingpin dies early; the plain Twinblade copy's Ambush still counts the whole hand, and the original stays in hand."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Kingpin from T3 (copies any hand Ninja); the Twinblade payoff from T5, turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Kingpin in slot 1 or 2: Taunt draws every attack (Taunt ignores back-row shielding) and front row keeps a column covered until it dies.",
+   "payoff": "A Twinblade copy with 3 + hand DMG + 3 (half of Kingpin's 6; golden Kingpin gives its full DMG) every fight, at T3 cost.",
+   "counters": [
+    "Enemy Death punishers such as Deadly Joke (destroy the enemy that killed me) trading into your copy"
+   ],
+   "notes": "'Plain copy' = base card, so hand buffs on Twinblade are lost, but the Ambush reads the hand anyway. Before Twinblade arrives, Kingpin copies any Ninja in hand (Shinobro Alliance copy = an Ambush Alliance trigger)."
+  },
+  {
+   "id": "frontloaded-raijin",
+   "name": "Front-loaded Raijin",
+   "category": "pair",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Front-loaded Shadybunny",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Whirling Raijin",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Personal Trainer",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Front-loaded Shadybunny Kickstart destroys the Ninja to its left (Whirling Raijin), gives half its DMG to your units and puts a Personal Trainer in its place.",
+    "Personal Trainer's Ambush summons an exact copy of Raijin, so Raijin's Ambush ('allies +4/+4 permanently for each unit with Ambush in your hand and on the board') fires at the start of the fight instead of waiting for an attack."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Raijin immediately left of Shadybunny in the same row (slots 4-5 or 5-6 are safest).",
+   "payoff": "Half of Raijin's DMG to every unit, +1 Ninja summon (Trainer), +1 Ninja summon (Raijin copy) and a full Raijin payout (+4/+4 per Ambush unit) before anyone attacks.",
+   "counters": [
+    "A full board blocks the 'when you have space' replacements",
+    "Burst that kills the Raijin copy before it attacks (its entry payout still lands)"
+   ],
+   "notes": "arcanerushed's community 'Raijin' line is built around exactly this pair. Golden Front-loaded hits all Ninjas in the row. Destroying Raijin isn't stated to count as a death, so don't expect Avenge or Death payoffs from it."
+  },
+  {
+   "id": "purrfect-sensei",
+   "name": "Purr-fect Sensei",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Purr-fect Phantom",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Sensei Oni-chan",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Purr-fect Phantom: 'While I'm in your hand, summon me at the start of combat. Ambush: Gain +2/+1 and improve this by +2/+1 this game.'",
+    "Sensei Oni-chan: 'When you summon a Ninja in combat, give it +5/+5, then improve this by +5/+5 everywhere.' The improvement stays for the rest of the run."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Sensei (3/8) in the back row. Purr-fect Phantom stays in hand; keep a slot open at combat start.",
+   "payoff": "The n-th Ninja summon of the run gets +5n/+5n on entry (the 10th = +50/+50); Purr-fect Phantom guarantees at least one Sensei improvement every fight on top of your other summons.",
+   "counters": [
+    "Board full at combat start",
+    "Sensei dying early stops the payouts that fight"
+   ],
+   "notes": "Purr-fect Phantom is one of the cheapest Saya enablers (T1). Leaping Oni-chan (Epic) is the budget payoff: +4/+2 to Ninjas in hand and on board per summon, not scaling."
+  },
+  {
+   "id": "outcast-pouncing",
+   "name": "Outcast Pounce",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Straw Hat Outcast",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Pouncing Nightclaw",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Straw Hat Outcast (1/2) dies quickly: 'Death: Summon a Ninja with Ambush.'",
+    "That death is an Avenge(1) for Pouncing Nightclaw: 'give your units +5/+5 permanently' and First Strike to a Ninja. The replacement Ninja can die for another trigger."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Outcast in the front row; Pouncing in the back row.",
+   "payoff": "+5/+5 permanently per Outcast death (+10/+10 golden Pouncing), plus an Ambush summon (Savant/Fist/Posse count it).",
+   "counters": [
+    "Opponents ignoring the Outcast (Taunt elsewhere) delay the death"
+   ],
+   "notes": "Golden Outcast summons 2 Ambush Ninjas, which are 2 more potential deaths."
+  },
+  {
+   "id": "irongrip-lotus",
+   "name": "Iron-Grip First Strikers",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Iron-Grip Ambushido",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Waylayer Lotus",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Lotus's summons are Ninjas 'with Ambush', so each one is an Ambush trigger that raises Iron-Grip's repeat count ('Repeat for each time you triggered Ambush this combat').",
+    "They also have First Strike, so they attack and survive kills; every Ninja attack fires Iron-Grip: 'give allies +4/+4 permanently'."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5-7",
+    "stage": "Group Stage -> Final Stage"
+   },
+   "positioning": "Iron-Grip (5/4) in the back row; Lotus front.",
+   "payoff": "After Lotus's 2 Ambush entries every Ninja attack = +12/+12 permanently to all allies (golden Iron-Grip +24/+24); a fight with 6 Ninja attacks = +72/+72.",
+   "counters": [
+    "Burst on Iron-Grip",
+    "Boards that kill your Ninjas before they attack"
+   ],
+   "notes": "Iron-Grip is the dealer's best single scaler; any Ambush source works (Purr-fect Phantom, Straw Hat Outcast, Zen Protocol in hand + a puller)."
+  },
+  {
+   "id": "dropset-raijin",
+   "name": "Drop-Set Raijin",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Drop-Set Tekko",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Whirling Raijin",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Play Drop-Set Tekko with Whirling Raijin on the board: 'Capture an ally with Ambush and give it half my DMG.' Raijin leaves the board with half of Tekko's DMG (3-4 from the base 7).",
+    "When the Stealth Tekko dies in combat, Raijin is summoned: its Ambush fires (+4/+4 permanently to allies per Ambush unit). Drop-Set's Attack captures another Ambush ally mid-fight for a second release."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Drop-Set in the back row (Stealth: can't be targeted until it attacks).",
+   "payoff": "A delayed Raijin entry every fight without spending a hand slot, plus half of Tekko's DMG on it each capture (golden Tekko gives its full 7).",
+   "counters": [
+    "Tekko surviving the fight means no release",
+    "Ability damage ignores Stealth",
+    "Stealth stops attacks, not ability damage; and the captured unit shares damage the Tekko takes (official Capture example)"
+   ],
+   "notes": "With no Ambush ally, Drop-Set will 'get 1 instead'; the card doesn't say 1 of what (most likely a unit with Ambush, but treat that as a reading). Plate-Stacker Tekko (Epic) captures on Play only."
+  },
+  {
+   "id": "deepsquat-alliance",
+   "name": "Deep-Squat Alliance",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Saya's Deep-Squat Disciple",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Shinobro Alliance",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Saya's Deep-Squat Disciple: 'Ambush: Trigger a different ally's Ambush ability and gain half its DMG. Death: Summon a Ninja from your hand.'",
+    "Target Shinobro Alliance: its Ambush gives units in hand and on board +2/+2 permanently and improves itself, so the Disciple's entry is one more permanent Alliance trigger."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Disciple enters from hand (pulled) or by capture; Alliance on the board. Leave space for the Disciple's Death pull.",
+   "payoff": "One extra permanent Alliance trigger per fight (golden Disciple triggers it twice and gains its full DMG), and the Disciple's Death pulls another hand Ninja (another Ambush).",
+   "counters": [
+    "Alliance dying before the Disciple enters"
+   ],
+   "notes": "Saya's Push-Up Prodigy (Epic) is the budget version: the same trigger without the DMG gain."
+  },
+  {
+   "id": "descending-twinblade",
+   "name": "Descending Twinblade",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Descending Nightclaw",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Kunoichi Twinblade",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Descending Nightclaw: 'Death: Summon a Ninja ally with Ambush that you summoned this combat and give it my stats.'",
+    "Re-summon the Twinblade (or Whirling Raijin) that already entered this fight: its Ambush fires again (hand DMG again) and it gets +5/+8 (golden: double, +10/+16)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Descending Nightclaw in the front row (5/8) so it dies mid-fight, after your first Ambush entries.",
+   "payoff": "A second Twinblade entry per fight with hand DMG + 5 and Revive.",
+   "counters": [
+    "If no Ambush Ninja was summoned yet this fight, the Death does nothing"
+   ],
+   "notes": "The community 'Raijin' line also uses Descending Nightclaw to re-enter Whirling Raijin."
+  },
+  {
+   "id": "kabutitan-shadow",
+   "name": "Titan Shadow Strike",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Kabutitan",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Saya's Shadow",
+     "role": "carry"
+    },
+    {
+     "type": "keyword",
+     "name": "Slay (X)",
+     "role": "trigger"
+    }
+   ],
+   "howItWorks": [
+    "Kabutitan: 'Death: Summon the highest DMG Ninja from your hand and give it a random keyword. It attacks immediately.'",
+    "Make Saya's Shadow (12 DMG, the highest base DMG in the dealer) your highest-DMG hand Ninja. 'Ambush and Slay(1): Double my DMG, then give me Stealth.' Its Ambush doubles it on entry, it attacks at once, and a kill (Slay 1) doubles it again."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Kabutitan from T3; Saya's Shadow needs T5 (turns 8+)",
+    "stage": "Final Stage"
+   },
+   "positioning": "Kabutitan in the front row (6/2) so it dies early.",
+   "payoff": "Shadow enters at 24 DMG (12 doubled by Ambush), kills, goes to 48 DMG with Stealth. Golden Shadow (24 base DMG, 'Triple my DMG') enters at 72 and goes to 216 on its first kill. These are combat gains, so they reset after the fight (only the base and permanent buffs carry over).",
+   "counters": [
+    "A full board at the moment Kabutitan dies",
+    "If another hand Ninja has more DMG, Kabutitan pulls that one"
+   ],
+   "notes": "Kabuboss (Epic) is the budget: same pull and attack-immediately without the keyword. Kabuslayer (Rare) pulls without the attack."
+  },
+  {
+   "id": "tempest-lotus",
+   "name": "Tempest Taunt Screen",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Tempest Oni-chan",
+     "role": "protection"
+    },
+    {
+     "type": "unit",
+     "name": "Waylayer Lotus",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Tempest Oni-chan: 'When a Ninja is summoned in combat, give it Taunt and half of my DMG.'",
+    "Every Lotus/Outcast summon becomes a Taunt body. Taunt ignores back-row shielding, so these summons absorb hits meant for Savant, Fist or Iron-Grip; when they die they feed Avenge payoffs."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Tempest (3/8) in the back row; carries in the back row behind the Taunt screen.",
+   "payoff": "Every summon is a Taunt shield with +1 DMG (half of 3; grows if Tempest is buffed, golden gives full DMG).",
+   "counters": [
+    "Cleave and Overwhelm still splash past Taunt",
+    "Taunt on a summoned Kunoichi Twinblade copy makes it the target"
+   ],
+   "notes": "Lady Snowshade does the same from the hero slot with +3/+1, freeing the Oni-chan slot for Sensei or Mentor."
+  },
+  {
+   "id": "phantomstrike-fist",
+   "name": "Phantom Strike Fist",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Phantom Strike",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Saya's Fist",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Phantom Strike: 'Kickstart: Summon a Ninja of your Tier, it attacks immediately.' At T5 that is a random T5 Ninja.",
+    "The summon gives Saya's Fist '+5/+5 permanently and a random keyword', and Savant/Sensei/Posse count it."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 7+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Phantom Strike (2/4) anywhere; keep one slot open for its Kickstart summon. Fist in slot 6 with Rin Shadowstrike.",
+   "payoff": "A guaranteed Kickstart summon that also attacks before anything else; scales with your shop tier (golden: 2 Ninjas).",
+   "counters": [
+    "Board full at combat start"
+   ],
+   "notes": "Phantom (Common) is the budget: summons a unit from your hand at Kickstart instead."
+  },
+  {
+   "id": "alpha-reaper",
+   "name": "Reaper Pulls Alpha",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Tekko Reaper",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Shadybunny Alpha",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Tekko Reaper: 'Kickstart and Death: When you have space, summon a unit from your hand.'",
+    "Shadybunny Alpha entering = 'Give me and a random unit in your hand +3/+3 permanently for each Ninja in your hand and on the board.' Reaper's Death pulls a second unit later."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Reaper in the front row so its Death fires; keep a free slot at combat start for the Kickstart pull.",
+   "payoff": "With 9 Ninjas between hand and board: +27/+27 permanently on Alpha and a hand unit per entry.",
+   "counters": [
+    "Board full at combat start"
+   ],
+   "notes": "Reaper's 'a unit' isn't specified, so keep the hand mostly Ambush units; Tekko Infiltrator (Epic, Death: summon 2 units from hand) is the budget."
+  },
+  {
+   "id": "invoker-elite",
+   "name": "Invoker Elite",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Phantom Invoker",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "She-nobi Elite",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Park She-nobi Elite in hand. Phantom Invoker: 'Kickstart and Death: Give a unit in your hand +3/+1, then summon it.'",
+    "Elite enters: 'Ambush: Give a random Ninja First Strike and your units +3/+3.' Invoker's Death pulls a second hand unit."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 3-5",
+    "stage": "Group Stage"
+   },
+   "positioning": "Invoker in the front row (2/4) so its Death fires; one slot open at combat start.",
+   "payoff": "+3/+3 to the board at the start of every fight and +3/+1 on the pulled unit (both combat-only: gains during combat are temporary unless the card says permanently), plus 2 summons per fight from a T2 card. Elite's Play buff in Recruit (+3/+3) is the permanent part.",
+   "counters": [
+    "Early burst before Invoker's Death"
+   ],
+   "notes": "Strong early in the Group Stage. Phantom Call (Rare: Kickstart only) is the budget."
+  },
+  {
+   "id": "surge-twinblade",
+   "name": "Surge-Charged Twinblade",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Raijin Surge",
+     "role": "ammo"
+    },
+    {
+     "type": "unit",
+     "name": "Kunoichi Twinblade",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Raijin Surge: 'While I am in your hand, I gain +2/+2 for each Ninja in your hand when you summon Ninja.' With 4 Ninjas in hand that is +8/+8 per Ninja summon.",
+    "Surge never needs to leave the hand: its DMG adds straight into Twinblade's Ambush total."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 6+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Surge stays in hand. Order your pulls so Twinblade enters AFTER the other summons of the fight.",
+   "payoff": "4 summons with 4 hand Ninjas = Surge +32 DMG before Twinblade's entry, all counted by Twinblade.",
+   "counters": [
+    "The text doesn't say Surge's in-combat growth is permanent; treat it as this fight's gain"
+   ],
+   "notes": "Raijin Spark (Epic: +3/+3 when you summon OR play a Ninja) grows in Recruit too, and Recruit gains are permanent: the safer budget."
+  },
+  {
+   "id": "intrepid-savant",
+   "name": "Intrepid Twins",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Intrepid Kunoichi",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Shuriken Savant",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Intrepid Kunoichi: 'Ambush: Summon a copy of myself. I'm summoned last.' One entry = two Ninja summons.",
+    "Each one pays Savant's +6/+6 permanently to all allies."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Intrepid enters from hand via a puller; needs 2 free slots for both bodies.",
+   "payoff": "+12/+12 permanently per Intrepid entry; golden Intrepid also has First Strike.",
+   "counters": [
+    "Board space"
+   ],
+   "notes": "Lower ceiling than Kunoichi Twinblade (same slot: equip one) but doesn't depend on hand DMG. 'A copy' is the base version, so the second body has no buffs."
+  },
+  {
+   "id": "ephemeral-shanubros",
+   "name": "Shade Swarm",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Ephemeral Shade",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Shanubros",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Ephemeral Shade: 'First Strike. Kickstart and Attack: Gain +2 DMG for each Ninja ally.'",
+    "Shanubros: 'Kickstart: Summon a Ninja. Ongoing: When you summon a unit in combat, give +3 DMG to Ninja everywhere.' More Ninja bodies raise Shade's count; every summon adds +3 DMG to all Ninjas."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 4-6",
+    "stage": "Group Stage"
+   },
+   "positioning": "Shade in slot 1 (attacks first, First Strike); Shanubros in the back row.",
+   "payoff": "With 5 Ninja allies Shade gains +10 at Kickstart and +10 per attack, plus +3 per summon from Shanubros.",
+   "counters": [
+    "Wide boards with Taunt soaking the Shade's hits"
+   ],
+   "notes": "A Group Stage tempo pair. Time-Tested Shade (Epic: flat +2 DMG) and Shinobro Gang (Epic: +2 DMG per summon) are the budget."
+  },
+  {
+   "id": "undercover-reaper-chaff",
+   "name": "Reaper Feeds on Chaff",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Undercover Reaper",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Straw Hat Outcast",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Undercover Reaper: 'Stealth. First Strike. Avenge(2): Gain the DMG of allies that died this combat.'",
+    "Cheap dying Ninjas (Straw Hat Outcast, Waylayer Lotus and their summons) feed the Avenge count while Stealth keeps Reaper untargetable until it attacks."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5-7",
+    "stage": "Group Stage -> Final Stage"
+   },
+   "positioning": "Reaper in the back row; chaff in front.",
+   "payoff": "Reaper's DMG grows by every dead ally's DMG (golden: Avenge(1)).",
+   "counters": [
+    "Cleave or ability damage ignores Stealth"
+   ],
+   "notes": "Occupies the Undercover slot, so you give up Mastermind's replay. Use it in Death-chain builds."
+  },
+  {
+   "id": "ronin-aoe",
+   "name": "Ronin Ambush Sweep",
+   "category": "pair",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Straw Hat Ronin",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Phantom",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Straw Hat Ronin: 'Ambush and Death: Deal 2 DMG to all enemies.' Park it in hand.",
+    "Phantom's 'Kickstart: Summon a unit in your hand' brings it in at the start: 2 DMG to all enemies on entry and 2 more when it dies."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 2-4",
+    "stage": "Group Stage"
+   },
+   "positioning": "Phantom anywhere; Ronin enters into the free slot.",
+   "payoff": "4 DMG to every enemy per fight (golden Ronin: 8), which clears 1-2 HP summons and Doggos.",
+   "counters": [
+    "Big-HP late boards make it irrelevant"
+   ],
+   "notes": "A niche T1 pick against summon-heavy boards; Straw Hat Outcast is the better default in this slot."
+  },
+  {
+   "id": "echo-kingpin",
+   "name": "Echo Double Kingpin",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Ambushido Echo",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Kabukingpin",
+     "role": "payoff"
+    },
+    {
+     "type": "keyword",
+     "name": "Revive",
+     "role": "keyword"
+    }
+   ],
+   "howItWorks": [
+    "Ambushido Echo: 'Ambush: Give Revive to a different Ninja until next turn. (1 left!)'",
+    "Give it to Kabukingpin: it dies (Death: copy a hand Ninja), comes back with 1 HP and Taunt, dies again for a second copy."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5-7",
+    "stage": "Final Stage"
+   },
+   "positioning": "Kingpin in the front row.",
+   "payoff": "Two Kingpin Death copies per fight (with Twinblade in hand = 2 Twinblade entries).",
+   "counters": [
+    "The Revive grant is one use '(1 left!)'"
+   ],
+   "notes": "Echo must itself be summoned in combat (pull it from hand). In Clan War prep runs and Gauntlet, the dealer spell Cursed Heartstone (Dec week 1) gives Revive to a RANDOM ally, with no 'until next turn'."
+  },
+  {
+   "id": "snowshade-taunt-wall",
+   "name": "Snowshade Taunt Wall",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Lady Snowshade",
+     "role": "protection"
+    },
+    {
+     "type": "unit",
+     "name": "Waylayer Lotus",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Shuriken Savant",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Lady Snowshade: 'When you summon a unit in combat, give it +3/+1 and Taunt.'",
+    "Every Lotus, Outcast or Purr-fect summon arrives as a Taunt body. Taunt ignores back-row shielding, so enemies spend attacks on summons while Savant and Fist keep paying."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "from turn 1 (hero)",
+    "stage": "Group Stage -> Final Stage"
+   },
+   "positioning": "Carries in the back row; let summons land anywhere.",
+   "payoff": "+3/+1 on every summon and a Taunt screen that protects your payoffs every fight.",
+   "counters": [
+    "Cleave and Overwhelm splash past Taunt",
+    "Taunt on a Twinblade copy draws fire onto your carry"
+   ],
+   "notes": "Hero slot 1 of 5 in summon builds. Recommended 5 for Saya: Lady Snowshade, Rin Shadowstrike, Yaguchi Oota, Vargul Boneweaver, Black Lotus Yumi (swap in Akali Kitsune, Gladiator Drak or Hana Uchita by plan)."
+  },
+  {
+   "id": "rin-fist-slot6",
+   "name": "Shadowstrike Fist",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Rin Shadowstrike",
+     "role": "carry buff"
+    },
+    {
+     "type": "unit",
+     "name": "Saya's Fist",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Rin Shadowstrike: 'Kickstart: Give your back-right unit Stealth and double its DMG.'",
+    "Put Saya's Fist in slot 6: it already gains +5/+5 permanently per Ninja summon, so the doubled DMG grows every fight, and Stealth keeps it untargetable until it attacks."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Slot 6 (back-right) only. Units summoned later don't get it, so the carry must be on the board at combat start.",
+   "payoff": "Fist's DMG x2 every fight with Stealth.",
+   "counters": [
+    "Cleave and ability damage ignore Stealth"
+   ],
+   "notes": "Hero slot 2 of 5. Before T5 put Iron-Grip Ambushido or Shuriken Savant in slot 6 for the Stealth protection."
+  },
+  {
+   "id": "yaguchi-lotus",
+   "name": "Yaguchi Echo Lotus",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Yaguchi Oota",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Waylayer Lotus",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Yaguchi Oota: 'The first time an ally dies each combat, summon a plain copy of it with Taunt.'",
+    "Make Waylayer Lotus (3/1, front row) the first death: the plain Lotus copy is another Ninja summon and its own Death summons another Ambush Ninja."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "from turn 2",
+    "stage": "Group Stage -> Final Stage"
+   },
+   "positioning": "Lotus in slot 1 (attacks first, likeliest to die first).",
+   "payoff": "+1 extra Ninja summon and +1 extra Death summon per fight: 4 summons from one Lotus.",
+   "counters": [
+    "If another ally dies first, Yaguchi copies that one instead"
+   ],
+   "notes": "Hero slot 3 of 5 in summon builds. The Taunt on the copy also protects your back row."
+  },
+  {
+   "id": "vargul-twinblade",
+   "name": "Vargul Hand Feed",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Vargul Boneweaver",
+     "role": "hand buff"
+    },
+    {
+     "type": "unit",
+     "name": "Kunoichi Twinblade",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Vargul Boneweaver: 'Kickstart: Give a unit in your hand +4/+4 permanently.' Every fight.",
+    "Every +4 DMG on any hand unit adds +4 to Kunoichi Twinblade's Ambush total, permanently and cumulatively."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "from turn 1 (hero)",
+    "stage": "Group Stage -> Final Stage"
+   },
+   "positioning": "Keep units in hand from turn 1.",
+   "payoff": "+4 hand DMG per fight: after 8 fights +32 DMG on every Twinblade entry, and on Kabutitan/Kabuslayer pulls.",
+   "counters": [
+    "Empty hand = wasted Kickstart"
+   ],
+   "notes": "Hero slot for hand plans. The card doesn't say which hand unit; with Twinblade it doesn't matter."
+  },
+  {
+   "id": "yumi-alliance",
+   "name": "Yumi Replays Alliance",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Black Lotus Yumi",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Shinobro Alliance",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "She-nobi Elite",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Black Lotus Yumi (active, starts at 0 coins): 'Choose a unit to return to your hand. Increase the cost by 1 every time you use it.'",
+    "Return Shinobro Alliance and replay it: another permanent +2n/+2n to hand and board, and it improves again. She-nobi Elite is the cheap alternative target (+3/+3 to your units per Play)."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 4+",
+    "stage": "Group Stage -> Final Stage"
+   },
+   "positioning": "Play Alliance back into the same slot each turn.",
+   "payoff": "One extra Alliance trigger per turn: the n-th gives +2n/+2n to every unit in hand and on board permanently.",
+   "counters": [
+    "Rising coin cost (+1 per use)"
+   ],
+   "notes": "Hero slot for Alliance/Raijin plans. Returned units also count as 'added to your hand' for Akali Kitsune."
+  },
+  {
+   "id": "drak-hand-pull",
+   "name": "Drak Hand Pull",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Gladiator Drak",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Kunoichi Twinblade",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Purr-fect Phantom",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Gladiator Drak: 'Kickstart: When you have space summon a unit from your hand.' A guaranteed hand pull every fight without a unit slot.",
+    "With a hand of Ambush units, any pick fires an Ambush and counts for Savant, Fist and Posse."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "from turn 1 (hero)",
+    "stage": "Group Stage -> Final Stage"
+   },
+   "positioning": "Keep one slot open at combat start.",
+   "payoff": "+1 Ambush entry per fight from the hero alone.",
+   "counters": [
+    "Board full at combat start",
+    "The pull target isn't specified"
+   ],
+   "notes": "arcanerushed lists Drak in three Saya lines despite its C tier. Take it over Vargul when the hand is all Ambush units."
+  },
+  {
+   "id": "owlbert-summons",
+   "name": "Owlbert Welcome",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Master Owlbert",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Straw Hat Outcast",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Waylayer Lotus",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Master Owlbert: 'When you summon a unit in combat, give it +4 DMG.'",
+    "Outcast and Lotus summon random Ninjas at their base stats (Lotus's also get First Strike); +4 DMG makes even a T1-T2 summon a real attacker. The buff is combat-only."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "from turn 1",
+    "stage": "Group Stage"
+   },
+   "positioning": "Summoners in front.",
+   "payoff": "+4 DMG on every summon (4 summons = +16 DMG spread over fresh First Strike bodies).",
+   "counters": [
+    "Wide AoE (Straw Hat Ronin-style sweeps) still kills the low-HP summons"
+   ],
+   "notes": "Group Stage tempo hero; Lady Snowshade is better late."
+  },
+  {
+   "id": "akali-zen",
+   "name": "Akali Hand Stack",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Akali Kitsune",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Zen Protocol",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Scarlet Echo",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Akali Kitsune: 'After you add a unit to your hand, give your units +1 HP.'",
+    "Zen Protocol (Play and Ambush: get a Ninja with First Strike), Scarlet Echo (Death: summon a Ninja and get an exact copy), buys and returns (Undercover Mastermind, Black Lotus Yumi) all add units to hand."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 2+",
+    "stage": "Group Stage -> Final Stage"
+   },
+   "positioning": "No positional need.",
+   "payoff": "+1 HP to every unit per unit added to hand (Recruit gains are permanent).",
+   "counters": [
+    "HP only; no DMG"
+   ],
+   "notes": "Community A-tier for Saya. Good 5th hero in hand builds."
+  },
+  {
+   "id": "rinako-kingpin",
+   "name": "Rinako Double Death",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Countess Rinako",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Kabukingpin",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Countess Rinako: 'Your first ally to die each combat is Revived with the same DMG.'",
+    "Kabukingpin's Taunt makes it the likeliest first death: it fires its Death copy, revives and dies again for a second copy."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Kingpin in slot 1 or 2.",
+   "payoff": "2 Kingpin Death copies per fight (2 Twinblade entries with Twinblade in hand).",
+   "counters": [
+    "If another ally dies first, the Revive goes there"
+   ],
+   "notes": "Also works on Waylayer Lotus as the first death."
+  },
+  {
+   "id": "daisuke-spark",
+   "name": "Daisuke Spark",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Daisuke Wada",
+     "role": "hand buff"
+    },
+    {
+     "type": "unit",
+     "name": "Raijin Spark",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Daisuke Wada: 'When you play a unit, give units in your hand +1/+1.' Raijin Spark: 'While I am in your hand, I gain +3/+3 when you summon or play a Ninja.'",
+    "Each Ninja you play in Recruit = Spark +4/+4 permanently (Daisuke +1/+1 plus Spark's own +3/+3; Recruit gains are permanent). In combat Spark also grows from summons, but those gains are temporary (the card doesn't say permanently)."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6+",
+    "stage": "Group Stage -> Final Stage"
+   },
+   "positioning": "Spark stays in hand until a Kabu pull (highest DMG) or as Twinblade fuel.",
+   "payoff": "+4/+4 per Ninja played, e.g. 3 plays a turn = +12/+12 on Spark each turn.",
+   "counters": [
+    "Hand clog"
+   ],
+   "notes": "Hand-plan hero alternative to Vargul."
+  },
+  {
+   "id": "tekko-sama-summons",
+   "name": "Tekko-sama Tiers",
+   "category": "hero",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Tekko-sama",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Phantom Strike",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Tekko-sama: 'When you play or summon a unit, give two allies stats equal to its Tier.'",
+    "Phantom Strike summons Ninjas of your Tier: at T5 each summon is +5/+5 to two allies.",
+    "Rules: stats gained in combat are temporary. Phantom Strike's summons happen in combat, so Tekko-sama's +5/+5 from them lasts that fight only; units you PLAY in Recruit give permanent stats."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "No positional need.",
+   "payoff": "+5/+5 to 2 allies per T5 summon (combat-only) and per T5 unit played (permanent); T1 tokens (Personal Trainer) give only +1/+1.",
+   "counters": [
+    "Low-tier summons give little"
+   ],
+   "notes": "Community D tier; only for summon-heavy T5 boards."
+  },
+  {
+   "id": "oni-spirit-kingpin-raijin",
+   "name": "Oni Spirit Release",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Oni Spirit",
+     "role": "enabler",
+     "id": "Relic_SK_7_1"
+    },
+    {
+     "type": "unit",
+     "name": "Kabukingpin",
+     "role": "capturer"
+    },
+    {
+     "type": "unit",
+     "name": "Whirling Raijin",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Oni Spirit (Saya signature, T5, DECEMBER ROTATION): 'Kickstart: Your front-left unit captures the ally to its right.'",
+    "Slot 1 = Kabukingpin (Taunt, dies first). Slot 2 = Whirling Raijin. When Kingpin dies, Raijin is summoned (Ambush: allies +4/+4 permanently per Ambush unit) AND Kingpin's Death copies a hand Ninja: two summons from one death."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Slot 1 capturer, slot 2 payoff. Slot 5 is exposed once slot 2 is captured: Drop-Set Tekko (Stealth) or a 7/7 Tekko there. Because the capturer's damage is shared with the captured unit, a sturdier capturer that dies to smaller hits is not better: what matters is that the captured unit's HP exceeds the hits slot 1 takes.",
+   "payoff": "One guaranteed Ambush entry of your choice per fight with no hand slot used; with Savant +6/+6 per release.",
+   "counters": [
+    "An opponent that doesn't kill slot 1 delays the release (Kingpin's Taunt fixes this)",
+    "Kabukingpin has only 2 HP, but the hit that kills it is also dealt to the captured Raijin (official Capture example): a Raijin with less HP than that hit dies inside and never re-enters. Grow Raijin's HP first (Savant, Alliance, Posse are permanent) or give it Barrier"
+   ],
+   "notes": "In rotation Aug, Sep, Dec 2026. Alternatives for slot 2: Shinobro Alliance (permanent buff), She-nobi Elite, Saya's Deep-Squat Disciple."
+  },
+  {
+   "id": "fury-gloves-multistrike",
+   "name": "Fury Gloves Double Swing",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Fury Strike Gloves",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Iron-Grip Ambushido",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Whirling Raijin",
+     "role": "payoff"
+    },
+    {
+     "type": "keyword",
+     "name": "Multistrike",
+     "role": "keyword"
+    }
+   ],
+   "howItWorks": [
+    "Fury Strike Gloves (T4, DECEMBER ROTATION, Epic level): 'Get a spell: Discover a unit, give it Multistrike.' Multistrike = attacks twice.",
+    "Every attack by a Ninja fires Iron-Grip ('When a Ninja attacks, give allies +4/+4 permanently.'), so a Multistrike Ninja doubles those triggers. On Whirling Raijin it doubles the Attack half of 'Ambush and Attack' (Ambush still fires once per entry)."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6-7",
+    "stage": "Final Stage"
+   },
+   "positioning": "The Multistrike unit in front (attacks early and often).",
+   "payoff": "Twice the Iron-Grip triggers from that unit: with 3 Ambush this combat = +16/+16 per attack, +32/+32 per turn of attacks.",
+   "counters": [
+    "The Discover is 1 of 3 random units (Epic level: any faction); you may not see a Ninja",
+    "Spell-granted keyword on the discovered unit only"
+   ],
+   "notes": "In rotation June, Sep, Dec 2026. Saya's Chosen already has Multistrike. In Clan War prep runs and Gauntlet, the dealer spell Oaken Edge (Dec week 1) gives random Multistrike too."
+  },
+  {
+   "id": "bamboo-gear-t3-spike",
+   "name": "Bamboo Gear T3 Spike",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Bamboo Gear",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Shinobro Alliance",
+     "role": "target"
+    },
+    {
+     "type": "unit",
+     "name": "Iron-Grip Ambushido",
+     "role": "target"
+    }
+   ],
+   "howItWorks": [
+    "Bamboo Gear (T3, DECEMBER ROTATION, Epic level): 'Your next (2) Shop Refreshes include 3 Ninjas.' The shop shows 3 units, so 2 full Ninja shops.",
+    "You pick it on the upgrade to T3: spend both refreshes right away to find the T3 power units (Shinobro Alliance, Iron-Grip Ambushido, Kabukingpin, Undercover Mastermind) and pairs toward triples."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 4-5",
+    "stage": "Group Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "6 Ninja offers for 2 coins on the turn T3 unlocks.",
+   "counters": [
+    "Only 6 copies of each unit are in the shop pool"
+   ],
+   "notes": "In rotation July and Dec 2026."
+  },
+  {
+   "id": "tiger-claw-t3-rush",
+   "name": "Tiger Claw Rush",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Tiger Claw",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Waylayer Lotus",
+     "role": "first buy with the coins"
+    }
+   ],
+   "howItWorks": [
+    "Tiger Claw (T2, DECEMBER ROTATION, Epic level): 'After (2) turns get 5 Coins. (1 use left!)'",
+    "Take it on the T2 upgrade; the coins arrive 2 turns later, timed for the T3 upgrade + Bamboo Gear refreshes."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 2-4",
+    "stage": "Group Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "+5 coins = more than one full unit buy plus 2 refreshes, or most of a shop upgrade.",
+   "counters": [
+    "A slow T2 upgrade delays the coins"
+   ],
+   "notes": "In rotation Apr, Jul, Sep, Nov, Dec 2026."
+  },
+  {
+   "id": "oni-spirit-copy-twinblade",
+   "name": "Oni Spirit Hand Copy",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Oni Spirit",
+     "role": "enabler",
+     "id": "Relic_S8_32"
+    },
+    {
+     "type": "unit",
+     "name": "Kunoichi Twinblade",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "NOT the December Oni Spirit: Saya's other T5 relic with the same name (June and November rotations): 'Kickstart: When you have space, summon a plain copy of a unit in your hand' (Epic: no use limit; Legendary: 2 copies).",
+    "Copy Kunoichi Twinblade: the plain copy's Ambush counts the whole hand, and the original stays in hand."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Keep a slot open at combat start.",
+   "payoff": "A hand-DMG Twinblade at Kickstart every fight, before any Death needs to happen.",
+   "counters": [
+    "Board full at combat start"
+   ],
+   "notes": "Not in the December 2026 relic rotation (June and November). Check which Oni Spirit your rotation offers: the two share a name. Plain copy = base card, so the copy has no buffs, but its Ambush still reads the hand."
+  },
+  {
+   "id": "keychain-kunai-purrfect",
+   "name": "Kunai Purr-fect Copies",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Keychain Kunai",
+     "role": "economy",
+     "id": "Relic_SK_7_3"
+    },
+    {
+     "type": "unit",
+     "name": "Purr-fect Phantom",
+     "role": "target"
+    }
+   ],
+   "howItWorks": [
+    "Keychain Kunai (Saya version, T3, Aug/Oct/Nov rotations): 'The next time you summon a unit in combat get a copy of it. (2 uses left!)'",
+    "Purr-fect Phantom is usually your first summon: get copies of it toward a golden, or copy a Kunoichi Twinblade entry."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 4-6",
+    "stage": "Group Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "2 free units over the next 2 fights.",
+   "counters": [
+    "Not in the December rotation"
+   ],
+   "notes": "'A copy' of a golden unit is golden (official copy terminology)."
+  },
+  {
+   "id": "geisha-fan-golden",
+   "name": "Geisha Fan Golden",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Geisha Fan",
+     "role": "power spike",
+     "id": "Relic_SK_7_2"
+    },
+    {
+     "type": "unit",
+     "name": "Nightclaw Posse",
+     "role": "target"
+    }
+   ],
+   "howItWorks": [
+    "Geisha Fan (Saya version, T4, Aug/Nov rotations): 'After (2) turns discover a Golden unit. (1 use left!)'",
+    "A free golden unit 2 turns after T4 (Discover = pick 1 of 3); deploying it also gives a Discover of shop tier +1."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6-8",
+    "stage": "Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "A golden unit and a follow-up Discover for one relic pick.",
+   "counters": [
+    "Not in the December rotation; Discover is random"
+   ],
+   "notes": "The other Geisha Fan (T5, April rotation) works the same with a different timer."
+  },
+  {
+   "id": "trinket-alliance",
+   "name": "Trinket Replay",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Rebounding Trinket",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Shinobro Alliance",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Rebounding Trinket (dealer spell, Dec week 1 Clan War/Gauntlet pool; not drawn in standard runs): 'Return an ally to your hand.'",
+    "Return Shinobro Alliance (or Zen Protocol / She-nobi Elite) and replay it for another Play trigger; or leave it in hand as Ambush ammo."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "any turn after Alliance",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "n/a",
+   "payoff": "+1 Alliance trigger (+2n/+2n permanently to hand and board).",
+   "counters": [
+    "Spell rotation: the pool changes weekly"
+   ],
+   "notes": "Dealer spells are drawn only in Clan War prep runs and Gauntlet and rotate weekly; Trinket is in the 1-11 Dec 2026 pool."
+  },
+  {
+   "id": "jingle-go-round-first-summon",
+   "name": "Jingle First Summon",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Jingle-Go-Round",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Purr-fect Phantom",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Saya's Shadow",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Jingle-Go-Round (Legendary dealer spell, Dec week 1 Clan War/Gauntlet pool; not drawn in standard runs): 'The first (1) unit you summon each combat gains DMG equal to your strongest unit.'",
+    "Saya summons every fight, so it always fires. Purr-fect Phantom (summoned at the start of combat) usually gets it; if a Kickstart pull brings in Saya's Shadow first, its 'Ambush: Double my DMG' can double the copied DMG (order of the two effects is not stated)."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "any",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "Keep a slot open for the start-of-combat summon.",
+   "payoff": "Your first summon each fight hits as hard as your carry.",
+   "counters": [
+    "Spell rotation"
+   ],
+   "notes": "Which summon is 'first' depends on Kickstart order (slot 1 to 6) vs Purr-fect Phantom's start-of-combat entry; test in game."
+  },
+  {
+   "id": "demise-echo",
+   "name": "Demise in Recruit",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Triggered Demise",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Scarlet Echo",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Ambushido Aftershock",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Triggered Demise (dealer spell, Dec week 1 Clan War/Gauntlet pool; not drawn in standard runs): 'Trigger an ally's Death ability.' Used in Recruit, the Death resolves outside combat.",
+    "Scarlet Echo: 'Death: Summon a Ninja and get an exact copy of it' = 2 free units. Ambushido Aftershock: 'units in your hand +3/+3' as a Recruit buff, so permanent."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "any",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "Needs a free board slot for Echo's summon.",
+   "payoff": "2 free Ninjas (6 coins of value), or a permanent +3/+3 on every hand unit.",
+   "counters": [
+    "Summons in Recruit are not 'in combat': no Ambush or Savant"
+   ],
+   "notes": "Spell rotation: Dec week 1."
+  },
+  {
+   "id": "oaken-edge-irongrip",
+   "name": "Oaken Edge Iron-Grip",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Oaken Edge",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Iron-Grip Ambushido",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Oaken Edge (dealer spell, Dec week 1 Clan War/Gauntlet pool; not drawn in standard runs): 'Give Multistrike to a random ally.'",
+    "The target is random, but Iron-Grip fires on ANY Ninja's attack ('When a Ninja attacks'), so on a mostly-Ninja board almost every outcome works: a Multistrike Ninja attacks twice and fires Iron-Grip twice. Cast it before you add Neutral units to keep the odds high."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "any",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "The Multistrike Ninja in front.",
+   "payoff": "Twice the Iron-Grip triggers from that unit's attacks.",
+   "counters": [
+    "Random target: it can land on a Neutral ally, which does not fire Iron-Grip",
+    "Spell rotation (Dec week 1 pool)"
+   ],
+   "notes": "Same idea as Fury Strike Gloves. Whether a spell-granted Multistrike stays for the run isn't stated on the card; it carries no 'until next turn'."
+  },
+  {
+   "id": "heartstone-kingpin",
+   "name": "Heartstone Kingpin",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Cursed Heartstone",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Kabukingpin",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Cursed Heartstone (dealer spell, Dec week 1 Clan War/Gauntlet pool; not drawn in standard runs): 'Give Revive to a random ally.' The target is random, so it is best on a board of mostly Death units (Kabukingpin, Waylayer Lotus, Straw Hat Outcast, Scarlet Ruse).",
+    "If it lands on Kingpin: it dies (Death copy), revives with 1 HP and Taunt, dies again (second copy)."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "any",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "Kingpin front.",
+   "payoff": "Two Death triggers per fight from the unit that receives Revive. The card has no 'until next turn', but whether the granted Revive lasts the whole run isn't stated.",
+   "counters": [
+    "Random target",
+    "Spell rotation"
+   ],
+   "notes": "Also great on Waylayer Lotus (two Death summons)."
+  },
+  {
+   "id": "hand-fuel-spells",
+   "name": "Free Hand Fuel",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Spyglass",
+     "role": "economy"
+    },
+    {
+     "type": "spell",
+     "name": "Arcane Contract",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Kunoichi Twinblade",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Spyglass and Arcane Contract are dealer spells (Clan War prep runs and Gauntlet only). Spyglass: 'Get a unit of your shop tier.' Arcane Contract: 'Get a unit of your most common faction' (Ninja on a Saya board).",
+    "Free units into hand: more DMG for Twinblade's count, more Ambush ammo, pairs toward triples."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "any",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "n/a",
+   "payoff": "1 free unit (3 coins) per spell.",
+   "counters": [
+    "Hand limit 6"
+   ],
+   "notes": "Both in the Dec week 1 Clan War/Gauntlet spell pool. Avoid Yule Express on Saya: it fills the hand with spells and anything received at 6 cards is destroyed."
+  },
+  {
+   "id": "cool-boots-lotus",
+   "name": "Cool Boots Lotus",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Cool Boots",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Waylayer Lotus",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Pouncing Nightclaw",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Cool Boots (dealer spell, Clan War prep runs and Gauntlet only; rotating, last seen 13 Nov 2026): 'Give an ally: \"Ongoing: I trigger my Kickstart ability 1 more time.\"'",
+    "On Waylayer Lotus: 2 Kickstart summons + the Death summon. On Pouncing Nightclaw: an extra +5/+5 permanently every fight. On Phantom Strike: another Ninja of your Tier that attacks at once. (Avoid Front-loaded Shadybunny: its second Kickstart would destroy the Personal Trainer now standing to its left.)"
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "any",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "n/a",
+   "payoff": "+1 Kickstart summon (or +5/+5 permanently) every fight for the rest of the run.",
+   "counters": [
+    "Not in the Dec week 1 pool"
+   ],
+   "notes": "Out of the Dec week 1 pool (last seen 13 Nov 2026), so it is rated A, not S: pick it whenever it rotates back."
+  },
+  {
+   "id": "blade-of-fury-raijin",
+   "name": "Blade of Fury Raijin",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Blade of Fury",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Whirling Raijin",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Blade of Fury (dealer spell, Clan War prep runs and Gauntlet only; rotating, last seen 1 Dec 2026): 'Give an ally: \"Ongoing: My Attack ability triggers 1 more time.\"'",
+    "Whirling Raijin's Attack half ('Give allies +4/+4 permanently for each unit with Ambush in your hand and on the board') fires twice per attack."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "any",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "Raijin where it attacks early.",
+   "payoff": "Doubled Raijin attack payouts (4 Ambush units: +32/+32 per attack instead of +16/+16).",
+   "counters": [
+    "Not in the Dec week 1 pool"
+   ],
+   "notes": "Also good on Ephemeral Shade or Purr-fect Maven."
+  },
+  {
+   "id": "forceful-replay-alliance",
+   "name": "Forceful Alliance",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Forceful Replay",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Shinobro Alliance",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Forceful Replay (dealer spell, Clan War prep runs and Gauntlet only; rotating, last seen Aug 2026): 'Trigger an ally's Play ability.'",
+    "Shinobro Alliance fires again without leaving the board: another permanent, improving buff."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "any",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "n/a",
+   "payoff": "+1 Alliance trigger.",
+   "counters": [
+    "Not in the Dec week 1 pool"
+   ],
+   "notes": "Triggered Squire (Jingle Jack) does the same as a unit."
+  },
+  {
+   "id": "zen-protocol-card-engine",
+   "name": "Zen Card Engine",
+   "category": "economy",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Zen Protocol",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Undercover Mastermind",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Phantom Invoker",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Zen Protocol: 'Play and Ambush: Get a Ninja and give it First Strike.' Buying it for 3 coins returns a free Ninja (3 coins of value) on Play.",
+    "Park a second copy in hand and pull it in combat (Phantom Invoker, Tekko Reaper): its Ambush gives another free Ninja every fight.",
+    "Undercover Mastermind returns it for another Play."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 2-5",
+    "stage": "Group Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "1 free Ninja per Play + 1 per in-combat entry: sell for 1 coin each, keep for triples, or hold as Twinblade fuel.",
+   "counters": [
+    "Hand limit 6: free units received at 6 cards are destroyed"
+   ],
+   "notes": "Golden Zen Protocol gets 2 Ninjas. Budget: Zen Script (no First Strike) or Zen (Play only). Zen Insight gets a Ninja of your shop tier (one use)."
+  },
+  {
+   "id": "scarlet-echo-free-copies",
+   "name": "Echo Free Copies",
+   "category": "economy",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Scarlet Echo",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Shuriken Savant",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Scarlet Echo: 'Death: Summon a Ninja and get an exact copy of it.' Every fight it dies in = a summon (Savant +6/+6) plus a free unit in hand.",
+    "Sell the copies (1 coin), merge them, or keep them as hand DMG."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Front row (3/5) so it dies.",
+   "payoff": "1 free unit per fight (3 coins of value) and 1 Ninja summon.",
+   "counters": [
+    "Full hand destroys the copy"
+   ],
+   "notes": "Golden Echo also gives the summon First Strike."
+  },
+  {
+   "id": "hana-three-tiers",
+   "name": "Hana Tier Spread",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Hana Uchita",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Purr-fect Phantom",
+     "role": "T1"
+    },
+    {
+     "type": "unit",
+     "name": "Waylayer Lotus",
+     "role": "T2"
+    },
+    {
+     "type": "unit",
+     "name": "Kabukingpin",
+     "role": "T3"
+    }
+   ],
+   "howItWorks": [
+    "Hana Uchita: 'Start Turn: If you control units of 3 or more different Tiers, gain 2 Coins.'",
+    "Saya boards naturally mix tiers (T1 Straw Hat/Shade, T2 Lotus/Elite, T3 Kingpin/Alliance)."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 4+",
+    "stage": "Group Stage -> Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "+2 coins every turn from T3 on: about 1 extra unit every 1.5 turns.",
+   "counters": [
+    "Selling down to one tier late turns it off"
+   ],
+   "notes": "'If you control units of 3 or more different Tiers' reads as your board, so Purr-fect Phantom waiting in hand probably doesn't count; keep a T1 body on the board."
+  },
+  {
+   "id": "helmet-claw-economy",
+   "name": "Helmet and Claw",
+   "category": "economy",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Unyielding Helmet",
+     "role": "economy"
+    },
+    {
+     "type": "relic",
+     "name": "Tiger Claw",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Unyielding Helmet (Legendary dealer spell, Dec week 1 Clan War/Gauntlet pool; not drawn in standard runs): 'Start Turn: Gain Coins equal to your Shop Tier.' Tiger Claw: +5 coins after 2 turns.",
+    "Early Helmet + Claw pay for T3 and T4 upgrades on time and fund Bamboo Gear refreshes."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 2-6",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "n/a",
+   "payoff": "Helmet: +2, +3, +4, +5 coins per turn by tier.",
+   "counters": [
+    "Spell draws are random"
+   ],
+   "notes": "The dealer spell Hodler's Fallacy (Dec week 1: 1 coin growing to 5) is the smaller version."
+  },
+  {
+   "id": "golden-discover-chain",
+   "name": "Golden Discover Chain",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Zen Protocol",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Purr-fect Phantom",
+     "role": "triple target"
+    },
+    {
+     "type": "hero",
+     "name": "The Yojimbo",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Deploying a golden gives a Discover of shop tier +1. Zen's free Ninjas and Purr-fect Phantom (a T1, offered from turn 1) complete triples faster; every unit costs 3 coins regardless of tier.",
+    "The Yojimbo: 'When you sell a Golden unit, get 2 Coin Spells. (1 left this turn!)' Sell an outgrown golden T1/T2 after taking its Discover."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 3+",
+    "stage": "Group Stage -> Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "Each golden = 1 Discover of tier +1; selling it with Yojimbo = 2 Coin Spells.",
+   "counters": [
+    "Only 6 copies of each unit in the shop pool"
+   ],
+   "notes": "Prioritise triples on Purr-fect Phantom, Waylayer Lotus and Straw Hat Outcast (their golden texts double the summons)."
+  },
+  {
+   "id": "frost-purse-sell",
+   "name": "Frost Purse Sell-Off",
+   "category": "economy",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Frost Purse",
+     "role": "economy"
+    },
+    {
+     "type": "spell",
+     "name": "Staff of Devotion",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Zen",
+     "role": "fodder"
+    }
+   ],
+   "howItWorks": [
+    "Frost Purse (dealer spell, Dec week 1 Clan War/Gauntlet pool; not drawn in standard runs): 'Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.'",
+    "Sell your Zen-generated spares, and use the dealer spell Staff of Devotion ('Sacrifice a unit, then give its stats to a random ally') on fodder, then cast Purse."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "a pivot turn",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "n/a",
+   "payoff": "Up to 12 coins in one turn.",
+   "counters": [
+    "Only worth it on a big re-roll turn"
+   ],
+   "notes": "Cast Purse after the sells and sacrifices."
+  },
+  {
+   "id": "zen-insight-tier-skip",
+   "name": "Zen Insight Top Tier",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Zen Insight",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Zen Insight: 'Play: Get a Ninja of your shop Tier. (1 left!)'",
+    "Hold it until right after an upgrade (T4 or T5) and play it: a free top-tier Ninja."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "the upgrade turn",
+    "stage": "Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "A free T4/T5 Ninja (golden: 2) for a T2 card.",
+   "counters": [
+    "One use"
+   ],
+   "notes": "Pick Zen Protocol instead if you want repeated value."
+  },
+  {
+   "id": "golden-lotus-savant",
+   "name": "Golden Lotus Flood",
+   "category": "golden",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Waylayer Lotus",
+     "role": "golden enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Shuriken Savant",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Golden Waylayer Lotus: 'Kickstart and Death: Summon 2 Ninjas with Ambush and give them First Strike.' = 4 Ninja summons from one card.",
+    "Each pays Savant (+6/+6 permanently to allies) and Posse (+8/+8 at End Turn)."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 5-8",
+    "stage": "Final Stage"
+   },
+   "positioning": "Front row; 2 open slots at combat start.",
+   "payoff": "+24/+24 permanently to all allies from Savant every fight; +32/+32 to your units from Posse.",
+   "counters": [
+    "Board space (2 slots for the Kickstart pair)"
+   ],
+   "notes": "Easiest high-impact triple: T2. Castigating Noble (Jingle Jack) can make it golden."
+  },
+  {
+   "id": "golden-flex-appeal-row",
+   "name": "Golden Flex Row",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Flex-Appeal Shadybunny",
+     "role": "golden enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Personal Trainer",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Whirling Raijin",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Shinobro Alliance",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Golden Flex-Appeal Shadybunny: 'Kickstart: Destroy Ninja allies in my row and replace each with a Golden Personal Trainer when you have space.'",
+    "Golden Personal Trainer: 'Ambush: Summon an exact copy of the different ally I replaced and give it my DMG when you have space. (1 left!)' Whirling Raijin and Shinobro Alliance in the same row both re-enter with their Ambush."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Flex-Appeal in the middle of a row (slot 2 or 5) with two Ambush payoffs beside it.",
+   "payoff": "2 Trainers + 2 exact copies = 4 Ninja summons and 2 payoff Ambushes at Kickstart.",
+   "counters": [
+    "Space for each Trainer"
+   ],
+   "notes": "The Epic slot version becomes a Legendary-tier effect when golden."
+  },
+  {
+   "id": "kin-golden-posse",
+   "name": "Kin's Golden Posse",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Scroll Merchant Kin",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Nightclaw Posse",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Scroll Merchant Kin: 'Make an ally Golden. (Once per game)'",
+    "Golden Nightclaw Posse: 'Taunt. End Turn: Give +16/+16 to your units and +8/+8 to units in hand for each Ninja you summoned last combat.'"
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn after Posse lands",
+    "stage": "Final Stage"
+   },
+   "positioning": "Posse front (Taunt).",
+   "payoff": "4 summons = +64/+64 to every unit and +32/+32 to every hand unit each End Turn.",
+   "counters": [
+    "Once per game: wasted if Posse dies or gets sold"
+   ],
+   "notes": "Alternatively golden Iron-Grip (+8/+8 per repeat) or Shinobro Alliance."
+  },
+  {
+   "id": "golden-ruse-twinblade",
+   "name": "Golden Ruse",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Scarlet Ruse",
+     "role": "golden enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Kunoichi Twinblade",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Golden Scarlet Ruse: 'Death: Summon 2 exact copies of a unit with Ambush from your hand.'",
+    "2 full Twinblade copies at once, each with hand DMG."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+ (Ruse T4, Twinblade T5)",
+    "stage": "Final Stage"
+   },
+   "positioning": "Front row; 2 open slots.",
+   "payoff": "2 carries with Revive from one death.",
+   "counters": [
+    "Board space"
+   ],
+   "notes": "Golden Kunoichi Twinblade itself (double hand DMG) is the other top golden."
+  },
+  {
+   "id": "golden-purrfect",
+   "name": "Golden Purr-fect",
+   "category": "golden",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Purr-fect Phantom",
+     "role": "golden enabler"
+    }
+   ],
+   "howItWorks": [
+    "Golden Purr-fect Phantom: 'While I'm in your hand, summon me at the start of combat. Ambush: Gain +4/+2 and improve this by +4/+2 this game.'",
+    "T1 makes it the cheapest triple; its golden deploy gives a T2 Discover early."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "turns 1-3",
+    "stage": "Group Stage"
+   },
+   "positioning": "Stays in hand.",
+   "payoff": "A self-scaling free summon each fight that grows +4/+2 per entry for the run.",
+   "counters": [
+    "Only 6 copies of each unit are in the shop pool (official). Whether that pool is shared with the other players in your lobby is unconfirmed."
+   ],
+   "notes": "Deploying the golden gives the Discover but puts it on the board; return it to hand (Black Lotus Yumi, Undercover Mastermind, or the dealer spell Rebounding Trinket in Clan War prep runs and Gauntlet) so it auto-summons again."
+  },
+  {
+   "id": "double-trouble-death",
+   "name": "Double-Trouble Deaths",
+   "category": "neutral",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Double-Trouble Bjorn",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Waylayer Lotus",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Straw Hat Outcast",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Kabukingpin",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Double-Trouble Bjorn: 'Ongoing: Your Death abilities trigger twice in combat. (5 left!)'",
+    "Lotus Death = 2 Ambush Ninjas; Outcast Death = 2; Kingpin Death = 2 hand copies (2 Twinblades); Scarlet Ruse = 2 exact copies."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Bjorn (12/4) in the back row; Death units in front.",
+   "payoff": "Up to 5 doubled Deaths = 5 extra Ninja summons per fight (+30/+30 with Savant).",
+   "counters": [
+    "Bjorn dying early"
+   ],
+   "notes": "Neutral that powers the Ninja Death/summon engine. A balance video mentioned a Bjorn nerf; read the current text in game."
+  },
+  {
+   "id": "booker-kingpin",
+   "name": "Booker Kingpin",
+   "category": "neutral",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Booker Bjorn",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Kabukingpin",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Booker Bjorn: 'Ongoing: The ally in front of me triggers its Death abilities twice in combat. (5 left!)'",
+    "Slot 4 Booker behind slot 1 Kabukingpin (column 1): 2 Twinblade copies per Kingpin death."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Kingpin slot 1, Booker slot 4 (same column). Golden Booker covers the whole front row.",
+   "payoff": "Doubles your best Death unit without needing the Legendary Bjorn.",
+   "counters": [
+    "Kingpin moved or replaced breaks the column link"
+   ],
+   "notes": "Epic: the budget for Double-Trouble Bjorn."
+  },
+  {
+   "id": "trojan-capture",
+   "name": "Trojan Ambush Horse",
+   "category": "neutral",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Trojan Shapeshifter",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Whirling Raijin",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Shinobro Alliance",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Trojan Shapeshifter: 'End Turn: Capture the different unit to my left. I can hold up to 2 different units.' One capture per End Turn, so holding both Raijin and Alliance takes 2 turns.",
+    "When Trojan dies in combat, the captured units are summoned: Raijin and Alliance enter with Ambush (and count for Savant/Fist/Posse)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Put the payoff left of Trojan at End Turn; Trojan in front so it dies.",
+   "payoff": "2 Ambush entries from one death, no hand space used.",
+   "counters": [
+    "Captured units don't fight until released",
+    "Damage Trojan (4/4) takes is shared with the captured units (official Capture example); golden Trojan gives the captured unit Revive first, which covers that"
+   ],
+   "notes": "Golden gives the captured unit Revive first. Neutral glue for the Ninja Ambush engine."
+  },
+  {
+   "id": "triggered-squire-alliance",
+   "name": "Squire Replay",
+   "category": "neutral",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Triggered Squire",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Shinobro Alliance",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Triggered Squire: 'Play: Choose a different ally to trigger its Play ability. (1 left!)' Golden: twice.",
+    "Trigger Shinobro Alliance: another permanent, improving +2n/+2n on hand and board."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 4+",
+    "stage": "Group Stage -> Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "+1 Alliance trigger (+2 golden).",
+   "counters": [
+    "One use"
+   ],
+   "notes": "Also on She-nobi Elite (+3/+3 to your units) or Zen Protocol (a Ninja)."
+  },
+  {
+   "id": "castigating-noble-lotus",
+   "name": "Noble Makes Lotus Golden",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Castigating Noble",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Waylayer Lotus",
+     "role": "target"
+    }
+   ],
+   "howItWorks": [
+    "Castigating Noble: 'Play: Make a random Tier 1-3 ally Golden.'",
+    "Play it when the only T1-3 unit on your board is Waylayer Lotus (or Shinobro Alliance, Purr-fect Phantom on board, Kabukingpin): the random pick is forced."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 4-6",
+    "stage": "Group Stage -> Final Stage"
+   },
+   "positioning": "Hold other T1-3 units in hand until after the Noble.",
+   "payoff": "A free golden key unit (golden Lotus = 4 summons per fight).",
+   "counters": [
+    "Random if several T1-3 allies are on board"
+   ],
+   "notes": "Golden Noble widens it to T1-4 (Shuriken Savant, Whirling Raijin)."
+  },
+  {
+   "id": "prodigal-son-hand",
+   "name": "Prodigal Upgrade",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Prodigal Son",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Kunoichi Twinblade",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Prodigal Son: 'Play: Transform a unit into another of the same faction from 1 Tier higher and return it to your hand.'",
+    "Turn a T4 Ninja into a T5 Ninja (possibly Kunoichi Twinblade, Saya's slot or Tekko) straight into hand as Ambush ammo and hand DMG."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 3+",
+    "stage": "Group Stage -> Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "A free tier upgrade on a Ninja, delivered to hand.",
+   "counters": [
+    "Result is random within the tier"
+   ],
+   "notes": "Golden: 2 tiers higher."
+  },
+  {
+   "id": "shay-warden-taunts",
+   "name": "Warden Barrier Taunts",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Shay the Warden",
+     "role": "protection"
+    },
+    {
+     "type": "unit",
+     "name": "Kabukingpin",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Nightclaw Posse",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Shay the Warden: 'Taunt. Kickstart: Give Barrier to your units with Taunt.'",
+    "Kabukingpin, Nightclaw Posse and Shay herself start with Taunt and get Barrier (ignore the first damage)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Taunts in front.",
+   "payoff": "Each Taunt absorbs one extra hit while your summons pile up.",
+   "counters": [
+    "Summons arriving after Kickstart (Lady Snowshade Taunts) don't get Barrier"
+   ],
+   "notes": "Defensive neutral for the Final Stage."
+  },
+  {
+   "id": "charging-unity-kingpin",
+   "name": "Unity Revives Kingpin",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Charging Unity",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Kabukingpin",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Charging Unity: 'Taunt. Kickstart: Give the ally to my left Revive.'",
+    "Kingpin directly left of Unity: dies, copies, revives, dies, copies again."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Kingpin slot 1, Unity slot 2 (both Taunt in front).",
+   "payoff": "2 Kingpin Death copies per fight.",
+   "counters": [
+    "Unity must be on board at Kickstart"
+   ],
+   "notes": "Golden gives Revive to the whole row."
+  },
+  {
+   "id": "dogsitter-unit-summons",
+   "name": "Doggo Summon Fodder",
+   "category": "neutral",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Dogsitter",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Leaping Oni-chan",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Shinobro Gang",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Dogsitter: 'Kickstart: Summon a Triggered Doggo.' The Doggo is Neutral.",
+    "It counts for payoffs that say 'a unit' (Leaping Oni-chan, Mentor Oni-chan, Shinobro Gang, Waylayer Vanguard, Lady Snowshade) but NOT for Ninja-only payoffs (Shuriken Savant, Saya's Fist, Sensei Oni-chan, Nightclaw Posse)."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 1-4",
+    "stage": "Group Stage"
+   },
+   "positioning": "Any slot; keep one open.",
+   "payoff": "+1 'unit' summon per fight from a T1 neutral.",
+   "counters": [
+    "Ninja-only payoffs ignore it"
+   ],
+   "notes": "Only an early filler."
+  },
+  {
+   "id": "sovereign-shakka",
+   "name": "Sovereign Two Factions",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Sovereign Shakka",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Nightclaw Posse",
+     "role": "partner"
+    }
+   ],
+   "howItWorks": [
+    "Sovereign Shakka: 'End Turn: Give different allies +4/+4 for each different faction on the board.' Ninja + Neutral = 2 factions.",
+    "A permanent Recruit-phase buff that stacks with Nightclaw Posse's End Turn."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Any slot.",
+   "payoff": "+8/+8 to your allies every End Turn (more with a third faction's unit).",
+   "counters": [
+    "Takes a board slot from a Ninja payoff"
+   ],
+   "notes": "Good for Clan War defense teams, where only the first attacker sees Kickstart effects but End Turn stacks stay."
+  },
+  {
+   "id": "unstable-shapeshifter-ninjas",
+   "name": "Shapeshifter Ninja Fishing",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Unstable Shapeshifter",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Unstable Shapeshifter: 'Sell: Get a Tier 3-5 unit of your most common faction.'",
+    "On a Ninja board: 3 coins in, 1 coin back, and a free T3-5 Ninja in hand."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "A T3-5 Ninja for net 2 coins (golden: 2 Ninjas).",
+   "counters": [
+    "Random within T3-5"
+   ],
+   "notes": "Use when hunting Kunoichi Twinblade or Nightclaw Posse copies."
+  },
+  {
+   "id": "tekko-master-hand-nuke",
+   "name": "Tekko Master Hand Nuke",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Tekko Master",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Lurking Nightclaw",
+     "role": "hand buff"
+    },
+    {
+     "type": "unit",
+     "name": "Shinobro Alliance",
+     "role": "hand buff"
+    },
+    {
+     "type": "hero",
+     "name": "Vargul Boneweaver",
+     "role": "hand buff"
+    }
+   ],
+   "howItWorks": [
+    "Tekko Master: 'At the start of combat if I am in your hand, when you have space summon me. Ambush: Deal my DMG randomly split across enemy units.' Like Purr-fect Phantom it deploys itself from hand, so no puller is needed.",
+    "Every hand buff grows the nuke: Lurking Nightclaw 'End Turn: Give +4/+4 to allies and units in hand for each Ninja you summoned last combat' (Recruit gain, permanent; Tekko Master's own entry counts as a summon), Shinobro Alliance's Play/Ambush '+2/+2 permanently' to hand units, Vargul Boneweaver 'Kickstart: Give a unit in your hand +4/+4 permanently'.",
+    "The split damage lands at the start of combat, before most enemies attack, and Tekko Master then stays as a 7/7+ body."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Tekko Master stays in hand. Start combat with a free slot. Lurking Nightclaw (5/8) can sit in the front row: its payout is at End Turn, so it doesn't need to survive.",
+   "payoff": "Damage equal to Tekko Master's DMG split randomly across enemies on every entry (golden: 'double DMG'); with 3 summons a fight, Lurking alone adds +12 DMG to it per turn, permanently.",
+   "counters": [
+    "Random split: damage can be wasted on already-low units",
+    "Board full at combat start",
+    "High-HP Taunt walls absorb a small nuke"
+   ],
+   "notes": "Tekko Master shares the Tekko slot with Tekko Reaper, Drop-Set Tekko and Tekko Infiltrator: equip one. Lurking Nightclaw shares a slot with Nightclaw Posse (Posse gives hand +4/+4 and board +8/+8 per summon, so Posse is the stronger pick when you own it)."
+  },
+  {
+   "id": "chosen-irongrip",
+   "name": "Chosen Double Grip",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Saya's Chosen",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Iron-Grip Ambushido",
+     "role": "payoff"
+    },
+    {
+     "type": "keyword",
+     "name": "Multistrike",
+     "role": "keyword"
+    }
+   ],
+   "howItWorks": [
+    "Saya's Chosen starts with Multistrike (its data tag reads 'Double Strike'; the card text says 'Multistrike.'): it attacks twice.",
+    "Iron-Grip Ambushido: 'When a Ninja attacks, give allies +4/+4 permanently. Repeat for each time you triggered Ambush this combat.' Each of Chosen's two attacks is a Ninja attack.",
+    "If Chosen enters by Ambush (pulled from hand), its 'Ambush and Slay(1)' gives it First Strike and Stealth and adds one more Ambush count to Iron-Grip's repeats."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Chosen in the front row or slot 1 to attack early and often; Iron-Grip in the back row.",
+   "payoff": "2 Iron-Grip triggers per Chosen attack turn without spending a relic or spell on Multistrike: with 2 Ambush triggers that fight, +24/+24 permanently to all allies from Chosen's two swings.",
+   "counters": [
+    "Burst on Iron-Grip",
+    "Chosen dying before it attacks"
+   ],
+   "notes": "Chosen shares the Saya's Disciple slot with Saya's Fist, Saya's Shadow and Deep-Squat Disciple: equip one. Its '+10 DMG to your Saya's Disciples' half only clearly helps copies of the same card. Golden: '+20 DMG'."
+  },
+  {
+   "id": "akiko-shadow-veil",
+   "name": "Akiko Second Carry",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Ronin Akiko",
+     "role": "carry buff"
+    },
+    {
+     "type": "unit",
+     "name": "Ephemeral Shade",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Iron-Grip Ambushido",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Ronin Akiko (active, 0 coins): 'Choose an ally. Give it \"Kickstart: Gain the DMG of your strongest unit and Stealth\" until next turn.'",
+    "Give it to Ephemeral Shade in slot 1 (First Strike, attacks first): at Kickstart it gains your strongest unit's DMG and Stealth, then its own 'Kickstart and Attack: Gain +2 DMG for each Ninja ally' stacks on top.",
+    "Every Shade attack also fires Iron-Grip ('When a Ninja attacks')."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "from turn 3 (re-cast every turn: it lasts until next turn)",
+    "stage": "Group Stage -> Final Stage"
+   },
+   "positioning": "Target in slot 1 so it swings first with your carry's DMG. A Stealth unit can't be attacked while a non-Stealth ally stands.",
+   "payoff": "A second carry-sized First Strike attacker every fight for 0 coins.",
+   "counters": [
+    "Kickstart order: if your strongest unit grows later in Kickstart (Rin Shadowstrike's doubling, Ephemeral Shade's own gain), the copied DMG may be the smaller number",
+    "Cleave and ability damage ignore Stealth"
+   ],
+   "notes": "Hero slot alternative to Master Owlbert or Hana Uchita in board-buff plans. Community B tier (score 5). Sakura Chikara has the same effect without Stealth."
+  },
+  {
+   "id": "oni-man-golden-buy",
+   "name": "Oni-man Golden Buy",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Oni-man",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Waylayer Lotus",
+     "role": "target"
+    },
+    {
+     "type": "unit",
+     "name": "Shuriken Savant",
+     "role": "target"
+    }
+   ],
+   "howItWorks": [
+    "Oni-man (active, 1 coin): 'Choose a Shop unit. Make it Golden until next turn. (No triple reward)'.",
+    "Use it on a Waylayer Lotus or Shuriken Savant in the shop and buy it the same turn: golden Lotus summons 2 First Strike Ambush Ninjas on Kickstart and Death (4 summons); golden Savant gives '+8/+8 permanently' per Ninja summon.",
+    "'No triple reward' means you don't get the Discover of shop tier +1 that a merged golden gives."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "whenever a key unit shows up",
+    "stage": "Group Stage -> Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "A golden key unit for 4 coins (3 to buy + 1 for the hero) instead of 9 coins for 3 copies.",
+   "counters": [
+    "'Until next turn': if you don't buy it this turn the golden status is gone",
+    "Whether a bought unit stays golden is implied but not spelled out on the card"
+   ],
+   "notes": "Hero slot for economy-minded summon builds. Community B tier."
+  },
+  {
+   "id": "daichi-death-copies",
+   "name": "Daichi Body Count",
+   "category": "hero",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Daichi Sensei",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Straw Hat Outcast",
+     "role": "fodder"
+    },
+    {
+     "type": "unit",
+     "name": "Waylayer Lotus",
+     "role": "fodder"
+    }
+   ],
+   "howItWorks": [
+    "Daichi Sensei: 'After (10) of your units die in combat, get a plain copy of one of them. (4 left!)'.",
+    "Saya's Death units die and replace themselves (Outcast and Lotus summons die too), so 10 deaths come within a few fights, and Revive deaths count again."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "from turn 2",
+    "stage": "Group Stage -> Final Stage"
+   },
+   "positioning": "Death units in front.",
+   "payoff": "Up to 4 free plain units over a run (12 coins of buying power).",
+   "counters": [
+    "Slow: counts across fights",
+    "Plain copy: base card, no buffs; the card doesn't say which dead unit you get"
+   ],
+   "notes": "Community B tier (score 5); filler 5th hero for death-chain builds."
+  }
+ ],
+ "economy": {
+  "summary": "Saya's profit comes from cards that create cards. Zen, Zen Script, Zen Code and Zen Protocol get a Ninja on Play (and on Ambush for Script, Code and Protocol); Scarlet Echo gets an exact copy every time it dies; Undercover Mastermind and Black Lotus Yumi (plus the dealer spell Rebounding Trinket in Clan War prep runs and Gauntlet) replay those Play effects. Each free unit is worth 3 coins of buying power: hold it for triples (a golden deploy gives a Discover of shop tier +1), feed it into Kunoichi Twinblade's hand count, or sell it for 1 coin. The December rotation adds Tiger Claw (+5 coins) and Bamboo Gear (2 all-Ninja refreshes).",
+  "loop": [
+   "Turns 1-2 (3-4 coins): buy Purr-fect Phantom, Straw Hat Outcast or a Shade. Keep Purr-fect Phantom in HAND: it summons itself at combat start and never needs a board slot.",
+   "Upgrade to T2 as soon as the price drops and take Tiger Claw; its 5 coins arrive 2 turns later, timed for the T3 upgrade.",
+   "At T2 buy Zen Protocol (or Zen) first: its Play gives a free Ninja, so a 3-coin buy is two units. Then Waylayer Lotus and She-nobi Elite.",
+   "Upgrade to T3 with the Tiger Claw coins, take Bamboo Gear and spend both Ninja-only refreshes right away hunting Shinobro Alliance, Iron-Grip Ambushido, Kabukingpin and Undercover Mastermind.",
+   "Play Undercover Mastermind into the row holding Zen and Shinobro Alliance: replay both for another free Ninja and another, bigger Alliance trigger.",
+   "From T4 put Scarlet Echo in the front row: a free exact copy every fight. Merge the spares toward triples; each golden you deploy gives a Discover of tier +1.",
+   "Sell surplus generated Ninjas (1 coin each) to fund refreshes. In Clan War prep runs and Gauntlet only, the dealer spell Frost Purse (Dec week 1) pays back 1 coin per unit sold on a big sell turn, up to 12."
+  ],
+  "bestCoinCards": [
+   "Zen Protocol",
+   "Zen Script",
+   "Zen",
+   "Zen Insight",
+   "Scarlet Echo",
+   "Undercover Mastermind",
+   "Scarlet Equalizer",
+   "Drop-Set Tekko",
+   "Unity Unleashed",
+   "Unstable Shapeshifter"
+  ],
+  "refreshTips": [
+   "A refresh costs 1 coin and shows 3 units. With Bamboo Gear, spend both guaranteed-Ninja refreshes on the turn you take it, right after T3 unlocks.",
+   "Freeze a shop that holds a pair-completing copy you can't afford yet: the official rules put only 6 copies of each unit in the shop pool.",
+   "Don't take free units with a full hand: anything you receive at 6 cards is destroyed (Zen, Scarlet Echo, Drop-Set Tekko 'get' effects).",
+   "Count in threes: a unit costs 3 and sells for 1, so replacing a unit costs 2 net. Spend down to a multiple of 3 when you can't reach the upgrade.",
+   "Generated Ninjas you won't use are refresh money: sell 1 for 1 refresh.",
+   "Oni-man (hero, 1 coin) turns a shop unit golden for this turn: buying a golden key unit costs 4 coins instead of 9, but gives no Discover.",
+   "Clan War prep runs and Gauntlet only: the Dec week 1 dealer spells Unyielding Helmet ('Start Turn: Gain Coins equal to your Shop Tier.'), Hodler's Fallacy ('Get (1) Coin. This increases each turn, up to a max of 5.'), Frost Purse ('Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.'), Spyglass ('Get a unit of your shop tier.') and Arcane Contract ('Get a unit of your most common faction.') add value when drawn. Standard runs don't draw dealer spells, so the loop above doesn't count on them."
+  ],
+  "upgradeTiming": "T2 on turn 2-3 (Tiger Claw is a T2 relic, so an earlier T2 means earlier coins). T3 by turn 4-5 with the Tiger Claw coins: Shinobro Alliance and Iron-Grip Ambushido are the dealer's first power spike, and Bamboo Gear finds them. T4 around turn 6-7, once Lotus and Outcast give you summons for Shuriken Savant or Sensei Oni-chan. T5 when the board can hold a turn: Nightclaw Posse, Front-loaded Shadybunny, Kunoichi Twinblade and the December Oni Spirit relic are all T5. Exact upgrade prices aren't published; each turn you skip lowers the price by 1. Spend the Group Stage (5 rounds) building economy and the engine; in the Final Stage every loss costs a heart, so stop stockpiling the hand once the board can't win."
+ },
+ "goldenPriorities": [
+  {
+   "name": "Waylayer Lotus",
+   "why": "Golden: 'Kickstart and Death: Summon 2 Ninjas with Ambush and give them First Strike.' 4 Ninja summons per fight from a T2 card: +24/+24 per ally with Shuriken Savant."
+  },
+  {
+   "name": "Nightclaw Posse",
+   "why": "Golden: 'Taunt. End Turn: Give +16/+16 to your units and +8/+8 to units in hand for each Ninja you summoned last combat.' Double the dealer's biggest permanent payout."
+  },
+  {
+   "name": "Shinobro Alliance",
+   "why": "Golden: 'Give your units in hand and on board +4/+4 permanently and improve this by +4/+4 everywhere.' Every later trigger is twice as big for the rest of the run."
+  },
+  {
+   "name": "Kunoichi Twinblade",
+   "why": "Golden: 'Revive. Ambush: Gain DMG equal to double the total DMG of units in your hand.'"
+  },
+  {
+   "name": "Iron-Grip Ambushido",
+   "why": "Golden: 'When a Ninja attacks, give allies +8/+8 permanently. Repeat for each time you triggered Ambush this combat.'"
+  },
+  {
+   "name": "Whirling Raijin",
+   "why": "Golden: 'Ambush and Attack: Give allies +8/+8 permanently for each unit with Ambush in your hand and on the board.'"
+  },
+  {
+   "name": "Scarlet Ruse",
+   "why": "Golden: 'Death: Summon 2 exact copies of a unit with Ambush from your hand.' Two Twinblades per death."
+  },
+  {
+   "name": "Straw Hat Outcast",
+   "why": "Golden: 'Death: Summon 2 Ninjas with Ambush.' A T1 triple that doubles its summons."
+  },
+  {
+   "name": "Purr-fect Phantom",
+   "why": "Golden: 'Ambush: Gain +4/+2 and improve this by +4/+2 this game.' The cheapest golden; its deploy gives an early T2 Discover (then keep it in hand)."
+  },
+  {
+   "name": "Flex-Appeal Shadybunny",
+   "why": "Golden: 'Kickstart: Destroy Ninja allies in my row and replace each with a Golden Personal Trainer when you have space.' A whole row of exact-copy Ambush re-entries."
+  },
+  {
+   "name": "Pouncing Nightclaw",
+   "why": "Golden: 'Kickstart and Avenge(1): Give an ally Ninja First Strike until next turn and give your units +10/+10 permanently.'"
+  }
+ ],
+ "gamePlans": [
+  {
+   "name": "Summon Storm (board buff)",
+   "opener": "T1: Purr-fect Phantom kept in hand, Straw Hat Outcast and Ephemeral Shade on board. T2: Waylayer Lotus, She-nobi Elite, Zen Protocol; take Tiger Claw. Keep 1 slot open at combat start for the Kickstart summons.",
+   "midgame": "T3 with Bamboo Gear: Iron-Grip Ambushido, Kabukingpin, Shanubros. T4: Shuriken Savant first (the plan's core), then Sensei Oni-chan, Scarlet Echo. Count summons per fight; aim for 4+.",
+   "endgame": "T5: Nightclaw Posse (Taunt front), Saya's Fist in slot 6 with Rin Shadowstrike, Front-loaded Shadybunny with a cheap Ninja to its left (Ephemeral Shade or a Straw Hat; destroying it isn't stated to be a death) for 2 extra Kickstart summons (Personal Trainer + its exact copy), Tekko Reaper. With the December Oni Spirit relic (Relic_SK_7_1, capture): slot 1 Kabukingpin captures slot 2 She-nobi Elite, which re-enters with its Ambush when Kingpin dies. The captured unit shares the damage Kingpin takes (official Capture example), so make sure it has more HP than Kingpin's killing blow.",
+   "keyPieces": [
+    "Waylayer Lotus",
+    "Straw Hat Outcast",
+    "Purr-fect Phantom",
+    "Shuriken Savant",
+    "Saya's Fist",
+    "Nightclaw Posse",
+    "Iron-Grip Ambushido",
+    "Sensei Oni-chan"
+   ],
+   "heroes": [
+    "Lady Snowshade",
+    "Yaguchi Oota",
+    "Rin Shadowstrike",
+    "Master Owlbert",
+    "Hana Uchita"
+   ],
+   "relics": [
+    "Tiger Claw",
+    "Bamboo Gear",
+    "Fury Strike Gloves",
+    "Oni Spirit#Relic_SK_7_1"
+   ],
+   "loadout": [
+    {
+     "card": "Ephemeral Shade",
+     "budget": "Time-Tested Shade",
+     "why": "Slot-1 First Strike attacker that gains +2 DMG per Ninja ally at Kickstart and per attack"
+    },
+    {
+     "card": "Straw Hat Outcast",
+     "budget": "Straw Hat Warrior",
+     "why": "Dies fast, summons an Ambush Ninja"
+    },
+    {
+     "card": "Purr-fect Phantom",
+     "why": "Free start-of-combat summon from hand every fight"
+    },
+    {
+     "card": "Phantom Strike",
+     "budget": "Phantom",
+     "why": "Kickstart summon of a Ninja of your Tier that attacks at once"
+    },
+    {
+     "card": "She-nobi Elite",
+     "budget": "She-nobi Operative",
+     "why": "+3/+3 to your units on Play (permanent) and on Ambush"
+    },
+    {
+     "card": "Waylayer Lotus",
+     "budget": "Waylayer Acolyte",
+     "why": "2 Ambush summons per fight"
+    },
+    {
+     "card": "Zen Protocol",
+     "budget": "Zen Script",
+     "why": "Free Ninjas on Play and Ambush"
+    },
+    {
+     "card": "Kabukingpin",
+     "budget": "Kabukiller",
+     "why": "Taunt front-liner whose Death copies a hand Ninja"
+    },
+    {
+     "card": "Iron-Grip Ambushido",
+     "why": "Permanent +4/+4 per Ninja attack, multiplied by Ambush triggers"
+    },
+    {
+     "card": "Undercover Mastermind",
+     "budget": "Undercover Collector",
+     "why": "Replays Zen and She-nobi Elite"
+    },
+    {
+     "card": "Shanubros",
+     "budget": "Shinobro Gang",
+     "why": "Kickstart summon + DMG per summon"
+    },
+    {
+     "card": "Raijin Surge",
+     "budget": "Raijin Spark",
+     "why": "Grows in hand on every Ninja summon (combat-only), adding hand DMG for Kabu pulls"
+    },
+    {
+     "card": "Sensei Oni-chan",
+     "budget": "Leaping Oni-chan",
+     "why": "Scaling +5/+5 per Ninja summon for the whole run"
+    },
+    {
+     "card": "Shuriken Savant",
+     "why": "+6/+6 permanently to allies per Ninja summon: the core payoff"
+    },
+    {
+     "card": "Scarlet Echo",
+     "budget": "Scarlet Dervish",
+     "why": "Death summon + free copy each fight"
+    },
+    {
+     "card": "Nightclaw Posse",
+     "budget": "Lurking Nightclaw",
+     "why": "+8/+8 to units and +4/+4 to hand per Ninja summoned, at End Turn"
+    },
+    {
+     "card": "Front-loaded Shadybunny",
+     "budget": "Flex-Appeal Shadybunny",
+     "why": "Kickstart destroy + Personal Trainer + exact copy = 2 summons"
+    },
+    {
+     "card": "Saya's Fist",
+     "why": "+5/+5 permanently and a keyword per Ninja summon; slot-6 carry"
+    },
+    {
+     "card": "Intrepid Kunoichi",
+     "budget": "Jade Kunoichi",
+     "why": "One entry = 2 Ninja summons"
+    },
+    {
+     "card": "Tekko Reaper",
+     "budget": "Tekko Assassin",
+     "why": "Kickstart and Death hand pulls"
+    }
+   ]
+  },
+  {
+   "name": "Twinblade Hand Carry",
+   "opener": "T1: Purr-fect Phantom in hand, Straw Hat Outcast. T2: Phantom Invoker (pulls and buffs hand units), Zen Protocol for hand bodies, She-nobi Elite; take Tiger Claw. Start keeping 2-3 units in hand from turn 2 (Vargul Boneweaver feeds them every Kickstart).",
+   "midgame": "T3: Shinobro Alliance (hand +2/+2 permanently), Kabukingpin, Ambushido Aftershock; Bamboo Gear refreshes. T4: Raijin Surge into hand, Mentor Oni-chan, Scarlet Ruse. Fill the hand with high-DMG units of any faction.",
+   "endgame": "T5: Kunoichi Twinblade stays IN HAND; Scarlet Ruse and Kabukingpin put copies on the board each fight. Nightclaw Posse adds +4/+4 to hand per summon; Shadybunny Alpha and Saya's Deep-Squat Disciple as further hand-fed Ambush units. Cast spells immediately to keep hand slots for units. Relic: the December Oni Spirit is the capture version (slot 1 captures slot 2); the hand-copy Oni Spirit that copies Twinblade at Kickstart is not in the December rotation.",
+   "keyPieces": [
+    "Kunoichi Twinblade",
+    "Scarlet Ruse",
+    "Kabukingpin",
+    "Shinobro Alliance",
+    "Raijin Surge",
+    "Phantom Invoker",
+    "Nightclaw Posse",
+    "Shadybunny Alpha"
+   ],
+   "heroes": [
+    "Vargul Boneweaver",
+    "Gladiator Drak",
+    "Black Lotus Yumi",
+    "Akali Kitsune",
+    "Daisuke Wada"
+   ],
+   "relics": [
+    "Tiger Claw",
+    "Bamboo Gear",
+    "Fury Strike Gloves",
+    "Oni Spirit#Relic_SK_7_1"
+   ],
+   "loadout": [
+    {
+     "card": "Ephemeral Shade",
+     "budget": "Bloodied Shade",
+     "why": "Early board body; T1 filler"
+    },
+    {
+     "card": "Straw Hat Outcast",
+     "budget": "Straw Hat Warrior",
+     "why": "Cheap Death summon"
+    },
+    {
+     "card": "Purr-fect Phantom",
+     "why": "Lives in hand, enters each fight"
+    },
+    {
+     "card": "Phantom Invoker",
+     "budget": "Phantom Call",
+     "why": "+3/+1 (combat-only) to a hand unit then summons it, on Kickstart and Death"
+    },
+    {
+     "card": "She-nobi Elite",
+     "budget": "Skilled She-nobi",
+     "why": "Board +3/+3 on Play and Ambush"
+    },
+    {
+     "card": "Waylayer Lotus",
+     "budget": "Waylayer Acolyte",
+     "why": "Summons for Raijin Surge/Mentor growth"
+    },
+    {
+     "card": "Zen Protocol",
+     "budget": "Zen",
+     "why": "Free hand units"
+    },
+    {
+     "card": "Kabukingpin",
+     "budget": "Kabukiller",
+     "why": "Death: plain Twinblade copy + half its DMG"
+    },
+    {
+     "card": "Ambushido Aftershock",
+     "budget": "Ambushido Ripple",
+     "why": "Ambush and Death: hand +3/+3"
+    },
+    {
+     "card": "Undercover Mastermind",
+     "budget": "Undercover Collector",
+     "why": "Return Alliance to replay and refill the hand"
+    },
+    {
+     "card": "Shinobro Alliance",
+     "why": "Hand and board +2/+2 permanently, improving"
+    },
+    {
+     "card": "Raijin Surge",
+     "budget": "Raijin Spark",
+     "why": "Grows in hand on every Ninja summon (combat-only), adding hand DMG for Kabu pulls"
+    },
+    {
+     "card": "Mentor Oni-chan",
+     "budget": "Oni-chan",
+     "why": "Per-summon buff to hand Ninjas, scaled by hand size"
+    },
+    {
+     "card": "Shuriken Savant",
+     "why": "Permanent board growth from each Twinblade copy"
+    },
+    {
+     "card": "Scarlet Ruse",
+     "why": "Death: EXACT Twinblade copy, original stays in hand"
+    },
+    {
+     "card": "Nightclaw Posse",
+     "budget": "Lurking Nightclaw",
+     "why": "+4/+4 to every hand unit per Ninja summon"
+    },
+    {
+     "card": "Shadybunny Alpha",
+     "budget": "Prime Shadybunny",
+     "why": "Ambush: +3/+3 permanently per Ninja in hand and board to itself and a hand unit"
+    },
+    {
+     "card": "Saya's Deep-Squat Disciple",
+     "budget": "Saya's Push-Up Prodigy",
+     "why": "Re-triggers an Ambush, Death pulls from hand"
+    },
+    {
+     "card": "Kunoichi Twinblade",
+     "budget": "Emerald Kunoichi",
+     "why": "The carry: hand DMG on every entry, Revive"
+    },
+    {
+     "card": "Tekko Infiltrator",
+     "budget": "Tekko Assassin",
+     "why": "Death: summon 2 units from hand"
+    }
+   ]
+  },
+  {
+   "name": "Raijin Ambush Loop",
+   "opener": "T1: Purr-fect Phantom (hand), Straw Hat Outcast. T2: Waylayer Lotus, Zen Protocol, She-nobi Elite; Tiger Claw.",
+   "midgame": "T3: Iron-Grip Ambushido (priority), Shinobro Alliance, Undercover Mastermind; Bamboo Gear. Play Alliance + Mastermind for replays. T4: Whirling Raijin, Gym-Rat Shuriken, Scarlet Ruse; Fury Strike Gloves Multistrike for Iron-Grip.",
+   "endgame": "T5: Front-loaded Shadybunny right of Whirling Raijin (back row slots 4-5), Drop-Set Tekko capturing an Ambush ally, Saya's Deep-Squat Disciple to re-trigger Raijin, Pouncing Nightclaw. With the December Oni Spirit (capture version): slot 1 Kabutitan (or Kingpin) captures slot 2 Shinobro Alliance.",
+   "keyPieces": [
+    "Whirling Raijin",
+    "Front-loaded Shadybunny",
+    "Iron-Grip Ambushido",
+    "Shinobro Alliance",
+    "Saya's Deep-Squat Disciple",
+    "Drop-Set Tekko",
+    "Gym-Rat Shuriken"
+   ],
+   "heroes": [
+    "Black Lotus Yumi",
+    "Lady Snowshade",
+    "Rin Shadowstrike",
+    "Yaguchi Oota",
+    "Scroll Merchant Kin"
+   ],
+   "relics": [
+    "Tiger Claw",
+    "Bamboo Gear",
+    "Fury Strike Gloves",
+    "Oni Spirit#Relic_SK_7_1"
+   ],
+   "loadout": [
+    {
+     "card": "Ephemeral Shade",
+     "budget": "Time-Tested Shade",
+     "why": "Slot-1 Ninja attacker for Iron-Grip triggers"
+    },
+    {
+     "card": "Straw Hat Outcast",
+     "budget": "Straw Hat Warrior",
+     "why": "Ambush summon on Death"
+    },
+    {
+     "card": "Purr-fect Phantom",
+     "why": "Free Ambush every fight (Iron-Grip repeat)"
+    },
+    {
+     "card": "Phantom Invoker",
+     "budget": "Phantom Call",
+     "why": "+3/+1 (combat-only) to a hand unit then summons it, on Kickstart and Death"
+    },
+    {
+     "card": "She-nobi Elite",
+     "budget": "Skilled She-nobi",
+     "why": "Ambush board buff, Capture target"
+    },
+    {
+     "card": "Waylayer Lotus",
+     "budget": "Waylayer Acolyte",
+     "why": "2 Ambush summons"
+    },
+    {
+     "card": "Zen Protocol",
+     "budget": "Zen Code",
+     "why": "Ambush unit that also counts for Whirling Raijin while in hand"
+    },
+    {
+     "card": "Kabutitan",
+     "budget": "Kabuboss",
+     "why": "Death pull of your highest-DMG Ninja that attacks at once"
+    },
+    {
+     "card": "Iron-Grip Ambushido",
+     "why": "Multiplies every Ambush into permanent stats"
+    },
+    {
+     "card": "Undercover Mastermind",
+     "budget": "Undercover Collector",
+     "why": "Replay Alliance/Elite"
+    },
+    {
+     "card": "Shinobro Alliance",
+     "why": "Ambush unit with permanent improving buff"
+    },
+    {
+     "card": "Whirling Raijin",
+     "why": "+4/+4 permanently per Ambush unit, on Ambush and Attack"
+    },
+    {
+     "card": "Tempest Oni-chan",
+     "budget": "Leaping Oni-chan",
+     "why": "Summoned Ninjas get Taunt: protects the back-row engine"
+    },
+    {
+     "card": "Gym-Rat Shuriken",
+     "why": "Revive; Ambush captures an ally for a later re-entry"
+    },
+    {
+     "card": "Scarlet Ruse",
+     "why": "Exact copies of Ambush units from hand"
+    },
+    {
+     "card": "Pouncing Nightclaw",
+     "why": "+5/+5 permanently per ally death"
+    },
+    {
+     "card": "Front-loaded Shadybunny",
+     "budget": "Flex-Appeal Shadybunny",
+     "why": "Destroy Raijin, Trainer re-summons an exact copy"
+    },
+    {
+     "card": "Saya's Deep-Squat Disciple",
+     "budget": "Saya's Push-Up Prodigy",
+     "why": "Triggers Raijin's Ambush again"
+    },
+    {
+     "card": "Kunoichi Twinblade",
+     "budget": "Emerald Kunoichi",
+     "why": "Ambush unit in hand (raises Raijin's count) and backup carry"
+    },
+    {
+     "card": "Drop-Set Tekko",
+     "budget": "Plate-Stacker Tekko",
+     "why": "Stealth capturer: delayed Ambush entries"
+    }
+   ]
+  }
+ ]
+}

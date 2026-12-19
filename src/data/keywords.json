@@ -1,0 +1,3035 @@
+[
+ {
+  "name": "Confused",
+  "slug": "confused",
+  "text": "The next time I attack, deal half my damage to a random ally first.",
+  "details": [],
+  "image": "/img/keyword/Keyword_Confused.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "Trap_3_1"
+    ],
+    "images": [
+     "/img/cards/Trap_3_1.webp"
+    ],
+    "text": "When Booby Trap is summoned in combat, a random enemy is forced to attack it and deal damage to its allies through the Confused effect. This ability is best used alongside Goblins with Heckle abilities!"
+   }
+  ],
+  "supporting": [],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Confused",
+  "featured": true,
+  "communityText": "The next time I attack, deal half my damage to a random ally first. Confused is unique to Goblin.",
+  "communityNotes": [
+   "Exclusive to Goblin units (Fiddle)."
+  ],
+  "communitySourceUrl": "https://arcanerushed.app"
+ },
+ {
+  "name": "Poisoned",
+  "slug": "poisoned",
+  "text": "After this unit is damaged, it takes DMG equal to the total DMG it received this combat. DMG from Poisoned cannot kill.",
+  "details": [],
+  "image": "/img/keyword/Poisonous.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_4_17_4",
+     "SK_4_14_4",
+     "SK_4_8_4",
+     "SK_4_6_4",
+     "SK_4_2_4"
+    ],
+    "images": [
+     "/img/cards/SK_4_17_4.webp",
+     "/img/cards/SK_4_14_4.webp",
+     "/img/cards/SK_4_8_4.webp",
+     "/img/cards/SK_4_6_4.webp",
+     "/img/cards/SK_4_2_4.webp"
+    ],
+    "text": ""
+   }
+  ],
+  "supporting": [],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Poisoned",
+  "featured": true,
+  "communityText": "After this unit is damaged, it takes DMG equal to the total DMG it received this combat. Poisoned is unique to Goblin.",
+  "communityNotes": [
+   "Exclusive to Goblin units (Fiddle)."
+  ],
+  "communitySourceUrl": "https://arcanerushed.app"
+ },
+ {
+  "name": "Heckle",
+  "slug": "heckle",
+  "text": "Before an enemy attacks X times, do something.",
+  "details": [],
+  "image": "/img/keyword/Heckle.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_4_17_3"
+    ],
+    "images": [
+     "/img/cards/SK_4_17_3.webp"
+    ],
+    "text": "Megashroom Meltdown is Goblins’ premiere source of Poisoned, providing very strong damage scaling especially when facing enemies with high health."
+   },
+   {
+    "cardIds": [
+     "SK_4_13_4"
+    ],
+    "images": [
+     "/img/cards/SK_4_13_4.webp"
+    ],
+    "text": "Fumbling Duo provides consistent stat scaling without preventing allies with Death abilities from triggering their abilities."
+   },
+   {
+    "cardIds": [
+     "SK_4_9_4"
+    ],
+    "images": [
+     "/img/cards/SK_4_9_4.webp"
+    ],
+    "text": "Hedging Straggler allows Goblins to transfer some mid-game scaling to more important high tier units."
+   },
+   {
+    "cardIds": [
+     "SK_4_4_4"
+    ],
+    "images": [
+     "/img/cards/SK_4_4_4.webp"
+    ],
+    "text": "Dangler Surprise compensates for its weak stats with direct damage. Keep him protected in the back line for maximum value!"
+   },
+   {
+    "cardIds": [
+     "SK_4_1_4"
+    ],
+    "images": [
+     "/img/cards/SK_4_1_4.webp"
+    ],
+    "text": "Tossed Heckler can provide some early tempo through permanent stat scaling."
+   }
+  ],
+  "supporting": [],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Heckle",
+  "featured": true,
+  "communityText": "Before an enemy attacks X times, do something. Heckle is unique to Goblin.",
+  "communityNotes": [
+   "Exclusive to Goblin units (Fiddle)."
+  ],
+  "communitySourceUrl": "https://arcanerushed.app",
+  "aliases": [
+   "Heckle (X)"
+  ]
+ },
+ {
+  "name": "Treasure",
+  "slug": "treasure",
+  "text": "These can be claimed by Pirates to enhance their Plunder.",
+  "details": [],
+  "image": null,
+  "usage": [],
+  "supporting": [],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Treasure",
+  "treasures": [
+   {
+    "id": "Treasure_Chest_Allies_Gain_ATK_HP",
+    "name": "Kraken Rum",
+    "golden": false,
+    "image": "/img/items/Treasure_Chest_Allies_Gain_ATK_HP.webp"
+   },
+   {
+    "id": "Treasure_Chest_Allies_Gain_ATK_HP_Gold",
+    "name": "Kraken Rum",
+    "golden": true,
+    "image": "/img/items/Treasure_Chest_Allies_Gain_ATK_HP_Gold.webp"
+   },
+   {
+    "id": "Treasure_Chest_Ally_Gain_ATK",
+    "name": "Rocco's Anchor",
+    "golden": false,
+    "image": "/img/items/Treasure_Chest_Ally_Gain_ATK.webp"
+   },
+   {
+    "id": "Treasure_Chest_Ally_Gain_ATK_Gold",
+    "name": "Rocco's Anchor",
+    "golden": true,
+    "image": "/img/items/Treasure_Chest_Ally_Gain_ATK_Gold.webp"
+   },
+   {
+    "id": "Treasure_Chest_Ally_Gain_HP",
+    "name": "Health Potion",
+    "golden": false,
+    "image": "/img/items/Treasure_Chest_Ally_Gain_HP.webp"
+   },
+   {
+    "id": "Treasure_Chest_Ally_Gain_HP_Gold",
+    "name": "Health Potion",
+    "golden": true,
+    "image": "/img/items/Treasure_Chest_Ally_Gain_HP_Gold.webp"
+   },
+   {
+    "id": "Treasure_Chest_Change_Refresh_Cost",
+    "name": "Refreshing Pearl",
+    "golden": false,
+    "image": "/img/items/Treasure_Chest_Change_Refresh_Cost.webp"
+   },
+   {
+    "id": "Treasure_Chest_Change_Refresh_Cost_Gold",
+    "name": "Refreshing Pearl",
+    "golden": true,
+    "image": "/img/items/Treasure_Chest_Change_Refresh_Cost_Gold.webp"
+   },
+   {
+    "id": "Treasure_Chest_Gain_Gold",
+    "name": "Pieces of Eight",
+    "golden": false,
+    "image": "/img/treasures/Treasure_Chest_Gain_Gold.webp",
+    "nameSource": "card-art transcription"
+   },
+   {
+    "id": "Treasure_Chest_Gain_Gold_Gold",
+    "name": "Pieces of Eight",
+    "golden": true,
+    "image": "/img/treasures/Treasure_Chest_Gain_Gold_Gold.webp",
+    "nameSource": "card-art transcription"
+   },
+   {
+    "id": "Treasure_Chest_Get_Gold_Treasure_Chest",
+    "name": "Treasure Chest",
+    "golden": false,
+    "image": "/img/items/Treasure_Chest_Get_Gold_Treasure_Chest.webp"
+   },
+   {
+    "id": "Treasure_Chest_Get_Gold_Treasure_Chest_Gold",
+    "name": "Treasure Chest",
+    "golden": true,
+    "image": "/img/items/Treasure_Chest_Get_Gold_Treasure_Chest_Gold.webp"
+   },
+   {
+    "id": "Treasure_Chest_Get_Random_Pirate",
+    "name": "Tortuga's Finest",
+    "golden": false,
+    "image": "/img/items/Treasure_Chest_Get_Random_Pirate.webp"
+   },
+   {
+    "id": "Treasure_Chest_Get_Random_Pirate_Gold",
+    "name": "Tortuga's Finest",
+    "golden": true,
+    "image": "/img/items/Treasure_Chest_Get_Random_Pirate_Gold.webp"
+   },
+   {
+    "id": "Treasure_Chest_Make_Card_Gold",
+    "name": "Gilded Compass",
+    "golden": false,
+    "image": "/img/treasures/Treasure_Chest_Make_Card_Gold.webp",
+    "nameSource": "card-art transcription"
+   },
+   {
+    "id": "Treasure_Chest_Make_Card_Gold_Gold",
+    "name": "Gilded Compass",
+    "golden": true,
+    "image": "/img/treasures/Treasure_Chest_Make_Card_Gold_Gold.webp",
+    "nameSource": "card-art transcription"
+   },
+   {
+    "id": "Treasure_Chest_Steal_From_Shop",
+    "name": "Captain's Hook",
+    "golden": false,
+    "image": "/img/items/Treasure_Chest_Steal_From_Shop.webp"
+   },
+   {
+    "id": "Treasure_Chest_Steal_From_Shop_Gold",
+    "name": "Captain's Hook",
+    "golden": true,
+    "image": "/img/items/Treasure_Chest_Steal_From_Shop_Gold.webp"
+   }
+  ]
+ },
+ {
+  "name": "Baewatch Treasure",
+  "slug": "baewatch-treasure",
+  "text": "These can be claimed by Baewatch Pirates only to enhance their Plunder.",
+  "details": [],
+  "image": null,
+  "usage": [],
+  "supporting": [],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Baewatch%20Treasure",
+  "treasures": [
+   {
+    "id": "TC_1",
+    "name": "Banana Split",
+    "golden": false,
+    "image": "/img/items/TC_1.webp"
+   },
+   {
+    "id": "TC_1_Gold",
+    "name": "Banana Split",
+    "golden": true,
+    "image": "/img/items/TC_1_Gold.webp"
+   },
+   {
+    "id": "TC_2",
+    "name": "Cherry Float",
+    "golden": false,
+    "image": "/img/items/TC_2.webp"
+   },
+   {
+    "id": "TC_2_Gold",
+    "name": "Cherry Float",
+    "golden": true,
+    "image": "/img/items/TC_2_Gold.webp"
+   },
+   {
+    "id": "TC_3",
+    "name": "Choco Taco",
+    "golden": false,
+    "image": "/img/items/TC_3.webp"
+   },
+   {
+    "id": "TC_3_Gold",
+    "name": "Choco Taco",
+    "golden": true,
+    "image": "/img/items/TC_3_Gold.webp"
+   },
+   {
+    "id": "TC_4",
+    "name": "Coconut",
+    "golden": false,
+    "image": "/img/items/TC_4.webp"
+   },
+   {
+    "id": "TC_4_Gold",
+    "name": "Coconut",
+    "golden": true,
+    "image": "/img/items/TC_4_Gold.webp"
+   },
+   {
+    "id": "TC_5",
+    "name": "Watermelon Smoothy",
+    "golden": false,
+    "image": "/img/items/TC_5.webp"
+   },
+   {
+    "id": "TC_5_Gold",
+    "name": "Watermelon Smoothy",
+    "golden": true,
+    "image": "/img/items/TC_5_Gold.webp"
+   },
+   {
+    "id": "TC_6",
+    "name": "Mango Cream",
+    "golden": false,
+    "image": "/img/items/TC_6.webp"
+   },
+   {
+    "id": "TC_6_Gold",
+    "name": "Mango Cream",
+    "golden": true,
+    "image": "/img/items/TC_6_Gold.webp"
+   },
+   {
+    "id": "TC_7",
+    "name": "Pina Colada",
+    "golden": false,
+    "image": "/img/items/TC_7.webp"
+   },
+   {
+    "id": "TC_7_Gold",
+    "name": "Pina Colada",
+    "golden": true,
+    "image": "/img/items/TC_7_Gold.webp"
+   },
+   {
+    "id": "TC_8",
+    "name": "Tropical Punch",
+    "golden": false,
+    "image": "/img/items/TC_8.webp"
+   },
+   {
+    "id": "TC_8_Gold",
+    "name": "Tropical Punch",
+    "golden": true,
+    "image": "/img/items/TC_8_Gold.webp"
+   },
+   {
+    "id": "TC_9",
+    "name": "Slushy",
+    "golden": false,
+    "image": "/img/items/TC_9.webp"
+   },
+   {
+    "id": "TC_9_Gold",
+    "name": "Slushy",
+    "golden": true,
+    "image": "/img/items/TC_9_Gold.webp"
+   },
+   {
+    "id": "TC_10",
+    "name": "Golden Sundae",
+    "golden": false,
+    "image": "/img/items/TC_10.webp"
+   },
+   {
+    "id": "TC_10_Gold",
+    "name": "Golden Sundae",
+    "golden": true,
+    "image": "/img/items/TC_10_Gold.webp"
+   }
+  ]
+ },
+ {
+  "name": "Ongoing",
+  "slug": "ongoing",
+  "text": "Something happens while this unit is on the board.",
+  "details": [],
+  "image": "/img/keyword/Keyword_Ongoing.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_3_2_4"
+    ],
+    "images": [
+     "/img/cards/SK_3_2_4.webp"
+    ],
+    "text": "While Shrewd Coinflipper is on the board, after you sell a unit your next refresh will cost 1 coin less."
+   },
+   {
+    "cardIds": [
+     "SK_3_9_4"
+    ],
+    "images": [
+     "/img/cards/SK_3_9_4.webp"
+    ],
+    "text": "While Grumpy Noble is on the board the shop will not give you T1 units."
+   }
+  ],
+  "supporting": [],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Ongoing"
+ },
+ {
+  "name": "Absorb",
+  "slug": "absorb",
+  "text": "Remove a unit and gain its stats and keywords.",
+  "details": [],
+  "image": null,
+  "usage": [
+   {
+    "cardIds": [
+     "SK_8_19_4"
+    ],
+    "images": [
+     "/img/cards/SK_8_19_4.webp"
+    ],
+    "text": "Every time you Play Charging Mama Yeti it will Absorb all the Yeti on the board."
+   }
+  ],
+  "supporting": [
+   {
+    "cardIds": [
+     "SK_8_1_1",
+     "SK_8_6_1",
+     "SK_8_11_1",
+     "SK_8_8_1",
+     "SK_8_15_1",
+     "SK_8_13_1",
+     "SK_8_20_1"
+    ],
+    "images": [
+     "/img/cards/SK_8_1_1.webp",
+     "/img/cards/SK_8_6_1.webp",
+     "/img/cards/SK_8_11_1.webp",
+     "/img/cards/SK_8_8_1.webp",
+     "/img/cards/SK_8_15_1.webp",
+     "/img/cards/SK_8_13_1.webp",
+     "/img/cards/SK_8_20_1.webp"
+    ],
+    "text": ""
+   }
+  ],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Absorb"
+ },
+ {
+  "name": "Attack",
+  "slug": "attack",
+  "text": "Something happens the moment before this unit attacks.",
+  "details": [],
+  "image": "/img/keyword/Keyword_Attack.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_1_1_3"
+    ],
+    "images": [
+     "/img/cards/SK_1_1_3.webp"
+    ],
+    "text": "Every time Gold Rush attacks you will get an extra Coin during your next shop phase."
+   },
+   {
+    "cardIds": [
+     "SK_1_16_2"
+    ],
+    "images": [
+     "/img/cards/SK_1_16_2.webp"
+    ],
+    "text": "Every time Kaz Double-Strike attacks he will first double his DMG before attacking the enemy unit."
+   }
+  ],
+  "supporting": [
+   {
+    "cardIds": [],
+    "images": [],
+    "text": "The keyword Multistrike supports the keyword Attack. As it allows the unit to attack twice, it will trigger the Attack ability twice as well."
+   },
+   {
+    "cardIds": [
+     "SK_1_15_1"
+    ],
+    "images": [
+     "/img/cards/SK_1_15_1.webp"
+    ],
+    "text": "Double Trouble allows you to give the keyword Multistrike to a unit of your choice. Giving it to a unit that has the Attack keyword can create a strong synergy.\nThe keyword Rage supports the keyword Attack as it allows your unit to not die while it is attacking, regardless of the enemy it attacks"
+   },
+   {
+    "cardIds": [
+     "SK_1_13_1"
+    ],
+    "images": [
+     "/img/cards/SK_1_13_1.webp"
+    ],
+    "text": "Redfang Shieldbearer allows you to give Rage to any Orc placed to the left of it on the board."
+   }
+  ],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Attack"
+ },
+ {
+  "name": "Avenge (X)",
+  "slug": "avenge",
+  "text": "Something happens when this unit sees X allies die in combat.",
+  "details": [],
+  "image": "/img/keyword/Keyword_Avenge.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_1_18_3"
+    ],
+    "images": [
+     "/img/cards/SK_1_18_3.webp"
+    ],
+    "text": "Every time 3 other ally units die, Twinfang Avengers will immediately attack (even if it’s not his turn to attack)."
+   },
+   {
+    "cardIds": [
+     "SK_16_13_3"
+    ],
+    "images": [
+     "/img/cards/SK_16_13_3.webp"
+    ],
+    "text": "Every time 4 other ally units die, Violent Fishman will increase the DMG of all units with Cursed for the rest of your run."
+   }
+  ],
+  "supporting": [
+   {
+    "title": "All units that summon additional units synergize well with the Keyword Avenge, as they allow to generate more units during a combat for AVenge to trigger more frequently",
+    "cardIds": [
+     "SK_16_1_1",
+     "SK_16_11_1"
+    ],
+    "images": [
+     "/img/cards/SK_16_1_1.webp",
+     "/img/cards/SK_16_11_1.webp"
+    ],
+    "text": "Disguised Spiders and Bloodless Mary summon multiple units on death allowing for avenge to trigger more frequently.\nUnits that have Revive or give Revive to other units allow for avenge to trigger more frequently as well."
+   },
+   {
+    "cardIds": [
+     "SK_16_12_1"
+    ],
+    "images": [
+     "/img/cards/SK_16_12_1.webp"
+    ],
+    "text": "Necro-Daddy with Revive abilities synergize well with the keyword Avenge."
+   }
+  ],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Avenge"
+ },
+ {
+  "name": "Bounty",
+  "slug": "bounty",
+  "text": "This unit drops a Treasure upon death.",
+  "details": [],
+  "image": "/img/keyword/Keyword_Bounty.webp",
+  "usage": [
+   {
+    "title": "Units that add the keyword Bounty on your enemy units will allow you to collect treasures after killing them. Collected treasures can be used in the shop phase and are used to trigger the Plunder keyword. Some units also gain added benefits when enemy units have Bounty on them.",
+    "cardIds": [
+     "SK_9_1_1"
+    ],
+    "images": [
+     "/img/cards/SK_9_1_1.webp"
+    ],
+    "text": "Brineblade Buccaneer will add Bounty to its target before attacking it."
+   },
+   {
+    "cardIds": [
+     "SK_9_3_3"
+    ],
+    "images": [
+     "/img/cards/SK_9_3_3.webp"
+    ],
+    "text": "Bounty Hunter will add Bounty on the enemy units that attack him right before they attack him."
+   }
+  ],
+  "supporting": [
+   {
+    "title": "Some units gain direct benefits when they interact with enemy units that have Bounty during combat.",
+    "cardIds": [
+     "SK_9_4_1",
+     "SK_9_10_5",
+     "SK_9_17_3"
+    ],
+    "images": [
+     "/img/cards/SK_9_4_1.webp",
+     "/img/cards/SK_9_10_5.webp",
+     "/img/cards/SK_9_17_3.webp"
+    ],
+    "text": "Ezra, Lookout Dynamax and Booty Bill will gain DMG and HP permanently when Bounty is added to enemy units and when you kill enemy units that had Bounty on them."
+   },
+   {
+    "cardIds": [
+     "SK_9_18_5"
+    ],
+    "images": [
+     "/img/cards/SK_9_18_5.webp"
+    ],
+    "text": "Zahara Deadshot will first deal the equivalent of her DMG as extra damage to all enemies with Bounty before she performs her Attack. Then, right before dying, she will again deal the equivalent of her DMG to all enemies with Bounty."
+   }
+  ],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Bounty",
+  "treasures": [
+   {
+    "id": "Treasure_Chest_Allies_Gain_ATK_HP",
+    "name": "Kraken Rum",
+    "golden": false,
+    "image": "/img/items/Treasure_Chest_Allies_Gain_ATK_HP.webp"
+   },
+   {
+    "id": "Treasure_Chest_Allies_Gain_ATK_HP_Gold",
+    "name": "Kraken Rum",
+    "golden": true,
+    "image": "/img/items/Treasure_Chest_Allies_Gain_ATK_HP_Gold.webp"
+   },
+   {
+    "id": "Treasure_Chest_Ally_Gain_ATK",
+    "name": "Rocco's Anchor",
+    "golden": false,
+    "image": "/img/items/Treasure_Chest_Ally_Gain_ATK.webp"
+   },
+   {
+    "id": "Treasure_Chest_Ally_Gain_ATK_Gold",
+    "name": "Rocco's Anchor",
+    "golden": true,
+    "image": "/img/items/Treasure_Chest_Ally_Gain_ATK_Gold.webp"
+   },
+   {
+    "id": "Treasure_Chest_Ally_Gain_HP",
+    "name": "Health Potion",
+    "golden": false,
+    "image": "/img/items/Treasure_Chest_Ally_Gain_HP.webp"
+   },
+   {
+    "id": "Treasure_Chest_Ally_Gain_HP_Gold",
+    "name": "Health Potion",
+    "golden": true,
+    "image": "/img/items/Treasure_Chest_Ally_Gain_HP_Gold.webp"
+   },
+   {
+    "id": "Treasure_Chest_Change_Refresh_Cost",
+    "name": "Refreshing Pearl",
+    "golden": false,
+    "image": "/img/items/Treasure_Chest_Change_Refresh_Cost.webp"
+   },
+   {
+    "id": "Treasure_Chest_Change_Refresh_Cost_Gold",
+    "name": "Refreshing Pearl",
+    "golden": true,
+    "image": "/img/items/Treasure_Chest_Change_Refresh_Cost_Gold.webp"
+   },
+   {
+    "id": "Treasure_Chest_Gain_Gold",
+    "name": "Pieces of Eight",
+    "golden": false,
+    "image": "/img/treasures/Treasure_Chest_Gain_Gold.webp",
+    "nameSource": "card-art transcription"
+   },
+   {
+    "id": "Treasure_Chest_Gain_Gold_Gold",
+    "name": "Pieces of Eight",
+    "golden": true,
+    "image": "/img/treasures/Treasure_Chest_Gain_Gold_Gold.webp",
+    "nameSource": "card-art transcription"
+   },
+   {
+    "id": "Treasure_Chest_Get_Gold_Treasure_Chest",
+    "name": "Treasure Chest",
+    "golden": false,
+    "image": "/img/items/Treasure_Chest_Get_Gold_Treasure_Chest.webp"
+   },
+   {
+    "id": "Treasure_Chest_Get_Gold_Treasure_Chest_Gold",
+    "name": "Treasure Chest",
+    "golden": true,
+    "image": "/img/items/Treasure_Chest_Get_Gold_Treasure_Chest_Gold.webp"
+   },
+   {
+    "id": "Treasure_Chest_Get_Random_Pirate",
+    "name": "Tortuga's Finest",
+    "golden": false,
+    "image": "/img/items/Treasure_Chest_Get_Random_Pirate.webp"
+   },
+   {
+    "id": "Treasure_Chest_Get_Random_Pirate_Gold",
+    "name": "Tortuga's Finest",
+    "golden": true,
+    "image": "/img/items/Treasure_Chest_Get_Random_Pirate_Gold.webp"
+   },
+   {
+    "id": "Treasure_Chest_Steal_From_Shop",
+    "name": "Captain's Hook",
+    "golden": false,
+    "image": "/img/items/Treasure_Chest_Steal_From_Shop.webp"
+   },
+   {
+    "id": "Treasure_Chest_Steal_From_Shop_Gold",
+    "name": "Captain's Hook",
+    "golden": true,
+    "image": "/img/items/Treasure_Chest_Steal_From_Shop_Gold.webp"
+   }
+  ]
+ },
+ {
+  "name": "Barrier",
+  "slug": "barrier",
+  "text": "The first time this unit takes damage, ignore it.",
+  "details": [
+   "(represented by a yellow aura around the unit) The first time this unit takes damage, ignore it."
+  ],
+  "image": null,
+  "usage": [
+   {
+    "cardIds": [
+     "SK_10_1_2"
+    ],
+    "images": [
+     "/img/cards/SK_10_1_2.webp"
+    ],
+    "text": "Rock Bouncer has Barrier, the first time it takes damage every combat is ignored."
+   },
+   {
+    "cardIds": [
+     "SK_10_19_3"
+    ],
+    "images": [
+     "/img/cards/SK_10_19_3.webp"
+    ],
+    "text": "Skab Copperhide has Barrier and also gives Barrier to an ally Dwarf every time its Cheers ability is triggered."
+   },
+   {
+    "cardIds": [
+     "SK_2_6_2"
+    ],
+    "images": [
+     "/img/cards/SK_2_6_2.webp"
+    ],
+    "text": "Every time Oakheart Sentry Attacks it gives Barrier to an ally."
+   }
+  ],
+  "supporting": [],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Barrier",
+  "communityNotes": [
+   "Barrier is removed by the first damage of any kind: an attack, Cleave splash, Overwhelm spill or an ability."
+  ],
+  "communitySourceUrl": "https://arcanerushed.app"
+ },
+ {
+  "name": "Capture",
+  "slug": "capture",
+  "text": "Remove a unit. When I die, summon it.",
+  "details": [],
+  "image": null,
+  "usage": [
+   {
+    "cardIds": [
+     "SK_12_20_4"
+    ],
+    "images": [
+     "/img/cards/SK_12_20_4.webp"
+    ],
+    "text": "Gluttonous Maw Captures the enemy opposite to it at the beginning of combat. If Gluttonous Maw survives the combat it gains the stats of the captured units permanently."
+   },
+   {
+    "cardIds": [
+     "SK_12_20_3"
+    ],
+    "images": [
+     "/img/cards/SK_12_20_3.webp"
+    ],
+    "text": "Maw Captures the enemy opposite to it at the beginning of combat. The damage Maw takes is also dealt to the captured unit which can kill the captured unit before it is released. If the captured unit has Barrier it is still applied while being captured and protects it from 1 attack."
+   }
+  ],
+  "supporting": [],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Capture"
+ },
+ {
+  "name": "Cheers",
+  "slug": "cheers",
+  "text": "Something happens when a Brew is played on this.",
+  "details": [],
+  "image": "/img/keyword/Keyword_Cheers.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_10_4_1",
+     "SK_10_9_5"
+    ],
+    "images": [
+     "/img/cards/SK_10_4_1.webp",
+     "/img/cards/SK_10_9_5.webp"
+    ],
+    "text": "Strongarm and Gifted Grifter can trigger their Cheers ability only 1 time per turn indicated by the (1 left!) label. When you play a brew on them for the first time every turn it will refresh the shop automatically and steal (add to hand) all the units from the shop."
+   },
+   {
+    "cardIds": [
+     "SK_10_11_5",
+     "SK_10_12_3",
+     "SK_10_19_3"
+    ],
+    "images": [
+     "/img/cards/SK_10_11_5.webp",
+     "/img/cards/SK_10_12_3.webp",
+     "/img/cards/SK_10_19_3.webp"
+    ],
+    "text": "Every time you play a Brew on Executive Accountant it will give a random keyword (Taunt, Barrier, Overwhelm, Multistrike or Cleave) to one of your allies until the next turn.\nEvery time you play a Brew on Fearless Warcrier or Skab Copperhide they will give their respective keyword to one of your Dwarf allies until the next turn."
+   },
+   {
+    "cardIds": [
+     "SK_10_15_3"
+    ],
+    "images": [
+     "/img/cards/SK_10_15_3.webp"
+    ],
+    "text": "Every time you play a Brew on Crazed Alchemist he will give another Brew to a different ally. If he gives a Brew to an ally that also has a Cheers ability it will trigger the Cheers ability as well."
+   }
+  ],
+  "supporting": [
+   {
+    "title": "Units that allow you to generate a lot of Brews, or that directly give a lot of Brews to your other units support your units with the Cheers keyword as it allows you to trigger it more frequently.",
+    "cardIds": [
+     "SK_10_17_3"
+    ],
+    "images": [
+     "/img/cards/SK_10_17_3.webp"
+    ],
+    "text": "Boima Goldshield allows you to get brews every time you play a dwarf, which you can then use on your units with the Cheers keyword."
+   },
+   {
+    "cardIds": [
+     "SK_10_20_3"
+    ],
+    "images": [
+     "/img/cards/SK_10_20_3.webp"
+    ],
+    "text": "Gunnar Copperhammer give brews to all your allies during combat. Brews given to allies with a Cheers keyword during combat also trigger the Cheers ability during combat."
+   },
+   {
+    "cardIds": [
+     "SK_10_13_3"
+    ],
+    "images": [
+     "/img/cards/SK_10_13_3.webp"
+    ],
+    "text": "Cheerer’s Union increases DMG and HP of all your Dwarves permanently every time one of your dwarves triggers its Cheers ability."
+   }
+  ],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Cheers"
+ },
+ {
+  "name": "Cleave",
+  "slug": "cleave",
+  "text": "This unit also deals damage to enemies adjacent to the target.",
+  "details": [],
+  "image": "/img/keyword/Keyword_Cleave.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_12_12_5"
+    ],
+    "images": [
+     "/img/cards/SK_12_12_5.webp"
+    ],
+    "text": "Munificent Chaos has Cleave, it will deal its Damage to adjacent units to its target every time it attacks. It also has a Death ability that gives Cleave to an ally."
+   },
+   {
+    "cardIds": [
+     "SK_9_14_3"
+    ],
+    "images": [
+     "/img/cards/SK_9_14_3.webp"
+    ],
+    "text": "Tidal Wraith can give Cleave to allies by triggering its Plunder ability."
+   },
+   {
+    "cardIds": [
+     "SK_2_15_2"
+    ],
+    "images": [
+     "/img/cards/SK_2_15_2.webp"
+    ],
+    "text": "Aeris Rainsplitter can gain Cleave by triggering its Combo ability."
+   }
+  ],
+  "supporting": [],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Cleave",
+  "communityNotes": [
+   "Cleave hits the target's neighbours in the same row for full damage (hitting slot 2 also hits slots 1 and 3)."
+  ],
+  "communitySourceUrl": "https://arcanerushed.app"
+ },
+ {
+  "name": "Combo",
+  "slug": "combo",
+  "text": "Something happens when you play a unit at least my Tier.",
+  "details": [],
+  "image": "/img/keyword/Keyword_Combo.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_2_2_3"
+    ],
+    "images": [
+     "/img/cards/SK_2_2_3.webp"
+    ],
+    "text": "Deerest increases the DMG and HP of the units in your current shop every time you trigger its Combo ability."
+   },
+   {
+    "cardIds": [
+     "SK_2_4_4",
+     "SK_2_10_5"
+    ],
+    "images": [
+     "/img/cards/SK_2_4_4.webp",
+     "/img/cards/SK_2_10_5.webp"
+    ],
+    "text": "Lyrielle Thunderbloom, Glorious Enchanter give DMG and HP or Barrier to your units (until the next turn) every time you trigger their combo."
+   },
+   {
+    "cardIds": [
+     "SK_2_20_2",
+     "SK_2_12_2"
+    ],
+    "images": [
+     "/img/cards/SK_2_20_2.webp",
+     "/img/cards/SK_2_12_2.webp"
+    ],
+    "text": "Senior Archivist and Valliant Swordsmaster give DMG and HP permanently to your allies every time you trigger their Combo ability."
+   }
+  ],
+  "supporting": [
+   {
+    "cardIds": [
+     "SK_2_14_4"
+    ],
+    "images": [
+     "/img/cards/SK_2_14_4.webp"
+    ],
+    "text": "Enchantress Melody returns all your elves to your hand (if you have enough space in hand) at the beginning of every turn, allowing you to deploy each elf again every turn triggering the eligible Combo abilities of your elves on the board."
+   },
+   {
+    "cardIds": [
+     "SK_2_16_3"
+    ],
+    "images": [
+     "/img/cards/SK_2_16_3.webp"
+    ],
+    "text": "When deployed, Resontant Stag triggers the Combo abilities of units that are Tier 5 or lower and triggers all your units’ Combo abilities an additional time."
+   },
+   {
+    "cardIds": [
+     "SK_2_20_2"
+    ],
+    "images": [
+     "/img/cards/SK_2_20_2.webp"
+    ],
+    "text": "At the end of your turn, Senior Archivist gives DMG and HP to all your units for every Combo you have triggered this turn."
+   }
+  ],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Combo",
+  "communityNotes": [
+   "Triggers when you play a card of any faction whose Tier is equal to or higher than the Combo unit's Tier, so play low-Tier Combo units first."
+  ],
+  "communitySourceUrl": "https://arcanerushed.app"
+ },
+ {
+  "name": "Cursed",
+  "slug": "cursed",
+  "text": "This unit dies immediately after it attacks.",
+  "details": [
+   "(represented by the HP of the unit changing to Purple) This unit dies immediately after it attacks."
+  ],
+  "image": null,
+  "usage": [
+   {
+    "cardIds": [
+     "SK_16_1_3",
+     "SK_16_4_1"
+    ],
+    "images": [
+     "/img/cards/SK_16_1_3.webp",
+     "/img/cards/SK_16_4_1.webp"
+    ],
+    "text": "Disguised Spiders, Zombie Accounting all have cursed. They die immediately after attacking"
+   },
+   {
+    "cardIds": [
+     "SK_16_14_5"
+    ],
+    "images": [
+     "/img/cards/SK_16_14_5.webp"
+    ],
+    "text": "Riptide Revenant has Cursed. Also, after it dies, it comes back to the board and attacks first every time a different unit with Cursed attacks."
+   }
+  ],
+  "supporting": [
+   {
+    "cardIds": [
+     "SK_16_5_3",
+     "SK_16_13_3"
+    ],
+    "images": [
+     "/img/cards/SK_16_5_3.webp",
+     "/img/cards/SK_16_13_3.webp"
+    ],
+    "text": "Skele-tone and Violent Fishman increase the DMG of all Cursed units."
+   },
+   {
+    "cardIds": [
+     "SK_16_18_2"
+    ],
+    "images": [
+     "/img/cards/SK_16_18_2.webp"
+    ],
+    "text": "Soul Bomb Seti deals damage to all enemies based on the amount of Cursed allies that have died."
+   }
+  ],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Cursed",
+  "communityNotes": [
+   "The unit dies right after it attacks, which can be used on purpose to set off Death payoffs."
+  ],
+  "communitySourceUrl": "https://arcanerushed.app"
+ },
+ {
+  "name": "Death",
+  "slug": "death",
+  "text": "Something happens when this unit dies.",
+  "details": [],
+  "image": "/img/keyword/Keyword_Death.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_16_1_3",
+     "SK_16_2_3",
+     "SK_16_11_3"
+    ],
+    "images": [
+     "/img/cards/SK_16_1_3.webp",
+     "/img/cards/SK_16_2_3.webp",
+     "/img/cards/SK_16_11_3.webp"
+    ],
+    "text": "Disguised Spiders, Helping Hand and Bloodless Mary summon new units when they die."
+   },
+   {
+    "cardIds": [
+     "SK_16_18_2"
+    ],
+    "images": [
+     "/img/cards/SK_16_18_2.webp"
+    ],
+    "text": "When Soul Bomb Seti dies it deals damage split randomly among all enemies."
+   },
+   {
+    "cardIds": [
+     "SK_12_12_5"
+    ],
+    "images": [
+     "/img/cards/SK_12_12_5.webp"
+    ],
+    "text": "When Munificent Chaos die they give Keywords to your allies."
+   }
+  ],
+  "supporting": [
+   {
+    "cardIds": [
+     "SK_16_12_3"
+    ],
+    "images": [
+     "/img/cards/SK_16_12_3.webp"
+    ],
+    "text": "Necro-daddy give your allies Revive, allowing them to come back to life after they die, and trigger their death ability a second time when they die again."
+   },
+   {
+    "cardIds": [
+     "SK_12_7_3",
+     "SK_12_13_3",
+     "SK_12_15_5"
+    ],
+    "images": [
+     "/img/cards/SK_12_7_3.webp",
+     "/img/cards/SK_12_13_3.webp",
+     "/img/cards/SK_12_15_5.webp"
+    ],
+    "text": "When you use a unit to Devour other units on an ally that has a Death ability it triggers the death ability during the shop phase."
+   }
+  ],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Death"
+ },
+ {
+  "name": "Devour",
+  "slug": "devour",
+  "text": "Destroy an ally and gain its stats.",
+  "details": [],
+  "image": null,
+  "usage": [
+   {
+    "cardIds": [
+     "SK_12_7_3",
+     "SK_12_5_4"
+    ],
+    "images": [
+     "/img/cards/SK_12_7_3.webp",
+     "/img/cards/SK_12_5_4.webp"
+    ],
+    "text": "When you deploy Disco Beast and Hungry Hatchling it allows you to Devour a unit and take their stats and get an extra Dragon or extra Gold."
+   },
+   {
+    "cardIds": [
+     "SK_12_13_3"
+    ],
+    "images": [
+     "/img/cards/SK_12_13_3.webp"
+    ],
+    "text": "When you deploy Flaming Menace it allows you to Devour 2 units at once."
+   },
+   {
+    "cardIds": [
+     "SK_12_19_3"
+    ],
+    "images": [
+     "/img/cards/SK_12_19_3.webp"
+    ],
+    "text": "Ru the Tyrant allows you to Devour a unit and to give an ally DMG and HP based on the amount of units you Devoured this game."
+   },
+   {
+    "cardIds": [
+     "SK_12_17_3"
+    ],
+    "images": [
+     "/img/cards/SK_12_17_3.webp"
+    ],
+    "text": "Noxious Drake allows you to Devour a unit and give DMG to an ally when it dies."
+   }
+  ],
+  "supporting": [
+   {
+    "cardIds": [
+     "SK_12_14_5"
+    ],
+    "images": [
+     "/img/cards/SK_12_14_5.webp"
+    ],
+    "text": "Every time 2 allies are Devoured Wyrm Suprise summons a Surprise egg."
+   },
+   {
+    "cardIds": [
+     "SK_12_18_2"
+    ],
+    "images": [
+     "/img/cards/SK_12_18_2.webp"
+    ],
+    "text": "Every time an ally is Devoured, Hatamlas gives DMG and HP to all your Dragons."
+   }
+  ],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Devour"
+ },
+ {
+  "name": "Discarded",
+  "slug": "discarded",
+  "text": "Something happens when this card is discarded from your hand.",
+  "details": [
+   "In order to discard a unit, you must trigger a unit’s discard ability while holding another unit in hand. Discard abilities are typically triggered on play or at the end of your turn. For example:",
+   "- Play: Discard a unit to get a Demon.",
+   "- End Turn: Discard the lowest Tier unit in your hand to gain +1/+1.",
+   "If you don’t have a card in hand when these cards’ Discard abilities are triggered, then nothing will happen!"
+  ],
+  "image": "/img/keyword/Keyword_Discard.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_5_2_1",
+     "SK_5_7_5"
+    ],
+    "images": [
+     "/img/cards/SK_5_2_1.webp",
+     "/img/cards/SK_5_7_5.webp"
+    ],
+    "text": "Crawler and Blight HellSpawn Gain DMG and HP or give DMG and HP to your allies when they are Discarded. You can use any card that has an ability that Discards to trigger their Discarded effect.\nHowever they also have the Fading keyword, so if you keep them in your hand without deploying them, at the end of your turn they will get Discarded automatically."
+   },
+   {
+    "cardIds": [
+     "SK_5_11_2"
+    ],
+    "images": [
+     "/img/cards/SK_5_11_2.webp"
+    ],
+    "text": "When you Discard Bullish Goat you will get 1 extra unit and give your units +2/+2."
+   },
+   {
+    "cardIds": [
+     "SK_5_11_5",
+     "SK_5_13_2"
+    ],
+    "images": [
+     "/img/cards/SK_5_11_5.webp",
+     "/img/cards/SK_5_13_2.webp"
+    ],
+    "text": "When Bullish Goat and Chainbreaker are Discarded they gain DMG and HP or give DMG and HP to your allies, and you get another exact copy of it back in your hand."
+   }
+  ],
+  "supporting": [
+   {
+    "cardIds": [
+     "SK_5_8_1",
+     "SK_5_12_1"
+    ],
+    "images": [
+     "/img/cards/SK_5_8_1.webp",
+     "/img/cards/SK_5_12_1.webp"
+    ],
+    "text": "When you deploy Demonologist and Hellspawn Vanguard they will Discard units from your hand and trigger their Discarded effect if they have one."
+   },
+   {
+    "cardIds": [
+     "SK_5_5_2",
+     "SK_5_16_2"
+    ],
+    "images": [
+     "/img/cards/SK_5_5_2.webp",
+     "/img/cards/SK_5_16_2.webp"
+    ],
+    "text": "When you have Imp Poster and Balrock on your board they will Discard cards from your hand automatically at the end of every turn."
+   },
+   {
+    "cardIds": [
+     "SK_5_17_5"
+    ],
+    "images": [
+     "/img/cards/SK_5_17_5.webp"
+    ],
+    "text": "Every time any card is Discarded Mild Gorgon Zola will give DMG and HP to all your Demons."
+   }
+  ],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Discarded"
+ },
+ {
+  "name": "Requiem",
+  "slug": "requiem",
+  "text": "When I die in combat, give my Death abilities to an ally of the same faction.",
+  "details": [],
+  "image": "/img/keyword/Keyword_Requiem.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_4_8_5",
+     "SK_4_9_6",
+     "SK_4_10_5",
+     "SK_4_13_5",
+     "SK_4_17_5",
+     "SK_4_17_6",
+     "SK_4_19_6",
+     "SK_4_19_7"
+    ],
+    "images": [
+     "/img/cards/SK_4_8_5.webp",
+     "/img/cards/SK_4_9_6.webp",
+     "/img/cards/SK_4_10_5.webp",
+     "/img/cards/SK_4_13_5.webp",
+     "/img/cards/SK_4_17_5.webp",
+     "/img/cards/SK_4_17_6.webp",
+     "/img/cards/SK_4_19_6.webp",
+     "/img/cards/SK_4_19_7.webp"
+    ],
+    "text": ""
+   }
+  ],
+  "supporting": [],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Requiem"
+ },
+ {
+  "name": "Dragon Jam (X)",
+  "slug": "dragon-jam",
+  "text": "When a Dragon is summoned in combat X times, do something.",
+  "details": [],
+  "image": "/img/keyword/Keyword_DragonJam.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_12_8_7",
+     "SK_12_15_6",
+     "SK_12_19_7",
+     "SK_12_18_7"
+    ],
+    "images": [
+     "/img/cards/SK_12_8_7.webp",
+     "/img/cards/SK_12_15_6.webp",
+     "/img/cards/SK_12_19_7.webp",
+     "/img/cards/SK_12_18_7.webp"
+    ],
+    "text": ""
+   }
+  ],
+  "supporting": [],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Dragon%20Jam%20%28X%29",
+  "featured": true,
+  "aliases": [
+   "Dragon Jam(X)"
+  ]
+ },
+ {
+  "name": "End Turn",
+  "slug": "end-turn",
+  "text": "Something happens at the end of your turn.",
+  "details": [],
+  "image": "/img/keyword/Keyword_EndTurn.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_1_12_1"
+    ],
+    "images": [
+     "/img/cards/SK_1_12_1.webp"
+    ],
+    "text": "At the end of every turn Whitefang Packleader gives DMG to all your allies."
+   },
+   {
+    "cardIds": [
+     "SK_10_10_1",
+     "SK_10_8_1",
+     "SK_10_18_3"
+    ],
+    "images": [
+     "/img/cards/SK_10_10_1.webp",
+     "/img/cards/SK_10_8_1.webp",
+     "/img/cards/SK_10_18_3.webp"
+    ],
+    "text": "At the end of every turn Brews Lee, Vaultkeeper and Toastmaster Thorim give you brews and give your allies DMG and HP."
+   },
+   {
+    "cardIds": [
+     "SK_5_5_2",
+     "SK_5_16_2"
+    ],
+    "images": [
+     "/img/cards/SK_5_5_2.webp",
+     "/img/cards/SK_5_16_2.webp"
+    ],
+    "text": "At the end of every turn Imp Poster and Balrock Discard units from your hand."
+   },
+   {
+    "cardIds": [
+     "SK_2_20_2"
+    ],
+    "images": [
+     "/img/cards/SK_2_20_2.webp"
+    ],
+    "text": "At the end of every turn Senior Archivist gives your allies DMG and HP based on the amount of times Combo was triggered this turn."
+   }
+  ],
+  "supporting": [],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/End%20Turn"
+ },
+ {
+  "name": "Fading",
+  "slug": "fading",
+  "text": "This unit is automatically discarded if it is in your hand at the end of your turn.",
+  "details": [],
+  "image": null,
+  "usage": [
+   {
+    "cardIds": [
+     "SK_5_2_1",
+     "SK_5_7_5"
+    ],
+    "images": [
+     "/img/cards/SK_5_2_1.webp",
+     "/img/cards/SK_5_7_5.webp"
+    ],
+    "text": "Crawler and Blight HellSpawn have Fading, if you keep them in your hand they will automatically get Discarded and trigger their Discarded ability at the end of your turn."
+   },
+   {
+    "cardIds": [
+     "SK_5_8_1"
+    ],
+    "images": [
+     "/img/cards/SK_5_8_1.webp"
+    ],
+    "text": "Demonologist will give you units that have Fading, you need to deploy these units before the end of your turn, if you keep them in your hand they will automatically get Discarded."
+   }
+  ],
+  "supporting": [
+   {
+    "cardIds": [
+     "SK_5_17_5"
+    ],
+    "images": [
+     "/img/cards/SK_5_17_5.webp"
+    ],
+    "text": "Every time a unit is Discarded Mild Gorgon Zola will give DMG and HP to your Demons. If you have units with Fading and keep them in your hand, they will automatically get Discarded at the end of your turn and trigger Mild Gorgon Zola’s ability."
+   }
+  ],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Fading"
+ },
+ {
+  "name": "Flying",
+  "slug": "flying",
+  "text": "This unit targets enemies in the back row (if possible).",
+  "details": [],
+  "image": "/img/keyword/Keyword_Flying.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_12_13_3"
+    ],
+    "images": [
+     "/img/cards/SK_12_13_3.webp"
+    ],
+    "text": "Flaming Menace have Flying and will always first target enemies in the back row if possible when they attack."
+   }
+  ],
+  "supporting": [],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Flying",
+  "communityNotes": [
+   "Flying aims at the back row when it can, but must still deal with enemy Taunt units first."
+  ],
+  "communitySourceUrl": "https://arcanerushed.app"
+ },
+ {
+  "name": "Hurt",
+  "slug": "hurt",
+  "text": "Something happens when this unit takes damage. (Even if the unit dies!)",
+  "details": [],
+  "image": "/img/keyword/Keyword_Hurt.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_10_7_3",
+     "SK_10_14_5"
+    ],
+    "images": [
+     "/img/cards/SK_10_7_3.webp",
+     "/img/cards/SK_10_14_5.webp"
+    ],
+    "text": "Every time Clumsy Attendant and Brewfull Protector are Hurt you get a Brew."
+   },
+   {
+    "cardIds": [
+     "SK_9_9_5"
+    ],
+    "images": [
+     "/img/cards/SK_9_9_5.webp"
+    ],
+    "text": "Every time Underhanded Bounty Hunter is Hurt you get a Treasure."
+   }
+  ],
+  "supporting": [],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Hurt"
+ },
+ {
+  "name": "Kickstart",
+  "slug": "kickstart",
+  "text": "Something happens at the start of Combat.",
+  "details": [],
+  "image": "/img/keyword/Keyword_Kickstart.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_1_2_3",
+     "SK_1_9_1",
+     "SK_1_13_2"
+    ],
+    "images": [
+     "/img/cards/SK_1_2_3.webp",
+     "/img/cards/SK_1_9_1.webp",
+     "/img/cards/SK_1_13_2.webp"
+    ],
+    "text": "Disgruntled Prankster, Soothsayer and Redfang Shieldbearer all have Kickstart and will trigger their ability at the beginning of every combat."
+   },
+   {
+    "cardIds": [
+     "SK_12_20_4"
+    ],
+    "images": [
+     "/img/cards/SK_12_20_4.webp"
+    ],
+    "text": "Gluttonous Maw will capture the enemy opposite to itself at the beginning of every combat."
+   },
+   {
+    "cardIds": [
+     "SK_5_20_3"
+    ],
+    "images": [
+     "/img/cards/SK_5_20_3.webp"
+    ],
+    "text": "Lucifair will destroy your weakest ally and then destroy an enemy at the beginning of every combat."
+   },
+   {
+    "cardIds": [
+     "SK_5_17_3"
+    ],
+    "images": [
+     "/img/cards/SK_5_17_3.webp"
+    ],
+    "text": "Gorgon Zola will give DMG and HP to your Demons based on the amount of units you have Discarded this game at the beginning of every combat."
+   }
+  ],
+  "supporting": [],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Kickstart"
+ },
+ {
+  "name": "Multistrike",
+  "slug": "multistrike",
+  "text": "This unit attacks twice.",
+  "details": [],
+  "image": "/img/keyword/Keyword_Multistrike.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_1_15_1"
+    ],
+    "images": [
+     "/img/cards/SK_1_15_1.webp"
+    ],
+    "text": "Double Trouble gives Multistrike to any unit."
+   },
+   {
+    "cardIds": [
+     "SK_2_7_4"
+    ],
+    "images": [
+     "/img/cards/SK_2_7_4.webp"
+    ],
+    "text": "Windstrike Grandmaster gives Multistrike to the unit to its left until the next turn."
+   }
+  ],
+  "supporting": [
+   {
+    "cardIds": [
+     "SK_1_13_2"
+    ],
+    "images": [
+     "/img/cards/SK_1_13_2.webp"
+    ],
+    "text": "Redfang Shieldbearer gives Rage to the Orc to its left, allowing it to Attack both times without dying if it has Multistrike."
+   }
+  ],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Multistrike",
+  "communityNotes": [
+   "The unit attacks twice and picks a new target for the second attack."
+  ],
+  "communitySourceUrl": "https://arcanerushed.app"
+ },
+ {
+  "name": "Overwhelm",
+  "slug": "overwhelm",
+  "text": "This unit deals excess damage to a random enemy.",
+  "details": [],
+  "image": "/img/keyword/Keyword_Overwhelm.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_10_12_3"
+    ],
+    "images": [
+     "/img/cards/SK_10_12_3.webp"
+    ],
+    "text": "Fearless Warcrier has Overwhelm, every time it attacks it deals excess damage to a random enemy,"
+   }
+  ],
+  "supporting": [],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Overwhelm",
+  "communityNotes": [
+   "Excess damage spills once onto one random enemy; it does not chain further."
+  ],
+  "communitySourceUrl": "https://arcanerushed.app"
+ },
+ {
+  "name": "Play",
+  "slug": "play",
+  "text": "Something happens when you play this unit from your hand.",
+  "details": [],
+  "image": "/img/keyword/Keyword_Play.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_1_15_1"
+    ],
+    "images": [
+     "/img/cards/SK_1_15_1.webp"
+    ],
+    "text": "When you deploy Double Trouble you give DMG to your units."
+   },
+   {
+    "cardIds": [
+     "SK_10_3_1"
+    ],
+    "images": [
+     "/img/cards/SK_10_3_1.webp"
+    ],
+    "text": "When you deploy Beverage Bearer you get Brews."
+   },
+   {
+    "cardIds": [
+     "SK_12_7_3",
+     "SK_12_5_4"
+    ],
+    "images": [
+     "/img/cards/SK_12_7_3.webp",
+     "/img/cards/SK_12_5_4.webp"
+    ],
+    "text": "When you deploy Disco Beat, Hungry Hatchling they Devour one of your units."
+   },
+   {
+    "cardIds": [
+     "SK_5_8_1"
+    ],
+    "images": [
+     "/img/cards/SK_5_8_1.webp"
+    ],
+    "text": "When you deploy Demonologist, you Discard units from your hand."
+   },
+   {
+    "cardIds": [
+     "SK_5_4_2",
+     "SK_3_1_3"
+    ],
+    "images": [
+     "/img/cards/SK_5_4_2.webp",
+     "/img/cards/SK_3_1_3.webp"
+    ],
+    "text": "When you deploy Hollowed, Dogsitter you get a unit."
+   },
+   {
+    "cardIds": [
+     "SK_3_5_3"
+    ],
+    "images": [
+     "/img/cards/SK_3_5_3.webp"
+    ],
+    "text": "When you deploy Battle Caster you can give or remove Taunt from a unit."
+   },
+   {
+    "cardIds": [
+     "SK_3_16_3"
+    ],
+    "images": [
+     "/img/cards/SK_3_16_3.webp"
+    ],
+    "text": "When you deploy Shapeshifter they transform into one of your units on the board."
+   }
+  ],
+  "supporting": [],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Play"
+ },
+ {
+  "name": "Plunder (X)",
+  "slug": "plunder",
+  "text": "Something happens after X Treasures have been played.",
+  "details": [],
+  "image": "/img/keyword/Keyword_Plunder.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_9_6_1"
+    ],
+    "images": [
+     "/img/cards/SK_9_6_1.webp"
+    ],
+    "text": "After you play 2 Treasures, Carp Diem will give you 1 Coin."
+   },
+   {
+    "cardIds": [
+     "SK_9_17_1"
+    ],
+    "images": [
+     "/img/cards/SK_9_17_1.webp"
+    ],
+    "text": "Every time you play a Treasure, Booty Bill will give your allies DMG and HP."
+   }
+  ],
+  "supporting": [
+   {
+    "cardIds": [
+     "SK_9_2_3"
+    ],
+    "images": [
+     "/img/cards/SK_9_2_3.webp"
+    ],
+    "text": "When you deploy Tidal Scavenger you get a Treasure, allowing you to trigger Plunder abilities when you use it."
+   },
+   {
+    "cardIds": [
+     "SK_9_13_3"
+    ],
+    "images": [
+     "/img/cards/SK_9_13_3.webp"
+    ],
+    "text": "Every time you Sell a unit while Turncoat Corsair is on your board you get a Treasure, allowing you to trigger Plunder abilities when you use it."
+   }
+  ],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Plunder"
+ },
+ {
+  "name": "Rage",
+  "slug": "rage",
+  "text": "This unit's HP cannot be reduced below 1 while it attacks.",
+  "details": [
+   "(represented by a red flame on the HP of the unit) This unit's HP cannot be reduced below 1 while it attacks."
+  ],
+  "image": null,
+  "usage": [
+   {
+    "cardIds": [
+     "SK_1_18_3",
+     "SK_1_14_5"
+    ],
+    "images": [
+     "/img/cards/SK_1_18_3.webp",
+     "/img/cards/SK_1_14_5.webp"
+    ],
+    "text": "Twinfang Avengers, Omega Orclops have Rage, they can’t die while they are attacking."
+   }
+  ],
+  "supporting": [],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Rage",
+  "communityNotes": [
+   "Rage keeps HP at 1 or more only during this unit's own attack, not when it is attacked."
+  ],
+  "communitySourceUrl": "https://arcanerushed.app"
+ },
+ {
+  "name": "Ranged",
+  "slug": "ranged",
+  "text": "This unit doesn't take damage back when it attacks.",
+  "details": [],
+  "image": "/img/keyword/Keyword_Ranged.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_2_8_1",
+     "SK_2_15_2"
+    ],
+    "images": [
+     "/img/cards/SK_2_8_1.webp",
+     "/img/cards/SK_2_15_2.webp"
+    ],
+    "text": "Archer, Aeris Rainsplitter have Ranged, when they attack they don’t take damage back."
+   },
+   {
+    "cardIds": [
+     "SK_2_8_5"
+    ],
+    "images": [
+     "/img/cards/SK_2_8_5.webp"
+    ],
+    "text": "Rapid-Fire Archer has Ranged, it will also attack immediately after your units have attacked 5 times."
+   },
+   {
+    "cardIds": [
+     "SK_2_15_5"
+    ],
+    "images": [
+     "/img/cards/SK_2_15_5.webp"
+    ],
+    "text": "Sharpshooter Aeris has Ranged, it will attack immediately every time"
+   }
+  ],
+  "supporting": [],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Ranged",
+  "communityNotes": [
+   "Ranged does not reach the back row by itself; it only avoids return damage. Ranged together with Flying does reach the back row (Taunt still comes first)."
+  ],
+  "communitySourceUrl": "https://arcanerushed.app"
+ },
+ {
+  "name": "Revive",
+  "slug": "revive",
+  "text": "Resurrects with 1 HP the first time it dies.",
+  "details": [
+   "(Represented by a purple glow around the unit) Resurrects with 1 HP the first time it dies."
+  ],
+  "image": null,
+  "usage": [
+   {
+    "cardIds": [
+     "SK_16_12_3"
+    ],
+    "images": [
+     "/img/cards/SK_16_12_3.webp"
+    ],
+    "text": "Necro-Daddy can give Revive to your undead units."
+   }
+  ],
+  "supporting": [],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Revive"
+ },
+ {
+  "name": "Sell",
+  "slug": "sell",
+  "text": "Something happens when you sell this unit.",
+  "details": [],
+  "image": "/img/keyword/Keyword_Sell.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_10_3_4"
+    ],
+    "images": [
+     "/img/cards/SK_10_3_4.webp"
+    ],
+    "text": "When you Sell Beverage Bearer you get Brews."
+   },
+   {
+    "cardIds": [
+     "SK_3_4_4"
+    ],
+    "images": [
+     "/img/cards/SK_3_4_4.webp"
+    ],
+    "text": "When you Sell Fresh Recruit it gives its stats to the strongest ally."
+   }
+  ],
+  "supporting": [
+   {
+    "cardIds": [
+     "SK_3_4_3"
+    ],
+    "images": [
+     "/img/cards/SK_3_4_3.webp"
+    ],
+    "text": "Every time you Sell a unit Fresh Recruit gains DMG and HP."
+   },
+   {
+    "cardIds": [
+     "SK_3_2_4"
+    ],
+    "images": [
+     "/img/cards/SK_3_2_4.webp"
+    ],
+    "text": "Once per turn when you Sell a unit Shrewd Coinflipper reduces your next refresh cost by 1 less."
+   },
+   {
+    "cardIds": [
+     "SK_3_10_3"
+    ],
+    "images": [
+     "/img/cards/SK_3_10_3.webp"
+    ],
+    "text": "While Squire is in the Shop it gains DMG and HP every time you sell a unit."
+   }
+  ],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Sell"
+ },
+ {
+  "name": "Start Turn",
+  "slug": "start-turn",
+  "text": "Something happens at the start of your turn.",
+  "details": [],
+  "image": "/img/keyword/Keyword_StartTurn.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_2_14_4"
+    ],
+    "images": [
+     "/img/cards/SK_2_14_4.webp"
+    ],
+    "text": "At the start of every turn Enchantress Melody returns are your elves to your hand (if you have enough space in hand)."
+   },
+   {
+    "cardIds": [
+     "SK_2_19_3"
+    ],
+    "images": [
+     "/img/cards/SK_2_19_3.webp"
+    ],
+    "text": "At the start of every turn Echo Weaver gives you 2 Recall spells."
+   }
+  ],
+  "supporting": [],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Start%20Turn"
+ },
+ {
+  "name": "Taunt",
+  "slug": "taunt",
+  "text": "This unit provokes enemies into attacking it first.",
+  "details": [
+   "(Represented by a shield shape around the unit) This unit provokes enemies into attacking it first."
+  ],
+  "image": null,
+  "usage": [
+   {
+    "cardIds": [
+     "SK_12_2_2",
+     "SK_1_10_2",
+     "SK_2_9_1",
+     "SK_10_8_1"
+    ],
+    "images": [
+     "/img/cards/SK_12_2_2.webp",
+     "/img/cards/SK_1_10_2.webp",
+     "/img/cards/SK_2_9_1.webp",
+     "/img/cards/SK_10_8_1.webp"
+    ],
+    "text": "Basilisk, Uruk Charger, Gladewood Tactician and Vaultkeeper have Taunt. Enemy units will target them first when they attack."
+   }
+  ],
+  "supporting": [
+   {
+    "cardIds": [
+     "SK_3_5_3"
+    ],
+    "images": [
+     "/img/cards/SK_3_5_3.webp"
+    ],
+    "text": "Battle Caster can give or remove Taunt from one of your units."
+   },
+   {
+    "cardIds": [
+     "SK_10_6_2"
+    ],
+    "images": [
+     "/img/cards/SK_10_6_2.webp"
+    ],
+    "text": "When deployed Alehouse Minstrel gives Taunt to one of your units."
+   }
+  ],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Taunt",
+  "communityNotes": [
+   "Taunt ignores back-row shielding: a Taunt unit in the back row is just as targetable as one in front."
+  ],
+  "communitySourceUrl": "https://arcanerushed.app"
+ },
+ {
+  "name": "Survive",
+  "slug": "survive",
+  "text": "When you survive an attack (either you attack an enemy or an enemy attacks you).",
+  "details": [],
+  "image": "/img/keyword/Keyword_Survive.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_8_1_1"
+    ],
+    "images": [
+     "/img/cards/SK_8_1_1.webp"
+    ],
+    "text": "Every time Yeti Clubber Survives it gains DMG."
+   },
+   {
+    "cardIds": [
+     "SK_8_4_5"
+    ],
+    "images": [
+     "/img/cards/SK_8_4_5.webp"
+    ],
+    "text": "When Wolf Gang is leveled up, every time it Survives it gains DMG and HP."
+   },
+   {
+    "cardIds": [
+     "SK_8_10_1"
+    ],
+    "images": [
+     "/img/cards/SK_8_10_1.webp"
+    ],
+    "text": "Every time Northern Protector Survives she gives HP to all other allies."
+   },
+   {
+    "cardIds": [
+     "SK_8_18_4"
+    ],
+    "images": [
+     "/img/cards/SK_8_18_4.webp"
+    ],
+    "text": "Every time Hailwing Ascendant Survives it gains DMG and Frostbites an enemy."
+   }
+  ],
+  "supporting": [
+   {
+    "cardIds": [
+     "SK_8_9_3"
+    ],
+    "images": [
+     "/img/cards/SK_8_9_3.webp"
+    ],
+    "text": "When Tetsudo dies it Frostbites the enemy that killed it and forces it to attack the ally behind it. This will allow that ally to Survive the attack."
+   },
+   {
+    "cardIds": [
+     "SK_8_12_4"
+    ],
+    "images": [
+     "/img/cards/SK_8_12_4.webp"
+    ],
+    "text": "Every time you trigger a Survive ability Rhino Ravager gives DMG to all your allies."
+   },
+   {
+    "cardIds": [
+     "SK_8_7_5"
+    ],
+    "images": [
+     "/img/cards/SK_8_7_5.webp"
+    ],
+    "text": "Every time Cold As Ice Queen Survives she triggers the Survive ability of another ally."
+   }
+  ],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Survive"
+ },
+ {
+  "name": "Berserk",
+  "slug": "berserk",
+  "text": "Your damage is reduced before your HP.",
+  "details": [
+   "(Represented by an orange aura around the unit) Your damage is reduced before your HP."
+  ],
+  "image": null,
+  "usage": [
+   {
+    "title": "All units with Berserk benefit from increasing their DMG as much as possible. Even if they have very low HP, they will not die until their DMG is reduced first.",
+    "cardIds": [
+     "SK_8_10_1"
+    ],
+    "images": [
+     "/img/cards/SK_8_10_1.webp"
+    ],
+    "text": "Northern Protector has Berserk, the more DMG you give it the more likely it is to Survive an encounter and trigger its Survive ability which will grant HP to your other allies."
+   }
+  ],
+  "supporting": [
+   {
+    "title": "All units who grant DMG to your units will support your units with Berserk.",
+    "cardIds": [
+     "SK_8_12_4"
+    ],
+    "images": [
+     "/img/cards/SK_8_12_4.webp"
+    ],
+    "text": "Rhino Ravager gives all allies +2 DMG every time any of your allies triggers their Survive ability and will be a strong support for any unit with Berserk."
+   }
+  ],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Berserk",
+  "communityNotes": [
+   "Incoming damage is taken from DMG before it touches HP."
+  ],
+  "communitySourceUrl": "https://arcanerushed.app"
+ },
+ {
+  "name": "Frostbite",
+  "slug": "frostbite",
+  "text": "This unit's DMG is reduced by it's DMG until it Attacks or takes damage.",
+  "details": [
+   "This unit's DMG is reduced to 0. Frostbite is removed after it attacks or takes damage."
+  ],
+  "image": null,
+  "usage": [
+   {
+    "cardIds": [
+     "SK_8_2_5"
+    ],
+    "images": [
+     "/img/cards/SK_8_2_5.webp"
+    ],
+    "text": "At the start of every combat Eager Mountaineer will Frostbite a random enemy."
+   },
+   {
+    "cardIds": [
+     "SK_8_9_3"
+    ],
+    "images": [
+     "/img/cards/SK_8_9_3.webp"
+    ],
+    "text": "When Tetsudo dies it will Frostbite the enemy that killed it."
+   },
+   {
+    "cardIds": [
+     "SK_8_14_3"
+    ],
+    "images": [
+     "/img/cards/SK_8_14_3.webp"
+    ],
+    "text": "When Cael Frostfeather deals damage to an enemy for the first time it will Frostbite it."
+   },
+   {
+    "cardIds": [
+     "SK_8_18_5"
+    ],
+    "images": [
+     "/img/cards/SK_8_18_5.webp"
+    ],
+    "text": "Hailwing Zenith will Frostbite 3 random enemies and itself at the start of every combat."
+   },
+   {
+    "cardIds": [
+     "SK_8_18_4"
+    ],
+    "images": [
+     "/img/cards/SK_8_18_4.webp"
+    ],
+    "text": "Every time Arctic Titan survives it will Frostbite a random enemy."
+   }
+  ],
+  "supporting": [
+   {
+    "cardIds": [
+     "SK_8_4_5"
+    ],
+    "images": [
+     "/img/cards/SK_8_4_5.webp"
+    ],
+    "text": "When Wolf Gang sees Frostbite applied to an enemy for the first time it will immediately attack it."
+   }
+  ],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Frostbite",
+  "communityNotes": [
+   "A Frostbitten unit's damage is nullified until it attacks or takes damage."
+  ],
+  "communitySourceUrl": "https://arcanerushed.app"
+ },
+ {
+  "name": "Link",
+  "slug": "link",
+  "text": "When a Gnome ally takes damage, allies with Link split the damage instead.",
+  "details": [],
+  "image": "/img/keyword/Keyword_Link.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_15_3_3",
+     "SK_15_6_4"
+    ],
+    "images": [
+     "/img/cards/SK_15_3_3.webp",
+     "/img/cards/SK_15_6_4.webp"
+    ],
+    "text": "Scrapheap Scuttler, Wall-O-Matic have Link. They will take damage instead of ally Gnomes."
+   }
+  ],
+  "supporting": [
+   {
+    "cardIds": [
+     "SK_15_9_3"
+    ],
+    "images": [
+     "/img/cards/SK_15_9_3.webp"
+    ],
+    "text": "When you Play Botsmith you can give Link to an ally."
+   }
+  ],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Link"
+ },
+ {
+  "name": "Augment",
+  "slug": "augment",
+  "text": "Discover a Module to attach to a Gnome.",
+  "details": [
+   "The Modules offered by Augment are randomly selected from the pool of Modules that are from your Tier or Lower."
+  ],
+  "image": "/img/keyword/Keyword_Augment.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_15_1_2"
+    ],
+    "images": [
+     "/img/cards/SK_15_1_2.webp"
+    ],
+    "text": "When you Play Auto Bot you can Augment him."
+   },
+   {
+    "cardIds": [
+     "SK_15_7_4",
+     "SK_15_11_4"
+    ],
+    "images": [
+     "/img/cards/SK_15_7_4.webp",
+     "/img/cards/SK_15_11_4.webp"
+    ],
+    "text": "When you Play Cogsworth Cardsmith and Dori Quickfix you get an Augment Spell that you can then use on a Gnome. When you Sell Dori Quickfix you get another Augment Spell."
+   },
+   {
+    "cardIds": [
+     "SK_15_12_2"
+    ],
+    "images": [
+     "/img/cards/SK_15_12_2.webp"
+    ],
+    "text": "At the Start of every turn Captain Handy gives you an Augment Spell."
+   },
+   {
+    "cardIds": [
+     "SK_15_20_1"
+    ],
+    "images": [
+     "/img/cards/SK_15_20_1.webp"
+    ],
+    "text": "Every time Barnaby Brightspark Dies you get an Augment Spell."
+   }
+  ],
+  "supporting": [],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Augment"
+ },
+ {
+  "name": "Module",
+  "slug": "module",
+  "text": "This unit can be attached to a Gnome.",
+  "details": [
+   "Modules available in an Augment are randomly selected from a pool of Modules. You can get Modules of your Tier or Lower."
+  ],
+  "image": null,
+  "usage": [],
+  "supporting": [],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Module",
+  "modules": [
+   {
+    "title": "Tier 1 Modules",
+    "images": []
+   },
+   {
+    "title": "Tier 2 Modules",
+    "images": []
+   },
+   {
+    "title": "Tier 3 Modules",
+    "images": []
+   },
+   {
+    "title": "Tier 4 Modules",
+    "images": []
+   },
+   {
+    "title": "Tier 5 Modules",
+    "images": []
+   }
+  ]
+ },
+ {
+  "name": "Spells",
+  "slug": "spells",
+  "text": "Spells are used in both Clan War and Gauntlet. All players share a pool of 18 spells, which changes each season.",
+  "details": [],
+  "image": null,
+  "usage": [],
+  "supporting": [],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Spells",
+  "notKeyword": true,
+  "spellGroups": [
+   {
+    "title": "Basic Spells",
+    "rarity": "BASIC",
+    "spellIds": []
+   },
+   {
+    "title": "Common Spells",
+    "rarity": "COMMON",
+    "spellIds": []
+   },
+   {
+    "title": "Rare Spells",
+    "rarity": "RARE",
+    "spellIds": [
+     "Dealer_Spell_S4_3",
+     "Dealer_Spell_S4_8",
+     "Dealer_Spell_S4_16",
+     "Dealer_Spell_S4_25",
+     "Dealer_Spell_S4_35",
+     "Dealer_Spell_S4_36",
+     "Dealer_Spell_S4_43"
+    ]
+   },
+   {
+    "title": "Epic Spells",
+    "rarity": "EPIC",
+    "spellIds": [
+     "Dealer_Spell_3",
+     "Dealer_Spell_38",
+     "Dealer_Spell_39",
+     "Dealer_Spell_S4_1",
+     "Dealer_Spell_S4_2",
+     "Dealer_Spell_S4_53",
+     "Dealer_Spell_S7_5"
+    ]
+   },
+   {
+    "title": "Legendary Spells",
+    "rarity": "LEGENDARY",
+    "spellIds": [
+     "Dealer_Spell_37",
+     "Dealer_Spell_S7_4",
+     "Dealer_Spell_S9_1",
+     "Dealer_Spell_S9_2"
+    ]
+   }
+  ],
+  "spellRotationId": "Spell_Seasonal_Dec_w1"
+ },
+ {
+  "name": "Ambush",
+  "slug": "ambush",
+  "text": "When I am summoned in combat, do something.",
+  "details": [],
+  "image": "/img/keyword/Keyword_Ambush.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_7_3_1",
+     "SK_7_5_1",
+     "SK_7_7_1",
+     "SK_7_9_3",
+     "SK_7_14_5",
+     "SK_7_19_5",
+     "SK_7_18_3",
+     "SK_7_17_1"
+    ],
+    "images": [
+     "/img/cards/SK_7_3_1.webp",
+     "/img/cards/SK_7_5_1.webp",
+     "/img/cards/SK_7_7_1.webp",
+     "/img/cards/SK_7_9_3.webp",
+     "/img/cards/SK_7_14_5.webp",
+     "/img/cards/SK_7_19_5.webp",
+     "/img/cards/SK_7_18_3.webp",
+     "/img/cards/SK_7_17_1.webp"
+    ],
+    "text": "Every time you summon these units in combat they will trigger their Ambush ability as soon as they are summoned."
+   }
+  ],
+  "supporting": [
+   {
+    "cardIds": [
+     "SK_7_4_5",
+     "SK_7_20_1"
+    ],
+    "images": [
+     "/img/cards/SK_7_4_5.webp",
+     "/img/cards/SK_7_20_1.webp"
+    ],
+    "text": "Phantom and Tekko Assassin can summon units from your hand in combat. If you keep units in your hand with Ambush they will trigger their Ambush ability when they are summoned."
+   },
+   {
+    "cardIds": [
+     "SK_7_6_2"
+    ],
+    "images": [
+     "/img/cards/SK_7_6_2.webp"
+    ],
+    "text": "Waylayer summons a unit with Ambush when it dies."
+   }
+  ],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Ambush"
+ },
+ {
+  "name": "First Strike",
+  "slug": "first-strike",
+  "text": "When attacking, I strike my target before taking DMG from it.",
+  "details": [],
+  "image": "/img/keyword/Keyword_First_Strike.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_7_1_1",
+     "SK_7_18_3"
+    ],
+    "images": [
+     "/img/cards/SK_7_1_1.webp",
+     "/img/cards/SK_7_18_3.webp"
+    ],
+    "text": "Shade and Saya's Disciple will deal their damage to the opponent before they take damage from the opponent. If they kill their opponent on their strake they will not take any damage."
+   }
+  ],
+  "supporting": [
+   {
+    "cardIds": [
+     "SK_7_9_3",
+     "SK_7_15_1"
+    ],
+    "images": [
+     "/img/cards/SK_7_9_3.webp",
+     "/img/cards/SK_7_15_1.webp"
+    ],
+    "text": "Ambushido and Scarlet Bladedancer can give First Strike to your units."
+   },
+   {
+    "cardIds": [
+     "SK_7_6_2"
+    ],
+    "images": [
+     "/img/cards/SK_7_6_2.webp"
+    ],
+    "text": "Waylayer summons a unit with Ambush when it dies."
+   }
+  ],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/First%20Strike",
+  "communityNotes": [
+   "First Strike only skips the return hit when the attack kills its target; it does nothing while defending."
+  ],
+  "communitySourceUrl": "https://arcanerushed.app"
+ },
+ {
+  "name": "Stealth",
+  "slug": "stealth",
+  "text": "I cannot be targeted until after I attack.",
+  "details": [],
+  "image": "/img/keyword/Keyword_Stealth.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_7_3_1",
+     "SK_7_18_3"
+    ],
+    "images": [
+     "/img/cards/SK_7_3_1.webp",
+     "/img/cards/SK_7_18_3.webp"
+    ],
+    "text": "When Purr-fect Ninja and Saya's Disciple trigger their Ambush ability they gain Stealth and can’t be targeted until they deal or receive DMG."
+   }
+  ],
+  "supporting": [
+   {
+    "cardIds": [
+     "SK_7_10_3",
+     "SK_7_7_1"
+    ],
+    "images": [
+     "/img/cards/SK_7_10_3.webp",
+     "/img/cards/SK_7_7_1.webp"
+    ],
+    "text": "Undercover Assailant and Zen Code can give Stealth to your units."
+   }
+  ],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Stealth",
+  "communityNotes": [
+   "A Stealth unit cannot be attacked directly while a non-Stealth ally stands, and loses Stealth when it attacks. It does not stop Cleave splash, Overwhelm spill or ability damage."
+  ],
+  "communitySourceUrl": "https://arcanerushed.app"
+ },
+ {
+  "name": "Ritual",
+  "slug": "ritual",
+  "text": "Reduce X by 1 at the start of each turn. At 0, do something and reset.",
+  "details": [],
+  "image": "/img/keyword/Keyword_Ritual.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_14_16_1",
+     "SK_14_18_5",
+     "SK_14_19_3",
+     "SK_14_12_3",
+     "SK_14_13_5",
+     "SK_14_10_3",
+     "SK_14_8_3",
+     "SK_14_5_5",
+     "SK_14_2_3",
+     "SK_14_3_3"
+    ],
+    "images": [
+     "/img/cards/SK_14_16_1.webp",
+     "/img/cards/SK_14_18_5.webp",
+     "/img/cards/SK_14_19_3.webp",
+     "/img/cards/SK_14_12_3.webp",
+     "/img/cards/SK_14_13_5.webp",
+     "/img/cards/SK_14_10_3.webp",
+     "/img/cards/SK_14_8_3.webp",
+     "/img/cards/SK_14_5_5.webp",
+     "/img/cards/SK_14_2_3.webp",
+     "/img/cards/SK_14_3_3.webp"
+    ],
+    "text": "Every turn these units’ Ritual countdown will reduce by 1 at the start of the turn. When the countdown reaches 0 the ability will be triggered and the countdown will be reset to its original value."
+   }
+  ],
+  "supporting": [
+   {
+    "cardIds": [
+     "SK_14_17_1"
+    ],
+    "images": [
+     "/img/cards/SK_14_17_1.webp"
+    ],
+    "text": "When any Ritual countdown is reduced Chalchi buffs every unit on the board."
+   },
+   {
+    "cardIds": [
+     "SK_14_15_2"
+    ],
+    "images": [
+     "/img/cards/SK_14_15_2.webp"
+    ],
+    "text": "When Gloating Weaver is played, you can select a unit with Ritual and it will activate 2 times, then the unit will be Sacrificed."
+   },
+   {
+    "cardIds": [],
+    "images": [
+     "/img/spells/Offering_Spell.webp"
+    ],
+    "text": "When playing an Offering Spell you can select a unit with Ritual and reduce that unit’s countdown by 1."
+   }
+  ],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Ritual",
+  "aliases": [
+   "Ritual(X)"
+  ]
+ },
+ {
+  "name": "Blood Bond",
+  "slug": "blood-bond",
+  "text": "Damage I take is also dealt to another ally with Blood Bond.",
+  "details": [],
+  "image": "/img/keyword/Keyword_BloodBond.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_14_12_3",
+     "SK_14_5_5"
+    ],
+    "images": [
+     "/img/cards/SK_14_12_3.webp",
+     "/img/cards/SK_14_5_5.webp"
+    ],
+    "text": "Lady Tonalli places Blood Bond on 1 random enemy at the start of combat and again whenever she takes damage, while Acolmiztli Warcry applies it to 2 random enemies upon her death.\nWhen an enemy with Blood Bond takes a hit, the same damage is replicated to other enemies with Blood Bond."
+   }
+  ],
+  "supporting": [],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Blood%20Bond"
+ },
+ {
+  "name": "Sacrifice",
+  "slug": "sacrifice",
+  "text": "Remove a unit and reduce your units' Rituals by 1.",
+  "details": [],
+  "image": "/img/keyword/Keyword_Sacrifice.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_14_9_5",
+     "SK_14_15_2",
+     "SK_14_18_5"
+    ],
+    "images": [
+     "/img/cards/SK_14_9_5.webp",
+     "/img/cards/SK_14_15_2.webp",
+     "/img/cards/SK_14_18_5.webp"
+    ],
+    "text": "When these units sacrifice another unit it will reduce the countdown of the Ritual all your units on the board."
+   }
+  ],
+  "supporting": [],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Sacrifice"
+ },
+ {
+  "name": "Bloodthirst (X)",
+  "slug": "bloodthirst",
+  "text": "Do something after X enemies die in combat.",
+  "details": [],
+  "image": "/img/keyword/Bloodthirst.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_16_16_6",
+     "SK_16_16_7",
+     "SK_16_17_6",
+     "SK_16_17_7",
+     "SK_9_19_7"
+    ],
+    "images": [
+     "/img/cards/SK_16_16_6.webp",
+     "/img/cards/SK_16_16_7.webp",
+     "/img/cards/SK_16_17_6.webp",
+     "/img/cards/SK_16_17_7.webp",
+     "/img/cards/SK_9_19_7.webp"
+    ],
+    "text": ""
+   }
+  ],
+  "supporting": [],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Bloodthirst%20%28X%29"
+ },
+ {
+  "name": "Mutiny (X)",
+  "slug": "mutiny",
+  "text": "Something happens after X Pirates have been sold.",
+  "details": [],
+  "image": "/img/keyword/Mutiny.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_9_4_6",
+     "SK_9_9_6",
+     "SK_9_9_7",
+     "SK_9_12_6",
+     "SK_9_15_8",
+     "SK_9_16_7",
+     "SK_9_16_8"
+    ],
+    "images": [
+     "/img/cards/SK_9_4_6.webp",
+     "/img/cards/SK_9_9_6.webp",
+     "/img/cards/SK_9_9_7.webp",
+     "/img/cards/SK_9_12_6.webp",
+     "/img/cards/SK_9_15_8.webp",
+     "/img/cards/SK_9_16_7.webp",
+     "/img/cards/SK_9_16_8.webp"
+    ],
+    "text": ""
+   }
+  ],
+  "supporting": [],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Mutiny%20%28X%29"
+ },
+ {
+  "name": "Channel (X)",
+  "slug": "channel",
+  "text": "When you cast X Focus, Keyword or Coin spells, do something.",
+  "details": [],
+  "image": "/img/keyword/Channel.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_17_6_1",
+     "SK_17_6_2",
+     "SK_17_6_3",
+     "SK_17_6_4",
+     "SK_17_9_1",
+     "SK_17_12_3",
+     "SK_17_12_4",
+     "SK_17_12_5",
+     "SK_17_13_3",
+     "SK_17_13_4",
+     "SK_17_13_5",
+     "SK_17_16_1",
+     "SK_17_16_2",
+     "SK_17_16_3",
+     "SK_17_16_4",
+     "SK_17_16_5",
+     "SK_17_20_1",
+     "SK_17_20_2",
+     "SK_17_20_3"
+    ],
+    "images": [
+     "/img/cards/SK_17_6_1.webp",
+     "/img/cards/SK_17_6_2.webp",
+     "/img/cards/SK_17_6_3.webp",
+     "/img/cards/SK_17_6_4.webp",
+     "/img/cards/SK_17_9_1.webp",
+     "/img/cards/SK_17_12_3.webp",
+     "/img/cards/SK_17_12_4.webp",
+     "/img/cards/SK_17_12_5.webp",
+     "/img/cards/SK_17_13_3.webp",
+     "/img/cards/SK_17_13_4.webp",
+     "/img/cards/SK_17_13_5.webp",
+     "/img/cards/SK_17_16_1.webp",
+     "/img/cards/SK_17_16_2.webp",
+     "/img/cards/SK_17_16_3.webp",
+     "/img/cards/SK_17_16_4.webp",
+     "/img/cards/SK_17_16_5.webp",
+     "/img/cards/SK_17_20_1.webp",
+     "/img/cards/SK_17_20_2.webp",
+     "/img/cards/SK_17_20_3.webp"
+    ],
+    "text": ""
+   }
+  ],
+  "supporting": [],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Channel%20%28X%29"
+ },
+ {
+  "name": "Focus",
+  "slug": "focus",
+  "text": "Get my Focus Spell with Fading when you play me and at the start of each turn.",
+  "details": [],
+  "image": "/img/keyword/Focus.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_17_2_1",
+     "SK_17_2_2",
+     "SK_17_2_3",
+     "SK_17_2_4",
+     "SK_17_2_5",
+     "SK_17_4_1",
+     "SK_17_4_2",
+     "SK_17_4_3",
+     "SK_17_4_4",
+     "SK_17_4_5",
+     "SK_17_7_1",
+     "SK_17_7_2",
+     "SK_17_7_3",
+     "SK_17_7_4",
+     "SK_17_7_5",
+     "SK_17_11_1",
+     "SK_17_11_2",
+     "SK_17_11_3",
+     "SK_17_11_4",
+     "SK_17_11_5",
+     "SK_17_14_1",
+     "SK_17_14_2",
+     "SK_17_14_3",
+     "SK_17_14_4",
+     "SK_17_14_5",
+     "SK_17_15_2",
+     "SK_17_15_3",
+     "SK_17_15_4",
+     "SK_17_15_5",
+     "SK_17_15_6",
+     "SK_17_20_1",
+     "SK_17_20_2",
+     "SK_17_20_3",
+     "SK_17_20_4",
+     "SK_17_20_5"
+    ],
+    "images": [
+     "/img/cards/SK_17_2_1.webp",
+     "/img/cards/SK_17_2_2.webp",
+     "/img/cards/SK_17_2_3.webp",
+     "/img/cards/SK_17_2_4.webp",
+     "/img/cards/SK_17_2_5.webp",
+     "/img/cards/SK_17_4_1.webp",
+     "/img/cards/SK_17_4_2.webp",
+     "/img/cards/SK_17_4_3.webp",
+     "/img/cards/SK_17_4_4.webp",
+     "/img/cards/SK_17_4_5.webp",
+     "/img/cards/SK_17_7_1.webp",
+     "/img/cards/SK_17_7_2.webp",
+     "/img/cards/SK_17_7_3.webp",
+     "/img/cards/SK_17_7_4.webp",
+     "/img/cards/SK_17_7_5.webp",
+     "/img/cards/SK_17_11_1.webp",
+     "/img/cards/SK_17_11_2.webp",
+     "/img/cards/SK_17_11_3.webp",
+     "/img/cards/SK_17_11_4.webp",
+     "/img/cards/SK_17_11_5.webp",
+     "/img/cards/SK_17_14_1.webp",
+     "/img/cards/SK_17_14_2.webp",
+     "/img/cards/SK_17_14_3.webp",
+     "/img/cards/SK_17_14_4.webp",
+     "/img/cards/SK_17_14_5.webp",
+     "/img/cards/SK_17_15_2.webp",
+     "/img/cards/SK_17_15_3.webp",
+     "/img/cards/SK_17_15_4.webp",
+     "/img/cards/SK_17_15_5.webp",
+     "/img/cards/SK_17_15_6.webp",
+     "/img/cards/SK_17_20_1.webp",
+     "/img/cards/SK_17_20_2.webp",
+     "/img/cards/SK_17_20_3.webp",
+     "/img/cards/SK_17_20_4.webp",
+     "/img/cards/SK_17_20_5.webp"
+    ],
+    "text": ""
+   }
+  ],
+  "supporting": [],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Focus"
+ },
+ {
+  "name": "Mend",
+  "slug": "mend",
+  "text": "If this unit's HP is below half, remove its negative status effects, then restore its HP to full and remove Mend.",
+  "details": [],
+  "image": "/img/keyword/Mend.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_17_15_4"
+    ],
+    "images": [
+     "/img/cards/SK_17_15_4.webp"
+    ],
+    "text": ""
+   }
+  ],
+  "supporting": [],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Mend"
+ },
+ {
+  "name": "Piercing",
+  "slug": "piercing",
+  "text": "When attacking, this unit deals its damage to enemies in its target's column.",
+  "details": [],
+  "image": "/img/keyword/Piercing.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_17_15_3",
+     "SK_17_15_6",
+     "SK_17_16_3",
+     "SK_17_16_4",
+     "SK_17_16_5",
+     "SK_17_18_2"
+    ],
+    "images": [
+     "/img/cards/SK_17_15_3.webp",
+     "/img/cards/SK_17_15_6.webp",
+     "/img/cards/SK_17_16_3.webp",
+     "/img/cards/SK_17_16_4.webp",
+     "/img/cards/SK_17_16_5.webp",
+     "/img/cards/SK_17_18_2.webp"
+    ],
+    "text": ""
+   }
+  ],
+  "supporting": [],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Piercing"
+ },
+ {
+  "name": "Slay (X)",
+  "slug": "slay",
+  "text": "Something happens when this unit kills X enemies.",
+  "details": [],
+  "image": "/img/keyword/Slay.webp",
+  "usage": [
+   {
+    "cardIds": [
+     "SK_1_10_6",
+     "SK_1_12_7",
+     "SK_1_16_6"
+    ],
+    "images": [
+     "/img/cards/SK_1_10_6.webp",
+     "/img/cards/SK_1_12_7.webp",
+     "/img/cards/SK_1_16_6.webp"
+    ],
+    "text": ""
+   }
+  ],
+  "supporting": [
+   {
+    "cardIds": [
+     "SK_1_9_6",
+     "SK_1_8_6"
+    ],
+    "images": [
+     "/img/cards/SK_1_9_6.webp",
+     "/img/cards/SK_1_8_6.webp"
+    ],
+    "text": ""
+   }
+  ],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Slay%20%28X%29"
+ },
+ {
+  "name": "MegaMods",
+  "slug": "megamods",
+  "text": "This unit can be attached to a Gnome (does not count as a Module).",
+  "details": [],
+  "image": null,
+  "usage": [],
+  "supporting": [],
+  "source": "official",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/MegaMods",
+  "modules": [
+   {
+    "title": "Tier 1 MegaMods",
+    "images": [
+     "/img/cards/M_MD_4.webp",
+     "/img/cards/M_MD_4_Gold.webp"
+    ]
+   },
+   {
+    "title": "Tier 2 MegaMods",
+    "images": [
+     "/img/cards/M_MD_3.webp",
+     "/img/cards/M_MD_3_Gold.webp"
+    ]
+   },
+   {
+    "title": "Tier 3 MegaMods",
+    "images": [
+     "/img/cards/M_MD_1.webp",
+     "/img/cards/M_MD_1_Gold.webp"
+    ]
+   },
+   {
+    "title": "Tier 4 MegaMods",
+    "images": [
+     "/img/cards/M_MD_5.webp",
+     "/img/cards/M_MD_5_Gold.webp",
+     "/img/cards/M_MD_6.webp",
+     "/img/cards/M_MD_6_Gold.webp",
+     "/img/cards/M_MD_8.webp",
+     "/img/cards/M_MD_8_Gold.webp"
+    ]
+   },
+   {
+    "title": "Tier 5 MegaMods",
+    "images": [
+     "/img/cards/M_MD_2.webp",
+     "/img/cards/M_MD_2_Gold.webp",
+     "/img/cards/M_MD_7.webp",
+     "/img/cards/M_MD_7_Gold.webp",
+     "/img/cards/M_MD_9.webp",
+     "/img/cards/M_MD_9_Gold.webp"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Double Strike",
+  "slug": "double-strike",
+  "text": "Not an official keyword. The official card data tags Saya's Chosen (SK_7_18_3) with \"Double Strike\", but no keyword entry of that name exists and the card's own text starts with \"Multistrike.\" Our reading: it is Multistrike under an old label.",
+  "details": [],
+  "image": null,
+  "usage": [
+   {
+    "cardIds": [
+     "SK_7_18_3"
+    ],
+    "images": [
+     "/img/cards/SK_7_18_3.webp"
+    ],
+    "text": "Cards tagged Double Strike in the official data: Saya's Chosen."
+   }
+  ],
+  "supporting": [],
+  "source": "card-data",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/cards"
+ },
+ {
+  "name": "Brew",
+  "slug": "brew",
+  "text": "Not an official keyword: a spell that Barmund's Dwarves hand out. Brew reads \"Give a unit +1/+1.\" and Splash-Brew reads \"Give an ally a Brew that splashes twice.\" A unit's Cheers ability triggers when a Brew is played on it (official Cheers keyword).",
+  "details": [],
+  "image": null,
+  "usage": [
+   {
+    "cardIds": [
+     "SK_10_9_6",
+     "Spell_Brew",
+     "Spell_Brew_Splash"
+    ],
+    "images": [
+     "/img/cards/SK_10_9_6.webp",
+     "/img/cards/Spell_Brew.webp",
+     "/img/cards/Spell_Brew_Splash.webp"
+    ],
+    "text": "Cards tagged Brew in the official data: Drifting Grifter, Brew, Splash-Brew."
+   }
+  ],
+  "supporting": [],
+  "source": "card-data",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/cards"
+ },
+ {
+  "name": "Recall",
+  "slug": "recall",
+  "text": "Not an official keyword: a spell. Recall reads \"Return an Elf to your hand.\" Roni's Recalling Everglow and Echo Weaver create it. A returned Elf can be played again, so its Play ability triggers again.",
+  "details": [],
+  "image": null,
+  "usage": [
+   {
+    "cardIds": [
+     "Spell_Recall"
+    ],
+    "images": [
+     "/img/cards/Spell_Recall.webp"
+    ],
+    "text": "Cards tagged Recall in the official data: Recall."
+   }
+  ],
+  "supporting": [],
+  "source": "card-data",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/cards"
+ },
+ {
+  "name": "Trap",
+  "slug": "trap",
+  "text": "Not an official keyword: a card-data tag on one Toxic Trap record (Trap_2_2). Traps are Fiddle's Goblin summons: Tumbler Trap, Toxic Trap, Booby Trap and Flinger Trap. Goblin abilities summon them (for example \"summon a Toxic Trap\"), and each has its own Death or Ambush effect.",
+  "details": [],
+  "image": null,
+  "usage": [
+   {
+    "cardIds": [
+     "Trap_2_2"
+    ],
+    "images": [],
+    "text": "Cards tagged Trap in the official data: Toxic Trap."
+   }
+  ],
+  "supporting": [],
+  "source": "card-data",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/cards"
+ }
+]

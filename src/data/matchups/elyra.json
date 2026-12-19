@@ -1,0 +1,457 @@
+{
+  "dealer": "elyra",
+  "vs": [
+    {
+      "opponent": "thunk",
+      "score": -1,
+      "verdict": "Unfavored",
+      "why": "Thunk's growth starts at Tier 2. Whetstone Armsbearer reads 'Play: Give your Orcs +4/+4 permanently and increase this by +3/+3 everywhere', and Uruk Captain (Tier 3) reads 'Taunt. Kickstart: Give Orc allies in my row Multistrike and Rage'. Elyra's main payoff, Harmonic Astrolabe, only arrives at Tier 4. Until then Elyra's Focus bodies are tiny: Synchronized Magister 2/1, Relentless Spellwhip 4/1, Elixir-Master Potioneer 3/1 and Spellweaver Beatrix 4/4. Farshot Volley ('Attack: Deal 6 DMG to units in the back row') is ability damage, so column shielding does not stop it, and it clears that back row. Each Multistrike swing gets a separate hit, so the first one strips Riposting Timebender's Barrier. Overwhelming Kaz ('Attack: Reduce my target's HP by half') and Breathstealer's Overwhelm punish a single Starbound Zephyr or Recursive Fizzlewick carry. Elyra does have real answers. Piercing ('deals its damage to enemies in its target's column') on a swing into the Taunt Captain also hits the Tul'Rag behind it. Once Harmonic is online, its End Turn '+10/+10, repeated for each unique Focus Spell' to every unit outgrows Armsbearer stacks that only reach Orcs. Thunk takes the early hearts and points. This mirrors Thunk's +1.",
+      "howToWin": [
+        "Don't spend Tiers 1-3 on tempo you can't win. Take Sage Bubo ('End Turn: Reduce the cost of your next Shop refresh and upgrade by 1') and cheap Focus units, and make the Tier 4 upgrade on schedule for Harmonic Astrolabe. Losing a Group round early is cheaper than reaching Tier 4 late.",
+        "Your engine runs in the Recruit Phase. A Focus unit that dies in combat still gives its spell at the next Start Turn. Only the combat payoffs have to survive: Spellweaver Beatrix's Attack trigger, Steadfast Auraweaver and Warped Timebender.",
+        "One Harmonic End Turn with 3-4 unique casts gives +40/+40 or +50/+50 to every unit. That lifts your 1-HP Focus bodies out of Farshot Volley's 6-DMG range, so make that turn first and buy fragile combat payoffs after it.",
+        "Spread your stats with Harmonic Astrolabe and Spellweaver Beatrix instead of one Starbound or Recursive carry. Overwhelming Kaz halves the HP of one target, which hurts a single carry most.",
+        "Put Titanic Talos's Focus Spell ('Piercing and \"Kickstart: Double my DMG\"') or Moonlit Strix's Piercing on your best attacker. The Taunt Uruk Captain draws the swing, and Piercing then hits the Tul'Rag or Kaz in the column behind it."
+      ],
+      "positioning": "Farshot Volley hits every back-row unit, so until Harmonic has given your units HP, keep Spellweaver Beatrix (4/4) out of the back row and park the sturdier bodies there (Harmonic Astrolabe 7/7, a Strix 6/9). Put a Taunt (Monolithic Talos, Archmagus Fizzlewick) in front to absorb Kaz's swings, and put the Piercer in slot 1 or 2 so it swings before Thunk's back row acts.",
+      "threats": ["Whetstone Armsbearer", "Uruk Captain", "Farshot Volley", "Two-Time Kaz", "Overwhelming Kaz", "Tyrranical Tul'Rag", "Taskmaster Tul'Rag", "Breathstealer"],
+      "tech": ["Harmonic Astrolabe", "Sage Bubo", "Monolithic Talos", "Titanic Talos", "Moonlit Strix", "Spellweaver Beatrix", "Rune Pouch"]
+    },
+    {
+      "opponent": "roni",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Both dealers bank permanent stats in the Recruit Phase and both are choked by the 6-card hand. Roni has Recurring Archivist ('End Turn: Give allies +6/+4 for each Combo triggered this turn'), Faelan Twinspell ('+7/+5 permanently' per Combo) and Unifying Swordmaster at Tier 4. Elyra answers with Harmonic Astrolabe at the same tier. Roni has the earlier pressure: Windstrike Grandmaster (Tier 2) gives its row '+4/+4 and Multistrike'. In combat, Roni's defence is Barrier (Oakheart Warden: 'Attack: Give 2 different allies Barrier') and Ranged back-row carries. Elyra's Piercing hits the front Barrier unit and the carry behind it in one swing. Overseer Strix ('Attack: Deal (2) DMG to my target') fires the moment before it attacks, which removes the target's Barrier so the swing itself lands. Roni's best tech against Elyra is Quickshot Archer ('When an enemy unit is summoned, I attack it immediately', Ranged, 5 uses). It shoots Astral Zephyr's Kickstart copy and every Triggered Doggo from Scribe spells. Aerion Cloudscale gives a Ranged unit Flying to reach Spellweaver Beatrix. Even, matching Roni's 0.",
+      "howToWin": [
+        "Don't take the Astral Zephyr copy line or the Scribe Doggo lines while Quickshot Archer is on Roni's board, because every summoned copy or Doggo gets shot on arrival. Scale with Harmonic Astrolabe, Spellweaver Beatrix or Recursive Fizzlewick instead.",
+        "Take Overseer Strix or a Piercing Strix as your Strix version. The Overseer's pre-attack ping strips a Barrier, and a Piercing swing pops two Barriers at once.",
+        "Roni's early Grandmaster row beats your Tier 1-3 board. Save Coins and Focus units for the Tier 4 Harmonic turn rather than chasing Group points with fragile bodies.",
+        "Count your hand. Roni's Recall loops and your Focus Spells both overflow at 6 cards. Cast or Sell before Start Turn so no Focus Spell is destroyed."
+      ],
+      "positioning": "Flying must deal with Taunt units first, so keep Monolithic Talos or Archmagus Fizzlewick on the board to soak an Aerion Cloudscale-Flying carry. Put the Piercer or Overseer Strix in slot 1 or 2 so it swings early into Oakheart Warden's Barrier row, and keep Spellweaver Beatrix in the back, behind a sturdy front unit in her column.",
+      "threats": ["Windstrike Grandmaster", "Oakheart Warden", "Quickshot Archer", "Unifying Swordmaster", "Recurring Archivist", "Faelan Twinspell", "Aerion Cloudscale"],
+      "tech": ["Overseer Strix", "Moonlit Strix", "Harmonic Astrolabe", "Monolithic Talos", "Archmagus Fizzlewick", "Dean Crystallos"]
+    },
+    {
+      "opponent": "jingle_jack",
+      "score": 0,
+      "verdict": "Even",
+      "why": "This is a neutral-heavy board. Its permanent growth is flat per turn: Sovereign Shakka gives 'different allies +4/+4 for each different faction on the board' at End Turn, and Warhorses add more on sells. Harmonic Astrolabe's '+10/+10, repeated for each unique Focus Spell' to every unit overtakes that from Tier 4. But the neutral pool is full of tools aimed at Elyra's weak points. Deadly Joke ('Death: Destroy the enemy that killed me') and Plagiarized Joke ('Summon an exact copy of the different unit that killed me') punish a single Starbound or Recursive Fizzlewick carry. Vengeful Shakka ('Kickstart: Steal Taunt from all enemy units') takes the Taunt from Monolithic Talos, Archmagus Fizzlewick and Binder Ambrose, which opens your back row. Getova Here ('Kickstart: Enemy units swap rows') drags Spellweaver Beatrix (4/4) to the front. Elyra's Piercing hits a front unit and the 12/4 Double-Trouble Bjorn or the Shakka behind it in one swing. The neutral side also has the better economy and is weak before Tier 5, which is Elyra's Tier 4 window. Even, matching Jingle Jack's 0.",
+      "howToWin": [
+        "Spread stats instead of building one carry. Harmonic Astrolabe and Spellweaver Beatrix put the value on every unit, so Deadly Joke or Plagiarized Joke takes out one body, not the whole board.",
+        "If you do build a carry, make Astral Zephyr's Kickstart copy the expendable one. Losing the copy to Deadly Joke costs nothing permanent.",
+        "Vengeful Shakka steals Taunt at Kickstart, so don't count on Taunt to protect a back-row payoff. Rune Pouch ('Kickstart: Give Mend to 3 allies') and raw HP from Harmonic are what keep Spellweaver Beatrix alive to her Attack.",
+        "Hit the Tier 4 Harmonic turn before the neutral Tier 5 pieces (Bjorn, Sovereign Shakka) land. The neutral board is weakest in the middle game."
+      ],
+      "positioning": "If Getova Here is in their lineup, your rows swap at Kickstart: put the sturdier units in the back row so they end up in front, and the payoffs in front so they end up behind. Otherwise keep the Piercer in slot 1 or 2 so its swing into the front row also reaches Bjorn or Shakka in the column behind.",
+      "threats": ["Deadly Joke", "Plagiarized Joke", "Vengeful Shakka", "Getova Here", "Double-Trouble Bjorn", "Sovereign Shakka", "Honest Fellow"],
+      "tech": ["Harmonic Astrolabe", "Spellweaver Beatrix", "Astral Zephyr", "Moonlit Strix", "Overseer Strix", "Rune Pouch"]
+    },
+    {
+      "opponent": "barmund",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Both dealers are greedy Recruit-Phase scalers with almost no combat disruption, and both come online at Tier 4: Barmund's Unions and Elyra's Harmonic Astrolabe. Barmund's engine is Cheerer's Union ('When you trigger a Cheers ability, give your units +5/+5'; golden +10/+10), fed by Toastmaster Thorim ('Your Brews played from hand are played twice'), Gunnar Copperhammer ('Play and End Turn: Give 2 Brews to all your units') and Brew-Mammy Boima. Its golden ceiling is at least as high as Harmonic's '(N+1) x +10/+10'. In combat, Barmund walls up with Taunt and Barrier: Grand Vaultkeeper (Taunt), Ruffled Rock Bouncer (Barrier) and Skab's Shield ('Kickstart: Give a random ally Barrier', 3 uses). Elyra breaks those walls well. A Piercing swing pops the front Barrier and damages the unit behind it, and Overseer Strix's pre-attack ping removes a Barrier before the hit. Barmund in turn spills damage with Overwhelm (AWOL Warcrier's Cheers gives a Dwarf '+15 DMG and Overwhelm'; Dromlim Smash). The spill lands on a random enemy, including Elyra's back-row payoffs. Even.",
+      "howToWin": [
+        "This is a race between two economies. Bank Coins with Sage Bubo or Professor Cogglethorp and get Harmonic Astrolabe with 4 unique Focus units by turn 6-7, before Toastmaster and Copperhammer (Tier 5) multiply the Brews.",
+        "Bring a Barrier breaker: Overseer Strix as your Strix version, or Titanic or Ominous Talos's Piercing Focus Spell on a big attacker. Barmund's Skab's Shield and Rock Bouncers waste single, non-Piercing hits.",
+        "Make the stats permanent and wide. Spellweaver Beatrix's 'Kickstart and Attack: +6/+6 permanently' grows the board during combat too, while Barmund's AWOL Warcrier buff is 'until next turn'.",
+        "Keep Rune Pouch for the Final Stage, since Overwhelm spill picks random targets and Mend gives your payoffs a second life."
+      ],
+      "positioning": "Barmund's Taunt Vaultkeeper draws your swings, so the unit in the column behind it takes your Piercing damage. Put Piercers and Overseer Strix in slots 1-3 so they attack early. Spread fragile payoffs across columns, since Overwhelm spill is random and can't be positioned against.",
+      "threats": ["Cheerer's Union", "Toastmaster Thorim", "Gunnar Copperhammer", "Brew-Mammy Boima", "AWOL Warcrier", "Dromlim Smash", "Skab's Shield", "Grand Vaultkeeper"],
+      "tech": ["Harmonic Astrolabe", "Overseer Strix", "Titanic Talos", "Moonlit Strix", "Spellweaver Beatrix", "Rune Pouch"]
+    },
+    {
+      "opponent": "gorm",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Gorm's Survive engine comes online at Tier 4, the same tier as Harmonic Astrolabe. Volley Yeti Huckster ('Kickstart and Attack: Trigger all Survive abilities of your units') with Rhino Ravager ('+6 DMG permanently for each ally with Survive') puts permanent DMG on the whole board before the first swing. Every Elyra attack that fails to kill a Gorm unit is another Survive (Peerless Protector '+4/+4 permanently to different allies'). Frostbite ('DMG is reduced by its DMG until it Attacks or takes damage') targets Elyra's carries: Shamrock Hitman hits 'the strongest unit of both sides', and Hailwing Zenith hits 3 random enemies. Elyra's main gains don't come from attacks, though. Harmonic Astrolabe pays at End Turn in the shop, and Spellweaver Beatrix's Kickstart payout lands before anyone swings, so Frostbite can't stop either. Gorm's standard layout also suits Piercing. Cold as Ice Queen (Barrier, Taunt, 5/2) draws the attack, and Piercing then also damages the Volley Yeti Huckster (8/4) sitting behind her. The Queen's Barrier only protects the Queen. Even.",
+      "howToWin": [
+        "Prefer few big hits over many small ones. Titanic Talos's Focus Spell ('Kickstart: Double my DMG') on Lightweaver Ambrose kills Gorm units outright instead of feeding Survive with swings that leave them alive.",
+        "Kill Volley Yeti Huckster before its own attack, because its Attack re-triggers every Survive. Piercing through the Taunt Queen's column is the easiest way to reach it.",
+        "Don't put everything on one carry. Shamrock Hitman Frostbites your strongest unit at Kickstart, and Hailwing Zenith Frostbites 3 more. A spread Harmonic board loses less to that than a single Starbound carry.",
+        "Win the Recruit Phase. Gorm's Survive gains are permanent too, so match them with Harmonic plus Spellweaver Beatrix rather than combat-only spells (Everblooming Herbalist, Spellwhip Charmer)."
+      ],
+      "positioning": "Put Moonlit Strix, Lightweaver Ambrose or a Titanic-buffed attacker in slots 1-2 so they swing early, while Volley is still alive behind the Taunt Queen. Cael Splitshot's Cleave hits the target's neighbours in the same row, so don't put two fragile payoffs side by side.",
+      "threats": ["Volley Yeti Huckster", "Rhino Ravager", "Cold as Ice Queen", "Peerless Protector", "Hailwing Zenith", "Shamrock Hitman", "Glacial Gains: Warcry", "Cael Splitshot"],
+      "tech": ["Moonlit Strix", "Lightweaver Ambrose", "Titanic Talos", "Harmonic Astrolabe", "Spellweaver Beatrix", "Overseer Strix"]
+    },
+    {
+      "opponent": "saya",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Saya also banks permanent stats every fight, even fights it loses. Shuriken Savant reads 'When a Ninja is summoned in combat, give allies +6/+6 permanently', and Nightclaw Posse gives '+8/+8 to your units ... for each Ninja you summoned last combat'. Elyra's Piercing kills two units per swing, but that partly helps Saya. Waylayer Lotus ('Kickstart and Death: Summon a Ninja with Ambush') and Straw Hat Outcast ('Death: Summon a Ninja with Ambush') turn Saya's deaths into summons, and the kills open the free slots those summons need. In Elyra's favour, Saya's payoffs are fragile back-row bodies (Savant 8/4, Iron-Grip Ambushido 5/4), and Piercing reaches them behind Saya's Taunt Kabukingpin. Rin Shadowstrike gives the back-right unit Stealth. Stealth stops targeting but not splash or ability damage, and Piercing column damage should reach it the same way (not confirmed in testing). Both decks peak late and both fight the 6-card hand. Even.",
+      "howToWin": [
+        "Kill Shuriken Savant first. It sits in the back row, and a Piercing swing into the Taunt in front of it hits it. Every turn it lives adds a permanent stack.",
+        "Reach your Harmonic Astrolabe turn at Tier 4. Saya peaks at Tier 5 with Nightclaw Posse and Saya's Fist, so your Group Stage window is turns 6-8.",
+        "Spellweaver Beatrix's Kickstart payout is permanent and fires before Saya's Ambush chain, so you match Saya's per-combat growth even in a lost fight.",
+        "Your Astral Zephyr copy also needs a free slot. On a full board neither side gets its summons, so don't leave slots open just for the copy."
+      ],
+      "positioning": "Put the Piercer in slots 1-3 so it swings into Saya's front row early, while Savant and Iron-Grip are still alive behind it. Put a Taunt (Monolithic Talos) in front of Spellweaver Beatrix, because Saya's summons attack with First Strike from Waylayer Lotus.",
+      "threats": ["Shuriken Savant", "Nightclaw Posse", "Waylayer Lotus", "Saya's Fist", "Iron-Grip Ambushido", "Whirling Raijin", "Kunoichi Twinblade", "Rin Shadowstrike"],
+      "tech": ["Moonlit Strix", "Lightweaver Ambrose", "Harmonic Astrolabe", "Spellweaver Beatrix", "Monolithic Talos", "Overseer Strix"]
+    },
+    {
+      "opponent": "tuck",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "Both dealers peak late, but Elyra spikes a tier earlier. Harmonic Astrolabe (Tier 4) starts giving '+10/+10, repeated for each unique Focus Spell' to every unit before Tuck's Tier 5 core arrives: Admiral Booty Bill ('When an ally's Plunder ability is triggered, give your units +3/+3 permanently'), Bodacious Booty and Staycation Leviathan. Tuck's engine pieces are low-HP back-row units (Bill 4/7, Seismic Titan 9/3). Tuck fronts them with Taunt (Cursed Bounty Board), and Piercing then damages whatever stands behind that Taunt. Tuck's tools against Elyra are Seismic Titan ('Attack: Deal my DMG randomly split across enemy units in the back row'), which can kill Spellweaver Beatrix before her Attack, and Bounty damage (Zahara Deadshot 'Deal my DMG to all enemies with a Bounty'). Sun-Kissed Seraphine's Treasure opens need no attack, so they keep scaling Tuck even while it loses. Favoured, mirroring Tuck's -1.",
+      "howToWin": [
+        "Use your Tier 4 timing. Make the Harmonic Astrolabe turn at 6-7 and take Group points before Bill and Bodacious come online.",
+        "Kill the back-row engine through Piercing. Moonlit Strix or Lightweaver Ambrose swinging into the Taunt Bounty Board also hits the Bill or Sun-Kissed behind it.",
+        "Seismic Titan's split damage targets the back row, so give Spellweaver Beatrix HP first. Monolithic Talos's '+20 HP and Mend' Focus Spell on her makes her survive to her Attack payout.",
+        "In the Final Stage, keep growing with permanent pieces (Harmonic, Spellweaver, Core-Crystal Astrolabe). Bill's Plunder stacks are permanent and they don't stop."
+      ],
+      "positioning": "Piercer in slot 1 or 2 so it swings early into the front-row Taunt, with Bill behind it. Keep Spellweaver Beatrix in the back row only once she has enough HP to survive Seismic Titan's split; until then she is safer in the front row next to a Taunt unit.",
+      "threats": ["Admiral Booty Bill", "Bodacious Booty", "Sun-Kissed Seraphine", "Staycation Leviathan", "Seismic Titan", "Zahara Deadshot", "Astute Dynamax"],
+      "tech": ["Harmonic Astrolabe", "Moonlit Strix", "Lightweaver Ambrose", "Titanic Talos", "Monolithic Talos", "Spellweaver Beatrix"]
+    },
+    {
+      "opponent": "brimlet",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "Brimlet's real payoffs are all Tier 5: Mild Gorgon Zola ('When a unit is discarded, give your units +6/+6'), Balrock the Fallen and MVP Lucifair. That leaves Brimlet weak before turns 7-8. Harmonic Astrolabe is Tier 4, so Elyra is scaling a full tier earlier and takes the Group Stage race. Brimlet's combat-discard line gives big in-fight numbers: Ankle-Breaker Bullish ('If it was in combat, give your units +10/+10 and summon me') is fired by MVP Lucifair, Tourney Host Hell Bloom or Maestro Soulflame. Those gains are not marked permanent, and the summons need free board slots. Elyra's growth (Harmonic at End Turn, Spellweaver Beatrix's '+6/+6 permanently') stays after every fight. Brimlet's best counterplay is Cleaving Cerberus's Cleave, which hits a whole row of Elyra's small early bodies. Its late ceiling is also real: golden Mild Gorgon Zola gives +12/+12 per discard. Favoured on tempo; the Final Stage is closer.",
+      "howToWin": [
+        "Make your Tier 4 Harmonic turn before Brimlet reaches Tier 5, and take Group points while its board is still Fading fodder.",
+        "Maestro Soulflame is a Taunt, and killing it fires its Death ('Give all units in your hand +4/+4 ... then discard them'), and that combat discard is what summons Ankle-Breaker Bullish. You can't avoid hitting it, so make sure your board can win through that burst: wide Harmonic stats, not one carry.",
+        "Mild Gorgon Zola sits in the back row as a 9/6. A Piercing swing into the front unit of its column, or Overseer Strix's tripled ping, removes it before Brimlet's next discard turn.",
+        "In the Final Stage, keep the permanent stack growing every turn: Harmonic, Spellweaver, Core-Crystal on your carry. Brimlet's per-turn shop discards are permanent too."
+      ],
+      "positioning": "Against Cleaving Cerberus, don't put two fragile payoffs side by side in one row (Cleave hits both neighbours of the target). Put the Piercer in slots 1-3 so it swings into the column with Mild Gorgon Zola or MVP Lucifair behind.",
+      "threats": ["Mild Gorgon Zola", "Balrock the Fallen", "MVP Lucifair", "Ankle-Breaker Bullish", "Maestro Soulflame", "Fangirl Gorgon Zola", "Cleaving Cerberus"],
+      "tech": ["Harmonic Astrolabe", "Moonlit Strix", "Overseer Strix", "Spellweaver Beatrix", "Beatrix's Decree", "Tome of Wisdom"]
+    },
+    {
+      "opponent": "mimi",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Mimi also scales permanently from Tier 4-5. Wrenching Outmaneuver reads 'When you give a Module to a Gnome, give Gnomes +2/+2 permanently', and Bro Over 9000 gives a big Kickstart spike (each unit +4/+4 per Module, combat-only). Elyra's Piercing and big hits work against Mimi's wide board of 1-HP Linked tokens and reach the back-row Ongoing payoffs (Watts the Freak 6/2, Wrenching Outmaneuver 6/5) behind the front line. But Link ('When a Gnome ally takes damage, allies with Link split the damage instead') spreads each hit over the tokens. Each Linked death pays Watts the Freak ('+3/+3 permanently' to Gnomes), and Timely Deliverer pays '+2/+2 permanently ... for each Gnome ally' on its death. So killing Mimi's board also grows it. Aegis Wall-o-matic (Link, Barrier, Revive) soaks the first hits. Mimi's payoffs only count Gnomes, while Harmonic Astrolabe counts all your units. Even.",
+      "howToWin": [
+        "Target the Ongoing payoffs, not the tokens. Watts the Freak and Wrenching Outmaneuver sit in the back row, and Piercing through their column kills them before the Linked deaths pay out.",
+        "Overseer Strix's pre-attack ping strips Aegis Wall-o-matic's Barrier so the swing itself lands.",
+        "Bro Over 9000's buff is combat-only, so keep pace with permanent sources. Harmonic Astrolabe plus Spellweaver Beatrix wins the long Final Stage series.",
+        "Hit your Tier 4 window. Mimi's early turns are weak too, but Madcap Earthshaker and Captain Sparks McFly give it tempo by Tier 2-3."
+      ],
+      "positioning": "Put Piercers in slots 1-3 so they swing into the Gnome front while Watts the Freak is still alive behind it. Keep a Taunt (Archmagus Fizzlewick or Monolithic Talos) in front of Spellweaver Beatrix to absorb Bro Over 9000's buffed swings.",
+      "threats": ["Wrenching Outmaneuver", "Bro Over 9000", "Watts the Freak", "Timely Deliverer", "Botsitter Legion", "Aegis Wall-o-matic", "Ho-Ho-Bro 9000"],
+      "tech": ["Moonlit Strix", "Lightweaver Ambrose", "Overseer Strix", "Harmonic Astrolabe", "Spellweaver Beatrix", "Archmagus Fizzlewick"]
+    },
+    {
+      "opponent": "xochi",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "Xochi's finishers count sacrifices 'this game'. Crimson Tonalli reads 'Kickstart: Give your units +10/+10 for each unit you sacrificed this game', and Beach Bod Chalchi gives '+3/+3 for every unit sacrificed this game' at Start Turn. Both are weak before about 5 sacrifices, and Xochi's early bodies are 2/3-4/3. Harmonic Astrolabe pays '+10/+10, repeated per unique Focus Spell' to every unit from the turn it lands, so Elyra pulls ahead in the middle game. Xochi's ongoing payoffs are back-row bodies: Floating Ghost Stepper (2/3), Playday Oracle. Crimson Tonalli has Taunt, so Elyra's swings go into it, and Piercing then damages the unit in the column behind. Xochi's single-carry option, Starbound Ruler ('When a unit is sacrificed, give me its stats'), is exactly what Overseer Strix's tripled ping kills. Xochi still scales without a cap late (Tonatiuh Paragon 25/25 and Guardians), so the edge is timing, not a lock.",
+      "howToWin": [
+        "Take Group points from turn 6. Make the Harmonic Astrolabe turn while Xochi's sacrifice counters are still low.",
+        "Kill Floating Ghost Stepper and Playday Oracle through Piercing. They sit behind the Taunt front that your attacks are forced into.",
+        "Against a Starbound or Bloodthirsty Ruler carry, take Overseer Strix: every Focus, Keyword or Coin spell cast that turn triples its ping.",
+        "Blood Bond (Crimson Tonalli's Death, Acolmiztli units) spreads damage between your bonded units. Big HP from Harmonic absorbs it better than many small bodies."
+      ],
+      "positioning": "Piercer in slot 1 or 2, swinging early into the Taunt Crimson Tonalli column with the back-row Ghost Stepper or Oracle behind it. Spread your fragile payoffs across different columns so the Blood Bond spread doesn't chain them.",
+      "threats": ["Crimson Tonalli", "Beach Bod Chalchi", "Playday Oracle", "Tonatiuh Paragon", "Starbound Ruler", "Floating Ghost Stepper", "Acolmiztli Bloodblade"],
+      "tech": ["Harmonic Astrolabe", "Moonlit Strix", "Overseer Strix", "Titanic Talos", "Spellweaver Beatrix", "Monolithic Talos"]
+    },
+    {
+      "opponent": "gulfang",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Gulfang has more of the tools Elyra fears than any other dealer. Engulfing Menace and Echoing Menace have Flying and aim at Elyra's back-row payoffs. Maws Capture 'the enemy opposite to me' at Kickstart, and Roosted Maw adds 'Hurt: Deal 50 DMG to the captured unit'. Surging Chaos has Cleave and 'always target[s] the middle unit (Ignoring keywords)', so it hits a whole row through Taunt. But Gulfang's devour payoffs are Tier 5 (Overcharged Voltara: 'End Turn: Give your units +11/+11 for each unit devoured this turn'), and it is weak in Group turns 3-6. That is Elyra's Harmonic Astrolabe window at Tier 4. Gulfang's lean-board line (Lonewing Alpha, Voltara the Cyclone, the Drakeheart relic that doubles the last unit) puts everything on one or two carries. That suits Overseer Strix ('Deal (2) DMG to my target', tripled for each spell cast that turn) and Piercing. Even.",
+      "howToWin": [
+        "Keep a Taunt in play. Flying must deal with enemy Taunt units first, so Monolithic Talos or Archmagus Fizzlewick protects Spellweaver Beatrix from the Menaces. Note that Surging Chaos ignores Taunt.",
+        "Feed the Maws a decoy. A Maw Captures the unit opposite it at Kickstart, so put a cheap Focus unit there (its spell already arrived at Start Turn), not Spellweaver Beatrix or your carry.",
+        "Race the feast. Make the Tier 4 Harmonic turn and take Group points before Overcharged Voltara starts giving +50/+50 or more per turn.",
+        "Against the lean board, Overseer Strix is the answer: cast 4-5 Focus or Coin spells before combat, and its first ping is 162-486 DMG."
+      ],
+      "positioning": "Surging Chaos always hits your middle slot, and its Cleave hits the neighbours, so leave a sturdy or expendable unit in slot 2 or 5 and keep payoffs on the edges. Put a Taunt in front of Spellweaver Beatrix against Flying Menaces, and a cheap Focus unit in the slot opposite their Maw.",
+      "threats": ["Overcharged Voltara", "Engulfing Menace", "Roosted Maw", "Gluttonous Maw", "Surging Chaos", "Funkadelic Noxious Drake", "Voltara the Cyclone", "Drakeheart"],
+      "tech": ["Monolithic Talos", "Archmagus Fizzlewick", "Overseer Strix", "Harmonic Astrolabe", "Moonlit Strix", "Rune Pouch"]
+    },
+    {
+      "opponent": "mortimer",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Mortimer has two answers to Elyra's carries. Bloodiest Mary ('Before this is attacked, give the attacking enemy Cursed') kills whatever swings at it, a Starbound or Recursive Fizzlewick carry included. Ungoliant-Phobia ('Attack and Death: Deal 1 DMG to all units') and Zombie Frightful Baggins strip Riposting Timebender's Barrier and kill 1-HP Focus bodies early. Elyra's multi-target damage also feeds the Zombie Hurt Ladder. Zombie Shelob Syphi reads 'When an ally Undead takes damage, give units in my row +5/+5 permanently', so a Piercing swing that damages two Undead triggers it twice. In Elyra's favour, Mortimer's banks sit in the back row (Shelob Syphi 9/6, Riptide Bulwark 6/3) behind Taunt Cursed units (Review-Bombed Summoner). A Piercing swing on the Taunt reaches them. Mortimer's Cursed units also die right after attacking, so its board thins out while Elyra's Harmonic stats keep landing every End Turn. Even.",
+      "howToWin": [
+        "Spread the stats. Bloodiest Mary Curses whatever attacks it, so a Harmonic or Spellweaver board loses one of many units instead of its only carry.",
+        "Kill Zombie Shelob Syphi first. Use Piercing into the column in front of it, because every Undead your attacks damage while it lives is more permanent stats for its row.",
+        "Get out of 1-DMG ping range quickly. One Harmonic End Turn gives every unit +10 HP or more, which makes Ungoliant-Phobia's pings irrelevant.",
+        "Revive is the counter to Bloodiest Mary's Cursed. Tempestuous Strix's Channel can give itself Revive until next turn."
+      ],
+      "positioning": "Put the Piercer in slots 1-3 to swing early into the Taunt front with Syphi or Bulwark behind it. Keep Spellweaver Beatrix behind a sturdy unit in her column so she survives to her Attack.",
+      "threats": ["Bloodiest Mary", "Zombie Shelob Syphi", "Madame Ghoulish", "Review-Bombed Summoner", "Ungoliant-Phobia", "Infesting Spider Mama", "Doyenne Ghoulish"],
+      "tech": ["Moonlit Strix", "Lightweaver Ambrose", "Harmonic Astrolabe", "Spellweaver Beatrix", "Tempestuous Strix", "Rune Pouch"]
+    },
+    {
+      "opponent": "fiddle",
+      "score": -1,
+      "verdict": "Unfavored",
+      "why": "Fiddle grows off Elyra's attacks. Heckle is 'Before an enemy attacks X times, do something', so every Elyra swing pays Delirious Duo ('+6/+3 permanently' to Fiddle's units). Rampant-Ref Dodo re-fires the Heckles, and Overhead Outrider adds '+9/+1 for every Heckle triggered last combat' at End Turn. Elyra's Multistrike sources (Lightweaver Ambrose, Warped Timebender, Attack-Mode Talos's spell) double those triggers. Fiddle's Poison Siphon then takes Elyra's biggest asset, its huge stats. Frothing Guzzler deals '2 DMG to the strongest enemy, then give it Poisoned'. Barrier blocks the 2 DMG, but the Poisoned is still applied. Glowcap Cherisher then gives Fiddle 'half the stats of a random enemy that received Poisoned last combat' every Start Turn. Elyra does have the tools Fiddle hates. Piercing clears Fiddle's 1-HP Traps two at a time and reaches the Heckle units behind them, and the Heckle units must be alive to trigger. Unfavoured, in line with Thunk's and Roni's -1.",
+      "howToWin": [
+        "Grow in the shop, not by attacking. Harmonic Astrolabe and Radiant Beatrix pay at End Turn and need no swings. Skip Attack-Mode Talos's Multistrike spell in this matchup, since each extra attack is another Heckle.",
+        "Kill the Heckle units early in the fight: Delirious Duo, After-You Straggler, Rampant-Ref Dodo. Piercing through the Trap or Taunt in front of them reaches them, and a dead Heckler pays nothing.",
+        "Keep your stats spread. Glowcap Cherisher siphons half of one unit, so a single Starbound or Recursive Fizzlewick carry hands Fiddle the most. With Harmonic stats spread out, each unit carries a smaller share.",
+        "Take Group points early if you can. Fiddle's Heckle Storm needs Tier 4-5 Legendaries, so the middle turns are your window."
+      ],
+      "positioning": "Put Piercers (Moonlit Strix, Lightweaver Ambrose) in slots 1-2 so they swing first and clear the Traps and the Hecklers behind them before Fiddle's units act. Keep the board's strongest unit in a column with a sturdy front, because Frothing Guzzler's Poisoned always goes on your strongest unit.",
+      "threats": ["Delirious Duo", "Rampant-Ref Dodo", "Overhead Outrider", "Chant-Charged Outrider", "Frothing Guzzler", "Glowcap Cherisher", "Absolute Stinker", "Apex Dodo"],
+      "tech": ["Harmonic Astrolabe", "Radiant Beatrix", "Moonlit Strix", "Lightweaver Ambrose", "Overseer Strix", "Titanic Talos"]
+    }
+  ],
+  "pairings": [
+    {
+      "partner": "barmund",
+      "rating": "A",
+      "why": "Barmund produces more spell cards than any other faction. Brews are spells (the Yule Express dealer spell's text lists Brews alongside Focus Spells as faction Spells), so every Brew that enters your hand and every Brew you cast pays Elyra's 'add a card' and 'cast a spell' payoffs. Inebriated Minstrel also hands out Taunt keyword spells, which count for Channel. Barmund's Taunt and Barrier bodies cover Elyra's fragile back row, and Elyra's 'your units' buffs (Harmonic Astrolabe, Spellweaver Beatrix) reach Dwarves.",
+      "crossCombos": [
+        {
+          "name": "Brew Card Flood",
+          "pieces": [
+            {"type": "hero", "name": "Sir Hoots"},
+            {"type": "unit", "name": "Best Brews Lee"},
+            {"type": "unit", "name": "Gainer's Union"},
+            {"type": "unit", "name": "Supreme Beatrix"},
+            {"type": "relic", "name": "Phantom Quill"}
+          ],
+          "howItWorks": [
+            "Best Brews Lee: 'Play and Start Turn: Get 3 Brews.' That is 3 cards added to your hand every turn.",
+            "Sir Hoots: 'When you cast a spell or add a card, give your units +1/+1.' Each Brew triggers it when it arrives, and again when you cast it.",
+            "Supreme Beatrix: 'When you add a card, give allies +1/+2.' Each Brew that arrives is +1/+2 to the board.",
+            "Gainer's Union: 'Give your units +3/+3 when you play a Brew from hand.' Phantom Quill: 'After you cast a spell, give a random ally +1/+2.' Each Brew also gives its own '+1/+1' to its target.",
+            "Limits: Brews are not Focus, Keyword or Coin spells, so they don't tick Channel and don't count for Harmonic Astrolabe or Spellweaver Beatrix. Your Focus Spells also arrive at Start Turn, so cast Brews immediately and keep at least one hand slot free, or new cards are destroyed at 6."
+          ]
+        },
+        {
+          "name": "Minstrel's Taunt Channel",
+          "pieces": [
+            {"type": "unit", "name": "Inebriated Minstrel"},
+            {"type": "spell", "name": "Taunt Spell"},
+            {"type": "unit", "name": "Moonlit Strix"},
+            {"type": "unit", "name": "Elixir-Master Potioneer"},
+            {"type": "keyword", "name": "Channel (X)"}
+          ],
+          "howItWorks": [
+            "Inebriated Minstrel: 'Play: Get a Taunt keyword spell and give an ally 4 Brews.'",
+            "Channel (X): 'When you cast X Focus, Keyword or Coin spells, do something.' The Taunt Spell is a Keyword spell, so it is one Channel tick.",
+            "Moonlit Strix: 'Piercing. Channel(1): Give me +12/+6 permanently.' Elixir-Master Potioneer: 'Channel(1): Give your units +3 HP.' Both pay on that tick.",
+            "Target carefully. The Taunt Spell reads 'Give a unit Taunt. If it already has Taunt, remove it.' Cast it on a unit with no Taunt, such as the Moonlit Strix itself, which then also protects your back row.",
+            "Point the Minstrel's 4 Brews at a Barmund Cheers unit so Barmund's own payoffs fire too."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "thunk",
+      "rating": "A",
+      "why": "Thunk's Costume-Winner Soothsayer doubles Attack abilities, and Elyra's best combat payoffs are Attack abilities: Spellweaver Beatrix's permanent team buff and Warped Timebender's combat casts. Elyra's Focus Spells can target any unit, so they give Thunk's carries Multistrike or Piercing. Thunk provides the early pressure and Taunt bodies (Uruk Captain) that Elyra lacks before Tier 4.",
+      "crossCombos": [
+        {
+          "name": "Beatrix in Costume",
+          "pieces": [
+            {"type": "unit", "name": "Spellweaver Beatrix"},
+            {"type": "unit", "name": "Attack-Mode Talos"},
+            {"type": "spell", "name": "Attack-Mode Talos's Focus Spell"},
+            {"type": "unit", "name": "Costume-Winner Soothsayer"}
+          ],
+          "howItWorks": [
+            "Spellweaver Beatrix: 'Kickstart and Attack: Give your units +6/+6 permanently for each Focus Spell you cast this turn.'",
+            "Attack-Mode Talos's Focus Spell: 'Give a unit Multistrike until next turn.' Cast it on Beatrix so she attacks twice.",
+            "Costume-Winner Soothsayer: 'Ongoing: Attack and Slay abilities trigger twice. (3 left!)' Both of Beatrix's Attack triggers fire twice, using 2 of the 3 charges.",
+            "With 5 casts that turn: Kickstart (+30/+30) plus 4 Attack payouts (+120/+120) gives +150/+150 permanently to every unit, Orcs included."
+          ]
+        },
+        {
+          "name": "Costumed Timebender",
+          "pieces": [
+            {"type": "unit", "name": "Warped Timebender"},
+            {"type": "unit", "name": "Costume-Winner Soothsayer"},
+            {"type": "unit", "name": "Core-Crystal Astrolabe"},
+            {"type": "unit", "name": "Moonlit Strix"}
+          ],
+          "howItWorks": [
+            "Warped Timebender: 'Multistrike. Attack: Get a random Focus Spell and cast a copy of it on an Arcanist ally.' That is 2 Attack triggers per combat.",
+            "Costume-Winner Soothsayer doubles each trigger: 4 combat casts on Arcanists, plus 4 Focus Spells in hand for next turn.",
+            "Core-Crystal Astrolabe: 'When you cast a Focus Spell on a unit, give it +10/+10 permanently.' Moonlit Strix: 'Channel(1): Give me +12/+6 permanently.' If the cast copies count as 'you cast' (the text doesn't say), each of the 4 casts pays both.",
+            "Watch the hand: 4 spells arriving mid-combat plus Start Turn Focus Spells can overflow the 6-card hand."
+          ]
+        },
+        {
+          "name": "Piercing Two-Time",
+          "pieces": [
+            {"type": "unit", "name": "Titanic Talos"},
+            {"type": "spell", "name": "Titanic Talos's Focus Spell"},
+            {"type": "unit", "name": "Two-Time Kaz"},
+            {"type": "unit", "name": "Uruk Captain"},
+            {"type": "keyword", "name": "Piercing"}
+          ],
+          "howItWorks": [
+            "Titanic Talos's Focus Spell: 'Give a unit Piercing and \"Kickstart: Double my DMG\" until next turn.' Cast it on Two-Time Kaz.",
+            "Two-Time Kaz: 'Multistrike. Attack: Double my DMG.' It starts the fight at double DMG and doubles again before each of its 2 swings.",
+            "Piercing deals that damage 'to enemies in its target's column', so each swing also hits the back-row unit behind the target.",
+            "Put Kaz in Uruk Captain's row: 'Kickstart: Give Orc allies in my row Multistrike and Rage', so Rage keeps Kaz alive through its own swings."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "mortimer",
+      "rating": "A",
+      "why": "Mortimer's Cursed units die right after attacking, so a Mortimer board produces ally deaths every combat. That fuels Elyra's Avenge caster (Riposting Timebender), and Zombie Taxman's Coin Spells feed Channel. Doyenne Ghoulish buffs any unit summoned in combat, which includes Elyra's Astral Zephyr copy and Scribe Doggos.",
+      "crossCombos": [
+        {
+          "name": "Spider Funeral Casting",
+          "pieces": [
+            {"type": "unit", "name": "Masquerading Spiders"},
+            {"type": "unit", "name": "Riposting Timebender"},
+            {"type": "unit", "name": "Core-Crystal Astrolabe"},
+            {"type": "keyword", "name": "Avenge (X)"}
+          ],
+          "howItWorks": [
+            "Masquerading Spiders: 'Cursed. Death: Summon 2 Cursed Spiders with Taunt.' Cursed means it dies right after attacking. Each spider then attacks and dies too: 3 ally deaths from one slot, if there is room for the summons.",
+            "Riposting Timebender: 'Barrier. Avenge(2): Get a Focus Spell and cast a copy of it on an Arcanist ally. (3 left!)' Every 2 deaths it sees is a combat cast, plus a spell in hand for next turn.",
+            "Core-Crystal Astrolabe gives '+10/+10 permanently' to the unit when you cast a Focus Spell on it, if the Timebender's cast copy counts as your cast (the text doesn't say). The Timebender's Barrier keeps it alive while the Spiders die."
+          ]
+        },
+        {
+          "name": "Taxman Coin Channel",
+          "pieces": [
+            {"type": "unit", "name": "Zombie Taxman"},
+            {"type": "spell", "name": "Coin Spell"},
+            {"type": "unit", "name": "Moonlit Strix"},
+            {"type": "unit", "name": "Elixir-Master Potioneer"},
+            {"type": "keyword", "name": "Channel (X)"}
+          ],
+          "howItWorks": [
+            "Zombie Taxman: 'Cursed. Death: Get a Coin Spell.' It attacks, dies, and puts a Coin Spell in your hand every combat (2 when golden).",
+            "Channel counts Focus, Keyword or Coin spells. Each Coin Spell you cast in the shop pays Moonlit Strix ('+12/+6 permanently') and Elixir-Master Potioneer ('your units +3 HP').",
+            "Coin Spells don't have Fading (only Focus Spells get it from the Focus keyword), so you can save them for the turn you need the Coins or the ticks."
+          ]
+        },
+        {
+          "name": "Doyenne's Mirror",
+          "pieces": [
+            {"type": "unit", "name": "Doyenne Ghoulish"},
+            {"type": "unit", "name": "Astral Zephyr"},
+            {"type": "unit", "name": "Erudite Scribe"},
+            {"type": "unit", "name": "Triggered Doggo"}
+          ],
+          "howItWorks": [
+            "Doyenne Ghoulish: 'When you summon a unit in combat, give it +8/+8. If there is no space gain +8/+8 permanently instead.' It reads 'a unit', not just Undead.",
+            "Astral Zephyr's spell gives your carry 'Kickstart: Summon an exact copy of me'. The copy arrives with +8/+8 more, and on a full board Doyenne grows permanently instead.",
+            "Erudite Scribe's spell gives a unit 'Death: Summon a Triggered Doggo and give it +2/+2.' Each Doggo is another +8/+8 summon."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "gulfang",
+      "rating": "B",
+      "why": "A Focus unit gives its spell 'when you play me', so once it has been played its body is spare. Gulfang's devourers turn that spare body into devour payoffs. Elyra's Tome of Wisdom adds a free Focus Arcanist every Start Turn as fodder. Hatchling Doubler's Coin Spells also feed Channel.",
+      "crossCombos": [
+        {
+          "name": "Spell First, Snack Later",
+          "pieces": [
+            {"type": "relic", "name": "Tome of Wisdom"},
+            {"type": "unit", "name": "Synchronized Magister"},
+            {"type": "unit", "name": "Offensive Disco Beast"},
+            {"type": "unit", "name": "Overcharged Voltara"},
+            {"type": "unit", "name": "Guardian Subjugator"}
+          ],
+          "howItWorks": [
+            "Tome of Wisdom: 'Start Turn: Get an Arcanist with a Focus ability. (4 left!)' Play it: Focus gives you its spell when you play it (Synchronized Magister: 'Give a unit +3/+3').",
+            "Then devour the body. Offensive Disco Beast: 'Play: Devour an ally to get a Dragon.' Devour means 'Destroy an ally and gain its stats', so a body that has had Harmonic Astrolabe buffs is a big meal.",
+            "Overcharged Voltara: 'End Turn: Give your units +11/+11 for each unit devoured this turn.' Guardian Subjugator: 'When an ally is devoured, give your Dragons +7/+7.'",
+            "Cast the Focus Spell before End Turn (it has Fading), and keep the devoured unit out of your unique-Focus plans: a devoured Focus unit is gone and gives no spell next Start Turn."
+          ]
+        },
+        {
+          "name": "Hatchling Coin Channel",
+          "pieces": [
+            {"type": "unit", "name": "Hatchling Doubler"},
+            {"type": "spell", "name": "Coin Spell"},
+            {"type": "unit", "name": "Moonlit Strix"},
+            {"type": "keyword", "name": "Channel (X)"}
+          ],
+          "howItWorks": [
+            "Hatchling Doubler: 'Play: Devour an ally. If it was a Dragon, get 2 Coin Spells.' (golden: 4).",
+            "Channel counts Coin spells, so each Coin Spell cast pays Moonlit Strix's 'Channel(1): Give me +12/+6 permanently'. Two Coin Spells are +24/+12 on the Strix and 2 Coins.",
+            "It needs a Dragon to eat. Use a cheap Dragon you got from Offensive Disco Beast, not an Arcanist."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "tuck",
+      "rating": "B",
+      "why": "Tuck fills the hand with Treasures, which are spells (the Yule Express dealer spell's text lists Treasures among faction Spells). Sir Hoots and Supreme Beatrix pay for every card added, and Menacing Carp Diem's Coin Spells count for Channel. Moonlit Strix's Piercing also gives Tuck a column hitter into back-row engines.",
+      "crossCombos": [
+        {
+          "name": "Hoots' Treasure Hoard",
+          "pieces": [
+            {"type": "hero", "name": "Sir Hoots"},
+            {"type": "unit", "name": "Hoarding Scavenger"},
+            {"type": "unit", "name": "Lunging Leviathan"},
+            {"type": "unit", "name": "Supreme Beatrix"},
+            {"type": "unit", "name": "Admiral Booty Bill"}
+          ],
+          "howItWorks": [
+            "Hoarding Scavenger ('Play: Get 2 Treasures') and Lunging Leviathan ('Play: Get 3 Treasures. Sell: Get 3 Treasures.') add Treasure cards to your hand.",
+            "Sir Hoots: 'When you cast a spell or add a card, give your units +1/+1.' Supreme Beatrix: 'When you add a card, give allies +1/+2.' Both pay as each Treasure arrives, and Hoots pays again when you cast it.",
+            "Each Treasure played also feeds Plunder, and Admiral Booty Bill gives 'your units +3/+3 permanently' per ally Plunder trigger.",
+            "Play Treasures as they come. The 6-card hand also has to hold your Focus Spells."
+          ]
+        },
+        {
+          "name": "Carp Coin Channel",
+          "pieces": [
+            {"type": "unit", "name": "Menacing Carp Diem"},
+            {"type": "spell", "name": "Coin Spell"},
+            {"type": "unit", "name": "Moonlit Strix"},
+            {"type": "keyword", "name": "Channel (X)"}
+          ],
+          "howItWorks": [
+            "Menacing Carp Diem: 'Plunder(2): Get a Coin Spell. (2 left!)' (golden: 2 Coin Spells per trigger).",
+            "Casting a Coin Spell is a Channel tick. Moonlit Strix: 'Channel(1): Give me +12/+6 permanently.'"
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "xochi",
+      "rating": "B",
+      "why": "Xochi pumps the Shop 'this game', and Elyra's Ascending Spellwhip absorbs the strongest unit in the Shop. Xochi's sell and sacrifice relics also pay for Elyra's sell-for-spell units.",
+      "crossCombos": [
+        {
+          "name": "Exorcised Shop Absorb",
+          "pieces": [
+            {"type": "unit", "name": "Primordial Exorcist"},
+            {"type": "unit", "name": "Ascending Spellwhip"},
+            {"type": "hero", "name": "Britta Brighteyes"},
+            {"type": "keyword", "name": "Absorb"}
+          ],
+          "howItWorks": [
+            "Primordial Exorcist: 'Ritual(1): Give units in the Shop +2/+2 this game and your front row units +5/+5.' The Shop bonus keeps growing every turn.",
+            "Britta Brighteyes: 'Channel(1): Give units in the Shop +2/+2 this turn.' Cast your other spells first to stack more on the Shop.",
+            "Ascending Spellwhip's spell: 'Choose an Arcanist. It absorbs the strongest unit in the Shop.' Absorb is 'Remove a unit and gain its stats and keywords', so your Arcanist carry takes the pumped Shop unit's stats.",
+            "Order matters with Flexing Cuicapicqui ('When an ally is sacrificed ... sacrifice all units in the current Shop'): absorb before you sacrifice anything that turn."
+          ]
+        },
+        {
+          "name": "Urn Sell Spells",
+          "pieces": [
+            {"type": "relic", "name": "Imperial Urn", "id": "Relic_SK_14_4"},
+            {"type": "relic", "name": "Fortune Blade", "id": "Relic_SK_14_3"},
+            {"type": "unit", "name": "Unbreakable Trio"},
+            {"type": "unit", "name": "Spellbound Neophyte"}
+          ],
+          "howItWorks": [
+            "Imperial Urn: 'When you sacrifice or sell a unit, give other units +2/+2.' Fortune Blade: 'The first 2 times you sacrifice or sell a unit each turn, get a Coin.'",
+            "Unbreakable Trio: 'When you sell a unit, get a random Focus Spell. (3 left!)' Spellbound Neophyte: 'Sell: Get a random Focus Spell and give allies +1/+1.'",
+            "Each Neophyte sale gives +2/+2 to your other units, +1/+1 to allies, a Coin and 2 Focus Spells (one from the Neophyte, one from the Trio). Those are 2 more casts for Harmonic, Channel and 'this game' counters.",
+            "Imperial Urn and Fortune Blade are Xochi relics, so they are offered only in runs where Xochi is one of your factions."
+          ]
+        }
+      ]
+    }
+  ]
+}

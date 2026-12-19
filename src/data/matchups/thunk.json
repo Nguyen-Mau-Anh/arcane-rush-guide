@@ -1,0 +1,769 @@
+{
+  "dealer": "thunk",
+  "vs": [
+    {
+      "opponent": "roni",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "Roni grows in the Recruit Phase and its combat side is thin: Windstrike Grandmaster's row Multistrike (Tier 2) is its only early pressure, and its Kickstart grants last one combat. Its permanent engines (Recurring Archivist, Faelan Twinspell, Unifying Swordmaster) need Tier 4-5. Thunk's spike comes earlier: Whetstone Armsbearer at Tier 2, then Uruk Captain at Tier 3 ('Kickstart: Give Orc allies in my row Multistrike and Rage'). Roni defends with Barrier (Oakheart Warden, Peak Caedrel), and Barrier ignores only the first damage. Multistrike doubles Thunk's hits, Overwhelm spill and Farshot ability damage each remove a Barrier, and Rage keeps the attacker alive while it swings into Roni's Ranged carries. Roni's best answer to Thunk, Quickshot Archer, only hits summoned units, so it only hurts Thunk's Clubber/Drakosh summon line.",
+      "howToWin": [
+        "Press in the Group Stage: Armsbearer replays from Tier 2, Captain on the Tier 3 turn. Roni's Recall chain is not online before Tier 4, so take wins early (in Clan War prep runs / Gauntlet, early wins also feed the dealer spell Conquest Hammer).",
+        "Prefer the Taskmaster Tul'Rag grinder over the summon line. Quickshot Archer ('When an enemy unit is summoned, I attack it immediately', Ranged) kills Clubbers and Drakosh tokens, but it cannot touch units that are already on the board.",
+        "Bring area damage for the Barrier layer: Farshot Volley ('Attack: Deal 6 DMG to units in the back row') pops every back-row Barrier at once. Surging Drakosh splits its DMG across enemies.",
+        "In the Final Stage Roni's stats are permanent too. Keep Taskmaster, Packleader and Armsbearer stacking every turn, not only Tyrranical burst."
+      ],
+      "positioning": "Captain in slot 2 with two non-Multistrike Orcs in slots 1 and 3. Farshot Volley goes in the front row next to Captain so it gets Multistrike (two back-row volleys). Tul'Rag sits in slot 5 behind Captain's Taunt. Roni has no Flying or Cleave, so the column shield holds.",
+      "threats": [
+        "Windstrike Grandmaster",
+        "Oakheart Warden",
+        "Peak Caedrel",
+        "Quickshot Archer",
+        "Recurring Archivist",
+        "Faelan Twinspell",
+        "Unifying Swordmaster"
+      ],
+      "tech": [
+        "Uruk Captain",
+        "Farshot Volley",
+        "Surging Drakosh",
+        "Whetstone Armsbearer",
+        "Taskmaster Tul'Rag",
+        "Breathstealer",
+        "Conquest Hammer (dealer spell: Clan War prep runs / Gauntlet only)"
+      ]
+    },
+    {
+      "opponent": "jingle_jack",
+      "score": 0,
+      "verdict": "Even",
+      "why": "A neutral-heavy board has the cleanest answers to Thunk's key-unit engine. Deadly Joke ('Death: Destroy the enemy that killed me') trades with a single Kaz carry, and Rage does not stop a destroy. Vengeful Shakka ('Kickstart: Steal Taunt from all enemy units') strips Taunt from Captain, Rager, Tosser and Clubbers, so they stop protecting the back row. Getova Here ('Kickstart: Enemy units swap rows') can move Captain's row-only Multistrike/Rage grant onto the wrong units. But the neutral engines are fragile Tier 5 back-row bodies: Double-Trouble Bjorn is 12/4, and the Shays are 9/2. Farshot Volley's 6 back-row damage kills them unbuffed. The faction-count payoffs (Sovereign Shakka, Warhorse) also need a mixed board, while Thunk scales on its own Orcs.",
+      "howToWin": [
+        "Spread stats across many Orcs (Armsbearer, Redfang Rager, Grimsnout Packleader, Frolicking Double Trouble) so a Deadly Joke trade only removes one unit.",
+        "Kill Deadly Joke with a cheap attacker or an ability, never with the Kaz carry. Farshot or Double-Nocked Farshot pings deal ability damage, not a kill by your carry's attack.",
+        "Against Getova Here, rely on native Multistrike (Frolicking Double Trouble, Two-Time Kaz, Double-Nocked Farshot) or a golden Uruk Captain ('Give Orc allies Multistrike and Rage', no row limit) instead of the row-only Captain.",
+        "Hit the back row early with Farshot Volley before Bjorn doubles Death triggers or Sovereign Shakka stacks."
+      ],
+      "positioning": "Against Vengeful Shakka, don't count on Taunt: put the highest-HP Orc (Redfang Rager 4/8 or an Axer 1/7) in front of Tul'Rag's column. Put Farshot Volley in the front row with Multistrike. Attacks go in slot order 1 to 6, so non-carry Orcs in slots 1-2 swing before the carry and are more likely to be the ones that kill Deadly Joke.",
+      "threats": [
+        "Deadly Joke",
+        "Plagiarized Joke",
+        "Vengeful Shakka",
+        "Getova Here",
+        "Double-Trouble Bjorn",
+        "Sovereign Shakka",
+        "Shay the Warden",
+        "Honest Fellow"
+      ],
+      "tech": [
+        "Farshot Volley",
+        "Double-Nocked Farshot",
+        "Grimsnout Packleader",
+        "Uruk Captain",
+        "Mad Monk Morgaz",
+        "Safeguard (dealer spell: Clan War prep runs / Gauntlet only)"
+      ]
+    },
+    {
+      "opponent": "barmund",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "Barmund does almost everything in the Recruit Phase: Brews into Cheers into Cheerer's Union or Dromlim Smash. It has little to swing early fights, and its payoffs are Tier 4-5 (Unions from turns 6-7, Toastmaster Thorim and Gunnar Copperhammer at Tier 5). Thunk's Whetstone Armsbearer and Uruk Captain pressure it first. Its defence is a Barrier/Taunt wall (Rock Bouncers, Grand Vaultkeeper, Skab's Shield). Barrier ignores only the first hit, so Multistrike's second attack, Overwhelm spill and Farshot ability damage strip it. Rage keeps Orcs alive while they swing into high-HP Taunt Vaultkeepers. Late, Barmund's board-wide gains are unbounded, so the edge is mostly in the Group Stage.",
+      "howToWin": [
+        "Take the Group Stage: Armsbearer replays, then Captain plus Redfang Rager by Tier 4, before Cheerer's Union and Toastmaster arrive.",
+        "Strip the Barrier wall with many hits: Captain row Multistrike, Frolicking Double Trouble, Double-Nocked Farshot's Kickstart ping and Farshot Volley on the back row.",
+        "Close with Taskmaster Tul'Rag for permanent growth in long Final Stage series. Tyrranical burst wins single fights but falls behind Barmund's board-wide growth over time.",
+        "Golden Uruk Captain or Ring of Power golden tempo turns the mid-game lead into hearts."
+      ],
+      "positioning": "Captain in slot 2 with Rage/Multistrike Orcs beside it. Barmund's Overwhelm (AWOL Warcrier, Dromlim Smash) spills to a random unit, so keep Tul'Rag's HP up (Tree Tusk the Restful). No column trick is needed.",
+      "threats": [
+        "Cheerer's Union",
+        "Toastmaster Thorim",
+        "Dromlim Smash",
+        "AWOL Warcrier",
+        "Grand Vaultkeeper",
+        "Gunnar Copperhammer",
+        "Guarded Rock Bouncer",
+        "Skab's Shield"
+      ],
+      "tech": [
+        "Uruk Captain",
+        "Whetstone Armsbearer",
+        "Double-Nocked Farshot",
+        "Farshot Volley",
+        "Taskmaster Tul'Rag",
+        "Ring of Power"
+      ]
+    },
+    {
+      "opponent": "gorm",
+      "score": -1,
+      "verdict": "Unfavored",
+      "why": "Gorm's two engines feed on Thunk's plan. Frostbite ('DMG is reduced by its DMG until it Attacks or takes damage') zeroes Thunk's first swings: Battle-scarred Mountaineer, Hailwing Zenith (3 random enemies), and Shamrock Hitman on the strongest unit, usually Kaz. Every Frostbite is counted by Glacial Gains: Warcry, and Glacial Gains: Icebreaker pays '+3/+3 permanently when a unit's DMG is reduced to 0'. Survive triggers whenever a Gorm unit survives an attack, so Thunk's many swings into Cold as Ice Queen (Barrier, Taunt) give Gorm Survive chains for Rhino Ravager and Volley Yeti Huckster. Thunk keeps two answers. Multistrike means a Frostbitten unit's second swing lands at full DMG, because Frostbite clears when it attacks. And Farshot Volley's back-row damage reaches Gorm's fragile payoffs (Volley Yeti Huckster 8/4, Warcry/Icebreaker 4/6) before they grow.",
+      "howToWin": [
+        "Lean on native Multistrike (Frolicking Double Trouble, Two-Time Kaz, Double-Nocked Farshot) plus Captain. Each Frostbitten unit wastes only its first swing.",
+        "Kill the back-row payoffs fast: put Farshot Volley in Captain's row so it volleys twice. Golden Volley deals 12 per attack.",
+        "Put damage into kills, not chip hits: each Gorm unit that survives an attack triggers Survive. Overwhelming Kaz ('Reduce my target's HP by half') plus Overwhelm spill from Breathstealer or Khurn Poison-Blade finishes Barrier/Taunt Queens rather than tickling them.",
+        "Spread stats (Packleader, Armsbearer) so Shamrock Hitman's Frostbite on your strongest unit costs less."
+      ],
+      "positioning": "Gorm's Cleave (Cael Splitshot, Rampaging Yeti on the Rocks) splashes the target's row neighbours. Put Taunt Captain in slot 1 or 3 instead of 2 so a Cleave on it hits one neighbour. Keep Tul'Rag in the column behind a Taunt unit.",
+      "threats": [
+        "Hailwing Zenith",
+        "Battle-scarred Mountaineer",
+        "Shamrock Hitman",
+        "Glacial Gains: Warcry",
+        "Glacial Gains: Icebreaker",
+        "Cold as Ice Queen",
+        "Volley Yeti Huckster",
+        "Rhino Ravager",
+        "Cael Splitshot"
+      ],
+      "tech": [
+        "Two-Time Kaz",
+        "Frolicking Double Trouble",
+        "Double-Nocked Farshot",
+        "Farshot Volley",
+        "Overwhelming Kaz",
+        "Breathstealer",
+        "Khurn Poison-Blade"
+      ]
+    },
+    {
+      "opponent": "saya",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Both scale mid-late. Saya's Summon Storm gives permanent stats per Ninja summoned in combat (Shuriken Savant +6/+6 to allies, Nightclaw Posse at End Turn), and its 'when you have space' summons get slots back as Thunk kills its units. Killing Saya units also feeds Pouncing Nightclaw (Avenge(1): +5/+5 permanently) and Kabukingpin/Waylayer Lotus Death summons. Thunk's attack volume trades well into small Ninja bodies, and Farshot Volley and Overwhelm reach the back-row payoffs. Stealth does not stop ability damage or spill (community rule). Shuriken Savant 8/4 and Iron-Grip Ambushido 5/4 die to a volley. Saya's hero Kaito Yami pings the first enemy summon, which only matters to Thunk's Clubber line.",
+      "howToWin": [
+        "Target the back row with ability damage: Farshot Volley (6 to every back-row unit) kills Savant and Iron-Grip at base HP. Stealth does not block it.",
+        "Play the Taskmaster/Armsbearer permanent plan; Saya's growth also persists through losses, so a pure Tyrranical burst board can fall behind over a Final Stage series.",
+        "Use Overwhelm (Breathstealer, Khurn Poison-Blade on Two-Time Kaz) so excess damage from killing 1-HP Waylayer Lotus summons spills into real targets.",
+        "Avoid the Clubber/Drakosh summon line here; Kaito Yami and Saya's Taunt/Revive bodies blunt it."
+      ],
+      "positioning": "Rin Shadowstrike gives Saya's back-right unit Stealth and double DMG. Keep Captain (Taunt) in front so Saya's attackers hit it first. Tul'Rag goes in slot 5.",
+      "threats": [
+        "Shuriken Savant",
+        "Nightclaw Posse",
+        "Pouncing Nightclaw",
+        "Iron-Grip Ambushido",
+        "Waylayer Lotus",
+        "Kabukingpin",
+        "Kunoichi Twinblade",
+        "Rin Shadowstrike",
+        "Oni Spirit"
+      ],
+      "tech": [
+        "Farshot Volley",
+        "Two-Time Kaz",
+        "Breathstealer",
+        "Khurn Poison-Blade",
+        "Taskmaster Tul'Rag",
+        "Grimgut Skullcleaver"
+      ]
+    },
+    {
+      "opponent": "tuck",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "Tuck is slow from Tier 1 to Tier 3 and its engine bodies sit in the back row with low HP: Admiral Booty Bill 4/7, Big Kahuna Titan and Tsunami Titan 9/3, Sun-Kissed Seraphine 7/9. Thunk spikes earlier with Armsbearer and Captain. Farshot Volley ('Deal 6 DMG to units in the back row') kills the 3-HP Titans and pressures Bill, which shuts off combat Treasure opens. Tuck's Bounty axis punishes wide boards: Bloodhound Bounty Hunter marks the first-damaged enemy, Bountied units drop Treasures, and Zahara Niceshot hits every Bountied enemy. So Thunk's Clubber-swarm line feeds it, but the lean Orc stat boards don't. Late, Booty Bill's board-wide Plunder stats outscale Thunk if Tuck reaches Tier 5 healthy.",
+      "howToWin": [
+        "Win early hearts: Armsbearer from Tier 2, Captain on Tier 3, Redfang Rager at Tier 4.",
+        "Kill the back row: Farshot Volley in Captain's row (two volleys) one-shots base Kahuna and Tsunami Titan. Overwhelm spill finishes Bill.",
+        "Don't go wide on 2/2 Clubbers against Bounty boards: every Bountied death becomes a Treasure for Tuck's Plunder engine.",
+        "If the game goes long, switch Tul'Rag to Taskmaster so your permanent growth keeps up with Booty Bill."
+      ],
+      "positioning": "Tuck has no Flying or Cleave of its own, so the column shield works. Captain in slot 2, Tul'Rag in slot 5. Use Farshot Volley in a front slot with Captain's Multistrike.",
+      "threats": [
+        "Admiral Booty Bill",
+        "Staycation Leviathan",
+        "Sun-Kissed Seraphine",
+        "Bloodhound Bounty Hunter",
+        "Zahara Niceshot",
+        "Cursed Bounty Board",
+        "Big Kahuna Titan"
+      ],
+      "tech": [
+        "Farshot Volley",
+        "Uruk Captain",
+        "Whetstone Armsbearer",
+        "Breathstealer",
+        "Taskmaster Tul'Rag"
+      ]
+    },
+    {
+      "opponent": "brimlet",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "Brimlet's real payoffs are all Tier 5 (Mild Gorgon Zola, MVP Lucifair, Balrock the Fallen), so it is weak before turns 7-8. Its combat-discard burst is temporary, and Ankle-Breaker Bullish needs free slots to summon into. Thunk's Tier 2-4 permanent stats (Armsbearer, Redfang Rager, Frolicking Double Trouble) win the Group Stage. Brimlet's in-combat counterplay is Cleaving Cerberus (Cleave splashes Thunk's front row; Rage doesn't help a defender) and Taunt/Barrier walls (Maestro Soulflame, Fangirl Gorgon Zola, Auric Mimic). In the Final Stage, Mild Gorgon Zola's '+6/+6 to your units per discard' grows faster than Thunk's per-turn gains, so Thunk must take hearts early.",
+      "howToWin": [
+        "Push tempo hard from Tier 2 to Tier 4. Brimlet's best boards arrive after turn 7.",
+        "Kill Maestro Soulflame last if you can: its Death discards the hand, which fires Ankle-Breaker Bullish's '+10/+10 and summon me'. Clear the rest first so Ankle-Breaker has nowhere to land.",
+        "Stack Taskmaster Tul'Rag and Packleader permanently. Brimlet's combat stats vanish after each fight; yours don't.",
+        "Pop Fangirl Gorgon Zola's and Auric Mimic's Barriers with Multistrike and Farshot pings before the main swings."
+      ],
+      "positioning": "Cleaving Cerberus splashes both neighbours of its target. Put Taunt Captain in slot 1 or 3 so only one Orc takes the splash. Tul'Rag goes behind Captain in that column (slot 4 or 6).",
+      "threats": [
+        "Mild Gorgon Zola",
+        "MVP Lucifair",
+        "Ankle-Breaker Bullish",
+        "Maestro Soulflame",
+        "Cleaving Cerberus",
+        "Fangirl Gorgon Zola",
+        "Balrock the Fallen"
+      ],
+      "tech": [
+        "Whetstone Armsbearer",
+        "Uruk Captain",
+        "Redfang Rager",
+        "Double-Nocked Farshot",
+        "Taskmaster Tul'Rag",
+        "Conquest Hammer (dealer spell: Clan War prep runs / Gauntlet only)"
+      ]
+    },
+    {
+      "opponent": "mimi",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Mimi is slow on turns 1-4, which favours Thunk. But Mimi's defence is built to absorb attack volume. Link ('When a Gnome ally takes damage, allies with Link split the damage instead') spreads Thunk's big hits across Linked bodies. Aegis Wall-o-matic has Link, Barrier and Revive. And each Linked death pays Watts the Freak ('+3/+3 permanently' to Gnomes) and Botsitter Gamba. So killing Mimi's chaff feeds its engine, the same way Thunk's Avenge line feeds Thunk. Bro Over 9000's Kickstart burst lasts one combat. Wrenching Outmaneuver and Watts are ongoing payoffs that must stay alive in the back row, so Thunk's back-row ability damage is a real answer.",
+      "howToWin": [
+        "Aim for back-row payoffs, not tokens: Farshot Volley hits every back-row unit at once, and Overwhelm spill lands on a random enemy instead of the Taunt line.",
+        "Use big single swings (Two-Time Kaz doubling, Overwhelming Kaz halving HP) rather than many small hits. Link splitting blunts small hits more.",
+        "Get to Tier 4-5 permanent engines on time (Taskmaster, Packleader). Mimi's Final Stage scaling is uncapped.",
+        "Mad Monk Morgaz ('your strongest unit attacks the weakest enemy immediately') picks off a 1-HP Linked token before Bro Over 9000's buffs matter. It costs a Watts trigger, so use it only when tempo matters more."
+      ],
+      "positioning": "Standard Captain slot 2, Tul'Rag slot 5. Mimi has no Flying, Cleave or Piercing (its reach is Kickstart pings such as Cedric Quickshot), so the column shield holds.",
+      "threats": [
+        "Watts the Freak",
+        "Wrenching Outmaneuver",
+        "Bro Over 9000",
+        "Aegis Wall-o-matic",
+        "Botsitter Gamba",
+        "Timely Deliverer",
+        "Cedric Quickshot"
+      ],
+      "tech": [
+        "Farshot Volley",
+        "Two-Time Kaz",
+        "Overwhelming Kaz",
+        "Breathstealer",
+        "Taskmaster Tul'Rag"
+      ]
+    },
+    {
+      "opponent": "xochi",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "Xochi's early bodies are 2/3-4/3, and its sacrifice-counter finishers (Crimson Tonalli, Beach Bod Chalchi) are weak until about 5 sacrifices. Thunk's Tier 2-3 spike takes those rounds. Key Xochi payoffs sit in the back row: Floating Ghost Stepper 2/3 dies to one Farshot Volley, and Playday Oracle is 8/8. Thunk's counterplay risk is Blood Bond: Lady Tonalli's 'Hurt: Give an enemy Blood Bond' and Crimson Tonalli's 'Death: Give an enemy Blood Bond' make damage on one Orc also hit another Blood-Bonded Orc. Rage only protects during the Orc's own attack, so Blood Bond plus a wide Thunk board can chain losses. Late, Crimson Tonalli's Kickstart '+10/+10 per unit sacrificed this game' builds a Guardian/Paragon board that Thunk must match with permanent stacking.",
+      "howToWin": [
+        "Win the early rounds: Armsbearer, Captain, Redfang Rager before Xochi's sacrifice count climbs.",
+        "Farshot Volley kills Floating Ghost Stepper (2/3) at base, which shuts off the Ritual(1) cascade's '+2/+2 per Ritual trigger' in combat.",
+        "Kill Crimson Tonalli with ability damage or a non-carry: its Death gives one of your units Blood Bond.",
+        "Final Stage: Taskmaster Tul'Rag plus Packleader for permanent growth to keep pace with Paragons and Guardians."
+      ],
+      "positioning": "Standard layout. Xochi has no Flying or Cleave. Crimson Tonalli's Taunt draws your attacks, so put a Multistrike Orc (Frolicking Double Trouble) where it can hit through the Taunt quickly.",
+      "threats": [
+        "Crimson Tonalli",
+        "Lady Tonalli",
+        "Floating Ghost Stepper",
+        "Playday Oracle",
+        "Beach Bod Chalchi",
+        "Sunspear Guardian"
+      ],
+      "tech": [
+        "Farshot Volley",
+        "Whetstone Armsbearer",
+        "Uruk Captain",
+        "Overwhelming Kaz",
+        "Taskmaster Tul'Rag"
+      ]
+    },
+    {
+      "opponent": "gulfang",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Gulfang has the reach Thunk fears: Flying Menaces (Engulfing Menace and the other T4 Menaces) aim at the back row where Tul'Rag sits, and the Chaos family (Rampant Chaos and others) has Cleave for the front row. Thunk's Taunt bodies blunt Flying: Flying must still attack enemy Taunt first (community rule), and Captain and Redfang Rager both have Taunt. Gulfang's lean board (one or two devoured carries, Lonewing Alpha) usually attacks second because Thunk has more units. Overwhelming Kaz's 'Reduce my target's HP by half' and Rage, which keeps the attacker alive against a huge carry's return hit, are built for single giants. Gulfang's Death-summon line (Funkadelic Noxious Drake) needs free slots, and its Overcharged Voltara feast stats are permanent and enormous by turn 8+.",
+      "howToWin": [
+        "Against lean carries: Overwhelming Kaz halves the giant's HP twice (2 uses). Rage Orcs from Captain's row survive the return hit and Multistrike again.",
+        "Keep two Taunt units alive (Captain front, Redfang Rager back) so Flying Menaces must hit them before Tul'Rag.",
+        "Group Stage turns 3-6 are Gulfang's weak window if it misses Guardian Subjugator or Tier 1-3 summoners. Push there.",
+        "Against the Noxious Drake summon line, a full 6-unit board is fine. Their summons need space on their side, so kill their chaff in an order that leaves few slots open."
+      ],
+      "positioning": "Cleave splashes both neighbours, so put Taunt Captain in slot 1 or 3. Put Redfang Rager (Taunt) in the back row so Flying is forced onto it rather than Tul'Rag. Put Tul'Rag in the back slot next to Rager.",
+      "threats": [
+        "Engulfing Menace",
+        "Overcharged Voltara",
+        "Funkadelic Noxious Drake",
+        "Rampant Chaos",
+        "Bountiful Sore Loser",
+        "Lonewing Alpha",
+        "Voltara the Cyclone",
+        "Drakeheart"
+      ],
+      "tech": [
+        "Overwhelming Kaz",
+        "Uruk Captain",
+        "Redfang Rager",
+        "Two-Time Kaz",
+        "Breathstealer",
+        "Mad Monk Morgaz"
+      ]
+    },
+    {
+      "opponent": "mortimer",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Mortimer drowns attack volume in Taunt. Masquerading Spiders summon Cursed Spiders with Taunt, Deathly Invoker gives every summoned Undead '+10/+10 and Taunt', and Review-Bombed Summoner hands out Taunt. Thunk's swings are forced into tokens, though every Orc swing still triggers Tyrranical Tul'Rag and counts for Taskmaster. Mortimer's Zombie Hurt ladder banks damage its Undead take (Zombie Shelob Syphi gives its row '+5/+5 permanently' per hit, and Riptide Bulwark grows too), so Thunk's chip hits feed it, and Ungoliant-Phobia's '1 DMG to all units' pings Thunk's Clubbers. In return, Mortimer's 1-HP Cursed bodies are free kills for Thunk's Slay payoffs (Grimgut Skullcleaver, Trophy-Toasting Grimsnout). Its banks (Shelob, Invoker) sit in the back row and die to Farshot Volley and Overwhelm spill.",
+      "howToWin": [
+        "Run the Tyrranical burst: Taunt tokens only absorb swings, and each Orc attack still pays '+12/+4 to all allies'.",
+        "Hit the back row with Farshot Volley (Shelob Syphi 9/6, Deathly Invoker 5/8) and Overwhelm spill, so Mortimer's ongoing banks die before they stack.",
+        "Grimgut Skullcleaver's 'slay (2) enemies' fills almost every fight against Cursed tokens, which is permanent HP for your board.",
+        "Don't give Mortimer extra Plagiarized Joke / Deadly Joke value: kill those with Farshot pings, not your carry."
+      ],
+      "positioning": "Standard Captain slot 2, Tul'Rag slot 5. Mortimer has no Flying or Cleave of its own (reach comes from Ungoliant-Phobia's all-unit ping), so keep Tree Tusk the Restful's HP gains on Tul'Rag.",
+      "threats": [
+        "Deathly Invoker",
+        "Masquerading Spiders",
+        "Zombie Shelob Syphi",
+        "Riptide Bulwark",
+        "Madame Ghoulish",
+        "Review-Bombed Summoner",
+        "Ungoliant-Phobia",
+        "Infesting Spider Mama"
+      ],
+      "tech": [
+        "Tyrranical Tul'Rag",
+        "Farshot Volley",
+        "Grimgut Skullcleaver",
+        "Breathstealer",
+        "Tree Tusk the Restful"
+      ]
+    },
+    {
+      "opponent": "fiddle",
+      "score": -1,
+      "verdict": "Unfavored",
+      "why": "Heckle is 'Before an enemy attacks X times, do something', and Multistrike makes a unit attack twice, so every Thunk swing is a Fiddle trigger. Delirious Duo gives Fiddle's units '+6/+3 permanently' per Heckle, After-You Straggler '+3/+1', Rampant-Ref Dodo re-fires all Heckles (3 uses), and Overhead Outrider pays '+9/+1 per Heckle' at End Turn. A 12-attack Thunk combat is roughly a 12-trigger Heckle combat. Fiddle's Poison Siphon (Frothing Guzzler's Kickstart Poisoned on the strongest enemy, then Glowcap Cherisher stealing half its stats at Start Turn) also targets a single Kaz carry. Thunk's way through is ability damage (not attacks, so no Heckle): Farshot Volley's back-row hit and Double-Nocked Farshot's Kickstart ping. Overwhelm and Farshot also clear the 1-HP Traps.",
+      "howToWin": [
+        "Fewer, bigger swings: prefer The Definitive Kaz (End Turn doubling) or Overwhelming Kaz over the many-swing Captain + Frolicking line. Every swing you skip is a Heckle Fiddle doesn't get.",
+        "Use ability damage: Double-Nocked Farshot's Kickstart ping and Farshot Volley's back-row damage don't trigger Heckle (only attacks do). Volley hits the back-row Heckle units.",
+        "Spread stats (Armsbearer, Packleader) so the Guzzler/Glowcap siphon on your 'strongest' unit steals less.",
+        "Tyrranical Tul'Rag's +12/+4 per Orc attack is bigger per swing than Duo's +6/+3, so a Tyrranical burst that ends the fight fast is your best single-fight plan."
+      ],
+      "positioning": "Booby Trap ('Give Confused to a random enemy. It attacks me immediately') makes one of your units hit a random ally for half its DMG. Give Tul'Rag extra HP (Tree Tusk the Restful) because that ally is random. Put Farshot Volley in slot 1 or 2 so it fires early at Fiddle's back-row Heckle units.",
+      "threats": [
+        "Delirious Duo",
+        "Rampant-Ref Dodo",
+        "Overhead Outrider",
+        "After-You Straggler",
+        "Frothing Guzzler",
+        "Glowcap Cherisher",
+        "Over-Cranked Trickster",
+        "Apex Dodo"
+      ],
+      "tech": [
+        "Farshot Volley",
+        "Double-Nocked Farshot",
+        "Overwhelming Kaz",
+        "The Definitive Kaz",
+        "Tyrranical Tul'Rag",
+        "Grimsnout Packleader"
+      ]
+    },
+    {
+      "opponent": "elyra",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "Elyra is weak before Tier 4 (Harmonic Astrolabe), so Thunk's Tier 2-3 spike collects early hearts. Its low-HP back-row payoffs (Spellweaver Beatrix 4/4) die to Farshot Volley. But Elyra's Piercing ('deals its damage to enemies in its target's column') counters Thunk's standard layout. Thunk's Taunt Captain draws the attack, so a Piercing hit on Captain in slot 2 also hits slot 5, where Tul'Rag usually sits. Piercing comes from Lightweaver Ambrose, Moonlit Strix and Titanic Talos's Focus Spell. Monolithic Talos's '+20 HP and Mend' makes Taunts harder to break. Elyra's late Harmonic Astrolabe stats are permanent and large, so the edge is mostly tempo.",
+      "howToWin": [
+        "Win turns 2-6 with Armsbearer, Captain and Redfang Rager while Elyra is still assembling Focus units.",
+        "Kill Spellweaver Beatrix and the Astrolabes with Farshot Volley and Overwhelm spill. Beatrix's Attack payout never happens if she dies first.",
+        "Take Taskmaster Tul'Rag in long series. Many of Elyra's spells are 'until next turn', while Astrolabe's End Turn gains are permanent, so you need permanent growth too.",
+        "Single-carry Elyra lines (Recursive Fizzlewick, Starbound Zephyr) can be halved by Overwhelming Kaz."
+      ],
+      "positioning": "Against Piercing, keep Tul'Rag OUT of Taunt Captain's column: Captain in slot 2, Tul'Rag in slot 4 or 6 behind a non-Taunt Orc. Put an expendable unit in slot 5.",
+      "threats": [
+        "Lightweaver Ambrose",
+        "Moonlit Strix",
+        "Titanic Talos",
+        "Spellweaver Beatrix",
+        "Harmonic Astrolabe",
+        "Monolithic Talos",
+        "Recursive Fizzlewick",
+        "Overseer Strix"
+      ],
+      "tech": [
+        "Farshot Volley",
+        "Whetstone Armsbearer",
+        "Uruk Captain",
+        "Overwhelming Kaz",
+        "Taskmaster Tul'Rag"
+      ]
+    }
+  ],
+  "pairings": [
+    {
+      "partner": "roni",
+      "rating": "S",
+      "why": "Roni brings the two things Thunk lacks: Multistrike that is not limited to Orcs and not tied to Captain's row (Windstrike Grandmaster gives 'the allies in my row' Multistrike), and Barrier (Oakheart Warden). Thunk's attack-count payoffs count every attack: Taskmaster Tul'Rag reads 'each attack your units made', and Thyra reads 'your units'. So a second Multistrike row pays them directly.",
+      "crossCombos": [
+        {
+          "name": "Two-Row Multistrike",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Windstrike Grandmaster"
+            },
+            {
+              "type": "unit",
+              "name": "Uruk Captain"
+            },
+            {
+              "type": "unit",
+              "name": "Redfang Rager"
+            },
+            {
+              "type": "unit",
+              "name": "Taskmaster Tul'Rag"
+            },
+            {
+              "type": "hero",
+              "name": "Thyra"
+            },
+            {
+              "type": "keyword",
+              "name": "Multistrike"
+            }
+          ],
+          "howItWorks": [
+            "Uruk Captain (front row): 'Kickstart: Give Orc allies in my row Multistrike and Rage' covers the front row.",
+            "Windstrike Grandmaster (Tier 2) in the BACK row: 'Kickstart: Give the allies in my row +4/+4 and Multistrike' covers the back row, Orcs included, so now both rows attack twice.",
+            "Redfang Rager in the same back row: 'give Orc allies in my row Rage' gives the back-row Orcs Rage too, so they survive their own swings.",
+            "Taskmaster Tul'Rag: 'End Turn: Give your Orcs +7/+4 for each attack your units made last combat' counts every extra swing permanently. Thyra ('Start Turn: Give your units +1 DMG for each time they attacked') pays again.",
+            "Kickstart grants are made at combat start, so Grandmaster (1/4) dying later doesn't remove the Multistrike it already gave (Kickstart-order between the two sides is not confirmed)."
+          ]
+        },
+        {
+          "name": "Warden's Doubled Shields",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Oakheart Warden"
+            },
+            {
+              "type": "unit",
+              "name": "Costume-Winner Soothsayer"
+            },
+            {
+              "type": "unit",
+              "name": "Chillin' Orclops"
+            },
+            {
+              "type": "unit",
+              "name": "Windstrike Grandmaster"
+            },
+            {
+              "type": "keyword",
+              "name": "Barrier"
+            }
+          ],
+          "howItWorks": [
+            "Oakheart Warden: 'Barrier. Attack: Give 2 different allies Barrier' gives Thunk, which has no Barrier-granting Orc, Barrier on its Rage attackers.",
+            "Costume-Winner Soothsayer: 'Ongoing: Attack and Slay abilities trigger twice (3 left!)' doubles the Warden's Attack, so 4 allies get Barrier.",
+            "Seat Warden next to Windstrike Grandmaster so it has Multistrike and attacks twice, which gives more Attack triggers.",
+            "Chillin' Orclops: 'Kickstart: Give Orc allies +5/+3 permanently for each Attack or Slay ability triggered last turn' counts the Warden's Attack triggers, which are not limited to Orcs, next combat."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "elyra",
+      "rating": "A",
+      "why": "Elyra's Focus Spells target any unit, so they can hand Thunk's carries Multistrike or Piercing. Thunk's Costume-Winner Soothsayer doubles any Attack ability, including Spellweaver Beatrix's '+6/+6 to your units per Focus Spell cast'.",
+      "crossCombos": [
+        {
+          "name": "Beatrix in Costume",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Spellweaver Beatrix"
+            },
+            {
+              "type": "unit",
+              "name": "Attack-Mode Talos"
+            },
+            {
+              "type": "spell",
+              "name": "Attack-Mode Talos's Focus Spell"
+            },
+            {
+              "type": "unit",
+              "name": "Costume-Winner Soothsayer"
+            },
+            {
+              "type": "unit",
+              "name": "Chillin' Orclops"
+            }
+          ],
+          "howItWorks": [
+            "Spellweaver Beatrix: 'Kickstart and Attack: Give your units +6/+6 permanently for each Focus Spell you cast this turn.'",
+            "Attack-Mode Talos's Focus Spell: 'Give a unit Multistrike until next turn.' Cast it on Beatrix so she attacks twice.",
+            "Costume-Winner Soothsayer: 'Attack and Slay abilities trigger twice (3 left!)', so each Beatrix Attack pays twice, which is permanent stats for every unit, Orcs included.",
+            "Chillin' Orclops counts those Attack triggers ('for each Attack or Slay ability triggered last turn') for '+5/+3 permanently' to Orc allies next Kickstart."
+          ]
+        },
+        {
+          "name": "Piercing Two-Time",
+          "pieces": [
+            {
+              "type": "spell",
+              "name": "Titanic Talos's Focus Spell"
+            },
+            {
+              "type": "unit",
+              "name": "Titanic Talos"
+            },
+            {
+              "type": "unit",
+              "name": "Two-Time Kaz"
+            },
+            {
+              "type": "unit",
+              "name": "Uruk Captain"
+            },
+            {
+              "type": "keyword",
+              "name": "Piercing"
+            }
+          ],
+          "howItWorks": [
+            "Titanic Talos's Focus Spell: 'Give a unit Piercing and \"Kickstart: Double my DMG\" until next turn.' Cast it on Two-Time Kaz.",
+            "Kaz starts the fight with doubled DMG, then 'Multistrike. Attack: Double my DMG' doubles again on each swing.",
+            "Piercing: 'deals its damage to enemies in its target's column', so each swing also hits the unit behind the target, which reaches back-row engines.",
+            "Seat Kaz in Uruk Captain's row for Rage, so it survives both swings."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "mortimer",
+      "rating": "A",
+      "why": "Thunk's Avenge payoffs count ANY ally death ('when this unit sees X allies die in combat'), and Mortimer's Cursed units die after every attack. Mortimer's Dec relic Voidbound Blade also fires Thunk's Death abilities at Kickstart.",
+      "crossCombos": [
+        {
+          "name": "Spider Funeral",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Masquerading Spiders"
+            },
+            {
+              "type": "unit",
+              "name": "Grimsnout Revenger"
+            },
+            {
+              "type": "unit",
+              "name": "Twinfang Alpha"
+            },
+            {
+              "type": "unit",
+              "name": "Double-Trouble Bjorn"
+            },
+            {
+              "type": "keyword",
+              "name": "Avenge (X)"
+            },
+            {
+              "type": "keyword",
+              "name": "Cursed"
+            }
+          ],
+          "howItWorks": [
+            "Masquerading Spiders: 'Cursed. Death: Summon 2 Cursed Spiders with Taunt.' Cursed means 'dies immediately after it attacks', so one card gives up to 3 ally deaths in a combat.",
+            "Grimsnout Revenger: 'Avenge(1): Give your Orcs +4/+2 permanently' pays on every ally death it sees, Undead included.",
+            "Twinfang Alpha: 'Rage. Avenge(5): I double my DMG, gain Overwhelm and attack immediately' reaches 5 deaths quickly.",
+            "Double-Trouble Bjorn: 'Your Death abilities trigger twice in combat (5 left!)' means 4 Spiders per Masquerading. Summons need free slots, so don't fill all 6 at combat start."
+          ]
+        },
+        {
+          "name": "Voidbound Whetstone",
+          "pieces": [
+            {
+              "type": "relic",
+              "name": "Voidbound Blade"
+            },
+            {
+              "type": "unit",
+              "name": "Whetstone Warrior"
+            },
+            {
+              "type": "unit",
+              "name": "Uruk Tosser"
+            },
+            {
+              "type": "unit",
+              "name": "Backup Prankster"
+            }
+          ],
+          "howItWorks": [
+            "Voidbound Blade (Mortimer T4 relic; the Dec rotation offers the Epic level, Relic_S8_5_lvl5): 'Kickstart: Trigger the Death ability of a random ally.'",
+            "Whetstone Warrior: 'Kickstart and Death: Give your Orcs +2/+2 permanently.' A random hit on it is an extra permanent buff every combat.",
+            "Uruk Tosser: 'Death: The strongest Orc ally gains +6 DMG permanently and attacks immediately.' Backup Prankster: 'Death: Summon 2 Clubbers.' Every Death unit you field is a useful target.",
+            "The target is random, so keep only Death units you'd be happy to see fire."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "tuck",
+      "rating": "B",
+      "why": "Tuck's buffs land on 'your units', so Orcs get them. Thunk's Ongoing units convert each buff. Tree Tusk the Restful adds permanent HP whenever an Orc gains DMG, and Spook-Officer Warchief copies every in-combat stat gain of its Orc allies.",
+      "crossCombos": [
+        {
+          "name": "Sun-Kissed Spook",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Staycation Leviathan"
+            },
+            {
+              "type": "unit",
+              "name": "Sun-Kissed Seraphine"
+            },
+            {
+              "type": "unit",
+              "name": "Spook-Officer Warchief"
+            },
+            {
+              "type": "unit",
+              "name": "Tree Tusk the Restful"
+            }
+          ],
+          "howItWorks": [
+            "Staycation Leviathan: 'Kickstart: Open 4 Baewatch Treasures.' Sun-Kissed Seraphine: 'When you open a Treasure in combat give your units +4/+4 permanently.'",
+            "Each open is an in-combat stat gain for every Orc. Spook-Officer Warchief: 'When a different Orc ally gains stats in combat I gain the same amount', so with 2 other Orcs it gains +8/+8 per open on top of its own +4/+4.",
+            "Tree Tusk the Restful: 'When an Orc unit gains DMG give it +2 HP permanently' adds +2 HP to each Orc per open.",
+            "Board: 2 Tuck units + Spook + Tree Tusk + 2 Orcs. Spook's copies scale with how many other Orcs are on the board."
+          ]
+        },
+        {
+          "name": "Bill's Restful Tab",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Admiral Booty Bill"
+            },
+            {
+              "type": "unit",
+              "name": "Muscular Sinbad"
+            },
+            {
+              "type": "unit",
+              "name": "Tree Tusk the Restful"
+            },
+            {
+              "type": "keyword",
+              "name": "Plunder (X)"
+            }
+          ],
+          "howItWorks": [
+            "Admiral Booty Bill: 'When an ally's Plunder ability is triggered, give your units +3/+3 permanently.' Muscular Sinbad ('Plunder(1): Gain +2/+1 until next turn') fires its Plunder on every Treasure played, and that triggers Bill.",
+            "Every Bill trigger raises each Orc's DMG, so Tree Tusk the Restful adds '+2 HP permanently' to each Orc too: +3/+5 per trigger per Orc."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "barmund",
+      "rating": "B",
+      "why": "Barmund's End Turn Brews go to 'your units' / 'all your units', Orcs included. A Brew is '+1/+1', so each one is a DMG gain that Tree Tusk the Restful turns into permanent HP. The Brew rain also fires Barmund's Cheers payoffs, which buff your whole board.",
+      "crossCombos": [
+        {
+          "name": "Brew-Fed Orcs",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Gunnar Copperhammer"
+            },
+            {
+              "type": "unit",
+              "name": "Grand Vaultkeeper"
+            },
+            {
+              "type": "unit",
+              "name": "Tree Tusk the Restful"
+            },
+            {
+              "type": "spell",
+              "name": "Brew"
+            },
+            {
+              "type": "unit",
+              "name": "Brew-Pappy Thorim"
+            }
+          ],
+          "howItWorks": [
+            "Gunnar Copperhammer: 'Play and End Turn: Give 2 Brews to all your units.' Grand Vaultkeeper: 'Taunt. End Turn: Give a Brew to your units.'",
+            "Brew: 'Give a unit +1/+1', so every Orc gains DMG once per Brew. Tree Tusk the Restful ('When an Orc unit gains DMG give it +2 HP permanently') adds +2 HP per Brew. Three Brews a turn means +3/+9 per Orc.",
+            "Brew-Pappy Thorim: 'Your Brews give an extra +3/+3 this game' raises every later Brew on your Orcs.",
+            "Grand Vaultkeeper's Taunt also gives Thunk's Tul'Rag another body to hide behind."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "fiddle",
+      "rating": "B",
+      "why": "Fiddle's Traps are cheap ally deaths, and Thunk's Avenge units count any ally death. Fiddle's Dec T5 relic Naughty Spanker destroys and re-summons your front-left unit at Kickstart, which fires a Thunk Death ability every combat.",
+      "crossCombos": [
+        {
+          "name": "Trap Graveyard",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Smug Rigger"
+            },
+            {
+              "type": "unit",
+              "name": "Scheming Scavenger"
+            },
+            {
+              "type": "unit",
+              "name": "Grimsnout Revenger"
+            },
+            {
+              "type": "unit",
+              "name": "Studs-Up Twinfang"
+            }
+          ],
+          "howItWorks": [
+            "Smug Rigger: 'Kickstart: Summon a Tumbler Trap and give it Revive.' Scheming Scavenger: 'Death: Summon 2 Tumbler Traps and give them +3 DMG.'",
+            "Tumbler Trap (0/1): 'Death: Deal 2 DMG to an enemy...' Each trap death pings an enemy (pops a Barrier), and the Revived one dies twice.",
+            "Grimsnout Revenger: 'Avenge(1): Give your Orcs +4/+2 permanently' pays per trap death. Studs-Up Twinfang: 'Avenge(4) and Death: Summon a Drakosh. It attacks immediately (2 left!)' cashes in four deaths.",
+            "Summons need space: leave a slot open at combat start."
+          ]
+        },
+        {
+          "name": "Spanked Whetstone",
+          "pieces": [
+            {
+              "type": "relic",
+              "name": "Naughty Spanker",
+              "id": "Relic_SK_4_4"
+            },
+            {
+              "type": "unit",
+              "name": "Whetstone Warrior"
+            },
+            {
+              "type": "unit",
+              "name": "Backup Prankster"
+            }
+          ],
+          "howItWorks": [
+            "Naughty Spanker: 'Kickstart: Destroy your front left unit and summon a copy of it when you have space.'",
+            "Whetstone Warrior in slot 1 dies, so its 'Death: Give your Orcs +2/+2 permanently' fires before the first attack, and a copy comes back into the freed slot.",
+            "Alternative: Backup Prankster in slot 1 ('Taunt. Death: Summon 2 Clubbers') turns the destroy into Taunt bodies plus the copy."
+          ]
+        }
+      ]
+    }
+  ]
+}

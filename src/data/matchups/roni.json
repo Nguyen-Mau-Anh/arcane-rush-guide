@@ -1,0 +1,337 @@
+{
+  "dealer": "roni",
+  "vs": [
+    {
+      "opponent": "thunk",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Thunk wins on attack count. Uruk Captain gives the Orcs in its row Multistrike and Rage, Tyrranical Tul'Rag gives all allies +12/+4 'when an Orc attacks', and Two-Time Kaz doubles its DMG on every swing. Barrier walls are Thunk's listed weakness, and Roni has many: Parched Deer, Oakheart Warden/Stalwart, Peak Caedrel, Elusive Caedrel and Glorious Enchanter's 'Barrier until next turn'. Each Orc swing that lands on a Barrier does no damage, and Oakheart Warden ('Attack: Give 2 different allies Barrier') puts shields back up. Two things cut the other way. Tyrranical's +12/+4 pays on the attack itself, even when the hit is blocked. And the Dec T5 relic Breathstealer gives Overwhelm to Thunk's strongest Orc, so excess damage spills onto one random enemy, often Roni's 7/2 Archers or 8/4 Aeris in the back. Both decks bank permanent stats: Roni in the Recruit Phase (Unifying, Faelan Twinspell, Recurring Archivist), Thunk through Whetstone Armsbearer, Redfang Rager and Taskmaster Tul'Rag. Tyrranical's burst lasts only for the combat, so a bigger permanent base board usually decides it.",
+      "howToWin": [
+        "Group Stage: Windstrike Grandmaster's row (+4/+4 and Multistrike at Kickstart) beats Thunk's weak turns 1-4, before Uruk Captain (T3) and big Whetstone Armsbearer stacks arrive.",
+        "Stack Barrier before Thunk reaches Tier 5. Oakheart Warden re-shields 2 allies every time it attacks, and Glorious Enchanter's Combo puts Barrier on your carry each turn.",
+        "Uruk Captain and Redfang Rager have Taunt, so your attacks go into them first. A Comboed Aeris Stormsplitter ('Cleave until next turn') also hits the Captain's row-mates, which are the Orcs that hold Multistrike and Rage.",
+        "From Tier 4, put permanent stats first: Unifying Swordmaster left of Recaller Lyrielle, Recurring Archivist, Faelan Twinspell. Thunk's Tyrranical numbers reset every combat."
+      ],
+      "positioning": "Fill all three front slots with Barrier bodies (Oakheart Warden, Parched Deer, Peak Caedrel) so every back-row column is shielded. An empty front slot leaves the 7/2 or 8/4 Ranged unit behind it open to Multistrike swings and Overwhelm spill. Keep the carry behind the Oakheart Warden column so the Warden's re-shields stay close to it.",
+      "threats": ["Tyrranical Tul'Rag", "Uruk Captain", "Two-Time Kaz", "Breathstealer", "Whetstone Armsbearer", "Redfang Rager", "Taskmaster Tul'Rag"],
+      "tech": ["Oakheart Warden", "Oakheart Stalwart", "Glorious Enchanter", "Aeris Stormsplitter", "Kaeltharion", "Sylvan Kettlebell", "Safeguard (dealer spell: Clan War prep runs / Gauntlet only)"]
+    },
+    {
+      "opponent": "jingle_jack",
+      "score": 0,
+      "verdict": "Even",
+      "why": "A neutral-heavy board is weak early and spikes at Tier 5. It gets faction-count stats (Sovereign Shakka gives different allies +4/+4 per faction each End Turn) and doubled Death triggers (Double-Trouble Bjorn, a 12/4 back-row unit). Roni gets more Group Stage pressure from Windstrike Grandmaster and starts its engine at Tier 4. The neutral pool also holds the cleanest answers to Roni's carries, and Barrier does not stop them. Deadly Joke's 'Death: Destroy the enemy that killed me' deletes a Faelan Twinspell or Triumphant Archivist that kills it, and Ranged does not prevent that. Getova Here's 'Kickstart: Enemy units swap rows' moves Roni's fragile Ranged back row (Archers 7/2, Aeris 8/4) to the front. Vengeful Shakka steals Taunt from Roni's few Taunt units (Tactician family, Rancorous Swordmaster). Even.",
+      "howToWin": [
+        "Take Group Stage points with Grandmaster rows before Sovereign Shakka and Bjorn come online at Tier 5.",
+        "Don't put every stat on one unit. Unifying Swordmaster (+3/+3 to your units per Combo), Recurring Archivist (+6/+4 to allies per Combo) and Stoic Aeris spread growth across the board, so losing one carry to Deadly Joke is not game-losing.",
+        "Give a Ranged carry Flying with Aerion Cloudscale. Ranged plus Flying reaches the back row, where Double-Trouble Bjorn (12/4) sits.",
+        "Keep a second Barrier body in the back row so the board still has Barrier in front after a Getova Here row swap."
+      ],
+      "positioning": "Expect Getova Here. Split Barrier bodies across both rows (for example Oakheart Warden front and Peak Caedrel back) so whichever row ends up in front is shielded. Don't rely on Taunt walls, because Vengeful Shakka takes them.",
+      "threats": ["Deadly Joke", "Getova Here", "Getova the Mighty", "Double-Trouble Bjorn", "Sovereign Shakka", "Vengeful Shakka", "Shay Everlight"],
+      "tech": ["Aerion Cloudscale", "Windstrike Grandmaster", "Unifying Swordmaster", "Recurring Archivist", "Stoic Aeris", "Oakheart Stalwart"]
+    },
+    {
+      "opponent": "barmund",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Both decks are slow Recruit-Phase scalers, and neither can disrupt the other's shop engine. Barmund grows through Brews and Cheers: Cheerer's Union gives +5/+5 to its units per Cheers, and Toastmaster Thorim plays hand Brews twice. Roni comes online slightly earlier (Unifying Swordmaster left of Recaller Lyrielle at Tier 4) and has real Group Stage pressure from Grandmaster, while Barmund's T1-T2 boards are weak. In combat, Barmund's Taunt and Barrier walls (Grand Vaultkeeper, Rock Bouncers, Skabs) absorb Roni's Ranged hits. Roni strips Barrier with Multistrike second swings and Aeris Stormsplitter's Cleave. AWOL Warcrier and Dromlim Smash have Overwhelm, so excess damage spills once onto a random Roni unit and can pop a Barrier or reach the back row. Whoever banks more permanent stats by the Final Stage wins.",
+      "howToWin": [
+        "Win Group Stage rounds 1-4 with Windstrike Grandmaster before Cheerer's Union arrives (Tier 4, turns 6-7).",
+        "At Tier 4, take Unifying Swordmaster, Recaller Lyrielle and Recurring Archivist. Golden Unifying gives +6/+6 per Combo, which matches Union growth.",
+        "Get through Taunt and Barrier walls with Multistrike (Grandmaster row, Poised Stag): the first swing pops the Barrier and the second lands. Aeris Stormsplitter's Cleave pops the Barriers next to the Taunt target.",
+        "Keep your hand clear for free replays. Neither deck disrupts the other's shop, so the race is pure efficiency."
+      ],
+      "positioning": "Barmund's Taunt units pull your attacks onto themselves. Put Aeris Stormsplitter where it attacks early, so its Cleave hits the Taunt unit's row-neighbours. Keep Barrier on all three front slots to absorb AWOL Warcrier's +15 DMG Overwhelm hits.",
+      "threats": ["Cheerer's Union", "Toastmaster Thorim", "AWOL Warcrier", "Dromlim Smash", "Gunnar Copperhammer", "Grand Vaultkeeper", "Brew-Mammy Boima"],
+      "tech": ["Windstrike Grandmaster", "Aeris Stormsplitter", "Poised Stag", "Unifying Swordmaster", "Recurring Archivist", "Oakheart Warden"]
+    },
+    {
+      "opponent": "gorm",
+      "score": -1,
+      "verdict": "Unfavored",
+      "why": "Gorm's Survive engine fires when its units survive an attack 'either you attack an enemy or an enemy attacks you'. Every Roni swing that fails to kill a Gorm unit therefore pays Gorm. Barrier bodies like Cold as Ice Queen and Rhino Ravager, and Peerless Protector with Berserk, all survive hits. Each surviving swing triggers Peerless Protector (+4/+4 permanently to different allies) and Rhino Ravager (+6 DMG permanently to its units for each ally with Survive). Roni's many medium Multistrike and Ranged hits feed this. Frostbite (Hailwing Zenith on 3 random enemies, Battle-scarred Mountaineer) makes Roni units deal no damage until they attack or take damage, which wastes the first swing of Kickstart-loaded units like Triumphant Archivist. The main payoff, Volley Yeti Huckster (8/4), sits in the back row, and Roni has no Flying unit. Roni's edges are Grandmaster tempo before Gorm's Tier 4 engine and Barriers that absorb the first hit from Volley-pumped attackers.",
+      "howToWin": [
+        "Bank Group Stage wins early with Grandmaster rows. Gorm's engine needs Tier 4.",
+        "Put stats into fewer, bigger hitters that kill in one swing (Faelan Twinspell, Triumphant Archivist, Chaining Archivist row buffs). A hit that kills gives no Survive trigger, and a chip hit does.",
+        "Multistrike answers Frostbite. The first swing clears it and the second deals full damage, so keep the carry in Windstrike Grandmaster's row or give it Poised Stag's Multistrike.",
+        "Give a Ranged carry Flying with Aerion Cloudscale. Ranged plus Flying reaches Volley Yeti Huckster (8/4) and Glacial Gains: Warcry (4/6) in the back row and takes no return damage."
+      ],
+      "positioning": "Keep Barrier on all front slots so Volley-pumped Kickstart hits waste their first swing. Put the Multistrike row (Grandmaster plus carries) in the back so Frostbitten carries still get a second swing and stay shielded.",
+      "threats": ["Volley Yeti Huckster", "Rhino Ravager", "Peerless Protector", "Cold as Ice Queen", "Hailwing Zenith", "Glacial Gains: Warcry", "Battle-scarred Mountaineer"],
+      "tech": ["Aerion Cloudscale", "Windstrike Grandmaster", "Poised Stag", "Faelan Twinspell", "Triumphant Archivist", "Oakheart Warden"]
+    },
+    {
+      "opponent": "saya",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Saya's Summon Storm grows permanently even when it loses. Shuriken Savant gives allies +6/+6 permanently 'when a Ninja is summoned in combat', and Nightclaw Posse gives +8/+8 at End Turn per Ninja summoned last combat. Roni has a direct punisher in Quickshot Archer (Ranged, 'When an enemy unit is summoned, I attack it immediately', 5 uses). It shoots Waylayer Lotus's Ambush Ninjas and Purr-fect Phantom as they enter and takes no damage back. Fewer surviving Ninjas means fewer 'Ninja attacks' for Iron-Grip Ambushido. It cannot stop the Savant trigger, which fires on the summon. Waylayer gives its Ninjas First Strike, but Roni's Barriers absorb that first hit. Rin Shadowstrike's back-right Stealth carry (double DMG) can't be attacked while a non-Stealth ally stands. Both decks peak at Tier 5. Even.",
+      "howToWin": [
+        "Slot Quickshot Archer from Tier 3 and keep it alive. Its 5 attacks thin the Ninja summons before Iron-Grip Ambushido and Pouncing Nightclaw cash them in.",
+        "Race the Recruit Phase: Unifying Swordmaster at Tier 4 against Shuriken Savant at Tier 4. Faelan Twinspell and Recurring Archivist bank more per turn than Savant does per Ninja once the chain is running.",
+        "Give a Ranged carry Flying with Aerion Cloudscale to kill Shuriken Savant (8/4) or Iron-Grip Ambushido (5/4) in the back row. Stealth only protects units until they attack.",
+        "Aeris Stormsplitter's Cleave hits the target's row-neighbours, which clears small summoned Ninjas next to the Taunt Nightclaw Posse."
+      ],
+      "positioning": "Put Quickshot Archer (7/2) in the back row behind a Barrier body. Fill the front with Barrier units to soak First Strike Ambush Ninjas. Saya summons need free slots on Saya's side, and you cannot change that, so focus on killing summons fast.",
+      "threats": ["Shuriken Savant", "Waylayer Lotus", "Nightclaw Posse", "Iron-Grip Ambushido", "Kunoichi Twinblade", "Pouncing Nightclaw", "Rin Shadowstrike"],
+      "tech": ["Quickshot Archer", "Aerion Cloudscale", "Aeris Stormsplitter", "Oakheart Warden", "Recurring Archivist"]
+    },
+    {
+      "opponent": "tuck",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Both decks bank board-wide permanent stats in the Recruit Phase. Tuck has Admiral Booty Bill (+3/+3 to its units per Plunder trigger) with Plunder(1) units. Roni has Unifying, Recurring Archivist and Faelan Twinspell per Combo. Neither disrupts the other's shop. Tuck's combat Bounty line needs Roni units to be damaged or killed. Bloodhound Bounty Hunter marks damaged enemies, which Barrier denies. Cursed Bounty Board's 'Death: Set a Bounty on 2 random enemies' needs no damage, though, and Zahara Deadshot or Niceshot then deal their DMG to every Bountied enemy, and ability damage pops Barrier. Tuck's engine units sit in the back with low HP (Admiral Booty Bill 4/7, Big Kahuna Titan 9/3), and Roni has no Flying unit. Both are slow on turns 1-3, and Roni's Grandmaster gives it the early edge.",
+      "howToWin": [
+        "Take Group Stage rounds with Windstrike Grandmaster while Tuck is on weak T1-T3 boards.",
+        "Hit Tier 4 on time for Unifying Swordmaster and Recaller Lyrielle, then out-bank Bill with Recurring Archivist and Faelan Twinspell.",
+        "Give a Ranged carry Flying with Aerion Cloudscale to reach Admiral Booty Bill or Sun-Kissed Seraphine in the back row.",
+        "Keep Barriers coming back (Oakheart Warden, Oakheart Stalwart) so Zahara's Bounty damage is absorbed rather than chipping carries."
+      ],
+      "positioning": "Barrier bodies in front and no empty front slots. Cursed Bounty Board is Taunt, so expect your first swings to go into it, and keep the carries' Barriers for Zahara's area damage.",
+      "threats": ["Admiral Booty Bill", "Bodacious Booty", "Staycation Leviathan", "Sun-Kissed Seraphine", "Zahara Deadshot", "Cursed Bounty Board", "Bloodhound Bounty Hunter"],
+      "tech": ["Aerion Cloudscale", "Oakheart Warden", "Oakheart Stalwart", "Windstrike Grandmaster", "Unifying Swordmaster", "Recurring Archivist"]
+    },
+    {
+      "opponent": "brimlet",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "All of Brimlet's real payoffs are Tier 5, and it is weak before turns 7-8. Roni has Group Stage pressure (Windstrike Grandmaster) and starts its engine at Tier 4 (Unifying Swordmaster plus Recaller Lyrielle), so it banks Group Stage points and reaches the Final Stage with Faelan and Recurring stacks already growing. Brimlet's combat-discard burst summons units mid-fight. Ankle-Breaker Bullish summons itself each time it is discarded in combat, and Fangirl Gorgon Zola summons a Demon from hand to attack first. Quickshot Archer attacks each summoned unit immediately (Ranged, 5 uses). Bullish's +10/+10 is still granted, so this trims the board rather than stopping it, and those in-fight stats are temporary anyway. If the game drags, Mild Gorgon Zola (+6/+6 to Brimlet's units per discard, permanent) can out-scale Roni.",
+      "howToWin": [
+        "Win turns 2-7 hard: Grandmaster rows early, Tier 4 on time (Aemon Mysticheart's discount helps).",
+        "Have Quickshot Archer on the board once Brimlet shows MVP Lucifair, Maestro Soulflame or Ankle-Breaker Bullish, so each summoned Demon gets shot as it lands.",
+        "Spread permanent stats (Unifying, Recurring Archivist) so Ankle-Breaker's +10/+10 combat burst cannot catch up in a single fight.",
+        "Maestro Soulflame is Taunt and its Death discards Brimlet's hand, which feeds Bullish. Expect a summon wave when it dies and keep Quickshot charges for it."
+      ],
+      "positioning": "Quickshot Archer in the back row behind a Barrier body. Barrier units in front to absorb the first swing of each summoned Ankle-Breaker Bullish or Fangirl-summoned Demon.",
+      "threats": ["Mild Gorgon Zola", "Ankle-Breaker Bullish", "MVP Lucifair", "Maestro Soulflame", "Balrock the Fallen", "Fangirl Gorgon Zola"],
+      "tech": ["Windstrike Grandmaster", "Quickshot Archer", "Aemon Mysticheart", "Unifying Swordmaster", "Recurring Archivist", "Oakheart Warden"]
+    },
+    {
+      "opponent": "mimi",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Mimi's main Module engine is Recruit-Phase and permanent. Wrenching Outmaneuver gives Gnomes +2/+2 per Module given, and Roni cannot touch it, just as Mimi cannot touch Roni's Combo chain. Its combat side is a summon swarm (Botsitter Legion's Death summons 3 Buddy Bots, plus Tink tokens). Quickshot Archer shoots those summons as they appear, and Aeris Stormsplitter's Cleave hits the target's row-neighbours for full damage. Killing Linked bodies cuts both ways, though. Watts the Freak gives Mimi's Gnomes +3/+3 permanently 'when an ally with Link dies', and Link splits damage across Linked allies. Mimi has little pressure on turns 1-4, where Roni's Grandmaster wins rounds. Bro Over 9000's Kickstart (+4/+4 per Module per unit) and Ho-Ho-Bro 9000 (+10/+10 per MegaMod gained this game) give Mimi big Final Stage spikes. Even.",
+      "howToWin": [
+        "Take early rounds with Grandmaster. Mimi's real power arrives at Tier 4-5.",
+        "Use Quickshot Archer and Aeris Stormsplitter to win the fight, accepting that Linked deaths feed Watts the Freak. Winning the round matters more than denying Watts in the Group Stage.",
+        "Give a Ranged carry Flying with Aerion Cloudscale. Mimi's ongoing payoffs (Watts the Freak 6/2, Wrenching Outmaneuver 6/5) must stay alive in the back row, and Ranged plus Flying reaches them.",
+        "Match Mimi's permanent growth with Recurring Archivist, Faelan Twinspell and golden Unifying Swordmaster."
+      ],
+      "positioning": "Quickshot Archer back row behind Barrier. Use Barrier bodies in front against Bro Over 9000's Kickstart-pumped first swings.",
+      "threats": ["Wrenching Outmaneuver", "Bro Over 9000", "Ho-Ho-Bro 9000", "Watts the Freak", "Botsitter Legion", "Aegis Wall-o-matic"],
+      "tech": ["Quickshot Archer", "Aeris Stormsplitter", "Aerion Cloudscale", "Windstrike Grandmaster", "Recurring Archivist"]
+    },
+    {
+      "opponent": "xochi",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Xochi's early 2/3-4/3 bodies lose to a Windstrike Grandmaster row (+4/+4 and Multistrike). Its Blood Bond side is weak into Barrier: Huitzilopochtli Paragon's 'Death: Deal my DMG to enemies with Blood Bond' is ability damage, which Roni's Barriers absorb once. Roni's Ranged carries hit Xochi's 15/15-25/25 Paragons and Guardians without taking damage back. Late, though, Xochi scales team-wide with no cap. Crimson Tonalli (Taunt, Kickstart +10/+10 per sacrifice this game), Tonatiuh Paragon and the Ritual(1) Cascade through Floating Ghost Stepper all run in the shop or at Kickstart, where Roni cannot interfere. Group Stage edge goes to Roni, and the Final Stage is a pure scaling race.",
+      "howToWin": [
+        "Punish Xochi's slow start with Grandmaster and take Group Stage points before Paragon bodies arrive.",
+        "Keep Barrier on the carry (Glorious Enchanter's Combo, Sylvan Kettlebell) to blank Blood Bond death damage.",
+        "Use Ranged carries (Faelan Twinspell, Archers, Lord Astral de Eion) so attacks into 25/25 Paragons don't bleed your HP.",
+        "Give a Ranged carry Flying with Aerion Cloudscale to reach Floating Ghost Stepper (2/3) or Playday Oracle in the back row. They run the Ritual cascade and Paragon generation."
+      ],
+      "positioning": "Crimson Tonalli is Taunt, so your first swings go into it. Keep Barrier bodies in front and the Ranged carries behind them, and don't open a column with an empty front slot.",
+      "threats": ["Crimson Tonalli", "Playday Oracle", "Floating Ghost Stepper", "Huitzilopochtli Paragon", "Tonatiuh Paragon", "Gloating Weaver"],
+      "tech": ["Windstrike Grandmaster", "Faelan Twinspell", "Aerion Cloudscale", "Glorious Enchanter", "Oakheart Warden", "Lord Astral de Eion"]
+    },
+    {
+      "opponent": "gulfang",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Gulfang's devour engine is Recruit-Phase and peaks at Tier 5 (Overcharged Voltara: +11/+11 to its units per unit devoured this turn), and its early boards are weak, so Roni's Grandmaster tempo and Tier 4 engine come first. The combat-summon line (Basilisk Broodmaster's Kickstart summon, Funkadelic Noxious Drake's 'Death: Summon 3 different Dragons... They attack immediately') runs into Quickshot Archer, and Barrier absorbs the 'attack immediately' swings. Barrier also denies kills to Bountiful Sore Loser (+6/+6 per Dragon kill). The lean-board line is the problem. Lonewing Alpha grows Dragons per empty slot, ending in one or two giant Flying or Taunt carries. Flying aims at Roni's back-row Ranged carries, and Roni has no destroy, Capture or transform effect to answer a single carry. Even.",
+      "howToWin": [
+        "Take Group Stage rounds before Gulfang's Tier 5 feast turns (turn 8+).",
+        "Quickshot Archer on board against summon builds. Its 5 Ranged shots hit Broodmaster's 1/3 Taunt summon and Noxious Drake's summons as they enter.",
+        "Against a lean Flying carry, give the back row its own Barrier (Peak Caedrel, Glorious Enchanter's Combo, Sylvan Kettlebell) so Flying swings are absorbed.",
+        "Out-bank with Recurring Archivist and Faelan Twinspell. Gulfang's growth depends on devour fodder each turn, and yours doesn't."
+      ],
+      "positioning": "Flying aims at the back row, so don't leave the back row without Barrier. Put Peak Caedrel (Barrier, grows on Elf attacks) in the back and Oakheart Warden in front, re-shielding 2 allies per attack.",
+      "threats": ["Overcharged Voltara", "Funkadelic Noxious Drake", "Guardian Subjugator", "Lonewing Alpha", "Bountiful Sore Loser", "Basilisk Broodmaster"],
+      "tech": ["Quickshot Archer", "Oakheart Warden", "Peak Caedrel", "Glorious Enchanter", "Windstrike Grandmaster", "Sylvan Kettlebell"]
+    },
+    {
+      "opponent": "mortimer",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Mortimer's Cursed units die right after attacking, so each Roni Barrier absorbs a Cursed swing for nothing. Quickshot Archer shoots summoned tokens: Infesting Spider Mama summons 8 Cursed Spiders, and Quickshot has 5 uses. But the Hurt Ladder pings everything. Ungoliant-Phobia ('Attack and Death: Deal 1 DMG to all units') strips every Roni Barrier at once. Zombie Shelob Syphi turns each Undead damage instance into permanent row stats, and Madame Ghoulish gives Undead +10/+10 per death late. Killing Cursed tokens also feeds Mortimer's per-death payoffs (Riptide Reaver, Madame). Both decks bank permanent stats. Even.",
+      "howToWin": [
+        "Re-shield after Ungoliant's ping. Oakheart Warden gives 2 allies Barrier on every attack, and Oakheart Stalwart/Defender pass Barrier on when theirs breaks.",
+        "Give a Ranged carry Flying with Aerion Cloudscale to kill Zombie Shelob Syphi (9/6) in the back row. It is the bank for the whole Hurt Ladder.",
+        "Grow in the shop (Recurring Archivist, Faelan Twinspell, Unifying Swordmaster) rather than relying on combat-only buffs. Mortimer's recursion makes long fights.",
+        "Use Quickshot Archer on boards built around Infesting Spider Mama, but expect each Cursed death to feed Mortimer's death counters."
+      ],
+      "positioning": "Barrier in every front slot (Cursed swings die on it). Keep the carry behind Oakheart Warden's column so the Warden's re-shields land after the Ungoliant ping. Review-Bombed Summoner gives an Undead Taunt and +10 DMG, so expect your first swings to go into that unit.",
+      "threats": ["Ungoliant-Phobia", "Zombie Shelob Syphi", "Madame Ghoulish", "Infesting Spider Mama", "Review-Bombed Summoner", "Zombie Frightful Baggins"],
+      "tech": ["Oakheart Warden", "Oakheart Stalwart", "Aerion Cloudscale", "Quickshot Archer", "Recurring Archivist", "Triumphant Archivist"]
+    },
+    {
+      "opponent": "fiddle",
+      "score": -1,
+      "verdict": "Unfavored",
+      "why": "Heckle fires 'before an enemy attacks', so every Roni attack pays Fiddle. Delirious Duo gives Fiddle's units +6/+3 permanently per Heckle, Rampant-Ref Dodo re-fires the other Heckles and adds +8/+4, and Overhead Outrider gives +9/+1 per Heckle at End Turn. Roni's combat tools add attacks: Windstrike Grandmaster and Poised Stag give Multistrike, and Sharpshooter Aeris, Rapid-Fire Archer and Quickshot Archer make bonus attacks. All of them feed the Heckle count. Frothing Guzzler deals 2 DMG to Roni's strongest unit at Kickstart and then Poisons it. Barrier blocks the 2 DMG, but Poisoned is still applied. Glowcap Cherisher then gives Fiddle half that unit's stats every Start Turn, which hurts Roni's Final Stage carries (Faelan Twinspell, Triumphant Archivist) most. Barrier does blank Fiddle's 1-HP Trap pings. The Heckle units must be alive to work, and Roni can only reach the back row with Aerion Cloudscale.",
+      "howToWin": [
+        "Take Group Stage points early. Fiddle's Heckle storm needs Tier 4-5 Legendaries.",
+        "Late, don't stack Multistrike or bonus-attack Archers. Win with fewer, bigger hits that kill, which means permanent Recruit stats.",
+        "Spread stats with Unifying Swordmaster, Recurring Archivist and Stoic Aeris instead of one mega-carry. Glowcap steals half of one Poisoned unit, so a flatter board loses less.",
+        "Kill the Heckle units: give a Ranged carry Flying with Aerion Cloudscale for back-row Delirious Duo or Rampant-Ref Dodo, and use Aeris Stormsplitter's Cleave to hit row-mates of Fiddle's Taunt Traps."
+      ],
+      "positioning": "Barrier bodies in front, where Fiddle's Traps and Poison pings land. Don't put Windstrike Grandmaster in your main attacking row late. Each extra swing is one more Heckle.",
+      "threats": ["Delirious Duo", "Rampant-Ref Dodo", "Overhead Outrider", "Frothing Guzzler", "Glowcap Cherisher", "Apex Dodo", "Smug Rigger"],
+      "tech": ["Aerion Cloudscale", "Aeris Stormsplitter", "Unifying Swordmaster", "Recurring Archivist", "Stoic Aeris", "Oakheart Warden"]
+    },
+    {
+      "opponent": "elyra",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Both decks are slow spell-or-play-count engines that bank permanent stats in the Recruit Phase. Elyra has Harmonic Astrolabe (End Turn +10/+10 to its units, repeated per unique Focus Spell cast). Roni has Unifying, Faelan Twinspell and Recurring Archivist. Both are choked by the 6-card hand limit. Elyra spikes at Tier 4 (Astrolabe) at the same time as Unifying, and Roni has more early pressure through Grandmaster. In combat, Elyra's Piercing ('deals its damage to enemies in its target's column') hits Roni's front Barrier unit and the back-row carry behind it in one swing, so column shielding does not protect Roni's Ranged back row. Overseer Strix's single-target nuke can also burst a carry. Elyra's own payoffs (Spellweaver Beatrix 4/4, Spellwhip 4/1) are fragile back-row bodies. Even.",
+      "howToWin": [
+        "Take early rounds with Grandmaster. Elyra is weak before Tier 4.",
+        "Give back-row carries their own Barrier (Glorious Enchanter's Combo, Sylvan Kettlebell, Faelan Twinspell's Barrier), since Piercing reaches them through the front unit.",
+        "Give a Ranged carry Flying with Aerion Cloudscale to kill Spellweaver Beatrix or Harmonic Astrolabe in the back row.",
+        "Keep your hand lean (6 cards) so Recaller and Start Turn returns don't burn cards. Elyra is under the same squeeze."
+      ],
+      "positioning": "Piercing hits a whole column. Put Barrier on both the front and back unit of the column that holds your carry, and spread key pieces across columns rather than stacking two carries in one.",
+      "threats": ["Harmonic Astrolabe", "Spellweaver Beatrix", "Moonlit Strix", "Titanic Talos", "Overseer Strix", "Starbound Zephyr", "Recursive Fizzlewick"],
+      "tech": ["Aerion Cloudscale", "Glorious Enchanter", "Sylvan Kettlebell", "Windstrike Grandmaster", "Unifying Swordmaster", "Oakheart Stalwart"]
+    }
+  ],
+  "pairings": [
+    {
+      "partner": "gorm",
+      "rating": "A",
+      "why": "Roni's Multistrike granters target allies of any faction, and Gorm's best payoff, Volley Yeti Huckster, fires on every Attack. Gorm's Barrier and Taunt bodies (Cold as Ice Queen) protect Roni's fragile Ranged back row. Gorm's 'your units' permanent DMG (Rhino Ravager) lands on Elves too. Gorm's Tier 4-5 units also count as plays for Roni's Combo units.",
+      "crossCombos": [
+        {
+          "name": "Multistrike Volley",
+          "pieces": [
+            {"type": "unit", "name": "Volley Yeti Huckster"},
+            {"type": "unit", "name": "Windstrike Grandmaster"},
+            {"type": "unit", "name": "Poised Stag"},
+            {"type": "unit", "name": "Rhino Ravager"},
+            {"type": "keyword", "name": "Multistrike"},
+            {"type": "keyword", "name": "Survive"}
+          ],
+          "howItWorks": [
+            "Volley Yeti Huckster: 'Kickstart and Attack: Trigger all Survive abilities of your units. Survive: Gain +3/+3 permanently.'",
+            "Windstrike Grandmaster: 'Kickstart: Give the allies in my row +4/+4 and Multistrike.' That means allies of any faction, so a Volley in Grandmaster's row attacks twice and its Attack trigger fires twice per combat.",
+            "Poised Stag ('Kickstart: Give 2 allies Multistrike and my DMG') does the same from any slot and adds 8 DMG to Volley.",
+            "Each extra Survive sweep also fires Rhino Ravager: 'Kickstart and Survive: Give your units +6 DMG permanently for each ally with Survive'. 'Your units' includes your Elves."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "tuck",
+      "rating": "A",
+      "why": "Tuck's Tier 5 Pirates have Play effects worth repeating, and Roni has a generic 'return an ally' tool (Blissful Soulseeker) plus Combos that fire on any Tier 5 play. Tuck's Frostgild hero pays off Roni's temporary goldens.",
+      "crossCombos": [
+        {
+          "name": "Leviathan Rebound",
+          "pieces": [
+            {"type": "unit", "name": "Lunging Leviathan"},
+            {"type": "unit", "name": "Blissful Soulseeker"},
+            {"type": "unit", "name": "Admiral Booty Bill"},
+            {"type": "unit", "name": "Faelan Twinspell"}
+          ],
+          "howItWorks": [
+            "Lunging Leviathan (Tier 5): 'Play: Get 3 Treasures. Sell: Get 3 Treasures.' As a Tier 5 play it also fires every Combo on your board, including Faelan Twinspell ('+7/+5 permanently').",
+            "Sell Blissful Soulseeker ('Sell: Give an ally +4/+4 and return it to your hand') on Leviathan. It works on any ally, not only Elves. Replay Leviathan for 3 more Treasures and a second Tier 5 Combo chain.",
+            "Optional, Clan War prep runs / Gauntlet only: the dealer spell Rebounding Trinket ('Return an ally to your hand') gives the same replay. Standard runs do not draw dealer spells.",
+            "Each Treasure played advances Plunder, and Admiral Booty Bill gives 'your units +3/+3 permanently' whenever an ally's Plunder triggers."
+          ]
+        },
+        {
+          "name": "Gilded Standard",
+          "pieces": [
+            {"type": "unit", "name": "Faelan the Gilded"},
+            {"type": "hero", "name": "Frostgild"}
+          ],
+          "howItWorks": [
+            "Faelan the Gilded: 'Combo and Kickstart: Make a random ally Golden until next turn.' Its Combo fires on any Tier 5 play in the Recruit Phase, and the golden ally stays Golden through End Turn.",
+            "Frostgild (Tuck hero): 'End Turn: Give your ally units +6/+6 if you have a Golden unit on the board.' That is a free +6/+6 to the whole board every turn you make a Tier 5 play.",
+            "Faelan the Gilded shares its unit slot with Faelan Twinspell, so equip one version per loadout. Tripling Weaver ('I can triple with any Elf') is a backup for a permanent Golden."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "barmund",
+      "rating": "B",
+      "why": "Barmund hands out many separate stat gains (each Brew is its own '+1/+1') to all your units, which is the trigger for Symbiotic Caedrel. Barmund's Taunt walls also cover Roni's Ranged back row. Watch the hand: Brews and Roni's Start Turn returns compete for the 6 slots.",
+      "crossCombos": [
+        {
+          "name": "Brewed Symbiosis",
+          "pieces": [
+            {"type": "unit", "name": "Symbiotic Caedrel"},
+            {"type": "unit", "name": "Gunnar Copperhammer"},
+            {"type": "unit", "name": "Grand Vaultkeeper"},
+            {"type": "keyword", "name": "Brew"}
+          ],
+          "howItWorks": [
+            "Symbiotic Caedrel: 'Ongoing: When a different ally gains stats, give me +3/+3.'",
+            "Gunnar Copperhammer: 'Play and End Turn: Give 2 Brews to all your units.' A Brew reads 'Give a unit +1/+1', so every other ally gaining a Brew is a stat gain that triggers Symbiotic Caedrel.",
+            "Grand Vaultkeeper (Taunt): 'End Turn: Give a Brew to your units' adds one more round every turn and is a Taunt wall in front of your Ranged Elves.",
+            "Gunnar Copperhammer is Tier 5, so playing it also fires every Combo on your board."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "elyra",
+      "rating": "B",
+      "why": "Elyra's add-a-card and cast-a-spell payoffs count Roni's Recall spells. Echo Weaver and Recalling Everglow make Recall spells that are both 'added' and 'cast', and Elf-generating Roni cards add more cards.",
+      "crossCombos": [
+        {
+          "name": "Recall Chorus",
+          "pieces": [
+            {"type": "hero", "name": "Sir Hoots"},
+            {"type": "unit", "name": "Echo Weaver"},
+            {"type": "unit", "name": "Supreme Beatrix"},
+            {"type": "unit", "name": "Recalling Everglow"}
+          ],
+          "howItWorks": [
+            "Echo Weaver: 'Start Turn: Get 2 Recall spells.' Recall reads 'Return an Elf to your hand.'",
+            "Sir Hoots (Elyra hero): 'When you cast a spell or add a card, give your units +1/+1.' Each Recall gives +1/+1 when you get it and +1/+1 when you cast it, so Echo Weaver alone is +4/+4 to your units every turn, before the replayed Elf's own Play or Combo.",
+            "Supreme Beatrix: 'Ongoing: When you add a card, give allies +1/+2.' It triggers on each Recall received and on cards from Recalling Everglow ('Sell: Get a Recall spell...'), Jubilant Alchemist or Deer Leader Stag.",
+            "Supreme Beatrix is Tier 5, so playing it fires your Combos too."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "thunk",
+      "rating": "B",
+      "why": "Tyrranical Tul'Rag pays all allies per Orc attack, and Roni can hand Multistrike to Orcs outside Uruk Captain's row. Roni's generic return effect (Blissful Soulseeker) repeats Whetstone Armsbearer's Play. Orcs print no Barrier, and Oakheart Warden supplies it.",
+      "crossCombos": [
+        {
+          "name": "Tyrant's Gale",
+          "pieces": [
+            {"type": "unit", "name": "Tyrranical Tul'Rag"},
+            {"type": "unit", "name": "Windstrike Grandmaster"},
+            {"type": "unit", "name": "Poised Stag"},
+            {"type": "keyword", "name": "Multistrike"}
+          ],
+          "howItWorks": [
+            "Tyrranical Tul'Rag: 'Ongoing: When an Orc attacks, give all allies +12/+4.' 'All allies' includes your Elves.",
+            "Non-golden Uruk Captain gives Multistrike only to Orc allies in its own row. Windstrike Grandmaster ('Give the allies in my row +4/+4 and Multistrike') covers Orcs in the other row, and Poised Stag ('Give 2 allies Multistrike and my DMG') covers any 2 Orcs.",
+            "Every extra Orc swing is another +12/+4 to the whole board for that combat. Don't spend these on Two-Time Kaz, which already has Multistrike."
+          ]
+        },
+        {
+          "name": "Whetstone Rebound",
+          "pieces": [
+            {"type": "unit", "name": "Whetstone Armsbearer"},
+            {"type": "unit", "name": "Blissful Soulseeker"}
+          ],
+          "howItWorks": [
+            "Whetstone Armsbearer: 'Play: Give your Orcs +4/+4 permanently and increase this by +3/+3 everywhere.'",
+            "Sell Blissful Soulseeker ('Sell: Give an ally +4/+4 and return it to your hand') on the Armsbearer and replay it. Your Orcs get the grown buff again and it grows another +3/+3. Only Orcs gain from it.",
+            "Armsbearer is Tier 2, so each replay also fires your Tier 1-2 Combo Elves (Parched Deer, Lyrielle the Spark)."
+          ]
+        }
+      ]
+    }
+  ]
+}

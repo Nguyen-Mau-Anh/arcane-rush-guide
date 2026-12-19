@@ -1,0 +1,4348 @@
+{
+ "dealer": "mimi",
+ "faction": "Gnome",
+ "asOfSeason": 9,
+ "summary": "Mimi's Gnomes win by turning repeatable events into PERMANENT stats: every Module handed out (Wrenching Outmaneuver), every Linked death (Watts the Freak, Just-in-Time/Master Outmaneuver) and every full-board Death (Timely Deliverer) grows the whole Gnome board, and Kickstart finishers (Bro Over 9000 per Module, Ho-Ho-Bro 9000 per MegaMod) cash the stockpile each fight. The three axes are Modules (Augment/Kickstart/End Turn Module sources into Wrenching, Octane, Jenkins and Bro Over 9000), Link swarm and death value (Buddy Bot tokens, Botsitter Legion, Junkyard Assembly), and the Season 9 MegaMod line (Santa's Little Deliverer, Snow Day Botsitter, Polar Express into Ho-Ho-Bro 9000).",
+ "triggers": [
+  {
+   "trigger": "Module gain (Augment / give a Module)",
+   "enablers": [
+    "Augment Spell",
+    "Twin-Drive Auto Bot",
+    "Elevated Auto Bot",
+    "Doodling Auto Bot",
+    "Auto Bot",
+    "Adaptive Auto Bot",
+    "Scrapped Madcap",
+    "Captain Sparks McFly",
+    "Wall-o-matic",
+    "1-bit Wall-o-matic",
+    "2-bit Wall-o-matic",
+    "Auto Wall-o-matic",
+    "Cardsmith",
+    "Almost-Done Cardsmith",
+    "Nearly-Done Cardsmith",
+    "Finally-Done Cardsmith",
+    "Cogsworth Cardsmith",
+    "Lass",
+    "Scrap Lass",
+    "Assistant Lass",
+    "Collab Lass",
+    "Liquidator Lass",
+    "Dori",
+    "One Punch Dori",
+    "One-Two Punch Dori",
+    "Dori Quickfix",
+    "Dori Itchy-Finger",
+    "Handy",
+    "Captain Handy",
+    "General Handy",
+    "Handy Redistributor",
+    "Handy Avenger",
+    "Grit & Grind Outmaneuver",
+    "Junkyard Architect",
+    "Junkyard Inventor",
+    "Junkyard Silver Scrapper",
+    "Junkyard Assembly",
+    "Deliverer",
+    "Finale Deliverer",
+    "Funicycle Joyride",
+    "Cross-Fit Funicycle",
+    "Madcap Funicycle",
+    "Invincibro 9000",
+    "Do-U-Even-Lift Bro 9000",
+    "Botsitter Gamba",
+    "Explosive Botsitter",
+    "Snow Day Botsitter",
+    "Barnaby",
+    "Barnaby Brightspark",
+    "Barnaby Thunderstruck",
+    "Patented Barnaby",
+    "Live-Wire Barnaby",
+    "Cold Fusion",
+    "Power Core",
+    "Yule Express"
+   ],
+   "payoffs": [
+    "Wrenching Outmaneuver",
+    "Mister Outmaneuver",
+    "Grinding Outmaneuver",
+    "Sparks McFly",
+    "Major Sparks McFly",
+    "Captain Sparks McFly",
+    "Invincibro 9000",
+    "Funicycle",
+    "Funicycle Distributor",
+    "Replica Funicycle",
+    "Johnny Octane",
+    "Johnny Jenkins",
+    "Johnny Nitro",
+    "Johnny Turbo",
+    "Bro Over 9000",
+    "Barnaby Festivolt",
+    "Raygun MegaMod",
+    "Junkyard Bot"
+   ],
+   "notes": "'Give' and Augment ('Discover a Module to attach to a Gnome') wordings are the safest reads for 'when you give a Module'. 'Gain', 'transfer' and Funicycle's 'I also get it' may not trigger Wrenching/Mister/Grinding. Modules gained in combat without 'permanently' should be treated as for that fight only. MegaMods are NOT Modules (official keyword: 'does not count as a Module'). Dealer spells here (Yule Express) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Kickstart",
+   "enablers": [
+    "Auto Bot",
+    "Adaptive Auto Bot",
+    "Doodling Auto Bot",
+    "Tink",
+    "Artisan Tink",
+    "Cuddly Tink",
+    "Officer Sparks McFly",
+    "Captain Sparks McFly",
+    "Botsmith",
+    "Scrap Lass",
+    "Dori",
+    "Handy Redistributor",
+    "Just-in-Time Deliverer",
+    "Funicycle Joyride",
+    "Cross-Fit Funicycle",
+    "Bro Over 9000",
+    "Do-U-Even-Lift Bro 9000",
+    "Ho-Ho-Bro 9000",
+    "Power-Gauntlet MegaMod",
+    "Getova the Mighty",
+    "Vengeful Shakka",
+    "Temporal Catalyst",
+    "Cool Boots"
+   ],
+   "payoffs": [
+    "Bro Over 9000",
+    "Ho-Ho-Bro 9000",
+    "Just-in-Time Deliverer",
+    "Captain Sparks McFly",
+    "Junkyard Assembly",
+    "Sum Outmaneuver",
+    "Patented Barnaby"
+   ],
+   "notes": "Kickstarts resolve in slot order 1->6 (official). Module granters and summoners go in low slots, Bro Over 9000 / Ho-Ho-Bro in slot 6. Vengeful Shakka (Death) and Temporal Catalyst/Cool Boots (spells, off-rotation in Dec week 1) re-fire Kickstarts. Dealer spells here (Temporal Catalyst, Cool Boots) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Death",
+   "enablers": [
+    "Double-Trouble Bjorn",
+    "Booker Bjorn",
+    "Triggered Demise",
+    "Cursed Heartstone",
+    "Nightmare Fuel",
+    "Aegis Wall-o-matic"
+   ],
+   "payoffs": [
+    "Scuttler",
+    "Scrapheap Scuttler",
+    "Optimized Scuttler",
+    "Scuttler: Fortify Mode",
+    "Scuttler: Assault Mode",
+    "Buddy Bot",
+    "Cardsmith",
+    "Almost-Done Cardsmith",
+    "Nearly-Done Cardsmith",
+    "Finally-Done Cardsmith",
+    "Watts",
+    "Giga Watts",
+    "Omega Watts",
+    "Watts the Problem",
+    "Lass",
+    "Handy Redistributor",
+    "Junkyard Guru",
+    "Junkyard Architect",
+    "Junkyard Inventor",
+    "Deliverer",
+    "Timely Deliverer",
+    "Extreme Deliverer",
+    "Finale Deliverer",
+    "Madcap Funicycle",
+    "Do-U-Even-Lift Bro 9000",
+    "Botsitter",
+    "Botsitter Assembly",
+    "Botsitter Legion",
+    "Botsitter Gamba",
+    "Barnaby",
+    "Barnaby Brightspark",
+    "Barnaby Thunderstruck",
+    "Patented Barnaby",
+    "Clawbot MegaMod",
+    "Raygun MegaMod",
+    "Zogar Deathchant"
+   ],
+   "notes": "Timely Deliverer counts Gnome allies alive when it dies, so let it die early in the front row. In Clan War prep runs / Gauntlet, the Triggered Demise dealer spell (Dec week 1) fires a Death in the shop, and most of Mimi's Death text says 'permanently', so the stats stay. Dealer spells here (Triggered Demise, Cursed Heartstone, Nightmare Fuel) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Link death (an ally with Link dies)",
+   "enablers": [
+    "Buddy Bot",
+    "Optimized Scuttler",
+    "Scuttler: Fortify Mode",
+    "Scuttler: Assault Mode",
+    "Aegis Wall-o-matic",
+    "Almost-Done Cardsmith",
+    "Nearly-Done Cardsmith",
+    "Finally-Done Cardsmith",
+    "Omega Watts",
+    "Handy Redistributor",
+    "Botsitter Gamba",
+    "Barnaby Brightspark",
+    "Barnaby Thunderstruck",
+    "Handy Botsmith",
+    "Efficient Botsmith",
+    "Recycling Botsmith",
+    "Masterwork Botsmith",
+    "Link Spell",
+    "Cybernetic Core",
+    "Prime Tink",
+    "Electrified Tink",
+    "Tink",
+    "Cuddly Tink",
+    "Botsitter Legion"
+   ],
+   "payoffs": [
+    "Watts the Freak"
+   ],
+   "notes": "Link: 'When a Gnome ally takes damage, allies with Link split the damage instead.' Small Linked tokens die together, and each one is a Watts the Freak trigger (+3/+3 permanently to Gnomes). Botsmith versions and the Link Spell toggle Link (they remove it from a unit that already has it). Off-rotation relic Golden Coil also pays coins after Link has been triggered (2-4) times."
+  },
+  {
+   "trigger": "Summon (in combat)",
+   "enablers": [
+    "Tink",
+    "Artisan Tink",
+    "Cuddly Tink",
+    "Botsmith",
+    "Junkyard Guru",
+    "Junkyard Architect",
+    "Junkyard Inventor",
+    "Botsitter",
+    "Botsitter Assembly",
+    "Botsitter Legion",
+    "Madcap Funicycle",
+    "Extreme Deliverer",
+    "Barnaby Festivolt",
+    "Barnaby Bulbstring",
+    "Ho-Ho-Bro 9000",
+    "Arc-Saw MegaMod",
+    "Assembler's Hat"
+   ],
+   "payoffs": [
+    "Junkyard Assembly",
+    "Barnaby Festivolt",
+    "Victory Bot",
+    "Lulu Joltsworth",
+    "Snowcap Pine",
+    "Jingle-Go-Round"
+   ],
+   "notes": "'When you have space' summons need empty slots, so don't fill all 6 with a Legion/Festivolt board. Snowcap Pine and Jingle-Go-Round key off the FIRST summon, so put the summoner you want in the lowest slot. Dealer spells here (Jingle-Go-Round) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Play (playing a Gnome)",
+   "enablers": [
+    "Electrified Tink",
+    "Prime Tink",
+    "Buddy Bot",
+    "Rebounding Trinket",
+    "Triggered Squire"
+   ],
+   "payoffs": [
+    "1-bit Wall-o-matic",
+    "2-bit Wall-o-matic",
+    "Auto Wall-o-matic",
+    "Deck-the-Hall Wall-o-matic",
+    "General Handy",
+    "Santa's Little Deliverer",
+    "Madcap Funicycle",
+    "Zana Fizzlesprocket",
+    "Madcap Earthshaker",
+    "Madcap Excavator",
+    "Twin-Drive Auto Bot",
+    "Elevated Auto Bot",
+    "Johnny Jenkins",
+    "Johnny Nitro",
+    "Cogsworth Cardsmith",
+    "Dori Quickfix",
+    "Live-Wire Barnaby",
+    "Cookie-Sass Lass",
+    "Junkyard Silver Scrapper",
+    "Extreme Deliverer",
+    "Recycling Botsmith",
+    "Handy Botsmith",
+    "Efficient Botsmith",
+    "Wall-o-matic",
+    "Madcap",
+    "Baking-Class Lass",
+    "Electrified Tink",
+    "Prime Tink"
+   ],
+   "notes": "Buddy Bots you GET (Electrified/Prime Tink) are Gnome cards you play, so they are cheap triggers for 'when you play a Gnome' counters (Wall-o-matics, General Handy, Santa's, Madcap Funicycle's (6)). Rebounding Trinket and Triggered Squire re-fire the Play units in the payoff list. Dealer spells here (Rebounding Trinket) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Start Turn",
+   "enablers": [
+    "Assistant Lass",
+    "Collab Lass",
+    "Handy",
+    "Captain Handy",
+    "Barnaby Thunderstruck",
+    "Snow Day Botsitter",
+    "Johnny Turbo",
+    "Johnny Jenkins",
+    "Cold Fusion",
+    "Heavy Wheel",
+    "Unyielding Helmet",
+    "Unity Unleashed",
+    "Keeper of Unity"
+   ],
+   "payoffs": [
+    "Wrenching Outmaneuver",
+    "Johnny Octane",
+    "Johnny Jenkins",
+    "Ho-Ho-Bro 9000"
+   ],
+   "notes": "Start Turn is your Augment faucet: Collab Lass 2 Modules, Thunderstruck 2 Augment Spells, Captain Handy 1, Snow Day 1 Mega-Augment. Hand limit is 6, so cast them the same turn. Dealer spells here (Unyielding Helmet) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "End Turn",
+   "enablers": [
+    "Scrapped Madcap",
+    "Grit & Grind Outmaneuver",
+    "Snow Day Botsitter",
+    "Thruster MegaMod",
+    "Count Viggo"
+   ],
+   "payoffs": [
+    "Johnny Octane",
+    "Johnny Ripsauce",
+    "Johnny Flips",
+    "Sir Outmaneuver",
+    "Master Outmaneuver",
+    "Cookie-Sass Lass",
+    "Baking-Class Lass",
+    "Santa's Little Deliverer",
+    "Grabber MegaMod"
+   ],
+   "notes": "End Turn resolves in slot order 1->6 (official). Shop-phase stat gains stay. Octane/Ripsauce/Flips/Outmaneuver read last turn's counters."
+  },
+  {
+   "trigger": "Stat gain (a Gnome gains stats)",
+   "enablers": [
+    "Madcap Earthshaker",
+    "Madcap Excavator",
+    "Watts the Freak",
+    "Omega Watts",
+    "Watts the Problem",
+    "Buddy Bot",
+    "Botsitter Legion",
+    "Junkyard Assembly",
+    "Timely Deliverer",
+    "Bro Over 9000",
+    "Spotter Sparks McFly",
+    "Getova the Mighty",
+    "Fortunate Son",
+    "Count Viggo",
+    "Zana Fizzlesprocket"
+   ],
+   "payoffs": [
+    "Bro 9000",
+    "Bro 9000 MK-2",
+    "Bro 9000 MK-3",
+    "Sum Outmaneuver",
+    "Patented Barnaby",
+    "Johnny Ripsauce",
+    "Johnny Flips"
+   ],
+   "notes": "Bro 9000 line counts each DIFFERENT Gnome gaining (a board-wide buff = one trigger per Gnome). Sum/Patented/Ripsauce count events on THEMSELVES. Bro Over 9000's 'Repeat for each Module' probably gives one event per repeat (unverified)."
+  },
+  {
+   "trigger": "Avenge",
+   "enablers": [
+    "Buddy Bot",
+    "Botsitter Legion",
+    "Optimized Scuttler"
+   ],
+   "payoffs": [
+    "Spotter Sparks McFly",
+    "Handy Avenger",
+    "Rail-Dandy Handy",
+    "Handy Toymaker",
+    "Mystic Eztli",
+    "Torvin Gearbreaker",
+    "General Doggo",
+    "Assembler's Hat"
+   ],
+   "notes": "Avenge(X): 'Something happens when this unit sees X allies die in combat.' The official example says 'Every time 3 other ally units die', so Avenge repeats. Token swarms fill these fast. Spotter Sparks McFly (Avenge(2): Gnomes +2/+2) and Handy Avenger (Avenge(2): permanent Module + allies +2/+2) are the cheap ones."
+  },
+  {
+   "trigger": "Hurt",
+   "enablers": [
+    "Recycling Botsmith",
+    "Link Spell",
+    "Efficient Botsmith",
+    "Handy Botsmith"
+   ],
+   "payoffs": [
+    "Invincibro 9000",
+    "Ho-Ho-Bro 9000",
+    "Cryo-Core MegaMod",
+    "Fortunate Son"
+   ],
+   "notes": "Hurt: 'when this unit takes damage (even if the unit dies)'. Giving a Hurt unit Link means it shares damage whenever any Gnome ally is hit, so Hurt fires far more often (needs in-game confirmation)."
+  },
+  {
+   "trigger": "Attack",
+   "enablers": [
+    "Dori Itchy-Finger",
+    "Oaken Edge",
+    "Blade of Fury"
+   ],
+   "payoffs": [
+    "Watts the Problem",
+    "One Punch Dori",
+    "One-Two Punch Dori",
+    "Dori Itchy-Finger",
+    "Stomp-Boot MegaMod",
+    "Trigger-happy Orin"
+   ],
+   "notes": "Itchy-Finger has Multistrike built in (2 attacks = 2 permanent Modules). Oaken Edge (Dec week 1) gives Multistrike to a RANDOM ally. Dealer spells here (Oaken Edge, Blade of Fury) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Sell",
+   "enablers": [
+    "Frost Purse",
+    "Dr. Gnomo"
+   ],
+   "payoffs": [
+    "Adaptive Auto Bot",
+    "Doodling Auto Bot",
+    "Artisan Tink",
+    "Scrapped Madcap",
+    "Masterwork Botsmith",
+    "Recycling Botsmith",
+    "Dori Quickfix",
+    "Finale Deliverer",
+    "Live-Wire Barnaby",
+    "Liquidator Lass",
+    "Hustling Coinflipper",
+    "Progressive Hoarder"
+   ],
+   "notes": "Recycling Botsmith (Sell: 2 Coins) plus the base 1-coin sale gives back its whole 3-coin cost. Dori Quickfix and Live-Wire Barnaby pay twice (Play and Sell). Neutral Progressive Hoarder ('Sell: Get (1) extra Coins. Death: Improve my Sell ability by 1 Coin') grows in a deck where your units die every fight. Dealer spells here (Frost Purse) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "MegaMod gain",
+   "enablers": [
+    "Mega-Augment Spell",
+    "Deck-the-Hall Wall-o-matic",
+    "Cookie-Sass Lass",
+    "Baking-Class Lass",
+    "Rail-Dandy Handy",
+    "Handy Toymaker",
+    "Santa's Little Deliverer",
+    "Snow Day Botsitter",
+    "Thruster MegaMod",
+    "Clawbot MegaMod",
+    "Polar Express"
+   ],
+   "payoffs": [
+    "Ho-Ho-Bro 9000",
+    "Santa's Little Deliverer",
+    "Snow Day Botsitter",
+    "Barnaby Festivolt",
+    "Barnaby Bulbstring",
+    "Power-Gauntlet MegaMod",
+    "Cookie-Sass Lass",
+    "Rail-Dandy Handy",
+    "Grabber MegaMod"
+   ],
+   "notes": "Mega-Augment Spell: 'Discover a MegaMod to attach to a Gnome.' MegaMods are not Modules. Snow Day Botsitter's End Turn turns MegaMod holders into Module receivers."
+  },
+  {
+   "trigger": "Barrier / Revive",
+   "enablers": [
+    "Scuttler: Fortify Mode",
+    "Aegis Wall-o-matic",
+    "Prime Tink",
+    "Bro 9000 MK-3",
+    "Johnny Ripsauce",
+    "Genius Dumbbell",
+    "Safeguard",
+    "Cursed Heartstone",
+    "Shay the Bulwark",
+    "Charging Unity"
+   ],
+   "payoffs": [
+    "Timely Deliverer",
+    "Watts the Freak",
+    "Botsitter Gamba",
+    "Watts the Problem"
+   ],
+   "notes": "Barrier is removed by the first damage of any kind, including split Link damage (community rule). Revive on a Death unit = 2 Death triggers (Charging Unity targets the ally to its left; Cursed Heartstone is random). Watts the Freak/Problem benefit from staying alive. Dealer spells here (Safeguard, Cursed Heartstone) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Capture",
+   "enablers": [
+    "Extreme Deliverer"
+   ],
+   "payoffs": [
+    "Captain Sparks McFly",
+    "Junkyard Assembly",
+    "Victory Bot",
+    "Snowcap Pine"
+   ],
+   "notes": "Capture: 'Remove a unit. When I die, summon it.' Extreme Deliverer holds a Gnome off the board (freeing a slot) and returns it mid-combat with Deliverer's stats and half its Modules; the return counts as a summon in combat."
+  }
+ ],
+ "combos": [
+  {
+   "id": "wrenching-module-factory",
+   "name": "Wrenching Module Factory",
+   "category": "engine",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Wrenching Outmaneuver",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Scrapped Madcap",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Collab Lass",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Captain Handy",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Auto Wall-o-matic",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Captain Sparks McFly",
+     "role": "enabler"
+    },
+    {
+     "type": "spell",
+     "name": "Augment Spell",
+     "role": "enabler",
+     "id": "Spell_Augment"
+    }
+   ],
+   "howItWorks": [
+    "Wrenching Outmaneuver: 'Ongoing: When you give a Module to a Gnome, give Gnomes +2/+2 permanently.' Every Module you hand out is +2/+2 to the whole Gnome board, kept forever.",
+    "Shop-phase Module sources that use the word 'give' or Augment (attach) are certain triggers: Scrapped Madcap 'End Turn: Give me a Module', Collab Lass 'Start Turn: Augment the Gnome in front of me, then give me an extra copy of that Module' (2 Modules a turn), Captain Handy 'Start Turn: Get an Augment Spell', and every Augment Spell ('Discover a Module to attach to a Gnome').",
+    "Auto Wall-o-matic: 'When you play a Gnome, give it and myself a Module. (2 left!)' gives 4 Modules over its first 2 Gnome plays, which is 4 Wrenching triggers.",
+    "Combat sources keep it running: Captain Sparks McFly 'Kickstart: Give me a Module' fires every fight, so Wrenching adds +2/+2 permanently each combat even on turns you spend nothing."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6-8 (Wrenching is Tier 4)",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Wrenching Outmaneuver only needs to be on the board (Ongoing), so park it in the back row (slot 5 or 6) where its column partner shields it. Collab Lass goes in slot 4 directly behind the Gnome in slot 1 it should Augment.",
+   "payoff": "+2/+2 permanently to every Gnome per Module given. A normal turn (Collab Lass 2 + Captain Handy 1 + Scrapped Madcap 1 + Captain Sparks 1 in combat) is 5 triggers = +10/+10 to every Gnome per turn; golden Wrenching doubles it to +20/+20.",
+   "counters": [
+    "Fast aggro that kills you before Tier 4",
+    "Cleave/Flying that kill Wrenching in the back row (its Ongoing stops when it dies)"
+   ],
+   "notes": "Outmaneuver is one slot: you cannot also run Sum, Master or Grit & Grind Outmaneuver. If you have to wait, Mister Outmaneuver (Rare) gives the receiving Gnome +2/+2, and Grinding Outmaneuver (Epic) gives Gnomes in its row +2/+1 permanently, as budget picks. 'Gain'/'transfer' wordings (Grit & Grind, Funicycle copies, Explosive Botsitter) might not count as 'you give'. Check the board after the first one."
+  },
+  {
+   "id": "bro-over-9000-module-cashout",
+   "name": "Over 9000 Cash-Out",
+   "category": "engine",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Bro Over 9000",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Doodling Auto Bot",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Captain Sparks McFly",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Funicycle Joyride",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Grit & Grind Outmaneuver",
+     "role": "enabler"
+    },
+    {
+     "type": "keyword",
+     "name": "Kickstart",
+     "role": "timing"
+    }
+   ],
+   "howItWorks": [
+    "Bro Over 9000: 'Kickstart: Give each unit +4/+4. Repeat for each Module it has.' A unit with m Modules gets 4 x (1 + m) stats, and it hits every unit, not only Gnomes.",
+    "Kickstarts resolve in slot order 1 to 6 (official), so earlier Kickstart Module granters add to the count first: Doodling Auto Bot 'Kickstart: Give me 2 Modules', Captain Sparks McFly 'Kickstart: Give me a Module', Funicycle Joyride 'Kickstart: Gain 2 Modules permanently then give half my Modules randomly split across different Gnome allies'.",
+    "Grit & Grind Outmaneuver banks Modules permanently in the shop ('End Turn: Gain (1) Modules and improve this by 1, up to 5'), so after 5 End Turns it alone holds 1+2+3+4+5 = 15 Modules.",
+    "Total stats added = 4 x (units + total Modules on board), so moving Modules between units does not change the total. Spreading them only stops one big unit from soaking all the value."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Bro Over 9000 in slot 6 (back-right): it Kickstarts last, after every Module granter in slots 1-5, and slot 3 shields it. Tink/Botsmith summons made at Kickstart in earlier slots are also on the board in time to receive the buff.",
+   "payoff": "With 6 units and 15 Modules: 4 x (6 + 15) = +84/+84 spread over the board each combat; golden ('+4/+4 (twice)') doubles to +168/+168.",
+   "counters": [
+    "Capture or instant removal of Bro before Kickstart (Kickstart order is slot-based, so a slot-1 enemy Kickstart fires first)",
+    "Boards with few Modules early: Bro is only +4/+4 per unit"
+   ],
+   "notes": "Bro Over 9000 shares the Bro 9000 slot with Do-U-Even-Lift, Invincibro and Ho-Ho-Bro, so pick one. Budget: Bro 9000 MK-2 (Epic) is a stat stick, not a replacement. Combat buffs from Kickstart are temporary (no 'permanently'), so this one wins the current fight but doesn't make your board bigger for later turns."
+  },
+  {
+   "id": "linked-swarm-watts-freak",
+   "name": "Linked Swarm Funeral",
+   "category": "engine",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Watts the Freak",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Botsitter Legion",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Cuddly Tink",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Buddy Bot",
+     "role": "fodder"
+    },
+    {
+     "type": "unit",
+     "name": "Scuttler: Assault Mode",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Just-in-Time Deliverer",
+     "role": "payoff"
+    },
+    {
+     "type": "keyword",
+     "name": "Link",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Link: 'When a Gnome ally takes damage, allies with Link split the damage instead.' Small Linked bodies soak split hits and die in bunches.",
+    "Every Buddy Bot is printed 'Link. Death: Give your units +2 DMG.' Optimized Scuttler (summoned by Cuddly Tink's 'Kickstart: Summon Optimized Scuttler') and Scuttler: Assault Mode also have Link.",
+    "Watts the Freak: 'Ongoing: When an ally with Link dies, give your Gnomes +3/+3 permanently.' Each Linked death is permanent stats for the whole Gnome board.",
+    "Botsitter Legion: 'Death: Give your Gnomes +5 DMG and summon 3 Buddy Bots when you have space.' That is 3 more Linked deaths queued, and each Buddy Bot death also gives +2 DMG to your units.",
+    "Next turn Just-in-Time Deliverer cashes the same deaths: 'Kickstart: Give your Gnomes +4/+2 permanently. Repeat for each Gnome unit that died last combat.'"
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5-6 for Watts, Tier 5 for Legion",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Watts the Freak must SURVIVE while the Linked units die, so put it in the back row behind a high-HP non-Linked unit. Leave 1-3 slots empty or Legion's Buddy Bots have no space. Linked fodder goes in front.",
+   "payoff": "+3/+3 permanently to every Gnome per Linked death. A Cuddly Tink Scuttler, Assault Mode and 3 Legion Buddy Bots dying is 5 deaths = +15/+15 permanently per combat (golden Freak +30/+30). Just-in-Time then adds +4/+2 x (1 + Gnome deaths) the next Kickstart.",
+   "counters": [
+    "Cleave and Overwhelm wiping several Linked 1-HP bodies at once",
+    "Flying aimed at Watts in the back row",
+    "Gulfang-style Capture"
+   ],
+   "notes": "Watts the Freak counts ANY ally with Link (Recycling Botsmith can Link a Neutral), but Gnome-only buffs still skip non-Gnomes. Omega Watts (Epic, 'Link. Death: Give your Gnomes +4/+4 permanently') is the budget version of the slot."
+  },
+  {
+   "id": "patented-barnaby-module-printer",
+   "name": "Patent Pending",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Patented Barnaby",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Wrenching Outmaneuver",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Bro Over 9000",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Watts the Freak",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Buddy Bot",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Botsitter Legion",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Patented Barnaby: 'Death: Give a Gnome a Module. Repeat for each time I gained stats this combat, up to (10) times.' So it gives 1 Module plus up to 10 repeats.",
+    "Combat stat events count. Bro Over 9000's Kickstart repeats once per Module Barnaby holds, each Linked death with Watts the Freak gives '+3/+3 permanently' to Gnomes, each Buddy Bot death gives 'your units +2 DMG', and Botsitter Legion's death gives 'your Gnomes +5 DMG'.",
+    "Each Module Barnaby gives on Death is a 'give a Module to a Gnome' event, so Wrenching Outmaneuver (alive) turns 10 Modules into +20/+20 permanently on every Gnome. That happens mid-combat and the stats stay."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+",
+    "stage": "Final Stage (scales into late fights)"
+   },
+   "positioning": "Barnaby in the front row (slot 2) so it dies mid-fight after collecting stat gains. Wrenching and Watts in the back row so they are alive when it dies.",
+   "payoff": "1 + up to 10 Modules to Gnomes on Death; with Wrenching alive each one is +2/+2 permanently to every Gnome (up to +22/+22; golden Wrenching up to +44/+44). Golden Barnaby hands out Golden Modules.",
+   "counters": [
+    "Enemies that kill Barnaby before it has collected stat gains (it only repeats for gains 'this combat')",
+    "Wrenching Outmaneuver dying before Barnaby, which turns the Modules into plain Modules with no board-wide buff"
+   ],
+   "notes": "Barnaby is one slot with Thunderstruck, Festivolt and Live-Wire. The repeat cap is printed '(10)'. Whether Bro Over 9000's repeated '+4/+4' counts as one gain or several is unverified; Watts the Freak, Buddy Bot and Legion buffs are separate events. Budget: Barnaby Brightspark (Epic, 'Link. Death: Get an Augment Spell') keeps a Link body in the slot."
+  },
+  {
+   "id": "johnny-octane-overflow",
+   "name": "Octane Overflow",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Johnny Octane",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Collab Lass",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Scrapped Madcap",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Barnaby Thunderstruck",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Doodling Auto Bot",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Johnny Octane: 'End Turn: Give your Gnomes +6/+6 for each Module your units received last turn. (Modules: 0)'. It is a shop-phase buff, so the stats stay.",
+    "Fill the counter: Barnaby Thunderstruck 'Start Turn and Death: Get 2 Augment Spells' (2-4 a turn), Collab Lass (2 a turn), Scrapped Madcap 'End Turn: Give me a Module', Doodling Auto Bot 'Kickstart: Give me 2 Modules'.",
+    "Read the in-game '(Modules: N)' counter to see exactly which receipts it counted. The text says 'last turn', so expect a one-turn delay."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "End Turn order is slot order. Octane has no positional text, so put it in the back row to keep it alive for the long game. Its buff hits all Gnomes regardless of row.",
+   "payoff": "+6/+6 to every Gnome per Module received. 5 Modules in a turn = +30/+30 permanently to every Gnome next End Turn; golden = +60/+60.",
+   "counters": [
+    "Tempo decks that win before Tier 5",
+    "Hand-size limit: Augment Spells beyond 6 cards are destroyed, so play them as you get them"
+   ],
+   "notes": "Johnny is one slot: Octane vs Jenkins vs Ripsauce. Budget: Johnny Turbo (Epic, 'Start Turn: Give Gnomes in my row +1/+1 for each Module on the board')."
+  },
+  {
+   "id": "grit-grind-jenkins-bank",
+   "name": "Module Bank Interest",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Grit & Grind Outmaneuver",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Johnny Jenkins",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Captain Sparks McFly",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Bro Over 9000",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Scrapped Madcap",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Grit & Grind Outmaneuver: 'End Turn: Gain (1) Modules and improve this by 1, up to 5.' It keeps a growing stack of shop-phase Modules (1, 2, 3, 4, 5... per End Turn).",
+    "Johnny Jenkins: 'Play and Start Turn: Give your Gnomes +3/+3 for each Module on the board.' Every Module the bank keeps raises Jenkins' Start Turn payout for the rest of the game.",
+    "Scrapped Madcap (+1 a turn) and Captain Sparks McFly add to the board count, and Bro Over 9000 cashes the same stack again in combat."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+ (start Grit & Grind at Tier 4 as early as possible)",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Neither card cares about rows (Jenkins says 'your Gnomes'). Keep Grit & Grind alive in the back row. If it dies in combat it still returns for the next shop phase.",
+   "payoff": "After 5 End Turns Grit & Grind alone holds 15 Modules. Jenkins then gives +45/+45 to every Gnome each Start Turn (golden +90/+90), and on Play.",
+   "counters": [
+    "Burst before Tier 5",
+    "Card text 'on the board' means Modules on units in your hand don't count"
+   ],
+   "notes": "Grit & Grind takes the Outmaneuver slot, so no Wrenching in this plan. Golden Grit & Grind: 'Gain (2) Modules and improve this by 2, up to 10' = 2+4+6+8+10 = 30 Modules over 5 turns."
+  },
+  {
+   "id": "megamod-ho-ho-bro",
+   "name": "Ho-Ho-Holiday Payload",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Ho-Ho-Bro 9000",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Santa's Little Deliverer",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Snow Day Botsitter",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Deck-the-Hall Wall-o-matic",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Cookie-Sass Lass",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Thruster MegaMod",
+     "role": "enabler"
+    },
+    {
+     "type": "relic",
+     "name": "Polar Express",
+     "role": "enabler"
+    },
+    {
+     "type": "spell",
+     "name": "Mega-Augment Spell",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Ho-Ho-Bro 9000: 'Kickstart: Give your units +10/+10 for each MegaMod your units gained this game.' The counter only goes up, so every MegaMod ever attached keeps paying.",
+    "MegaMod sources: Santa's Little Deliverer 'When you play a Gnome, Mega-Augment it. (2 left!)', Deck-the-Hall Wall-o-matic (1), Cookie-Sass Lass 'Play: Get a Mega-Augment Spell', Snow Day Botsitter 'Start Turn: Get a Mega-Augment Spell' (one EVERY turn), Polar Express relic (1).",
+    "Take Thruster MegaMod from a Mega-Augment Discover when it is offered: 'End Turn: Give a MegaMod to a Gnome ally that doesn't have one.' That is another MegaMod every turn.",
+    "MegaMods do NOT count as Modules (official keyword), so this line ignores Module payoffs. Snow Day Botsitter bridges them: 'End Turn: Give a random Module to each of your Gnomes with a MegaMod.'"
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+; MegaMod counter starts at Tier 2-4",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Ho-Ho-Bro in the back row (it has no Barrier). Hurt: 'Remove 1 of my MegaMods and summon it when you have space', so leave a free slot for the summoned MegaMod body.",
+   "payoff": "+10/+10 to every unit per MegaMod gained this game (golden +20/+20). Santa's 2 + Deck-the-Hall 1 + Cookie-Sass 1 + Polar Express 1 + Snow Day 3 turns + Thruster 3 turns = 11 MegaMods = +110/+110 to every unit at Kickstart.",
+   "counters": [
+    "Tempo before Tier 5",
+    "Combat-only buff: temporary, so a loss leaves no lasting growth"
+   ],
+   "notes": "Community tier is only C (the pack is new, released 2026-12-01), but the math from the card text is the biggest Kickstart number in Mimi's pool. Santa's Little Deliverer and Snow Day Botsitter take the Deliverer and Botsitter slots, so this plan gives up Timely Deliverer and Botsitter Legion."
+  },
+  {
+   "id": "power-gauntlet-battery",
+   "name": "Gauntlet Battery",
+   "category": "engine",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Power-Gauntlet MegaMod",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Cookie-Sass Lass",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Santa's Little Deliverer",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Rail-Dandy Handy",
+     "role": "enabler"
+    },
+    {
+     "type": "relic",
+     "name": "Polar Express",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Cryo-Core MegaMod",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "MegaMods grow from 'everywhere' buffs: Cookie-Sass Lass 'End Turn: Give your MegaMods everywhere +5/+5', Santa's Little Deliverer 'End Turn: Give your MegaMods everywhere +1/+1 for each MegaMod you have', Rail-Dandy Handy 'When a Gnome ally dies, give your MegaMods everywhere +5/+5', Polar Express '+2/+2'.",
+    "Power-Gauntlet MegaMod turns those stats into board stats: 'Kickstart: Give half this MegaMod's stats to Gnomes in my row.' (golden: all its stats).",
+    "Cryo-Core MegaMod ('Hurt: Give your MegaMods everywhere +1/+1') on a Linked Gnome is hurt by every split hit, so it keeps growing the battery during combat."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+",
+    "stage": "Final Stage (scales into late fights)"
+   },
+   "positioning": "Put the Power-Gauntlet's host in the row with your best attackers. It only feeds 'Gnomes in my row'.",
+   "payoff": "With 4 MegaMods and Cookie-Sass + Santa's, each End Turn adds +9/+9 to every MegaMod. After 4 turns Power-Gauntlet (4/4 base) is about 40/40 and gives +20/+20 to each Gnome in its row each Kickstart.",
+   "counters": [
+    "Discover luck: Power-Gauntlet is a Tier 5 MegaMod and might not be offered",
+    "Losing the host's row to Cleave"
+   ],
+   "notes": "This is a long-game Final Stage line. MegaMod effect text comes from card-art transcription, so check the numbers on the card in game."
+  },
+  {
+   "id": "timely-deliverer-full-board",
+   "name": "Special Delivery",
+   "category": "pair",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Timely Deliverer",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Aegis Wall-o-matic",
+     "role": "protection"
+    },
+    {
+     "type": "unit",
+     "name": "Prime Tink",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Timely Deliverer: 'Death: Give your Gnomes +2/+2 permanently. Repeat for each Gnome ally on the board.'",
+    "With 5 Gnome allies alive when it dies that is 6 applications = +12/+12 permanently to every Gnome. It scales with how FULL and how Gnome-only your board is.",
+    "Prime Tink ('Play: Get a Buddy Bot and give it Barrier') and Aegis Wall-o-matic ('Link. Barrier. Revive.') keep the board full of Gnomes when Timely dies."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6-7",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Timely Deliverer in the front row (slot 1-3, 8/3 body) so it dies EARLY while allies are still alive. If it dies last, the repeat count is 0.",
+   "payoff": "+2/+2 x (1 + Gnome allies) permanently, which is +12/+12 per combat with a full Gnome board (golden '+4/+4' = +24/+24).",
+   "counters": [
+    "Board wipes or Cleave that kill allies before Timely dies",
+    "Non-Gnome partners on your board (Neutrals don't count as Gnome allies)"
+   ],
+   "notes": "The Deliverer slot also holds Just-in-Time, Extreme and Santa's Little Deliverer. Timely is EPIC, the budget-friendly top pick of the slot."
+  },
+  {
+   "id": "captain-sparks-self-feed",
+   "name": "Captain's Log",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Captain Sparks McFly",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Handy Redistributor",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Funicycle Joyride",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Captain Sparks McFly: 'Kickstart: Give me a Module. Ongoing: When I gain a Module, give me +5/+5 permanently.' It is +5/+5 permanently every combat on its own.",
+    "Handy Redistributor 'Link. Kickstart and Death: Give 1 of my Modules to Gnome allies' and Funicycle Joyride 'give half my Modules randomly split across different Gnome allies' send extra Modules to Sparks during Kickstart, and each one is another +5/+5 permanently."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turn 3 onward; payoffs at Tier 4-5",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Sparks (1/4 base) in the back row to grow safely. Put Redistributor/Joyride in earlier slots so their Kickstarts resolve in the same combat.",
+   "payoff": "+5/+5 permanently per Module gained, at least +5/+5 per combat from its own Kickstart (golden +10/+10).",
+   "counters": [
+    "Early aggression: a 1/4 body does nothing on turn 3"
+   ],
+   "notes": "Budget: Major Sparks McFly (Epic) has the same payoff at +4/+4 permanently but no self-Module. Pair it with Doodling Auto Bot's Modules spread by Joyride."
+  },
+  {
+   "id": "auto-wall-buddy-bot",
+   "name": "Buddy System Wiring",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Auto Wall-o-matic",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Electrified Tink",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Buddy Bot",
+     "role": "fodder"
+    },
+    {
+     "type": "unit",
+     "name": "General Handy",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Electrified Tink: 'Play: Get a Buddy Bot.' A Buddy Bot is a Gnome card you PLAY, so it fires every 'when you play a Gnome' effect.",
+    "Auto Wall-o-matic: 'When you play a Gnome, give it and myself a Module. (2 left!)'. Tink plus the Buddy Bot it brings uses both charges in one turn (4 Modules).",
+    "General Handy: 'After you play a Gnome: Get an Augment Spell. (3 left!)'. The same Gnome plays also make Augment Spells."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 3-5 for Wall-o-matic + Tink; General Handy joins at Tier 4",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Buddy Bot (Link) goes in front as split-damage fodder. Wall-o-matic anywhere; once its charges are used it is just a 3/3 to sell.",
+   "payoff": "One Electrified Tink turn = 4 Modules (2 on Wall-o-matic, 1 on Tink, 1 on the Buddy Bot), and with Wrenching later each one is +2/+2 permanently to Gnomes.",
+   "counters": [
+    "Counters run out ('2 left!'). Sell the Wall-o-matic afterwards for coin/slot"
+   ],
+   "notes": "Prime Tink (Legendary) gives the Buddy Bot Barrier; Electrified Tink (Epic) is the cheaper version of the same trick. General Handy is Tier 4, so the Augment part comes later. Whether '(2 left!)' refreshes per turn is not stated, so plan on 2 uses."
+  },
+  {
+   "id": "scrapped-madcap-wrenching",
+   "name": "Junk Drawer",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Scrapped Madcap",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Wrenching Outmaneuver",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Johnny Octane",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Scrapped Madcap: 'End Turn: Give me a Module. Sell: Give 1 of my Modules to different Gnome allies.' That is a free Module every turn from a 3-coin Tier 2 unit (official: every unit costs 3).",
+    "Each End Turn Module is a Wrenching trigger (+2/+2 permanently to Gnomes) and counts toward Johnny Octane.",
+    "When you need the slot, the Sell clause hands its stockpile to other Gnomes, and each hand-off can trigger Module-gain payoffs."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turn 3 buy, pays at Tier 4",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "No positional text, so put it in any slot. Its End Turn happens in slot order, so put it before Octane if you want them on the same End Turn.",
+   "payoff": "+1 Module each turn forever, worth +2/+2 to every Gnome per turn with Wrenching (+6/+6 per turn through Octane).",
+   "counters": [
+    "Nothing specific; it is a slow value card"
+   ],
+   "notes": "Shares the Madcap slot with Madcap Earthshaker. Take Earthshaker for tempo-stat plans, Scrapped Madcap for Module plans."
+  },
+  {
+   "id": "collab-lass-front-line",
+   "name": "Buddy Cop Upgrade",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Collab Lass",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Captain Sparks McFly",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Bro Over 9000",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Collab Lass: 'Start Turn: Augment the Gnome in front of me, then give me an extra copy of that Module.' You choose the Module (Augment = Discover), and two Gnomes get it.",
+    "Put Captain Sparks McFly in front of Lass: each Augment is +5/+5 permanently on Sparks, plus Lass's copy.",
+    "Both Modules also add to Bro Over 9000's per-unit repeats."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "'In front of me' = the same column: Lass in slot 4/5/6, the receiver in slot 1/2/3 directly ahead.",
+   "payoff": "2 Modules per turn, and Sparks in front gains +5/+5 permanently every Start Turn on top of its own Kickstart.",
+   "counters": [
+    "If the slot in front is empty or not a Gnome, the Augment is wasted"
+   ],
+   "notes": "Budget: Assistant Lass (Epic) Augments the Gnome in front but does not copy it. Cookie-Sass Lass takes this slot in MegaMod plans."
+  },
+  {
+   "id": "dori-itchy-finger-multistrike",
+   "name": "Itchy Trigger Finger",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Dori Itchy-Finger",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Wrenching Outmaneuver",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Invincibro 9000",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Dori Itchy-Finger: 'Multistrike. Attack: Give a Gnome ally a Module permanently.' Multistrike attacks twice, so it gives 2 permanent Modules per combat if Dori lives to attack twice.",
+    "Each Module is a 'give a Module to a Gnome' event for Wrenching (+2/+2 permanently to Gnomes), and a 'different Gnome gains a Module' event for Invincibro 9000 (+6/+6)."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Slot 1 or 2: it attacks early in the slot order, so it fires before it can be killed.",
+   "payoff": "2 permanent Modules per combat, which is +4/+4 permanently to Gnomes with Wrenching each fight.",
+   "counters": [
+    "Enemy First Strike/Taunt walls that kill Dori on its first swing"
+   ],
+   "notes": "Budget: One-Two Punch Dori (Epic) 'Attack: Give me a Module permanently' (self only). Dori Quickfix is the economy version of the slot."
+  },
+  {
+   "id": "junkyard-assembly-summons",
+   "name": "Assembly Line",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Junkyard Assembly",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Botsitter Legion",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Cuddly Tink",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Botsmith",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Junkyard Assembly: 'Ongoing: When you summon a Gnome in combat, give it a random Module and give your units +2/+2 permanently.'",
+    "Summon sources: Cuddly Tink (Kickstart: Optimized Scuttler), Botsmith 'Kickstart: Summon a random Gnome', Botsitter Legion (3 Buddy Bots on Death)."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Junkyard Assembly in the back row (it must be alive). Leave empty slots so the summons actually happen.",
+   "payoff": "+2/+2 permanently to ALL your units (Neutrals included) per Gnome summoned: Cuddly + Botsmith + Legion = 5 summons = +10/+10 permanently per combat (golden '(twice)' = +20/+20).",
+   "counters": [
+    "Full board (no space = no summon)",
+    "Assembly dying first"
+   ],
+   "notes": "Junkyard is one slot with Architect, Inventor and Silver Scrapper. Junkyard Architect (Epic) is the budget card: 'Death: Summon a Junkyard Bot and give it a Module for each Gnome ally'."
+  },
+  {
+   "id": "just-in-time-death-count",
+   "name": "Just in Time for Kickstart",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Just-in-Time Deliverer",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Botsitter Legion",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Tink",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Buddy Bot",
+     "role": "fodder"
+    }
+   ],
+   "howItWorks": [
+    "Just-in-Time Deliverer: 'Kickstart: Give your Gnomes +4/+2 permanently. Repeat for each Gnome unit that died last combat.'",
+    "Tokens count as Gnome units. Tink 'Kickstart: Summon a Buddy Bot' and Legion's 3 Buddy Bots die easily (1/1, Link), so the counter gets big."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Anywhere. It fires at Kickstart, so it doesn't need to survive.",
+   "payoff": "+4/+2 x (1 + Gnome deaths last combat) permanently. 6 deaths = +28/+14 to every Gnome each combat (golden 'twice' = +56/+28).",
+   "counters": [
+    "Winning without losing units lowers the counter (it pays most after bloody fights)"
+   ],
+   "notes": "Pairs naturally with Master Outmaneuver ('End Turn: Give your Gnomes +4/+4 for each Gnome that died last combat'). That one is shop-phase and both read the same deaths."
+  },
+  {
+   "id": "master-outmaneuver-graveyard",
+   "name": "Funeral Shift",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Master Outmaneuver",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Botsitter Legion",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Cuddly Tink",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Watts the Freak",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Master Outmaneuver: 'End Turn: Give your Gnomes +4/+4 for each Gnome that died last combat. (Died: 0)'.",
+    "The same Linked fodder that feeds Watts the Freak in combat (Buddy Bots, Optimized Scuttler) pays again at End Turn."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Back row. It needs to be on the board at End Turn, not to survive combat.",
+   "payoff": "+4/+4 per Gnome death. 5 deaths = +20/+20 to every Gnome each turn (golden +40/+40).",
+   "counters": [
+    "Fights where few of your Gnomes die (a clean win) make the next End Turn small",
+    "Losing Master Outmaneuver's slot to Wrenching: it is the same Outmaneuver slot"
+   ],
+   "notes": "Budget: Sir Outmaneuver (Epic) at +2/+2 per death. It shares the Outmaneuver slot with Wrenching, so this is the death plan's Outmaneuver."
+  },
+  {
+   "id": "linked-invincibro-hurt",
+   "name": "Invincible Link",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Invincibro 9000",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Recycling Botsmith",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Captain Sparks McFly",
+     "role": "payoff"
+    },
+    {
+     "type": "keyword",
+     "name": "Link",
+     "role": "enabler"
+    },
+    {
+     "type": "keyword",
+     "name": "Hurt",
+     "role": "trigger"
+    }
+   ],
+   "howItWorks": [
+    "Invincibro 9000: 'Ongoing: When a different Gnome gains a Module, give me +6/+6. Hurt: Give 1 of my Module to an ally Gnome.'",
+    "Give it Link with Recycling Botsmith ('Play: Give a unit Link'). Now every time any Gnome ally is hit, the damage is split onto Invincibro, so it is Hurt far more often.",
+    "Each Hurt passes a Module to an ally Gnome (Captain Sparks gains +5/+5 permanently from it) and, since a 'different Gnome gains a Module', Invincibro then grows +6/+6 itself."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage (scales into late fights)"
+   },
+   "positioning": "Invincibro in front (9/9 base). It wants to be hit. Captain Sparks behind it.",
+   "payoff": "+6/+6 per Module another Gnome gains, and with Link a Module passed on most enemy attacks. It is a self-feeding tank.",
+   "counters": [
+    "Running out of Modules on Invincibro (Hurt only passes Modules it already holds)",
+    "Big single hits that kill the whole Link chain"
+   ],
+   "notes": "Recycling Botsmith toggles Link ('If it already has Link, remove it'), so don't target a unit that already has Link. Invincibro has no Module source of its own, so it needs Augments/Collab Lass first. How Link splits damage (whether the hit unit keeps a share) is not printed, so test it once. Rated B: strong but slow to set up."
+  },
+  {
+   "id": "earthshaker-bro-mk3",
+   "name": "Aftershock",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Madcap Earthshaker",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Bro 9000 MK-3",
+     "role": "payoff"
+    },
+    {
+     "type": "hero",
+     "name": "Zana Fizzlesprocket",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Madcap Earthshaker: 'Play: Give your units +6 HP. If they are Gnomes, give them +6/+6 instead.'",
+    "Bro 9000 MK-3: 'Barrier. Ongoing: When a different Gnome gains stats, give me +2/+2.' Each Gnome that gains counts as a separate trigger.",
+    "In the shop these gains are permanent, so a 5-Gnome board makes Bro +10/+10 from one Earthshaker play.",
+    "Hero Zana Fizzlesprocket ('When you play a Gnome, give it +1 HP') adds one more stat event, and one more Bro trigger, for every Gnome you play."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "Earthshaker turn 3-4; MK-3 at Tier 5",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Bro MK-3 (Barrier) as the front-line tank.",
+   "payoff": "Earthshaker: +6/+6 to every Gnome. MK-3: +2/+2 per other Gnome per stat event (golden +4/+4).",
+   "counters": [
+    "Nothing early. MK-3 is a late addition"
+   ],
+   "notes": "Budget for the Madcap slot: Madcap Excavator (Epic, +3/+3 to Gnomes). Madcap Explorer (Rare) has incomplete effect text in our data ('Play: Give your units +2'), so check it in game before slotting it. Common Madcap ('Give 2 units +2 HP') is filler. Bro 9000 MK-2 (Epic) has the same Ongoing as MK-3 without Barrier."
+  },
+  {
+   "id": "replica-funicycle-row",
+   "name": "Copy Machine Row",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Replica Funicycle",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Collab Lass",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Captain Sparks McFly",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Wrenching Outmaneuver",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Replica Funicycle: 'Ongoing: When a different Gnome in my row gains a Module, I also get it. (10 left!)'. Golden drops the row restriction.",
+    "Put the Module receivers in its row: Captain Sparks' Kickstart Module and Collab Lass's Augments are copied onto Funicycle (an 8/6 body) for 10 copies."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Same row as the receivers. Front row (slots 1-3) with Captain Sparks if Collab Lass sits behind Sparks. Golden Replica can go anywhere.",
+   "payoff": "Up to 10 extra Modules, which means more Bro Over 9000 repeats and Johnny Jenkins count.",
+   "counters": [
+    "Row-wide Cleave",
+    "Splitting receivers across rows wastes copies"
+   ],
+   "notes": "Funicycle is one slot with Joyride and Madcap Funicycle. Copies say 'I also get it' (not 'you give'), so whether they trigger Wrenching is unverified. Budget: Funicycle Distributor (Epic, 2 left)."
+  },
+  {
+   "id": "finally-done-cardsmith-chain",
+   "name": "Final Draft",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Finally-Done Cardsmith",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Watts the Freak",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Wrenching Outmaneuver",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Finally-Done Cardsmith: 'Link. Death: Give a Gnome ally a Module and +4/+4 permanently.'",
+    "Its death is a Linked death (Watts the Freak: +3/+3 permanently to Gnomes) and a Module give (Wrenching: +2/+2 permanently to Gnomes)."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turn 3+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Front row: it should die. 2/4 body plus Link.",
+   "payoff": "One death = +4/+4 and a Module to one Gnome, +3/+3 to all Gnomes (Freak) and +2/+2 to all Gnomes (Wrenching), all permanent.",
+   "counters": [
+    "Opponents that ignore it (Flying to the back)"
+   ],
+   "notes": "Budget: Nearly-Done Cardsmith (Epic, 'Link. Death: Give a random Module to a Gnome ally permanently')."
+  },
+  {
+   "id": "botsitter-gamba-anchor",
+   "name": "Gamba Gambit",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Botsitter Gamba",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Omega Watts",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Bro Over 9000",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Botsitter Gamba: 'Link. Death: Give your Gnomes +4/+4 and a Module permanently.' That is a Module for EVERY Gnome, and it stays.",
+    "Each permanent Module adds a Bro Over 9000 repeat to every Gnome in the next combat. Omega Watts ('Link. Death: Give your Gnomes +4/+4 permanently') stacks another Linked permanent death."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Gamba in the front row so it dies every fight; its value comes from dying, so keep it on the board (don't sell it) rather than protecting it. Bro Over 9000 in slot 6.",
+   "payoff": "+4/+4 and +1 permanent Module to every Gnome per combat. 5 Gnomes = 5 Modules, which is +20/+20 more from Bro Over 9000 every later fight.",
+   "counters": [
+    "Low-damage opponents that never kill Gamba"
+   ],
+   "notes": "Gamba shares the Botsitter slot with Legion. Pick Gamba for Module plans, Legion for swarm plans. Budget: Botsitter Assembly (Epic)."
+  },
+  {
+   "id": "explosive-botsitter-distributor",
+   "name": "Detonation Chain",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Explosive Botsitter",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Funicycle Distributor",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Buddy Bot",
+     "role": "fodder"
+    }
+   ],
+   "howItWorks": [
+    "Explosive Botsitter: 'Ongoing: When a Gnome ally dies in combat, give allies +4 DMG and gain 3 Modules.'",
+    "Each Buddy Bot or Scuttler death = +4 DMG to all allies and 3 Modules on Explosive. Funicycle Distributor in the same row copies Modules that 'a different Gnome in my row gains' (2 left). Buddy Bots come from a Tink (Tink/Artisan/Electrified/Prime) or a Botsitter death, but Explosive Botsitter takes the Botsitter slot, so a Tink is the source."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+",
+    "stage": "Final Stage (scales into late fights)"
+   },
+   "positioning": "Back row, alive as long as possible. Put the Distributor in the same row.",
+   "payoff": "+4 DMG to all allies per Gnome death (golden +8, 6 Modules).",
+   "counters": [
+    "Burst that kills the 5/2 Explosive Botsitter before the fodder dies",
+    "Its in-combat Modules arrive after Bro Over 9000's Kickstart has already fired, so they only pay through 'when a Gnome gains a Module' units (Invincibro 9000, Funicycle copies)"
+   ],
+   "notes": "Modules gained in combat without 'permanently' should be treated as for this fight only."
+  },
+  {
+   "id": "live-wire-barnaby-relay",
+   "name": "Live Wire Relay",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Live-Wire Barnaby",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Wrenching Outmaneuver",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Mister Outmaneuver",
+     "role": "alternative payoff (same Outmaneuver slot as Wrenching)",
+     "alternative": true
+    }
+   ],
+   "howItWorks": [
+    "Live-Wire Barnaby: 'Play and Sell: Give 2 Gnome allies a Module.' Play then sell = 4 Modules from one card.",
+    "With Wrenching Outmaneuver that is 4 x +2/+2 permanently to your Gnomes. If you equip Mister Outmaneuver in that slot instead, each receiver gets +2/+2."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "No positional text.",
+   "payoff": "4 Modules per copy (8 Golden Modules for a golden one).",
+   "counters": [
+    "None. It is a shop-phase value card"
+   ],
+   "notes": "Wrenching or Mister Outmaneuver: they are the same slot, so equip one. Community tier is D; the card is only worth it in a Module-payoff build, where its value is the 4 Module gives from one Play + Sell."
+  },
+  {
+   "id": "extreme-deliverer-capture",
+   "name": "Signed, Sealed, Delivered",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Extreme Deliverer",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Captain Sparks McFly",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Junkyard Assembly",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Extreme Deliverer: 'Play: Capture a different Gnome. Death: Give it my stats and half my Modules.' Capture (keyword): 'Remove a unit. When I die, summon it.'",
+    "The captured Gnome leaves the board, which frees a slot for another unit, and comes back mid-combat when Deliverer dies with Deliverer's 8/3 stats plus half its Modules.",
+    "Capture Captain Sparks McFly: each Module it receives is '+5/+5 permanently'. The return is a summon in combat, so Junkyard Assembly, Victory Bot and Snowcap Pine also trigger."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Deliverer in front so the captured unit returns mid-fight.",
+   "payoff": "The captured Gnome comes back with +8/+3 and half of Deliverer's Modules (golden: double stats and all Modules).",
+   "counters": [
+    "Enemies that never kill Deliverer (it is an 8/3, so this is rare)",
+    "Deliverer needs Modules of its own (Augments) for the Module half to matter"
+   ],
+   "notes": "For experienced players. The Deliverer slot competes with Timely/Just-in-Time/Santa's. Whether the captured unit returns to your board after combat if Deliverer survives is not printed; test it before capturing a key piece. Grit & Grind is a weak capture target (it banks Modules at End Turn, which it cannot do while captured)."
+  },
+  {
+   "id": "hero-victory-bot-summons",
+   "name": "Spawn Camp",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Victory Bot",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Botsitter Legion",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Cuddly Tink",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Junkyard Assembly",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Victory Bot: 'When a unit is summoned in combat, give it +2/+2.' Every Buddy Bot, Scuttler and Junkyard Bot arrives 3/3 or bigger.",
+    "That makes Linked fodder last a hit longer, so more of it dies on your schedule for Watts the Freak and Junkyard Assembly."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "whole game",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Leave empty slots for summons.",
+   "payoff": "+2/+2 on every summon (3 Legion Buddy Bots = +6/+6 total body stats).",
+   "counters": [
+    "Opponents with Cleave"
+   ],
+   "notes": "Equip slot 1 of 5. Community tier A."
+  },
+  {
+   "id": "hero-lulu-summons",
+   "name": "Reinforcement Wave",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Lulu Joltsworth",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Tink",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Botsmith",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Lulu Joltsworth: 'When you summon a unit in combat, give it +1 DMG.'",
+    "Smaller than Victory Bot, but it adds to Optimized Scuttler's Death damage ('Deal half of my DMG to an enemy') and to every Buddy Bot's attack."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "whole game",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Same as Victory Bot.",
+   "payoff": "+1 DMG per summon.",
+   "counters": [
+    "Same as Victory Bot"
+   ],
+   "notes": "Equip slot 2 of 5 if you lack Victory Bot. Community tier A. Optional in Clan War prep runs / Gauntlet: the Jingle-Go-Round dealer spell gives the first unit you summon each combat DMG equal to your strongest unit."
+  },
+  {
+   "id": "hero-brelin-golden",
+   "name": "Bling Bling",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Brelin Overdrive",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Doodling Auto Bot",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Cuddly Tink",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Timely Deliverer",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Brelin Overdrive: 'When you play a Golden unit, give it +5/+5.'",
+    "Mimi's Tier 1 slots (Auto Bot, Tink, Scuttler) triple easily, and golden versions gain real effects (Doodling: '2 Golden Modules', Cuddly: 'Golden Optimized Scuttler'). Each golden deploy also gives a Discover of shop tier +1 (official)."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "turns 2-6",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "No positional requirement (shop-phase or hero/relic effect).",
+   "payoff": "+5/+5 per golden played, on top of the golden stats.",
+   "counters": [
+    "Low copy luck"
+   ],
+   "notes": "Equip slot 3 of 5. Community tier A."
+  },
+  {
+   "id": "hero-gemlord-tier2-start",
+   "name": "Head Start",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Gemlord Ondars",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Madcap Earthshaker",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Finally-Done Cardsmith",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Auto Wall-o-matic",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Gemlord Ondars: 'Start the game at Shop Tier 2.'",
+    "Mimi's Tier 2 has strong early pieces: Madcap Earthshaker (+6/+6 to Gnomes on Play) or Scrapped Madcap (same slot, a Module every End Turn), Finally-Done Cardsmith, Auto Wall-o-matic and Captain Sparks McFly."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turn 1",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "No positional requirement (shop-phase or hero/relic effect).",
+   "payoff": "Skips a full upgrade (one shop tier of tempo).",
+   "counters": [
+    "None"
+   ],
+   "notes": "Equip slot 4 of 5. Community tier A."
+  },
+  {
+   "id": "hero-mystic-eztli-golden-mid-fight",
+   "name": "Golden Vengeance",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Mystic Eztli",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Buddy Bot",
+     "role": "fodder"
+    },
+    {
+     "type": "unit",
+     "name": "Watts the Freak",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Junkyard Assembly",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Mystic Eztli: 'Avenge(2): Make an ally Golden.' Avenge counts allies dying in combat, and the official Avenge example ('Every time 3 other ally units die...') shows it repeats, so a token swarm fires it several times per fight.",
+    "If the target is Watts the Freak (+3/+3 becomes +6/+6) or Junkyard Assembly ('(twice)'), the rest of the fight's deaths pay double."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Keep the payoffs alive in the back row so they are still there when Avenge fires.",
+   "payoff": "One golden upgrade every 2 ally deaths.",
+   "counters": [
+    "You don't choose the target"
+   ],
+   "notes": "Equip slot 5 of 5 in death/swarm plans."
+  },
+  {
+   "id": "hero-torvin-swarm-coins",
+   "name": "Scrap Collector",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Torvin Gearbreaker",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Botsitter Legion",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Tink",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Torvin Gearbreaker: 'Avenge(3): Get 1 Coin Spell.'",
+    "Every 3 ally deaths in combat = a Coin Spell for next turn. A Buddy Bot swarm reaches 3 deaths every fight."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "whole game",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "No positional requirement (shop-phase or hero/relic effect).",
+   "payoff": "About 1-2 Coin Spells per combat in swarm plans.",
+   "counters": [
+    "Coin Spells take hand space (6-card hand)"
+   ],
+   "notes": "Alternative slot-5 hero for swarm plans (community C)."
+  },
+  {
+   "id": "hero-count-viggo-bro",
+   "name": "Banked Bonus",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Count Viggo",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Bro 9000 MK-3",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Count Viggo: 'End Turn: Give all allies +1/+1 if you have more than 0 Coins.'",
+    "Each Gnome gaining stats triggers Bro 9000 MK-3 ('When a different Gnome gains stats, give me +2/+2'), so 5 Gnomes = +10/+10 on Bro per End Turn."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "whole game",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "No positional requirement (shop-phase or hero/relic effect).",
+   "payoff": "+1/+1 to all allies every turn, more with Bro 9000.",
+   "counters": [
+    "Spending to 0 coins turns it off"
+   ],
+   "notes": "Community tier B. Keep 1 coin in the bank. Viggo's buff happens at End Turn (shop phase), so it does NOT trigger Sum Outmaneuver ('When I gain stats in combat')."
+  },
+  {
+   "id": "hero-mira-augment-discovers",
+   "name": "Fortune in the Scrap",
+   "category": "hero",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Mira Farsight",
+     "role": "economy"
+    },
+    {
+     "type": "spell",
+     "name": "Augment Spell",
+     "role": "enabler",
+     "id": "Spell_Augment"
+    },
+    {
+     "type": "unit",
+     "name": "Barnaby Thunderstruck",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Mira Farsight: 'When you discover a unit, gain 1 Coin.'",
+    "Augment is 'Discover a Module' and the Module keyword reads 'This unit can be attached to a Gnome'. If the game treats an Augment as discovering a unit, every Augment pays a coin. Golden deploy Discovers certainly do."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "whole game",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "No positional requirement (shop-phase or hero/relic effect).",
+   "payoff": "Possibly +1 coin per Augment (2-4 per turn with Thunderstruck).",
+   "counters": [
+    "If Augments don't count, it is only golden Discovers"
+   ],
+   "notes": "UNVERIFIED: test with one Augment Spell. Community tier B."
+  },
+  {
+   "id": "hero-zogar-death-units",
+   "name": "Echo of the Fallen",
+   "category": "hero",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Zogar Deathchant",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Timely Deliverer",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Botsitter Gamba",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Zogar Deathchant: 'After a unit with Death ability dies, give it +2/+2 permanently.'",
+    "Mimi's real units with Death that die every fight (Timely Deliverer, Gamba, Finally-Done Cardsmith) gain +2/+2 per combat. On tokens it is wasted."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "whole game",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "No positional requirement (shop-phase or hero/relic effect).",
+   "payoff": "+2/+2 per death per combat on your Death units.",
+   "counters": [
+    "Little impact until late"
+   ],
+   "notes": "Community tier C."
+  },
+  {
+   "id": "hero-vesper-golden-bro",
+   "name": "A Touch of Gold",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Vesper the Silent",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Bro Over 9000",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Vesper the Silent (Active, 1 coin): 'Kickstart: Make your back-right unit Golden.'",
+    "Bro Over 9000 in slot 6 (back-right) could become golden at Kickstart: '+4/+4 (twice). Repeat for each Module it has'."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Bro Over 9000 in slot 6.",
+   "payoff": "Doubles Bro Over 9000's output if Vesper resolves before Bro's own Kickstart.",
+   "counters": [
+    "Ordering between a hero Kickstart and a unit Kickstart isn't documented"
+   ],
+   "notes": "UNVERIFIED ordering. Test once. Also good on Watts the Freak in slot 6."
+  },
+  {
+   "id": "hero-huggs-heavy-wheel",
+   "name": "Shopping Spree Express",
+   "category": "hero",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Huggs Mindbend",
+     "role": "economy"
+    },
+    {
+     "type": "relic",
+     "name": "Heavy Wheel",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Huggs Mindbend: 'After you upgrade the Shop, your next Refresh costs 0.'",
+    "Heavy Wheel makes upgrades cheaper, so you upgrade more often and get a free refresh each time."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 2-8",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "No positional requirement (shop-phase or hero/relic effect).",
+   "payoff": "1 free refresh per upgrade (4 over a game).",
+   "counters": [
+    "None"
+   ],
+   "notes": "Community tier C. Economy filler for the 5th slot."
+  },
+  {
+   "id": "relic-polar-express-megamods",
+   "name": "Polar Express Departure",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Polar Express",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Ho-Ho-Bro 9000",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Santa's Little Deliverer",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Polar Express (Tier 3 relic, DECEMBER rotation): 'Get a Mega-Augment Spell and give your MegaMods everywhere +2/+2.'",
+    "+1 to Ho-Ho-Bro's 'MegaMods your units gained this game' (+10/+10 per Kickstart), and +1 to Santa's Little Deliverer's MegaMod count."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turn 4-6 (upgrade to Tier 3)",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "No positional requirement (shop-phase or hero/relic effect).",
+   "payoff": "1 MegaMod = +10/+10 to every unit at each Ho-Ho-Bro Kickstart for the rest of the game.",
+   "counters": [
+    "Nothing directly. It resolves outside combat, so only losing tempo or hearts before it pays off hurts it."
+   ],
+   "notes": "Current Dec rotation (Relic_Seasonal_Dec). Your Tier 3 pick in MegaMod runs."
+  },
+  {
+   "id": "relic-snowcap-pine-summons",
+   "name": "Snowcap Summons",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Snowcap Pine",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Botsmith",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Cuddly Tink",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Snowcap Pine (Tier 4 relic, DECEMBER rotation): 'The next time you summon a unit in combat get a unit of the same faction and Tier. (2 uses left!)'",
+    "The FIRST summon decides the tier. Tink and Legion summon Tier 1 Buddy Bots. Botsmith 'Kickstart: Summon a random Gnome' can roll a higher tier."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6-8",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Slot order matters for Kickstart summons: put the summoner you want to count first in the lowest slot.",
+   "payoff": "2 free Gnome cards. Tier 1 copies help triple Doodling/Cuddly for goldens.",
+   "counters": [
+    "Value is low if the first summon is a 1-tier token"
+   ],
+   "notes": "Current Dec rotation. Good for tripling goldens with Brelin Overdrive."
+  },
+  {
+   "id": "relic-genius-dumbbell-barrier",
+   "name": "Re-Rack the Barrier",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Genius Dumbbell",
+     "role": "protection"
+    },
+    {
+     "type": "unit",
+     "name": "Aegis Wall-o-matic",
+     "role": "protection"
+    },
+    {
+     "type": "unit",
+     "name": "Scuttler: Fortify Mode",
+     "role": "protection"
+    }
+   ],
+   "howItWorks": [
+    "Genius Dumbbell (Tier 5 relic, DECEMBER rotation): 'Give Barrier to the first ally that loses Barrier each combat.'",
+    "Link splits damage, and community-tested rules say Barrier is removed by the first damage of ANY kind. A Barrier on a Linked unit is lost to the first split hit.",
+    "Aegis Wall-o-matic ('Link. Barrier. Revive.') loses Barrier first and gets it back, so it absorbs a second hit."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage (scales into late fights)"
+   },
+   "positioning": "Barrier units in front, where the first hit lands.",
+   "payoff": "One extra blocked hit per combat. In close Final Stage fights that can be the margin.",
+   "counters": [
+    "Many small hits (Multistrike) strip it quickly"
+   ],
+   "notes": "Current Dec rotation (Mimi's Tier 5 Dec relic). The most direct combat relic of the four Dec Mimi relics."
+  },
+  {
+   "id": "relic-heavy-wheel-tempo",
+   "name": "Heavy Wheel Rush",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Heavy Wheel",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Wrenching Outmaneuver",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Bro Over 9000",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Heavy Wheel (Tier 2 relic, DECEMBER rotation, offered at the Epic level): 'At the start of your turn reduce the cost to upgrade your Shop by 1. (5 uses left!)'",
+    "This stacks with the official rule that the upgrade cost drops by 1 every turn you don't upgrade, so Tier 4 (Wrenching/Timely) and Tier 5 (Bro Over 9000) come a turn or two earlier."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turn 2-3",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "No positional requirement (shop-phase or hero/relic effect).",
+   "payoff": "-5 coins of upgrade costs over 5 turns.",
+   "counters": [
+    "Nothing directly. It resolves outside combat, so only losing tempo or hearts before it pays off hurts it."
+   ],
+   "notes": "Current Dec rotation. Default Tier 2 pick."
+  },
+  {
+   "id": "relic-cold-fusion-augments",
+   "name": "Cold Fusion Reactor",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Cold Fusion",
+     "role": "enabler",
+     "id": "Relic_SK_15_2"
+    },
+    {
+     "type": "unit",
+     "name": "Wrenching Outmaneuver",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Johnny Octane",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Cold Fusion (Relic_SK_15_2, Tier 4, OFF-ROTATION in Dec; offered Aug/Oct/Nov): 'Start Turn: Get an Augment Spell. If you have no Gnomes, get a Coin Spell instead.'",
+    "That is an Augment every turn: +2/+2 permanently with Wrenching and +6/+6 through Octane."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "when rotated in",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "No positional requirement (shop-phase or hero/relic effect).",
+   "payoff": "+1 Module per turn for the rest of the game.",
+   "counters": [
+    "Nothing directly. It resolves outside combat, so only losing tempo or hearts before it pays off hurts it."
+   ],
+   "notes": "Not offered in December. A different relic is also named 'Cold Fusion' (Tier 5 units cost 2 less), so check the text."
+  },
+  {
+   "id": "relic-cybernetic-core-back-right",
+   "name": "Core Link",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Cybernetic Core",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Bro Over 9000",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Watts the Freak",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Cybernetic Core (OFF-ROTATION in Dec; was Jul/Aug/Nov): 'Kickstart: Give your back-right ally Link and Barrier.'",
+    "Gives slot 6 Barrier plus Link. Don't put Watts the Freak there: Link makes it share damage. Put a tank or Bro Over 9000 there."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "when rotated in",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Slot 6.",
+   "payoff": "Barrier and Link on one unit each combat.",
+   "counters": [
+    "Cleave/Overwhelm strip the Barrier early",
+    "Link makes the slot-6 unit share Gnome damage, which is bad if it is a fragile payoff"
+   ],
+   "notes": "Not offered in December."
+  },
+  {
+   "id": "relic-assemblers-hat-buddy-bots",
+   "name": "Assembler's Hat Token Printer",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Assembler's Hat",
+     "role": "enabler",
+     "id": "Relic_SK_15_5"
+    },
+    {
+     "type": "unit",
+     "name": "Junkyard Assembly",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Watts the Freak",
+     "role": "payoff"
+    },
+    {
+     "type": "hero",
+     "name": "Victory Bot",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Assembler's Hat (Tier 3 Mimi relic, OFF-ROTATION in Dec; offered in October): 'Avenge(4): Summon a Buddy Bot.' Every 4 ally deaths in combat add a Buddy Bot ('Link. Death: Give your units +2 DMG').",
+    "That summon is a Junkyard Assembly trigger ('When you summon a Gnome in combat, give it a random Module and give your units +2/+2 permanently'), gets Victory Bot's +2/+2, and its Linked death is a Watts the Freak trigger (+3/+3 permanently to Gnomes)."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "when rotated in",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Keep a slot open so the Buddy Bot has space; Watts and Junkyard Assembly in the back row.",
+   "payoff": "One Buddy Bot per 4 deaths: +2/+2 permanently to your units (Assembly), +3/+3 permanently to Gnomes when it dies (Watts the Freak), +2 DMG to your units.",
+   "counters": [
+    "Fights that end before 4 of your units die"
+   ],
+   "notes": "Not offered in December (Dec Mimi relics: Heavy Wheel, Polar Express, Snowcap Pine, Genius Dumbbell). Power Core ('When you buy a Gnome give it a random Module') is a Mimi relic that has not appeared in any 2026 rotation, so it is not planned around here."
+  },
+  {
+   "id": "spell-triggered-demise-timely",
+   "name": "Premature Delivery",
+   "category": "spell",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Triggered Demise",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Timely Deliverer",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Botsitter Gamba",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Omega Watts",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Triggered Demise (Dec_w1 dealer spell): 'Trigger an ally's Death ability.' Cast it in the shop phase.",
+    "Timely Deliverer's Death in the shop: '+2/+2 permanently. Repeat for each Gnome ally on the board.' A full board of 6 Gnomes = +12/+12 permanently to every Gnome, and it still dies normally in combat later.",
+    "Alternatives: Botsitter Gamba ('Give your Gnomes +4/+4 and a Module permanently': with Wrenching Outmaneuver alive each of those Modules is another +2/+2 permanently to every Gnome), Omega Watts (+4/+4 permanently)."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "any turn you hold it with Timely on board",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "No positional requirement (shop-phase or hero/relic effect).",
+   "payoff": "+12/+12 permanently to every Gnome from one Rare spell (golden Timely +24/+24).",
+   "counters": [
+    "Nothing directly. It resolves outside combat, so only losing tempo or hearts before it pays off hurts it."
+   ],
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. In the Dec week-1 dealer spell pool. Dealer spells rotate weekly, so check the current pool."
+  },
+  {
+   "id": "spell-yule-express-augments",
+   "name": "Yule Express Delivery",
+   "category": "spell",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Yule Express",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Wrenching Outmaneuver",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Johnny Octane",
+     "role": "payoff"
+    },
+    {
+     "type": "spell",
+     "name": "Augment Spell",
+     "role": "enabler",
+     "id": "Spell_Augment"
+    }
+   ],
+   "howItWorks": [
+    "Yule Express (Dec_w1): 'Fill your hand with a random assortment of your most common faction's Spells (Brews, Treasures, Focus Spells, or Augments), or Coin Spells.' With Gnome as your most common faction, that is Augments and Coin Spells.",
+    "Each Augment cast is a Wrenching trigger (+2/+2 permanently to Gnomes) and counts for Octane next turn. Coin Spells pay for the turn."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turn with an empty hand",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "No positional requirement (shop-phase or hero/relic effect).",
+   "payoff": "Up to 6 cards (hand limit 6). For example 4 Augments + 2 Coin Spells = +8/+8 permanently to every Gnome with Wrenching.",
+   "counters": [
+    "A full hand blocks it"
+   ],
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Dec week-1. Empty your hand first."
+  },
+  {
+   "id": "spell-jingle-go-round-scuttler",
+   "name": "Jingle Bomb",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Jingle-Go-Round",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Cuddly Tink",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Optimized Scuttler",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Jingle-Go-Round (Dec_w1): 'The first (1) unit you summon each combat gains DMG equal to your strongest unit.'",
+    "Cuddly Tink's 'Kickstart: Summon Optimized Scuttler' is your first summon. Optimized Scuttler's 'Death: Deal half of my DMG to an enemy' (golden: 'my DMG') then becomes a giant ping. With Link it dies quickly."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5+",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "Cuddly Tink in the lowest slot so its Kickstart summon is first.",
+   "payoff": "Half your strongest unit's DMG as direct damage to an enemy, every combat.",
+   "counters": [
+    "Barrier on the enemy target"
+   ],
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Dec week-1. Optimized Scuttler is summoned by Cuddly Tink, so it does not need to be equipped; your Scuttler slot can stay on Scuttler: Assault Mode or Fortify Mode."
+  },
+  {
+   "id": "spell-rebounding-trinket-replay",
+   "name": "Encore",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Rebounding Trinket",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Madcap Earthshaker",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Johnny Jenkins",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Twin-Drive Auto Bot",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Rebounding Trinket (Dec_w1): 'Return an ally to your hand.' Replaying triggers Play again.",
+    "Madcap Earthshaker: +6/+6 to all Gnomes again. Johnny Jenkins: '+3/+3 for each Module on the board' again. Twin-Drive Auto Bot: 2 more Augments."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "No positional requirement (shop-phase or hero/relic effect).",
+   "payoff": "A second Play: for example +45/+45 to Gnomes from Jenkins with 15 Modules on board.",
+   "counters": [
+    "Nothing directly. It resolves outside combat, so only losing tempo or hearts before it pays off hurts it."
+   ],
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Dec week-1. Replaying a Gnome also counts as 'playing a Gnome' (Wall-o-matic, General Handy, Santa's). Whether a returned unit keeps its shop buffs and Modules is not printed; test on a cheap unit first."
+  },
+  {
+   "id": "spell-cursed-heartstone-double-death",
+   "name": "Second Funeral",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Cursed Heartstone",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Timely Deliverer",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Watts the Freak",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Cursed Heartstone (Dec_w1): 'Give Revive to a random ally.' Revive: 'Resurrects with 1 HP the first time it dies.'",
+    "A revived Timely Deliverer or Linked unit dies twice, so its Death and Watts the Freak's Linked-death trigger both fire twice."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5+",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "No positional requirement (shop-phase or hero/relic effect).",
+   "payoff": "One extra death trigger per combat.",
+   "counters": [
+    "Random target"
+   ],
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Dec week-1. Random, hence B."
+  },
+  {
+   "id": "spell-safeguard-dumbbell",
+   "name": "Double Barrier",
+   "category": "spell",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Safeguard",
+     "role": "protection"
+    },
+    {
+     "type": "relic",
+     "name": "Genius Dumbbell",
+     "role": "protection"
+    },
+    {
+     "type": "unit",
+     "name": "Bro Over 9000",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Safeguard (Dec_w1): 'Give Barrier to a random ally.' Genius Dumbbell: 'Give Barrier to the first ally that loses Barrier each combat.'",
+    "If Safeguard lands on Bro Over 9000/Ho-Ho-Bro or Watts the Freak, the Dumbbell refresh means that unit blocks two hits per combat (or another Barrier unit gets the refresh, if it loses Barrier first)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "Barrier carriers in front take the first hits. The Dumbbell refresh goes to whichever ally loses Barrier first.",
+   "payoff": "One or two extra blocked hits per combat on a random ally.",
+   "counters": [
+    "Random target",
+    "Multistrike/Cleave strip Barrier quickly"
+   ],
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Dec week-1. Low priority filler: take Triggered Demise, Yule Express or Rebounding Trinket first."
+  },
+  {
+   "id": "spell-temporal-catalyst-bro",
+   "name": "Off-Season Overclock",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Temporal Catalyst",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Just-in-Time Deliverer",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Funicycle Joyride",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Temporal Catalyst (OFF-ROTATION in Dec, was Nov): 'Trigger an ally's Kickstart abilities.'",
+    "Just-in-Time Deliverer: '+4/+2 permanently, repeat per Gnome death last combat'. Funicycle Joyride: 'Gain 2 Modules permanently'. Both are permanent, so a shop-phase trigger keeps value."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "when rotated in",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "No positional requirement (shop-phase or hero/relic effect).",
+   "payoff": "An extra permanent Kickstart payout.",
+   "counters": [
+    "Nothing directly. It resolves outside combat, so only losing tempo or hearts before it pays off hurts it."
+   ],
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Not in the current week. Watch the weekly rotation."
+  },
+  {
+   "id": "eco-recycling-botsmith",
+   "name": "Free Link",
+   "category": "economy",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Recycling Botsmith",
+     "role": "economy"
+    },
+    {
+     "type": "keyword",
+     "name": "Link",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Recycling Botsmith: 'Play: Give a unit Link. If it already has Link, remove it. Sell: Get 2 Coins.'",
+    "Official economy: buy 3, sell 1. Sell + 2 Coins = 3, so you get your coins back and keep the Link."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "No positional requirement (shop-phase or hero/relic effect).",
+   "payoff": "A free Link on a key unit every time you see it.",
+   "counters": [
+    "Nothing directly. It resolves outside combat, so only losing tempo or hearts before it pays off hurts it."
+   ],
+   "notes": "Sell loop with Liquidator Lass and Dr. Gnomo (plus the Frost Purse dealer spell in Clan War prep runs / Gauntlet)."
+  },
+  {
+   "id": "eco-dori-quickfix-augments",
+   "name": "Quick Fix Flip",
+   "category": "economy",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Dori Quickfix",
+     "role": "economy"
+    },
+    {
+     "type": "spell",
+     "name": "Augment Spell",
+     "role": "enabler",
+     "id": "Spell_Augment"
+    }
+   ],
+   "howItWorks": [
+    "Dori Quickfix: 'Play and Sell: Get an Augment Spell.' Buy 3, sell 1 = 2 net coins for 2 Augments."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "No positional requirement (shop-phase or hero/relic effect).",
+   "payoff": "2 Augments for 2 coins.",
+   "counters": [
+    "Hand limit"
+   ],
+   "notes": "Also feeds Mira Farsight if Augments count as Discovers."
+  },
+  {
+   "id": "eco-artisan-tink",
+   "name": "Tink's Tip Jar",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Artisan Tink",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Artisan Tink: 'Kickstart: Summon a Buddy Bot. Sell: Get 1 extra coin.' (golden: 'Summon 2 Buddy Bots. Sell: Get 2 extra coins.')",
+    "Turns 1-3 it is a body that summons a Linked Buddy Bot each fight (Watts the Freak/Junkyard Assembly fodder later). When you need the slot it sells for 2 coins instead of 1, so it only cost you 1 coin net.",
+    "Dr. Gnomo ('The first unit you sell each turn sells for +1 Coin') makes it a 3-coin sale, which pays back the full buy price."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "turns 1-3",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Slot 1-2 early so the Buddy Bot it summons stands in front.",
+   "payoff": "Sells for 2 coins (3 with Dr. Gnomo, 3 golden). Effectively a free Tier 1 body plus a token every fight.",
+   "counters": [
+    "Nothing directly. It resolves outside combat, so only losing tempo or hearts before it pays off hurts it."
+   ],
+   "notes": "Tink-slot pick for economy-first plans. Cuddly/Prime Tink are stronger in combat."
+  },
+  {
+   "id": "eco-frost-purse-sell-turn",
+   "name": "Frost Purse Sell-Off",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Frost Purse",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Recycling Botsmith",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Liquidator Lass",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Frost Purse (Dec_w1): 'Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.'",
+    "On a roll-down turn, sell units then cast it. Liquidator Lass ('When you sell a unit, give a Gnome ally a random Module. (2 left!)') adds Modules."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "roll-down turn",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "No positional requirement (shop-phase or hero/relic effect).",
+   "payoff": "Up to 12 coins.",
+   "counters": [
+    "Nothing directly. It resolves outside combat, so only losing tempo or hearts before it pays off hurts it."
+   ],
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Dec week-1."
+  },
+  {
+   "id": "eco-unyielding-helmet",
+   "name": "Helmet Dividend",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Unyielding Helmet",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Unyielding Helmet (Dec_w1 dealer spell): 'Start Turn: Gain Coins equal to your Shop Tier.' It is a permanent Start Turn effect, so cast it as early as possible.",
+    "Mimi's curve wants to reach Tier 4 (Wrenching/Timely) quickly. At Tier 2-3 the Helmet is +2-3 coins every turn, which pays for an Augment source or the upgrade itself."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 2-4",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "No positional requirement (shop-phase or hero/relic effect).",
+   "payoff": "2-5 extra coins every turn for the rest of the run. Cast on turn 3, it is usually 25+ coins over a game.",
+   "counters": [
+    "Nothing directly. It resolves outside combat, so only losing tempo or hearts before it pays off hurts it."
+   ],
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Dec week-1 only. Dealer spells rotate weekly, so check the pool."
+  },
+  {
+   "id": "eco-heavy-wheel-upgrade-curve",
+   "name": "Upgrade Curve on Rails",
+   "category": "economy",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Heavy Wheel",
+     "role": "economy"
+    },
+    {
+     "type": "hero",
+     "name": "Gemlord Ondars",
+     "role": "economy"
+    },
+    {
+     "type": "hero",
+     "name": "Huggs Mindbend",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Scrapped Madcap",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Official shop rules: you start with 3 coins and get 1 more each turn, units cost 3 and sell for 1, a refresh costs 1, and the upgrade cost drops by 1 every turn you don't upgrade.",
+    "Gemlord Ondars skips Tier 1. Heavy Wheel (Dec Tier 2 relic) takes 1 more off the upgrade cost at each Start Turn for 5 turns. Huggs Mindbend refunds a refresh after each upgrade.",
+    "Spend the coins you save on Tier 2 value that pays every turn (Scrapped Madcap's End Turn Module), not on rerolls."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 1-7",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "No positional requirement (shop-phase or hero/relic effect).",
+   "payoff": "Gets you to Tier 4 (Wrenching, Timely, Junkyard Assembly) and Tier 5 (Bro Over 9000, Octane) about 1-2 turns earlier than an unassisted curve.",
+   "counters": [
+    "Fast aggro punishes a greedy curve. Keep a Linked front line (Aegis Wall-o-matic) while you upgrade"
+   ],
+   "notes": "Heavy Wheel is in the current Dec rotation. Pick it at Tier 2 unless you are already far ahead on tempo."
+  },
+  {
+   "id": "eco-neutral-unity-bank",
+   "name": "Unity Dividend",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Unity Unleashed",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Keeper of Unity",
+     "role": "budget alternative (same neutral slot as Unity Unleashed)",
+     "alternative": true
+    },
+    {
+     "type": "hero",
+     "name": "Count Viggo",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Unity Unleashed (Jingle Jack, Tier 4): 'Start Turn: Gain 3 Coins.' Or Keeper of Unity (Rare, same slot): 'Start Turn: Gain 1 Coin.'",
+    "Count Viggo's 'End Turn: Give all allies +1/+1 if you have more than 0 Coins' is free when the Unity coins arrive at Start Turn and you bank 1."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6-9",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Back row (6/6 body, no combat role).",
+   "payoff": "+3 coins every turn (golden +4), which pays for 3 extra refreshes per turn while you hunt Bro Over 9000/Wrenching triples.",
+   "counters": [
+    "Takes a combat slot from a Gnome (Gnome counts for Timely Deliverer drop by one)"
+   ],
+   "notes": "Neutral (Jingle Jack). Unity Unleashed and Keeper of Unity are versions of the same slot: equip one. Sell it on the turn you reach your final board."
+  },
+  {
+   "id": "golden-doodling-auto-bot",
+   "name": "Golden Doodles",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Doodling Auto Bot",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Bro Over 9000",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Wrenching Outmaneuver",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Doodling Auto Bot is in a Tier 1 slot, so you see many copies and it triples early.",
+    "Golden text: 'Kickstart: Give me 2 Golden Modules. Sell: Get a Golden Augment Spell.' That is 2 Module gives every combat (Wrenching: +4/+4 permanently to Gnomes per fight) and 2 more Bro Over 9000 repeats on itself.",
+    "Deploying the golden also gives a Discover of shop tier +1 (official merge rule). On turn 3-4 that can be an early Tier 3 Watts or Collab Lass."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "turns 2-4",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Slots 1-3 so its Kickstart resolves before Bro Over 9000 in slot 6.",
+   "payoff": "2 (Golden) Modules on itself every combat for the whole game, plus Brelin Overdrive's +5/+5 if equipped.",
+   "counters": [
+    "None. It is pure value"
+   ],
+   "notes": "Budget: Adaptive Auto Bot (Epic): Kickstart 1 Module, Sell Augment Spell."
+  },
+  {
+   "id": "golden-bro-over-9000",
+   "name": "Over 18000",
+   "category": "golden",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Bro Over 9000",
+     "role": "carry"
+    },
+    {
+     "type": "hero",
+     "name": "Brelin Overdrive",
+     "role": "payoff"
+    },
+    {
+     "type": "hero",
+     "name": "Vesper the Silent",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Golden text: 'Kickstart: Give each unit +4/+4 (twice). Repeat for each Module it has.' That is 8 x (1 + Modules) on every unit.",
+    "Brelin Overdrive adds +5/+5 when you play it. Vesper the Silent ('Kickstart: Make your back-right unit Golden') is the untested shortcut if Bro sits in slot 6."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+",
+    "stage": "Final Stage (scales into late fights)"
+   },
+   "positioning": "Slot 6.",
+   "payoff": "With 6 units and 15 Modules: 8 x 21 = +168/+168 spread over the board each combat.",
+   "counters": [
+    "Triple-hunting a Tier 5 Legendary costs many refreshes"
+   ],
+   "notes": "Top golden target of the dealer. Prioritise refreshes at Tier 5 to find copies."
+  },
+  {
+   "id": "golden-timely-deliverer",
+   "name": "Overnight Express",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Timely Deliverer",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Golden text: 'Death: Give your Gnomes +4/+4 permanently. Repeat for each Gnome ally on the board.'",
+    "With 5 Gnome allies that is +24/+24 permanently per death. In Clan War prep runs / Gauntlet only, the Triggered Demise dealer spell can also fire it in the shop for another +24/+24."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 7+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Front row, so it dies while allies are still standing.",
+   "payoff": "+24/+24 permanently to every Gnome per death.",
+   "counters": [
+    "Board wipes before it dies"
+   ],
+   "notes": "Timely Deliverer is Epic, so collecting 3 copies is realistic."
+  },
+  {
+   "id": "golden-cuddly-tink",
+   "name": "Golden Cuddles",
+   "category": "golden",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Cuddly Tink",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Optimized Scuttler",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Golden text: 'Kickstart: Summon Golden Optimized Scuttler.' Golden Optimized Scuttler: 'Link. Death: Deal my DMG to an enemy.' (full DMG instead of half)",
+    "Optional, Clan War prep runs / Gauntlet only: with the Jingle-Go-Round dealer spell that summon gains DMG equal to your strongest unit, so its Death deals your strongest unit's DMG to an enemy."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "turns 2-4, pays forever",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Cuddly Tink in slot 1 so its summon is the first summon of the combat.",
+   "payoff": "A Linked body every fight (a Watts the Freak trigger when it dies) plus a full-DMG Death ping.",
+   "counters": [
+    "Enemy Barrier eats the ping"
+   ],
+   "notes": "Budget: Tink (Common) summons a plain Buddy Bot instead."
+  },
+  {
+   "id": "golden-grit-grind",
+   "name": "Golden Grind",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Grit & Grind Outmaneuver",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Johnny Jenkins",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Bro Over 9000",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Golden text: 'End Turn: Gain (2) Modules and improve this by 2, up to 10.' That is 2+4+6+8+10 = 30 Modules over 5 End Turns, then 10 more each turn.",
+    "Johnny Jenkins: +3/+3 to Gnomes per Module on board, so 30 Modules = +90/+90 per Start Turn. Bro Over 9000 gets 30 extra repeats."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 7+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Back row.",
+   "payoff": "30 Modules in 5 turns.",
+   "counters": [
+    "Burst before it ramps"
+   ],
+   "notes": "The biggest Module battery in the pool."
+  },
+  {
+   "id": "golden-watts-the-freak",
+   "name": "Freak Show",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Watts the Freak",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Botsitter Legion",
+     "role": "enabler"
+    },
+    {
+     "type": "hero",
+     "name": "Mystic Eztli",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Golden text: 'Ongoing: When an ally with Link dies, give your Gnomes +6/+6 permanently.'",
+    "Mystic Eztli's 'Avenge(2): Make an ally Golden' can make it golden mid-combat."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Back row, behind a durable non-Linked front unit.",
+   "payoff": "+6/+6 permanently to every Gnome per Linked death. 5 deaths = +30/+30 per combat.",
+   "counters": [
+    "Flying aimed at the back row"
+   ],
+   "notes": "Budget: Omega Watts (Epic)."
+  },
+  {
+   "id": "golden-johnny-octane",
+   "name": "Nitro Boost",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Johnny Octane",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Collab Lass",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Golden text: 'End Turn: Give your Gnomes +12/+12 for each Module your units received last turn.'"
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Back row.",
+   "payoff": "5 Modules/turn = +60/+60 permanently to every Gnome per End Turn.",
+   "counters": [
+    "Nothing directly. It resolves outside combat, so only losing tempo or hearts before it pays off hurts it."
+   ],
+   "notes": "Budget: Johnny Turbo."
+  },
+  {
+   "id": "neutral-double-trouble-bjorn",
+   "name": "Double Trouble",
+   "category": "neutral",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Double-Trouble Bjorn",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Timely Deliverer",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Botsitter Legion",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Patented Barnaby",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Double-Trouble Bjorn (Jingle Jack): 'Ongoing: Your Death abilities trigger twice in combat. (5 left!)'",
+    "Timely Deliverer fires twice: with 4 Gnome allies (Bjorn takes a slot and isn't a Gnome) that is 2 x 5 x +2/+2 = +20/+20 permanently. Botsitter Legion becomes +10 DMG and 6 Buddy Bots (space permitting). Patented Barnaby gives its Modules twice.",
+    "Buddy Bot deaths count too ('Death: Give your units +2 DMG'), so the 5 charges can go to cheap tokens. Put the big Death units in early slots so they use the charges first."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage (scales into late fights)"
+   },
+   "positioning": "Bjorn in the back row so it stays alive (Ongoing). 12/4 body.",
+   "payoff": "Doubles 5 Death triggers per combat.",
+   "counters": [
+    "Charges run out ('5 left!')",
+    "Bjorn dying early"
+   ],
+   "notes": "Neutral, which powers the Mimi Death engine. Community tier S. Booker Bjorn (Epic, 'The ally in front of me triggers its Death abilities twice in combat') is the targeted budget version. Put Timely Deliverer in front of it."
+  },
+  {
+   "id": "neutral-vengeful-shakka-kickstart",
+   "name": "Vengeful Restart",
+   "category": "neutral",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Vengeful Shakka",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Just-in-Time Deliverer",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Bro Over 9000",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Funicycle Joyride",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Vengeful Shakka (Jingle Jack): 'Death: In combat trigger an ally's Kickstart ability. (1 left!)'",
+    "Best targets: Just-in-Time Deliverer (another '+4/+2 permanently' per Gnome death last combat), Bro Over 9000 (a second '+4/+4 per Module' round, now including Modules gained since Kickstart) or Funicycle Joyride ('Gain 2 Modules permanently')."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Front row (10/7) so it dies mid-combat.",
+   "payoff": "One extra Kickstart payout per '(1 left!)' charge. Just-in-Time's repeat is permanent; a second Bro Over 9000 round is combat-only.",
+   "counters": [
+    "The target ally is not chosen by you"
+   ],
+   "notes": "Neutral, Mimi Kickstart engine. One use only, so it is a single big swing."
+  },
+  {
+   "id": "neutral-getova-stat-events",
+   "name": "Getova Pulse",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Getova the Mighty",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Sum Outmaneuver",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Patented Barnaby",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Johnny Ripsauce",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Getova the Mighty (Jingle Jack): 'Kickstart: Allies gain my DMG.' Every ally gets a stat-gain event at the start of combat.",
+    "Sum Outmaneuver ('When I gain stats in combat, give your different Gnomes +2/+2 permanently') fires, Patented Barnaby's 'each time I gained stats this combat' counter goes up, and Johnny Ripsauce's 'received stats last combat' counter goes up."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Anywhere. It is a Kickstart.",
+   "payoff": "One Sum trigger (+2/+2 permanently to other Gnomes) and +1 to each counter, plus the DMG itself.",
+   "counters": [
+    "Getova is a Neutral, so Gnome buffs skip it and it stays small (4/4)",
+    "Takes a Gnome slot (one fewer Timely Deliverer repeat)"
+   ],
+   "notes": "Neutral, Mimi stat-event engine. Getova (Common, 'Kickstart: Give allies +1/+1') is the budget version."
+  },
+  {
+   "id": "neutral-fortunate-son-linked-hurt",
+   "name": "Fortunate Link",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Fortunate Son",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Recycling Botsmith",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Sum Outmaneuver",
+     "role": "payoff"
+    },
+    {
+     "type": "keyword",
+     "name": "Hurt",
+     "role": "trigger"
+    }
+   ],
+   "howItWorks": [
+    "Fortunate Son (Jingle Jack): 'Taunt. Hurt: Give +2/+2 to allies in my row.'",
+    "Recycling Botsmith gives it Link. Link shares damage taken by Gnome allies with Linked allies, so the Son is Hurt on almost every hit to your Gnomes.",
+    "Each Hurt is +2/+2 to its row, which means stat events for Sum Outmaneuver, Patented Barnaby and Bro 9000 MK-3 in that row."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Front row with your stat-event payoffs (Sum Outmaneuver, Patented Barnaby) in the same row.",
+   "payoff": "+2/+2 to its row per Hurt, which can be 4-8 times per fight.",
+   "counters": [
+    "Its 2/3 body dies quickly. Golden (+4/+4) or Revive helps"
+   ],
+   "notes": "Neutral, Mimi Link engine. Unverified: confirm in game that split Link damage counts as being Hurt (the Hurt keyword reads 'when this unit takes damage')."
+  },
+  {
+   "id": "neutral-misadventurous-couple-bro",
+   "name": "Couples Therapy",
+   "category": "neutral",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Misadventurous Couple",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Bro 9000 MK-3",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Misadventurous Couple (Jingle Jack, Tier 4): 'Play: Give allies +3/+3.' Shop-phase stats, so they stay.",
+    "Each Gnome ally that gains stats triggers Bro 9000 MK-3 ('When a different Gnome gains stats, give me +2/+2'), so 4 other Gnomes = +8/+8 on Bro from one play."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6-8",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Sell the Couple afterwards if you need the slot. The Play value is already banked.",
+   "payoff": "+3/+3 to every ally and +2/+2 on Bro 9000 MK-3 per Gnome buffed (golden +6/+6).",
+   "counters": [
+    "Nothing directly. It resolves outside combat, so only losing tempo or hearts before it pays off hurts it."
+   ],
+   "notes": "Neutral filler for the Bro MK-3 plan in the swarm build. Generous Son ('Play: Give 3 random allies +2/+2') is the Tier 2 version."
+  },
+  {
+   "id": "neutral-triggered-squire-earthshaker",
+   "name": "Squire's Encore",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Triggered Squire",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Madcap Earthshaker",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Johnny Jenkins",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Triggered Squire (Jingle Jack): 'Play: Choose a different ally to trigger its Play ability. (1 left!)'",
+    "Re-fire Madcap Earthshaker (+6/+6 to Gnomes) or Johnny Jenkins (+3/+3 per Module on the board)."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "No positional requirement (shop-phase or hero/relic effect).",
+   "payoff": "One extra Play payout. With Jenkins and 15 Modules that is +45/+45 to every Gnome.",
+   "counters": [
+    "Nothing directly. It resolves outside combat, so only losing tempo or hearts before it pays off hurts it."
+   ],
+   "notes": "Neutral. Same idea as the Rebounding Trinket dealer spell (Clan War prep runs / Gauntlet only), but a unit card that is available in every run."
+  },
+  {
+   "id": "neutral-shay-bulwark-barrier",
+   "name": "Bulwark Line",
+   "category": "neutral",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Shay the Bulwark",
+     "role": "protection"
+    },
+    {
+     "type": "relic",
+     "name": "Genius Dumbbell",
+     "role": "protection"
+    },
+    {
+     "type": "unit",
+     "name": "Aegis Wall-o-matic",
+     "role": "protection"
+    }
+   ],
+   "howItWorks": [
+    "Shay the Bulwark (Jingle Jack): 'Kickstart: Give an ally of each faction Barrier.' (golden: 2 allies of each faction). A Gnome and a Neutral ally get Barrier.",
+    "Genius Dumbbell then refreshes the first Barrier lost, and Aegis Wall-o-matic (Link, Barrier, Revive) gives the front line a third layer."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage (scales into late fights)"
+   },
+   "positioning": "Shay (9/2) in the back row. The Barrier carriers go in front.",
+   "payoff": "1-2 extra Barriers per combat for Final Stage, where a draw keeps your hearts.",
+   "counters": [
+    "Multistrike/Cleave strip Barriers quickly"
+   ],
+   "notes": "Neutral defensive glue for the Mimi Link front line. Low priority versus Double-Trouble Bjorn."
+  },
+  {
+   "id": "sum-outmaneuver-buddy-chain",
+   "name": "Sum of All Bots",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Sum Outmaneuver",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Watts the Freak",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Botsitter Legion",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Cuddly Tink",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Buddy Bot",
+     "role": "fodder"
+    }
+   ],
+   "howItWorks": [
+    "Sum Outmaneuver: 'Ongoing: When I gain stats in combat, give your different Gnomes +2/+2 permanently.' Every in-combat buff that touches Sum becomes permanent stats for the rest of the board.",
+    "Buddy Bot deaths ('Death: Give your units +2 DMG') and Botsitter Legion's death ('Give your Gnomes +5 DMG') buff Sum in combat, so each is a trigger.",
+    "Watts the Freak ('When an ally with Link dies, give your Gnomes +3/+3 permanently') makes every Linked death a second Sum trigger, since Sum is a Gnome."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6+ (Sum is Tier 4; Legion Tier 5)",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Sum and Watts the Freak in the back row so they live through the fodder deaths. Cuddly Tink and the Buddy Bots in front.",
+   "payoff": "+2/+2 permanently to every other Gnome per stat gain on Sum. 4 Linked Buddy Bot deaths with Watts alive = 8 triggers = +16/+16 permanently to each other Gnome (golden Sum '(twice)' = +32/+32).",
+   "counters": [
+    "Sum Outmaneuver dying early (6/5 body)",
+    "Burst that kills the whole board before the fodder trades"
+   ],
+   "notes": "Sum takes the Outmaneuver slot, so no Wrenching or Master Outmaneuver in this build. Kickstart buffs such as Bro Over 9000 and Getova the Mighty also count (they happen in combat); shop buffs like Count Viggo or Madcap Earthshaker do not."
+  },
+  {
+   "id": "ripsauce-stat-receipts",
+   "name": "Ripsauce Receipts",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Johnny Ripsauce",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Watts the Freak",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Botsitter Legion",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Buddy Bot",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Johnny Ripsauce: 'Barrier. End Turn: Give your Gnomes +3/+3 for every time I received stats last combat. (Received: 0)'.",
+    "The same in-combat buffs that feed Sum Outmaneuver count here: each Buddy Bot death ('your units +2 DMG'), Legion's '+5 DMG' and each Watts the Freak trigger is one receipt."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Ripsauce has Barrier, so it can stand in the front row; it only needs to be on the board at End Turn, not survive combat.",
+   "payoff": "+3/+3 permanently (shop phase) to every Gnome per receipt. 6 receipts in a fight = +18/+18 to every Gnome next End Turn (golden +36/+36).",
+   "counters": [
+    "Fights where Ripsauce dies at once (only buffs it received while alive count)"
+   ],
+   "notes": "Ripsauce takes the Johnny slot (no Octane/Jenkins). Budget: Johnny Flips (Epic) at +2/+1 per receipt. Stacks with Sum Outmaneuver in the same board, since they are different slots."
+  },
+  {
+   "id": "architect-invincibro",
+   "name": "Junkyard Payday",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Junkyard Architect",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Invincibro 9000",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Replica Funicycle",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Junkyard Architect: 'Death: Summon a Junkyard Bot and give it a Module for each Gnome ally.' With 5 Gnome allies that is 5 Modules given to a different Gnome.",
+    "Invincibro 9000: 'When a different Gnome gains a Module, give me +6/+6.' Each of those Modules is +6/+6 on Invincibro for the rest of the fight.",
+    "Replica Funicycle copies Modules a 'different Gnome in my row gains', so a Junkyard Bot appearing in its row adds more."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+ (Architect Tier 4, Invincibro Tier 5)",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Architect (4/2) in the front row so it dies early while the board is full. Invincibro in a row that still has space for the Junkyard Bot to be summoned.",
+   "payoff": "5 Gnome allies = +30/+30 on Invincibro mid-fight (golden Architect '2 Modules for each Gnome ally' = +60/+60).",
+   "counters": [
+    "A full board when Architect dies (the summon needs space)",
+    "Invincibro dying before Architect"
+   ],
+   "notes": "Combat-only stats (no 'permanently'). Junkyard Assembly would also love the summon but it is the same Junkyard slot as Architect; Junkyard Inventor (Legendary) is the alternative version."
+  },
+  {
+   "id": "madcap-funicycle-play-count",
+   "name": "Eight-Module Unicycle",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Madcap Funicycle",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Electrified Tink",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Wrenching Outmaneuver",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Junkyard Assembly",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Madcap Funicycle: 'Death: Summon a Gnome and give it my Modules. Ongoing: After you play (6) Gnomes, give me 8 Modules.'",
+    "Electrified Tink ('Play: Get a Buddy Bot') is 2 Gnome plays for one buy, so the (6) counter fills fast.",
+    "The 8 Modules are given to a Gnome (itself), so with Wrenching Outmaneuver each is +2/+2 permanently to every Gnome. When Funicycle dies, its summon is a Junkyard Assembly trigger and carries all the Modules."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Funicycle in the front row so its Death summon happens mid-fight; leave its slot free for the summon to replace it.",
+   "payoff": "8 Modules per 6 Gnome plays: +16/+16 permanently to every Gnome with Wrenching, and 8 Bro Over 9000 repeats on the Funicycle.",
+   "counters": [
+    "Slow: needs 6 Gnome plays after it is on board"
+   ],
+   "notes": "Funicycle is one slot with Joyride and Replica. Wrenching and Junkyard Assembly are different slots, so both fit. Whether the (6) counter resets and pays again is not printed."
+  },
+  {
+   "id": "avenge-two-swarm",
+   "name": "Avenge Two-Step",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Handy Avenger",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Spotter Sparks McFly",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Botsitter Legion",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Buddy Bot",
+     "role": "fodder"
+    }
+   ],
+   "howItWorks": [
+    "Handy Avenger: 'Avenge(2): Gain a Module permanently and give allies +2/+2.' Spotter Sparks McFly: 'Avenge(2): Give your Gnomes +2/+2.'",
+    "Avenge counts allies that die in combat and repeats (official example: 'Every time 3 other ally units die...'). Linked Buddy Bots from Tinks and Botsitter Legion die fast, so both fire every 2 deaths."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Both payoffs in the back row; fodder in front.",
+   "payoff": "Every 2 deaths: +2/+2 to allies, +2/+2 to Gnomes, and a permanent Module on Handy Avenger (golden Avenger '(twice)').",
+   "counters": [
+    "Cleave clears fodder and the payoffs together"
+   ],
+   "notes": "The +2/+2 buffs are combat-only; the Avenger's Modules are permanent. Both buffs also feed Sum Outmaneuver and Johnny Ripsauce receipts."
+  },
+  {
+   "id": "link-bodyguard-watts-problem",
+   "name": "Linked Bodyguards",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Watts the Problem",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Aegis Wall-o-matic",
+     "role": "protection"
+    },
+    {
+     "type": "unit",
+     "name": "Scuttler: Fortify Mode",
+     "role": "protection"
+    },
+    {
+     "type": "keyword",
+     "name": "Link",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Link: 'When a Gnome ally takes damage, allies with Link split the damage instead.' A fragile Gnome WITHOUT Link has its damage shared by your Linked units.",
+    "Aegis Wall-o-matic ('Link. Barrier. Revive.') and Scuttler: Fortify Mode ('Barrier. Link.') soak the first split hits with Barrier.",
+    "Watts the Problem ('Attack and Death: Give your Gnomes +3/+3 permanently.') is a 6/2 that dies to one hit on its own; protected, it attacks more times, and every attack is permanent stats for all Gnomes."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Watts the Problem in slot 1 (attacks first). Linked Barrier units anywhere on the board; they do not need to be in front of it.",
+   "payoff": "+3/+3 permanently to every Gnome per attack and on death (golden: each one '(twice)').",
+   "counters": [
+    "Cleave/Overwhelm and ability damage that strip Barriers fast",
+    "If Link only splits part of the damage, a big hit still kills Watts"
+   ],
+   "notes": "Exactly how the split is shared is not printed; test once. Watts the Problem takes the Watts slot, so no Watts the Freak in this build."
+  },
+  {
+   "id": "neutral-charging-unity-revive",
+   "name": "Unity Second Wind",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Charging Unity",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Timely Deliverer",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Charging Unity (Jingle Jack, Tier 4): 'Taunt. Kickstart: Give the ally to my left Revive.' Revive: 'Resurrects with 1 HP the first time it dies.'",
+    "Put Timely Deliverer directly to its left: it dies twice, so 'Death: Give your Gnomes +2/+2 permanently. Repeat for each Gnome ally on the board' fires twice."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Timely Deliverer in slot 1, Charging Unity (6/6 Taunt) in slot 2. Taunt also pulls attacks off your back row.",
+   "payoff": "A second Timely Death: with 4 Gnome allies (Unity is not a Gnome) that is another +10/+10 permanently to every Gnome.",
+   "counters": [
+    "Cleave or other mass damage that thins your board before Timely dies, which lowers both repeats",
+    "Losing Charging Unity early removes its Taunt cover (the Revive is already given at Kickstart)"
+   ],
+   "notes": "Neutral glue for Mimi's Death engine. Charging Unity is the same neutral slot as Unity Unleashed/Keeper of Unity, so choose combat (Charging) or coins (Unleashed). Works on any Death Gnome: Botsitter Gamba, Omega Watts, Finally-Done Cardsmith."
+  },
+  {
+   "id": "neutral-castigating-noble-golden",
+   "name": "Noble Gilding",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Castigating Noble",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Watts the Freak",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Collab Lass",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Doodling Auto Bot",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Castigating Noble (Jingle Jack, Tier 3): 'Play: Make a random Tier 1-3 ally Golden.'",
+    "Mimi's best Tier 1-3 goldens: Watts the Freak ('+6/+6 permanently' per Linked death), Collab Lass ('Augment the Gnome in front of me with a Golden Module, then give me an extra copy'), Doodling Auto Bot ('Give me 2 Golden Modules')."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5-7",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Before playing it, keep only the Tier 1-3 units you want golden on the board (move or sell the rest), since the target is random.",
+   "payoff": "A free golden of a Tier 1-3 engine piece without finding 3 copies.",
+   "counters": [
+    "Random target",
+    "A Tier 4-5-heavy board has no valid target"
+   ],
+   "notes": "Neutral (Jingle Jack). This upgrades a unit already on the board, so do not count on the 'deploy a golden' Discover or Brelin Overdrive ('When you play a Golden unit'). Jabbing Noble (Epic) only makes it Golden until next turn."
+  }
+ ],
+ "economy": {
+  "summary": "Official rules: 3 starting coins +1 per turn, units cost 3 and sell for 1, refresh costs 1, and the upgrade cost drops by 1 each turn you don't upgrade. Mimi's 'profit' comes less from raw coins and more from cards that refund themselves (Recycling Botsmith, Dori Quickfix, Live-Wire Barnaby, Artisan Tink) and from permanent stats that grow without spending (Scrapped Madcap, Captain Sparks, Grit & Grind, Watts/Deliverer deaths). In December, Heavy Wheel plus Gemlord Ondars speed up the upgrade curve, and in Clan War prep runs / Gauntlet only (not standard runs) the week-1 dealer spells add Unyielding Helmet, Frost Purse, Hodler's Fallacy and Yule Express.",
+  "loop": [
+   "Turns 1-2: buy Tier 1 bodies that keep value (your equipped Auto Bot, Tink and Scuttler versions, e.g. Doodling Auto Bot, Cuddly/Prime Tink, Scuttler: Fortify Mode). Freeze the shop over pairs you want to triple.",
+   "Turn 2-3: upgrade to Tier 2 (or start there with Gemlord Ondars). Take Heavy Wheel. Buy Scrapped Madcap or Madcap Earthshaker, plus Finally-Done Cardsmith/Auto Wall-o-matic.",
+   "Turns 4-6: Tier 3. Recycling Botsmith (Link something, sell for 2 coins, net 0 cost) and Dori Quickfix (2 Augments for 2 net coins) are your 'free' buys. Pick up Watts the Freak/Collab Lass.",
+   "Turns 6-8: Tier 4 for Wrenching/Timely/Junkyard Assembly. With a Wrenching on board every Augment becomes +2/+2 permanently, so spend coins on Augment sources rather than refreshes.",
+   "Turns 8+: Tier 5. Refresh for Bro Over 9000/Johnny Octane copies (golden Bro is the biggest power spike), sell spent Wall-o-matics and economy units, and finish with a 6-Gnome board for Timely Deliverer counts."
+  ],
+  "bestCoinCards": [
+   "Recycling Botsmith",
+   "Artisan Tink",
+   "Dori Quickfix",
+   "Live-Wire Barnaby",
+   "Unity Unleashed",
+   "Progressive Hoarder",
+   "Hustling Coinflipper"
+  ],
+  "refreshTips": [
+   "Huggs Mindbend gives a free refresh after each upgrade. With Heavy Wheel, upgrade on turns you'd otherwise roll once.",
+   "Refresh harder at Tier 5 than at Tier 3: Mimi's carries (Bro Over 9000, Octane, Jenkins, Gamba/Legion) are all Tier 5 and goldens double them.",
+   "Freeze a shop that has a Tink/Auto Bot pair. Tier 1 triples come back as Discover tier+1 and, with Brelin Overdrive, +5/+5.",
+   "Don't refresh for Augment sources once you have 2-3. Hand size (6) caps how many Augment Spells you can bank.",
+   "Neutral Hustling Coinflipper ('After you sell a unit, your next Refresh costs 1 less') pairs with the Recycling Botsmith/Dori Quickfix sell loop.",
+   "Clan War prep runs / Gauntlet only: the December week-1 dealer spells Unyielding Helmet ('Start Turn: Gain Coins equal to your Shop Tier.'), Frost Purse ('Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.'), Hodler's Fallacy ('Get (1) Coin. This increases each turn, up to a max of 5.') and Yule Express add coins when you draw them. Standard runs never offer dealer spells, so don't build a standard-run economy around them."
+  ],
+  "upgradeTiming": "Tier 2 by turn 2-3 (turn 1 with Gemlord Ondars), Tier 3 by turn 4-5, Tier 4 on turn 6-7 (Wrenching Outmaneuver/Timely Deliverer are the most important Tier 4 targets), Tier 5 around turn 8. Heavy Wheel's 5 discounts usually save a full turn. Delay an upgrade only if a triple or Wrenching turn is ready."
+ },
+ "goldenPriorities": [
+  {
+   "name": "Bro Over 9000",
+   "why": "Golden: 'Give each unit +4/+4 (twice). Repeat for each Module it has.' Doubles the dealer's best finisher to 8 x (1 + Modules) per unit."
+  },
+  {
+   "name": "Timely Deliverer",
+   "why": "Golden: 'Give your Gnomes +4/+4 permanently. Repeat for each Gnome ally on the board.' = +24/+24 permanently to every Gnome per death with 5 Gnome allies."
+  },
+  {
+   "name": "Grit & Grind Outmaneuver",
+   "why": "Golden: 'Gain (2) Modules and improve this by 2, up to 10.' 30 Modules in 5 turns for Jenkins/Bro Over 9000."
+  },
+  {
+   "name": "Watts the Freak",
+   "why": "Golden: 'When an ally with Link dies, give your Gnomes +6/+6 permanently.' Doubles every swarm death."
+  },
+  {
+   "name": "Johnny Octane",
+   "why": "Golden: '+12/+12 for each Module your units received last turn.'"
+  },
+  {
+   "name": "Doodling Auto Bot",
+   "why": "Golden: 'Kickstart: Give me 2 Golden Modules. Sell: Get a Golden Augment Spell.' An easy Tier 1 triple that gives Golden Modules every fight."
+  },
+  {
+   "name": "Wrenching Outmaneuver",
+   "why": "Golden: 'When you give a Module to a Gnome, give Gnomes +4/+4 permanently.' Doubles the core engine."
+  },
+  {
+   "name": "Ho-Ho-Bro 9000",
+   "why": "Golden: '+20/+20 for each MegaMod your units gained this game.'"
+  },
+  {
+   "name": "Cuddly Tink",
+   "why": "Golden: 'Summon Golden Optimized Scuttler', whose Death deals its full DMG instead of half."
+  },
+  {
+   "name": "Junkyard Assembly",
+   "why": "Golden: '...give your units +2/+2 permanently (twice)' per Gnome summoned in combat."
+  },
+  {
+   "name": "Replica Funicycle",
+   "why": "Golden: 'When a different Gnome gains a Module, I also get it. (10 left!)'. The row restriction is removed."
+  }
+ ],
+ "gamePlans": [
+  {
+   "name": "Wrenching Module Factory into Bro Over 9000",
+   "opener": "Tier 1: Doodling Auto Bot, Prime Tink, Scuttler: Fortify Mode in front. Tier 2 (Gemlord Ondars/Heavy Wheel): Scrapped Madcap, Captain Sparks McFly, Auto Wall-o-matic. Play the Buddy Bot from Prime Tink to spend Wall-o-matic charges.",
+   "midgame": "Tier 3: Collab Lass in slot 4 behind Captain Sparks in slot 1 (same column), Recycling Botsmith for value, Dori Itchy-Finger early in the attack order. Tier 4: Wrenching Outmaneuver ASAP. From then on every Module (Collab 2, Scrapped Madcap 1, Captain Handy's Augment 1, Captain Sparks/Doodling at Kickstart, Itchy-Finger attacks) is +2/+2 permanently to all Gnomes. Add Timely Deliverer in front.",
+   "endgame": "Tier 5: Bro Over 9000 in slot 6 with Funicycle Joyride and Doodling in earlier slots, plus Johnny Octane. Botsitter Gamba gives every Gnome a permanent Module when it dies. Hunt golden Bro Over 9000. In Clan War prep runs / Gauntlet only, use the Triggered Demise dealer spell on Timely and Yule Express for Augments while they are in the weekly pool.",
+   "keyPieces": [
+    "Wrenching Outmaneuver",
+    "Bro Over 9000",
+    "Collab Lass",
+    "Scrapped Madcap",
+    "Captain Sparks McFly",
+    "Johnny Octane",
+    "Doodling Auto Bot",
+    "Timely Deliverer"
+   ],
+   "heroes": [
+    "Gemlord Ondars",
+    "Brelin Overdrive",
+    "Victory Bot",
+    "Count Viggo",
+    "Vesper the Silent"
+   ],
+   "relics": [
+    "Heavy Wheel",
+    "Polar Express",
+    "Snowcap Pine",
+    "Genius Dumbbell"
+   ],
+   "loadout": [
+    {
+     "card": "Doodling Auto Bot",
+     "budget": "Auto Bot",
+     "why": "Kickstart: 2 Modules on itself every fight"
+    },
+    {
+     "card": "Prime Tink",
+     "budget": "Electrified Tink",
+     "why": "Buddy Bot card = cheap Gnome play for Wall-o-matic"
+    },
+    {
+     "card": "Scuttler: Fortify Mode",
+     "budget": "Optimized Scuttler",
+     "why": "Barrier + Link front tank"
+    },
+    {
+     "card": "Scrapped Madcap",
+     "budget": "Madcap Excavator",
+     "why": "Free End Turn Module"
+    },
+    {
+     "card": "Captain Sparks McFly",
+     "budget": "Major Sparks McFly",
+     "why": "+5/+5 permanently per Module"
+    },
+    {
+     "card": "Auto Wall-o-matic",
+     "budget": "2-bit Wall-o-matic",
+     "why": "4 Modules from 2 Gnome plays"
+    },
+    {
+     "card": "Finally-Done Cardsmith",
+     "budget": "Nearly-Done Cardsmith",
+     "why": "Link death: Module + +4/+4 permanently"
+    },
+    {
+     "card": "Watts the Freak",
+     "budget": "Omega Watts",
+     "why": "Linked deaths into permanent stats"
+    },
+    {
+     "card": "Recycling Botsmith",
+     "budget": "Efficient Botsmith",
+     "why": "Free Link, refunds itself"
+    },
+    {
+     "card": "Collab Lass",
+     "budget": "Assistant Lass",
+     "why": "2 Modules per Start Turn"
+    },
+    {
+     "card": "Dori Itchy-Finger",
+     "budget": "One-Two Punch Dori",
+     "why": "2 permanent Modules per combat"
+    },
+    {
+     "card": "Captain Handy",
+     "budget": "Handy",
+     "why": "Augment Spell every Start Turn"
+    },
+    {
+     "card": "Wrenching Outmaneuver",
+     "budget": "Grinding Outmaneuver",
+     "why": "Core payoff: +2/+2 permanently per Module"
+    },
+    {
+     "card": "Junkyard Architect",
+     "budget": "Junkyard Guru",
+     "why": "Death: Junkyard Bot with 1 Module per Gnome ally"
+    },
+    {
+     "card": "Timely Deliverer",
+     "budget": "Deliverer",
+     "why": "+12/+12 permanently on a full board"
+    },
+    {
+     "card": "Funicycle Joyride",
+     "budget": "Cross-Fit Funicycle",
+     "why": "+2 permanent Modules at Kickstart, spread before Bro"
+    },
+    {
+     "card": "Bro Over 9000",
+     "budget": "Bro 9000 MK-2",
+     "why": "Finisher: +4/+4 per Module per unit"
+    },
+    {
+     "card": "Botsitter Gamba",
+     "budget": "Botsitter Assembly",
+     "why": "Permanent Module to every Gnome on death"
+    },
+    {
+     "card": "Johnny Octane",
+     "budget": "Johnny Turbo",
+     "why": "+6/+6 per Module received"
+    },
+    {
+     "card": "Barnaby Thunderstruck",
+     "budget": "Barnaby Brightspark",
+     "why": "2 Augment Spells per Start Turn"
+    }
+   ]
+  },
+  {
+   "name": "Linked Swarm and Death Value",
+   "opener": "Tier 1: Cuddly Tink (slot 1), Scuttler: Assault Mode, Twin-Drive Auto Bot. Tier 2: Madcap Earthshaker (+6/+6 to Gnomes), Finally-Done Cardsmith, Aegis Wall-o-matic. Keep the Linked bodies in front.",
+   "midgame": "Tier 3: Watts the Freak in the back row (every Linked death = +3/+3 permanently to Gnomes). Tier 4: Junkyard Assembly (summons = +2/+2 permanently to all units), Just-in-Time Deliverer (Timely Deliverer is the budget version of the same slot), Master Outmaneuver (or Sum Outmaneuver, same slot, if your fodder dies mid-fight more than between turns). Leave 1-2 slots open.",
+   "endgame": "Tier 5: Botsitter Legion (3 Linked Buddy Bots, +5 DMG to Gnomes), Patented Barnaby in front, Double-Trouble Bjorn if Jingle Jack offers it. Victory Bot/Lulu make the summons sturdier, Mystic Eztli turns Watts golden mid-fight.",
+   "keyPieces": [
+    "Watts the Freak",
+    "Botsitter Legion",
+    "Cuddly Tink",
+    "Junkyard Assembly",
+    "Just-in-Time Deliverer",
+    "Master Outmaneuver",
+    "Patented Barnaby",
+    "Double-Trouble Bjorn"
+   ],
+   "heroes": [
+    "Victory Bot",
+    "Lulu Joltsworth",
+    "Mystic Eztli",
+    "Torvin Gearbreaker",
+    "Gemlord Ondars"
+   ],
+   "relics": [
+    "Heavy Wheel",
+    "Snowcap Pine",
+    "Genius Dumbbell"
+   ],
+   "loadout": [
+    {
+     "card": "Twin-Drive Auto Bot",
+     "budget": "Elevated Auto Bot",
+     "why": "Play: 2 Augments for early Module bodies"
+    },
+    {
+     "card": "Cuddly Tink",
+     "budget": "Tink",
+     "why": "Kickstart Linked Scuttler summon"
+    },
+    {
+     "card": "Scuttler: Assault Mode",
+     "budget": "Optimized Scuttler",
+     "why": "Link + full-DMG Death ping"
+    },
+    {
+     "card": "Madcap Earthshaker",
+     "budget": "Madcap Excavator",
+     "why": "+6/+6 to every Gnome on Play"
+    },
+    {
+     "card": "Spotter Sparks McFly",
+     "budget": "Officer Sparks McFly",
+     "why": "Avenge(2): Gnomes +2/+2"
+    },
+    {
+     "card": "Aegis Wall-o-matic",
+     "budget": "Wall-o-matic",
+     "why": "Link + Barrier + Revive tank"
+    },
+    {
+     "card": "Finally-Done Cardsmith",
+     "budget": "Almost-Done Cardsmith",
+     "why": "Link death value"
+    },
+    {
+     "card": "Watts the Freak",
+     "budget": "Omega Watts",
+     "why": "Core payoff"
+    },
+    {
+     "card": "Botsmith",
+     "why": "Kickstart random Gnome summon (Assembly/Snowcap trigger)"
+    },
+    {
+     "card": "Liquidator Lass",
+     "budget": "Lass",
+     "why": "Sell-loop Modules"
+    },
+    {
+     "card": "Dori Quickfix",
+     "budget": "Dori",
+     "why": "Augment economy"
+    },
+    {
+     "card": "Handy Avenger",
+     "budget": "Handy",
+     "why": "Avenge(2): permanent Module + allies +2/+2"
+    },
+    {
+     "card": "Master Outmaneuver",
+     "budget": "Sir Outmaneuver",
+     "why": "+4/+4 per Gnome death last combat"
+    },
+    {
+     "card": "Junkyard Assembly",
+     "budget": "Junkyard Architect",
+     "why": "+2/+2 permanently per summon"
+    },
+    {
+     "card": "Just-in-Time Deliverer",
+     "budget": "Timely Deliverer",
+     "why": "+4/+2 x deaths permanently"
+    },
+    {
+     "card": "Madcap Funicycle",
+     "budget": "Funicycle Distributor",
+     "why": "Death: summon a Gnome with its Modules"
+    },
+    {
+     "card": "Bro 9000 MK-3",
+     "budget": "Bro 9000 MK-2",
+     "why": "Barrier tank growing from every Gnome buff"
+    },
+    {
+     "card": "Botsitter Legion",
+     "budget": "Botsitter Assembly",
+     "why": "3 Linked Buddy Bots + 5 DMG"
+    },
+    {
+     "card": "Johnny Ripsauce",
+     "budget": "Johnny Flips",
+     "why": "Barrier; +3/+3 per stat receipt last combat"
+    },
+    {
+     "card": "Patented Barnaby",
+     "budget": "Barnaby Brightspark",
+     "why": "Death: 1 Module + up to 10 repeats"
+    }
+   ]
+  },
+  {
+   "name": "MegaMod Express into Ho-Ho-Bro 9000",
+   "opener": "Tier 1: Electrified Tink (Buddy Bot plays), Doodling Auto Bot. Tier 2: Deck-the-Hall Wall-o-matic, then play a Gnome to get the first MegaMod (take Thruster MegaMod if offered for a MegaMod every End Turn).",
+   "midgame": "Tier 3: Cookie-Sass Lass (Mega-Augment + MegaMods +5/+5 every End Turn), Polar Express relic. Tier 4: Santa's Little Deliverer (Mega-Augments the next 2 Gnomes you play), Wrenching Outmaneuver for Snow Day's Modules.",
+   "endgame": "Tier 5: Snow Day Botsitter (Mega-Augment every Start Turn, then Modules to every MegaMod holder at End Turn), Ho-Ho-Bro 9000 in slot 6 (+10/+10 per MegaMod gained this game), Barnaby Festivolt to summon MegaMods as bodies, Johnny Octane for the Snow Day Modules.",
+   "keyPieces": [
+    "Ho-Ho-Bro 9000",
+    "Santa's Little Deliverer",
+    "Snow Day Botsitter",
+    "Cookie-Sass Lass",
+    "Deck-the-Hall Wall-o-matic",
+    "Barnaby Festivolt",
+    "Wrenching Outmaneuver"
+   ],
+   "heroes": [
+    "Gemlord Ondars",
+    "Brelin Overdrive",
+    "Victory Bot",
+    "Zana Fizzlesprocket",
+    "Count Viggo"
+   ],
+   "relics": [
+    "Heavy Wheel",
+    "Polar Express",
+    "Snowcap Pine",
+    "Genius Dumbbell"
+   ],
+   "loadout": [
+    {
+     "card": "Doodling Auto Bot",
+     "budget": "Adaptive Auto Bot",
+     "why": "Kickstart Modules"
+    },
+    {
+     "card": "Electrified Tink",
+     "budget": "Tink",
+     "why": "Buddy Bot card = Gnome play for Santa's/Deck-the-Hall"
+    },
+    {
+     "card": "Scuttler: Fortify Mode",
+     "budget": "Optimized Scuttler",
+     "why": "Front tank"
+    },
+    {
+     "card": "Madcap Earthshaker",
+     "budget": "Madcap Excavator",
+     "why": "Early stats"
+    },
+    {
+     "card": "Captain Sparks McFly",
+     "budget": "Major Sparks McFly",
+     "why": "Module receiver"
+    },
+    {
+     "card": "Deck-the-Hall Wall-o-matic",
+     "budget": "1-bit Wall-o-matic",
+     "why": "MegaMod on next Gnome play"
+    },
+    {
+     "card": "Finally-Done Cardsmith",
+     "budget": "Nearly-Done Cardsmith",
+     "why": "Link death value"
+    },
+    {
+     "card": "Omega Watts",
+     "budget": "Giga Watts",
+     "why": "Link death: Gnomes +4/+4 permanently"
+    },
+    {
+     "card": "Recycling Botsmith",
+     "budget": "Handy Botsmith",
+     "why": "Link a unit; Link on Ho-Ho-Bro makes its Hurt ('summon a MegaMod') fire more, at the cost of sharing damage"
+    },
+    {
+     "card": "Cookie-Sass Lass",
+     "budget": "Baking-Class Lass",
+     "why": "Mega-Augment + MegaMods +5/+5 per End Turn"
+    },
+    {
+     "card": "Dori Quickfix",
+     "budget": "Dori",
+     "why": "Augments for Wrenching"
+    },
+    {
+     "card": "Rail-Dandy Handy",
+     "budget": "Handy Toymaker",
+     "why": "Avenge(4) Mega-Augment; MegaMods +5/+5 per Gnome death"
+    },
+    {
+     "card": "Wrenching Outmaneuver",
+     "budget": "Mister Outmaneuver",
+     "why": "Snow Day Modules into permanent stats"
+    },
+    {
+     "card": "Junkyard Assembly",
+     "budget": "Junkyard Architect",
+     "why": "Summoned Gnomes grow the board"
+    },
+    {
+     "card": "Santa's Little Deliverer",
+     "budget": "Timely Deliverer",
+     "why": "2 Mega-Augments + MegaMod scaling"
+    },
+    {
+     "card": "Replica Funicycle",
+     "budget": "Funicycle Distributor",
+     "why": "Copies Snow Day Modules in its row"
+    },
+    {
+     "card": "Ho-Ho-Bro 9000",
+     "budget": "Bro 9000 MK-2",
+     "why": "+10/+10 per MegaMod gained this game"
+    },
+    {
+     "card": "Snow Day Botsitter",
+     "budget": "Botsitter Assembly",
+     "why": "Mega-Augment every turn + Module bridge"
+    },
+    {
+     "card": "Johnny Octane",
+     "budget": "Johnny Turbo",
+     "why": "Cashes Snow Day Modules"
+    },
+    {
+     "card": "Barnaby Festivolt",
+     "budget": "Barnaby Bulbstring",
+     "why": "Dead Gnome's strongest MegaMod becomes a body"
+    }
+   ]
+  },
+  {
+   "name": "Grit & Grind Module Bank into Johnny Jenkins",
+   "opener": "Same Tier 1-2 as the Module Factory: Doodling Auto Bot, Scrapped Madcap, Captain Sparks McFly, Aegis Wall-o-matic in front.",
+   "midgame": "Tier 4 priority: Grit & Grind Outmaneuver as early as possible. It needs 5 End Turns to reach 5 Modules per turn, so every turn early matters. Collab Lass adds 2 Modules a turn and Handy Redistributor spreads Modules at Kickstart/Death. Timely Deliverer in front.",
+   "endgame": "Tier 5: Johnny Jenkins (Play and Start Turn: +3/+3 to Gnomes per Module on board) and Bro Over 9000 in slot 6 cash the same stack. Replay Jenkins with Triggered Squire (or the Rebounding Trinket dealer spell in Clan War prep runs / Gauntlet).",
+   "keyPieces": [
+    "Grit & Grind Outmaneuver",
+    "Johnny Jenkins",
+    "Bro Over 9000",
+    "Scrapped Madcap",
+    "Captain Sparks McFly",
+    "Collab Lass"
+   ],
+   "heroes": [
+    "Gemlord Ondars",
+    "Brelin Overdrive",
+    "Victory Bot",
+    "Count Viggo",
+    "Huggs Mindbend"
+   ],
+   "relics": [
+    "Heavy Wheel",
+    "Polar Express",
+    "Snowcap Pine",
+    "Genius Dumbbell"
+   ],
+   "loadout": [
+    {
+     "card": "Doodling Auto Bot",
+     "budget": "Auto Bot",
+     "why": "Kickstart Modules"
+    },
+    {
+     "card": "Artisan Tink",
+     "budget": "Tink",
+     "why": "Buddy Bot + sell coin"
+    },
+    {
+     "card": "Scuttler: Fortify Mode",
+     "budget": "Optimized Scuttler",
+     "why": "Front tank"
+    },
+    {
+     "card": "Scrapped Madcap",
+     "budget": "Madcap",
+     "why": "+1 Module per End Turn"
+    },
+    {
+     "card": "Captain Sparks McFly",
+     "budget": "Sparks McFly",
+     "why": "Module receiver"
+    },
+    {
+     "card": "Aegis Wall-o-matic",
+     "budget": "Wall-o-matic",
+     "why": "Survive the slow ramp"
+    },
+    {
+     "card": "Nearly-Done Cardsmith",
+     "budget": "Cardsmith",
+     "why": "Permanent Module on death"
+    },
+    {
+     "card": "Omega Watts",
+     "budget": "Giga Watts",
+     "why": "Permanent Gnome stats on death"
+    },
+    {
+     "card": "Masterwork Botsmith",
+     "budget": "Handy Botsmith",
+     "why": "Sell: Link Spell"
+    },
+    {
+     "card": "Collab Lass",
+     "budget": "Assistant Lass",
+     "why": "2 Modules per turn"
+    },
+    {
+     "card": "One-Two Punch Dori",
+     "budget": "Dori",
+     "why": "Permanent Module per attack"
+    },
+    {
+     "card": "Handy Redistributor",
+     "budget": "Captain Handy",
+     "why": "Link; spreads Modules at Kickstart and Death"
+    },
+    {
+     "card": "Grit & Grind Outmaneuver",
+     "budget": "Sir Outmaneuver",
+     "why": "The Module bank"
+    },
+    {
+     "card": "Junkyard Silver Scrapper",
+     "budget": "Junkyard Architect",
+     "why": "Spread the bank's Modules across allies once"
+    },
+    {
+     "card": "Timely Deliverer",
+     "budget": "Deliverer",
+     "why": "Permanent stats on death"
+    },
+    {
+     "card": "Funicycle Joyride",
+     "budget": "Cross-Fit Funicycle",
+     "why": "Permanent Modules at Kickstart"
+    },
+    {
+     "card": "Bro Over 9000",
+     "budget": "Bro 9000 MK-2",
+     "why": "Second cash-out of the bank"
+    },
+    {
+     "card": "Botsitter Gamba",
+     "budget": "Botsitter",
+     "why": "Permanent Module to every Gnome"
+    },
+    {
+     "card": "Johnny Jenkins",
+     "budget": "Johnny Nitro",
+     "why": "+3/+3 per Module on board"
+    },
+    {
+     "card": "Live-Wire Barnaby",
+     "budget": "Barnaby",
+     "why": "4 Module gives per copy"
+    }
+   ]
+  }
+ ]
+}

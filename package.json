@@ -1,0 +1,33 @@
+{
+  "name": "arcane-rush-guide",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Unofficial fan guide for ARCANE RUSH: Auto Battler \u2014 every dealer, unit, hero, relic and spell, plus strategy.",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173",
+    "typecheck": "tsc -b",
+    "data": "python3 -I tools/build_data.py",
+    "images": "python3 -I tools/download_images.py tools/.cache/wiki_raw tools/.cache/wiki_bundle.js public/img",
+    "sources": "python3 -I tools/fetch_sources.py",
+    "refresh": "npm run sources && npm run data && npm run images"
+  },
+  "dependencies": {
+    "marked": "^18.4.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "acorn": "^8.19.0",
+    "acorn-walk": "^8.3.5",
+    "typescript": "5.9",
+    "vite": "^8.4.1"
+  }
+}

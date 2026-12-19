@@ -1,0 +1,3825 @@
+{
+ "dealer": "jingle_jack",
+ "faction": "Neutral",
+ "asOfSeason": 9,
+ "summary": "Jingle Jack is in every run and wins as the glue for whatever 3 factions you draw. He counts factions (Sovereign Shakka, Thrashing Death Metal and Warhorses, Honest Fellow), doubles Death triggers (Double-Trouble Bjorn with Shay Everlight and Death Metal Pays) and prints economy (Unity Unleashed, Progressive Hoarder, Doggo/Warhorse sell loops). He has no heroes or relics of his own; his hero and relic combos come from the faction dealers you draw.",
+ "triggers": [
+  {
+   "trigger": "Death",
+   "enablers": [
+    "Double-Trouble Bjorn",
+    "Booker Bjorn",
+    "Bloodbound Bjorn",
+    "Brawny Bjorn",
+    "Bjorn, the Small",
+    "Charging Unity",
+    "Southpaw Squire",
+    "Voidbound Blade",
+    "Naughty Spanker",
+    "Triggered Demise",
+    "Viktor Soul",
+    "Doctor Endus"
+   ],
+   "payoffs": [
+    "Shay Everlight",
+    "Death Metal Pays",
+    "Heavy Death Metal",
+    "Graveshift Lora Craft",
+    "Progressive Hoarder",
+    "Bulk Trader",
+    "Loving Dogsitter",
+    "K-9 Dogsitter",
+    "Loaded Coinflipper",
+    "Shrewd Coinflipper",
+    "Deadpan Joke",
+    "Practical Joke",
+    "Deadly Joke",
+    "Plagiarized Joke",
+    "Vengeful Shakka",
+    "Bjorn, the Swole"
+   ],
+   "notes": "Bjorn's doubling is 'in combat' only (Double-Trouble: all your Death abilities; Booker: only the ally in front). Charging Unity gives Revive (a second death). Voidbound Blade fires Death at Kickstart (in combat, so it is doubled). Southpaw Squire (destroys the ally) and Triggered Demise fire Death outside combat, undoubled. Dealer spells in this row (Triggered Demise) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Sell",
+   "enablers": [
+    "Ruh-Roh Dogsitter",
+    "Questing Dogsitter",
+    "Loving Dogsitter",
+    "Thrashing Death Metal",
+    "Death Metal",
+    "Heavy Death Metal",
+    "Death Metal Pays",
+    "Trader",
+    "Progressive Trader",
+    "Double-Up Coinflipper",
+    "Guy Dunyen"
+   ],
+   "payoffs": [
+    "Soldout Recruit",
+    "Overeager Recruit",
+    "Dutiful Recruit",
+    "Fresh Recruit",
+    "Greenhorn Recruit",
+    "Chosen Squire",
+    "Hustling Coinflipper",
+    "Compounding Coinflipper",
+    "Shady Trader",
+    "Bulk Trader",
+    "Progressive Hoarder",
+    "Gilded Gifter",
+    "Gilded Aspirant",
+    "Gilded Vindicator",
+    "Shapeshifter",
+    "Unstable Shapeshifter",
+    "Doubletime Battle Caster",
+    "Imperial Urn",
+    "Fortune Blade",
+    "Prohibited Rum",
+    "Frost Purse",
+    "Matriarch Xipetzin"
+   ],
+   "notes": "Tokens (Triggered Doggo, Warhorse) are free sales; every unit sells for 1 Coin unless its text says otherwise. Guy Dunyen triggers a Sell ability without selling. Sacrifice is not a sale (only Imperial Urn, Fortune Blade and Frost Purse count both). Dealer spells in this row (Frost Purse) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Play",
+   "enablers": [
+    "Triggered Squire",
+    "Rebounding Trinket",
+    "Prodigal Son",
+    "Self-Absorbed Son",
+    "Yuri Doomhammer"
+   ],
+   "payoffs": [
+    "Castigating Noble",
+    "Jabbing Noble",
+    "Warhorse",
+    "Death Metal",
+    "Heavy Death Metal",
+    "Ruh-Roh Dogsitter",
+    "Questing Dogsitter",
+    "Generous Son",
+    "Favored Son",
+    "Misadventurous Couple",
+    "Adventurous Couple",
+    "Swanky Couple",
+    "First-Sight Couple",
+    "Not-Yet-Adventurous Couple",
+    "Seeker Lora Craft",
+    "Chasing Lora Craft",
+    "Lora Craft",
+    "Spooky Lora Craft",
+    "Squire",
+    "Earnest Squire",
+    "Reversing Squire",
+    "Chosen Squire",
+    "Southpaw Squire",
+    "Proactive Battle Caster",
+    "Frontline Battle Caster",
+    "Aegis Battle Caster",
+    "Doubletime Battle Caster",
+    "Mimic Shapeshifter"
+   ],
+   "notes": "Return-to-hand effects (Prodigal Son, Self-Absorbed Son, Rebounding Trinket, Yuri Doomhammer) let Play abilities fire again. Dealer spells in this row (Rebounding Trinket) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Kickstart",
+   "enablers": [
+    "Vengeful Shakka",
+    "Mining Keepsake",
+    "Tizoc the Conqueror"
+   ],
+   "payoffs": [
+    "Getova the Mighty",
+    "Getova",
+    "Getova The Edge",
+    "Getova Yourself",
+    "Getova Here",
+    "Honest Fellow",
+    "Determined Fellow",
+    "Dogsitter",
+    "Battle Caster",
+    "Charging Unity",
+    "Shay the Warden",
+    "Shay the Bulwark",
+    "Shay",
+    "Bjorn, the Small",
+    "Brawny Bjorn",
+    "Bloodbound Bjorn",
+    "Voidbound Blade",
+    "Naughty Spanker",
+    "The Elementalist"
+   ],
+   "notes": "Kickstart = start of combat. Attack order is slot 1 to 6 (community); that Kickstarts resolve in the same order is assumed, not confirmed. Vengeful Shakka's Death re-triggers an ally's Kickstart in combat; Mining Keepsake (Dec, via Tuck) repeats the first Kickstart."
+  },
+  {
+   "trigger": "End Turn",
+   "enablers": [
+    "Favored Son"
+   ],
+   "payoffs": [
+    "Sovereign Shakka",
+    "Overseer Shakka",
+    "Shakka",
+    "Fellow",
+    "Wayward Son",
+    "Trojan Shapeshifter",
+    "Brynna Battlebrew",
+    "Selene Mystbane",
+    "Orwin",
+    "Frostgild"
+   ],
+   "notes": "Favored Son grants 'End Turn: Gain +3/+3' to any unit."
+  },
+  {
+   "trigger": "Start Turn",
+   "enablers": [
+    "Guy Dunyen"
+   ],
+   "payoffs": [
+    "Unity Unleashed",
+    "Keeper of Unity",
+    "Self-Absorbed Son",
+    "Unyielding Helmet"
+   ],
+   "notes": "The coin engine of the dealer. Dealer spells in this row (Unyielding Helmet) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Hurt",
+   "enablers": [
+    "Proactive Battle Caster",
+    "Battle Caster"
+   ],
+   "payoffs": [
+    "Death Metal Rider",
+    "Fortunate Son",
+    "Shay the Vanguard"
+   ],
+   "notes": "Hurt fires even if the unit dies; Taunt makes sure it gets hit."
+  },
+  {
+   "trigger": "Summon",
+   "enablers": [
+    "Dogsitter",
+    "K-9 Dogsitter",
+    "Plagiarized Joke",
+    "Not-Yet-Adventurous Couple",
+    "Trojan Shapeshifter",
+    "Doctor Endus",
+    "Tizoc the Conqueror"
+   ],
+   "payoffs": [
+    "Jingle-Go-Round",
+    "Snowcap Pine",
+    "Midnight Snack"
+   ],
+   "notes": "Summons need a free slot; a summoned unit takes over a dead unit's place in attack order. Snowcap Pine (Mimi, Dec): next combat summon gets a unit of the same faction and Tier; Midnight Snack (Mortimer, Dec): Avenge(6) re-summons a copy. Dealer spells in this row (Jingle-Go-Round) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Shop Upgrade",
+   "enablers": [
+    "Shrewd Coinflipper",
+    "Heavy Wheel"
+   ],
+   "payoffs": [
+    "Greedy Fellow",
+    "Trustworthy Fellow",
+    "Headhunter's Medal"
+   ],
+   "notes": "Shrewd Coinflipper cuts the upgrade cost only if it dies with no ally left."
+  },
+  {
+   "trigger": "Refresh",
+   "enablers": [
+    "Hustling Coinflipper",
+    "Gilded Aspirant",
+    "Gilded Vindicator",
+    "Gilded Gifter"
+   ],
+   "payoffs": [
+    "Gilded Crusader",
+    "Gilded Backyard-Breeder",
+    "Testy Noble",
+    "Prickly Noble",
+    "Grumpy Noble",
+    "Makeshift Spork"
+   ],
+   "notes": "Gilded Sell refreshes are free refreshes."
+  },
+  {
+   "trigger": "Golden / Discover",
+   "enablers": [
+    "Castigating Noble",
+    "Not-Yet-Adventurous Couple",
+    "Mimic Shapeshifter",
+    "Patient Shapeshifter",
+    "Seeker Lora Craft",
+    "Chasing Lora Craft",
+    "First-Sight Couple",
+    "Gilded Backyard-Breeder",
+    "Anvil of Fates",
+    "Madame Moira"
+   ],
+   "payoffs": [
+    "Frostgild",
+    "Sovereign Shakka",
+    "Double-Trouble Bjorn",
+    "Thrashing Death Metal"
+   ],
+   "notes": "Official: deploying a Golden gives a Discover of shop tier +1. Effects that turn a board unit Golden (Castigating Noble, First-Sight Couple) may not count as 'deployed'. Dealer spells in this row (Anvil of Fates) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Taunt / Barrier",
+   "enablers": [
+    "Proactive Battle Caster",
+    "Battle Caster",
+    "Doubletime Battle Caster",
+    "Frontline Battle Caster",
+    "Vengeful Shakka",
+    "Skab's Shield",
+    "Safeguard"
+   ],
+   "payoffs": [
+    "Shay the Warden",
+    "Honest Fellow",
+    "Charging Unity",
+    "Well-Balanced Joke",
+    "Fortunate Son",
+    "Shay Everlight",
+    "Shay the Bulwark",
+    "Genius Dumbbell"
+   ],
+   "notes": "Warden gives Barrier to every Taunt unit. Dealer spells in this row (Safeguard) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Ongoing",
+   "enablers": [],
+   "payoffs": [
+    "Double-Trouble Bjorn",
+    "Booker Bjorn",
+    "Pumped-Up Shakka",
+    "Soldout Recruit",
+    "Overeager Recruit",
+    "Dutiful Recruit",
+    "Hustling Coinflipper",
+    "Greedy Fellow",
+    "Trustworthy Fellow",
+    "Gilded Crusader",
+    "Gilded Backyard-Breeder",
+    "Well-Balanced Joke",
+    "Patient Shapeshifter",
+    "Grumpy Noble"
+   ],
+   "notes": "Static effects; they work while on the board."
+  },
+  {
+   "trigger": "Capture",
+   "enablers": [
+    "Not-Yet-Adventurous Couple",
+    "Trojan Shapeshifter"
+   ],
+   "payoffs": [
+    "Jingle-Go-Round"
+   ],
+   "notes": "Captured units come out when the capturer dies; Trojan holds up to 2. Dealer spells in this row (Jingle-Go-Round) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Revive",
+   "enablers": [
+    "Charging Unity",
+    "Cursed Heartstone",
+    "Revival Scroll",
+    "Trojan Shapeshifter"
+   ],
+   "payoffs": [
+    "Shay Everlight",
+    "Death Metal Pays",
+    "Pumped-Up Shakka",
+    "Progressive Hoarder",
+    "Plagiarized Joke"
+   ],
+   "notes": "Revive: resurrects with 1 HP the first time it dies, so a Death unit dies twice per combat. Pumped-Up Shakka has Revive printed; golden Trojan Shapeshifter gives Revive before capturing. Dealer spells in this row (Cursed Heartstone) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Transform / Copy",
+   "enablers": [
+    "Yuri Doomhammer",
+    "Self-Absorbed Son",
+    "Prodigal Son",
+    "Mimic Shapeshifter",
+    "Bloodbound Bjorn",
+    "Brawny Bjorn",
+    "Bjorn, the Small",
+    "First-Sight Couple",
+    "Patient Shapeshifter"
+   ],
+   "payoffs": [
+    "Shay Everlight",
+    "Double-Trouble Bjorn",
+    "Sovereign Shakka"
+   ],
+   "notes": "Official copy terms: plain copy = non-golden base card; plain golden copy = golden base card; copy = base card, golden if the source was; exact copy = everything including buffs (Plagiarized Joke)."
+  }
+ ],
+ "combos": [
+  {
+   "id": "warhorse-stampede",
+   "name": "Warhorse Stampede",
+   "category": "engine",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Thrashing Death Metal",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Warhorse",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Sovereign Shakka",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Soldout Recruit",
+     "role": "payoff"
+    },
+    {
+     "type": "keyword",
+     "name": "Sell",
+     "role": "trigger"
+    }
+   ],
+   "howItWorks": [
+    "Keep one unit from each of your 3 drawn factions on the board, then sell Thrashing Death Metal: \"Sell: Get a Warhorse for each different faction on your board.\" That is 3 Warhorses into your hand.",
+    "Play each Warhorse into a free slot: \"Play: Give an ally of each faction and a different Neutral unit +4/+4.\" With 3 factions that is 4 allies at +4/+4 per Warhorse.",
+    "Sell each Warhorse back right away (+1 Coin each, the standard sell value) to free the slot for the next one. Every sale also fires Soldout Recruit: \"Ongoing: When you sell a unit, give allies +1/+1.\"",
+    "Sovereign Shakka finishes the turn: \"End Turn: Give different allies +4/+4 for each different faction on the board\", which is +12/+12 per buffed ally with 3 factions (more if Neutral counts as a faction)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+ (Thrashing and Shakka are Tier 5); Soldout Recruit from Tier 2",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Shakka and Recruit sit in the back row (slots 4-6) behind Taunt bodies so they survive combat. Keep exactly one board slot free for the Warhorse play-and-sell cycle; a full board means you cannot play the Warhorses.",
+   "payoff": "One Thrashing sale with 3 factions: 3 Warhorses x 4 targets x +4/+4 = +48/+48 spread over the board, plus 4 Soldout triggers (Thrashing + 3 Warhorses) = +4/+4 to every ally, plus 4 Coins from the 4 sales. Golden Thrashing: \"Get 2 Warhorses for each different faction\" = 6 Warhorses.",
+   "counters": [
+    "Single-target removal on Sovereign Shakka (an enemy Deadly Joke trade)",
+    "Flying or Taunt-ignoring attackers that kill the back-row Shakka",
+    "Runs where your board is mostly one faction (fewer Warhorses, smaller Shakka)"
+   ],
+   "notes": "Whether Neutral itself counts as a 'different faction' is not stated on any card or official page; the numbers below assume only your 3 drawn faction dealers count, so treat a 4th faction as upside. The hand holds 6 cards and overflow is destroyed: empty it before a golden Thrashing sale. Budget: Heavy Death Metal (\"Play and Death: Get a Warhorse\") and Overseer Shakka (+3/+3, repeated with 2+ factions). Wording caveat: Sovereign Shakka says \"different allies\", not \"all allies\"; this guide reads it as every ally other than Shakka, which is not confirmed."
+  },
+  {
+   "id": "death-doubler",
+   "name": "Death Doubler",
+   "category": "engine",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Double-Trouble Bjorn",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Shay Everlight",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Death Metal Pays",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Graveshift Lora Craft",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Shrewd Coinflipper",
+     "role": "payoff"
+    },
+    {
+     "type": "keyword",
+     "name": "Death",
+     "role": "trigger"
+    }
+   ],
+   "howItWorks": [
+    "Double-Trouble Bjorn: \"Ongoing: Your Death abilities trigger twice in combat. (5 left!)\" This covers every one of your units, neutral or faction.",
+    "Shay Everlight (Taunt) dies early: \"Death: Give allies a random keyword\" fires twice, so every surviving ally gets 2 random keywords.",
+    "Death Metal Pays dies: \"Death: Get a Warhorse that sells for 4 coins\" twice, so 2 Warhorses worth 8 Coins land in hand for next turn.",
+    "Graveshift Lora Craft: \"Death: Get a random unit and give it +2/+2\" twice, so 2 cards. Shrewd Coinflipper: \"Death: Give an ally +2/+2\" twice."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+; collect Death bodies from Tier 1-4 first",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Bjorn has 4 HP: put it in the back row (slot 4-6) behind a durable unit in the same column. Shay Everlight goes in front (it has Taunt and only 2 HP, so it dies first and its keywords reach the whole board). Death Metal Pays and Graveshift can sit anywhere; they pay out whenever they die.",
+   "payoff": "Per combat: 2 keywords on every ally from Shay, 2 Warhorses that sell for 4 Coins each (8 Coins), 2 random units at +2/+2, all from 3 deaths. Golden Bjorn makes it three times.",
+   "counters": [
+    "Killing Bjorn first (Flying, Cleave or random spill into the back row)",
+    "Opponents that end the fight before your units die",
+    "The \"(5 left!)\" counter: Bjorn only doubles 5 triggers"
+   ],
+   "notes": "Hand cap 6: the cards from Death Metal Pays and Graveshift go to your hand, so start combat with free hand space. Booker Bjorn is the budget version but doubles only \"the ally in front of me\"."
+  },
+  {
+   "id": "vengeful-rekick",
+   "name": "Vengeful Re-Kick",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Vengeful Shakka",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Getova the Mighty",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Honest Fellow",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Double-Trouble Bjorn",
+     "role": "enabler"
+    },
+    {
+     "type": "keyword",
+     "name": "Kickstart",
+     "role": "trigger"
+    }
+   ],
+   "howItWorks": [
+    "At Kickstart Vengeful Shakka will \"Steal Taunt from all enemy units\". Now your 10/7 Shakka is the Taunt target and enemy tanks lose their Taunt.",
+    "Getova the Mighty's own Kickstart (\"Allies gain my DMG\") and Honest Fellow's (\"Gain +2/+2 for each different faction on the board\") fire normally.",
+    "When Shakka dies: \"Death: In combat trigger an ally's Kickstart ability. (1 left!)\". A second Getova trigger hands its DMG to every ally again mid-combat; a second Honest Fellow trigger adds another +2/+2 per faction.",
+    "With Double-Trouble Bjorn the Death trigger can fire twice. The \"(1 left!)\" counter may cap it at one, which isn't confirmed."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Shakka goes in the front row: it already draws all attacks after stealing Taunt. Getova and Bjorn go in the back row. Fill the board with units that have useful Kickstarts so the re-trigger lands on something good; which ally is chosen is not stated.",
+   "payoff": "Enemy board loses all Taunt (exposes their back row), and if the re-trigger lands on Getova the Mighty every ally gains Getova's DMG again (+4 from a plain Getova, +16 from a golden one: 8 base DMG x \"double my DMG\", more if Getova was buffed). Which ally's Kickstart is re-triggered is not stated, so it can also land on a weak Kickstart.",
+   "counters": [
+    "Boards with no Taunt (the steal does nothing)",
+    "Burst that kills Shakka before your attack order matters (the re-trigger still fires)",
+    "Random choice of which Kickstart re-fires"
+   ],
+   "notes": "Vengeful Shakka's golden: \"trigger an ally's Kickstart ability twice\". Getova Here (\"Kickstart: Enemy units swap rows\") is the same unit slot as Getova the Mighty, so you cannot run both; use the getova-here-vengeful variant instead if you want rows swapped. Vengeful, Sovereign, Pumped-Up and Overseer Shakka share one slot: this engine replaces Sovereign Shakka."
+  },
+  {
+   "id": "sell-loop-buffet",
+   "name": "Chosen Squire Sell Buffet",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Chosen Squire",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Ruh-Roh Dogsitter",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Thrashing Death Metal",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Soldout Recruit",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Hustling Coinflipper",
+     "role": "economy"
+    },
+    {
+     "type": "keyword",
+     "name": "Sell",
+     "role": "trigger"
+    }
+   ],
+   "howItWorks": [
+    "Find Chosen Squire in the Shop and freeze it there (freezing keeps the Shop until the next Recruit phase, official rule). Its text: \"While in the Shop, give me +3/+3 for each unit you sell.\"",
+    "Sell fodder all turn: the Triggered Doggo from Ruh-Roh Dogsitter (\"Play: Get a Triggered Doggo that sells for 2 Coins\"), Warhorses from Thrashing Death Metal, and spare units. Each sale is +3/+3 on the frozen Squire and +1/+1 to every ally from Soldout Recruit.",
+    "Hustling Coinflipper turns the first sales into cheaper refreshes: \"After you sell a unit, your next Refresh costs 1 less. (2 left!)\" - only 2 discounts in total, not per turn.",
+    "When the Squire is big enough, buy and play it: \"Play: Transfer my stats to the strongest different ally.\""
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5-8 to bank stats, cash in before the Final Stage",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "The receiving carry should be your strongest unit (it is chosen automatically). Put it in the back row behind a Taunt body.",
+   "payoff": "Every 6 sales bank +18/+18 on the Squire, which then lands on your carry along with the Squire's base 5/5. Golden in-shop rate is +6/+6 per sale.",
+   "counters": [
+    "Shop refreshes clear an unfrozen Squire: keep it frozen",
+    "Spending coins on the loop instead of upgrading delays your Tier 5 spike"
+   ],
+   "notes": "Chosen Squire, Earnest Squire, Squire, Reversing Squire, Southpaw Squire and Triggered Squire are versions of ONE slot: equipping Chosen Squire means none of the others appear. Chosen Squire's Play has no \"(1 left!)\" limit, but the 3-Coin buy only pays once it has banked at least 1-2 sales. Golden in-shop rate is +6/+6 per sale. No cheaper version of this slot banks stats."
+  },
+  {
+   "id": "taunt-barrier-fortress",
+   "name": "Taunt-Barrier Fortress",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Shay the Warden",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Honest Fellow",
+     "role": "protection"
+    },
+    {
+     "type": "unit",
+     "name": "Charging Unity",
+     "role": "protection"
+    },
+    {
+     "type": "unit",
+     "name": "Doubletime Battle Caster",
+     "role": "enabler"
+    },
+    {
+     "type": "item",
+     "name": "Taunt Spell",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Well-Balanced Joke",
+     "role": "protection"
+    }
+   ],
+   "howItWorks": [
+    "Shay the Warden: \"Taunt. Kickstart: Give Barrier to your units with Taunt.\"",
+    "Stack Taunt bodies: Honest Fellow (\"Taunt. Barrier.\" and grows +2/+2 per faction at Kickstart), Charging Unity (\"Taunt. Kickstart: Give the ally to my left Revive.\"), Well-Balanced Joke (Taunt, reflects damage once).",
+    "Doubletime Battle Caster makes a Taunt Spell when played and again when sold (\"Play and Sell: Get a Taunt keyword spell\"). Use those spells on faction carries so Warden also gives them Barrier.",
+    "Barrier: \"The first time this unit takes damage, ignore it.\" Every enemy's first hit into the wall does nothing, and Charging Unity's Revive adds another life on top."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "front pieces from turn 2; Warden at Tier 5",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Taunt units ignore back-row shielding (community rule), so the wall can sit in either row. Shay the Warden has 2 HP: shield it in the column behind another Taunt and let the Barrier carry it. Charging Unity's Revive goes to \"the ally to my left\", so set that neighbour on purpose.",
+   "payoff": "3-5 Taunt+Barrier bodies each absorb one free hit; Honest Fellow alone reaches 2/2 + 6/6 (3 factions) at Kickstart.",
+   "counters": [
+    "Vengeful Shakka on the enemy side steals all Taunt",
+    "Cleave and Overwhelm strip several Barriers with one attack",
+    "Poisoned/Confused (Fiddle) wear the wall down"
+   ],
+   "notes": "Shay the Warden has no golden text in our data. Genius Dumbbell (Mimi relic) refreshes the first Barrier lost."
+  },
+  {
+   "id": "tier-ladder",
+   "name": "Tier Ladder",
+   "category": "engine",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Self-Absorbed Son",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Questing Dogsitter",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Progressive Trader",
+     "role": "economy"
+    },
+    {
+     "type": "keyword",
+     "name": "Start Turn",
+     "role": "trigger"
+    }
+   ],
+   "howItWorks": [
+    "Self-Absorbed Son: \"Start Turn: Transform the ally to my left into a random unit from 1 Tier higher and return it to your hand.\"",
+    "Put a throwaway unit on its left: a Triggered Doggo from Questing Dogsitter (\"Play: Get a Triggered Doggo\") is a Tier 1 token, and it comes back as a random Tier 2 unit every turn.",
+    "Progressive Trader feeds more bodies to transform: \"Sell: Get a Tier (1) unit (increases each turn).\""
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 3-7",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Self-Absorbed Son only touches the ally on its left (golden: \"allies in my row\"). Put the Son at the right end of a row with fodder to its left.",
+   "payoff": "1 free higher-tier card every turn from a single board slot (a full row with the golden Son).",
+   "counters": [
+    "Taking a board slot away from fighting units",
+    "Random results from a 4-faction pool"
+   ],
+   "notes": "Returned units go to hand, so replaying them re-fires Play abilities. Prodigal Son is the other version of this Son slot (pick one): it climbs a chosen unit 1 Tier inside its faction on Play instead of every turn."
+  },
+  {
+   "id": "golden-factory",
+   "name": "Golden Factory",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Castigating Noble",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Triggered Squire",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Seeker Lora Craft",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Not-Yet-Adventurous Couple",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Castigating Noble: \"Play: Make a random Tier 1-3 ally Golden.\" This is permanent, unlike Jabbing Noble's \"until next turn\".",
+    "Triggered Squire: \"Play: Choose a different ally to trigger its Play ability. (1 left!)\" Choose the Noble for a second Golden.",
+    "Official rule: \"When a golden unit is deployed on the board, it creates a Discover spell of your current shop tier +1.\" Castigating Noble upgrades a unit that is already on the board, so whether that counts as \"deployed\" (and pays a Discover) is not confirmed; count the Discover as upside only.",
+    "Seeker Lora Craft (\"Play: Choose a unit, then discover 1 of the same Tier\") and Not-Yet-Adventurous Couple (Golden copy after 3 turns) add more triples and Goldens."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5-8",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Board control: Castigating Noble picks a random Tier 1-3 ally. Before playing it, make sure your best Tier 1-3 unit is the only one on the board (sell or hold the others in hand).",
+   "payoff": "2 permanent Goldens (Noble + Squire re-trigger) for 6 Coins of buys; each golden doubles that unit's stats and upgrades its text to goldenEffect. Discovers are possible upside, not guaranteed.",
+   "counters": [
+    "Random target when several Tier 1-3 allies stand",
+    "Low impact if your Tier 1-3 units are weak"
+   ],
+   "notes": "Golden Castigating Noble widens to \"a random Tier 1-4 unit\". In Clan War prep runs / Gauntlet only, the dealer spell Rebounding Trinket returns the Noble to hand for a third Golden. Golden Triggered Squire triggers the chosen Play \"(twice)\": with a golden Squire on the Noble that is 3 Goldens from 2 cards."
+  },
+  {
+   "id": "getova-favored",
+   "name": "Getova Grows the Board",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Getova the Mighty",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Favored Son",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Favored Son: \"Play: Choose a unit to give it 'End Turn: Gain +3/+3'.\" Choose Getova the Mighty.",
+    "Getova the Mighty: \"Kickstart: Allies gain my DMG.\" Every point of DMG Getova banks is copied to all allies at the start of each combat."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Getova has 4/4 base: keep it in the back row behind a Taunt so it survives to keep growing (the Kickstart fires before anyone dies anyway).",
+   "payoff": "After 5 End Turns Getova is +15 DMG, so 5 allies gain +19 DMG each at Kickstart (95 total). Golden Getova: \"Allies gain double my DMG\". Golden Favored Son grants +6/+6 per turn.",
+   "counters": [
+    "Kickstart DMG is per combat: if Getova is removed before the next combat the pulse is lost"
+   ],
+   "notes": "Any Getova buff multiplies: Sovereign Shakka's End Turn +4/+4 per faction on Getova also spreads. Budget: Wayward Son (\"End Turn: Give the ally to my left +2/+2\") placed right of Getova."
+  },
+  {
+   "id": "reversing-bjorn",
+   "name": "Armoured Bjorn",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Reversing Squire",
+     "role": "protection"
+    },
+    {
+     "type": "unit",
+     "name": "Double-Trouble Bjorn",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Double-Trouble Bjorn is 12/4. Reversing Squire: \"Play: Swap a unit's DMG and HP, then give it +5/+5.\"",
+    "Bjorn becomes 4/12 then 9/17. It needs to stay alive, not to hit, because its value is the Ongoing doubling."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "the turn you play Bjorn",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Bjorn in the back row; with 17 HP it survives Cleave splash and random spill much better.",
+   "payoff": "Bjorn HP goes from 4 to 17 (+325%). Golden Squire: +10/+10 = 14/22.",
+   "counters": [
+    "Destroy effects (Deadly Joke) ignore HP"
+   ],
+   "notes": "Also works on Shay the Warden (9/2 to 7/14) when you want Warden alive for its Kickstart next fight."
+  },
+  {
+   "id": "booker-shay-column",
+   "name": "Booker Column",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Booker Bjorn",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Shay Everlight",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Booker Bjorn: \"Ongoing: The ally in front of me triggers its Death abilities twice in combat. (5 left!)\"",
+    "Put Shay Everlight in front of it: \"Death: Give allies a random keyword\" fires twice, so 2 keywords per ally."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Same column: Shay Everlight in slot 1/2/3, Booker directly behind in slot 4/5/6 (\"in front of me\"; front slot shields back slot per community rule).",
+   "payoff": "Same result as Double-Trouble Bjorn for Shay alone. Golden Booker: \"Allies in the front row trigger their Death abilities twice\".",
+   "counters": [
+    "When Shay dies the column opens and Booker (4 HP) is exposed"
+   ],
+   "notes": "Budget for Double-Trouble Bjorn (Epic instead of Legendary). Combine with Death Metal Pays in another front slot for golden Booker."
+  },
+  {
+   "id": "charging-shay-revive",
+   "name": "Two-Life Everlight",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Charging Unity",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Shay Everlight",
+     "role": "payoff"
+    },
+    {
+     "type": "keyword",
+     "name": "Revive",
+     "role": "keyword"
+    }
+   ],
+   "howItWorks": [
+    "Charging Unity: \"Taunt. Kickstart: Give the ally to my left Revive.\" Revive: \"Resurrects with 1 HP the first time it dies.\"",
+    "Put Shay Everlight on its left. Shay dies, its Death fires (allies gain a random keyword), it comes back at 1 HP and dies again, so the Death fires a second time.",
+    "With Double-Trouble Bjorn that is 4 keywords per ally."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Shay Everlight immediately left of Charging Unity in the front row; both have Taunt so both draw attacks.",
+   "payoff": "2 random keywords per ally from one Shay (2 deaths x 1). With Double-Trouble Bjorn: 4. With a golden Shay (\"Give allies 2 random keywords\"): 4 without Bjorn, 8 with Bjorn (Bjorn's \"(5 left!)\" counter permitting).",
+   "counters": [
+    "Destroy effects end it without a second life"
+   ],
+   "notes": "Whether the revived Shay keeps Taunt is not stated. Golden Charging Unity: \"Give allies in my row Revive\"."
+  },
+  {
+   "id": "plagiarized-doubled",
+   "name": "Double Plagiarism",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Plagiarized Joke",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Double-Trouble Bjorn",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Plagiarized Joke: \"Death: Summon an exact copy of the different unit that killed me in combat and give it Cursed.\"",
+    "Bjorn doubles it: 2 exact copies of the enemy's killer. Cursed: \"This unit dies immediately after it attacks\", so each copy gets one swing."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Joke in the front row with Taunt help (Proactive Battle Caster) so that the enemy's biggest hitter kills it.",
+   "payoff": "Two one-shot copies of the enemy's strongest attacker, each attacking once.",
+   "counters": [
+    "Killed by spill/ability instead of an attacker (no copy)",
+    "Copies need free slots"
+   ],
+   "notes": "No golden text in our data. Deadly Joke is the safer pick vs one huge carry (destroys it)."
+  },
+  {
+   "id": "practical-getova",
+   "name": "Loaded Punchline",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Practical Joke",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Getova the Mighty",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Getova the Mighty's Kickstart gives Practical Joke Getova's DMG on top of its own 8.",
+    "Practical Joke: \"Death: Deal my DMG to the enemy that killed me.\" The extra DMG goes straight back to its killer."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 7+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Joke in front with Taunt so a strong enemy attacks it.",
+   "payoff": "8 + Getova DMG returned on death (doubled with Bjorn). Golden Joke deals \"double my DMG\".",
+   "counters": [
+    "Killed by spill or abilities (no 'enemy that killed me')"
+   ],
+   "notes": "Deadpan Joke (fixed 20 DMG) is better early, Practical scales late."
+  },
+  {
+   "id": "pumped-getova",
+   "name": "Pumped Survivor",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Pumped-Up Shakka",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Getova the Mighty",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Getova the Mighty raises every ally's DMG at Kickstart.",
+    "Pumped-Up Shakka: \"Revive. Ongoing: When an ally dies in combat, I gain half of its DMG.\" Every inflated ally that dies feeds Shakka, and Revive gives it a second life to use the stats."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Shakka in the back row; it should be your last unit standing.",
+   "payoff": "Half of each dead ally's (Getova-boosted) DMG; golden gains all of it.",
+   "counters": [
+    "Destroy effects",
+    "Losing the fight before allies die"
+   ],
+   "notes": "Drakeheart (Gulfang relic, Dec rotation): \"When you have 1 unit left in combat, double its stats.\""
+  },
+  {
+   "id": "bloodbound-copy",
+   "name": "Bloodbound Twin",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Bloodbound Bjorn",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Shay Everlight",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Bloodbound Bjorn: \"Kickstart: If the ally on my left has a Death ability, transform into a plain copy of it.\"",
+    "With Shay Everlight on its left you get a second Shay (Taunt, Death: allies gain a random keyword) for the fight."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Shay Everlight immediately left of Bloodbound Bjorn.",
+   "payoff": "Two Shay Everlight deaths = 2 random keywords per ally. Official copy terms: a \"plain copy\" is the non-golden base card, so the copy has Shay's base 9/2 and Taunt, not your buffs. Golden Bloodbound: \"plain Golden copy\" = golden Shay, whose Death gives 2 keywords.",
+   "counters": [
+    "Same as Shay: destroy effects, Barrier-heavy enemies that don't kill it"
+   ],
+   "notes": "All six Bjorns (Double-Trouble, Booker, Bloodbound, Brawny, the Small, the Swole) are one slot. Brawny Bjorn copies \"a unit with Death ability on the board\" (no position rule, but which one is not stated if several) and is Epic: the budget pick."
+  },
+  {
+   "id": "k9-getova",
+   "name": "Charged Doggo",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "K-9 Dogsitter",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Getova the Mighty",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Getova the Mighty's Kickstart adds Getova's DMG to K-9 Dogsitter.",
+    "K-9 Dogsitter: \"Death: Summon a Triggered Doggo and give it my DMG.\" The Doggo inherits the boosted DMG and keeps attacking from the same slot."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5-8",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "K-9 in front so it dies early and the Doggo takes over its slot in the attack order (community rule).",
+   "payoff": "A second body: the Doggo's own 1 DMG plus K-9's DMG (1 base + Getova's DMG). Golden K-9 summons 2 Doggos, each given its DMG.",
+   "counters": [
+    "Cleave/Overwhelm kills the 1 HP Doggo"
+   ],
+   "notes": "Optional, Clan War prep runs / Gauntlet only: the dealer spell Jingle-Go-Round gives the first summoned unit DMG equal to your strongest unit."
+  },
+  {
+   "id": "deadpan-taunt",
+   "name": "Bait the Hitter",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Deadpan Joke",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Proactive Battle Caster",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Proactive Battle Caster: \"Play: Give an ally Taunt.\" Give it to Deadpan Joke.",
+    "Deadpan Joke: \"Death: Deal 20 DMG to the enemy that killed me.\" Taunt makes sure an attacker (not spill) kills it."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6-9",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Front row. Taunt means the enemy has to attack it before anything else.",
+   "payoff": "20 DMG to the killer (40 golden, doubled again by Bjorn).",
+   "counters": [
+    "Very large late-game HP pools outscale a flat 20"
+   ],
+   "notes": "Battle Caster versions have no golden text in our data."
+  },
+  {
+   "id": "rider-hurt",
+   "name": "Warhorse Rider",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Death Metal Rider",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Proactive Battle Caster",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Warhorse",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Death Metal Rider: \"Hurt: Get a Warhorse. (2 left!)\". Hurt fires \"when this unit takes damage. (Even if the unit dies!)\"",
+    "Give Rider Taunt with Proactive Battle Caster so it is hit at least twice, then play the Warhorses next turn (+4/+4 to an ally of each faction and a different Neutral)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Front row with Taunt.",
+   "payoff": "2 Warhorses per fight. Golden Rider gives each Warhorse a random keyword.",
+   "counters": [
+    "Barrier on Rider would block the first Hurt"
+   ],
+   "notes": "Free Warhorses also feed Soldout Recruit and Imperial Urn when sold."
+  },
+  {
+   "id": "prodigal-warhorse",
+   "name": "Warhorse Promotion",
+   "category": "pair",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Prodigal Son",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Warhorse",
+     "role": "fodder"
+    },
+    {
+     "type": "unit",
+     "name": "Death Metal",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Death Metal: \"Play: Get a Warhorse.\" Play the Warhorse first for its \"Give an ally of each faction and a different Neutral unit +4/+4\".",
+    "Then Prodigal Son: \"Play: Transform a unit into another of the same faction from 1 Tier higher and return it to your hand.\" The spent Tier 3 Warhorse becomes a Tier 4 Neutral in hand."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Needs one free slot for the Warhorse.",
+   "payoff": "Warhorse buff plus a free Tier 4 card (golden Prodigal: Tier 5).",
+   "counters": [
+    "Which Tier 4 Neutral you get is random"
+   ],
+   "notes": "Warhorse's race is Neutral in the data, so the \"same faction\" for the transform is Neutral. Death Metal (Tier 5) and Prodigal Son (Tier 2) are different slots. Low rating: a Tier 2 card spent at Tier 5 for one random Tier 4 Neutral; Prodigal Son is better used on faction units (see neutral-prodigal-elf)."
+  },
+  {
+   "id": "getova-here-vengeful",
+   "name": "Total Exposure",
+   "category": "pair",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Getova Here",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Vengeful Shakka",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Getova Here: \"Kickstart: Enemy units swap rows.\" Their back-row carries move to the front, their tanks to the back.",
+    "Vengeful Shakka steals all enemy Taunt at Kickstart. Together the enemy carry is out front and no longer protected by Taunt."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Final Stage tech",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Any slot; both are Kickstart effects.",
+   "payoff": "Your attacks hit the enemy's scaling carries first.",
+   "counters": [
+    "Boards with no clear front/back split"
+   ],
+   "notes": "Getova Here has no golden text in our data. It costs you the Getova the Mighty slot."
+  },
+  {
+   "id": "bulwark-sovereign",
+   "name": "Shielded Rainbow",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Shay the Bulwark",
+     "role": "protection"
+    },
+    {
+     "type": "unit",
+     "name": "Sovereign Shakka",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Sovereign Shakka wants a board with every faction on it. Shay the Bulwark protects exactly that: \"Kickstart: Give an ally of each faction Barrier.\""
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Shakka back row; Bulwark anywhere (Kickstart).",
+   "payoff": "1 Barrier per faction (2 per faction golden), so your faction carries each ignore one hit.",
+   "counters": [
+    "Cleave/Overwhelm pop Barriers"
+   ],
+   "notes": "Shay the Bulwark takes the Shay slot (no Everlight/Warden then). Wording caveat: Sovereign Shakka says \"different allies\", not \"all allies\"; this guide reads it as every ally other than Shakka, which is not confirmed."
+  },
+  {
+   "id": "fellow-unity-coin",
+   "name": "Keep a Coin",
+   "category": "pair",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Fellow",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Unity Unleashed",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Fellow: \"End Turn: If you have at least 1 Coin, gain +2/+2.\"",
+    "Unity Unleashed (\"Start Turn: Gain 3 Coins\") makes it easy to leave 1 Coin unspent every turn."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 7+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Fellow is a Tier 1 2/2: front row filler only after it has grown.",
+   "payoff": "+2/+2 per turn (golden +4/+4) for 1 unspent Coin.",
+   "counters": [
+    "Low ceiling: a single slow stat stick"
+   ],
+   "notes": "Early-game Fellow is the cheapest scaling neutral; replace it later."
+  },
+  {
+   "id": "swanky-multistrike-getova",
+   "name": "Swanky Carry",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Swanky Couple",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Getova the Mighty",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Swanky Couple: \"Play: Give a random ally Barrier, Cleave, Flying, Multistrike or +4/+4.\"",
+    "Getova the Mighty spreads its DMG to every ally; any ally that rolls Multistrike or Cleave turns that shared DMG into two hits or splash."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 7+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Play Swanky with as few allies on board as possible to steer the random target.",
+   "payoff": "Golden Swanky hits 2 random allies.",
+   "counters": [
+    "Random roll"
+   ],
+   "notes": "Aegis Battle Caster (\"Play: Give a unit a random keyword\") is the Tier 2 version of this idea."
+  },
+  {
+   "id": "hero-viktor-bjorn",
+   "name": "Hero: Viktor Soul x Bjorn",
+   "category": "cross-faction",
+   "rating": "S",
+   "partners": [
+    "mortimer"
+   ],
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Viktor Soul",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Double-Trouble Bjorn",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Shay Everlight",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Death Metal Pays",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Viktor Soul (Mortimer): \"After an ally's Death ability triggers, give your units +1 DMG permanently. (6 left!)\"",
+    "Double-Trouble Bjorn makes each Death ability trigger twice in combat, so 3 dying Death units use all 6 charges in one fight."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+ (only when Mortimer is one of your 3 drawn dealers)",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Death units in front, Bjorn behind.",
+   "payoff": "+6 DMG permanently to every unit in one combat instead of spread over several.",
+   "counters": [
+    "Mortimer not drawn (heroes come only from the active dealers)"
+   ],
+   "notes": "Hero slot advice: if Mortimer is in your 7, equip Viktor Soul in one of Mortimer's 5 hero slots; it is the best hero partner for the Death neutrals."
+  },
+  {
+   "id": "hero-guy-dunyen-thrashing",
+   "name": "Hero: Guy Dunyen x Thrashing",
+   "category": "cross-faction",
+   "rating": "A",
+   "partners": [
+    "barmund"
+   ],
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Guy Dunyen",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Thrashing Death Metal",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Warhorse",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Guy Dunyen (Barmund): \"Start Turn: Trigger a Sell ability. If there's none, get a Coin spell.\"",
+    "With Thrashing Death Metal on the board, its \"Sell: Get a Warhorse for each different faction on your board\" fires every turn without selling it.",
+    "Play the Warhorses for +4/+4 to an ally of each faction plus a different Neutral each."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Keep Thrashing on the board permanently (back row) and leave a slot open for Warhorses.",
+   "payoff": "3 Warhorses per turn with 3 factions, every turn, while Thrashing keeps its board slot.",
+   "counters": [
+    "Which Sell ability Guy picks with several Sell units on board is not stated: keep Thrashing your only Sell unit on board"
+   ],
+   "notes": "Also strong with Gilded Gifter (free refresh + steal each turn) or Unstable Shapeshifter (Tier 3-5 unit each turn)."
+  },
+  {
+   "id": "hero-yuri-neutral",
+   "name": "Hero: Yuri Doomhammer Neutral Reroll",
+   "category": "cross-faction",
+   "rating": "A",
+   "partners": [
+    "barmund"
+   ],
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Yuri Doomhammer",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Sovereign Shakka",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Castigating Noble",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Yuri Doomhammer (Barmund, Active, 0 gold): \"Choose a unit. Transform it into a plain copy of a Neutral of the same Tier and move it to your hand\".",
+    "Turn a dead-end faction card into a Neutral of the same Tier, then replay it. Play abilities fire again (Castigating Noble at Tier 3, Death Metal's Warhorse at Tier 5).",
+    "At Tier 5 the Neutral pool is Bjorn, Shakka, Shay, Death Metal and Shapeshifter, so you are fishing for Sovereign Shakka or Double-Trouble Bjorn copies."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Not board-dependent.",
+   "payoff": "A free roll into the always-present Neutral pool every time you use it.",
+   "counters": [
+    "Which Neutral version you get is not stated (random vs your equipped version)"
+   ],
+   "notes": "Community tier S. Hero slot advice: always worth a Barmund hero slot in a Jack-heavy lineup."
+  },
+  {
+   "id": "hero-xipetzin-warhorse",
+   "name": "Hero: Matriarch Xipetzin x Neutral Sales",
+   "category": "cross-faction",
+   "rating": "A",
+   "partners": [
+    "mimi"
+   ],
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Matriarch Xipetzin",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Thrashing Death Metal",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Warhorse",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Ruh-Roh Dogsitter",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Matriarch Xipetzin (Mimi): \"When you sell a Neutral, give units of your most common faction stats equal to its Tier everywhere.\"",
+    "Selling Thrashing (Tier 5) and its Warhorses (Tier 3 tokens) feeds it: +5/+5 then +3/+3 per Warhorse to your main faction, on board, in hand and in the Shop."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+; Doggos (Tier 1) feed it earlier",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Not board-dependent.",
+   "payoff": "One Thrashing sale with 3 factions: +5/+5 +3x(+3/+3) = +14/+14 to every unit of your most common faction everywhere (before playing the Warhorses).",
+   "counters": [
+    "Neutral must not become your most common faction or the buff lands on Neutrals"
+   ],
+   "notes": "Sell the Warhorses after playing them (play buff + sell buff)."
+  },
+  {
+   "id": "hero-frostgild-noble",
+   "name": "Hero: Frostgild x Castigating Noble",
+   "category": "cross-faction",
+   "rating": "S",
+   "partners": [
+    "tuck"
+   ],
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Frostgild",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Castigating Noble",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Frostgild (Tuck): \"End Turn: Give your ally units +6/+6 if you have a Golden unit on the board.\"",
+    "Castigating Noble guarantees that Golden from Tier 3 (\"Play: Make a random Tier 1-3 ally Golden\")."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Keep the Golden unit alive across turns (it only needs to be on the board at End Turn).",
+   "payoff": "+6/+6 to every ally every turn from turn ~5.",
+   "counters": [
+    "Tuck not drawn"
+   ],
+   "notes": "Not-Yet-Adventurous Couple and Mimic Shapeshifter (golden) are backup Golden sources."
+  },
+  {
+   "id": "hero-endus-bjorn",
+   "name": "Hero: Doctor Endus Doggo Burst",
+   "category": "cross-faction",
+   "rating": "A",
+   "partners": [
+    "tuck"
+   ],
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Doctor Endus",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Double-Trouble Bjorn",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Doctor Endus (Tuck, Active 0): \"Choose an ally and give it: 'Death: Summon as many Triggered Doggo as your Tier and randomly split my DMG to them.' until next turn.\"",
+    "Double-Trouble Bjorn triggers it twice in combat. Optional, Clan War prep runs / Gauntlet only: the dealer spell Jingle-Go-Round gives the first summoned Doggo DMG equal to your strongest unit."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Give it to a high-DMG front-row unit that will die; leave empty slots for the Doggos.",
+   "payoff": "Up to 5 Doggos (Tier 5) per trigger, limited by free slots.",
+   "counters": [
+    "No free slots, so summons fizzle"
+   ],
+   "notes": "Free (0 gold) every turn."
+  },
+  {
+   "id": "hero-cheap-neutrals",
+   "name": "Hero: Cheap Neutral Buys",
+   "category": "cross-faction",
+   "rating": "B",
+   "partners": [
+    "brimlet",
+    "saya"
+   ],
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Battlesister Mary",
+     "role": "economy"
+    },
+    {
+     "type": "hero",
+     "name": "Chihomi Scarlet",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Ruh-Roh Dogsitter",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Thrashing Death Metal",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Battlesister Mary (Brimlet): \"The first Neutral you buy each turn costs 0. (3 left!)\" Every unit costs 3 Coins (official), so the 3 uses are worth 9 Coins; they fire on the first Neutral each turn, so buy your best Neutral first.",
+    "Chihomi Scarlet (Saya): \"Neutrals cost 1 less.\" A 2-Coin Ruh-Roh Dogsitter makes a Doggo that \"sells for 2 Coins\"; selling both returns 3 Coins, so the loop is +1 Coin with 2 sell triggers."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "turns 1-6 (Chihomi), any turn for Mary's 3 uses",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Not board-dependent.",
+   "payoff": "Chihomi: every Neutral buy -1 Coin. Mary: 3 free units.",
+   "counters": [
+    "Those dealers not drawn"
+   ],
+   "notes": "Reckless Ralf (Mimi): \"The first Neutral you buy each turn cost 2 less.\" Madame Moira (Brimlet): \"After (3) turns, get a golden Neutral.\""
+  },
+  {
+   "id": "hero-tizoc-summon",
+   "name": "Hero: Tizoc Neutral Summon",
+   "category": "cross-faction",
+   "rating": "B",
+   "partners": [
+    "xochi"
+   ],
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Tizoc the Conqueror",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Shay Everlight",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Tizoc the Conqueror (Xochi): \"Kickstart: When you have space, summon a random Neutral unit from your current Shop Tier and trigger its Play, Death or Kickstart ability.\"",
+    "At Tier 5 that can be Shay Everlight (Death fires: allies gain a random keyword) or Death Metal (Play: Warhorse). It is the first summon, so in Clan War prep runs / Gauntlet the dealer spell Jingle-Go-Round (optional) gives it your strongest unit's DMG."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Keep 1 slot empty.",
+   "payoff": "A free Tier 5 Neutral body every combat.",
+   "counters": [
+    "Full board"
+   ],
+   "notes": "Community tier C; better in Jack-heavy lineups."
+  },
+  {
+   "id": "hero-per-faction",
+   "name": "Hero: Per-Faction Buffers",
+   "category": "cross-faction",
+   "rating": "B",
+   "partners": [
+    "barmund",
+    "brimlet",
+    "gorm"
+   ],
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Brynna Battlebrew",
+     "role": "payoff"
+    },
+    {
+     "type": "hero",
+     "name": "Selene Mystbane",
+     "role": "payoff"
+    },
+    {
+     "type": "hero",
+     "name": "Orwin",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Getova the Mighty",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Brynna Battlebrew: \"End turn: Give your units +1 DMG for each faction you control.\" Selene Mystbane: \"+1/+1 for each faction\". Orwin: \"+1 HP for each faction\".",
+    "Getova the Mighty passes its own banked DMG to every ally at Kickstart, so Brynna's DMG on Getova counts again for the whole board."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "from turn 1 when drawn",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Keep a mixed board (all 3 drawn factions).",
+   "payoff": "Brynna: +3 DMG per unit per turn with 3 factions; Selene: +3/+3; Orwin: +3 HP. Brynna's +3 DMG on Getova the Mighty adds +3 DMG to each ally at Kickstart (doubled by a golden Getova). Only one of the three heroes is likely to be offered, since each belongs to a different dealer.",
+   "counters": [
+    "Single-faction boards"
+   ],
+   "notes": "Avoid Thickskin Milos (Gulfang): \"Kickstart: Transform ally Neutrals to units of the same Tier from your most common faction.\" It deletes your Neutral engine."
+  },
+  {
+   "id": "hero-elementalist",
+   "name": "Hero: The Elementalist",
+   "category": "cross-faction",
+   "rating": "B",
+   "partners": [
+    "thunk"
+   ],
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "The Elementalist",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Honest Fellow",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Shay the Warden",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Getova the Mighty",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "The Elementalist (Thunk): \"Kickstart: Give your non Neutral units a random keyword for each Neutral unit on the board.\"",
+    "Three Neutral support pieces (Honest Fellow, Shay the Warden, Getova the Mighty) give every faction carry 3 random keywords per fight."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Neutrals as the front wall, faction carries behind.",
+   "payoff": "3 random keywords on each non-Neutral unit per combat.",
+   "counters": [
+    "Random keywords"
+   ],
+   "notes": "Community tier D in general; it climbs in a Jack-heavy board."
+  },
+  {
+   "id": "relic-voidbound-bjorn",
+   "name": "Relic: Voidbound Blade Death Pump",
+   "category": "cross-faction",
+   "rating": "A",
+   "partners": [
+    "mortimer"
+   ],
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Voidbound Blade",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Double-Trouble Bjorn",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Death Metal Pays",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Progressive Hoarder",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Voidbound Blade (Mortimer T4; the Dec rotation offers the Epic level, Relic_S8_5_lvl5): \"Kickstart: Trigger the Death ability of a random ally.\"",
+    "Keep only coin Death units on board: Death Metal Pays (\"Death: Get a Warhorse that sells for 4 coins\") or Progressive Hoarder (\"Death: Improve my Sell ability by 1 Coin\").",
+    "Kickstart is in combat, so Double-Trouble Bjorn doubles it: 2 Warhorses worth 8 Coins, or +2 Coins on Hoarder's sell value, before anyone dies."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "pick at the Tier 4 upgrade (Dec rotation, Mortimer)",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Not position-dependent; limit which allies have Death abilities to steer the random pick.",
+   "payoff": "+8 Coins of Warhorses per combat from Voidbound alone (with Bjorn), on top of the real deaths.",
+   "counters": [
+    "Random target if many Death units",
+    "Mortimer not drawn"
+   ],
+   "notes": "Rotation: relics rotate monthly; Voidbound Blade is offered by Mortimer in Relic_Seasonal_Dec at its Epic level 5, Relic_S8_5_lvl5 (\"Kickstart: Trigger the Death ability of a random ally.\", no use limit). Rated A, not S: it needs Mortimer drawn, a Tier 5 Death Metal Pays, and the target is random. Bjorn's \"(5 left!)\" counter is shared with real deaths."
+  },
+  {
+   "id": "relic-spanker-shay",
+   "name": "Relic: Naughty Spanker Everlight",
+   "category": "cross-faction",
+   "rating": "A",
+   "partners": [
+    "fiddle"
+   ],
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Naughty Spanker",
+     "role": "enabler",
+     "id": "Relic_SK_4_4"
+    },
+    {
+     "type": "unit",
+     "name": "Shay Everlight",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Double-Trouble Bjorn",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Naughty Spanker (Fiddle T5, Dec rotation): \"Kickstart: Destroy your front left unit and summon a copy of it when you have space.\"",
+    "Put Shay Everlight front-left: its Death fires at Kickstart (allies gain a random keyword, x2 with Bjorn) and the copy returns with Taunt, ready to die again later."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5 upgrade (Dec rotation, Fiddle)",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Shay Everlight in slot 1 (front-left).",
+   "payoff": "Up to 4 random keywords per ally per combat (2 deaths x Bjorn).",
+   "counters": [
+    "Board full = no copy"
+   ],
+   "notes": "Rotation: Relic_Seasonal_Dec. Death Metal Pays front-left is the coin version (Warhorse that sells for 4)."
+  },
+  {
+   "id": "relic-urn-stampede",
+   "name": "Relic: Imperial Urn Sell Loop",
+   "category": "cross-faction",
+   "rating": "A",
+   "partners": [
+    "xochi"
+   ],
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Imperial Urn",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Thrashing Death Metal",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Ruh-Roh Dogsitter",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Warhorse",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Imperial Urn (Xochi T3, Dec rotation): \"When you sacrifice or sell a unit, give other units +2/+2.\"",
+    "Each Doggo, Warhorse or Trader you sell is +2/+2 to every other unit. Thrashing alone generates 4 sales per cycle."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "Tier 3 upgrade",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Not board-dependent.",
+   "payoff": "Thrashing cycle with 3 factions: 4 sales = +8/+8 to every other unit, stacking with Soldout Recruit.",
+   "counters": [
+    "Xochi not drawn"
+   ],
+   "notes": "Rotation: Relic_Seasonal_Dec. Fortune Blade (Xochi T5): \"The first 2 times you sacrifice or sell a unit each turn, get a Coin.\""
+  },
+  {
+   "id": "relic-spork-dig",
+   "name": "Relic: Makeshift Spork Death Dig",
+   "category": "cross-faction",
+   "rating": "B",
+   "partners": [
+    "fiddle"
+   ],
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Makeshift Spork",
+     "role": "enabler",
+     "id": "Relic_SK_4_1"
+    },
+    {
+     "type": "unit",
+     "name": "Double-Trouble Bjorn",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Shay Everlight",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Death Metal Pays",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Makeshift Spork (Fiddle T2, Dec rotation): \"Your first Refresh each turn only contain units with Death abilities.\"",
+    "Jack's Death pool covers every Tier: Loving/K-9 Dogsitter, Loaded/Shrewd Coinflipper, Bulk Trader/Progressive Hoarder, Graveshift Lora Craft, the Jokes, Bjorn, Vengeful Shakka, Shay Everlight, Heavy Death Metal/Death Metal Pays. The refresh finds triples of them."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "Tier 2 upgrade",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Not board-dependent.",
+   "payoff": "Every turn's first refresh is a Death-only shop.",
+   "counters": [
+    "Double-Trouble Bjorn itself is Ongoing, not Death, so Spork doesn't find it"
+   ],
+   "notes": "Rotation: Relic_Seasonal_Dec."
+  },
+  {
+   "id": "relic-rum-neutrals",
+   "name": "Relic: Prohibited Rum",
+   "category": "cross-faction",
+   "rating": "C",
+   "partners": [
+    "tuck"
+   ],
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Prohibited Rum",
+     "role": "payoff",
+     "id": "Relic_SK_9_3"
+    },
+    {
+     "type": "unit",
+     "name": "Thrashing Death Metal",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Ruh-Roh Dogsitter",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Prohibited Rum (Tuck T4, Dec rotation): \"Get 2 Baewatch Treasures for each Neutral you sell this turn. (4 left this turn!)\"",
+    "Two Neutral sales per turn (Doggos, Warhorses) max it out: 4 Baewatch Treasures."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Tier 4 upgrade",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Not board-dependent.",
+   "payoff": "4 Baewatch Treasures per turn; only Baewatch Pirates can claim them (keyword Baewatch Treasure).",
+   "counters": [
+    "No Baewatch Pirates on board = dead relic"
+   ],
+   "notes": "Rotation: Relic_Seasonal_Dec; only for Tuck runs that field Baewatch Pirates."
+  },
+  {
+   "id": "relic-medal-fellow",
+   "name": "Relic: Headhunter's Medal Upgrades",
+   "category": "cross-faction",
+   "rating": "B",
+   "partners": [
+    "tuck"
+   ],
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Headhunter's Medal",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Trustworthy Fellow",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Headhunter's Medal (Tuck T3, Dec rotation): \"When you upgrade the Shop, gain 3 Coins.\"",
+    "Trustworthy Fellow: \"Ongoing: Gain +2/+2 and give an ally a random keyword each time you upgrade the Shop.\" Upgrades now pay you and grow the Fellow."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "Tier 3 upgrade, pays on the Tier 4 and 5 upgrades",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Fellow anywhere.",
+   "payoff": "+6 Coins over the last 2 upgrades and +4/+4 + 2 keywords on Fellow.",
+   "counters": [
+    "Only 2 upgrades left after you pick it"
+   ],
+   "notes": "Dec rotation offers Headhunter's Medal at level 5 (text above). Greedy Fellow is the same slot (pick one). The two cards do not interact; they just both profit from the same upgrade turns."
+  },
+  {
+   "id": "relic-keepsake-getova",
+   "name": "Relic: Mining Keepsake Double Kick",
+   "category": "cross-faction",
+   "rating": "B",
+   "partners": [
+    "barmund",
+    "tuck"
+   ],
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Mining Keepsake",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Getova the Mighty",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Honest Fellow",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Mining Keepsake (Tier 5, offered by Tuck in Relic_Seasonal_Dec): \"After you trigger Kickstart (8) times, gain: The first time you trigger Kickstart in combat it triggers again.\"",
+    "Jack's Kickstart bodies (Honest Fellow, Getova, Shay, Dogsitter) reach 8 triggers in 2-3 fights. Then put Getova the Mighty in slot 1 so it is the first Kickstart and fires twice."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5 upgrade",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Getova the Mighty in slot 1. Attack order is slot 1 to 6 (community rule); that Kickstarts also resolve in slot order is an assumption, not confirmed.",
+   "payoff": "A second \"Allies gain my DMG\" pulse every combat.",
+   "counters": [
+    "Charge-up of 8 Kickstarts first"
+   ],
+   "notes": "Data lists Mining Keepsake as a Barmund relic but the Dec rotation offers it through Tuck, at level 7 (the text quoted above; lower levels have a use counter instead of the 8-Kickstart charge-up)."
+  },
+  {
+   "id": "relic-training-cap",
+   "name": "Relic: Training Cap Copy",
+   "category": "cross-faction",
+   "rating": "C",
+   "partners": [
+    "fiddle"
+   ],
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Training Cap",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Shay Everlight",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Training Cap (Fiddle T3): \"Get a spell: 'At the start of your turn, get a plain copy of the first ally that died last combat.' (1 use left!)\"",
+    "Shay Everlight has Taunt and 2 HP, so it is usually the first ally to die: a free copy toward a golden Everlight."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "pick at the Tier 3 upgrade, hold the spell until Shay Everlight (Tier 5) is on the board",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Shay Everlight in front with Taunt.",
+   "payoff": "1 extra copy (step toward golden: \"Give allies 2 random keywords\").",
+   "counters": [
+    "One use only"
+   ],
+   "notes": "Rotation: Relic_Seasonal_Dec."
+  },
+  {
+   "id": "relic-dumbbell-warden",
+   "name": "Relic: Genius Dumbbell Wall",
+   "category": "cross-faction",
+   "rating": "B",
+   "partners": [
+    "mimi"
+   ],
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Genius Dumbbell",
+     "role": "protection"
+    },
+    {
+     "type": "unit",
+     "name": "Shay the Warden",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Honest Fellow",
+     "role": "protection"
+    }
+   ],
+   "howItWorks": [
+    "Genius Dumbbell (Mimi T5): \"Give Barrier to the first ally that loses Barrier each combat.\"",
+    "In the Taunt-Barrier Fortress the first Taunt body to lose its Warden Barrier gets it back."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5 upgrade",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Front-row Taunt units.",
+   "payoff": "One extra blocked hit per combat.",
+   "counters": [
+    "Cleave/Overwhelm strip several Barriers at once"
+   ],
+   "notes": "Rotation: Relic_Seasonal_Dec."
+  },
+  {
+   "id": "spell-jingle-dogsitter",
+   "name": "Jingle-Go-Round Doggo",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Jingle-Go-Round",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Dogsitter",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Getova the Mighty",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Jingle-Go-Round: \"The first (1) unit you summon each combat gains DMG equal to your strongest unit.\"",
+    "Dogsitter: \"Kickstart: Summon a Triggered Doggo.\" That is the first summon of the fight, so a 1/1 Doggo gets your carry's DMG."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "any time the spell is drawn",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Leave 1 slot empty; put Dogsitter early in slot order so its Kickstart summon happens before other summons.",
+   "payoff": "A second carry-level attacker (1 HP) every combat.",
+   "counters": [
+    "Cleave or a single hit kills the 1 HP Doggo"
+   ],
+   "notes": "Dealer Spells are used in Clan War and Gauntlet (official) and rotate weekly; this is the Spell_Seasonal_Dec_w1 pool (1-11 Dec 2026). K-9 Dogsitter, Plagiarized Joke and Not-Yet-Adventurous Couple's capture also summon."
+  },
+  {
+   "id": "spell-frost-purse-loop",
+   "name": "Frost Purse Cash-Out",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Frost Purse",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Thrashing Death Metal",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Ruh-Roh Dogsitter",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Warhorse",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Frost Purse: \"Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.\"",
+    "Cast it at the end of a sell-heavy turn: Thrashing + 3 Warhorses + Doggos easily reach 6-8 sales."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "a sell-heavy turn",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Not board-dependent.",
+   "payoff": "+1 Coin per sale this turn (a 6-8 sale turn = +6 to +8 Coins), capped at 12; sacrifices count double. That is on top of the normal 1 Coin per sale.",
+   "counters": [
+    "Casting it before your sales (counter starts at 0)"
+   ],
+   "notes": "Dealer Spells are used in Clan War and Gauntlet (official) and rotate weekly; this is the Spell_Seasonal_Dec_w1 pool (1-11 Dec 2026)."
+  },
+  {
+   "id": "spell-trinket-noble",
+   "name": "Rebounding Noble",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Rebounding Trinket",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Castigating Noble",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Rebounding Trinket: \"Return an ally to your hand.\"",
+    "Return Castigating Noble and replay it: \"Play: Make a random Tier 1-3 ally Golden\" again, so another Golden and another Discover."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Control the Tier 1-3 allies on the board before replaying.",
+   "payoff": "+1 permanent Golden per Trinket (a Discover only if board-made Goldens count as \"deployed\", not confirmed).",
+   "counters": [
+    "Random target"
+   ],
+   "notes": "Dealer Spells are used in Clan War and Gauntlet (official) and rotate weekly; this is the Spell_Seasonal_Dec_w1 pool (1-11 Dec 2026). Also replays Death Metal (Warhorse), Misadventurous Couple (allies +3/+3) or Ruh-Roh Dogsitter."
+  },
+  {
+   "id": "spell-demise-pays",
+   "name": "Triggered Payday",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Triggered Demise",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Death Metal Pays",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Progressive Hoarder",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Triggered Demise: \"Trigger an ally's Death ability.\"",
+    "On Death Metal Pays: a Warhorse that sells for 4 Coins. On Progressive Hoarder: its sell value goes up 1 Coin permanently."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "any turn",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Not board-dependent.",
+   "payoff": "+4 Coins (Pays) or +1 sell value (Hoarder) for one spell.",
+   "counters": [
+    "Bjorn's doubling is \"in combat\" only, so a shop-phase cast fires once"
+   ],
+   "notes": "Dealer Spells are used in Clan War and Gauntlet (official) and rotate weekly; this is the Spell_Seasonal_Dec_w1 pool (1-11 Dec 2026). On Shay Everlight it gives allies a random keyword outside combat."
+  },
+  {
+   "id": "spell-helmet-unity",
+   "name": "Coin Printer",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Unyielding Helmet",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Unity Unleashed",
+     "role": "economy"
+    },
+    {
+     "type": "spell",
+     "name": "Hodler's Fallacy",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Unyielding Helmet: \"Start Turn: Gain Coins equal to your Shop Tier.\"",
+    "Unity Unleashed: \"Start Turn: Gain 3 Coins.\" It is Tier 4, so together that is +7 at Tier 4 and +8 at Tier 5, every turn (Helmet alone: +3 at Tier 3).",
+    "Hodler's Fallacy: \"Get (1) Coin. This increases each turn, up to a max of 5.\" Hold it for a big turn."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Unity Unleashed is 6/6: fine as a front body.",
+   "payoff": "+7 to +8 Coins per turn from Tier 4, about 2 extra buys.",
+   "counters": [
+    "Too greedy if your board is losing hearts"
+   ],
+   "notes": "Dealer Spells are used in Clan War and Gauntlet (official) and rotate weekly; this is the Spell_Seasonal_Dec_w1 pool (1-11 Dec 2026)."
+  },
+  {
+   "id": "spell-heart-insurance",
+   "name": "Heart Insurance",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Anvil of Fates",
+     "role": "protection"
+    },
+    {
+     "type": "spell",
+     "name": "Tuck's Last Shot",
+     "role": "protection"
+    },
+    {
+     "type": "unit",
+     "name": "Castigating Noble",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Anvil of Fates: \"The next time you would lose a heart, prevent it and make a random ally Golden next turn.\" Tuck's Last Shot: \"prevent it and get 3 Coins.\"",
+    "Both buy a free loss in the Final Stage (3 hearts). The Golden from Anvil also gives a Discover when played."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Final Stage",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Not board-dependent.",
+   "payoff": "1 heart saved each, plus a Golden or 3 Coins.",
+   "counters": [
+    "Group Stage losses cost points, not hearts, so the spells only matter in the Final Stage"
+   ],
+   "notes": "Dealer Spells are used in Clan War and Gauntlet (official) and rotate weekly; this is the Spell_Seasonal_Dec_w1 pool (1-11 Dec 2026)."
+  },
+  {
+   "id": "spell-shieldbasher-wall",
+   "name": "First-Strike Wall",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Shieldbasher's Tactics",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Honest Fellow",
+     "role": "protection"
+    },
+    {
+     "type": "unit",
+     "name": "Charging Unity",
+     "role": "protection"
+    }
+   ],
+   "howItWorks": [
+    "Shieldbasher's Tactics: \"Give your front row units First Strike.\" First Strike: \"When attacking, I strike my target before taking DMG from it.\"",
+    "The front-row Taunt bodies keep their HP when they attack and kill."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Front row (slots 1-3).",
+   "payoff": "Front units take no return hit on kills (community: only when the attack kills).",
+   "counters": [
+    "First Strike does nothing while defending"
+   ],
+   "notes": "Dealer Spells are used in Clan War and Gauntlet (official) and rotate weekly; this is the Spell_Seasonal_Dec_w1 pool (1-11 Dec 2026)."
+  },
+  {
+   "id": "spell-chieftain-squire",
+   "name": "Raging Shop",
+   "category": "spell",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Chieftain's Seat",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Squire",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Squire: \"Play: Units in the current Shop gain +2/+2.\" Chieftain's Seat: \"Give Rage to units in the current Shop.\"",
+    "Buff and freeze the shop, then buy Rage bodies (HP cannot drop below 1 while attacking)."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5-7",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Rage units in front.",
+   "payoff": "Rage + stats on every unit in the shop.",
+   "counters": [
+    "Only the current shop"
+   ],
+   "notes": "Dealer Spells are used in Clan War and Gauntlet (official) and rotate weekly; this is the Spell_Seasonal_Dec_w1 pool (1-11 Dec 2026). Needs the Common Squire equipped in the Squire slot."
+  },
+  {
+   "id": "eco-unity-bank",
+   "name": "Unity Bank",
+   "category": "economy",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Unity Unleashed",
+     "role": "economy"
+    },
+    {
+     "type": "keyword",
+     "name": "Start Turn",
+     "role": "trigger"
+    }
+   ],
+   "howItWorks": [
+    "Unity Unleashed: \"Start Turn: Gain 3 Coins.\" (golden: 4). Bought for 3 Coins, it pays itself back in 1 turn.",
+    "Keeper of Unity (Rare) is the budget version: \"Start Turn: Gain 1 Coin\"."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "the turn you reach Tier 4, ideally turn 6-7",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "6/6 body; front or back.",
+   "payoff": "+3 Coins every turn (one extra unit), +4 golden.",
+   "counters": [
+    "It's a 6/6 body taking a board slot late"
+   ],
+   "notes": "Sell it once the board needs the slot in the Final Stage."
+  },
+  {
+   "id": "eco-hoarder-pump",
+   "name": "Hoarder Pump",
+   "category": "economy",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Progressive Hoarder",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Double-Trouble Bjorn",
+     "role": "enabler"
+    },
+    {
+     "type": "keyword",
+     "name": "Death",
+     "role": "trigger"
+    }
+   ],
+   "howItWorks": [
+    "Progressive Hoarder: \"Sell: Get (1) extra Coins. Death: Improve my Sell ability by 1 Coin.\"",
+    "It dies in most fights (3/2). Every death adds 1 Coin to its sale (2 with Bjorn, which makes Death trigger twice in combat). Golden: \"(2) extra Coins\" and \"+2 Coins\" per death."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "buy at Tier 2, sell after 3-5 fights",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Front row so it dies every fight.",
+   "payoff": "After 4 fights it sells for 1 + 5 = 6 Coins (10 with Bjorn's doubled deaths from Tier 5).",
+   "counters": [
+    "If it survives combat it doesn't grow"
+   ],
+   "notes": "Voidbound Blade (Mortimer relic) and, in Clan War prep runs / Gauntlet only, the dealer spell Triggered Demise also improve it without it dying."
+  },
+  {
+   "id": "eco-doggo-loop",
+   "name": "Doggo Coin Loop",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Ruh-Roh Dogsitter",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Hustling Coinflipper",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Soldout Recruit",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Ruh-Roh Dogsitter: \"Play: Get a Triggered Doggo that sells for 2 Coins.\" Buy 3, sell Dogsitter 1 + Doggo 2 = 3 back: free, with 2 sales.",
+    "Hustling Coinflipper: each sale makes your next Refresh 1 cheaper (2 uses). Soldout Recruit: each sale is +1/+1 to allies."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "turns 1-5",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Not board-dependent.",
+   "payoff": "Coin-neutral: each cycle is 2 sales (+2/+2 to allies via Soldout Recruit). Hustling Coinflipper's \"(2 left!)\" gives only 2 discounted refreshes in total. Golden Ruh-Roh: 2 Doggos (4 Coins).",
+   "counters": [
+    "Each cycle needs a Dogsitter in the shop"
+   ],
+   "notes": "With Chihomi Scarlet (Saya) the cycle is +1 Coin."
+  },
+  {
+   "id": "eco-pays-cash",
+   "name": "Death Metal Payday",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Death Metal Pays",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Double-Trouble Bjorn",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Death Metal Pays: \"Death: Get a Warhorse that sells for 4 coins.\" Bjorn doubles it in combat.",
+    "Play the Warhorses first (+4/+4 to an ally of each faction and a different Neutral), then sell them for 4 each."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Front row so it dies.",
+   "payoff": "8 Coins + 2 Warhorse buffs per death with Bjorn (golden Pays: 5 Coins each).",
+   "counters": [
+    "It must die to pay"
+   ],
+   "notes": "Heavy Death Metal (Epic) gets Warhorses on Play and Death but they sell for the normal 1."
+  },
+  {
+   "id": "eco-progressive-trader",
+   "name": "Progressive Trader Ladder",
+   "category": "economy",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Progressive Trader",
+     "role": "economy"
+    },
+    {
+     "type": "keyword",
+     "name": "Sell",
+     "role": "trigger"
+    }
+   ],
+   "howItWorks": [
+    "Progressive Trader: \"Sell: Get a Tier (1) unit (increases each turn).\" Buy one early and keep it; the Tier rises every turn.",
+    "Sell it late to get a Tier 4-5 unit for a 3-Coin Tier 2 card (and +1 Coin from the sale)."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "buy turn 3-4, sell turn 7+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Keep it on the board (6 slots, no bench). Whether the \"(increases each turn)\" counter also ticks in hand is not stated.",
+   "payoff": "A Tier 4-5 unit (worth a 3-Coin buy) plus 1 Coin; golden: 2 units.",
+   "counters": [
+    "Occupies a slot while it ages"
+   ],
+   "notes": "The Tier cap isn't stated. Shady Trader and Compounding Coinflipper raise the Tier \"everywhere\" per sale instead."
+  },
+  {
+   "id": "eco-gilded-steal",
+   "name": "Gilded Steal",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Gilded Gifter",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Grumpy Noble",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Gilded Gifter: \"Sell: Refresh the Shop with units of your most common faction and steal one.\" One sale = free refresh + free unit (worth 3 Coins) + 1 Coin.",
+    "Grumpy Noble: \"Ongoing: Tier 1 units are removed from your first (8) Shop refreshes each turn.\" Cleaner paid refreshes; whether a Gilded Gifter sell-refresh counts toward the 8 is not stated."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 7+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Not board-dependent.",
+   "payoff": "+4 Coins of value per Gifter sale (golden: steal 2).",
+   "counters": [
+    "Gifter has to be re-bought each time"
+   ],
+   "notes": "Gilded Aspirant (Rare) steals from Tier 2+, the budget pick."
+  },
+  {
+   "id": "eco-loss-cashout",
+   "name": "Loss Cash-Out",
+   "category": "economy",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Opportunistic Unity",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Opportunistic Unity: \"If you lost the previous combat, I sell for 7 Coins.\" (golden 14).",
+    "After a loss, sell it for 7 (bought for 3) to buy two units and a refresh."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "after a loss",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Any.",
+   "payoff": "+4 Coins net after a loss.",
+   "counters": [
+    "Only pays after losing"
+   ],
+   "notes": "Propsperous Unity (Epic) sells for 5."
+  },
+  {
+   "id": "eco-compounding",
+   "name": "Compounding Tiers",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Compounding Coinflipper",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Shady Trader",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Compounding Coinflipper: \"Sell: Get a Tier (1) unit and improve this ability's Tier everywhere.\"",
+    "Shady Trader: \"Sell: Get a Tier 1 unit of your most common faction and improve the Tier by 1 everywhere.\" Each copy you sell makes later copies hand out higher Tiers."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 2-6 (Coinflipper from Tier 1, Shady Trader from Tier 2)",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Not board-dependent.",
+   "payoff": "A climbing card-per-sale engine (golden: 2 units).",
+   "counters": [
+    "Each sale needs another copy from the shop"
+   ],
+   "notes": "Coinflipper and Trader are different slots, so both fit one loadout. They do not boost each other: each \"everywhere\" upgrade only raises that card's own Tier number."
+  },
+  {
+   "id": "golden-couple-capture",
+   "name": "Captured Golden",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Not-Yet-Adventurous Couple",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Sovereign Shakka",
+     "role": "payoff"
+    },
+    {
+     "type": "keyword",
+     "name": "Capture",
+     "role": "keyword"
+    }
+   ],
+   "howItWorks": [
+    "Not-Yet-Adventurous Couple: \"Play: Capture a different unit. After (3) turns, remove myself to summon a Golden copy of it.\"",
+    "Capture your best non-golden unit (Sovereign Shakka, Double-Trouble Bjorn). If the Couple dies in combat, Capture summons the unit, so it still fights."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 7-9 so the copy lands before the Final Stage",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Couple (3/5) in the front row: when it dies the captured unit comes out in that slot.",
+   "payoff": "A Golden Sovereign Shakka (+8/+8 per faction) in 3 turns, 1 turn with a golden Couple.",
+   "counters": [
+    "Whether the summoned Golden gives a Triple Reward Discover is not confirmed"
+   ],
+   "notes": "Capture (keyword): \"Remove a unit. When I die, summon it.\" Capturing Sovereign Shakka removes it from your board for the 3 waiting turns unless the Couple dies in combat, so capture a unit you can spare for 3 turns, or play the golden Couple (1 turn)."
+  },
+  {
+   "id": "golden-patient-copy",
+   "name": "Patient Triple",
+   "category": "golden",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Patient Shapeshifter",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Double-Trouble Bjorn",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Patient Shapeshifter: \"Ongoing: After (3) turns, get a plain copy of the unit to my left.\" Golden: left and right.",
+    "A free copy of a Tier 5 neutral counts toward its 3-copy Golden."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "The target directly left of the Shapeshifter.",
+   "payoff": "1 plain copy (non-golden base card) of the unit to its left after 3 turns; whether the counter repeats is not stated.",
+   "counters": [
+    "Slow"
+   ],
+   "notes": "Mimic Shapeshifter is instant: \"Play: Transform into a plain copy of a random ally\"."
+  },
+  {
+   "id": "golden-backyard-doggo",
+   "name": "Golden Doggo Discover",
+   "category": "golden",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Gilded Backyard-Breeder",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Hustling Coinflipper",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Gilded Backyard-Breeder: \"Ongoing: After you Refresh (5) times, find a Golden Triggered Doggo in the Shop.\"",
+    "Buy it (3 Coins) and play it: a Golden deploy gives a Discover of shop tier +1. Hustling Coinflipper's discounts make the 5 refreshes cheaper."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 7+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Not board-dependent.",
+   "payoff": "A Discover of shop tier +1 every 5 refreshes (golden: 2 Doggos).",
+   "counters": [
+    "Rolls spent on Doggos instead of upgrading"
+   ],
+   "notes": "Assumes the Golden Doggo gives the normal Golden Discover."
+  },
+  {
+   "id": "golden-seeker-copy",
+   "name": "Seeker Copy",
+   "category": "golden",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Seeker Lora Craft",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Sovereign Shakka",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Seeker Lora Craft: \"Play: Choose a unit, then discover 1 of the same Tier. (1 left!)\" Golden: \"discover 1 of its Tier and get an extra copy of it.\"",
+    "Choose a Tier 5 to fish for the copy you need for a triple."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Not board-dependent.",
+   "payoff": "A targeted Tier 5 Discover (2 copies golden).",
+   "counters": [
+    "Discover choice is random"
+   ],
+   "notes": "Chasing Lora Craft (golden) discovers a Golden unit from a faction not on the board."
+  },
+  {
+   "id": "golden-mimic",
+   "name": "Mimic Triple",
+   "category": "golden",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Mimic Shapeshifter",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Mimic Shapeshifter: \"Play: Transform into a plain copy of a random ally.\"",
+    "Play it with only your pair on board: it becomes the third copy for a Golden."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Board with one unit type you want copied.",
+   "payoff": "Instant triple. Golden Mimic: \"plain Golden copy\".",
+   "counters": [
+    "Random ally"
+   ],
+   "notes": "\"Plain copy\" = non-golden base card (official terminology). Assumes a transformed unit counts toward the automatic 3-copy merge."
+  },
+  {
+   "id": "neutral-bjorn-death-factions",
+   "name": "Bjorn in Death Factions",
+   "category": "neutral",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Double-Trouble Bjorn",
+     "role": "enabler"
+    },
+    {
+     "type": "keyword",
+     "name": "Death",
+     "role": "trigger"
+    }
+   ],
+   "howItWorks": [
+    "\"Your Death abilities trigger twice in combat\" doubles every faction's Death cards.",
+    "Mortimer: Cursed units (\"dies immediately after it attacks\") such as Muffled Spiders (\"Cursed. Death: Summon 1 Cursed Spiders\") fire their Death twice. Gulfang: Lonewing Huffer (\"Death: Summon a Tier 1 Dragon\") summons twice. Mimi: Junkyard Guru / Botsitter Death summons fire twice. Thunk: Backup Prankster (\"Taunt. Death: Summon 2 Clubbers\") makes 4."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Bjorn back row behind a sturdy column.",
+   "payoff": "Twice the payoff from every Death card.",
+   "counters": [
+    "Bjorn's 4 HP"
+   ],
+   "notes": "Factions powered: Mortimer, Gulfang, Mimi, Thunk, Fiddle (Death-damage Danglers/Stinkers). Summons still need free slots."
+  },
+  {
+   "id": "neutral-tokens-fodder",
+   "name": "Tokens as Fodder",
+   "category": "neutral",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Loving Dogsitter",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Heavy Death Metal",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Triggered Doggo",
+     "role": "fodder"
+    },
+    {
+     "type": "unit",
+     "name": "Warhorse",
+     "role": "fodder"
+    },
+    {
+     "type": "keyword",
+     "name": "Sell",
+     "role": "trigger"
+    }
+   ],
+   "howItWorks": [
+    "Loving Dogsitter (\"Death: Get a Triggered Doggo\"; Questing Dogsitter is the Play version of the same slot) and Heavy Death Metal (\"Play and Death: Get a Warhorse\") make free bodies.",
+    "Gulfang: Devour (\"Destroy an ally and gain its stats\") eats them. Xochi: Sacrifice (\"Remove a unit and reduce your units' Rituals by 1\") uses them. Every faction: sell them."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "turns 1-6",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Leave the fodder where the Devour/Sacrifice unit can use it.",
+   "payoff": "Free fuel for faction removal mechanics.",
+   "counters": [
+    "Hand space"
+   ],
+   "notes": "Factions powered: Gulfang (Devour), Xochi (Sacrifice), Tuck (Prohibited Rum, Neutral sales)."
+  },
+  {
+   "id": "neutral-prodigal-elf",
+   "name": "Prodigal Combo Feed",
+   "category": "neutral",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Prodigal Son",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Triggered Squire",
+     "role": "enabler"
+    },
+    {
+     "type": "keyword",
+     "name": "Combo",
+     "role": "keyword"
+    }
+   ],
+   "howItWorks": [
+    "Combo: \"Something happens when you play a unit at least my Tier.\"",
+    "Prodigal Son (\"Transform a unit into another of the same faction from 1 Tier higher and return it to your hand\") turns a played Elf into a higher-Tier Elf in hand. Replaying it fires every lower-Tier Combo Elf again."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 3-7",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Not board-dependent.",
+   "payoff": "An extra high-Tier play per Prodigal Son.",
+   "counters": [
+    "Elves not drawn"
+   ],
+   "notes": "Faction powered: Roni (Elf Combo). Triggered Squire can re-fire Prodigal Son's Play for a second climb. Golden Prodigal Son climbs 2 Tiers."
+  },
+  {
+   "id": "neutral-earnest-shop",
+   "name": "Earnest Shop Buffer",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Earnest Squire",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Earnest Squire: \"Units in the Shop gain +2/+2 this game\".",
+    "Xochi buffs and eats the Shop: Duping Wind Splitter (\"Play: Sacrifice a random unit in the Shop to give its stats to an ally\") and Flexing Cuicapicqui (\"give units in the Shop +4/+4 this game\"). Earnest Squire's permanent Shop buff stacks on the same units."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Not board-dependent.",
+   "payoff": "+2/+2 on every future shop unit (golden +4/+4).",
+   "counters": [
+    "Low impact without a shop-absorb payoff"
+   ],
+   "notes": "Faction powered: Xochi (shop-buff and shop-sacrifice). Squire (Common) is the one-shop version, same slot."
+  },
+  {
+   "id": "neutral-warden-taunt",
+   "name": "Warden for Taunt Factions",
+   "category": "neutral",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Shay the Warden",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Doubletime Battle Caster",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Shay the Warden gives Barrier to every Taunt unit at Kickstart, faction or neutral.",
+    "Barmund fields Taunt tanks (Vaultkeeper: \"Taunt. End Turn: Give me a Brew.\"), Inebriated Minstrel makes a Taunt keyword spell and Resident Minstrel gives Taunt; Doubletime Battle Caster makes more Taunt spells. Thunk (Uruk Prankster, Stalwart Uruk) and Gorm (Hunting Wolf Gang, Cold as Ice Queen) have Taunt fronts too."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Taunt front row, Warden shielded behind.",
+   "payoff": "Free Barrier on each Taunt body each fight.",
+   "counters": [
+    "Taunt stealing"
+   ],
+   "notes": "Factions powered: Barmund, Thunk and Gorm Taunt fronts."
+  },
+  {
+   "id": "neutral-sovereign-mixed",
+   "name": "Sovereign Mixed Board",
+   "category": "neutral",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Sovereign Shakka",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Honest Fellow",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Thrashing Death Metal",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Every run draws 3 random faction dealers, so a mixed board is the default.",
+    "Sovereign Shakka (+4/+4 per faction to every other ally each End Turn), Honest Fellow (+2/+2 per faction at Kickstart) and Thrashing (a Warhorse per faction) all count factions."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Shakka back row.",
+   "payoff": "+12/+12 per ally per turn from Shakka alone at 3 factions.",
+   "counters": [
+    "Single-faction runs"
+   ],
+   "notes": "Whether Neutral itself counts as a 'different faction' is not stated on any card or official page; the numbers below assume only your 3 drawn faction dealers count, so treat a 4th faction as upside. Factions powered: any 3-faction draw. Wording caveat: Sovereign Shakka says \"different allies\", not \"all allies\"; this guide reads it as every ally other than Shakka, which is not confirmed."
+  },
+  {
+   "id": "triggered-squire-warhorse",
+   "name": "Second Gallop",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Triggered Squire",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Warhorse",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Thrashing Death Metal",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Misadventurous Couple",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Play a Warhorse (from Thrashing Death Metal or any Death Metal version): \"Play: Give an ally of each faction and a different Neutral unit +4/+4.\" Leave it on the board.",
+    "Play Triggered Squire: \"Play: Choose a different ally to trigger its Play ability. (1 left!)\" Choose the Warhorse: its +4/+4 to an ally of each faction and a different Neutral fires again.",
+    "Alternative target: Misadventurous Couple (\"Play: Give allies +3/+3\") for a second board-wide +3/+3. Golden Triggered Squire triggers the chosen Play \"(twice)\"."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+ (hold the Tier 3 Squire in hand until a Warhorse lands)",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Needs the Warhorse (or Couple) still on the board and a free slot for the Squire. Sell the Warhorse afterwards to free the slot.",
+   "payoff": "With 3 factions: +4/+4 on 4 allies again (+16/+16 total); golden Squire: twice (+32/+32). On Misadventurous Couple: +3/+3 to every ally (x2 golden).",
+   "counters": [
+    "\"(1 left!)\": one use per Squire",
+    "Squire must be bought at Tier 3+ and held, costing a hand slot"
+   ],
+   "notes": "Triggered Squire is the Squire slot (no Chosen/Reversing/Earnest Squire then). Not to be confused with Castigating Noble use (golden-factory): pick the best Play on board at the moment you cast it."
+  },
+  {
+   "id": "spell-trinket-warhorse",
+   "name": "Horse Comes Home",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Rebounding Trinket",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Warhorse",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Misadventurous Couple",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Rebounding Trinket: \"Return an ally to your hand.\" Play (\"Play: Something happens when you play this unit from your hand\") fires again when you replay it.",
+    "Return a played Warhorse and replay it: another \"Give an ally of each faction and a different Neutral unit +4/+4\". Or return Misadventurous Couple for another \"Give allies +3/+3\"."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 7+ (Couple at Tier 4, Warhorses at Tier 5)",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Needs one free slot to replay the unit.",
+   "payoff": "+16/+16 spread over 4 allies (Warhorse, 3 factions) or +3/+3 to every ally (Couple) per Trinket.",
+   "counters": [
+    "Hand full (6 cards): the returned card is destroyed"
+   ],
+   "notes": "Dealer Spells are used in Clan War and Gauntlet (official) and rotate weekly; Rebounding Trinket is in the Spell_Seasonal_Dec_w1 pool (1-11 Dec 2026)."
+  },
+  {
+   "id": "spell-heartstone-revive",
+   "name": "Second Funeral",
+   "category": "spell",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Cursed Heartstone",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Shay Everlight",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Death Metal Pays",
+     "role": "payoff"
+    },
+    {
+     "type": "keyword",
+     "name": "Revive",
+     "role": "keyword"
+    }
+   ],
+   "howItWorks": [
+    "Cursed Heartstone: \"Give Revive to a random ally.\" Revive: \"Resurrects with 1 HP the first time it dies.\"",
+    "On a Death unit that means 2 deaths per combat: Shay Everlight gives allies 2 random keywords instead of 1; Death Metal Pays gets 2 Warhorses that sell for 4 Coins."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "The target is random: cast it when the Death units make up most of your board.",
+   "payoff": "One extra Death trigger per combat on the lucky ally (2 with Double-Trouble Bjorn).",
+   "counters": [
+    "Random target",
+    "Charging Unity gives Revive to a chosen neighbour reliably"
+   ],
+   "notes": "Dealer Spells are used in Clan War and Gauntlet (official) and rotate weekly; Cursed Heartstone is in the Spell_Seasonal_Dec_w1 pool (1-11 Dec 2026). Whether the Revive lasts past one combat is not stated."
+  },
+  {
+   "id": "spell-staff-purse",
+   "name": "Altar Cashout",
+   "category": "spell",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Staff of Devotion",
+     "role": "enabler"
+    },
+    {
+     "type": "spell",
+     "name": "Frost Purse",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Warhorse",
+     "role": "fodder"
+    }
+   ],
+   "howItWorks": [
+    "Staff of Devotion: \"Sacrifice a unit, then give its stats to a random ally.\" Sacrifice a spent Warhorse or Triggered Doggo (already played for its buff).",
+    "Frost Purse counts it double: \"Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.\""
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "a sell-heavy turn",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Not board-dependent; the stats go to a random ally.",
+   "payoff": "+2 Coins on Frost Purse (vs +1 for selling it) plus the token's stats on a random ally. With Imperial Urn (Xochi, Dec) the sacrifice also gives other units +2/+2.",
+   "counters": [
+    "Needs both spells in the same turn"
+   ],
+   "notes": "Dealer Spells are used in Clan War and Gauntlet (official) and rotate weekly; both are in the Spell_Seasonal_Dec_w1 pool (1-11 Dec 2026). A sacrifice is not a sale, so Sell payoffs (Soldout Recruit) do not fire."
+  },
+  {
+   "id": "vengeful-warden",
+   "name": "Stolen Shield",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Vengeful Shakka",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Shay the Warden",
+     "role": "protection"
+    }
+   ],
+   "howItWorks": [
+    "Vengeful Shakka: \"Kickstart: Steal Taunt from all enemy units.\" After the steal it has Taunt.",
+    "Shay the Warden: \"Taunt. Kickstart: Give Barrier to your units with Taunt.\" If Shakka's Kickstart resolves first, the 10/7 Shakka also gets Barrier and soaks the enemy's first hit."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Shakka in a lower slot than the Warden (assumes Kickstarts resolve in slot order, not confirmed). Warden (9/2) in the back row of a covered column.",
+   "payoff": "Enemy loses all Taunt; your Shakka and every Taunt ally start with Barrier.",
+   "counters": [
+    "Taunt-less enemies",
+    "Wrong Kickstart order (Shakka gets no Barrier)"
+   ],
+   "notes": "Both are Tier 5 and different slots (Shakka slot / Shay slot), so they fit one loadout."
+  },
+  {
+   "id": "trojan-reserve",
+   "name": "Trojan Reserves",
+   "category": "pair",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Trojan Shapeshifter",
+     "role": "enabler"
+    },
+    {
+     "type": "keyword",
+     "name": "Capture",
+     "role": "keyword"
+    }
+   ],
+   "howItWorks": [
+    "Trojan Shapeshifter: \"End Turn: Capture the different unit to my left. I can hold up to 2 different units.\" Capture: \"Remove a unit. When I die, summon it.\"",
+    "When the Trojan dies in combat its captured units are summoned; in Clan War prep runs / Gauntlet the first summon of the fight can also get the dealer spell Jingle-Go-Round's \"DMG equal to your strongest unit\". Golden Trojan gives the unit Revive before capturing it."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Trojan in the front row so it dies early and releases its units; put a unit you can spare from the start of combat on its left.",
+   "payoff": "Up to 2 extra bodies beyond the 6 board slots, released mid-combat.",
+   "counters": [
+    "Trojan never dies (units stay captured)",
+    "Whether captured units return to your board after combat is not stated"
+   ],
+   "notes": "Speculative: test before relying on it. Jingle-Go-Round is an optional dealer spell (Clan War prep runs / Gauntlet only) that rotates weekly (Spell_Seasonal_Dec_w1)."
+  },
+  {
+   "id": "golden-first-sight",
+   "name": "Love at First Sight",
+   "category": "golden",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "First-Sight Couple",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "First-Sight Couple: \"Play: Transform into a random Golden unit.\" A Tier 4 buy becomes a Golden unit on the spot.",
+    "Turns on Golden-on-board payoffs such as Frostgild (Tuck hero): \"End Turn: Give your ally units +6/+6 if you have a Golden unit on the board.\""
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 7+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Needs one free slot.",
+   "payoff": "One random Golden unit for 3 Coins (Tier of the result not stated).",
+   "counters": [
+    "Random result"
+   ],
+   "notes": "No golden text in our data. Whether a transformed Golden counts as \"deployed\" for the Discover is not confirmed. It shares the Couple slot with Not-Yet-Adventurous Couple and Misadventurous Couple."
+  }
+ ],
+ "economy": {
+  "summary": "Jack is the best coin dealer: Unity Unleashed prints 3 Coins a turn, Progressive Hoarder and Death Metal Pays turn deaths into sell value, and Doggo/Warhorse tokens give free sales for Sell payoffs.",
+  "loop": [
+   "Turns 1-4: Ruh-Roh Dogsitter for coin-neutral sales; Hustling Coinflipper for cheap refreshes; buy Progressive Hoarder and Progressive Trader early to let them grow.",
+   "Turns 5-7: Unity Unleashed the turn you reach Tier 4 (+3 Coins a turn). Sell Hoarder after 3-5 deaths.",
+   "Turns 8+: Thrashing Death Metal and Death Metal Pays; sell Warhorses after playing them; in Clan War prep runs / Gauntlet only, cast the dealer spell Frost Purse on the big sell turn.",
+   "Final Stage: sell economy bodies (Unity) for fighters once the coins no longer matter."
+  ],
+  "bestCoinCards": [
+   "Unity Unleashed",
+   "Progressive Hoarder",
+   "Death Metal Pays",
+   "Ruh-Roh Dogsitter",
+   "Opportunistic Unity",
+   "Progressive Trader",
+   "Gilded Gifter",
+   "Hustling Coinflipper"
+  ],
+  "refreshTips": [
+   "Sell first, then refresh: Hustling Coinflipper discounts the next Refresh after a sale, but only 2 times in total (\"(2 left!)\").",
+   "Grumpy Noble removes Tier 1 units from your first (8) refreshes per turn.",
+   "Gilded Gifter sales refresh for free and steal a unit.",
+   "Gilded Backyard-Breeder: every 5 refreshes finds a Golden Triggered Doggo (Discover on play).",
+   "In Clan War prep runs / Gauntlet only (dealer spells are not drawn in standard runs), the Dec week-1 coin spells Unyielding Helmet ('Start Turn: Gain Coins equal to your Shop Tier'), Frost Purse (+1 Coin per unit sold, +2 per unit sacrificed, up to 12) and Hodler's Fallacy ('Get (1) Coin. This increases each turn, up to a max of 5') add income."
+  ],
+  "upgradeTiming": "Upgrade on curve to Tier 4 for Unity Unleashed (around turn 6-7), then save for Tier 5 (Bjorn, Shakka, Shay, Death Metal). Trustworthy/Greedy Fellow grow on each upgrade; Shrewd Coinflipper only cuts the upgrade cost if it dies with no ally left."
+ },
+ "goldenPriorities": [
+  {
+   "name": "Sovereign Shakka",
+   "why": "\"End Turn: Give different allies +8/+8 for each different faction on the board.\" Doubles the strongest stat engine (+24/+24 per buffed ally at 3 factions)."
+  },
+  {
+   "name": "Double-Trouble Bjorn",
+   "why": "\"Your Death abilities trigger three times in combat. (5 left!)\""
+  },
+  {
+   "name": "Thrashing Death Metal",
+   "why": "\"Sell: Get 2 Warhorses for each different faction on your board.\" 6 Warhorses (watch the 6-card hand)."
+  },
+  {
+   "name": "Shay Everlight",
+   "why": "\"Taunt. Death: Give allies 2 random keywords.\""
+  },
+  {
+   "name": "Getova the Mighty",
+   "why": "\"Kickstart: Allies gain double my DMG.\""
+  },
+  {
+   "name": "Castigating Noble",
+   "why": "\"Play: Make a random Tier 1-4 unit Golden.\" Widens the pool to Tier 4 (note the golden text says \"unit\", not \"ally\")."
+  },
+  {
+   "name": "Not-Yet-Adventurous Couple",
+   "why": "\"After (1) turn, remove myself to summon a Golden copy of it.\""
+  },
+  {
+   "name": "Unity Unleashed",
+   "why": "\"Start Turn: Gain 4 Coins.\""
+  },
+  {
+   "name": "Progressive Hoarder",
+   "why": "\"Sell: Get (2) extra Coins. Death: Improve my Sell ability by 2 Coins.\""
+  },
+  {
+   "name": "Self-Absorbed Son",
+   "why": "\"Start Turn: Transform allies in my row into random units from 1 Tier higher and return them to your hand.\""
+  }
+ ],
+ "gamePlans": [
+  {
+   "name": "Warhorse Stampede (wide faction board)",
+   "opener": "Ruh-Roh Dogsitter, Honest Fellow and Soldout Recruit as cheap neutral bodies; Progressive Trader to age.",
+   "midgame": "Castigating Noble at Tier 3 for an early Golden and Discover; Getova the Mighty; Unity Unleashed at Tier 4.",
+   "endgame": "Sovereign Shakka + Thrashing Death Metal with one unit of each faction; play and sell Warhorses each turn, and use Triggered Squire (or, in Clan War prep runs / Gauntlet only, the dealer spell Rebounding Trinket) on a Warhorse for a second buff.",
+   "keyPieces": [
+    "Sovereign Shakka",
+    "Thrashing Death Metal",
+    "Warhorse",
+    "Soldout Recruit",
+    "Getova the Mighty",
+    "Honest Fellow"
+   ],
+   "heroes": [],
+   "relics": [],
+   "loadout": [
+    {
+     "card": "Ruh-Roh Dogsitter",
+     "budget": "Questing Dogsitter",
+     "why": "coin-neutral sale"
+    },
+    {
+     "card": "Hustling Coinflipper",
+     "budget": "Double-Up Coinflipper",
+     "why": "cheap refreshes"
+    },
+    {
+     "card": "Honest Fellow",
+     "budget": "Determined Fellow",
+     "why": "per-faction Taunt+Barrier"
+    },
+    {
+     "card": "Soldout Recruit",
+     "budget": "Overeager Recruit",
+     "why": "sell payoff"
+    },
+    {
+     "card": "Doubletime Battle Caster",
+     "budget": "Proactive Battle Caster",
+     "why": "Taunt spells"
+    },
+    {
+     "card": "Prodigal Son",
+     "budget": "Generous Son",
+     "why": "Tier climb"
+    },
+    {
+     "card": "Progressive Trader",
+     "budget": "Trader",
+     "why": "late high-Tier unit"
+    },
+    {
+     "card": "Seeker Lora Craft",
+     "budget": "Lora Craft",
+     "why": "triple finder"
+    },
+    {
+     "card": "Castigating Noble",
+     "budget": "Jabbing Noble",
+     "why": "early Golden"
+    },
+    {
+     "card": "Triggered Squire",
+     "why": "re-fire Castigating Noble or a Warhorse Play"
+    },
+    {
+     "card": "Getova the Mighty",
+     "budget": "Getova",
+     "why": "board DMG"
+    },
+    {
+     "card": "Gilded Gifter",
+     "budget": "Gilded Aspirant",
+     "why": "free refresh+unit"
+    },
+    {
+     "card": "Not-Yet-Adventurous Couple",
+     "budget": "Misadventurous Couple",
+     "why": "Golden Shakka"
+    },
+    {
+     "card": "Unity Unleashed",
+     "budget": "Keeper of Unity",
+     "why": "+3 Coins/turn"
+    },
+    {
+     "card": "Deadly Joke",
+     "budget": "Deadpan Joke",
+     "why": "anti-carry"
+    },
+    {
+     "card": "Patient Shapeshifter",
+     "budget": "Unstable Shapeshifter",
+     "why": "Tier 5 copies"
+    },
+    {
+     "card": "Double-Trouble Bjorn",
+     "budget": "Booker Bjorn",
+     "why": "Death doubling"
+    },
+    {
+     "card": "Sovereign Shakka",
+     "budget": "Overseer Shakka",
+     "why": "per-faction buff"
+    },
+    {
+     "card": "Shay Everlight",
+     "budget": "Shay the Vanguard",
+     "why": "keyword spread"
+    },
+    {
+     "card": "Thrashing Death Metal",
+     "budget": "Heavy Death Metal",
+     "why": "Warhorse engine"
+    }
+   ]
+  },
+  {
+   "name": "Death Doubler",
+   "opener": "Loving Dogsitter, Shrewd Coinflipper, Progressive Hoarder (front, dies every fight).",
+   "midgame": "Graveshift Lora Craft, Plagiarized Joke, Charging Unity; with Mortimer drawn take Voidbound Blade at Tier 4 and Viktor Soul.",
+   "endgame": "Double-Trouble Bjorn (Reversing Squire it to 9/17) with Shay Everlight, Death Metal Pays and Vengeful Shakka.",
+   "keyPieces": [
+    "Double-Trouble Bjorn",
+    "Shay Everlight",
+    "Death Metal Pays",
+    "Graveshift Lora Craft",
+    "Progressive Hoarder",
+    "Vengeful Shakka"
+   ],
+   "heroes": [],
+   "relics": [],
+   "loadout": [
+    {
+     "card": "Loving Dogsitter",
+     "budget": "K-9 Dogsitter",
+     "why": "Death: Doggo"
+    },
+    {
+     "card": "Shrewd Coinflipper",
+     "budget": "Loaded Coinflipper",
+     "why": "Death buff"
+    },
+    {
+     "card": "Honest Fellow",
+     "budget": "Determined Fellow",
+     "why": "Taunt front"
+    },
+    {
+     "card": "Soldout Recruit",
+     "budget": "Overeager Recruit",
+     "why": "sell Doggos"
+    },
+    {
+     "card": "Proactive Battle Caster",
+     "budget": "Battle Caster",
+     "why": "Taunt to bait"
+    },
+    {
+     "card": "Favored Son",
+     "budget": "Wayward Son",
+     "why": "Getova growth"
+    },
+    {
+     "card": "Progressive Hoarder",
+     "budget": "Bulk Trader",
+     "why": "death coins"
+    },
+    {
+     "card": "Graveshift Lora Craft",
+     "budget": "Lora Craft",
+     "why": "death cards"
+    },
+    {
+     "card": "Castigating Noble",
+     "budget": "Jabbing Noble",
+     "why": "Golden"
+    },
+    {
+     "card": "Reversing Squire",
+     "budget": "Squire",
+     "why": "armour Bjorn"
+    },
+    {
+     "card": "Getova the Mighty",
+     "budget": "Getova",
+     "why": "DMG pulse"
+    },
+    {
+     "card": "Gilded Crusader",
+     "budget": "Gilded Vindicator",
+     "why": "Tier-locked rolls"
+    },
+    {
+     "card": "Swanky Couple",
+     "budget": "Adventurous Couple",
+     "why": "keywords"
+    },
+    {
+     "card": "Charging Unity",
+     "why": "Revive to the ally on its left (no other version of this slot gives Revive)"
+    },
+    {
+     "card": "Plagiarized Joke",
+     "budget": "Practical Joke",
+     "why": "doubled copy"
+    },
+    {
+     "card": "Mimic Shapeshifter",
+     "budget": "Shapeshifter",
+     "why": "triples"
+    },
+    {
+     "card": "Double-Trouble Bjorn",
+     "budget": "Booker Bjorn",
+     "why": "core"
+    },
+    {
+     "card": "Vengeful Shakka",
+     "budget": "Shakka",
+     "why": "re-Kickstart"
+    },
+    {
+     "card": "Shay Everlight",
+     "budget": "Shay the Vanguard",
+     "why": "keywords x2"
+    },
+    {
+     "card": "Death Metal Pays",
+     "budget": "Heavy Death Metal",
+     "why": "8 Coins per death"
+    }
+   ]
+  },
+  {
+   "name": "Sell-Loop Economy and Golden Factory",
+   "opener": "Ruh-Roh Dogsitter, Compounding Coinflipper, Soldout Recruit; sell every Doggo.",
+   "midgame": "Freeze Chosen Squire and sell into it; Castigating Noble; Self-Absorbed Son with a Doggo on its left; Unity Unleashed.",
+   "endgame": "Cash the Squire into your carry, Thrashing Death Metal for Warhorses, Sovereign Shakka.",
+   "keyPieces": [
+    "Chosen Squire",
+    "Ruh-Roh Dogsitter",
+    "Soldout Recruit",
+    "Castigating Noble",
+    "Unity Unleashed",
+    "Thrashing Death Metal"
+   ],
+   "heroes": [],
+   "relics": [],
+   "loadout": [
+    {
+     "card": "Ruh-Roh Dogsitter",
+     "budget": "Questing Dogsitter",
+     "why": "sale fodder"
+    },
+    {
+     "card": "Compounding Coinflipper",
+     "budget": "Double-Up Coinflipper",
+     "why": "card per sale"
+    },
+    {
+     "card": "Trustworthy Fellow",
+     "budget": "Greedy Fellow",
+     "why": "upgrade growth"
+    },
+    {
+     "card": "Soldout Recruit",
+     "budget": "Fresh Recruit",
+     "why": "sell payoff"
+    },
+    {
+     "card": "Aegis Battle Caster",
+     "budget": "Battle Caster",
+     "why": "keyword"
+    },
+    {
+     "card": "Self-Absorbed Son",
+     "budget": "Generous Son",
+     "why": "Tier ladder"
+    },
+    {
+     "card": "Shady Trader",
+     "budget": "Progressive Trader",
+     "why": "rising Tiers"
+    },
+    {
+     "card": "Chasing Lora Craft",
+     "budget": "Lora Craft",
+     "why": "Discover"
+    },
+    {
+     "card": "Castigating Noble",
+     "budget": "Jabbing Noble",
+     "why": "Golden"
+    },
+    {
+     "card": "Chosen Squire",
+     "why": "sell bank"
+    },
+    {
+     "card": "Getova the Mighty",
+     "budget": "Getova",
+     "why": "DMG pulse"
+    },
+    {
+     "card": "Gilded Backyard-Breeder",
+     "budget": "Gilded Vindicator",
+     "why": "Golden Doggo"
+    },
+    {
+     "card": "Not-Yet-Adventurous Couple",
+     "budget": "Misadventurous Couple",
+     "why": "Golden copy"
+    },
+    {
+     "card": "Unity Unleashed",
+     "budget": "Keeper of Unity",
+     "why": "coins"
+    },
+    {
+     "card": "Deadly Joke",
+     "budget": "Deadpan Joke",
+     "why": "anti-carry"
+    },
+    {
+     "card": "Mimic Shapeshifter",
+     "budget": "Shapeshifter",
+     "why": "triples"
+    },
+    {
+     "card": "Double-Trouble Bjorn",
+     "budget": "Booker Bjorn",
+     "why": "Death doubling"
+    },
+    {
+     "card": "Sovereign Shakka",
+     "budget": "Overseer Shakka",
+     "why": "finisher"
+    },
+    {
+     "card": "Shay Everlight",
+     "budget": "Shay the Vanguard",
+     "why": "keywords"
+    },
+    {
+     "card": "Thrashing Death Metal",
+     "budget": "Heavy Death Metal",
+     "why": "Warhorses"
+    }
+   ]
+  },
+  {
+   "name": "Taunt-Barrier Fortress",
+   "opener": "Honest Fellow, Fortunate Son, Doubletime Battle Caster (Taunt Spells).",
+   "midgame": "Charging Unity, Well-Balanced Joke, Getova The Edge for the front row.",
+   "endgame": "Shay the Warden makes every Taunt unit Barrier at Kickstart; Vengeful Shakka steals enemy Taunt (and, if its Kickstart resolves before the Warden's, gets Barrier too).",
+   "keyPieces": [
+    "Shay the Warden",
+    "Honest Fellow",
+    "Charging Unity",
+    "Well-Balanced Joke",
+    "Doubletime Battle Caster"
+   ],
+   "heroes": [],
+   "relics": [],
+   "loadout": [
+    {
+     "card": "Dogsitter",
+     "why": "Kickstart body"
+    },
+    {
+     "card": "Loaded Coinflipper",
+     "why": "Death buff"
+    },
+    {
+     "card": "Honest Fellow",
+     "budget": "Determined Fellow",
+     "why": "Taunt Barrier"
+    },
+    {
+     "card": "Overeager Recruit",
+     "budget": "Fresh Recruit",
+     "why": "sell payoff"
+    },
+    {
+     "card": "Doubletime Battle Caster",
+     "budget": "Proactive Battle Caster",
+     "why": "Taunt spells"
+    },
+    {
+     "card": "Fortunate Son",
+     "why": "Taunt row buff"
+    },
+    {
+     "card": "Trader",
+     "why": "card per sale"
+    },
+    {
+     "card": "Lora Craft",
+     "why": "card"
+    },
+    {
+     "card": "Castigating Noble",
+     "budget": "Jabbing Noble",
+     "why": "Golden"
+    },
+    {
+     "card": "Reversing Squire",
+     "budget": "Squire",
+     "why": "stat swap"
+    },
+    {
+     "card": "Getova The Edge",
+     "budget": "Getova",
+     "why": "row buff"
+    },
+    {
+     "card": "Gilded Aspirant",
+     "why": "refresh+steal"
+    },
+    {
+     "card": "Swanky Couple",
+     "budget": "Adventurous Couple",
+     "why": "keywords"
+    },
+    {
+     "card": "Charging Unity",
+     "why": "Revive to the ally on its left (no other version of this slot gives Revive)"
+    },
+    {
+     "card": "Well-Balanced Joke",
+     "why": "reflect"
+    },
+    {
+     "card": "Unstable Shapeshifter",
+     "budget": "Shapeshifter",
+     "why": "card"
+    },
+    {
+     "card": "Double-Trouble Bjorn",
+     "budget": "Booker Bjorn",
+     "why": "Death doubling"
+    },
+    {
+     "card": "Vengeful Shakka",
+     "budget": "Shakka",
+     "why": "steal Taunt"
+    },
+    {
+     "card": "Shay the Warden",
+     "budget": "Shay the Bulwark",
+     "why": "Barrier on Taunt"
+    },
+    {
+     "card": "Heavy Death Metal",
+     "budget": "Death Metal",
+     "why": "Warhorses"
+    }
+   ]
+  }
+ ]
+}

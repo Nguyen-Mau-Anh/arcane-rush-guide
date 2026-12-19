@@ -1,0 +1,8023 @@
+[
+ {
+  "family": "SK_1_1",
+  "dealer": "thunk",
+  "slot": 1,
+  "name": "Gold Rush",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Gold Rush",
+  "tier": 1,
+  "race": "Orc",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 1,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_1_1_1",
+   "SK_1_1_2",
+   "SK_1_1_3",
+   "SK_1_1_4",
+   "SK_1_1_5"
+  ]
+ },
+ {
+  "family": "SK_1_2",
+  "dealer": "thunk",
+  "slot": 2,
+  "name": "Prankster",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Prankster",
+  "tier": 1,
+  "race": "Orc",
+  "isToken": false,
+  "inPool": true,
+  "attack": 1,
+  "health": 1,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_1_2_1",
+   "SK_1_2_2",
+   "SK_1_2_3",
+   "SK_1_2_4",
+   "SK_1_2_5"
+  ]
+ },
+ {
+  "family": "SK_1_3",
+  "dealer": "thunk",
+  "slot": 3,
+  "name": "Toothpicker",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Toothpicker",
+  "tier": 1,
+  "race": "Orc",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_1_3_1",
+   "SK_1_3_2",
+   "SK_1_3_3",
+   "SK_1_3_4",
+   "SK_1_3_5"
+  ]
+ },
+ {
+  "family": "SK_1_4",
+  "dealer": "thunk",
+  "slot": 4,
+  "name": "Wyrda",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Wyrda",
+  "tier": 2,
+  "race": "Orc",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_1_4_1",
+   "SK_1_4_2",
+   "SK_1_4_3",
+   "SK_1_4_4",
+   "SK_1_4_5"
+  ]
+ },
+ {
+  "family": "SK_1_5",
+  "dealer": "thunk",
+  "slot": 5,
+  "name": "Farshot",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Farshot",
+  "tier": 2,
+  "race": "Orc",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_1_5_1",
+   "SK_1_5_2",
+   "SK_1_5_3",
+   "SK_1_5_4",
+   "SK_1_5_5"
+  ]
+ },
+ {
+  "family": "SK_1_6",
+  "dealer": "thunk",
+  "slot": 6,
+  "name": "Whetstone",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Whetstone",
+  "tier": 2,
+  "race": "Orc",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_1_6_1",
+   "SK_1_6_2",
+   "SK_1_6_3",
+   "SK_1_6_4",
+   "SK_1_6_5"
+  ]
+ },
+ {
+  "family": "SK_1_7",
+  "dealer": "thunk",
+  "slot": 7,
+  "name": "Tree Tusk",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Tree Tusk",
+  "tier": 2,
+  "race": "Orc",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_1_7_1",
+   "SK_1_7_2",
+   "SK_1_7_3",
+   "SK_1_7_4",
+   "SK_1_7_5"
+  ]
+ },
+ {
+  "family": "SK_1_8",
+  "dealer": "thunk",
+  "slot": 8,
+  "name": "Doomcaller",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Doomcaller",
+  "tier": 3,
+  "race": "Orc",
+  "isToken": false,
+  "inPool": true,
+  "attack": 5,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_1_8_1",
+   "SK_1_8_2",
+   "SK_1_8_3",
+   "SK_1_8_4",
+   "SK_1_8_5",
+   "SK_1_8_6"
+  ]
+ },
+ {
+  "family": "SK_1_9",
+  "dealer": "thunk",
+  "slot": 9,
+  "name": "Soothsayer",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Soothsayer",
+  "tier": 3,
+  "race": "Orc",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 4,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_1_9_1",
+   "SK_1_9_2",
+   "SK_1_9_3",
+   "SK_1_9_4",
+   "SK_1_9_5",
+   "SK_1_9_6",
+   "SK_1_9_7"
+  ]
+ },
+ {
+  "family": "SK_1_10",
+  "dealer": "thunk",
+  "slot": 10,
+  "name": "Uruk",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Uruk",
+  "tier": 3,
+  "race": "Orc",
+  "isToken": false,
+  "inPool": true,
+  "attack": 6,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_1_10_1",
+   "SK_1_10_2",
+   "SK_1_10_3",
+   "SK_1_10_4",
+   "SK_1_10_5",
+   "SK_1_10_6"
+  ]
+ },
+ {
+  "family": "SK_1_11",
+  "dealer": "thunk",
+  "slot": 11,
+  "name": "Axer",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Axer",
+  "tier": 3,
+  "race": "Orc",
+  "isToken": false,
+  "inPool": true,
+  "attack": 1,
+  "health": 7,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_1_11_1",
+   "SK_1_11_2",
+   "SK_1_11_3",
+   "SK_1_11_4",
+   "SK_1_11_5",
+   "SK_1_11_6"
+  ]
+ },
+ {
+  "family": "SK_1_12",
+  "dealer": "thunk",
+  "slot": 12,
+  "name": "Grimsnout",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Grimsnout",
+  "tier": 4,
+  "race": "Orc",
+  "isToken": false,
+  "inPool": true,
+  "attack": 7,
+  "health": 5,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_1_12_1",
+   "SK_1_12_2",
+   "SK_1_12_3",
+   "SK_1_12_4",
+   "SK_1_12_5",
+   "SK_1_12_6",
+   "SK_1_12_7"
+  ]
+ },
+ {
+  "family": "SK_1_13",
+  "dealer": "thunk",
+  "slot": 13,
+  "name": "Redfang",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Redfang",
+  "tier": 4,
+  "race": "Orc",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 8,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_1_13_1",
+   "SK_1_13_2",
+   "SK_1_13_3",
+   "SK_1_13_4",
+   "SK_1_13_5",
+   "SK_1_13_6"
+  ]
+ },
+ {
+  "family": "SK_1_14",
+  "dealer": "thunk",
+  "slot": 14,
+  "name": "Orclops",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Orclops",
+  "tier": 4,
+  "race": "Orc",
+  "isToken": false,
+  "inPool": true,
+  "attack": 6,
+  "health": 6,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_1_14_1",
+   "SK_1_14_2",
+   "SK_1_14_3",
+   "SK_1_14_4",
+   "SK_1_14_5",
+   "SK_1_14_6",
+   "SK_1_14_7"
+  ]
+ },
+ {
+  "family": "SK_1_15",
+  "dealer": "thunk",
+  "slot": 15,
+  "name": "Trouble",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Trouble",
+  "tier": 4,
+  "race": "Orc",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 7,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_1_15_1",
+   "SK_1_15_2",
+   "SK_1_15_3",
+   "SK_1_15_4",
+   "SK_1_15_5"
+  ]
+ },
+ {
+  "family": "SK_1_16",
+  "dealer": "thunk",
+  "slot": 16,
+  "name": "Kaz",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Kaz",
+  "tier": 5,
+  "race": "Orc",
+  "isToken": false,
+  "inPool": true,
+  "attack": 12,
+  "health": 5,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_1_16_1",
+   "SK_1_16_2",
+   "SK_1_16_3",
+   "SK_1_16_4",
+   "SK_1_16_5",
+   "SK_1_16_6"
+  ]
+ },
+ {
+  "family": "SK_1_17",
+  "dealer": "thunk",
+  "slot": 17,
+  "name": "Tul'Rag",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Tul'Rag",
+  "tier": 5,
+  "race": "Orc",
+  "isToken": false,
+  "inPool": true,
+  "attack": 7,
+  "health": 9,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_1_17_1",
+   "SK_1_17_2",
+   "SK_1_17_3",
+   "SK_1_17_4",
+   "SK_1_17_5",
+   "SK_1_17_6"
+  ]
+ },
+ {
+  "family": "SK_1_18",
+  "dealer": "thunk",
+  "slot": 18,
+  "name": "Twinfang",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Twinfang",
+  "tier": 5,
+  "race": "Orc",
+  "isToken": false,
+  "inPool": true,
+  "attack": 11,
+  "health": 7,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_1_18_1",
+   "SK_1_18_2",
+   "SK_1_18_3",
+   "SK_1_18_4",
+   "SK_1_18_5",
+   "SK_1_18_6",
+   "SK_1_18_7",
+   "SK_1_18_8"
+  ]
+ },
+ {
+  "family": "SK_1_19",
+  "dealer": "thunk",
+  "slot": 19,
+  "name": "Drakosh",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Drakosh",
+  "tier": 5,
+  "race": "Orc",
+  "isToken": false,
+  "inPool": true,
+  "attack": 8,
+  "health": 10,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_1_19_1",
+   "SK_1_19_2",
+   "SK_1_19_3",
+   "SK_1_19_4",
+   "SK_1_19_5",
+   "SK_1_19_6"
+  ]
+ },
+ {
+  "family": "SK_1_20",
+  "dealer": "thunk",
+  "slot": 20,
+  "name": "Warchief",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Warchief",
+  "tier": 5,
+  "race": "Orc",
+  "isToken": false,
+  "inPool": true,
+  "attack": 9,
+  "health": 4,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_1_20_1",
+   "SK_1_20_2",
+   "SK_1_20_3",
+   "SK_1_20_4",
+   "SK_1_20_5",
+   "SK_1_20_6"
+  ]
+ },
+ {
+  "family": "SK_1_21",
+  "dealer": "thunk",
+  "slot": 21,
+  "name": "Clubber",
+  "nameSource": "wiki-common-words",
+  "communityName": null,
+  "tier": 1,
+  "race": "Orc",
+  "isToken": true,
+  "inPool": false,
+  "attack": 2,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_1_21_1",
+   "SK_1_21_2",
+   "SK_1_21_3",
+   "SK_1_21_4",
+   "SK_1_21_5"
+  ]
+ },
+ {
+  "family": "SK_2_1",
+  "dealer": "roni",
+  "slot": 1,
+  "name": "Scout",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Scout",
+  "tier": 1,
+  "race": "Elf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_2_1_1",
+   "SK_2_1_2",
+   "SK_2_1_3",
+   "SK_2_1_4",
+   "SK_2_1_5"
+  ]
+ },
+ {
+  "family": "SK_2_2",
+  "dealer": "roni",
+  "slot": 2,
+  "name": "Deer",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Deer",
+  "tier": 1,
+  "race": "Elf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 1,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_2_2_1",
+   "SK_2_2_2",
+   "SK_2_2_3",
+   "SK_2_2_4",
+   "SK_2_2_5"
+  ]
+ },
+ {
+  "family": "SK_2_3",
+  "dealer": "roni",
+  "slot": 3,
+  "name": "Willow",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Willow",
+  "tier": 1,
+  "race": "Elf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_2_3_1",
+   "SK_2_3_2",
+   "SK_2_3_3",
+   "SK_2_3_4",
+   "SK_2_3_5"
+  ]
+ },
+ {
+  "family": "SK_2_4",
+  "dealer": "roni",
+  "slot": 4,
+  "name": "Lyrielle",
+  "nameSource": "wiki-common-words",
+  "communityName": "Lynelle",
+  "tier": 2,
+  "race": "Elf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 4,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_2_4_1",
+   "SK_2_4_2",
+   "SK_2_4_3",
+   "SK_2_4_4",
+   "SK_2_4_5"
+  ]
+ },
+ {
+  "family": "SK_2_5",
+  "dealer": "roni",
+  "slot": 5,
+  "name": "Soulseeker",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Soulseeker",
+  "tier": 2,
+  "race": "Elf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_2_5_1",
+   "SK_2_5_2",
+   "SK_2_5_3",
+   "SK_2_5_4",
+   "SK_2_5_5",
+   "SK_2_5_6"
+  ]
+ },
+ {
+  "family": "SK_2_6",
+  "dealer": "roni",
+  "slot": 6,
+  "name": "Oakheart",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Oakheart",
+  "tier": 2,
+  "race": "Elf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_2_6_1",
+   "SK_2_6_2",
+   "SK_2_6_3",
+   "SK_2_6_4",
+   "SK_2_6_5"
+  ]
+ },
+ {
+  "family": "SK_2_7",
+  "dealer": "roni",
+  "slot": 7,
+  "name": "Windstrike",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Windstrike",
+  "tier": 2,
+  "race": "Elf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 1,
+  "health": 4,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_2_7_1",
+   "SK_2_7_2",
+   "SK_2_7_3",
+   "SK_2_7_4",
+   "SK_2_7_5"
+  ]
+ },
+ {
+  "family": "SK_2_8",
+  "dealer": "roni",
+  "slot": 8,
+  "name": "Archer",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Archer",
+  "tier": 3,
+  "race": "Elf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 7,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_2_8_1",
+   "SK_2_8_2",
+   "SK_2_8_3",
+   "SK_2_8_4",
+   "SK_2_8_5",
+   "SK_2_8_6"
+  ]
+ },
+ {
+  "family": "SK_2_9",
+  "dealer": "roni",
+  "slot": 9,
+  "name": "Tactician",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Tactician",
+  "tier": 3,
+  "race": "Elf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 6,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_2_9_1",
+   "SK_2_9_2",
+   "SK_2_9_3",
+   "SK_2_9_4",
+   "SK_2_9_5"
+  ]
+ },
+ {
+  "family": "SK_2_10",
+  "dealer": "roni",
+  "slot": 10,
+  "name": "Enchanter",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Enchanter",
+  "tier": 3,
+  "race": "Elf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 5,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_2_10_1",
+   "SK_2_10_2",
+   "SK_2_10_3",
+   "SK_2_10_4",
+   "SK_2_10_5"
+  ]
+ },
+ {
+  "family": "SK_2_11",
+  "dealer": "roni",
+  "slot": 11,
+  "name": "Alchemist",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Alchemist",
+  "tier": 3,
+  "race": "Elf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_2_11_1",
+   "SK_2_11_2",
+   "SK_2_11_3",
+   "SK_2_11_4",
+   "SK_2_11_5",
+   "SK_2_11_6"
+  ]
+ },
+ {
+  "family": "SK_2_12",
+  "dealer": "roni",
+  "slot": 12,
+  "name": "Swordmaster",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Swordmaster",
+  "tier": 4,
+  "race": "Elf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 5,
+  "health": 7,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_2_12_1",
+   "SK_2_12_2",
+   "SK_2_12_3",
+   "SK_2_12_4",
+   "SK_2_12_5"
+  ]
+ },
+ {
+  "family": "SK_2_13",
+  "dealer": "roni",
+  "slot": 13,
+  "name": "Everglow",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Everglow",
+  "tier": 4,
+  "race": "Elf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 4,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_2_13_1",
+   "SK_2_13_2",
+   "SK_2_13_3",
+   "SK_2_13_4",
+   "SK_2_13_5",
+   "SK_2_13_6",
+   "SK_2_13_7"
+  ]
+ },
+ {
+  "family": "SK_2_14",
+  "dealer": "roni",
+  "slot": 14,
+  "name": "Melody",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Melody",
+  "tier": 4,
+  "race": "Elf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 6,
+  "health": 5,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_2_14_1",
+   "SK_2_14_2",
+   "SK_2_14_3",
+   "SK_2_14_4",
+   "SK_2_14_5"
+  ]
+ },
+ {
+  "family": "SK_2_15",
+  "dealer": "roni",
+  "slot": 15,
+  "name": "Aeris",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Aeris",
+  "tier": 4,
+  "race": "Elf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 8,
+  "health": 4,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_2_15_1",
+   "SK_2_15_2",
+   "SK_2_15_3",
+   "SK_2_15_4",
+   "SK_2_15_5",
+   "SK_2_15_6"
+  ]
+ },
+ {
+  "family": "SK_2_16",
+  "dealer": "roni",
+  "slot": 16,
+  "name": "Stag",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Stag",
+  "tier": 5,
+  "race": "Elf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 8,
+  "health": 8,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_2_16_1",
+   "SK_2_16_2",
+   "SK_2_16_3",
+   "SK_2_16_4",
+   "SK_2_16_5"
+  ]
+ },
+ {
+  "family": "SK_2_17",
+  "dealer": "roni",
+  "slot": 17,
+  "name": "Faelan",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Faelan",
+  "tier": 5,
+  "race": "Elf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 7,
+  "health": 9,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_2_17_1",
+   "SK_2_17_2",
+   "SK_2_17_3",
+   "SK_2_17_4",
+   "SK_2_17_5",
+   "SK_2_17_6"
+  ]
+ },
+ {
+  "family": "SK_2_18",
+  "dealer": "roni",
+  "slot": 18,
+  "name": "Caedrel",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Caedrel",
+  "tier": 5,
+  "race": "Elf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 10,
+  "health": 8,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_2_18_1",
+   "SK_2_18_2",
+   "SK_2_18_3",
+   "SK_2_18_4",
+   "SK_2_18_5",
+   "SK_2_18_6",
+   "SK_2_18_7",
+   "SK_2_18_8"
+  ]
+ },
+ {
+  "family": "SK_2_19",
+  "dealer": "roni",
+  "slot": 19,
+  "name": "Weaver",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Weaver",
+  "tier": 5,
+  "race": "Elf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 5,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_2_19_1",
+   "SK_2_19_2",
+   "SK_2_19_3",
+   "SK_2_19_4",
+   "SK_2_19_5"
+  ]
+ },
+ {
+  "family": "SK_2_20",
+  "dealer": "roni",
+  "slot": 20,
+  "name": "Archivist",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Archivist",
+  "tier": 5,
+  "race": "Elf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 6,
+  "health": 6,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_2_20_1",
+   "SK_2_20_2",
+   "SK_2_20_3",
+   "SK_2_20_4",
+   "SK_2_20_5",
+   "SK_2_20_6",
+   "SK_2_20_7"
+  ]
+ },
+ {
+  "family": "SK_2_21",
+  "dealer": "roni",
+  "slot": 21,
+  "name": "Faekin Ambassador",
+  "nameSource": "wiki-common-words",
+  "communityName": null,
+  "tier": 1,
+  "race": "Elf",
+  "isToken": true,
+  "inPool": false,
+  "attack": 2,
+  "health": 2,
+  "rarities": [
+   "Rare"
+  ],
+  "versions": [
+   "SK_2_21_1"
+  ]
+ },
+ {
+  "family": "SK_3_1",
+  "dealer": "jingle_jack",
+  "slot": 1,
+  "name": "Dogsitter",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Dogsitter",
+  "tier": 1,
+  "race": "Neutral",
+  "isToken": false,
+  "inPool": true,
+  "attack": 1,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_3_1_1",
+   "SK_3_1_2",
+   "SK_3_1_3",
+   "SK_3_1_4",
+   "SK_3_1_5"
+  ]
+ },
+ {
+  "family": "SK_3_2",
+  "dealer": "jingle_jack",
+  "slot": 2,
+  "name": "Coinflipper",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Coinflipper",
+  "tier": 1,
+  "race": "Neutral",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_3_2_1",
+   "SK_3_2_2",
+   "SK_3_2_3",
+   "SK_3_2_4",
+   "SK_3_2_5"
+  ]
+ },
+ {
+  "family": "SK_3_3",
+  "dealer": "jingle_jack",
+  "slot": 3,
+  "name": "Fellow",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Fellow",
+  "tier": 1,
+  "race": "Neutral",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_3_3_1",
+   "SK_3_3_2",
+   "SK_3_3_3",
+   "SK_3_3_4",
+   "SK_3_3_5"
+  ]
+ },
+ {
+  "family": "SK_3_4",
+  "dealer": "jingle_jack",
+  "slot": 4,
+  "name": "Recruit",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Recruit",
+  "tier": 2,
+  "race": "Neutral",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 5,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_3_4_1",
+   "SK_3_4_2",
+   "SK_3_4_3",
+   "SK_3_4_4",
+   "SK_3_4_5"
+  ]
+ },
+ {
+  "family": "SK_3_5",
+  "dealer": "jingle_jack",
+  "slot": 5,
+  "name": "Battle Caster",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Battle Caster",
+  "tier": 2,
+  "race": "Neutral",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_3_5_1",
+   "SK_3_5_2",
+   "SK_3_5_3",
+   "SK_3_5_4",
+   "SK_3_5_5"
+  ]
+ },
+ {
+  "family": "SK_3_6",
+  "dealer": "jingle_jack",
+  "slot": 6,
+  "name": "Son",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Son",
+  "tier": 2,
+  "race": "Neutral",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_3_6_1",
+   "SK_3_6_2",
+   "SK_3_6_3",
+   "SK_3_6_4",
+   "SK_3_6_5",
+   "SK_3_6_6"
+  ]
+ },
+ {
+  "family": "SK_3_7",
+  "dealer": "jingle_jack",
+  "slot": 7,
+  "name": "Trader",
+  "nameSource": "planner-famName",
+  "communityName": "Trader",
+  "tier": 2,
+  "race": "Neutral",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_3_7_1",
+   "SK_3_7_2",
+   "SK_3_7_3",
+   "SK_3_7_4",
+   "SK_3_7_5"
+  ]
+ },
+ {
+  "family": "SK_3_8",
+  "dealer": "jingle_jack",
+  "slot": 8,
+  "name": "Lora Craft",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Lora Craft",
+  "tier": 3,
+  "race": "Neutral",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 5,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_3_8_1",
+   "SK_3_8_2",
+   "SK_3_8_3",
+   "SK_3_8_4",
+   "SK_3_8_5"
+  ]
+ },
+ {
+  "family": "SK_3_9",
+  "dealer": "jingle_jack",
+  "slot": 9,
+  "name": "Noble",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Noble",
+  "tier": 3,
+  "race": "Neutral",
+  "isToken": false,
+  "inPool": true,
+  "attack": 5,
+  "health": 5,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_3_9_1",
+   "SK_3_9_2",
+   "SK_3_9_3",
+   "SK_3_9_4",
+   "SK_3_9_5"
+  ]
+ },
+ {
+  "family": "SK_3_10",
+  "dealer": "jingle_jack",
+  "slot": 10,
+  "name": "Squire",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Squire",
+  "tier": 3,
+  "race": "Neutral",
+  "isToken": false,
+  "inPool": true,
+  "attack": 5,
+  "health": 5,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_3_10_1",
+   "SK_3_10_2",
+   "SK_3_10_3",
+   "SK_3_10_4",
+   "SK_3_10_5",
+   "SK_3_10_6"
+  ]
+ },
+ {
+  "family": "SK_3_11",
+  "dealer": "jingle_jack",
+  "slot": 11,
+  "name": "Getova",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Getova",
+  "tier": 3,
+  "race": "Neutral",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 4,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_3_11_1",
+   "SK_3_11_2",
+   "SK_3_11_3",
+   "SK_3_11_4",
+   "SK_3_11_5"
+  ]
+ },
+ {
+  "family": "SK_3_12",
+  "dealer": "jingle_jack",
+  "slot": 12,
+  "name": "Gilded",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Gilded",
+  "tier": 4,
+  "race": "Neutral",
+  "isToken": false,
+  "inPool": true,
+  "attack": 5,
+  "health": 7,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_3_12_1",
+   "SK_3_12_2",
+   "SK_3_12_3",
+   "SK_3_12_4",
+   "SK_3_12_5"
+  ]
+ },
+ {
+  "family": "SK_3_13",
+  "dealer": "jingle_jack",
+  "slot": 13,
+  "name": "Couple",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Couple",
+  "tier": 4,
+  "race": "Neutral",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 5,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_3_13_1",
+   "SK_3_13_2",
+   "SK_3_13_3",
+   "SK_3_13_4",
+   "SK_3_13_5"
+  ]
+ },
+ {
+  "family": "SK_3_14",
+  "dealer": "jingle_jack",
+  "slot": 14,
+  "name": "Unity",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Unity",
+  "tier": 4,
+  "race": "Neutral",
+  "isToken": false,
+  "inPool": true,
+  "attack": 6,
+  "health": 6,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_3_14_1",
+   "SK_3_14_2",
+   "SK_3_14_3",
+   "SK_3_14_4",
+   "SK_3_14_5"
+  ]
+ },
+ {
+  "family": "SK_3_15",
+  "dealer": "jingle_jack",
+  "slot": 15,
+  "name": "Joke",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Joke",
+  "tier": 4,
+  "race": "Neutral",
+  "isToken": false,
+  "inPool": true,
+  "attack": 8,
+  "health": 4,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_3_15_1",
+   "SK_3_15_2",
+   "SK_3_15_3",
+   "SK_3_15_4",
+   "SK_3_15_5"
+  ]
+ },
+ {
+  "family": "SK_3_16",
+  "dealer": "jingle_jack",
+  "slot": 16,
+  "name": "Shapeshifter",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Shapeshifter",
+  "tier": 5,
+  "race": "Neutral",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 4,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_3_16_1",
+   "SK_3_16_2",
+   "SK_3_16_3",
+   "SK_3_16_4",
+   "SK_3_16_5"
+  ]
+ },
+ {
+  "family": "SK_3_17",
+  "dealer": "jingle_jack",
+  "slot": 17,
+  "name": "Bjorn",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Bjorn",
+  "tier": 5,
+  "race": "Neutral",
+  "isToken": false,
+  "inPool": true,
+  "attack": 12,
+  "health": 4,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_3_17_1",
+   "SK_3_17_2",
+   "SK_3_17_3",
+   "SK_3_17_4",
+   "SK_3_17_5",
+   "SK_3_17_6"
+  ]
+ },
+ {
+  "family": "SK_3_18",
+  "dealer": "jingle_jack",
+  "slot": 18,
+  "name": "Shakka",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Shakka",
+  "tier": 5,
+  "race": "Neutral",
+  "isToken": false,
+  "inPool": true,
+  "attack": 10,
+  "health": 7,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_3_18_1",
+   "SK_3_18_2",
+   "SK_3_18_3",
+   "SK_3_18_4",
+   "SK_3_18_5"
+  ]
+ },
+ {
+  "family": "SK_3_19",
+  "dealer": "jingle_jack",
+  "slot": 19,
+  "name": "Shay",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Shay",
+  "tier": 5,
+  "race": "Neutral",
+  "isToken": false,
+  "inPool": true,
+  "attack": 9,
+  "health": 2,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_3_19_1",
+   "SK_3_19_2",
+   "SK_3_19_3",
+   "SK_3_19_4",
+   "SK_3_19_5"
+  ]
+ },
+ {
+  "family": "SK_3_20",
+  "dealer": "jingle_jack",
+  "slot": 20,
+  "name": "Death Metal",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Death Metal",
+  "tier": 5,
+  "race": "Neutral",
+  "isToken": false,
+  "inPool": true,
+  "attack": 8,
+  "health": 5,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_3_20_1",
+   "SK_3_20_2",
+   "SK_3_20_3",
+   "SK_3_20_4",
+   "SK_3_20_5"
+  ]
+ },
+ {
+  "family": "SK_3_21",
+  "dealer": "jingle_jack",
+  "slot": 21,
+  "name": "Doggo",
+  "nameSource": "wiki-common-words",
+  "communityName": null,
+  "tier": 1,
+  "race": "Neutral",
+  "isToken": true,
+  "inPool": false,
+  "attack": 1,
+  "health": 1,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_3_21_1",
+   "SK_3_21_2",
+   "SK_3_21_3",
+   "SK_3_21_4",
+   "SK_3_21_5"
+  ]
+ },
+ {
+  "family": "SK_3_22",
+  "dealer": "jingle_jack",
+  "slot": 22,
+  "name": "Warhorse",
+  "nameSource": "wiki-common-words",
+  "communityName": null,
+  "tier": 3,
+  "race": "Neutral",
+  "isToken": true,
+  "inPool": false,
+  "attack": 2,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_3_22_1",
+   "SK_3_22_2",
+   "SK_3_22_3",
+   "SK_3_22_4",
+   "SK_3_22_5"
+  ]
+ },
+ {
+  "family": "SK_4_1",
+  "dealer": "fiddle",
+  "slot": 1,
+  "name": "Heckler",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Heckler",
+  "tier": 1,
+  "race": "Goblin",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_4_1_1",
+   "SK_4_1_2",
+   "SK_4_1_3",
+   "SK_4_1_4",
+   "SK_4_1_5"
+  ]
+ },
+ {
+  "family": "SK_4_2",
+  "dealer": "fiddle",
+  "slot": 2,
+  "name": "Guzzler",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Guzzler",
+  "tier": 1,
+  "race": "Goblin",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 1,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_4_2_1",
+   "SK_4_2_2",
+   "SK_4_2_3",
+   "SK_4_2_4"
+  ]
+ },
+ {
+  "family": "SK_4_3",
+  "dealer": "fiddle",
+  "slot": 3,
+  "name": "Rigger",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Rigger",
+  "tier": 1,
+  "race": "Goblin",
+  "isToken": false,
+  "inPool": true,
+  "attack": 1,
+  "health": 1,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_4_3_1",
+   "SK_4_3_2",
+   "SK_4_3_3",
+   "SK_4_3_4",
+   "SK_4_3_5"
+  ]
+ },
+ {
+  "family": "SK_4_4",
+  "dealer": "fiddle",
+  "slot": 4,
+  "name": "Dangler",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Dangler",
+  "tier": 2,
+  "race": "Goblin",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_4_4_1",
+   "SK_4_4_2",
+   "SK_4_4_3",
+   "SK_4_4_4"
+  ]
+ },
+ {
+  "family": "SK_4_5",
+  "dealer": "fiddle",
+  "slot": 5,
+  "name": "Haggler",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Haggler",
+  "tier": 2,
+  "race": "Goblin",
+  "isToken": false,
+  "inPool": true,
+  "attack": 1,
+  "health": 1,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_4_5_1",
+   "SK_4_5_2",
+   "SK_4_5_3",
+   "SK_4_5_4"
+  ]
+ },
+ {
+  "family": "SK_4_6",
+  "dealer": "fiddle",
+  "slot": 6,
+  "name": "Stinker",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Stinker",
+  "tier": 2,
+  "race": "Goblin",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_4_6_1",
+   "SK_4_6_2",
+   "SK_4_6_3",
+   "SK_4_6_4",
+   "SK_4_6_5"
+  ]
+ },
+ {
+  "family": "SK_4_7",
+  "dealer": "fiddle",
+  "slot": 7,
+  "name": "Scavenger",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Scavenger",
+  "tier": 2,
+  "race": "Goblin",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 1,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_4_7_1",
+   "SK_4_7_2",
+   "SK_4_7_3",
+   "SK_4_7_4",
+   "SK_4_7_5"
+  ]
+ },
+ {
+  "family": "SK_4_8",
+  "dealer": "fiddle",
+  "slot": 8,
+  "name": "Madcapper",
+  "nameSource": "planner-famName",
+  "communityName": "Madcapper",
+  "tier": 3,
+  "race": "Goblin",
+  "isToken": false,
+  "inPool": true,
+  "attack": 5,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_4_8_1",
+   "SK_4_8_2",
+   "SK_4_8_3",
+   "SK_4_8_4",
+   "SK_4_8_5"
+  ]
+ },
+ {
+  "family": "SK_4_9",
+  "dealer": "fiddle",
+  "slot": 9,
+  "name": "Straggler",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Straggler",
+  "tier": 3,
+  "race": "Goblin",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 4,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_4_9_1",
+   "SK_4_9_2",
+   "SK_4_9_3",
+   "SK_4_9_4",
+   "SK_4_9_5",
+   "SK_4_9_6"
+  ]
+ },
+ {
+  "family": "SK_4_10",
+  "dealer": "fiddle",
+  "slot": 10,
+  "name": "Sapper",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Sapper",
+  "tier": 3,
+  "race": "Goblin",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_4_10_1",
+   "SK_4_10_2",
+   "SK_4_10_3",
+   "SK_4_10_4",
+   "SK_4_10_5"
+  ]
+ },
+ {
+  "family": "SK_4_11",
+  "dealer": "fiddle",
+  "slot": 11,
+  "name": "Shroomer",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Shroomer",
+  "tier": 3,
+  "race": "Goblin",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_4_11_1",
+   "SK_4_11_2",
+   "SK_4_11_3",
+   "SK_4_11_4"
+  ]
+ },
+ {
+  "family": "SK_4_12",
+  "dealer": "fiddle",
+  "slot": 12,
+  "name": "Dodo",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Dodo",
+  "tier": 5,
+  "race": "Goblin",
+  "isToken": false,
+  "inPool": true,
+  "attack": 10,
+  "health": 5,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_4_12_1",
+   "SK_4_12_2",
+   "SK_4_12_3",
+   "SK_4_12_4",
+   "SK_4_12_5",
+   "SK_4_12_6"
+  ]
+ },
+ {
+  "family": "SK_4_13",
+  "dealer": "fiddle",
+  "slot": 13,
+  "name": "Duo",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Duo",
+  "tier": 4,
+  "race": "Goblin",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 8,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_4_13_1",
+   "SK_4_13_2",
+   "SK_4_13_3",
+   "SK_4_13_4",
+   "SK_4_13_5"
+  ]
+ },
+ {
+  "family": "SK_4_14",
+  "dealer": "fiddle",
+  "slot": 14,
+  "name": "Glowcap",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Glowcap",
+  "tier": 4,
+  "race": "Goblin",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 4,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_4_14_1",
+   "SK_4_14_2",
+   "SK_4_14_3",
+   "SK_4_14_4",
+   "SK_4_14_5"
+  ]
+ },
+ {
+  "family": "SK_4_15",
+  "dealer": "fiddle",
+  "slot": 15,
+  "name": "Trickster",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Trickster",
+  "tier": 4,
+  "race": "Goblin",
+  "isToken": false,
+  "inPool": true,
+  "attack": 6,
+  "health": 5,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_4_15_1",
+   "SK_4_15_2",
+   "SK_4_15_3",
+   "SK_4_15_4"
+  ]
+ },
+ {
+  "family": "SK_4_16",
+  "dealer": "fiddle",
+  "slot": 16,
+  "name": "Outrider",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Outrider",
+  "tier": 5,
+  "race": "Goblin",
+  "isToken": false,
+  "inPool": true,
+  "attack": 6,
+  "health": 6,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_4_16_1",
+   "SK_4_16_2",
+   "SK_4_16_3",
+   "SK_4_16_4",
+   "SK_4_16_5",
+   "SK_4_16_6"
+  ]
+ },
+ {
+  "family": "SK_4_17",
+  "dealer": "fiddle",
+  "slot": 17,
+  "name": "Megashroom",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Megashroom",
+  "tier": 5,
+  "race": "Goblin",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 12,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_4_17_1",
+   "SK_4_17_2",
+   "SK_4_17_3",
+   "SK_4_17_4",
+   "SK_4_17_5",
+   "SK_4_17_6"
+  ]
+ },
+ {
+  "family": "SK_4_18",
+  "dealer": "fiddle",
+  "slot": 18,
+  "name": "Pranksters",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Pranksters",
+  "tier": 5,
+  "race": "Goblin",
+  "isToken": false,
+  "inPool": true,
+  "attack": 7,
+  "health": 10,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_4_18_1",
+   "SK_4_18_2",
+   "SK_4_18_3",
+   "SK_4_18_4",
+   "SK_4_18_5",
+   "SK_4_18_6"
+  ]
+ },
+ {
+  "family": "SK_4_19",
+  "dealer": "fiddle",
+  "slot": 19,
+  "name": "Fumigator",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Fumigator",
+  "tier": 5,
+  "race": "Goblin",
+  "isToken": false,
+  "inPool": true,
+  "attack": 8,
+  "health": 8,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_4_19_1",
+   "SK_4_19_2",
+   "SK_4_19_3",
+   "SK_4_19_4",
+   "SK_4_19_5",
+   "SK_4_19_6",
+   "SK_4_19_7"
+  ]
+ },
+ {
+  "family": "SK_4_20",
+  "dealer": "fiddle",
+  "slot": 20,
+  "name": "Convoy",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Convoy",
+  "tier": 4,
+  "race": "Goblin",
+  "isToken": false,
+  "inPool": true,
+  "attack": 7,
+  "health": 3,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_4_20_1",
+   "SK_4_20_2",
+   "SK_4_20_3",
+   "SK_4_20_4"
+  ]
+ },
+ {
+  "family": "SK_4_21",
+  "dealer": "fiddle",
+  "slot": 21,
+  "name": "Batter-Bruised Sweeper",
+  "nameSource": "wiki-common-words",
+  "communityName": null,
+  "tier": 1,
+  "race": "Goblin",
+  "isToken": true,
+  "inPool": true,
+  "attack": 1,
+  "health": 1,
+  "rarities": [
+   "Rare"
+  ],
+  "versions": [
+   "SK_4_21_1"
+  ]
+ },
+ {
+  "family": "SK_5_1",
+  "dealer": "brimlet",
+  "slot": 1,
+  "name": "Devilkin",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Devilkin",
+  "tier": 1,
+  "race": "Demon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_5_1_1",
+   "SK_5_1_2",
+   "SK_5_1_3",
+   "SK_5_1_4",
+   "SK_5_1_5"
+  ]
+ },
+ {
+  "family": "SK_5_2",
+  "dealer": "brimlet",
+  "slot": 2,
+  "name": "Crawler",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Crawler",
+  "tier": 1,
+  "race": "Demon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 0,
+  "health": 1,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_5_2_1",
+   "SK_5_2_2",
+   "SK_5_2_3",
+   "SK_5_2_4",
+   "SK_5_2_5"
+  ]
+ },
+ {
+  "family": "SK_5_3",
+  "dealer": "brimlet",
+  "slot": 3,
+  "name": "Mimic",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Mimic",
+  "tier": 1,
+  "race": "Demon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_5_3_1",
+   "SK_5_3_2",
+   "SK_5_3_3",
+   "SK_5_3_4",
+   "SK_5_3_5"
+  ]
+ },
+ {
+  "family": "SK_5_4",
+  "dealer": "brimlet",
+  "slot": 4,
+  "name": "Hollowed",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Hollowed",
+  "tier": 2,
+  "race": "Demon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 4,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_5_4_1",
+   "SK_5_4_2",
+   "SK_5_4_3",
+   "SK_5_4_4",
+   "SK_5_4_5",
+   "SK_5_4_6"
+  ]
+ },
+ {
+  "family": "SK_5_5",
+  "dealer": "brimlet",
+  "slot": 5,
+  "name": "Imp Poster",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Imp Poster",
+  "tier": 2,
+  "race": "Demon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_5_5_1",
+   "SK_5_5_2",
+   "SK_5_5_3",
+   "SK_5_5_4",
+   "SK_5_5_5",
+   "SK_5_5_6"
+  ]
+ },
+ {
+  "family": "SK_5_6",
+  "dealer": "brimlet",
+  "slot": 6,
+  "name": "Invoker",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Invoker",
+  "tier": 2,
+  "race": "Demon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_5_6_1",
+   "SK_5_6_2",
+   "SK_5_6_3",
+   "SK_5_6_4",
+   "SK_5_6_5"
+  ]
+ },
+ {
+  "family": "SK_5_7",
+  "dealer": "brimlet",
+  "slot": 7,
+  "name": "Hellspawn",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Hellspawn",
+  "tier": 2,
+  "race": "Demon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 4,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_5_7_1",
+   "SK_5_7_2",
+   "SK_5_7_3",
+   "SK_5_7_4",
+   "SK_5_7_5",
+   "SK_5_7_6"
+  ]
+ },
+ {
+  "family": "SK_5_8",
+  "dealer": "brimlet",
+  "slot": 8,
+  "name": "Demonologist",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Demonologist",
+  "tier": 3,
+  "race": "Demon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 5,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_5_8_1",
+   "SK_5_8_2",
+   "SK_5_8_3",
+   "SK_5_8_4",
+   "SK_5_8_5"
+  ]
+ },
+ {
+  "family": "SK_5_9",
+  "dealer": "brimlet",
+  "slot": 9,
+  "name": "Hell Bloom",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Hell Bloom",
+  "tier": 3,
+  "race": "Demon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_5_9_1",
+   "SK_5_9_2",
+   "SK_5_9_3",
+   "SK_5_9_4",
+   "SK_5_9_5",
+   "SK_5_9_6",
+   "SK_5_9_7"
+  ]
+ },
+ {
+  "family": "SK_5_10",
+  "dealer": "brimlet",
+  "slot": 10,
+  "name": "Gargoyle",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Gargoyle",
+  "tier": 3,
+  "race": "Demon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 6,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_5_10_1",
+   "SK_5_10_2",
+   "SK_5_10_3",
+   "SK_5_10_4",
+   "SK_5_10_5"
+  ]
+ },
+ {
+  "family": "SK_5_11",
+  "dealer": "brimlet",
+  "slot": 11,
+  "name": "Bullish",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Bullish",
+  "tier": 3,
+  "race": "Demon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 4,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_5_11_1",
+   "SK_5_11_2",
+   "SK_5_11_3",
+   "SK_5_11_4",
+   "SK_5_11_5",
+   "SK_5_11_6"
+  ]
+ },
+ {
+  "family": "SK_5_12",
+  "dealer": "brimlet",
+  "slot": 12,
+  "name": "Hellspawn Vanguard",
+  "nameSource": "planner-famName (disambiguation)",
+  "communityName": "Hellspawn Vanguard",
+  "tier": 4,
+  "race": "Demon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 6,
+  "health": 4,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_5_12_1",
+   "SK_5_12_2",
+   "SK_5_12_3",
+   "SK_5_12_4",
+   "SK_5_12_5",
+   "SK_5_12_6",
+   "SK_5_12_7"
+  ]
+ },
+ {
+  "family": "SK_5_13",
+  "dealer": "brimlet",
+  "slot": 13,
+  "name": "Chainbreaker",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Chainbreaker",
+  "tier": 4,
+  "race": "Demon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 6,
+  "health": 5,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_5_13_1",
+   "SK_5_13_2",
+   "SK_5_13_3",
+   "SK_5_13_4",
+   "SK_5_13_5",
+   "SK_5_13_6"
+  ]
+ },
+ {
+  "family": "SK_5_14",
+  "dealer": "brimlet",
+  "slot": 14,
+  "name": "Cerberus",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Cerberus",
+  "tier": 4,
+  "race": "Demon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 4,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_5_14_1",
+   "SK_5_14_2",
+   "SK_5_14_3",
+   "SK_5_14_4",
+   "SK_5_14_5"
+  ]
+ },
+ {
+  "family": "SK_5_15",
+  "dealer": "brimlet",
+  "slot": 15,
+  "name": "Doomsayer",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Doomsayer",
+  "tier": 4,
+  "race": "Demon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 4,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_5_15_1",
+   "SK_5_15_2",
+   "SK_5_15_3",
+   "SK_5_15_4",
+   "SK_5_15_5",
+   "SK_5_15_6"
+  ]
+ },
+ {
+  "family": "SK_5_16",
+  "dealer": "brimlet",
+  "slot": 16,
+  "name": "Balrock",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Balrock",
+  "tier": 5,
+  "race": "Demon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 5,
+  "health": 8,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_5_16_1",
+   "SK_5_16_2",
+   "SK_5_16_3",
+   "SK_5_16_4",
+   "SK_5_16_5",
+   "SK_5_16_6"
+  ]
+ },
+ {
+  "family": "SK_5_17",
+  "dealer": "brimlet",
+  "slot": 17,
+  "name": "Gorgon Zola",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Gorgon Zola",
+  "tier": 5,
+  "race": "Demon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 9,
+  "health": 6,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_5_17_1",
+   "SK_5_17_2",
+   "SK_5_17_3",
+   "SK_5_17_4",
+   "SK_5_17_5",
+   "SK_5_17_6"
+  ]
+ },
+ {
+  "family": "SK_5_18",
+  "dealer": "brimlet",
+  "slot": 18,
+  "name": "Wrath",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Wrath",
+  "tier": 5,
+  "race": "Demon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 5,
+  "health": 5,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_5_18_1",
+   "SK_5_18_2",
+   "SK_5_18_3",
+   "SK_5_18_4",
+   "SK_5_18_5",
+   "SK_5_18_6",
+   "SK_5_18_7"
+  ]
+ },
+ {
+  "family": "SK_5_19",
+  "dealer": "brimlet",
+  "slot": 19,
+  "name": "Soulflame",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Soulflame",
+  "tier": 5,
+  "race": "Demon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 11,
+  "health": 6,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_5_19_1",
+   "SK_5_19_2",
+   "SK_5_19_3",
+   "SK_5_19_4",
+   "SK_5_19_5",
+   "SK_5_19_6",
+   "SK_5_19_7"
+  ]
+ },
+ {
+  "family": "SK_5_20",
+  "dealer": "brimlet",
+  "slot": 20,
+  "name": "Lucifair",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Lucifair",
+  "tier": 5,
+  "race": "Demon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 7,
+  "health": 4,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_5_20_1",
+   "SK_5_20_2",
+   "SK_5_20_3",
+   "SK_5_20_4",
+   "SK_5_20_5",
+   "SK_5_20_6"
+  ]
+ },
+ {
+  "family": "SK_5_21",
+  "dealer": "brimlet",
+  "slot": 21,
+  "name": "Graham",
+  "nameSource": "wiki-common-words",
+  "communityName": null,
+  "tier": 1,
+  "race": "Demon",
+  "isToken": true,
+  "inPool": false,
+  "attack": 0,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_5_21_1",
+   "SK_5_21_2",
+   "SK_5_21_3",
+   "SK_5_21_4",
+   "SK_5_21_5"
+  ]
+ },
+ {
+  "family": "SK_7_1",
+  "dealer": "saya",
+  "slot": 1,
+  "name": "Shade",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Shade",
+  "tier": 1,
+  "race": "Ninja",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 1,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_7_1_1",
+   "SK_7_1_2",
+   "SK_7_1_3",
+   "SK_7_1_4",
+   "SK_7_1_5"
+  ]
+ },
+ {
+  "family": "SK_7_2",
+  "dealer": "saya",
+  "slot": 2,
+  "name": "Straw Hat",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Straw Hat",
+  "tier": 1,
+  "race": "Ninja",
+  "isToken": false,
+  "inPool": true,
+  "attack": 1,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_7_2_1",
+   "SK_7_2_2",
+   "SK_7_2_3",
+   "SK_7_2_4",
+   "SK_7_2_5"
+  ]
+ },
+ {
+  "family": "SK_7_3",
+  "dealer": "saya",
+  "slot": 3,
+  "name": "Purr-Fect",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Purr-Fect",
+  "tier": 1,
+  "race": "Ninja",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 1,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_7_3_1",
+   "SK_7_3_2",
+   "SK_7_3_3",
+   "SK_7_3_4",
+   "SK_7_3_5"
+  ]
+ },
+ {
+  "family": "SK_7_4",
+  "dealer": "saya",
+  "slot": 4,
+  "name": "Phantom",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Phantom",
+  "tier": 2,
+  "race": "Ninja",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 4,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_7_4_1",
+   "SK_7_4_2",
+   "SK_7_4_3",
+   "SK_7_4_4",
+   "SK_7_4_5"
+  ]
+ },
+ {
+  "family": "SK_7_5",
+  "dealer": "saya",
+  "slot": 5,
+  "name": "She-Nobi",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "She-Nobi",
+  "tier": 2,
+  "race": "Ninja",
+  "isToken": false,
+  "inPool": true,
+  "attack": 1,
+  "health": 1,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_7_5_1",
+   "SK_7_5_2",
+   "SK_7_5_3",
+   "SK_7_5_4",
+   "SK_7_5_5"
+  ]
+ },
+ {
+  "family": "SK_7_6",
+  "dealer": "saya",
+  "slot": 6,
+  "name": "Waylayer",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Waylayer",
+  "tier": 2,
+  "race": "Ninja",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 1,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_7_6_1",
+   "SK_7_6_2",
+   "SK_7_6_3",
+   "SK_7_6_4",
+   "SK_7_6_5"
+  ]
+ },
+ {
+  "family": "SK_7_7",
+  "dealer": "saya",
+  "slot": 7,
+  "name": "Zen",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Zen",
+  "tier": 2,
+  "race": "Ninja",
+  "isToken": false,
+  "inPool": true,
+  "attack": 1,
+  "health": 4,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_7_7_1",
+   "SK_7_7_2",
+   "SK_7_7_3",
+   "SK_7_7_4",
+   "SK_7_7_5"
+  ]
+ },
+ {
+  "family": "SK_7_8",
+  "dealer": "saya",
+  "slot": 8,
+  "name": "Kabukiller",
+  "nameSource": "planner-famName",
+  "communityName": "Kabukiller",
+  "tier": 3,
+  "race": "Ninja",
+  "isToken": false,
+  "inPool": true,
+  "attack": 6,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_7_8_1",
+   "SK_7_8_2",
+   "SK_7_8_3",
+   "SK_7_8_4",
+   "SK_7_8_5"
+  ]
+ },
+ {
+  "family": "SK_7_9",
+  "dealer": "saya",
+  "slot": 9,
+  "name": "Ambushido",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Ambushido",
+  "tier": 3,
+  "race": "Ninja",
+  "isToken": false,
+  "inPool": true,
+  "attack": 5,
+  "health": 4,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_7_9_1",
+   "SK_7_9_2",
+   "SK_7_9_3",
+   "SK_7_9_4",
+   "SK_7_9_5",
+   "SK_7_9_6"
+  ]
+ },
+ {
+  "family": "SK_7_10",
+  "dealer": "saya",
+  "slot": 10,
+  "name": "Undercover",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Undercover",
+  "tier": 3,
+  "race": "Ninja",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_7_10_1",
+   "SK_7_10_2",
+   "SK_7_10_3",
+   "SK_7_10_4",
+   "SK_7_10_5"
+  ]
+ },
+ {
+  "family": "SK_7_11",
+  "dealer": "saya",
+  "slot": 11,
+  "name": "Shinobros",
+  "nameSource": "planner-famName",
+  "communityName": "Shinobros",
+  "tier": 3,
+  "race": "Ninja",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 5,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_7_11_1",
+   "SK_7_11_2",
+   "SK_7_11_3",
+   "SK_7_11_4",
+   "SK_7_11_5"
+  ]
+ },
+ {
+  "family": "SK_7_12",
+  "dealer": "saya",
+  "slot": 12,
+  "name": "Raijin",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Raijin",
+  "tier": 4,
+  "race": "Ninja",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 4,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_7_12_1",
+   "SK_7_12_2",
+   "SK_7_12_3",
+   "SK_7_12_4",
+   "SK_7_12_5"
+  ]
+ },
+ {
+  "family": "SK_7_13",
+  "dealer": "saya",
+  "slot": 13,
+  "name": "Oni-Chan",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Oni-Chan",
+  "tier": 4,
+  "race": "Ninja",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 8,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_7_13_1",
+   "SK_7_13_2",
+   "SK_7_13_3",
+   "SK_7_13_4",
+   "SK_7_13_5"
+  ]
+ },
+ {
+  "family": "SK_7_14",
+  "dealer": "saya",
+  "slot": 14,
+  "name": "Shuriken",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Shuriken",
+  "tier": 4,
+  "race": "Ninja",
+  "isToken": false,
+  "inPool": true,
+  "attack": 8,
+  "health": 4,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_7_14_1",
+   "SK_7_14_2",
+   "SK_7_14_3",
+   "SK_7_14_4",
+   "SK_7_14_5",
+   "SK_7_14_6"
+  ]
+ },
+ {
+  "family": "SK_7_15",
+  "dealer": "saya",
+  "slot": 15,
+  "name": "Scarlet",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Scarlet",
+  "tier": 4,
+  "race": "Ninja",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 5,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_7_15_1",
+   "SK_7_15_2",
+   "SK_7_15_3",
+   "SK_7_15_4",
+   "SK_7_15_5"
+  ]
+ },
+ {
+  "family": "SK_7_16",
+  "dealer": "saya",
+  "slot": 16,
+  "name": "Nightclaw",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Nightclaw",
+  "tier": 5,
+  "race": "Ninja",
+  "isToken": false,
+  "inPool": true,
+  "attack": 5,
+  "health": 8,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_7_16_1",
+   "SK_7_16_2",
+   "SK_7_16_3",
+   "SK_7_16_4",
+   "SK_7_16_5"
+  ]
+ },
+ {
+  "family": "SK_7_17",
+  "dealer": "saya",
+  "slot": 17,
+  "name": "Shadybunny",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Shadybunny",
+  "tier": 5,
+  "race": "Ninja",
+  "isToken": false,
+  "inPool": true,
+  "attack": 10,
+  "health": 4,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_7_17_1",
+   "SK_7_17_2",
+   "SK_7_17_3",
+   "SK_7_17_4",
+   "SK_7_17_5",
+   "SK_7_17_6",
+   "SK_7_17_7"
+  ]
+ },
+ {
+  "family": "SK_7_18",
+  "dealer": "saya",
+  "slot": 18,
+  "name": "Saya's",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Saya's",
+  "tier": 5,
+  "race": "Ninja",
+  "isToken": false,
+  "inPool": true,
+  "attack": 12,
+  "health": 6,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_7_18_1",
+   "SK_7_18_2",
+   "SK_7_18_3",
+   "SK_7_18_4",
+   "SK_7_18_5",
+   "SK_7_18_6",
+   "SK_7_18_7"
+  ]
+ },
+ {
+  "family": "SK_7_19",
+  "dealer": "saya",
+  "slot": 19,
+  "name": "Kunoichi",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Kunoichi",
+  "tier": 5,
+  "race": "Ninja",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 3,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_7_19_1",
+   "SK_7_19_2",
+   "SK_7_19_3",
+   "SK_7_19_4",
+   "SK_7_19_5"
+  ]
+ },
+ {
+  "family": "SK_7_20",
+  "dealer": "saya",
+  "slot": 20,
+  "name": "Tekko",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Tekko",
+  "tier": 5,
+  "race": "Ninja",
+  "isToken": false,
+  "inPool": true,
+  "attack": 7,
+  "health": 7,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_7_20_1",
+   "SK_7_20_2",
+   "SK_7_20_3",
+   "SK_7_20_4",
+   "SK_7_20_5",
+   "SK_7_20_6",
+   "SK_7_20_7"
+  ]
+ },
+ {
+  "family": "SK_7_21",
+  "dealer": "saya",
+  "slot": 21,
+  "name": "Personal Trainer",
+  "nameSource": "wiki-common-words",
+  "communityName": null,
+  "tier": 1,
+  "race": "Ninja",
+  "isToken": true,
+  "inPool": true,
+  "attack": 3,
+  "health": 1,
+  "rarities": [
+   "Rare"
+  ],
+  "versions": [
+   "SK_7_21_1"
+  ]
+ },
+ {
+  "family": "SK_8_1",
+  "dealer": "gorm",
+  "slot": 1,
+  "name": "Yeti Clubber",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Yeti Clubber",
+  "tier": 1,
+  "race": "Nord",
+  "isToken": false,
+  "inPool": true,
+  "attack": 1,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_8_1_1",
+   "SK_8_1_2",
+   "SK_8_1_3",
+   "SK_8_1_4",
+   "SK_8_1_5"
+  ]
+ },
+ {
+  "family": "SK_8_2",
+  "dealer": "gorm",
+  "slot": 2,
+  "name": "Mountaineer",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Mountaineer",
+  "tier": 1,
+  "race": "Nord",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_8_2_1",
+   "SK_8_2_2",
+   "SK_8_2_3",
+   "SK_8_2_4",
+   "SK_8_2_5"
+  ]
+ },
+ {
+  "family": "SK_8_3",
+  "dealer": "gorm",
+  "slot": 3,
+  "name": "Trader",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Trader",
+  "tier": 1,
+  "race": "Nord",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_8_3_1",
+   "SK_8_3_2",
+   "SK_8_3_3",
+   "SK_8_3_4",
+   "SK_8_3_5"
+  ]
+ },
+ {
+  "family": "SK_8_4",
+  "dealer": "gorm",
+  "slot": 4,
+  "name": "Wolf Gang",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Wolf Gang",
+  "tier": 2,
+  "race": "Nord",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_8_4_1",
+   "SK_8_4_2",
+   "SK_8_4_3",
+   "SK_8_4_4",
+   "SK_8_4_5"
+  ]
+ },
+ {
+  "family": "SK_8_5",
+  "dealer": "gorm",
+  "slot": 5,
+  "name": "Yaketi Yak",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Yaketi Yak",
+  "tier": 2,
+  "race": "Nord",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_8_5_1",
+   "SK_8_5_2",
+   "SK_8_5_3",
+   "SK_8_5_4",
+   "SK_8_5_5"
+  ]
+ },
+ {
+  "family": "SK_8_6",
+  "dealer": "gorm",
+  "slot": 6,
+  "name": "Yeti Munchkin",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Yeti Munchkin",
+  "tier": 2,
+  "race": "Nord",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 4,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_8_6_1",
+   "SK_8_6_2",
+   "SK_8_6_3",
+   "SK_8_6_4",
+   "SK_8_6_5"
+  ]
+ },
+ {
+  "family": "SK_8_7",
+  "dealer": "gorm",
+  "slot": 7,
+  "name": "Ice Queen",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Ice Queen",
+  "tier": 2,
+  "race": "Nord",
+  "isToken": false,
+  "inPool": true,
+  "attack": 5,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_8_7_1",
+   "SK_8_7_2",
+   "SK_8_7_3",
+   "SK_8_7_4",
+   "SK_8_7_5"
+  ]
+ },
+ {
+  "family": "SK_8_8",
+  "dealer": "gorm",
+  "slot": 8,
+  "name": "Yeti Drummer",
+  "nameSource": "planner-famName (extends wiki common words)",
+  "communityName": "Yeti Drummer",
+  "tier": 3,
+  "race": "Nord",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 5,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_8_8_1",
+   "SK_8_8_2",
+   "SK_8_8_3",
+   "SK_8_8_4",
+   "SK_8_8_5"
+  ]
+ },
+ {
+  "family": "SK_8_9",
+  "dealer": "gorm",
+  "slot": 9,
+  "name": "Testudo",
+  "nameSource": "planner-famName",
+  "communityName": "Testudo",
+  "tier": 3,
+  "race": "Nord",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 4,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_8_9_1",
+   "SK_8_9_2",
+   "SK_8_9_3",
+   "SK_8_9_4",
+   "SK_8_9_5",
+   "SK_8_9_6"
+  ]
+ },
+ {
+  "family": "SK_8_10",
+  "dealer": "gorm",
+  "slot": 10,
+  "name": "Protector",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Protector",
+  "tier": 3,
+  "race": "Nord",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 5,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_8_10_1",
+   "SK_8_10_2",
+   "SK_8_10_3",
+   "SK_8_10_4",
+   "SK_8_10_5"
+  ]
+ },
+ {
+  "family": "SK_8_11",
+  "dealer": "gorm",
+  "slot": 11,
+  "name": "Yeti Bros",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Yeti Bros",
+  "tier": 3,
+  "race": "Nord",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 6,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_8_11_1",
+   "SK_8_11_2",
+   "SK_8_11_3",
+   "SK_8_11_4",
+   "SK_8_11_5",
+   "SK_8_11_6"
+  ]
+ },
+ {
+  "family": "SK_8_12",
+  "dealer": "gorm",
+  "slot": 12,
+  "name": "Rhino",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Rhino",
+  "tier": 4,
+  "race": "Nord",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 5,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_8_12_1",
+   "SK_8_12_2",
+   "SK_8_12_3",
+   "SK_8_12_4",
+   "SK_8_12_5"
+  ]
+ },
+ {
+  "family": "SK_8_13",
+  "dealer": "gorm",
+  "slot": 13,
+  "name": "Yeti Huckster",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Yeti Huckster",
+  "tier": 4,
+  "race": "Nord",
+  "isToken": false,
+  "inPool": true,
+  "attack": 8,
+  "health": 4,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_8_13_1",
+   "SK_8_13_2",
+   "SK_8_13_3",
+   "SK_8_13_4",
+   "SK_8_13_5",
+   "SK_8_13_6",
+   "SK_8_13_7"
+  ]
+ },
+ {
+  "family": "SK_8_14",
+  "dealer": "gorm",
+  "slot": 14,
+  "name": "Cael",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Cael",
+  "tier": 4,
+  "race": "Nord",
+  "isToken": false,
+  "inPool": true,
+  "attack": 7,
+  "health": 6,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_8_14_1",
+   "SK_8_14_2",
+   "SK_8_14_3",
+   "SK_8_14_4",
+   "SK_8_14_5"
+  ]
+ },
+ {
+  "family": "SK_8_15",
+  "dealer": "gorm",
+  "slot": 15,
+  "name": "Yeti Chonker",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Yeti Chonker",
+  "tier": 4,
+  "race": "Nord",
+  "isToken": false,
+  "inPool": true,
+  "attack": 6,
+  "health": 8,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_8_15_1",
+   "SK_8_15_2",
+   "SK_8_15_3",
+   "SK_8_15_4",
+   "SK_8_15_5",
+   "SK_8_15_6"
+  ]
+ },
+ {
+  "family": "SK_8_16",
+  "dealer": "gorm",
+  "slot": 16,
+  "name": "Winter",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Winter",
+  "tier": 5,
+  "race": "Nord",
+  "isToken": false,
+  "inPool": true,
+  "attack": 10,
+  "health": 4,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_8_16_1",
+   "SK_8_16_2",
+   "SK_8_16_3",
+   "SK_8_16_4",
+   "SK_8_16_5",
+   "SK_8_16_6"
+  ]
+ },
+ {
+  "family": "SK_8_17",
+  "dealer": "gorm",
+  "slot": 17,
+  "name": "Glacial Gains",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Glacial Gains",
+  "tier": 5,
+  "race": "Nord",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 6,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_8_17_1",
+   "SK_8_17_2",
+   "SK_8_17_3",
+   "SK_8_17_4",
+   "SK_8_17_5",
+   "SK_8_17_6"
+  ]
+ },
+ {
+  "family": "SK_8_18",
+  "dealer": "gorm",
+  "slot": 18,
+  "name": "Hailwing",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Hailwing",
+  "tier": 5,
+  "race": "Nord",
+  "isToken": false,
+  "inPool": true,
+  "attack": 10,
+  "health": 7,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_8_18_1",
+   "SK_8_18_2",
+   "SK_8_18_3",
+   "SK_8_18_4",
+   "SK_8_18_5"
+  ]
+ },
+ {
+  "family": "SK_8_19",
+  "dealer": "gorm",
+  "slot": 19,
+  "name": "Mama Yeti",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Mama Yeti",
+  "tier": 5,
+  "race": "Nord",
+  "isToken": false,
+  "inPool": true,
+  "attack": 9,
+  "health": 5,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_8_19_1",
+   "SK_8_19_2",
+   "SK_8_19_3",
+   "SK_8_19_4",
+   "SK_8_19_5",
+   "SK_8_19_6",
+   "SK_8_19_7"
+  ]
+ },
+ {
+  "family": "SK_8_20",
+  "dealer": "gorm",
+  "slot": 20,
+  "name": "Yeti on the Rocks",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Yeti on the Rocks",
+  "tier": 5,
+  "race": "Nord",
+  "isToken": false,
+  "inPool": true,
+  "attack": 7,
+  "health": 11,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_8_20_1",
+   "SK_8_20_2",
+   "SK_8_20_3",
+   "SK_8_20_4",
+   "SK_8_20_5"
+  ]
+ },
+ {
+  "family": "SK_9_1",
+  "dealer": "tuck",
+  "slot": 1,
+  "name": "Buccaneer",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Buccaneer",
+  "tier": 1,
+  "race": "Pirate",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_9_1_1",
+   "SK_9_1_2",
+   "SK_9_1_3",
+   "SK_9_1_4",
+   "SK_9_1_5"
+  ]
+ },
+ {
+  "family": "SK_9_2",
+  "dealer": "tuck",
+  "slot": 2,
+  "name": "Scavenger",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Scavenger",
+  "tier": 1,
+  "race": "Pirate",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_9_2_1",
+   "SK_9_2_2",
+   "SK_9_2_3",
+   "SK_9_2_4",
+   "SK_9_2_5",
+   "SK_9_2_6"
+  ]
+ },
+ {
+  "family": "SK_9_3",
+  "dealer": "tuck",
+  "slot": 3,
+  "name": "Sinbad",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Sinbad",
+  "tier": 1,
+  "race": "Pirate",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_9_3_1",
+   "SK_9_3_2",
+   "SK_9_3_3",
+   "SK_9_3_4",
+   "SK_9_3_5"
+  ]
+ },
+ {
+  "family": "SK_9_4",
+  "dealer": "tuck",
+  "slot": 4,
+  "name": "Ezra",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Ezra",
+  "tier": 2,
+  "race": "Pirate",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 4,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_9_4_1",
+   "SK_9_4_2",
+   "SK_9_4_3",
+   "SK_9_4_4",
+   "SK_9_4_5",
+   "SK_9_4_6"
+  ]
+ },
+ {
+  "family": "SK_9_5",
+  "dealer": "tuck",
+  "slot": 5,
+  "name": "Bounty Board",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Bounty Board",
+  "tier": 2,
+  "race": "Pirate",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_9_5_1",
+   "SK_9_5_2",
+   "SK_9_5_3",
+   "SK_9_5_4",
+   "SK_9_5_5"
+  ]
+ },
+ {
+  "family": "SK_9_6",
+  "dealer": "tuck",
+  "slot": 6,
+  "name": "Carp Diem",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Carp Diem",
+  "tier": 2,
+  "race": "Pirate",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 4,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_9_6_1",
+   "SK_9_6_2",
+   "SK_9_6_3",
+   "SK_9_6_4",
+   "SK_9_6_5"
+  ]
+ },
+ {
+  "family": "SK_9_7",
+  "dealer": "tuck",
+  "slot": 7,
+  "name": "Penny",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Penny",
+  "tier": 2,
+  "race": "Pirate",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_9_7_1",
+   "SK_9_7_2",
+   "SK_9_7_3",
+   "SK_9_7_4",
+   "SK_9_7_5"
+  ]
+ },
+ {
+  "family": "SK_9_8",
+  "dealer": "tuck",
+  "slot": 8,
+  "name": "Deckhand Wrangler",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Deckhand Wrangler",
+  "tier": 3,
+  "race": "Pirate",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 5,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_9_8_1",
+   "SK_9_8_2",
+   "SK_9_8_3",
+   "SK_9_8_4",
+   "SK_9_8_5"
+  ]
+ },
+ {
+  "family": "SK_9_9",
+  "dealer": "tuck",
+  "slot": 9,
+  "name": "Bounty Hunter",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Bounty Hunter",
+  "tier": 3,
+  "race": "Pirate",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 6,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_9_9_1",
+   "SK_9_9_2",
+   "SK_9_9_3",
+   "SK_9_9_4",
+   "SK_9_9_5",
+   "SK_9_9_6",
+   "SK_9_9_7"
+  ]
+ },
+ {
+  "family": "SK_9_10",
+  "dealer": "tuck",
+  "slot": 10,
+  "name": "Dynamax",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Dynamax",
+  "tier": 3,
+  "race": "Pirate",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 4,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_9_10_1",
+   "SK_9_10_2",
+   "SK_9_10_3",
+   "SK_9_10_4",
+   "SK_9_10_5",
+   "SK_9_10_6"
+  ]
+ },
+ {
+  "family": "SK_9_11",
+  "dealer": "tuck",
+  "slot": 11,
+  "name": "Lockbeak",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Lockbeak",
+  "tier": 3,
+  "race": "Pirate",
+  "isToken": false,
+  "inPool": true,
+  "attack": 5,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_9_11_1",
+   "SK_9_11_2",
+   "SK_9_11_3",
+   "SK_9_11_4",
+   "SK_9_11_5"
+  ]
+ },
+ {
+  "family": "SK_9_12",
+  "dealer": "tuck",
+  "slot": 12,
+  "name": "Pilot",
+  "nameSource": "planner-famName",
+  "communityName": "Pilot",
+  "tier": 4,
+  "race": "Pirate",
+  "isToken": false,
+  "inPool": true,
+  "attack": 5,
+  "health": 6,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_9_12_1",
+   "SK_9_12_2",
+   "SK_9_12_3",
+   "SK_9_12_4",
+   "SK_9_12_5",
+   "SK_9_12_6"
+  ]
+ },
+ {
+  "family": "SK_9_13",
+  "dealer": "tuck",
+  "slot": 13,
+  "name": "Turncoat",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Turncoat",
+  "tier": 4,
+  "race": "Pirate",
+  "isToken": false,
+  "inPool": true,
+  "attack": 6,
+  "health": 4,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_9_13_1",
+   "SK_9_13_2",
+   "SK_9_13_3",
+   "SK_9_13_4",
+   "SK_9_13_5",
+   "SK_9_13_6"
+  ]
+ },
+ {
+  "family": "SK_9_14",
+  "dealer": "tuck",
+  "slot": 14,
+  "name": "Tidal",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Tidal",
+  "tier": 4,
+  "race": "Pirate",
+  "isToken": false,
+  "inPool": true,
+  "attack": 5,
+  "health": 7,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_9_14_1",
+   "SK_9_14_2",
+   "SK_9_14_3",
+   "SK_9_14_4",
+   "SK_9_14_5",
+   "SK_9_14_6"
+  ]
+ },
+ {
+  "family": "SK_9_15",
+  "dealer": "tuck",
+  "slot": 15,
+  "name": "Titan",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Titan",
+  "tier": 4,
+  "race": "Pirate",
+  "isToken": false,
+  "inPool": true,
+  "attack": 9,
+  "health": 3,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_9_15_1",
+   "SK_9_15_2",
+   "SK_9_15_3",
+   "SK_9_15_4",
+   "SK_9_15_5",
+   "SK_9_15_6",
+   "SK_9_15_7",
+   "SK_9_15_8"
+  ]
+ },
+ {
+  "family": "SK_9_16",
+  "dealer": "tuck",
+  "slot": 16,
+  "name": "Booty",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Booty",
+  "tier": 5,
+  "race": "Pirate",
+  "isToken": false,
+  "inPool": true,
+  "attack": 8,
+  "health": 5,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_9_16_1",
+   "SK_9_16_2",
+   "SK_9_16_3",
+   "SK_9_16_4",
+   "SK_9_16_5",
+   "SK_9_16_6",
+   "SK_9_16_7",
+   "SK_9_16_8"
+  ]
+ },
+ {
+  "family": "SK_9_17",
+  "dealer": "tuck",
+  "slot": 17,
+  "name": "Booty Bill",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Booty Bill",
+  "tier": 5,
+  "race": "Pirate",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 7,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_9_17_1",
+   "SK_9_17_2",
+   "SK_9_17_3",
+   "SK_9_17_4",
+   "SK_9_17_5"
+  ]
+ },
+ {
+  "family": "SK_9_18",
+  "dealer": "tuck",
+  "slot": 18,
+  "name": "Zahara",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Zahara",
+  "tier": 5,
+  "race": "Pirate",
+  "isToken": false,
+  "inPool": true,
+  "attack": 9,
+  "health": 6,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_9_18_1",
+   "SK_9_18_2",
+   "SK_9_18_3",
+   "SK_9_18_4",
+   "SK_9_18_5",
+   "SK_9_18_6"
+  ]
+ },
+ {
+  "family": "SK_9_19",
+  "dealer": "tuck",
+  "slot": 19,
+  "name": "Leviathan",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Leviathan",
+  "tier": 5,
+  "race": "Pirate",
+  "isToken": false,
+  "inPool": true,
+  "attack": 10,
+  "health": 6,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_9_19_1",
+   "SK_9_19_2",
+   "SK_9_19_3",
+   "SK_9_19_4",
+   "SK_9_19_5",
+   "SK_9_19_6",
+   "SK_9_19_7"
+  ]
+ },
+ {
+  "family": "SK_9_20",
+  "dealer": "tuck",
+  "slot": 20,
+  "name": "Seraphine",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Seraphine",
+  "tier": 5,
+  "race": "Pirate",
+  "isToken": false,
+  "inPool": true,
+  "attack": 7,
+  "health": 9,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_9_20_1",
+   "SK_9_20_2",
+   "SK_9_20_3",
+   "SK_9_20_4",
+   "SK_9_20_5",
+   "SK_9_20_6"
+  ]
+ },
+ {
+  "family": "SK_10_1",
+  "dealer": "barmund",
+  "slot": 1,
+  "name": "Rock Bouncer",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Rock Bouncer",
+  "tier": 1,
+  "race": "Dwarf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 1,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_10_1_1",
+   "SK_10_1_2",
+   "SK_10_1_3",
+   "SK_10_1_4",
+   "SK_10_1_5"
+  ]
+ },
+ {
+  "family": "SK_10_2",
+  "dealer": "barmund",
+  "slot": 2,
+  "name": "Gold Digger",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Gold Digger",
+  "tier": 1,
+  "race": "Dwarf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_10_2_1",
+   "SK_10_2_2",
+   "SK_10_2_3",
+   "SK_10_2_4",
+   "SK_10_2_5"
+  ]
+ },
+ {
+  "family": "SK_10_3",
+  "dealer": "barmund",
+  "slot": 3,
+  "name": "Beverage Bearer",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Beverage Bearer",
+  "tier": 1,
+  "race": "Dwarf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 1,
+  "health": 1,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_10_3_1",
+   "SK_10_3_2",
+   "SK_10_3_3",
+   "SK_10_3_4",
+   "SK_10_3_5"
+  ]
+ },
+ {
+  "family": "SK_10_4",
+  "dealer": "barmund",
+  "slot": 4,
+  "name": "Strongarm",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Strongarm",
+  "tier": 2,
+  "race": "Dwarf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 4,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_10_4_1",
+   "SK_10_4_2",
+   "SK_10_4_3",
+   "SK_10_4_4",
+   "SK_10_4_5"
+  ]
+ },
+ {
+  "family": "SK_10_5",
+  "dealer": "barmund",
+  "slot": 5,
+  "name": "Aleheart",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Aleheart",
+  "tier": 2,
+  "race": "Dwarf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_10_5_1",
+   "SK_10_5_2",
+   "SK_10_5_3",
+   "SK_10_5_4",
+   "SK_10_5_5"
+  ]
+ },
+ {
+  "family": "SK_10_6",
+  "dealer": "barmund",
+  "slot": 6,
+  "name": "Minstrel",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Minstrel",
+  "tier": 2,
+  "race": "Dwarf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_10_6_1",
+   "SK_10_6_2",
+   "SK_10_6_3",
+   "SK_10_6_4",
+   "SK_10_6_5"
+  ]
+ },
+ {
+  "family": "SK_10_7",
+  "dealer": "barmund",
+  "slot": 7,
+  "name": "Attendant",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Attendant",
+  "tier": 2,
+  "race": "Dwarf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 4,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_10_7_1",
+   "SK_10_7_2",
+   "SK_10_7_3",
+   "SK_10_7_4",
+   "SK_10_7_5"
+  ]
+ },
+ {
+  "family": "SK_10_8",
+  "dealer": "barmund",
+  "slot": 8,
+  "name": "Vaultkeeper",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Vaultkeeper",
+  "tier": 3,
+  "race": "Dwarf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 5,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_10_8_1",
+   "SK_10_8_2",
+   "SK_10_8_3",
+   "SK_10_8_4",
+   "SK_10_8_5",
+   "SK_10_8_6"
+  ]
+ },
+ {
+  "family": "SK_10_9",
+  "dealer": "barmund",
+  "slot": 9,
+  "name": "Grifter",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Grifter",
+  "tier": 3,
+  "race": "Dwarf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 5,
+  "health": 4,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_10_9_1",
+   "SK_10_9_2",
+   "SK_10_9_3",
+   "SK_10_9_4",
+   "SK_10_9_5",
+   "SK_10_9_6"
+  ]
+ },
+ {
+  "family": "SK_10_10",
+  "dealer": "barmund",
+  "slot": 10,
+  "name": "Brews Lee",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Brews Lee",
+  "tier": 3,
+  "race": "Dwarf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 6,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_10_10_1",
+   "SK_10_10_2",
+   "SK_10_10_3",
+   "SK_10_10_4",
+   "SK_10_10_5",
+   "SK_10_10_6"
+  ]
+ },
+ {
+  "family": "SK_10_11",
+  "dealer": "barmund",
+  "slot": 11,
+  "name": "Accountant",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Accountant",
+  "tier": 3,
+  "race": "Dwarf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 4,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_10_11_1",
+   "SK_10_11_2",
+   "SK_10_11_3",
+   "SK_10_11_4",
+   "SK_10_11_5"
+  ]
+ },
+ {
+  "family": "SK_10_12",
+  "dealer": "barmund",
+  "slot": 12,
+  "name": "Warcrier",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Warcrier",
+  "tier": 4,
+  "race": "Dwarf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 8,
+  "health": 5,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_10_12_1",
+   "SK_10_12_2",
+   "SK_10_12_3",
+   "SK_10_12_4",
+   "SK_10_12_5"
+  ]
+ },
+ {
+  "family": "SK_10_13",
+  "dealer": "barmund",
+  "slot": 13,
+  "name": "Union",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Union",
+  "tier": 4,
+  "race": "Dwarf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 6,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_10_13_1",
+   "SK_10_13_2",
+   "SK_10_13_3",
+   "SK_10_13_4",
+   "SK_10_13_5",
+   "SK_10_13_6",
+   "SK_10_13_7"
+  ]
+ },
+ {
+  "family": "SK_10_14",
+  "dealer": "barmund",
+  "slot": 14,
+  "name": "Protector",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Protector",
+  "tier": 4,
+  "race": "Dwarf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 10,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_10_14_1",
+   "SK_10_14_2",
+   "SK_10_14_3",
+   "SK_10_14_4",
+   "SK_10_14_5",
+   "SK_10_14_6"
+  ]
+ },
+ {
+  "family": "SK_10_15",
+  "dealer": "barmund",
+  "slot": 15,
+  "name": "Alchemist",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Alchemist",
+  "tier": 4,
+  "race": "Dwarf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 5,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_10_15_1",
+   "SK_10_15_2",
+   "SK_10_15_3",
+   "SK_10_15_4",
+   "SK_10_15_5",
+   "SK_10_15_6"
+  ]
+ },
+ {
+  "family": "SK_10_16",
+  "dealer": "barmund",
+  "slot": 16,
+  "name": "Dromlim",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Dromlim",
+  "tier": 5,
+  "race": "Dwarf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 7,
+  "health": 8,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_10_16_1",
+   "SK_10_16_2",
+   "SK_10_16_3",
+   "SK_10_16_4",
+   "SK_10_16_5",
+   "SK_10_16_6"
+  ]
+ },
+ {
+  "family": "SK_10_17",
+  "dealer": "barmund",
+  "slot": 17,
+  "name": "Boima",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Boima",
+  "tier": 5,
+  "race": "Dwarf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 6,
+  "health": 10,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_10_17_1",
+   "SK_10_17_2",
+   "SK_10_17_3",
+   "SK_10_17_4",
+   "SK_10_17_5",
+   "SK_10_17_6"
+  ]
+ },
+ {
+  "family": "SK_10_18",
+  "dealer": "barmund",
+  "slot": 18,
+  "name": "Thorim",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Thorim",
+  "tier": 5,
+  "race": "Dwarf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 5,
+  "health": 8,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_10_18_1",
+   "SK_10_18_2",
+   "SK_10_18_3",
+   "SK_10_18_4",
+   "SK_10_18_5",
+   "SK_10_18_6",
+   "SK_10_18_7"
+  ]
+ },
+ {
+  "family": "SK_10_19",
+  "dealer": "barmund",
+  "slot": 19,
+  "name": "Skab",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Skab",
+  "tier": 5,
+  "race": "Dwarf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 11,
+  "health": 5,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_10_19_1",
+   "SK_10_19_2",
+   "SK_10_19_3",
+   "SK_10_19_4",
+   "SK_10_19_5",
+   "SK_10_19_6"
+  ]
+ },
+ {
+  "family": "SK_10_20",
+  "dealer": "barmund",
+  "slot": 20,
+  "name": "Gunnar",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Gunnar",
+  "tier": 5,
+  "race": "Dwarf",
+  "isToken": false,
+  "inPool": true,
+  "attack": 6,
+  "health": 6,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_10_20_1",
+   "SK_10_20_2",
+   "SK_10_20_3",
+   "SK_10_20_4",
+   "SK_10_20_5",
+   "SK_10_20_6"
+  ]
+ },
+ {
+  "family": "SK_12_1",
+  "dealer": "gulfang",
+  "slot": 1,
+  "name": "Emberclaw",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Emberclaw",
+  "tier": 1,
+  "race": "Dragon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 1,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_12_1_1",
+   "SK_12_1_2",
+   "SK_12_1_3",
+   "SK_12_1_4",
+   "SK_12_1_5",
+   "SK_12_1_6",
+   "SK_12_1_7"
+  ]
+ },
+ {
+  "family": "SK_12_2",
+  "dealer": "gulfang",
+  "slot": 2,
+  "name": "Basilisk",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Basilisk",
+  "tier": 1,
+  "race": "Dragon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_12_2_1",
+   "SK_12_2_2",
+   "SK_12_2_3",
+   "SK_12_2_4",
+   "SK_12_2_5"
+  ]
+ },
+ {
+  "family": "SK_12_3",
+  "dealer": "gulfang",
+  "slot": 3,
+  "name": "Little Horn",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Little Horn",
+  "tier": 1,
+  "race": "Dragon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 1,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_12_3_1",
+   "SK_12_3_2",
+   "SK_12_3_3",
+   "SK_12_3_4",
+   "SK_12_3_5"
+  ]
+ },
+ {
+  "family": "SK_12_4",
+  "dealer": "gulfang",
+  "slot": 4,
+  "name": "Lonewing",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Lonewing",
+  "tier": 2,
+  "race": "Dragon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_12_4_1",
+   "SK_12_4_2",
+   "SK_12_4_3",
+   "SK_12_4_4",
+   "SK_12_4_5",
+   "SK_12_4_6"
+  ]
+ },
+ {
+  "family": "SK_12_5",
+  "dealer": "gulfang",
+  "slot": 5,
+  "name": "Hatchling",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Hatchling",
+  "tier": 2,
+  "race": "Dragon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 4,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_12_5_1",
+   "SK_12_5_2",
+   "SK_12_5_3",
+   "SK_12_5_4",
+   "SK_12_5_5",
+   "SK_12_5_6"
+  ]
+ },
+ {
+  "family": "SK_12_6",
+  "dealer": "gulfang",
+  "slot": 6,
+  "name": "Skyterror",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Skyterror",
+  "tier": 2,
+  "race": "Dragon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_12_6_1",
+   "SK_12_6_2",
+   "SK_12_6_3",
+   "SK_12_6_4",
+   "SK_12_6_5"
+  ]
+ },
+ {
+  "family": "SK_12_7",
+  "dealer": "gulfang",
+  "slot": 7,
+  "name": "Disco Beast",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Disco Beast",
+  "tier": 2,
+  "race": "Dragon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_12_7_1",
+   "SK_12_7_2",
+   "SK_12_7_3",
+   "SK_12_7_4",
+   "SK_12_7_5",
+   "SK_12_7_6"
+  ]
+ },
+ {
+  "family": "SK_12_8",
+  "dealer": "gulfang",
+  "slot": 8,
+  "name": "Guardian",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Guardian",
+  "tier": 3,
+  "race": "Dragon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 5,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_12_8_1",
+   "SK_12_8_2",
+   "SK_12_8_3",
+   "SK_12_8_4",
+   "SK_12_8_5",
+   "SK_12_8_6",
+   "SK_12_8_7"
+  ]
+ },
+ {
+  "family": "SK_12_9",
+  "dealer": "gulfang",
+  "slot": 9,
+  "name": "Wyrmlings",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Wyrmlings",
+  "tier": 3,
+  "race": "Dragon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 5,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_12_9_1",
+   "SK_12_9_2",
+   "SK_12_9_3",
+   "SK_12_9_4",
+   "SK_12_9_5"
+  ]
+ },
+ {
+  "family": "SK_12_10",
+  "dealer": "gulfang",
+  "slot": 10,
+  "name": "Drake Charmer",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Drake Charmer",
+  "tier": 3,
+  "race": "Dragon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 7,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_12_10_1",
+   "SK_12_10_2",
+   "SK_12_10_3",
+   "SK_12_10_4",
+   "SK_12_10_5",
+   "SK_12_10_6",
+   "SK_12_10_7"
+  ]
+ },
+ {
+  "family": "SK_12_11",
+  "dealer": "gulfang",
+  "slot": 11,
+  "name": "Sore Loser",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Sore Loser",
+  "tier": 3,
+  "race": "Dragon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 4,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_12_11_1",
+   "SK_12_11_2",
+   "SK_12_11_3",
+   "SK_12_11_4",
+   "SK_12_11_5",
+   "SK_12_11_6",
+   "SK_12_11_7",
+   "SK_12_11_8"
+  ]
+ },
+ {
+  "family": "SK_12_12",
+  "dealer": "gulfang",
+  "slot": 12,
+  "name": "Chaos",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Chaos",
+  "tier": 4,
+  "race": "Dragon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 8,
+  "health": 4,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_12_12_1",
+   "SK_12_12_2",
+   "SK_12_12_3",
+   "SK_12_12_4",
+   "SK_12_12_5",
+   "SK_12_12_6"
+  ]
+ },
+ {
+  "family": "SK_12_13",
+  "dealer": "gulfang",
+  "slot": 13,
+  "name": "Menace",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Menace",
+  "tier": 4,
+  "race": "Dragon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 5,
+  "health": 5,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_12_13_1",
+   "SK_12_13_2",
+   "SK_12_13_3",
+   "SK_12_13_4",
+   "SK_12_13_5",
+   "SK_12_13_6"
+  ]
+ },
+ {
+  "family": "SK_12_14",
+  "dealer": "gulfang",
+  "slot": 14,
+  "name": "Wyrm",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Wyrm",
+  "tier": 4,
+  "race": "Dragon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 7,
+  "health": 5,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_12_14_1",
+   "SK_12_14_2",
+   "SK_12_14_3",
+   "SK_12_14_4",
+   "SK_12_14_5",
+   "SK_12_14_6"
+  ]
+ },
+ {
+  "family": "SK_12_15",
+  "dealer": "gulfang",
+  "slot": 15,
+  "name": "Rong",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Rong",
+  "tier": 4,
+  "race": "Dragon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 4,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_12_15_1",
+   "SK_12_15_2",
+   "SK_12_15_3",
+   "SK_12_15_4",
+   "SK_12_15_5",
+   "SK_12_15_6"
+  ]
+ },
+ {
+  "family": "SK_12_16",
+  "dealer": "gulfang",
+  "slot": 16,
+  "name": "Subjugator",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Subjugator",
+  "tier": 5,
+  "race": "Dragon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 5,
+  "health": 7,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_12_16_1",
+   "SK_12_16_2",
+   "SK_12_16_3",
+   "SK_12_16_4",
+   "SK_12_16_5",
+   "SK_12_16_6"
+  ]
+ },
+ {
+  "family": "SK_12_17",
+  "dealer": "gulfang",
+  "slot": 17,
+  "name": "Noxious Drake",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Noxious Drake",
+  "tier": 5,
+  "race": "Dragon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 9,
+  "health": 6,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_12_17_1",
+   "SK_12_17_2",
+   "SK_12_17_3",
+   "SK_12_17_4",
+   "SK_12_17_5",
+   "SK_12_17_6",
+   "SK_12_17_7"
+  ]
+ },
+ {
+  "family": "SK_12_18",
+  "dealer": "gulfang",
+  "slot": 18,
+  "name": "Voltara",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Voltara",
+  "tier": 5,
+  "race": "Dragon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 8,
+  "health": 8,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_12_18_1",
+   "SK_12_18_2",
+   "SK_12_18_3",
+   "SK_12_18_4",
+   "SK_12_18_5",
+   "SK_12_18_6",
+   "SK_12_18_7"
+  ]
+ },
+ {
+  "family": "SK_12_19",
+  "dealer": "gulfang",
+  "slot": 19,
+  "name": "Ru",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Ru",
+  "tier": 5,
+  "race": "Dragon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 6,
+  "health": 9,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_12_19_1",
+   "SK_12_19_2",
+   "SK_12_19_3",
+   "SK_12_19_4",
+   "SK_12_19_5",
+   "SK_12_19_6",
+   "SK_12_19_7"
+  ]
+ },
+ {
+  "family": "SK_12_20",
+  "dealer": "gulfang",
+  "slot": 20,
+  "name": "Maw",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Maw",
+  "tier": 5,
+  "race": "Dragon",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 12,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_12_20_1",
+   "SK_12_20_2",
+   "SK_12_20_3",
+   "SK_12_20_4",
+   "SK_12_20_5",
+   "SK_12_20_6"
+  ]
+ },
+ {
+  "family": "SK_12_21",
+  "dealer": "gulfang",
+  "slot": 21,
+  "name": "Surprise Egg",
+  "nameSource": "wiki-common-words",
+  "communityName": null,
+  "tier": 3,
+  "race": "Dragon",
+  "isToken": true,
+  "inPool": false,
+  "attack": 3,
+  "health": 9,
+  "rarities": [
+   "Rare"
+  ],
+  "versions": [
+   "SK_12_21_2"
+  ]
+ },
+ {
+  "family": "SK_14_1",
+  "dealer": "xochi",
+  "slot": 1,
+  "name": "Coyotl",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Coyotl",
+  "tier": 1,
+  "race": "Aztec",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_14_1_1",
+   "SK_14_1_2",
+   "SK_14_1_3",
+   "SK_14_1_4",
+   "SK_14_1_5"
+  ]
+ },
+ {
+  "family": "SK_14_2",
+  "dealer": "xochi",
+  "slot": 2,
+  "name": "Papalotl",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Papalotl",
+  "tier": 1,
+  "race": "Aztec",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_14_2_1",
+   "SK_14_2_2",
+   "SK_14_2_3",
+   "SK_14_2_4",
+   "SK_14_2_5"
+  ]
+ },
+ {
+  "family": "SK_14_3",
+  "dealer": "xochi",
+  "slot": 3,
+  "name": "Ameyalli",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Ameyalli",
+  "tier": 1,
+  "race": "Aztec",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 4,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_14_3_1",
+   "SK_14_3_2",
+   "SK_14_3_3",
+   "SK_14_3_4",
+   "SK_14_3_5"
+  ]
+ },
+ {
+  "family": "SK_14_4",
+  "dealer": "xochi",
+  "slot": 4,
+  "name": "Mazatl",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Mazatl",
+  "tier": 2,
+  "race": "Aztec",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_14_4_1",
+   "SK_14_4_2",
+   "SK_14_4_3",
+   "SK_14_4_4",
+   "SK_14_4_5"
+  ]
+ },
+ {
+  "family": "SK_14_5",
+  "dealer": "xochi",
+  "slot": 5,
+  "name": "Acolmiztli",
+  "nameSource": "planner-famName",
+  "communityName": "Acolmiztli",
+  "tier": 2,
+  "race": "Aztec",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 4,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_14_5_1",
+   "SK_14_5_2",
+   "SK_14_5_3",
+   "SK_14_5_4",
+   "SK_14_5_5",
+   "SK_14_5_6"
+  ]
+ },
+ {
+  "family": "SK_14_6",
+  "dealer": "xochi",
+  "slot": 6,
+  "name": "Spear Thrower",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Spear Thrower",
+  "tier": 2,
+  "race": "Aztec",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_14_6_1",
+   "SK_14_6_2",
+   "SK_14_6_3",
+   "SK_14_6_4",
+   "SK_14_6_5",
+   "SK_14_6_6",
+   "SK_14_6_7"
+  ]
+ },
+ {
+  "family": "SK_14_7",
+  "dealer": "xochi",
+  "slot": 7,
+  "name": "Ghost Stepper",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Ghost Stepper",
+  "tier": 2,
+  "race": "Aztec",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_14_7_1",
+   "SK_14_7_2",
+   "SK_14_7_3",
+   "SK_14_7_4",
+   "SK_14_7_5"
+  ]
+ },
+ {
+  "family": "SK_14_8",
+  "dealer": "xochi",
+  "slot": 8,
+  "name": "Sage",
+  "nameSource": "planner-famName",
+  "communityName": "Sage",
+  "tier": 3,
+  "race": "Aztec",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_14_8_1",
+   "SK_14_8_2",
+   "SK_14_8_3",
+   "SK_14_8_4",
+   "SK_14_8_5"
+  ]
+ },
+ {
+  "family": "SK_14_9",
+  "dealer": "xochi",
+  "slot": 9,
+  "name": "Wind Splitter",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Wind Splitter",
+  "tier": 3,
+  "race": "Aztec",
+  "isToken": false,
+  "inPool": true,
+  "attack": 5,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_14_9_1",
+   "SK_14_9_2",
+   "SK_14_9_3",
+   "SK_14_9_4",
+   "SK_14_9_5"
+  ]
+ },
+ {
+  "family": "SK_14_10",
+  "dealer": "xochi",
+  "slot": 10,
+  "name": "Soldier",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Soldier",
+  "tier": 3,
+  "race": "Aztec",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 4,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_14_10_1",
+   "SK_14_10_2",
+   "SK_14_10_3",
+   "SK_14_10_4",
+   "SK_14_10_5",
+   "SK_14_10_6",
+   "SK_14_10_7"
+  ]
+ },
+ {
+  "family": "SK_14_11",
+  "dealer": "xochi",
+  "slot": 11,
+  "name": "Drummer",
+  "nameSource": "planner-famName",
+  "communityName": "Drummer",
+  "tier": 3,
+  "race": "Aztec",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 5,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_14_11_1",
+   "SK_14_11_2",
+   "SK_14_11_3",
+   "SK_14_11_4",
+   "SK_14_11_5",
+   "SK_14_11_6",
+   "SK_14_11_7",
+   "SK_14_11_8",
+   "SK_14_11_9"
+  ]
+ },
+ {
+  "family": "SK_14_12",
+  "dealer": "xochi",
+  "slot": 12,
+  "name": "Tonalli",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Tonalli",
+  "tier": 4,
+  "race": "Aztec",
+  "isToken": false,
+  "inPool": true,
+  "attack": 6,
+  "health": 5,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_14_12_1",
+   "SK_14_12_2",
+   "SK_14_12_3",
+   "SK_14_12_4",
+   "SK_14_12_5",
+   "SK_14_12_6"
+  ]
+ },
+ {
+  "family": "SK_14_13",
+  "dealer": "xochi",
+  "slot": 13,
+  "name": "Cuicapicqui",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Cuicapicqui",
+  "tier": 4,
+  "race": "Aztec",
+  "isToken": false,
+  "inPool": true,
+  "attack": 7,
+  "health": 3,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_14_13_1",
+   "SK_14_13_2",
+   "SK_14_13_3",
+   "SK_14_13_4",
+   "SK_14_13_5",
+   "SK_14_13_6",
+   "SK_14_13_7"
+  ]
+ },
+ {
+  "family": "SK_14_14",
+  "dealer": "xochi",
+  "slot": 14,
+  "name": "Sunspear",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Sunspear",
+  "tier": 4,
+  "race": "Aztec",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 6,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_14_14_1",
+   "SK_14_14_2",
+   "SK_14_14_3",
+   "SK_14_14_4",
+   "SK_14_14_5",
+   "SK_14_14_6",
+   "SK_14_14_7",
+   "SK_14_14_8"
+  ]
+ },
+ {
+  "family": "SK_14_15",
+  "dealer": "xochi",
+  "slot": 15,
+  "name": "Weaver",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Weaver",
+  "tier": 4,
+  "race": "Aztec",
+  "isToken": false,
+  "inPool": true,
+  "attack": 5,
+  "health": 7,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_14_15_1",
+   "SK_14_15_2",
+   "SK_14_15_3",
+   "SK_14_15_4",
+   "SK_14_15_5"
+  ]
+ },
+ {
+  "family": "SK_14_16",
+  "dealer": "xochi",
+  "slot": 16,
+  "name": "Altar",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Altar",
+  "tier": 5,
+  "race": "Aztec",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 9,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_14_16_1",
+   "SK_14_16_2",
+   "SK_14_16_3",
+   "SK_14_16_4",
+   "SK_14_16_5"
+  ]
+ },
+ {
+  "family": "SK_14_17",
+  "dealer": "xochi",
+  "slot": 17,
+  "name": "Chalchi",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Chalchi",
+  "tier": 5,
+  "race": "Aztec",
+  "isToken": false,
+  "inPool": true,
+  "attack": 6,
+  "health": 10,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_14_17_1",
+   "SK_14_17_2",
+   "SK_14_17_3",
+   "SK_14_17_4",
+   "SK_14_17_5",
+   "SK_14_17_6"
+  ]
+ },
+ {
+  "family": "SK_14_18",
+  "dealer": "xochi",
+  "slot": 18,
+  "name": "Oracle",
+  "nameSource": "planner-famName",
+  "communityName": "Oracle",
+  "tier": 5,
+  "race": "Aztec",
+  "isToken": false,
+  "inPool": true,
+  "attack": 8,
+  "health": 8,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_14_18_1",
+   "SK_14_18_2",
+   "SK_14_18_3",
+   "SK_14_18_4",
+   "SK_14_18_5",
+   "SK_14_18_6",
+   "SK_14_18_7",
+   "SK_14_18_8"
+  ]
+ },
+ {
+  "family": "SK_14_19",
+  "dealer": "xochi",
+  "slot": 19,
+  "name": "Primordial",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Primordial",
+  "tier": 5,
+  "race": "Aztec",
+  "isToken": false,
+  "inPool": true,
+  "attack": 7,
+  "health": 6,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_14_19_1",
+   "SK_14_19_2",
+   "SK_14_19_3",
+   "SK_14_19_4",
+   "SK_14_19_5",
+   "SK_14_19_6",
+   "SK_14_19_7"
+  ]
+ },
+ {
+  "family": "SK_14_20",
+  "dealer": "xochi",
+  "slot": 20,
+  "name": "Ruler",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Ruler",
+  "tier": 5,
+  "race": "Aztec",
+  "isToken": false,
+  "inPool": true,
+  "attack": 11,
+  "health": 7,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_14_20_1",
+   "SK_14_20_2",
+   "SK_14_20_3",
+   "SK_14_20_4",
+   "SK_14_20_5",
+   "SK_14_20_6",
+   "SK_14_20_7"
+  ]
+ },
+ {
+  "family": "SK_15_1",
+  "dealer": "mimi",
+  "slot": 1,
+  "name": "Auto Bot",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Auto Bot",
+  "tier": 1,
+  "race": "Gnome",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_15_1_1",
+   "SK_15_1_2",
+   "SK_15_1_3",
+   "SK_15_1_4",
+   "SK_15_1_5"
+  ]
+ },
+ {
+  "family": "SK_15_2",
+  "dealer": "mimi",
+  "slot": 2,
+  "name": "Tink",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Tink",
+  "tier": 1,
+  "race": "Gnome",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_15_2_1",
+   "SK_15_2_2",
+   "SK_15_2_3",
+   "SK_15_2_4",
+   "SK_15_2_5"
+  ]
+ },
+ {
+  "family": "SK_15_3",
+  "dealer": "mimi",
+  "slot": 3,
+  "name": "Scuttler",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Scuttler",
+  "tier": 1,
+  "race": "Gnome",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_15_3_1",
+   "SK_15_3_2",
+   "SK_15_3_3",
+   "SK_15_3_4",
+   "SK_15_3_5"
+  ]
+ },
+ {
+  "family": "SK_15_4",
+  "dealer": "mimi",
+  "slot": 4,
+  "name": "Madcap",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Madcap",
+  "tier": 2,
+  "race": "Gnome",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_15_4_1",
+   "SK_15_4_2",
+   "SK_15_4_3",
+   "SK_15_4_4",
+   "SK_15_4_5"
+  ]
+ },
+ {
+  "family": "SK_15_5",
+  "dealer": "mimi",
+  "slot": 5,
+  "name": "Sparks Mcfly",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Sparks Mcfly",
+  "tier": 2,
+  "race": "Gnome",
+  "isToken": false,
+  "inPool": true,
+  "attack": 1,
+  "health": 4,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_15_5_1",
+   "SK_15_5_2",
+   "SK_15_5_3",
+   "SK_15_5_4",
+   "SK_15_5_5"
+  ]
+ },
+ {
+  "family": "SK_15_6",
+  "dealer": "mimi",
+  "slot": 6,
+  "name": "Wall-O-Matic",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Wall-O-Matic",
+  "tier": 2,
+  "race": "Gnome",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_15_6_1",
+   "SK_15_6_2",
+   "SK_15_6_3",
+   "SK_15_6_4",
+   "SK_15_6_5",
+   "SK_15_6_6"
+  ]
+ },
+ {
+  "family": "SK_15_7",
+  "dealer": "mimi",
+  "slot": 7,
+  "name": "Cardsmith",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Cardsmith",
+  "tier": 2,
+  "race": "Gnome",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 4,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_15_7_1",
+   "SK_15_7_2",
+   "SK_15_7_3",
+   "SK_15_7_4",
+   "SK_15_7_5"
+  ]
+ },
+ {
+  "family": "SK_15_8",
+  "dealer": "mimi",
+  "slot": 8,
+  "name": "Watts",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Watts",
+  "tier": 3,
+  "race": "Gnome",
+  "isToken": false,
+  "inPool": true,
+  "attack": 6,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_15_8_1",
+   "SK_15_8_2",
+   "SK_15_8_3",
+   "SK_15_8_4",
+   "SK_15_8_5"
+  ]
+ },
+ {
+  "family": "SK_15_9",
+  "dealer": "mimi",
+  "slot": 9,
+  "name": "Botsmith",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Botsmith",
+  "tier": 3,
+  "race": "Gnome",
+  "isToken": false,
+  "inPool": true,
+  "attack": 5,
+  "health": 4,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_15_9_1",
+   "SK_15_9_2",
+   "SK_15_9_3",
+   "SK_15_9_4",
+   "SK_15_9_5"
+  ]
+ },
+ {
+  "family": "SK_15_10",
+  "dealer": "mimi",
+  "slot": 10,
+  "name": "Lass",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Lass",
+  "tier": 3,
+  "race": "Gnome",
+  "isToken": false,
+  "inPool": true,
+  "attack": 6,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_15_10_1",
+   "SK_15_10_2",
+   "SK_15_10_3",
+   "SK_15_10_4",
+   "SK_15_10_5",
+   "SK_15_10_6",
+   "SK_15_10_7"
+  ]
+ },
+ {
+  "family": "SK_15_11",
+  "dealer": "mimi",
+  "slot": 11,
+  "name": "Dori",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Dori",
+  "tier": 3,
+  "race": "Gnome",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 4,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_15_11_1",
+   "SK_15_11_2",
+   "SK_15_11_3",
+   "SK_15_11_4",
+   "SK_15_11_5"
+  ]
+ },
+ {
+  "family": "SK_15_12",
+  "dealer": "mimi",
+  "slot": 12,
+  "name": "Handy",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Handy",
+  "tier": 4,
+  "race": "Gnome",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 5,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_15_12_1",
+   "SK_15_12_2",
+   "SK_15_12_3",
+   "SK_15_12_4",
+   "SK_15_12_5",
+   "SK_15_12_6",
+   "SK_15_12_7"
+  ]
+ },
+ {
+  "family": "SK_15_13",
+  "dealer": "mimi",
+  "slot": 13,
+  "name": "Outmaneuver",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Outmaneuver",
+  "tier": 4,
+  "race": "Gnome",
+  "isToken": false,
+  "inPool": true,
+  "attack": 6,
+  "health": 5,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_15_13_1",
+   "SK_15_13_2",
+   "SK_15_13_3",
+   "SK_15_13_4",
+   "SK_15_13_5",
+   "SK_15_13_6",
+   "SK_15_13_7"
+  ]
+ },
+ {
+  "family": "SK_15_14",
+  "dealer": "mimi",
+  "slot": 14,
+  "name": "Junkyard",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Junkyard",
+  "tier": 4,
+  "race": "Gnome",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 2,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_15_14_1",
+   "SK_15_14_2",
+   "SK_15_14_3",
+   "SK_15_14_4",
+   "SK_15_14_5"
+  ]
+ },
+ {
+  "family": "SK_15_15",
+  "dealer": "mimi",
+  "slot": 15,
+  "name": "Deliverer",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Deliverer",
+  "tier": 4,
+  "race": "Gnome",
+  "isToken": false,
+  "inPool": true,
+  "attack": 8,
+  "health": 3,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_15_15_1",
+   "SK_15_15_2",
+   "SK_15_15_3",
+   "SK_15_15_4",
+   "SK_15_15_5",
+   "SK_15_15_6"
+  ]
+ },
+ {
+  "family": "SK_15_16",
+  "dealer": "mimi",
+  "slot": 16,
+  "name": "Funicycle",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Funicycle",
+  "tier": 5,
+  "race": "Gnome",
+  "isToken": false,
+  "inPool": true,
+  "attack": 8,
+  "health": 6,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_15_16_1",
+   "SK_15_16_2",
+   "SK_15_16_3",
+   "SK_15_16_4",
+   "SK_15_16_5",
+   "SK_15_16_6"
+  ]
+ },
+ {
+  "family": "SK_15_17",
+  "dealer": "mimi",
+  "slot": 17,
+  "name": "Bro 9000",
+  "nameSource": "planner-famName",
+  "communityName": "Bro 9000",
+  "tier": 5,
+  "race": "Gnome",
+  "isToken": false,
+  "inPool": true,
+  "attack": 9,
+  "health": 9,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_15_17_1",
+   "SK_15_17_2",
+   "SK_15_17_3",
+   "SK_15_17_4",
+   "SK_15_17_5",
+   "SK_15_17_6",
+   "SK_15_17_7"
+  ]
+ },
+ {
+  "family": "SK_15_18",
+  "dealer": "mimi",
+  "slot": 18,
+  "name": "Botsitter",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Botsitter",
+  "tier": 5,
+  "race": "Gnome",
+  "isToken": false,
+  "inPool": true,
+  "attack": 5,
+  "health": 2,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_15_18_1",
+   "SK_15_18_2",
+   "SK_15_18_3",
+   "SK_15_18_4",
+   "SK_15_18_5",
+   "SK_15_18_6"
+  ]
+ },
+ {
+  "family": "SK_15_19",
+  "dealer": "mimi",
+  "slot": 19,
+  "name": "Johnny",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Johnny",
+  "tier": 5,
+  "race": "Gnome",
+  "isToken": false,
+  "inPool": true,
+  "attack": 6,
+  "health": 7,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_15_19_1",
+   "SK_15_19_2",
+   "SK_15_19_3",
+   "SK_15_19_4",
+   "SK_15_19_5",
+   "SK_15_19_6"
+  ]
+ },
+ {
+  "family": "SK_15_20",
+  "dealer": "mimi",
+  "slot": 20,
+  "name": "Barnaby",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Barnaby",
+  "tier": 5,
+  "race": "Gnome",
+  "isToken": false,
+  "inPool": true,
+  "attack": 9,
+  "health": 5,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_15_20_1",
+   "SK_15_20_2",
+   "SK_15_20_3",
+   "SK_15_20_4",
+   "SK_15_20_5",
+   "SK_15_20_6",
+   "SK_15_20_7"
+  ]
+ },
+ {
+  "family": "SK_15_21",
+  "dealer": "mimi",
+  "slot": 21,
+  "name": "Buddy Bot",
+  "nameSource": "wiki-common-words",
+  "communityName": null,
+  "tier": 1,
+  "race": "Gnome",
+  "isToken": true,
+  "inPool": false,
+  "attack": 1,
+  "health": 1,
+  "rarities": [
+   "Rare"
+  ],
+  "versions": [
+   "SK_15_21_2"
+  ]
+ },
+ {
+  "family": "SK_15_22",
+  "dealer": "mimi",
+  "slot": 22,
+  "name": "Junkyard Bot",
+  "nameSource": "wiki-common-words",
+  "communityName": null,
+  "tier": 1,
+  "race": "Gnome",
+  "isToken": true,
+  "inPool": false,
+  "attack": 5,
+  "health": 5,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_15_22_1",
+   "SK_15_22_2",
+   "SK_15_22_3",
+   "SK_15_22_4",
+   "SK_15_22_5"
+  ]
+ },
+ {
+  "family": "SK_16_1",
+  "dealer": "mortimer",
+  "slot": 1,
+  "name": "Disguised Spiders",
+  "nameSource": "planner-famName (extends wiki common words)",
+  "communityName": "Disguised Spiders",
+  "tier": 1,
+  "race": "Undead",
+  "isToken": false,
+  "inPool": true,
+  "attack": 1,
+  "health": 1,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_16_1_1",
+   "SK_16_1_2",
+   "SK_16_1_3",
+   "SK_16_1_4",
+   "SK_16_1_5"
+  ]
+ },
+ {
+  "family": "SK_16_2",
+  "dealer": "mortimer",
+  "slot": 2,
+  "name": "Hand",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Hand",
+  "tier": 1,
+  "race": "Undead",
+  "isToken": false,
+  "inPool": true,
+  "attack": 1,
+  "health": 1,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_16_2_1",
+   "SK_16_2_2",
+   "SK_16_2_3",
+   "SK_16_2_4",
+   "SK_16_2_5"
+  ]
+ },
+ {
+  "family": "SK_16_3",
+  "dealer": "mortimer",
+  "slot": 3,
+  "name": "Casket",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Casket",
+  "tier": 1,
+  "race": "Undead",
+  "isToken": false,
+  "inPool": true,
+  "attack": 1,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_16_3_1",
+   "SK_16_3_2",
+   "SK_16_3_3",
+   "SK_16_3_4",
+   "SK_16_3_5"
+  ]
+ },
+ {
+  "family": "SK_16_4",
+  "dealer": "mortimer",
+  "slot": 4,
+  "name": "Zombie",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Zombie",
+  "tier": 2,
+  "race": "Undead",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_16_4_1",
+   "SK_16_4_2",
+   "SK_16_4_3",
+   "SK_16_4_4",
+   "SK_16_4_5"
+  ]
+ },
+ {
+  "family": "SK_16_5",
+  "dealer": "mortimer",
+  "slot": 5,
+  "name": "Skele-Tone",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Skele-Tone",
+  "tier": 2,
+  "race": "Undead",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 5,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_16_5_1",
+   "SK_16_5_2",
+   "SK_16_5_3",
+   "SK_16_5_4",
+   "SK_16_5_5"
+  ]
+ },
+ {
+  "family": "SK_16_6",
+  "dealer": "mortimer",
+  "slot": 6,
+  "name": "Baggins",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Baggins",
+  "tier": 2,
+  "race": "Undead",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_16_6_1",
+   "SK_16_6_2",
+   "SK_16_6_3",
+   "SK_16_6_4",
+   "SK_16_6_5"
+  ]
+ },
+ {
+  "family": "SK_16_7",
+  "dealer": "mortimer",
+  "slot": 7,
+  "name": "Jump Scare",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Jump Scare",
+  "tier": 2,
+  "race": "Undead",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_16_7_1",
+   "SK_16_7_2",
+   "SK_16_7_3",
+   "SK_16_7_4",
+   "SK_16_7_5"
+  ]
+ },
+ {
+  "family": "SK_16_8",
+  "dealer": "mortimer",
+  "slot": 8,
+  "name": "Arachno-Phobia",
+  "nameSource": "planner-famName (extends wiki common words)",
+  "communityName": "Arachno-Phobia",
+  "tier": 3,
+  "race": "Undead",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_16_8_1",
+   "SK_16_8_2",
+   "SK_16_8_3",
+   "SK_16_8_4",
+   "SK_16_8_5"
+  ]
+ },
+ {
+  "family": "SK_16_9",
+  "dealer": "mortimer",
+  "slot": 9,
+  "name": "Summoner",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Summoner",
+  "tier": 3,
+  "race": "Undead",
+  "isToken": false,
+  "inPool": true,
+  "attack": 5,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_16_9_1",
+   "SK_16_9_2",
+   "SK_16_9_3",
+   "SK_16_9_4",
+   "SK_16_9_5",
+   "SK_16_9_6"
+  ]
+ },
+ {
+  "family": "SK_16_10",
+  "dealer": "mortimer",
+  "slot": 10,
+  "name": "Grave",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Grave",
+  "tier": 3,
+  "race": "Undead",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 5,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_16_10_1",
+   "SK_16_10_2",
+   "SK_16_10_3",
+   "SK_16_10_4",
+   "SK_16_10_5",
+   "SK_16_10_6"
+  ]
+ },
+ {
+  "family": "SK_16_11",
+  "dealer": "mortimer",
+  "slot": 11,
+  "name": "Mary",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Mary",
+  "tier": 3,
+  "race": "Undead",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_16_11_1",
+   "SK_16_11_2",
+   "SK_16_11_3",
+   "SK_16_11_4",
+   "SK_16_11_5",
+   "SK_16_11_6"
+  ]
+ },
+ {
+  "family": "SK_16_12",
+  "dealer": "mortimer",
+  "slot": 12,
+  "name": "Necro-Daddy",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Necro-Daddy",
+  "tier": 4,
+  "race": "Undead",
+  "isToken": false,
+  "inPool": true,
+  "attack": 7,
+  "health": 3,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_16_12_1",
+   "SK_16_12_2",
+   "SK_16_12_3",
+   "SK_16_12_4",
+   "SK_16_12_5"
+  ]
+ },
+ {
+  "family": "SK_16_13",
+  "dealer": "mortimer",
+  "slot": 13,
+  "name": "Fishman",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Fishman",
+  "tier": 4,
+  "race": "Undead",
+  "isToken": false,
+  "inPool": true,
+  "attack": 8,
+  "health": 4,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_16_13_1",
+   "SK_16_13_2",
+   "SK_16_13_3",
+   "SK_16_13_4",
+   "SK_16_13_5",
+   "SK_16_13_6",
+   "SK_16_13_7"
+  ]
+ },
+ {
+  "family": "SK_16_14",
+  "dealer": "mortimer",
+  "slot": 14,
+  "name": "Riptide",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Riptide",
+  "tier": 4,
+  "race": "Undead",
+  "isToken": false,
+  "inPool": true,
+  "attack": 6,
+  "health": 3,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_16_14_1",
+   "SK_16_14_2",
+   "SK_16_14_3",
+   "SK_16_14_4",
+   "SK_16_14_5"
+  ]
+ },
+ {
+  "family": "SK_16_15",
+  "dealer": "mortimer",
+  "slot": 15,
+  "name": "Deathly",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Deathly",
+  "tier": 4,
+  "race": "Undead",
+  "isToken": false,
+  "inPool": true,
+  "attack": 5,
+  "health": 8,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_16_15_1",
+   "SK_16_15_2",
+   "SK_16_15_3",
+   "SK_16_15_4",
+   "SK_16_15_5",
+   "SK_16_15_6"
+  ]
+ },
+ {
+  "family": "SK_16_16",
+  "dealer": "mortimer",
+  "slot": 16,
+  "name": "Spider Mama",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Spider Mama",
+  "tier": 5,
+  "race": "Undead",
+  "isToken": false,
+  "inPool": true,
+  "attack": 10,
+  "health": 5,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_16_16_1",
+   "SK_16_16_2",
+   "SK_16_16_3",
+   "SK_16_16_4",
+   "SK_16_16_5",
+   "SK_16_16_6",
+   "SK_16_16_7"
+  ]
+ },
+ {
+  "family": "SK_16_17",
+  "dealer": "mortimer",
+  "slot": 17,
+  "name": "Baron",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Baron",
+  "tier": 5,
+  "race": "Undead",
+  "isToken": false,
+  "inPool": true,
+  "attack": 12,
+  "health": 4,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_16_17_1",
+   "SK_16_17_2",
+   "SK_16_17_3",
+   "SK_16_17_4",
+   "SK_16_17_5",
+   "SK_16_17_6",
+   "SK_16_17_7"
+  ]
+ },
+ {
+  "family": "SK_16_18",
+  "dealer": "mortimer",
+  "slot": 18,
+  "name": "Seti",
+  "nameSource": "planner-famName",
+  "communityName": "Seti",
+  "tier": 5,
+  "race": "Undead",
+  "isToken": false,
+  "inPool": true,
+  "attack": 6,
+  "health": 8,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_16_18_1",
+   "SK_16_18_2",
+   "SK_16_18_3",
+   "SK_16_18_4",
+   "SK_16_18_5",
+   "SK_16_18_6"
+  ]
+ },
+ {
+  "family": "SK_16_19",
+  "dealer": "mortimer",
+  "slot": 19,
+  "name": "Syphi",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Syphi",
+  "tier": 5,
+  "race": "Undead",
+  "isToken": false,
+  "inPool": true,
+  "attack": 9,
+  "health": 6,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_16_19_1",
+   "SK_16_19_2",
+   "SK_16_19_3",
+   "SK_16_19_4",
+   "SK_16_19_5"
+  ]
+ },
+ {
+  "family": "SK_16_20",
+  "dealer": "mortimer",
+  "slot": 20,
+  "name": "Ghoulish",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Ghoulish",
+  "tier": 5,
+  "race": "Undead",
+  "isToken": false,
+  "inPool": true,
+  "attack": 10,
+  "health": 10,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_16_20_1",
+   "SK_16_20_2",
+   "SK_16_20_3",
+   "SK_16_20_4",
+   "SK_16_20_5"
+  ]
+ },
+ {
+  "family": "SK_16_21",
+  "dealer": "mortimer",
+  "slot": 21,
+  "name": "Cursed Spiders",
+  "nameSource": "wiki-common-words",
+  "communityName": null,
+  "tier": 1,
+  "race": "Undead",
+  "isToken": true,
+  "inPool": false,
+  "attack": 2,
+  "health": 1,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_16_21_1",
+   "SK_16_21_2",
+   "SK_16_21_3",
+   "SK_16_21_4",
+   "SK_16_21_5"
+  ]
+ },
+ {
+  "family": "SK_16_22",
+  "dealer": "mortimer",
+  "slot": 22,
+  "name": "Risen",
+  "nameSource": "wiki-common-words",
+  "communityName": null,
+  "tier": 1,
+  "race": "Undead",
+  "isToken": true,
+  "inPool": false,
+  "attack": 1,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_16_22_1",
+   "SK_16_22_2",
+   "SK_16_22_3",
+   "SK_16_22_4",
+   "SK_16_22_5"
+  ]
+ },
+ {
+  "family": "SK_16_23",
+  "dealer": "mortimer",
+  "slot": 23,
+  "name": "Ascended Syphi",
+  "nameSource": "wiki-common-words",
+  "communityName": null,
+  "tier": 5,
+  "race": "Undead",
+  "isToken": true,
+  "inPool": false,
+  "attack": 1,
+  "health": 1,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_16_23_1",
+   "SK_16_23_2",
+   "SK_16_23_3",
+   "SK_16_23_4",
+   "SK_16_23_5"
+  ]
+ },
+ {
+  "family": "SK_16_24",
+  "dealer": "mortimer",
+  "slot": 24,
+  "name": "Bonewarden",
+  "nameSource": "wiki-common-words",
+  "communityName": null,
+  "tier": 1,
+  "race": "Undead",
+  "isToken": true,
+  "inPool": false,
+  "attack": 2,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_16_24_1",
+   "SK_16_24_2",
+   "SK_16_24_3",
+   "SK_16_24_4",
+   "SK_16_24_5"
+  ]
+ },
+ {
+  "family": "SK_16_25",
+  "dealer": "mortimer",
+  "slot": 25,
+  "name": "Zombie Squeaker",
+  "nameSource": "wiki-common-words",
+  "communityName": null,
+  "tier": 1,
+  "race": "Undead",
+  "isToken": true,
+  "inPool": false,
+  "attack": 1,
+  "health": 1,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_16_25_1",
+   "SK_16_25_2",
+   "SK_16_25_3",
+   "SK_16_25_4",
+   "SK_16_25_5"
+  ]
+ },
+ {
+  "family": "SK_16_26",
+  "dealer": "mortimer",
+  "slot": 26,
+  "name": "Zombie Necroplenty",
+  "nameSource": "wiki-common-words",
+  "communityName": null,
+  "tier": 1,
+  "race": "Undead",
+  "isToken": true,
+  "inPool": false,
+  "attack": 1,
+  "health": 1,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_16_26_1",
+   "SK_16_26_2",
+   "SK_16_26_3",
+   "SK_16_26_4",
+   "SK_16_26_5"
+  ]
+ },
+ {
+  "family": "SK_16_27",
+  "dealer": "mortimer",
+  "slot": 27,
+  "name": "Zombie Betty",
+  "nameSource": "wiki-common-words",
+  "communityName": null,
+  "tier": 1,
+  "race": "Undead",
+  "isToken": true,
+  "inPool": false,
+  "attack": 1,
+  "health": 1,
+  "rarities": [
+   "Rare"
+  ],
+  "versions": [
+   "SK_16_27_2"
+  ]
+ },
+ {
+  "family": "SK_17_1",
+  "dealer": "elyra",
+  "slot": 1,
+  "name": "Neophyte",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Neophyte",
+  "tier": 1,
+  "race": "Arcanist",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_17_1_1",
+   "SK_17_1_2",
+   "SK_17_1_3",
+   "SK_17_1_4",
+   "SK_17_1_5"
+  ]
+ },
+ {
+  "family": "SK_17_2",
+  "dealer": "elyra",
+  "slot": 2,
+  "name": "Scribe",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Scribe",
+  "tier": 1,
+  "race": "Arcanist",
+  "isToken": false,
+  "inPool": true,
+  "attack": 1,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_17_2_1",
+   "SK_17_2_2",
+   "SK_17_2_3",
+   "SK_17_2_4",
+   "SK_17_2_5"
+  ]
+ },
+ {
+  "family": "SK_17_3",
+  "dealer": "elyra",
+  "slot": 3,
+  "name": "Bubo",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Bubo",
+  "tier": 1,
+  "race": "Arcanist",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_17_3_1",
+   "SK_17_3_2",
+   "SK_17_3_3",
+   "SK_17_3_4",
+   "SK_17_3_5"
+  ]
+ },
+ {
+  "family": "SK_17_4",
+  "dealer": "elyra",
+  "slot": 4,
+  "name": "Herbalist",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Herbalist",
+  "tier": 2,
+  "race": "Arcanist",
+  "isToken": false,
+  "inPool": true,
+  "attack": 1,
+  "health": 4,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_17_4_1",
+   "SK_17_4_2",
+   "SK_17_4_3",
+   "SK_17_4_4",
+   "SK_17_4_5"
+  ]
+ },
+ {
+  "family": "SK_17_5",
+  "dealer": "elyra",
+  "slot": 5,
+  "name": "Cartomancer",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Cartomancer",
+  "tier": 2,
+  "race": "Arcanist",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 4,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_17_5_1",
+   "SK_17_5_2",
+   "SK_17_5_3",
+   "SK_17_5_4",
+   "SK_17_5_5"
+  ]
+ },
+ {
+  "family": "SK_17_6",
+  "dealer": "elyra",
+  "slot": 6,
+  "name": "Potioneer",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Potioneer",
+  "tier": 2,
+  "race": "Arcanist",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 1,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_17_6_1",
+   "SK_17_6_2",
+   "SK_17_6_3",
+   "SK_17_6_4",
+   "SK_17_6_5"
+  ]
+ },
+ {
+  "family": "SK_17_7",
+  "dealer": "elyra",
+  "slot": 7,
+  "name": "Magister",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Magister",
+  "tier": 2,
+  "race": "Arcanist",
+  "isToken": false,
+  "inPool": true,
+  "attack": 2,
+  "health": 1,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_17_7_1",
+   "SK_17_7_2",
+   "SK_17_7_3",
+   "SK_17_7_4",
+   "SK_17_7_5"
+  ]
+ },
+ {
+  "family": "SK_17_8",
+  "dealer": "elyra",
+  "slot": 8,
+  "name": "Trio",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Trio",
+  "tier": 3,
+  "race": "Arcanist",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 2,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_17_8_1",
+   "SK_17_8_2",
+   "SK_17_8_3",
+   "SK_17_8_4",
+   "SK_17_8_5"
+  ]
+ },
+ {
+  "family": "SK_17_9",
+  "dealer": "elyra",
+  "slot": 9,
+  "name": "Auraweaver",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Auraweaver",
+  "tier": 3,
+  "race": "Arcanist",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 3,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_17_9_1",
+   "SK_17_9_2",
+   "SK_17_9_3",
+   "SK_17_9_4",
+   "SK_17_9_5"
+  ]
+ },
+ {
+  "family": "SK_17_10",
+  "dealer": "elyra",
+  "slot": 10,
+  "name": "Timebender",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Timebender",
+  "tier": 3,
+  "race": "Arcanist",
+  "isToken": false,
+  "inPool": true,
+  "attack": 5,
+  "health": 4,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_17_10_1",
+   "SK_17_10_2",
+   "SK_17_10_3",
+   "SK_17_10_4",
+   "SK_17_10_5"
+  ]
+ },
+ {
+  "family": "SK_17_11",
+  "dealer": "elyra",
+  "slot": 11,
+  "name": "Conjurer",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Conjurer",
+  "tier": 4,
+  "race": "Arcanist",
+  "isToken": false,
+  "inPool": true,
+  "attack": 5,
+  "health": 3,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_17_11_1",
+   "SK_17_11_2",
+   "SK_17_11_3",
+   "SK_17_11_4",
+   "SK_17_11_5"
+  ]
+ },
+ {
+  "family": "SK_17_12",
+  "dealer": "elyra",
+  "slot": 12,
+  "name": "Beatrix",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Beatrix",
+  "tier": 5,
+  "race": "Arcanist",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 4,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_17_12_1",
+   "SK_17_12_2",
+   "SK_17_12_3",
+   "SK_17_12_4",
+   "SK_17_12_5"
+  ]
+ },
+ {
+  "family": "SK_17_13",
+  "dealer": "elyra",
+  "slot": 13,
+  "name": "Spire",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Spire",
+  "tier": 4,
+  "race": "Arcanist",
+  "isToken": false,
+  "inPool": true,
+  "attack": 3,
+  "health": 7,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_17_13_1",
+   "SK_17_13_2",
+   "SK_17_13_3",
+   "SK_17_13_4",
+   "SK_17_13_5"
+  ]
+ },
+ {
+  "family": "SK_17_14",
+  "dealer": "elyra",
+  "slot": 14,
+  "name": "Spellwhip",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Spellwhip",
+  "tier": 3,
+  "race": "Arcanist",
+  "isToken": false,
+  "inPool": true,
+  "attack": 4,
+  "health": 1,
+  "rarities": [
+   "Common",
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_17_14_1",
+   "SK_17_14_2",
+   "SK_17_14_3",
+   "SK_17_14_4",
+   "SK_17_14_5"
+  ]
+ },
+ {
+  "family": "SK_17_15",
+  "dealer": "elyra",
+  "slot": 15,
+  "name": "Talos",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Talos",
+  "tier": 5,
+  "race": "Arcanist",
+  "isToken": false,
+  "inPool": true,
+  "attack": 5,
+  "health": 5,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_17_15_2",
+   "SK_17_15_3",
+   "SK_17_15_4",
+   "SK_17_15_5",
+   "SK_17_15_6"
+  ]
+ },
+ {
+  "family": "SK_17_16",
+  "dealer": "elyra",
+  "slot": 16,
+  "name": "Strix",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Strix",
+  "tier": 4,
+  "race": "Arcanist",
+  "isToken": false,
+  "inPool": true,
+  "attack": 6,
+  "health": 9,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_17_16_1",
+   "SK_17_16_2",
+   "SK_17_16_3",
+   "SK_17_16_4",
+   "SK_17_16_5"
+  ]
+ },
+ {
+  "family": "SK_17_17",
+  "dealer": "elyra",
+  "slot": 17,
+  "name": "Astrolabe",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Astrolabe",
+  "tier": 4,
+  "race": "Arcanist",
+  "isToken": false,
+  "inPool": true,
+  "attack": 7,
+  "health": 7,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_17_17_1",
+   "SK_17_17_2",
+   "SK_17_17_3",
+   "SK_17_17_4",
+   "SK_17_17_5"
+  ]
+ },
+ {
+  "family": "SK_17_18",
+  "dealer": "elyra",
+  "slot": 18,
+  "name": "Ambrose",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Ambrose",
+  "tier": 5,
+  "race": "Arcanist",
+  "isToken": false,
+  "inPool": true,
+  "attack": 10,
+  "health": 10,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_17_18_1",
+   "SK_17_18_2",
+   "SK_17_18_3",
+   "SK_17_18_4",
+   "SK_17_18_5"
+  ]
+ },
+ {
+  "family": "SK_17_19",
+  "dealer": "elyra",
+  "slot": 19,
+  "name": "Fizzlewick",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Fizzlewick",
+  "tier": 5,
+  "race": "Arcanist",
+  "isToken": false,
+  "inPool": true,
+  "attack": 6,
+  "health": 9,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_17_19_1",
+   "SK_17_19_2",
+   "SK_17_19_3",
+   "SK_17_19_4",
+   "SK_17_19_5"
+  ]
+ },
+ {
+  "family": "SK_17_20",
+  "dealer": "elyra",
+  "slot": 20,
+  "name": "Zephyr",
+  "nameSource": "planner-famName (in every version name)",
+  "communityName": "Zephyr",
+  "tier": 5,
+  "race": "Arcanist",
+  "isToken": false,
+  "inPool": true,
+  "attack": 8,
+  "health": 8,
+  "rarities": [
+   "Rare",
+   "Epic",
+   "Legendary"
+  ],
+  "versions": [
+   "SK_17_20_1",
+   "SK_17_20_2",
+   "SK_17_20_3",
+   "SK_17_20_4",
+   "SK_17_20_5"
+  ]
+ }
+]

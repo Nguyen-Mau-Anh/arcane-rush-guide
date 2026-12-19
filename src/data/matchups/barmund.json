@@ -1,0 +1,459 @@
+{
+  "dealer": "barmund",
+  "asOfSeason": 9,
+  "notes": "Barmund gets almost all of its growth in the Recruit Phase. Cheers fires when a Brew lands on a Dwarf, and Cheerer's Union, Toastmaster Thorim, Dromlim Smash and Gunnar Copperhammer turn those Cheers into permanent board-wide stats (Recruit-Phase gains are permanent and combat gains are temporary: rules.json). In combat it has Taunt bodies (Vaultkeepers, Adventurous Attendant), Barrier (Rock Bouncers, Skabs, the Skab's Shield Dec T5 relic) and Overwhelm (AWOL Warcrier, Dromlim Smash, Warcrier grants, Strongarm's Anvil). It has no printed Flying, Cleave, Piercing or removal. So it wins by outgrowing the opponent and rarely by disrupting it. These matchups assume equal skill and similar tempo, with Dec relics (Mithril Mead, Goldstem, Strongarm's Anvil, Skab's Shield) and the Dec week-1 spells.",
+  "vs": [
+    {
+      "opponent": "thunk",
+      "score": -1,
+      "verdict": "Unfavored",
+      "why": "Thunk's in-combat tools answer Barmund's defence directly. Uruk Captain gives the Orcs in its row Multistrike and Rage at Kickstart. The first swing pops a Barrier (Rock Bouncers, Skab Copperhide, Skab's Shield), and the second picks a new target and lands for real. Rage keeps the attacker at 1 HP or more while it attacks into your big Taunt bodies. Tyrranical Tul'Rag gives all allies +12/+4 every time an Orc attacks, so a Multistrike board outgrows your Recruit-Phase stats within a single fight. Breathstealer (Dec T5: +12/+6 to its units, Overwhelm on its strongest Orc) adds spill that pops back-row Barriers. Thunk also spikes at Tier 3 (Captain), while Cheerer's Union comes at Tier 4. Barmund's edge is its ceiling: Tyrranical's burst resets every combat, and golden Cheerer's Union (+10/+10 per Cheers) or Toastmaster Thorim keeps adding permanent board-wide stats, so long Final Stage series close the gap.",
+      "howToWin": [
+        "Don't greed the Group Stage. Take Grand Vaultkeeper and Adventurous Attendant (Taunt) early, and use Strongarm Flexer plus Grand Heist Grifter at Tier 3 to reach Cheerer's Union before Thunk finds its Tier 5 Tul'Rag.",
+        "Pour hand Brews into an uncapped Cheers sink (AWOL Warcrier or Ruffled Rock Bouncer) with Cheerer's Union on board. Every Cheers is permanent +5/+5 to all, and Thunk's Tyrranical burst is combat-only.",
+        "Give AWOL Warcrier its Brews late in the Recruit Phase. Its '+15 DMG and Overwhelm until next turn' is then live in the fight, and Overwhelm spill is your only way to reach Two-Time Kaz or Tul'Rag in the back row.",
+        "In Clan War prep runs / Gauntlet only, hold the dealer spell Tuck's Last Shot or Anvil of Fates for the Final Stage hearts you drop while scaling."
+      ],
+      "positioning": "Put Grand Vaultkeeper (Taunt) in slot 1 so Skab's Shield (Dec: 'Kickstart: Give your front-left ally Barrier') lands on it. Multistrike re-targets its second attack, so spread Barriers over several front units (Skab Copperhide hands a Dwarf ally Barrier per Cheers) instead of stacking one wall. Keep Cheerer's Union and Toastmaster Thorim behind a sturdy front unit in the same column (Benevolent Protector 3/10 fits either row).",
+      "threats": ["Uruk Captain", "Tyrranical Tul'Rag", "Two-Time Kaz", "Frolicking Double Trouble", "Whetstone Armsbearer", "Breathstealer"],
+      "tech": ["Grand Vaultkeeper", "Skab's Shield", "Skab Copperhide", "AWOL Warcrier", "Dromlim Smash", "Vengeful Shakka", "Tuck's Last Shot (dealer spell: Clan War prep runs / Gauntlet only)"]
+    },
+    {
+      "opponent": "roni",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "Both dealers scale in the Recruit Phase: Combo chains (Faelan Twinspell +7/+5 per Combo, Recurring Archivist +6/+4 to allies per Combo) against Cheers (Cheerer's Union +5/+5 to all per Cheers, uncapped on AWOL Warcrier or Rock Bouncers). Roni protects itself with Barrier (Peak Caedrel, Oakheart Warden, Glorious Enchanter, Faelan's 'Ranged or Barrier') and keeps Ranged carries in the back row. Barmund's Overwhelm attacks it on both fronts. AWOL Warcrier gives a Dwarf ally Overwhelm and +15 DMG per Cheers, and Dromlim Smash has Overwhelm. Excess damage spills onto a random enemy, which pops Barriers and can hit the back-row Ranged units that column shielding otherwise protects. Roni's only early pressure, Windstrike Grandmaster (+4/+4 and Multistrike to its row), lasts only for that combat. Roni also chokes on the same 6-card hand limit.",
+      "howToWin": [
+        "Absorb Windstrike Grandmaster rounds with Taunt bodies (Grand Vaultkeeper, Adventurous Attendant). Its buff is gone next fight, while your Brews stay.",
+        "Build toward Overwhelm: AWOL Warcrier as the main Cheers sink, Dromlim Smash at Tier 5, and Strongarm's Anvil (Dec T4: Discover a unit, give it Overwhelm) for a third spiller.",
+        "Out-scale in the Final Stage with Toastmaster Thorim plus Cheerer's Union. Roni needs plays of the same or a higher Tier to fire each Combo, while each of your hand Brews is played twice.",
+        "Expect Faelan's Barrier to soak one hit. Send several medium Overwhelm swings rather than one big one."
+      ],
+      "positioning": "Put the Overwhelm units (AWOL Warcrier, Dromlim Smash) in the front row so they attack early in slot order and spill several times before Roni's Ranged carries fire. Grand Vaultkeeper with Taunt takes the Multistrike row's hits, and Cheerer's Union sits behind it in the back row.",
+      "threats": ["Windstrike Grandmaster", "Faelan Twinspell", "Recurring Archivist", "Unifying Swordmaster", "Peak Caedrel", "Sharpshooter Aeris"],
+      "tech": ["AWOL Warcrier", "Dromlim Smash", "Strongarm's Anvil", "Grand Vaultkeeper", "Cheerer's Union", "Toastmaster Thorim"]
+    },
+    {
+      "opponent": "jingle_jack",
+      "score": 0,
+      "verdict": "Even",
+      "why": "A neutral-heavy board has exactly the tech that hurts Barmund's wall. Vengeful Shakka's Kickstart steals Taunt from all enemy units, so your Vaultkeepers stop pulling attacks. Getova Here swaps your rows, exposing the back-row Cheerer's Union and Toastmaster Thorim. Deadly Joke destroys whatever kills it, often your Brew-stacked Dromlim Smash or AWOL Warcrier. On the other side, Jack's payoffs are Tier 5 bodies with low HP (Double-Trouble Bjorn 12/4, Shay the Warden 9/2), and Overwhelm spill from AWOL or Smash kills them. Sovereign Shakka and Honest Fellow count different factions, so a board that leans on neutrals scales less per turn. Barmund has almost no Death abilities, so Jack's Death doubling gives it nothing to copy. Both sides have strong economies (Hustling Coinflipper and Unity Unleashed against Grand Heist Grifter and Penny-Pinching Grifter).",
+      "howToWin": [
+        "Spread stats board-wide (Cheerer's Union, Grand Vaultkeeper, Gunnar Copperhammer) instead of building one Brew tower, so Deadly Joke only takes out a small share of your power.",
+        "Back up Taunt with Barrier. Vengeful Shakka can steal Taunt but not Barrier, so Skab Copperhide, Line-Breaker Skab and Barrier Rock Bouncers still protect you.",
+        "Load AWOL Warcrier's Cheers at End Turn so Overwhelm spill can reach Bjorn or Shay in the back row.",
+        "Use your own Jack slots too: Shay the Warden gives your Taunt Vaultkeepers Barrier, and Vengeful Shakka steals their Taunt wall (Shay, Honest Fellow, Charging Unity)."
+      ],
+      "positioning": "Taunt ignores back-row shielding. Keep one Taunt body in each row so a Getova Here swap still leaves a Taunt in front. Benevolent Protector (3/10) can survive in the front row if it gets swapped there. Depending on Kickstart order, Skab's Shield's 'front-left ally' may be a different unit after the swap.",
+      "threats": ["Vengeful Shakka", "Deadly Joke", "Getova Here", "Sovereign Shakka", "Double-Trouble Bjorn", "Shay the Warden"],
+      "tech": ["AWOL Warcrier", "Dromlim Smash", "Skab Copperhide", "Cheerer's Union", "Vengeful Shakka", "Shay the Warden"]
+    },
+    {
+      "opponent": "gorm",
+      "score": -1,
+      "verdict": "Unfavored",
+      "why": "Gorm's Freeze line goes straight at Barmund's damage plan. Hailwing Zenith ('Kickstart: Frostbite 3 random enemy units'), Tucked Yeti Chonker and Battle-scarred Mountaineer Frostbite your units. A Frostbitten unit's DMG is cut by its own DMG until it attacks or takes damage, so a Brew-stacked Dromlim Smash or an AWOL Warcrier holding +15 DMG wastes its first swing. Glacial Gains: Icebreaker then gives Gorm +3/+3 permanently each time a unit's DMG drops to 0. The Survive engine (Volley Yeti Huckster plus Rhino Ravager: +6 DMG permanently per Survive ally) loads Gorm's board before the first attack, and Cold as Ice Queen gives it its own Barrier and Taunt. Barmund's answers are random. Overwhelm spill can break one Frostbite or kill a fragile payoff (Volley 8/4, Glacial Gains: Warcry 4/6), and its Recruit-Phase ceiling is comparable in long series.",
+      "howToWin": [
+        "Spread DMG over many units (Cheerer's Union, Gunnar Copperhammer, Grand Vaultkeeper's Brew to all) instead of one Brew tower. Hailwing Zenith freezes 3 random units, not your whole board.",
+        "Reach Cheerer's Union at Tier 4 and win Group rounds before Gorm's Tier 5 Freeze line (Hailwing Zenith, Glacial Gains) comes online.",
+        "Remove Taunt from Cold as Ice Queen with Vengeful Shakka so your swings can land on the Survive payoffs.",
+        "Getova Here swaps Gorm's rows, so its back-row Volley Yeti Huckster and Warcry move into the front line."
+      ],
+      "positioning": "Don't put Brewful Protector behind a carry that might be Frostbitten. Its 'When the ally in front of me would take damage, I take it instead' keeps the carry from taking the damage that would end its Frostbite. Put Taunt bodies in front: they get hit first, which breaks their Frostbite early.",
+      "threats": ["Hailwing Zenith", "Glacial Gains: Icebreaker", "Glacial Gains: Warcry", "Volley Yeti Huckster", "Rhino Ravager", "Cold as Ice Queen", "Tucked Yeti Chonker"],
+      "tech": ["Cheerer's Union", "Gunnar Copperhammer", "AWOL Warcrier", "Dromlim Smash", "Vengeful Shakka", "Getova Here"]
+    },
+    {
+      "opponent": "saya",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Both dealers grow permanently but at different times. Saya grows in combat: Shuriken Savant gives +6/+6 to allies per Ninja summoned, Iron-Grip Ambushido pays per Ninja attack, and Nightclaw Posse pays at End Turn per summon. So Saya keeps growing even in the fights it loses. Barmund grows in the Recruit Phase. Saya's many small summons (Waylayer Lotus, Purr-fect Phantom, Kabukingpin's copies) each pop a Barrier cheaply. In return, Overwhelm spill hits a random enemy, and Stealth does not stop spill, so AWOL Warcrier and Dromlim Smash can kill the fragile back-row payoffs (Savant 8/4, Iron-Grip 5/4). Grand Vaultkeeper's Taunt soaks the small Ambush swings. The two peak at roughly the same time, Tier 4 to Tier 5.",
+      "howToWin": [
+        "Race the economy: Grand Heist Grifter and Penny-Pinching Grifter at Tier 3 get you to Toastmaster Thorim or Brew-Mammy Boima before Nightclaw Posse snowballs.",
+        "Stack Overwhelm on AWOL Warcrier and Dromlim Smash so spill can kill Savant or Iron-Grip mid-fight, which cuts that fight's permanent gains for Saya.",
+        "Brew a Taunt Vaultkeeper heavily so the 1/2 to 3/1 summons trade into it instead of into your engine.",
+        "Deadly Joke punishes Kunoichi Twinblade or a Kabukingpin copy that kills it."
+      ],
+      "positioning": "Grand Vaultkeeper (Taunt) goes in slot 1 with Skab's Shield. Waylayer Lotus summons have First Strike, so put your Barrier units where the small swings land first. A summon placed in a dead unit's slot takes that slot's place in the attack order, so expect several extra hits on your front row each fight.",
+      "threats": ["Shuriken Savant", "Iron-Grip Ambushido", "Nightclaw Posse", "Waylayer Lotus", "Kunoichi Twinblade", "Pouncing Nightclaw"],
+      "tech": ["AWOL Warcrier", "Dromlim Smash", "Grand Vaultkeeper", "Cheerer's Union", "Deadly Joke", "Getova Here"]
+    },
+    {
+      "opponent": "tuck",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Both are greedy Recruit-Phase scalers, so this is a race to Tier 5. Admiral Booty Bill gives +3/+3 to all units per Plunder trigger, against Cheerer's Union's +5/+5 to all per Cheers. Tuck's Bounty and combat-open lines need enemies to take damage (Bloodhound Bounty Hunter marks enemies when they first take damage; Tsunami Titan opens a Treasure after Pirate allies deal damage; Zahara Niceshot hits Bountied enemies). Barmund's Barrier ignores the first damage, so Rock Bouncers, Skab Copperhide and Skab's Shield slow those lines. Tuck's engine units sit in the back row with low HP (Bill 4/7, Tsunami Titan 9/3), and Overwhelm spill can kill them, but only for that fight. Its main Treasure growth happens in the shop, where you can't touch it.",
+      "howToWin": [
+        "Build economy first (Strongarm Flexer, then Grand Heist Grifter) and get Cheerer's Union at Tier 4 before Tuck's Tier 5 Bill and Bodacious Booty.",
+        "Keep Barriers refreshing each fight: Skab Copperhide's Cheers gives a Dwarf ally Barrier (6 per turn), and Heaving Rock Bouncer gives one at Kickstart.",
+        "Use AWOL Warcrier and Dromlim Smash Overwhelm to pick off back-row Bill or Tsunami Titan before they add combat Treasures.",
+        "In Clan War prep runs / Gauntlet only, hold the dealer spell Tuck's Last Shot or Anvil of Fates. Both decks lose early hearts while they greed."
+      ],
+      "positioning": "Spread Barriers over the front row rather than stacking them on one unit, because Zahara Niceshot hits every Bountied enemy at once. Put your Overwhelm units in the front so they swing early.",
+      "threats": ["Admiral Booty Bill", "Bodacious Booty", "Staycation Leviathan", "Sun-Kissed Seraphine", "Zahara Niceshot", "Bloodhound Bounty Hunter"],
+      "tech": ["Skab Copperhide", "Heaving Rock Bouncer", "Skab's Shield", "AWOL Warcrier", "Cheerer's Union", "Grand Heist Grifter"]
+    },
+    {
+      "opponent": "brimlet",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Both dealers are slow and greedy and peak late. Mild Gorgon Zola gives its units +6/+6 per discarded unit, with Balrock the Fallen discarding 3 every End Turn. Against it you have Cheerer's Union with Toastmaster Thorim. Brimlet's combat-discard burst (MVP Lucifair; Ankle-Breaker Bullish gives +10/+10 per combat discard) is temporary and needs free slots, and Barmund's Taunt walls soak those summon swings. Brimlet does have Cleave (Cleaving Cerberus, and Eternal Wrath gives Demons Cleave), which hits the target's row neighbours at full damage and can strip three front-row Barriers in one swing. Hardented Wrath's Barrier also blanks your first big Overwhelm hit. Barmund's Tier 3 Grifter economy usually reaches Tier 5 first. Neither dealer can disrupt the other's Recruit-Phase engine.",
+      "howToWin": [
+        "Win the Group Stage on Tier 3-4 boards (Grand Vaultkeeper Taunt plus Cheerer's Union). Brimlet's real payoffs also wait until turns 7-8.",
+        "Turn Grifter economy into an early Tier 5 for Toastmaster Thorim or Brew-Mammy Boima, and aim for golden Cheerer's Union.",
+        "Expect big temporary Ankle-Breaker swings and don't panic-sell your engine. Those stats are gone next combat.",
+        "Deadly Joke trades with a single big MVP Lucifair or Fangirl carry."
+      ],
+      "positioning": "Cleave splashes only within the target's row, so keep printed-Barrier units (Ruffled Rock Bouncer, Skab Copperhide) in the back row behind sturdy front units. Put the high-HP Taunt Vaultkeeper in front to take the Cleave hits.",
+      "threats": ["Mild Gorgon Zola", "Balrock the Fallen", "MVP Lucifair", "Ankle-Breaker Bullish", "Cleaving Cerberus", "Eternal Wrath"],
+      "tech": ["Grand Vaultkeeper", "Cheerer's Union", "Toastmaster Thorim", "Grand Heist Grifter", "Dromlim Smash", "Deadly Joke"]
+    },
+    {
+      "opponent": "mimi",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Both dealers are slow and peak with permanent stats: Wrenching Outmaneuver (+2/+2 to Gnomes per Module) and Ho-Ho-Bro 9000 against Cheerer's Union. Overwhelm spill and big swings kill 1-HP Linked tokens and strip Aegis Wall-o-matic's Barrier. Killing tokens has a cost, though: each Linked death gives Watts the Freak's Gnomes +3/+3 permanently, and Link splits one big hit across Linked allies. Bro Over 9000's Kickstart spike (+4/+4 per Module per unit) only lasts that combat, while your Brew stats stay. Mimi's 'your Gnomes' payoffs get weaker with every non-Gnome unit on its board.",
+      "howToWin": [
+        "Win on permanent volume. Mimi's Kickstart spikes reset each fight, while Toastmaster Thorim plus Cheerer's Union keep stacking.",
+        "Get to Tier 4 quickly. Mimi's early pressure (Madcap Earthshaker, Captain Sparks McFly) is modest, so an on-curve Cheerer's Union holds.",
+        "Make the hits count: AWOL Warcrier's +15 DMG and Overwhelm go through Link splitting better than many small hits.",
+        "Getova Here pulls Mimi's back-row ongoing payoffs (Wrenching Outmaneuver, Watts the Freak) into the front."
+      ],
+      "positioning": "Bro Over 9000 and Ho-Ho-Bro 9000 resolve at Kickstart, before any attack, so have Skab's Shield and printed Barriers on the front units that take the first big swings. Keep Cheerer's Union in the back behind a Taunt Vaultkeeper.",
+      "threats": ["Wrenching Outmaneuver", "Bro Over 9000", "Ho-Ho-Bro 9000", "Watts the Freak", "Aegis Wall-o-matic", "Botsitter Legion"],
+      "tech": ["AWOL Warcrier", "Dromlim Smash", "Cheerer's Union", "Gunnar Copperhammer", "Getova Here", "Skab's Shield"]
+    },
+    {
+      "opponent": "xochi",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Xochi's late payoffs are as big as Barmund's. Crimson Tonalli ('Kickstart: Give your units +10/+10 for each unit you sacrificed this game'), Beach Bod Chalchi and the 25/25 Tezcatlipoca Guardian build boards of 15/15 to 25/25+ by turns 8-10. Its Blood Bond side line (Lady Tonalli: 'Hurt: Give an enemy Blood Bond') shares damage between bonded units, and Barmund's Barriers blank the first of those hits. Overwhelm spill reaches Xochi's low-HP back-row Ritual pieces (Floating Ghost Stepper, Playday Oracle). Crimson Tonalli is a Taunt unit that Vengeful Shakka can strip. Neither dealer disrupts the other's shop engine, so it comes down to who scales faster.",
+      "howToWin": [
+        "Both decks are slow early. Win Group rounds with a Tier 3 Taunt wall plus Cheerer's Union while Xochi's 2/3 to 4/3 bodies are still small.",
+        "Reach Tier 5 Toastmaster Thorim or Gunnar Copperhammer before Xochi's sacrifice counters pass about 5, when Crimson Tonalli starts paying.",
+        "Use Deadly Joke on a single Starbound Ruler or Bloodthirsty Ruler carry.",
+        "Keep Barriers up (Skab Copperhide, Skab's Shield) to blunt Blood Bond damage sharing."
+      ],
+      "positioning": "Put Overwhelm units in the front so their spill can reach the back-row Playday Oracle or Ritual units early in the fight. Spread Barriers so Blood Bond's shared damage hits shields first.",
+      "threats": ["Crimson Tonalli", "Tezcatlipoca Guardian", "Beach Bod Chalchi", "Bloodthirsty Ruler", "Playday Oracle", "Lady Tonalli"],
+      "tech": ["Skab Copperhide", "AWOL Warcrier", "Dromlim Smash", "Cheerer's Union", "Vengeful Shakka", "Deadly Joke"]
+    },
+    {
+      "opponent": "gulfang",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "Barmund hits two of Gulfang's listed weak spots. The combat-summon line (Funkadelic Noxious Drake summons 3 Dragons that attack immediately; Bonzo Guardian gives each summon +10 DMG) wastes those swings on a Taunt wall: Grand Vaultkeeper with Skab's Shield and a pile of Brews absorbs them. The lean-board line (Lonewing Alpha, Voltara the Cyclone, Drakeheart doubling the last unit) bets on one or two giant carries, and Barmund's board-wide stats mean those carries face six big units instead of one target. The main devour engine (Overcharged Voltara feast turns) is as strong as Cheerer's Union, but it needs fodder and coins, and Barmund's Tier 3 Grifter economy gets to Tier 5 faster. Gulfang's Cleave (Rampant Chaos) and Flying (Pyrotechnics Subjugator) can still strip Barriers and reach the back row.",
+      "howToWin": [
+        "Keep a Taunt unit with Barrier on board every fight: Grand Vaultkeeper with Skab's Shield, or Adventurous Attendant early. Noxious Drake summons that 'attack immediately' then hit the wall.",
+        "Out-tempo the feast. Use Strongarm Flexer refreshes and Grand Heist Grifter steals to reach Tier 4 Cheerer's Union while Gulfang is still devouring Tier 2-3 fodder.",
+        "Against a lean board, AWOL Warcrier's '+15 DMG and Overwhelm' gives every Cheers turn a heavy hitter, and Deadly Joke trades with the single carry.",
+        "Win Group rounds 3-6, when Gulfang is weakest if it misses its early summoners or Guardian Subjugator."
+      ],
+      "positioning": "Grand Vaultkeeper (Taunt) goes in slot 1 under Skab's Shield, and a second Taunt body goes in the back row, since Taunt works from either row. Cleave splashes only along the target's row. While all three front units stand, a back-row Cheerer's Union is safe from Rampant Chaos, so keep the front row full of high-HP bodies.",
+      "threats": ["Overcharged Voltara", "Funkadelic Noxious Drake", "Bonzo Guardian", "Rampant Chaos", "Voltara the Cyclone", "Pyrotechnics Subjugator"],
+      "tech": ["Grand Vaultkeeper", "Skab's Shield", "Adventurous Attendant", "AWOL Warcrier", "Grand Heist Grifter", "Deadly Joke"]
+    },
+    {
+      "opponent": "mortimer",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "Cursed units die right after they attack, so each one gets exactly one swing. Barmund's Barriers (Deflecting, Ruffled and Heaving Rock Bouncer, Skab Copperhide, Line-Breaker Skab, Skab's Shield) ignore that first damage, so those 1-HP Cursed swings are wasted. The Taunt Vaultkeepers soak the rest. Overwhelm spill from AWOL Warcrier and Dromlim Smash punishes the back-row banks (Zombie Shelob Syphi, Riptide Bulwark) during the fight. The main catch is Ungoliant-Phobia ('Attack and Death: Deal 1 DMG to all units'), which pops every Barrier on your board at once. That same ping triggers your Hurt units, though: Adventurous Attendant and Brewful Protector get a Brew, Shield-Surfer Boima gives 2 Splash-Brews to allies (4 per turn) that fire Cheers mid-fight, and Guarded Rock Bouncer gains +1/+1 permanently per broken Barrier. Mortimer still banks permanent stats from its own deaths (Riptide Finhead, Zombie Shelob Syphi) whatever you do, so the edge is modest.",
+      "howToWin": [
+        "Keep Barriers on several units. Skab Copperhide re-applies Barrier per Cheers (6 per turn), so End-Turn Brews from Grand Vaultkeeper re-shield the board every round.",
+        "Equip Shield-Surfer Boima in the Boima slot for this matchup. Mortimer's board-wide pings turn into combat Splash-Brews and Cheers for you.",
+        "Load AWOL Warcrier and Dromlim Smash with Overwhelm so spill hits back-row Zombie Shelob Syphi or Doyenne Ghoulish.",
+        "Vengeful Shakka removes Taunt from Deathly Invoker's summons and Mortimer's other Taunt bodies."
+      ],
+      "positioning": "Put printed-Barrier units in the front row where Cursed swings land first. A full board helps you here, because Mortimer's summons only fill its own board and never your slots. Keep Shield-Surfer Boima and Adventurous Attendant where they will be hit: Ungoliant's ping reaches every unit, so any slot works.",
+      "threats": ["Ungoliant-Phobia", "Zombie Shelob Syphi", "Madame Ghoulish", "Infesting Spider Mama", "Doyenne Ghoulish", "Deathly Invoker"],
+      "tech": ["Skab Copperhide", "Heaving Rock Bouncer", "Shield-Surfer Boima", "Guarded Rock Bouncer", "AWOL Warcrier", "Vengeful Shakka"]
+    },
+    {
+      "opponent": "fiddle",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Fiddle's Heckle storm grows from your attacks. Delirious Duo gives its units +6/+3 permanently per Heckle, Rampant-Ref Dodo re-fires Heckles, and Overhead Outrider pays per Heckle at End Turn. Barmund is the slow, fixed-size board Fiddle likes to face, and it has no Flying or Cleave to reach the back-row Heckle units. In return, Barmund's Barriers blank Trap pings and the 2 DMG from Frothing Guzzler. Its stats are spread board-wide, so Glowcap Cherisher's 'half the stats of a random enemy that received Poisoned' takes half of an average unit, not of a single carry. Overwhelm spill also clears 1-HP Traps.",
+      "howToWin": [
+        "Don't add attacks you don't need. Splashguard Skab's 'attacks immediately' (and, in Clan War prep runs / Gauntlet, the dealer spell Oaken Edge's Multistrike) each feed Fiddle one more Heckle.",
+        "Spread stats (Cheerer's Union, Gunnar Copperhammer, Grand Vaultkeeper) so the Poison Siphon steals little.",
+        "Use Getova Here to swap Fiddle's rows. Its back-row Heckle payoffs move into the front where your swings can reach them.",
+        "AWOL Warcrier and Dromlim Smash Overwhelm clears Traps and can spill onto Delirious Duo."
+      ],
+      "positioning": "Frothing Guzzler pings your strongest unit, so give the unit you Brew most a printed Barrier (Skab Copperhide, Ruffled Rock Bouncer) or put it in slot 1 for Skab's Shield. Booby Trap gives one of your units Confused, which makes it hit a random ally of yours for half its DMG first. Units with Barrier soak that self-hit.",
+      "threats": ["Delirious Duo", "Rampant-Ref Dodo", "Overhead Outrider", "Chant-Charged Outrider", "Frothing Guzzler", "Glowcap Cherisher", "Apex Dodo"],
+      "tech": ["Getova Here", "AWOL Warcrier", "Dromlim Smash", "Skab Copperhide", "Cheerer's Union", "Gunnar Copperhammer"]
+    },
+    {
+      "opponent": "elyra",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Both dealers are slow and scale in the Recruit Phase. Harmonic Astrolabe gives (unique Focus Spells + 1) x +10/+10 to all at End Turn, and Spellweaver Beatrix adds +6/+6 per cast, against Cheerer's Union and Toastmaster Thorim. Elyra's Piercing attackers (Lightweaver Ambrose: Multistrike, Piercing, double DMG on Attack; Titanic and Ominous Talos) hit the whole target column. Each swing can pop a front and a back Barrier and gets past column shielding. Elyra's payoffs are fragile, though (Spellweaver Beatrix 4/4), and Overwhelm spill reaches them. Its single-carry Starbound/Recursive Fizzlewick line loses to Deadly Joke. Both decks clog the 6-card hand (Focus Spells against Brews).",
+      "howToWin": [
+        "Match its Tier 4 spike: Cheerer's Union lands at the same Tier as Harmonic Astrolabe, so be on curve with Grifter economy.",
+        "Keep AWOL Warcrier and Dromlim Smash Overwhelm active to spill onto Spellweaver Beatrix and other low-HP back-row pieces.",
+        "Deadly Joke against Recursive Fizzlewick or a Core-Crystal Astrolabe-fed carry.",
+        "Mind the hand: play Brews before you pick Discovers so Toastmaster's doubles aren't lost to overflow."
+      ],
+      "positioning": "Piercing hits the target's whole column, so don't put a key back-row engine piece (Cheerer's Union, Toastmaster Thorim) behind your most-hit front unit. Brewful Protector behind a front Taunt unit takes that unit's damage as well as its own Piercing hit, so its 10 HP soaks the whole column.",
+      "threats": ["Harmonic Astrolabe", "Spellweaver Beatrix", "Lightweaver Ambrose", "Titanic Talos", "Moonlit Strix", "Recursive Fizzlewick"],
+      "tech": ["AWOL Warcrier", "Dromlim Smash", "Cheerer's Union", "Toastmaster Thorim", "Brewful Protector", "Deadly Joke"]
+    }
+  ],
+  "pairings": [
+    {
+      "partner": "roni",
+      "rating": "A",
+      "why": "Roni's Combo fires when you play any unit of equal or higher Tier, from any faction. Archmage Caedrel counts every unit played. Roni's Dec relic Verdant Hand buffs every unit added to your hand. Barmund's Grand Heist Grifter ('Cheers: Steal all units from the Shop', once per turn) and Shoplifting Gold Digger fill your hand with free units. Each stolen unit is another play for Combo and Caedrel, and selling it afterwards pays Goldstem's 3 Brews. Superman Caedrel refreshes the Shop with 3 buffed Elves, which the Heist then steals.",
+      "crossCombos": [
+        {
+          "name": "Heist Combo Chain",
+          "pieces": [
+            {"type": "unit", "name": "Grand Heist Grifter"},
+            {"type": "unit", "name": "Strongarm Flexer"},
+            {"type": "unit", "name": "Archmage Caedrel"},
+            {"type": "unit", "name": "Recurring Archivist"},
+            {"type": "relic", "name": "Goldstem"},
+            {"type": "keyword", "name": "Combo"}
+          ],
+          "howItWorks": [
+            "Strongarm Flexer: 'Cheers: Refresh the Shop with units from your most common faction. (1 left!)'. Brew it first for a free refresh.",
+            "Grand Heist Grifter: 'Cheers: Steal all units from the Shop. (1 left!)'. Brew it to take the whole Shop into your hand (6-card limit; overflow is destroyed).",
+            "Play each stolen unit. Archmage Caedrel: 'End Turn: Gain +4/+4 for each unit you played this turn'. Every stolen unit you play adds +4/+4.",
+            "Combo fires when you play a unit of at least the Combo unit's Tier (any faction), so stolen units at your Shop Tier also fire Combos. Recurring Archivist: 'End Turn: Give allies +6/+4 for each Combo triggered this turn'. Its allies include your Dwarves.",
+            "Sell the stolen units you don't keep. Goldstem (Dec T3): 'When you sell a unit, get 3 Brews (5 left!)'. That refuels Cheers for the next turn."
+          ]
+        },
+        {
+          "name": "Takeaway Elves",
+          "pieces": [
+            {"type": "unit", "name": "Superman Caedrel"},
+            {"type": "unit", "name": "Grand Heist Grifter"},
+            {"type": "relic", "name": "Goldstem"},
+            {"type": "spell", "name": "Brew"}
+          ],
+          "howItWorks": [
+            "Superman Caedrel: 'Sell: Refresh the Shop with 3 Elves, then give them Ranged and half my stats.' Brew it up first, since its stats carry over to the 3 Elves.",
+            "Selling it also triggers Goldstem: 'When you sell a unit, get 3 Brews'.",
+            "Play one of those Brews on Grand Heist Grifter: 'Cheers: Steal all units from the Shop.' You take all 3 buffed Ranged Elves for 0 coins.",
+            "Superman Caedrel and Archmage Caedrel share a unit slot, so this is the alternative to Heist Combo Chain."
+          ]
+        },
+        {
+          "name": "Verdant Haul",
+          "pieces": [
+            {"type": "relic", "name": "Verdant Hand", "id": "Relic_SK_2_3"},
+            {"type": "unit", "name": "Grand Heist Grifter"},
+            {"type": "unit", "name": "Shoplifting Gold Digger"}
+          ],
+          "howItWorks": [
+            "Verdant Hand (Roni Dec relic): 'When a unit is added to your hand, give it +2/+2.'",
+            "Grand Heist Grifter's Cheers steals every Shop unit into your hand, and each gets +2/+2. Shoplifting Gold Digger: 'Sell: Refresh the Shop and steal a unit' adds one more.",
+            "Brews are spells, not units, so Brews arriving in hand get nothing from Verdant Hand."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "xochi",
+      "rating": "A",
+      "why": "Xochi's Shop pump ('give units in the Shop +X/+X this game') is normally cashed in one unit at a time. Grand Heist Grifter steals the whole buffed Shop in one Cheers. Both dealers also reward selling: Xochi's Dec relic Imperial Urn and Swung Drummer's Sell stack with Barmund's Goldstem and Shoplifting Gold Digger on the same sale.",
+      "crossCombos": [
+        {
+          "name": "Pumped Heist",
+          "pieces": [
+            {"type": "unit", "name": "Primordial Exorcist"},
+            {"type": "unit", "name": "Flexing Cuicapicqui"},
+            {"type": "unit", "name": "Strongarm Flexer"},
+            {"type": "unit", "name": "Grand Heist Grifter"},
+            {"type": "keyword", "name": "Sacrifice"}
+          ],
+          "howItWorks": [
+            "Primordial Exorcist: 'Ritual(1): Give units in the Shop +2/+2 this game and your front row units +5/+5.' Every Shop you see this game is bigger.",
+            "Flexing Cuicapicqui: 'When an ally is sacrificed give units in the Shop +4/+4 this game and sacrifice all units in the current Shop.' Each sacrifice raises the Shop buff again.",
+            "Refresh with Strongarm Flexer's Cheers ('Refresh the Shop with units from your most common faction'), then play a Brew on Grand Heist Grifter ('Steal all units from the Shop'). Every pumped unit goes to your hand for free.",
+            "Whether the Shop units that Cuicapicqui sacrifices count for Xochi's sacrifice payoffs is untested. The 'this game' Shop buff itself is printed."
+          ]
+        },
+        {
+          "name": "Urn and Stem",
+          "pieces": [
+            {"type": "relic", "name": "Imperial Urn"},
+            {"type": "relic", "name": "Goldstem"},
+            {"type": "unit", "name": "Shoplifting Gold Digger"},
+            {"type": "unit", "name": "Swung Drummer"}
+          ],
+          "howItWorks": [
+            "Imperial Urn (Xochi Dec T3): 'When you sacrifice or sell a unit, give other units +2/+2.' Goldstem (Barmund Dec T3): 'When you sell a unit, get 3 Brews.' Both fire on the same sale.",
+            "Both relics are Tier 3, and you pick one relic per Shop upgrade, so you can only have both if the two dealers' offers let you. Take whichever is offered and treat the other as a bonus.",
+            "Shoplifting Gold Digger: 'Sell: Refresh the Shop and steal a unit.' Each sale gives the Urn stats, the Goldstem Brews and a free unit to sell next.",
+            "Swung Drummer: 'Sell: Give your units +4/+4 and reduce all Rituals by 1'. This sale also ticks every Xochi Ritual and triggers both relics."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "thunk",
+      "rating": "B",
+      "why": "Barmund's Brews and Cheers payoffs give stats to every unit, including Orcs, and some Thunk cards pay off for each stat gain. Tree Tusk the Restful turns every Brew on an Orc into +2 HP permanently. Spook-Officer Warchief copies each in-combat stat gain of the other Orcs. Taskmaster Tul'Rag counts every attack your units make, including the extra immediate attacks from Splashguard Skab. Both factions want board slots, so it's a B: each Orc dilutes 'for each Orc' payoffs and each Dwarf dilutes Cheers sinks.",
+      "crossCombos": [
+        {
+          "name": "Iron Liver",
+          "pieces": [
+            {"type": "unit", "name": "Tree Tusk the Restful"},
+            {"type": "unit", "name": "Grand Vaultkeeper"},
+            {"type": "unit", "name": "Gunnar Copperhammer"},
+            {"type": "unit", "name": "Cheerer's Union"},
+            {"type": "spell", "name": "Brew"}
+          ],
+          "howItWorks": [
+            "A Brew is 'Give a unit +1/+1', so each Brew on an Orc is a DMG gain. Tree Tusk the Restful: 'When an Orc unit gains DMG give it +2 HP permanently.'",
+            "Grand Vaultkeeper: 'End Turn: Give a Brew to your units'. Gunnar Copperhammer: 'Play and End Turn: Give 2 Brews to all your units'. Every Orc on board gets several separate DMG gains each turn, and each one adds +2 HP.",
+            "Cheerer's Union: 'When you trigger a Cheers ability, give your units +5/+5.' Each Cheers is one more DMG gain on every Orc, so +2 HP more each.",
+            "Grand Vaultkeeper and Cheerer's Union are Barmund Tier 3-4 pieces, so this works with Tree Tusk (Thunk Tier 2) from mid-game."
+          ]
+        },
+        {
+          "name": "Ghost Round",
+          "pieces": [
+            {"type": "unit", "name": "Spook-Officer Warchief"},
+            {"type": "unit", "name": "Barrel-Beat Thorim"},
+            {"type": "unit", "name": "Pint-Pilfered Gunnar"},
+            {"type": "unit", "name": "Uruk Captain"},
+            {"type": "keyword", "name": "Kickstart"}
+          ],
+          "howItWorks": [
+            "Kickstart abilities fire in slot order. Put Barrel-Beat Thorim before Pint-Pilfered Gunnar. Barrel-Beat Thorim: 'Kickstart: Give your Brews +8/+8 until next turn.'",
+            "Pint-Pilfered Gunnar: 'Kickstart: Give your units 2 Splash-Brews.' Every Orc gains stats in combat.",
+            "Spook-Officer Warchief: 'Rage. When a different Orc ally gains stats in combat I gain the same amount.' Each of those Orc gains is copied onto Spook-Officer.",
+            "Uruk Captain's Kickstart gives Orcs in its row Multistrike and Rage, so a pumped Spook-Officer in that row swings twice. These are combat gains, so they reset after the fight."
+          ]
+        },
+        {
+          "name": "Taskmaster's Tab",
+          "pieces": [
+            {"type": "unit", "name": "Taskmaster Tul'Rag"},
+            {"type": "unit", "name": "Splashguard Skab"},
+            {"type": "unit", "name": "Pint-Pilfered Gunnar"},
+            {"type": "relic", "name": "Mithril Mead", "id": "Relic_SK_10_1"}
+          ],
+          "howItWorks": [
+            "Taskmaster Tul'Rag: 'End Turn: Give your Orcs +7/+4 for each attack your units made last combat.' It counts every unit's attacks, Dwarves included.",
+            "Splashguard Skab: 'Cheers: Give Barrier to a random Dwarf ally in my row until next turn, if in combat it attacks immediately. (2 left!)'",
+            "Combat Brews trigger Cheers in combat: Pint-Pilfered Gunnar's Kickstart Splash-Brews, and Mithril Mead (Dec T2) 'Kickstart: Give an ally a Splash-Brew'. Splashguard's 2 Cheers give 2 extra immediate attacks, which is +14/+8 permanent for your Orcs at the next End Turn."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "mortimer",
+      "rating": "B",
+      "why": "Mortimer damages its own board on purpose: Zombie Frightful Baggins and Zombie Summoner ping your units, and Ungoliant-Phobia pings all units. Barmund's Hurt cards turn every ping into Brews. Mortimer's Cursed units also die after every attack, which feeds Barmund's only Avenge card, Bling Buddies' Union. Most of the payoff is combat-only, so it's a B. It also costs your own Barriers.",
+      "crossCombos": [
+        {
+          "name": "Bar-Fight Brews",
+          "pieces": [
+            {"type": "unit", "name": "Zombie Frightful Baggins"},
+            {"type": "unit", "name": "Zombie Summoner"},
+            {"type": "unit", "name": "Shield-Surfer Boima"},
+            {"type": "unit", "name": "Adventurous Attendant"},
+            {"type": "unit", "name": "Cheerer's Union"},
+            {"type": "keyword", "name": "Hurt"}
+          ],
+          "howItWorks": [
+            "Zombie Frightful Baggins: 'Kickstart and Death: Deal 1 DMG to your units, then give them +2 DMG.' Zombie Summoner: 'When a Zombie attacks, give your units +3/+2 and deal 1 DMG to them. (3 left!)'",
+            "Hurt fires whenever the unit takes damage. Shield-Surfer Boima: 'Hurt: Give 2 Splash-Brews to allies. (4 left!)'. Its Brews land in combat and fire your Dwarves' Cheers.",
+            "Cheerer's Union then gives +5/+5 to all your units per Cheers. This is a combat gain, so it lasts only that fight.",
+            "Adventurous Attendant: 'Taunt. Hurt: Get a Brew.' Each ping puts a Brew in your hand for the next Recruit Phase. That Brew is a permanent gain and Toastmaster Thorim can double it.",
+            "Cost: the 1 DMG pings also pop your own Barriers. Run Guarded Rock Bouncer ('When a Barrier breaks, gain +1/+1 permanently') in the Rock Bouncer slot to profit from it."
+          ]
+        },
+        {
+          "name": "Wake Round",
+          "pieces": [
+            {"type": "unit", "name": "Bling Buddies' Union"},
+            {"type": "unit", "name": "Infesting Spider Mama"},
+            {"type": "unit", "name": "Crossover Vaultkeeper"},
+            {"type": "keyword", "name": "Avenge (X)"}
+          ],
+          "howItWorks": [
+            "Infesting Spider Mama: 'Cursed. Death: Summon 8 Cursed Spiders.' Cursed units die right after they attack, and the Spiders summon only into free slots.",
+            "Bling Buddies' Union: 'Avenge(1): Give a Brew to 3 allies. If the ally that died was a Dwarf, give 1 Splash-Brew instead.' Every Cursed death hands out Brews mid-fight.",
+            "Crossover Vaultkeeper: 'Cheers: Give units in my row +4/+4' has no cap, so each Brew that lands on it pumps its whole row again.",
+            "Bling Buddies' Union takes the Union slot, so Cheerer's Union is not on board in this build, and these stats are combat-only."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "gulfang",
+      "rating": "B",
+      "why": "Gulfang's devour engine runs on fodder and coins, which are its listed weak points. Barmund's Grand Heist Grifter supplies a whole Shop of free units every turn. Barmund's board-wide Brews and Cheers payoffs ('your units', 'allies') also grow the Dragons. Board slots are the limit, so it's a B: fodder has to be played before it can be devoured.",
+      "crossCombos": [
+        {
+          "name": "Heist Buffet",
+          "pieces": [
+            {"type": "unit", "name": "Grand Heist Grifter"},
+            {"type": "unit", "name": "Engulfing Menace"},
+            {"type": "unit", "name": "Overcharged Voltara"},
+            {"type": "unit", "name": "Guardian Subjugator"},
+            {"type": "keyword", "name": "Devour"}
+          ],
+          "howItWorks": [
+            "Grand Heist Grifter: 'Cheers: Steal all units from the Shop. (1 left!)'. That is a hand full of free fodder.",
+            "Play the stolen units into one row, then play Engulfing Menace: 'Flying. Play: Devour allies in my row.' Devour destroys the ally and Menace gains its stats.",
+            "Guardian Subjugator: 'When an ally is devoured, give your Dragons +7/+7.' Overcharged Voltara: 'End Turn: Give your units +11/+11 for each unit devoured this turn.' Your units include the Dwarves.",
+            "Keep at least one free slot (or a cheap unit) so the stolen units have room to be played before the devour."
+          ]
+        },
+        {
+          "name": "Tyrant's Tab",
+          "pieces": [
+            {"type": "unit", "name": "Ru the Tyrant"},
+            {"type": "unit", "name": "Shoplifting Gold Digger"},
+            {"type": "unit", "name": "Grand Heist Grifter"},
+            {"type": "unit", "name": "Hatchling Doubler"}
+          ],
+          "howItWorks": [
+            "Ru the Tyrant: 'Play: Devour an ally, then give 2 Dragon allies +5/+5 for each unit you've devoured this game.' The count only goes up.",
+            "Hatchling Doubler: 'Play: Devour an ally.' Use it on stolen units from Grand Heist Grifter or the unit taken by Shoplifting Gold Digger ('Sell: Refresh the Shop and steal a unit') to raise the counter for free.",
+            "Free fodder means no coins spent on bodies, so the Barmund economy pays for Ru's Tier 5 timing."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "brimlet",
+      "rating": "C",
+      "why": "Brimlet's discard payoffs count units discarded from hand, and Grand Heist Grifter fills the hand with units for free. Brews are spells, so they never count as discards. Barmund's fill-the-hand effects (Benevolent Protector, Well-Tipped Beverage Bearer) compete with Brimlet for the same 6 hand slots, so the pair works only when you cash Brews out quickly.",
+      "crossCombos": [
+        {
+          "name": "Heist to the Bin",
+          "pieces": [
+            {"type": "unit", "name": "Grand Heist Grifter"},
+            {"type": "unit", "name": "Mild Gorgon Zola"},
+            {"type": "unit", "name": "Balrock the Fallen"},
+            {"type": "keyword", "name": "Discarded"}
+          ],
+          "howItWorks": [
+            "Grand Heist Grifter: 'Cheers: Steal all units from the Shop.' The stolen units sit in your hand.",
+            "Mild Gorgon Zola: 'When a unit is discarded, give your units +6/+6.' Balrock the Fallen: 'End Turn: Discard 3 units to get a Tier 4-5 Demon.' The stolen units are free discard fodder, worth +18/+18 to all per End Turn, plus a Tier 4-5 Demon.",
+            "Play your Brews before End Turn. They are spells, not units, so they never trigger the discard payoffs and only take hand space."
+          ]
+        },
+        {
+          "name": "Full Mug Poster",
+          "pieces": [
+            {"type": "unit", "name": "Greedy Imp Poster"},
+            {"type": "unit", "name": "Well-Tipped Beverage Bearer"},
+            {"type": "spell", "name": "Brew"}
+          ],
+          "howItWorks": [
+            "Greedy Imp Poster: 'End Turn: Discard a unit to gain +2/+2 for each unit or spell in your hand.' Brews are spells, so they count.",
+            "Well-Tipped Beverage Bearer: 'Play: Fill your hand with Brews.' Holding a full hand at End Turn gives Imp Poster up to about +10/+10 once one unit is discarded.",
+            "It only pays if those Brews would otherwise sit unused. A Cheers payoff usually gets more from them, so this is a C-tier filler."
+          ]
+        }
+      ]
+    }
+  ]
+}

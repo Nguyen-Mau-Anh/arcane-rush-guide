@@ -1,0 +1,1937 @@
+[
+ {
+  "id": "Card_Relic_SK_4_6",
+  "name": "Training Cap",
+  "kind": "relic-card",
+  "isSummon": false,
+  "image": null,
+  "source": "T4",
+  "race": "Neutral",
+  "tier": 1,
+  "rarity": null,
+  "relatedRelic": "Relic_SK_4_6",
+  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/)."
+ },
+ {
+  "id": "Comsumable_Discover",
+  "name": "Triple Reward",
+  "kind": "consumable",
+  "isSummon": false,
+  "image": null,
+  "source": "T4",
+  "text": "Discover a unit of your current Shop Tier +1.",
+  "textSource": "official Beginner Guide (Merging Units): deploying a golden unit creates a Discover spell of your current shop tier +1; hero Rorik Goldvein's text calls that reward a Triple Reward"
+ },
+ {
+  "id": "Comsumable_Discover_Tier_4",
+  "name": "Triple Reward",
+  "kind": "consumable",
+  "isSummon": false,
+  "image": null,
+  "source": "T4",
+  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/)."
+ },
+ {
+  "id": "Comsumable_Gold_Coin",
+  "name": "Coin Spell",
+  "kind": "consumable",
+  "isSummon": false,
+  "image": null,
+  "source": "T4",
+  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/)."
+ },
+ {
+  "id": "Comsumable_Golden_Discover",
+  "name": "Triple Reward",
+  "kind": "consumable",
+  "isSummon": false,
+  "image": null,
+  "source": "T4",
+  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/)."
+ },
+ {
+  "id": "GD_1_1",
+  "name": "Kukulkan Guardian",
+  "kind": "guardian",
+  "isSummon": true,
+  "image": "/img/items/GD_1_1.webp",
+  "source": "T4",
+  "imageGold": "/img/items/GD_1_1_Gold.webp",
+  "race": "Aztec",
+  "tier": 5,
+  "rarity": "LEGENDARY",
+  "keywords": [
+   "Play",
+   "Death"
+  ],
+  "labels": [
+   "Guardian"
+  ],
+  "stats": {
+   "attack": 25,
+   "hp": 25,
+   "attackGold": 50,
+   "hpGold": 50
+  },
+  "text": "Play: Sacrifice a unit. Death: Summon an exact copy of different strongest Aztec you sacrificed this game and give it Cursed.",
+  "textSource": "card-art transcription",
+  "goldenText": "Play: Sacrifice a unit. Death: Summon 2 exact copies of different strongest Aztecs you sacrificed this game and give them Cursed."
+ },
+ {
+  "id": "GD_2_1",
+  "name": "Ocelotl Guardian",
+  "kind": "guardian",
+  "isSummon": true,
+  "image": "/img/items/GD_2_1.webp",
+  "source": "T4",
+  "imageGold": "/img/items/GD_2_1_Gold.webp",
+  "race": "Aztec",
+  "tier": 5,
+  "rarity": "LEGENDARY",
+  "keywords": [
+   "Kickstart",
+   "Death"
+  ],
+  "labels": [
+   "Guardian"
+  ],
+  "stats": {
+   "attack": 25,
+   "hp": 25,
+   "attackGold": 50,
+   "hpGold": 50
+  },
+  "text": "Kickstart: Equalize my DMG to the different strongest ally. Death: Split half of my DMG between your different Aztecs.",
+  "textSource": "card-art transcription",
+  "goldenText": "Kickstart: Equalize my DMG to the different strongest ally. Death: Split my DMG between your different Aztecs."
+ },
+ {
+  "id": "GD_3_1",
+  "name": "Xolotl Guardian",
+  "kind": "guardian",
+  "isSummon": true,
+  "image": "/img/items/GD_3_1.webp",
+  "source": "T4",
+  "imageGold": "/img/items/GD_3_1_Gold.webp",
+  "race": "Aztec",
+  "tier": 5,
+  "rarity": "LEGENDARY",
+  "keywords": [
+   "Ritual(X)",
+   "Attack"
+  ],
+  "labels": [
+   "Guardian"
+  ],
+  "stats": {
+   "attack": 25,
+   "hp": 25,
+   "attackGold": 50,
+   "hpGold": 50
+  },
+  "text": "Ritual(2): Absorb the units in the Shop, keep half of their stats and Refresh it. Attack: Give an enemy Blood Bond, then deal half my DMG to it.",
+  "textSource": "card-art transcription",
+  "goldenText": "Ritual(2): Absorb the units in the Shop, keep half of their stats and Refresh it. Attack: Give two enemies Blood Bond, then deal my DMG to it."
+ },
+ {
+  "id": "GD_4_1",
+  "name": "Tezcatlipoca Guardian",
+  "kind": "guardian",
+  "isSummon": true,
+  "image": "/img/items/GD_4_1.webp",
+  "source": "T4",
+  "imageGold": "/img/items/GD_4_1_Gold.webp",
+  "race": "Aztec",
+  "tier": 5,
+  "rarity": "LEGENDARY",
+  "keywords": [
+   "Kickstart"
+  ],
+  "labels": [
+   "Guardian"
+  ],
+  "stats": {
+   "attack": 25,
+   "hp": 25,
+   "attackGold": 50,
+   "hpGold": 50
+  },
+  "text": "Kickstart: Gain half the stats of all units you sacrificed this game.",
+  "textSource": "card-art transcription",
+  "goldenText": "Kickstart: Gain the stats of all units you sacrificed this game."
+ },
+ {
+  "id": "Give_Keyword_Barrier",
+  "name": "Barrier Spell",
+  "kind": "keyword-spell",
+  "isSummon": false,
+  "image": null,
+  "source": "T4",
+  "race": "Neutral",
+  "tier": 1,
+  "rarity": null,
+  "labels": [
+   "KeyWordSpell"
+  ],
+  "relatedKeyword": "Barrier",
+  "keywordText": "The first time this unit takes damage, ignore it.",
+  "keywordNote": "Card text not captured; the official keyword it grants is described in keywordText.",
+  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/)."
+ },
+ {
+  "id": "Give_Keyword_Cleave",
+  "name": "Cleave Spell",
+  "kind": "keyword-spell",
+  "isSummon": false,
+  "image": null,
+  "source": "T4",
+  "race": "Neutral",
+  "tier": 1,
+  "rarity": null,
+  "labels": [
+   "KeyWordSpell"
+  ],
+  "relatedKeyword": "Cleave",
+  "keywordText": "This unit also deals damage to enemies adjacent to the target.",
+  "keywordNote": "Card text not captured; the official keyword it grants is described in keywordText.",
+  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/)."
+ },
+ {
+  "id": "Give_Keyword_Flying",
+  "name": "Flying Spell",
+  "kind": "keyword-spell",
+  "isSummon": false,
+  "image": null,
+  "source": "T4",
+  "race": "Neutral",
+  "tier": 1,
+  "rarity": null,
+  "labels": [
+   "KeyWordSpell"
+  ],
+  "relatedKeyword": "Flying",
+  "keywordText": "This unit targets enemies in the back row (if possible).",
+  "keywordNote": "Card text not captured; the official keyword it grants is described in keywordText.",
+  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/)."
+ },
+ {
+  "id": "Give_Keyword_Multistrike",
+  "name": "Multistrike Spell",
+  "kind": "keyword-spell",
+  "isSummon": false,
+  "image": null,
+  "source": "T4",
+  "race": "Neutral",
+  "tier": 1,
+  "rarity": null,
+  "labels": [
+   "KeyWordSpell"
+  ],
+  "relatedKeyword": "Multistrike",
+  "keywordText": "This unit attacks twice.",
+  "keywordNote": "Card text not captured; the official keyword it grants is described in keywordText.",
+  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/)."
+ },
+ {
+  "id": "Give_Keyword_Overwhelm",
+  "name": "Overwhelm Spell",
+  "kind": "keyword-spell",
+  "isSummon": false,
+  "image": null,
+  "source": "T4",
+  "race": "Neutral",
+  "tier": 1,
+  "rarity": null,
+  "labels": [
+   "KeyWordSpell"
+  ],
+  "relatedKeyword": "Overwhelm",
+  "keywordText": "This unit deals excess damage to a random enemy.",
+  "keywordNote": "Card text not captured; the official keyword it grants is described in keywordText.",
+  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/)."
+ },
+ {
+  "id": "Give_Keyword_Revive",
+  "name": "Revive Spell",
+  "kind": "keyword-spell",
+  "isSummon": false,
+  "image": null,
+  "source": "T4",
+  "race": "Neutral",
+  "tier": 1,
+  "rarity": null,
+  "labels": [
+   "KeyWordSpell"
+  ],
+  "relatedKeyword": "Revive",
+  "keywordText": "Resurrects with 1 HP the first time it dies.",
+  "keywordNote": "Card text not captured; the official keyword it grants is described in keywordText.",
+  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/)."
+ },
+ {
+  "id": "Give_Keyword_Stealth",
+  "name": "Stealth Spell",
+  "kind": "keyword-spell",
+  "isSummon": false,
+  "image": null,
+  "source": "T4",
+  "race": "Neutral",
+  "tier": 1,
+  "rarity": null,
+  "labels": [
+   "KeyWordSpell"
+  ],
+  "relatedKeyword": "Stealth",
+  "keywordText": "I cannot be targeted until after I attack.",
+  "keywordNote": "Card text not captured; the official keyword it grants is described in keywordText.",
+  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/)."
+ },
+ {
+  "id": "Give_Keyword_Taunt",
+  "name": "Taunt Spell",
+  "kind": "keyword-spell",
+  "isSummon": false,
+  "image": "/img/items/Give_Keyword_Taunt.webp",
+  "source": "T4",
+  "race": "Neutral",
+  "tier": 1,
+  "rarity": null,
+  "labels": [
+   "KeyWordSpell"
+  ],
+  "relatedKeyword": "Taunt",
+  "keywordText": "This unit provokes enemies into attacking it first.",
+  "text": "Give a unit Taunt. If it already has Taunt, remove it.",
+  "textSource": "card-art transcription"
+ },
+ {
+  "id": "MD_1_1",
+  "name": "Aegis Emitter",
+  "kind": "module",
+  "isSummon": true,
+  "image": "/img/items/MD_1_1.webp",
+  "source": "T4",
+  "imageGold": "/img/items/MD_1_1_Gold.webp",
+  "race": "Gnome",
+  "tier": 1,
+  "rarity": "EPIC",
+  "keywords": [
+   "Taunt"
+  ],
+  "labels": [
+   "Module"
+  ],
+  "stats": {
+   "attack": 1,
+   "hp": 2,
+   "attackGold": 2,
+   "hpGold": 4
+  },
+  "text": "Module. Taunt.",
+  "textSource": "card-art transcription",
+  "goldenText": "Module. Taunt."
+ },
+ {
+  "id": "MD_2_1",
+  "name": "Hover Core",
+  "kind": "module",
+  "isSummon": true,
+  "image": "/img/items/MD_2_1.webp",
+  "source": "T4",
+  "imageGold": "/img/items/MD_2_1_Gold.webp",
+  "race": "Gnome",
+  "tier": 1,
+  "rarity": "EPIC",
+  "keywords": [
+   "Attack"
+  ],
+  "labels": [
+   "Module"
+  ],
+  "stats": {
+   "attack": 2,
+   "hp": 2,
+   "attackGold": 4,
+   "hpGold": 4
+  },
+  "text": "Module. Attack: Give your units +2 DMG.",
+  "textSource": "card-art transcription",
+  "goldenText": "Module. Attack: Give your units +4 DMG."
+ },
+ {
+  "id": "MD_3_1",
+  "name": "Vital Megafone",
+  "kind": "module",
+  "isSummon": true,
+  "image": "/img/items/MD_3_1.webp",
+  "source": "T4",
+  "imageGold": "/img/items/MD_3_1_Gold.webp",
+  "race": "Gnome",
+  "tier": 1,
+  "rarity": "EPIC",
+  "keywords": [
+   "End Turn"
+  ],
+  "labels": [
+   "Module"
+  ],
+  "stats": {
+   "attack": 1,
+   "hp": 1,
+   "attackGold": 2,
+   "hpGold": 2
+  },
+  "text": "Module. End Turn: Gain +1 HP.",
+  "textSource": "card-art transcription",
+  "goldenText": "Module. End Turn: Gain +2 HP."
+ },
+ {
+  "id": "MD_4_1",
+  "name": "Force Multiplier",
+  "kind": "module",
+  "isSummon": true,
+  "image": "/img/items/MD_4_1.webp",
+  "source": "T4",
+  "imageGold": "/img/items/MD_4_1_Gold.webp",
+  "race": "Gnome",
+  "tier": 2,
+  "rarity": "EPIC",
+  "keywords": [
+   "Multistrike"
+  ],
+  "labels": [
+   "Module"
+  ],
+  "stats": {
+   "attack": 2,
+   "hp": 2,
+   "attackGold": 4,
+   "hpGold": 4
+  },
+  "text": "Module. Multistrike.",
+  "textSource": "card-art transcription",
+  "goldenText": "Module. Multistrike."
+ },
+ {
+  "id": "MD_5_1",
+  "name": "Hotshot 2000",
+  "kind": "module",
+  "isSummon": true,
+  "image": "/img/items/MD_5_1.webp",
+  "source": "T4",
+  "imageGold": "/img/items/MD_5_1_Gold.webp",
+  "race": "Gnome",
+  "tier": 2,
+  "rarity": "EPIC",
+  "keywords": [
+   "Death"
+  ],
+  "labels": [
+   "Module"
+  ],
+  "stats": {
+   "attack": 3,
+   "hp": 1,
+   "attackGold": 6,
+   "hpGold": 2
+  },
+  "text": "Module. Death: Give an ally +2/+2.",
+  "textSource": "card-art transcription",
+  "goldenText": "Module. Death: Give an ally +4/+4."
+ },
+ {
+  "id": "MD_6_1",
+  "name": "Thermo Burst",
+  "kind": "module",
+  "isSummon": true,
+  "image": "/img/items/MD_6_1.webp",
+  "source": "T4",
+  "imageGold": "/img/items/MD_6_1_Gold.webp",
+  "race": "Gnome",
+  "tier": 3,
+  "rarity": "EPIC",
+  "keywords": [
+   "Start Turn"
+  ],
+  "labels": [
+   "Module"
+  ],
+  "stats": {
+   "attack": 2,
+   "hp": 1,
+   "attackGold": 4,
+   "hpGold": 2
+  },
+  "text": "Module. Start Turn: Gain 1 Coin.",
+  "textSource": "card-art transcription",
+  "goldenText": "Module. Start Turn: Gain 2 Coins."
+ },
+ {
+  "id": "MD_7_1",
+  "name": "Buzzkill",
+  "kind": "module",
+  "isSummon": true,
+  "image": "/img/items/MD_7_1.webp",
+  "source": "T4",
+  "imageGold": "/img/items/MD_7_1_Gold.webp",
+  "race": "Gnome",
+  "tier": 2,
+  "rarity": "EPIC",
+  "keywords": [
+   "End Turn"
+  ],
+  "labels": [
+   "Module"
+  ],
+  "stats": {
+   "attack": 2,
+   "hp": 2,
+   "attackGold": 4,
+   "hpGold": 4
+  },
+  "text": "Module. End Turn: Gain +1 DMG.",
+  "textSource": "card-art transcription",
+  "goldenText": "Module. End Turn: Gain +2 DMG."
+ },
+ {
+  "id": "MD_8_1",
+  "name": "Claw Machine",
+  "kind": "module",
+  "isSummon": true,
+  "image": "/img/items/MD_8_1.webp",
+  "source": "T4",
+  "imageGold": "/img/items/MD_8_1_Gold.webp",
+  "race": "Gnome",
+  "tier": 3,
+  "rarity": "EPIC",
+  "keywords": [
+   "End Turn"
+  ],
+  "labels": [
+   "Module"
+  ],
+  "stats": {
+   "attack": 3,
+   "hp": 2,
+   "attackGold": 6,
+   "hpGold": 4
+  },
+  "text": "Module. End Turn: Gain +1/+1.",
+  "textSource": "card-art transcription",
+  "goldenText": "Module. End Turn: Gain +2/+2."
+ },
+ {
+  "id": "MD_9_1",
+  "name": "Hooked",
+  "kind": "module",
+  "isSummon": true,
+  "image": "/img/items/MD_9_1.webp",
+  "source": "T4",
+  "imageGold": "/img/items/MD_9_1_Gold.webp",
+  "race": "Gnome",
+  "tier": 2,
+  "rarity": "EPIC",
+  "keywords": [
+   "Kickstart"
+  ],
+  "labels": [
+   "Module"
+  ],
+  "stats": {
+   "attack": 1,
+   "hp": 1,
+   "attackGold": 2,
+   "hpGold": 2
+  },
+  "text": "Module. Kickstart: Give an ally a Module.",
+  "textSource": "card-art transcription",
+  "goldenText": "Module. Kickstart: Give an ally a Golden Module."
+ },
+ {
+  "id": "MD_10_1",
+  "name": "Gold Digger MK-2",
+  "kind": "module",
+  "isSummon": true,
+  "image": "/img/items/MD_10_1.webp",
+  "source": "T4",
+  "imageGold": "/img/items/MD_10_1_Gold.webp",
+  "race": "Gnome",
+  "tier": 3,
+  "rarity": "EPIC",
+  "keywords": [
+   "Death"
+  ],
+  "labels": [
+   "Module"
+  ],
+  "stats": {
+   "attack": 2,
+   "hp": 2,
+   "attackGold": 4,
+   "hpGold": 4
+  },
+  "text": "Module. Death: Give me +2/+2 permanently.",
+  "textSource": "card-art transcription",
+  "goldenText": "Module. Death: Give me +4/+4 permanently."
+ },
+ {
+  "id": "MD_11_1",
+  "name": "Propello",
+  "kind": "module",
+  "isSummon": true,
+  "image": "/img/items/MD_11_1.webp",
+  "source": "T4",
+  "imageGold": "/img/items/MD_11_1_Gold.webp",
+  "race": "Gnome",
+  "tier": 3,
+  "rarity": "EPIC",
+  "keywords": [
+   "Death"
+  ],
+  "labels": [
+   "Module"
+  ],
+  "stats": {
+   "attack": 2,
+   "hp": 2,
+   "attackGold": 4,
+   "hpGold": 4
+  },
+  "text": "Module. Death: Give your Gnomes +2/+2.",
+  "textSource": "card-art transcription",
+  "goldenText": "Module. Death: Give your Gnomes +4/+4."
+ },
+ {
+  "id": "MD_12_1",
+  "name": "Railgun MK-4",
+  "kind": "module",
+  "isSummon": true,
+  "image": "/img/items/MD_12_1.webp",
+  "source": "T4",
+  "imageGold": "/img/items/MD_12_1_Gold.webp",
+  "race": "Gnome",
+  "tier": 4,
+  "rarity": "EPIC",
+  "keywords": [
+   "End Turn"
+  ],
+  "labels": [
+   "Module"
+  ],
+  "stats": {
+   "attack": 5,
+   "hp": 3,
+   "attackGold": 10,
+   "hpGold": 6
+  },
+  "text": "Module. End Turn: Give me a different Module.",
+  "textSource": "card-art transcription",
+  "goldenText": "Module. End Turn: Give me a different Golden Module."
+ },
+ {
+  "id": "MD_13_1",
+  "name": "Plasma Shield",
+  "kind": "module",
+  "isSummon": true,
+  "image": "/img/items/MD_13_1.webp",
+  "source": "T4",
+  "imageGold": "/img/items/MD_13_1_Gold.webp",
+  "race": "Gnome",
+  "tier": 4,
+  "rarity": "EPIC",
+  "keywords": [
+   "Barrier"
+  ],
+  "labels": [
+   "Module"
+  ],
+  "stats": {
+   "attack": 3,
+   "hp": 1,
+   "attackGold": 6,
+   "hpGold": 2
+  },
+  "text": "Module. Barrier.",
+  "textSource": "card-art transcription",
+  "goldenText": "Module. Barrier."
+ },
+ {
+  "id": "MD_14_1",
+  "name": "Irontooth Chomper",
+  "kind": "module",
+  "isSummon": true,
+  "image": "/img/items/MD_14_1.webp",
+  "source": "T4",
+  "imageGold": "/img/items/MD_14_1_Gold.webp",
+  "race": "Gnome",
+  "tier": 4,
+  "rarity": "EPIC",
+  "keywords": [
+   "Kickstart"
+  ],
+  "labels": [
+   "Module"
+  ],
+  "stats": {
+   "attack": 1,
+   "hp": 1,
+   "attackGold": 2,
+   "hpGold": 2
+  },
+  "text": "Module. Kickstart: Give your Gnomes +2/+2.",
+  "textSource": "card-art transcription",
+  "goldenText": "Module. Kickstart: Give your Gnomes +4/+4."
+ },
+ {
+  "id": "MD_15_1",
+  "name": "GA-3 Avenger",
+  "kind": "module",
+  "isSummon": true,
+  "image": "/img/items/MD_15_1.webp",
+  "source": "T4",
+  "imageGold": "/img/items/MD_15_1_Gold.webp",
+  "race": "Gnome",
+  "tier": 4,
+  "rarity": "EPIC",
+  "keywords": [
+   "Death"
+  ],
+  "labels": [
+   "Module"
+  ],
+  "stats": {
+   "attack": 4,
+   "hp": 1,
+   "attackGold": 8,
+   "hpGold": 2
+  },
+  "text": "Module. Death: Give your units +2 DMG permanently.",
+  "textSource": "card-art transcription",
+  "goldenText": "Module. Death: Give your units +4 DMG permanently."
+ },
+ {
+  "id": "MD_16_1",
+  "name": "X-TRA Life",
+  "kind": "module",
+  "isSummon": true,
+  "image": "/img/items/MD_16_1.webp",
+  "source": "T4",
+  "imageGold": "/img/items/MD_16_1_Gold.webp",
+  "race": "Gnome",
+  "tier": 5,
+  "rarity": "EPIC",
+  "keywords": [
+   "Revive"
+  ],
+  "labels": [
+   "Module"
+  ],
+  "stats": {
+   "attack": 5,
+   "hp": 1,
+   "attackGold": 10,
+   "hpGold": 2
+  },
+  "text": "Module. Revive.",
+  "textSource": "card-art transcription",
+  "goldenText": "Module. Revive."
+ },
+ {
+  "id": "MD_17_1",
+  "name": "Zapper MK-5",
+  "kind": "module",
+  "isSummon": true,
+  "image": "/img/items/MD_17_1.webp",
+  "source": "T4",
+  "imageGold": "/img/items/MD_17_1_Gold.webp",
+  "race": "Gnome",
+  "tier": 5,
+  "rarity": "EPIC",
+  "keywords": [
+   "Death"
+  ],
+  "labels": [
+   "Module"
+  ],
+  "stats": {
+   "attack": 4,
+   "hp": 2,
+   "attackGold": 8,
+   "hpGold": 4
+  },
+  "text": "Module. Death: Give your Gnomes +2/+2 permanently.",
+  "textSource": "card-art transcription",
+  "goldenText": "Module. Death: Give your Gnomes +4/+4 permanently."
+ },
+ {
+  "id": "MD_18_1",
+  "name": "Pressure Cooker MK-5",
+  "kind": "module",
+  "isSummon": true,
+  "image": "/img/items/MD_18_1.webp",
+  "source": "T4",
+  "imageGold": "/img/items/MD_18_1_Gold.webp",
+  "race": "Gnome",
+  "tier": 5,
+  "rarity": "EPIC",
+  "keywords": [
+   "End Turn"
+  ],
+  "labels": [
+   "Module"
+  ],
+  "stats": {
+   "attack": 2,
+   "hp": 4,
+   "attackGold": 4,
+   "hpGold": 8
+  },
+  "text": "Module. End Turn: Give your units +1/+1.",
+  "textSource": "card-art transcription",
+  "goldenText": "Module. End Turn: Give your units +2/+2."
+ },
+ {
+  "id": "MD_19_1",
+  "name": "Remote Controller",
+  "kind": "module",
+  "isSummon": true,
+  "image": "/img/items/MD_19_1.webp",
+  "source": "T4",
+  "imageGold": "/img/items/MD_19_1_Gold.webp",
+  "race": "Gnome",
+  "tier": 5,
+  "rarity": "EPIC",
+  "keywords": [
+   "Death"
+  ],
+  "labels": [
+   "Module"
+  ],
+  "stats": {
+   "attack": 3,
+   "hp": 3,
+   "attackGold": 6,
+   "hpGold": 6
+  },
+  "text": "Module. Death: Summon a random Gnome and give it Link.",
+  "textSource": "card-art transcription",
+  "goldenText": "Module. Death: Summon 2 random Gnomes and give them Link."
+ },
+ {
+  "id": "M_MD_1",
+  "name": "Grabber MegaMod",
+  "kind": "megamod",
+  "isSummon": true,
+  "image": "/img/items/M_MD_1.webp",
+  "source": "T4",
+  "imageGold": "/img/items/M_MD_1_Gold.webp",
+  "race": "Gnome",
+  "tier": 3,
+  "rarity": "EPIC",
+  "keywords": [
+   "End Turn"
+  ],
+  "labels": [
+   "MegaMod"
+  ],
+  "stats": {
+   "attack": 1,
+   "hp": 1,
+   "attackGold": 2,
+   "hpGold": 2
+  },
+  "text": "End Turn: Give MegaMods everywhere +3/+3 for each Gnome that died last turn. (Died: 0)",
+  "textSource": "card-art transcription",
+  "goldenText": "End Turn: Give MegaMods everywhere +6/+6 for each Gnome that died last turn. (Died: 0)"
+ },
+ {
+  "id": "M_MD_2",
+  "name": "Power-Gauntlet MegaMod",
+  "kind": "megamod",
+  "isSummon": true,
+  "image": "/img/items/M_MD_2.webp",
+  "source": "T4",
+  "imageGold": "/img/items/M_MD_2_Gold.webp",
+  "race": "Gnome",
+  "tier": 5,
+  "rarity": "EPIC",
+  "keywords": [
+   "Kickstart"
+  ],
+  "labels": [
+   "MegaMod"
+  ],
+  "stats": {
+   "attack": 4,
+   "hp": 4,
+   "attackGold": 8,
+   "hpGold": 8
+  },
+  "text": "Kickstart: Give half this MegaMod's stats to Gnomes in my row. (+0/+0)",
+  "textSource": "card-art transcription",
+  "goldenText": "Kickstart: Give this MegaMod's stats to Gnomes in my row. (+0/+0)"
+ },
+ {
+  "id": "M_MD_3",
+  "name": "Clawbot MegaMod",
+  "kind": "megamod",
+  "isSummon": true,
+  "image": "/img/items/M_MD_3.webp",
+  "source": "T4",
+  "imageGold": "/img/items/M_MD_3_Gold.webp",
+  "race": "Gnome",
+  "tier": 2,
+  "rarity": "EPIC",
+  "keywords": [
+   "Death"
+  ],
+  "labels": [
+   "MegaMod"
+  ],
+  "stats": {
+   "attack": 2,
+   "hp": 2,
+   "attackGold": 4,
+   "hpGold": 4
+  },
+  "text": "Death: Give a Gnome ally a different MegaMod.",
+  "textSource": "card-art transcription",
+  "goldenText": "Death: Give a Gnome ally a different Golden MegaMod."
+ },
+ {
+  "id": "M_MD_4",
+  "name": "Thruster MegaMod",
+  "kind": "megamod",
+  "isSummon": true,
+  "image": "/img/items/M_MD_4.webp",
+  "source": "T4",
+  "imageGold": "/img/items/M_MD_4_Gold.webp",
+  "race": "Gnome",
+  "tier": 1,
+  "rarity": "EPIC",
+  "keywords": [
+   "End Turn"
+  ],
+  "labels": [
+   "MegaMod"
+  ],
+  "stats": {
+   "attack": 5,
+   "hp": 5,
+   "attackGold": 10,
+   "hpGold": 10
+  },
+  "text": "End Turn: Give a MegaMod to a Gnome ally that doesn't have one.",
+  "textSource": "card-art transcription",
+  "goldenText": "End Turn: Give a Golden MegaMod to a Gnome ally that doesn't have one."
+ },
+ {
+  "id": "M_MD_5",
+  "name": "Wham-Bam MegaMod",
+  "kind": "megamod",
+  "isSummon": true,
+  "image": "/img/items/M_MD_5.webp",
+  "source": "T4",
+  "imageGold": "/img/items/M_MD_5_Gold.webp",
+  "race": "Gnome",
+  "tier": 4,
+  "rarity": "EPIC",
+  "keywords": [
+   "Death"
+  ],
+  "labels": [
+   "MegaMod"
+  ],
+  "stats": {
+   "attack": 2,
+   "hp": 2,
+   "attackGold": 4,
+   "hpGold": 4
+  },
+  "text": "Death: Deal DMG to a random enemy equal to half the damage I took this combat.",
+  "textSource": "card-art transcription",
+  "goldenText": "Death: Deal DMG to a random enemy equal to the damage I took this combat."
+ },
+ {
+  "id": "M_MD_6",
+  "name": "Arc-Saw MegaMod",
+  "kind": "megamod",
+  "isSummon": true,
+  "image": "/img/items/M_MD_6.webp",
+  "source": "T4",
+  "imageGold": "/img/items/M_MD_6_Gold.webp",
+  "race": "Gnome",
+  "tier": 4,
+  "rarity": "EPIC",
+  "keywords": [
+   "Ongoing"
+  ],
+  "labels": [
+   "MegaMod"
+  ],
+  "stats": {
+   "attack": 10,
+   "hp": 10,
+   "attackGold": 20,
+   "hpGold": 20
+  },
+  "text": "Ongoing: When the Gnome I am attached to dies, summon me when you have space.",
+  "textSource": "card-art transcription",
+  "goldenText": "Ongoing: When the Gnome I am attached to dies, summon me when you have space."
+ },
+ {
+  "id": "M_MD_7",
+  "name": "Raygun MegaMod",
+  "kind": "megamod",
+  "isSummon": true,
+  "image": "/img/items/M_MD_7.webp",
+  "source": "T4",
+  "imageGold": "/img/items/M_MD_7_Gold.webp",
+  "race": "Gnome",
+  "tier": 5,
+  "rarity": "EPIC",
+  "keywords": [
+   "Death"
+  ],
+  "labels": [
+   "MegaMod"
+  ],
+  "stats": {
+   "attack": 1,
+   "hp": 1,
+   "attackGold": 2,
+   "hpGold": 2
+  },
+  "text": "Death: Give this +1/+1 everywhere for each Module on your units. (Modules: 0)",
+  "textSource": "card-art transcription",
+  "goldenText": "Death: Give this +2/+2 everywhere for each Module on your units. (Modules: 0)"
+ },
+ {
+  "id": "M_MD_8",
+  "name": "Stomp-Boot MegaMod",
+  "kind": "megamod",
+  "isSummon": true,
+  "image": "/img/items/M_MD_8.webp",
+  "source": "T4",
+  "imageGold": "/img/items/M_MD_8_Gold.webp",
+  "race": "Gnome",
+  "tier": 4,
+  "rarity": "EPIC",
+  "keywords": [
+   "Ongoing"
+  ],
+  "labels": [
+   "MegaMod"
+  ],
+  "stats": {
+   "attack": 3,
+   "hp": 3,
+   "attackGold": 6,
+   "hpGold": 6
+  },
+  "text": "Ongoing: When you attack with a Gnome, give your MegaMods +1/+1 everywhere.",
+  "textSource": "card-art transcription",
+  "goldenText": "Ongoing: When you attack with a Gnome, give your MegaMods +2/+2 everywhere."
+ },
+ {
+  "id": "M_MD_9",
+  "name": "Cryo-Core MegaMod",
+  "kind": "megamod",
+  "isSummon": true,
+  "image": "/img/items/M_MD_9.webp",
+  "source": "T4",
+  "imageGold": "/img/items/M_MD_9_Gold.webp",
+  "race": "Gnome",
+  "tier": 5,
+  "rarity": "EPIC",
+  "keywords": [
+   "Hurt"
+  ],
+  "labels": [
+   "MegaMod"
+  ],
+  "stats": {
+   "attack": 1,
+   "hp": 1,
+   "attackGold": 2,
+   "hpGold": 2
+  },
+  "text": "Hurt: Give your MegaMods everywhere +1/+1.",
+  "textSource": "card-art transcription",
+  "goldenText": "Hurt: Give your MegaMods everywhere +2/+2."
+ },
+ {
+  "id": "Neutral_21",
+  "name": "Doggo",
+  "kind": "summon-token",
+  "isSummon": true,
+  "image": null,
+  "source": "T4",
+  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/)."
+ },
+ {
+  "id": "PA_1",
+  "name": "Ehecatl Paragon",
+  "kind": "paragon",
+  "isSummon": true,
+  "image": "/img/items/PA_1.webp",
+  "source": "T4",
+  "imageGold": "/img/items/PA_1_Gold.webp",
+  "race": "Aztec",
+  "tier": 3,
+  "rarity": "LEGENDARY",
+  "keywords": [
+   "Ritual(X)"
+  ],
+  "labels": [
+   "Paragon"
+  ],
+  "stats": {
+   "attack": 15,
+   "hp": 15,
+   "attackGold": 30,
+   "hpGold": 30
+  },
+  "text": "Ritual(2): Reduce a different unit's Rituals by 1. Has +3/+3 for each time a unit's Ritual has been reduced this game. (Rituals: 0)",
+  "textSource": "card-art transcription",
+  "goldenText": "Ritual(2): Reduce a different unit's Rituals by 1. Has +6/+6 for each time a unit's Ritual has been reduced this game. (Rituals: 0)"
+ },
+ {
+  "id": "PA_2",
+  "name": "Matlalcueitl Paragon",
+  "kind": "paragon",
+  "isSummon": true,
+  "image": "/img/items/PA_2.webp",
+  "source": "T4",
+  "imageGold": "/img/items/PA_2_Gold.webp",
+  "race": "Aztec",
+  "tier": 5,
+  "rarity": "LEGENDARY",
+  "keywords": [
+   "Ritual(X)"
+  ],
+  "labels": [
+   "Paragon"
+  ],
+  "stats": {
+   "attack": 25,
+   "hp": 25,
+   "attackGold": 50,
+   "hpGold": 50
+  },
+  "text": "Ritual(12): Sacrifice the unit to my left to gain 1 Coin and split its stats evenly among your units. (3 left!)",
+  "textSource": "card-art transcription",
+  "goldenText": "Ritual(12): Sacrifice the unit to my left to gain 1 Coin and split double its stats evenly among your units. (3 left!)"
+ },
+ {
+  "id": "PA_3",
+  "name": "Huitzilopochtli Paragon",
+  "kind": "paragon",
+  "isSummon": true,
+  "image": "/img/items/PA_3.webp",
+  "source": "T4",
+  "imageGold": "/img/items/PA_3_Gold.webp",
+  "race": "Aztec",
+  "tier": 5,
+  "rarity": "LEGENDARY",
+  "keywords": [
+   "Kickstart",
+   "Attack",
+   "Death"
+  ],
+  "labels": [
+   "Paragon"
+  ],
+  "stats": {
+   "attack": 25,
+   "hp": 25,
+   "attackGold": 50,
+   "hpGold": 50
+  },
+  "text": "Kickstart and Attack: Give an enemy Blood Bond. Death: Deal my DMG to enemies with Blood Bond.",
+  "textSource": "card-art transcription",
+  "goldenText": "Kickstart and Attack: Give an enemy Blood Bond. Death: Deal double my DMG to enemies with Blood Bond."
+ },
+ {
+  "id": "PA_4",
+  "name": "Metztli Paragon",
+  "kind": "paragon",
+  "isSummon": true,
+  "image": "/img/items/PA_4.webp",
+  "source": "T4",
+  "imageGold": "/img/items/PA_4_Gold.webp",
+  "race": "Aztec",
+  "tier": 5,
+  "rarity": "LEGENDARY",
+  "keywords": [
+   "Taunt",
+   "Mend",
+   "Hurt",
+   "Death"
+  ],
+  "labels": [
+   "Paragon"
+  ],
+  "stats": {
+   "attack": 25,
+   "hp": 25,
+   "attackGold": 50,
+   "hpGold": 50
+  },
+  "text": "Taunt. Mend. Hurt: Give an enemy Blood Bond. Death: Give allies in my row Barrier and Mend.",
+  "textSource": "card-art transcription",
+  "goldenText": "Taunt. Mend. Hurt: Give 2 enemies Blood Bond. Death: Give your allies Barrier and Mend."
+ },
+ {
+  "id": "PA_5",
+  "name": "Tonatiuh Paragon",
+  "kind": "paragon",
+  "isSummon": true,
+  "image": "/img/items/PA_5.webp",
+  "source": "T4",
+  "imageGold": "/img/items/PA_5_Gold.webp",
+  "race": "Aztec",
+  "tier": 5,
+  "rarity": "LEGENDARY",
+  "keywords": [
+   "Ongoing"
+  ],
+  "labels": [
+   "Paragon"
+  ],
+  "stats": {
+   "attack": 25,
+   "hp": 25,
+   "attackGold": 50,
+   "hpGold": 50
+  },
+  "text": "Ongoing: When you sacrifice an ally, give Aztecs everywhere +3/+3 and improve this by +3/+3.",
+  "textSource": "card-art transcription",
+  "goldenText": "Ongoing: When you sacrifice an ally, give Aztecs everywhere +6/+6 and improve this by +6/+6."
+ },
+ {
+  "id": "PA_6",
+  "name": "Xipe Totec Paragon",
+  "kind": "paragon",
+  "isSummon": true,
+  "image": "/img/items/PA_6.webp",
+  "source": "T4",
+  "imageGold": "/img/items/PA_6_Gold.webp",
+  "race": "Aztec",
+  "tier": 4,
+  "rarity": "LEGENDARY",
+  "keywords": [
+   "Ongoing"
+  ],
+  "labels": [
+   "Paragon"
+  ],
+  "stats": {
+   "attack": 15,
+   "hp": 15,
+   "attackGold": 30,
+   "hpGold": 30
+  },
+  "text": "Ongoing: When you play a non-Aztec unit, sacrifice it and get an Aztec of the same tier. (2 left!)",
+  "textSource": "card-art transcription",
+  "goldenText": "Ongoing: When you play a non-Aztec unit, sacrifice it and get an Aztec of the same tier. (4 left!)"
+ },
+ {
+  "id": "PA_7",
+  "name": "Yacatecuhtli Paragon",
+  "kind": "paragon",
+  "isSummon": true,
+  "image": "/img/items/PA_7.webp",
+  "source": "T4",
+  "imageGold": "/img/items/PA_7_Gold.webp",
+  "race": "Aztec",
+  "tier": 2,
+  "rarity": "LEGENDARY",
+  "keywords": [
+   "Ritual(X)",
+   "Ongoing"
+  ],
+  "labels": [
+   "Paragon"
+  ],
+  "stats": {
+   "attack": 15,
+   "hp": 15,
+   "attackGold": 30,
+   "hpGold": 30
+  },
+  "text": "Ritual(6): Sacrifice me. Ongoing: When you sacrifice me, gain 1 Coin for each unit sacrificed this turn, up to 10. (Sacrificed: 0)",
+  "textSource": "card-art transcription",
+  "goldenText": "Ritual(6): Sacrifice me. Ongoing: When you sacrifice me, gain 2 Coins for each unit sacrificed this turn, up to 20. (Sacrificed: 0)"
+ },
+ {
+  "id": "TC_1",
+  "name": "Banana Split",
+  "kind": "baewatch-treasure",
+  "isSummon": false,
+  "image": "/img/items/TC_1.webp",
+  "source": "T4",
+  "imageGold": "/img/items/TC_1_Gold.webp",
+  "race": "Neutral",
+  "tier": 1,
+  "rarity": null,
+  "keywords": [
+   "Bounty"
+  ],
+  "labels": [
+   "Spell",
+   "TreasureChest",
+   "BaewatchTreasure"
+  ],
+  "text": "Fading. Double a random ally's DMG until next turn.",
+  "textSource": "card-art transcription",
+  "goldenText": "Fading. Triple a random ally's DMG until next turn."
+ },
+ {
+  "id": "TC_2",
+  "name": "Cherry Float",
+  "kind": "baewatch-treasure",
+  "isSummon": false,
+  "image": "/img/items/TC_2.webp",
+  "source": "T4",
+  "imageGold": "/img/items/TC_2_Gold.webp",
+  "race": "Neutral",
+  "tier": 1,
+  "rarity": null,
+  "keywords": [
+   "Bounty"
+  ],
+  "labels": [
+   "Spell",
+   "TreasureChest",
+   "BaewatchTreasure"
+  ],
+  "text": "Fading. Give your units +2/+2 until next turn.",
+  "textSource": "card-art transcription",
+  "goldenText": "Fading. Give your units +4/+4 until next turn."
+ },
+ {
+  "id": "TC_3",
+  "name": "Choco Taco",
+  "kind": "baewatch-treasure",
+  "isSummon": false,
+  "image": "/img/items/TC_3.webp",
+  "source": "T4",
+  "imageGold": "/img/items/TC_3_Gold.webp",
+  "race": "Neutral",
+  "tier": 1,
+  "rarity": null,
+  "keywords": [
+   "Bounty"
+  ],
+  "labels": [
+   "Spell",
+   "TreasureChest",
+   "BaewatchTreasure"
+  ],
+  "text": "Fading. Give an ally \"Death: Deal my DMG to a random enemy.\" until next turn.",
+  "textSource": "card-art transcription",
+  "goldenText": "Fading. Give an ally \"Death: Deal double my DMG to a random enemy.\" until next turn."
+ },
+ {
+  "id": "TC_4",
+  "name": "Coconut",
+  "kind": "baewatch-treasure",
+  "isSummon": false,
+  "image": "/img/items/TC_4.webp",
+  "source": "T4",
+  "imageGold": "/img/items/TC_4_Gold.webp",
+  "race": "Neutral",
+  "tier": 1,
+  "rarity": null,
+  "keywords": [
+   "Bounty"
+  ],
+  "labels": [
+   "Spell",
+   "TreasureChest",
+   "BaewatchTreasure"
+  ],
+  "text": "Fading. Give a random ally +5/+5 until next turn.",
+  "textSource": "card-art transcription",
+  "goldenText": "Fading. Give a random ally +10/+10 until next turn."
+ },
+ {
+  "id": "TC_5",
+  "name": "Watermelon Smoothy",
+  "kind": "baewatch-treasure",
+  "isSummon": false,
+  "image": "/img/items/TC_5.webp",
+  "source": "T4",
+  "imageGold": "/img/items/TC_5_Gold.webp",
+  "race": "Neutral",
+  "tier": 1,
+  "rarity": null,
+  "keywords": [
+   "Bounty"
+  ],
+  "labels": [
+   "Spell",
+   "TreasureChest",
+   "BaewatchTreasure"
+  ],
+  "text": "Fading. Give an ally \"Death: Gain 2 coins next turn.\" until next turn.",
+  "textSource": "card-art transcription",
+  "goldenText": "Fading. Give an ally \"Death: Gain 3 coins next turn.\" until next turn."
+ },
+ {
+  "id": "TC_6",
+  "name": "Mango Cream",
+  "kind": "baewatch-treasure",
+  "isSummon": false,
+  "image": "/img/items/TC_6.webp",
+  "source": "T4",
+  "imageGold": "/img/items/TC_6_Gold.webp",
+  "race": "Neutral",
+  "tier": 1,
+  "rarity": null,
+  "keywords": [
+   "Bounty"
+  ],
+  "labels": [
+   "Spell",
+   "TreasureChest",
+   "BaewatchTreasure"
+  ],
+  "text": "Fading. Give an ally \"Death: Open 2 Treasures.\" until next turn.",
+  "textSource": "card-art transcription",
+  "goldenText": "Fading. Give an ally \"Death: Open 3 Treasures.\" until next turn."
+ },
+ {
+  "id": "TC_7",
+  "name": "Pina Colada",
+  "kind": "baewatch-treasure",
+  "isSummon": false,
+  "image": "/img/items/TC_7.webp",
+  "source": "T4",
+  "imageGold": "/img/items/TC_7_Gold.webp",
+  "race": "Neutral",
+  "tier": 1,
+  "rarity": null,
+  "keywords": [
+   "Bounty"
+  ],
+  "labels": [
+   "Spell",
+   "TreasureChest",
+   "BaewatchTreasure"
+  ],
+  "text": "Fading. Give a random ally Cleave until next turn.",
+  "textSource": "card-art transcription",
+  "goldenText": "Fading. Give 2 random allies Cleave until next turn."
+ },
+ {
+  "id": "TC_8",
+  "name": "Tropical Punch",
+  "kind": "baewatch-treasure",
+  "isSummon": false,
+  "image": "/img/items/TC_8.webp",
+  "source": "T4",
+  "imageGold": "/img/items/TC_8_Gold.webp",
+  "race": "Neutral",
+  "tier": 1,
+  "rarity": null,
+  "keywords": [
+   "Bounty"
+  ],
+  "labels": [
+   "Spell",
+   "TreasureChest",
+   "BaewatchTreasure"
+  ],
+  "text": "Fading. Give a random ally Multistrike until next turn.",
+  "textSource": "card-art transcription",
+  "goldenText": "Fading. Give 2 random allies Multistrike until next turn."
+ },
+ {
+  "id": "TC_9",
+  "name": "Slushy",
+  "kind": "baewatch-treasure",
+  "isSummon": false,
+  "image": "/img/items/TC_9.webp",
+  "source": "T4",
+  "imageGold": "/img/items/TC_9_Gold.webp",
+  "race": "Neutral",
+  "tier": 1,
+  "rarity": null,
+  "keywords": [
+   "Bounty"
+  ],
+  "labels": [
+   "Spell",
+   "TreasureChest",
+   "BaewatchTreasure"
+  ],
+  "text": "Fading. Trigger a random ally's Plunder ability.",
+  "textSource": "card-art transcription",
+  "goldenText": "Fading. Trigger 2 random ally's Plunder abilities."
+ },
+ {
+  "id": "TC_10",
+  "name": "Golden Sundae",
+  "kind": "baewatch-treasure",
+  "isSummon": false,
+  "image": "/img/items/TC_10.webp",
+  "source": "T4",
+  "imageGold": "/img/items/TC_10_Gold.webp",
+  "race": "Neutral",
+  "tier": 1,
+  "rarity": null,
+  "keywords": [
+   "Bounty"
+  ],
+  "labels": [
+   "Spell",
+   "TreasureChest",
+   "BaewatchTreasure"
+  ],
+  "text": "Fading. Make a random ally Golden until next turn.",
+  "textSource": "card-art transcription",
+  "goldenText": "Fading. Make 2 random allies Golden until next turn."
+ },
+ {
+  "id": "Trap_1_1",
+  "name": "Tumbler Trap",
+  "kind": "trap",
+  "isSummon": false,
+  "image": "/img/items/Trap_1_1.webp",
+  "source": "T4",
+  "imageGold": "/img/items/Trap_1_1_Gold.webp",
+  "race": "Goblin",
+  "tier": 1,
+  "rarity": "RARE",
+  "keywords": [
+   "Death"
+  ],
+  "labels": [
+   "TrapV2"
+  ],
+  "stats": {
+   "attack": 0,
+   "hp": 1,
+   "attackGold": 0,
+   "hpGold": 2
+  },
+  "text": "Death: Deal 2 DMG to an enemy and improve this by 2 DMG everywhere.",
+  "textSource": "card-art transcription",
+  "goldenText": "Death: Deal 2 DMG to an enemy and improve this by 4 DMG everywhere."
+ },
+ {
+  "id": "Trap_2_1",
+  "name": "Toxic Trap",
+  "kind": "trap",
+  "isSummon": false,
+  "image": "/img/items/Trap_2_1.webp",
+  "source": "T4",
+  "imageGold": "/img/items/Trap_2_1_Gold.webp",
+  "race": "Goblin",
+  "tier": 3,
+  "rarity": "RARE",
+  "keywords": [
+   "Death"
+  ],
+  "labels": [
+   "TrapV2"
+  ],
+  "stats": {
+   "attack": 3,
+   "hp": 1,
+   "attackGold": 6,
+   "hpGold": 2
+  },
+  "text": "Death: Deal 5 DMG to an enemy, then give it Poisoned.",
+  "textSource": "card-art transcription",
+  "goldenText": "Death: Deal 5 DMG to 2 enemies, then give them Poisoned."
+ },
+ {
+  "id": "Trap_2_2",
+  "name": "Toxic Trap",
+  "kind": "trap",
+  "isSummon": false,
+  "image": null,
+  "source": "T4",
+  "race": "Goblin",
+  "tier": 2,
+  "rarity": "RARE",
+  "keywords": [
+   "Death",
+   "Trap"
+  ],
+  "labels": [
+   "TrapV2"
+  ],
+  "stats": {
+   "attack": 0,
+   "hp": 1,
+   "attackGold": 0,
+   "hpGold": 2
+  },
+  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/)."
+ },
+ {
+  "id": "Trap_3_1",
+  "name": "Booby Trap",
+  "kind": "trap",
+  "isSummon": false,
+  "image": "/img/items/Trap_3_1.webp",
+  "source": "T4",
+  "imageGold": "/img/items/Trap_3_1_Gold.webp",
+  "race": "Goblin",
+  "tier": 4,
+  "rarity": "RARE",
+  "keywords": [
+   "Ambush"
+  ],
+  "labels": [
+   "TrapV2"
+  ],
+  "stats": {
+   "attack": 4,
+   "hp": 1,
+   "attackGold": 8,
+   "hpGold": 2
+  },
+  "text": "Ambush: Give Confused to a random enemy. It attacks me immediately.",
+  "textSource": "card-art transcription",
+  "goldenText": "Ambush: Give Confused to 2 random enemies. They attack me immediately."
+ },
+ {
+  "id": "Trap_4_1",
+  "name": "Flinger Trap",
+  "kind": "trap",
+  "isSummon": false,
+  "image": "/img/items/Trap_4_1.webp",
+  "source": "T4",
+  "imageGold": "/img/items/Trap_4_1_Gold.webp",
+  "race": "Goblin",
+  "tier": 5,
+  "rarity": "RARE",
+  "keywords": [
+   "Death"
+  ],
+  "labels": [
+   "TrapV2"
+  ],
+  "stats": {
+   "attack": 5,
+   "hp": 1,
+   "attackGold": 10,
+   "hpGold": 2
+  },
+  "text": "Death: Your strongest Goblin deals half its DMG to an enemy.",
+  "textSource": "card-art transcription",
+  "goldenText": "Death: Your strongest Goblin deals its DMG to an enemy."
+ },
+ {
+  "id": "Treasure_Chest_Allies_Gain_ATK_HP",
+  "name": "Kraken Rum",
+  "kind": "treasure",
+  "isSummon": false,
+  "image": "/img/items/Treasure_Chest_Allies_Gain_ATK_HP.webp",
+  "source": "T4",
+  "imageGold": "/img/items/Treasure_Chest_Allies_Gain_ATK_HP_Gold.webp",
+  "race": "Neutral",
+  "tier": 1,
+  "rarity": null,
+  "keywords": [
+   "Bounty"
+  ],
+  "labels": [
+   "TreasureChest"
+  ],
+  "text": "Give all Pirate allies +1/+1.",
+  "textSource": "card-art transcription",
+  "goldenText": "Give all Pirate allies +2/+2."
+ },
+ {
+  "id": "Treasure_Chest_Ally_Gain_ATK",
+  "name": "Rocco's Anchor",
+  "kind": "treasure",
+  "isSummon": false,
+  "image": "/img/items/Treasure_Chest_Ally_Gain_ATK.webp",
+  "source": "T4",
+  "imageGold": "/img/items/Treasure_Chest_Ally_Gain_ATK_Gold.webp",
+  "race": "Neutral",
+  "tier": 1,
+  "rarity": null,
+  "keywords": [
+   "Bounty"
+  ],
+  "labels": [
+   "TreasureChest"
+  ],
+  "text": "Give a random ally +2 DMG.",
+  "textSource": "card-art transcription",
+  "goldenText": "Give a random ally +4 DMG."
+ },
+ {
+  "id": "Treasure_Chest_Ally_Gain_HP",
+  "name": "Health Potion",
+  "kind": "treasure",
+  "isSummon": false,
+  "image": "/img/items/Treasure_Chest_Ally_Gain_HP.webp",
+  "source": "T4",
+  "imageGold": "/img/items/Treasure_Chest_Ally_Gain_HP_Gold.webp",
+  "race": "Neutral",
+  "tier": 1,
+  "rarity": null,
+  "keywords": [
+   "Bounty"
+  ],
+  "labels": [
+   "TreasureChest"
+  ],
+  "text": "Give a random ally +2 HP.",
+  "textSource": "card-art transcription",
+  "goldenText": "Give a random ally +4 HP."
+ },
+ {
+  "id": "Treasure_Chest_Change_Refresh_Cost",
+  "name": "Refreshing Pearl",
+  "kind": "treasure",
+  "isSummon": false,
+  "image": "/img/items/Treasure_Chest_Change_Refresh_Cost.webp",
+  "source": "T4",
+  "imageGold": "/img/items/Treasure_Chest_Change_Refresh_Cost_Gold.webp",
+  "race": "Neutral",
+  "tier": 1,
+  "rarity": null,
+  "keywords": [
+   "Bounty"
+  ],
+  "labels": [
+   "TreasureChest"
+  ],
+  "text": "Your next refresh costs 0.",
+  "textSource": "card-art transcription",
+  "goldenText": "Your next 2 refreshes cost 0."
+ },
+ {
+  "id": "Treasure_Chest_Get_Gold_Treasure_Chest",
+  "name": "Treasure Chest",
+  "kind": "treasure",
+  "isSummon": false,
+  "image": "/img/items/Treasure_Chest_Get_Gold_Treasure_Chest.webp",
+  "source": "T4",
+  "imageGold": "/img/items/Treasure_Chest_Get_Gold_Treasure_Chest_Gold.webp",
+  "text": "Get a Golden Treasure Chest.",
+  "textSource": "card-art transcription",
+  "goldenText": "Get 2 Golden Treasure Chests."
+ },
+ {
+  "id": "Treasure_Chest_Get_Random_Pirate",
+  "name": "Tortuga's Finest",
+  "kind": "treasure",
+  "isSummon": false,
+  "image": "/img/items/Treasure_Chest_Get_Random_Pirate.webp",
+  "source": "T4",
+  "imageGold": "/img/items/Treasure_Chest_Get_Random_Pirate_Gold.webp",
+  "race": "Neutral",
+  "tier": 1,
+  "rarity": null,
+  "keywords": [
+   "Bounty"
+  ],
+  "labels": [
+   "TreasureChest"
+  ],
+  "text": "Get a random Pirate.",
+  "textSource": "card-art transcription",
+  "goldenText": "Get 2 random Pirates."
+ },
+ {
+  "id": "Treasure_Chest_Steal_From_Shop",
+  "name": "Captain's Hook",
+  "kind": "treasure",
+  "isSummon": false,
+  "image": "/img/items/Treasure_Chest_Steal_From_Shop.webp",
+  "source": "T4",
+  "imageGold": "/img/items/Treasure_Chest_Steal_From_Shop_Gold.webp",
+  "race": "Neutral",
+  "tier": 1,
+  "rarity": null,
+  "keywords": [
+   "Bounty"
+  ],
+  "labels": [
+   "TreasureChest"
+  ],
+  "text": "Steal a random unit in the Shop.",
+  "textSource": "card-art transcription",
+  "goldenText": "Steal 2 random units in the Shop."
+ },
+ {
+  "id": "aunt_doggo",
+  "name": "Doggo",
+  "kind": "summon-token",
+  "isSummon": true,
+  "image": null,
+  "source": "T4",
+  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/)."
+ },
+ {
+  "id": "baby_doggo",
+  "name": "Doggo",
+  "kind": "summon-token",
+  "isSummon": true,
+  "image": null,
+  "source": "T4",
+  "race": "Neutral",
+  "tier": 1,
+  "rarity": "COMMON",
+  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/)."
+ },
+ {
+  "id": "baby_doggo_playtest",
+  "name": "Doggo",
+  "kind": "summon-token",
+  "isSummon": true,
+  "image": null,
+  "source": "T4",
+  "note": "playtest variant id",
+  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/)."
+ },
+ {
+  "id": "brother_doggo",
+  "name": "Doggo",
+  "kind": "summon-token",
+  "isSummon": true,
+  "image": null,
+  "source": "T4",
+  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/)."
+ },
+ {
+  "id": "daddy_doggo",
+  "name": "Doggo",
+  "kind": "summon-token",
+  "isSummon": true,
+  "image": null,
+  "source": "T4",
+  "race": "Neutral",
+  "tier": 1,
+  "rarity": "COMMON",
+  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/)."
+ },
+ {
+  "id": "daddy_doggo_playtest",
+  "name": "Doggo",
+  "kind": "summon-token",
+  "isSummon": true,
+  "image": null,
+  "source": "T4",
+  "note": "playtest variant id",
+  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/)."
+ },
+ {
+  "id": "grandma_doggo",
+  "name": "Doggo",
+  "kind": "summon-token",
+  "isSummon": true,
+  "image": null,
+  "source": "T4",
+  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/)."
+ },
+ {
+  "id": "grandpa_doggo",
+  "name": "Doggo",
+  "kind": "summon-token",
+  "isSummon": true,
+  "image": null,
+  "source": "T4",
+  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/)."
+ },
+ {
+  "id": "mommy_doggo",
+  "name": "Doggo",
+  "kind": "summon-token",
+  "isSummon": true,
+  "image": null,
+  "source": "T4",
+  "race": "Neutral",
+  "tier": 1,
+  "rarity": "COMMON",
+  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/)."
+ },
+ {
+  "id": "mommy_doggo_playtest",
+  "name": "Doggo",
+  "kind": "summon-token",
+  "isSummon": true,
+  "image": null,
+  "source": "T4",
+  "note": "playtest variant id",
+  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/)."
+ },
+ {
+  "id": "sister_doggo",
+  "name": "Doggo",
+  "kind": "summon-token",
+  "isSummon": true,
+  "image": null,
+  "source": "T4",
+  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/)."
+ },
+ {
+  "id": "uncle_doggo",
+  "name": "Doggo",
+  "kind": "summon-token",
+  "isSummon": true,
+  "image": null,
+  "source": "T4",
+  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/)."
+ },
+ {
+  "id": "Treasure_Chest_Gain",
+  "name": "Pieces of Eight",
+  "kind": "treasure",
+  "isSummon": false,
+  "image": "/img/treasures/Treasure_Chest_Gain_Gold.webp",
+  "source": "He",
+  "race": "Neutral",
+  "tier": 1,
+  "rarity": null,
+  "keywords": [
+   "Bounty"
+  ],
+  "labels": [
+   "TreasureChest"
+  ],
+  "imageGold": "/img/treasures/Treasure_Chest_Gain_Gold_Gold.webp",
+  "text": "Gain 1 Coin.",
+  "textSource": "card-art transcription",
+  "goldenText": "Gain 2 Coins."
+ },
+ {
+  "id": "Treasure_Chest_Get",
+  "name": "Treasure Chest",
+  "kind": "treasure",
+  "isSummon": false,
+  "image": null,
+  "source": "He",
+  "race": "Neutral",
+  "tier": 1,
+  "rarity": null,
+  "labels": [
+   "TreasureChest"
+  ],
+  "dataNote": "No card art and no text for this record on the official wiki (probed cards/, spells/, treasures/, modules/)."
+ },
+ {
+  "id": "Treasure_Chest_Make_Card_Gold",
+  "name": "Gilded Compass",
+  "kind": "treasure",
+  "isSummon": false,
+  "image": "/img/treasures/Treasure_Chest_Make_Card_Gold.webp",
+  "source": "official Treasure keyword art list",
+  "nameSource": "card-art transcription",
+  "imageGold": "/img/treasures/Treasure_Chest_Make_Card_Gold_Gold.webp",
+  "text": "Make a random unit golden until next turn.",
+  "textSource": "card-art transcription",
+  "goldenText": "Make 2 random units golden until next turn."
+ }
+]

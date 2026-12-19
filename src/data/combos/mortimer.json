@@ -1,0 +1,4554 @@
+{
+ "dealer": "mortimer",
+ "faction": "Undead",
+ "asOfSeason": 9,
+ "summary": "Mortimer's Undead win by dying on purpose: Cursed units and Cursed tokens (Spiders, Risen, Bonewardens, Zombies) die after every swing, turning each attack into Death, Avenge and summon triggers that are banked as permanent stats. Main axes: the Zombie Hurt ladder (Zombie Frightful Baggins/Ungoliant pings into Zombie Shelob Syphi, Riptide Bulwark and Zombie Fishman II), the Cursed death stack (Madame Ghoulish + Review-Bombed/Abusive Necro-Daddy + the Baron Von Buffed relay), and summon floods that pay Avenge banks (Riptide Reaver, Deathly Risen), Deathly Invoker/Soul Reap Seti and the overflow cards (Doyenne Ghoulish, Spider Queen Syphi).",
+ "triggers": [
+  {
+   "trigger": "Death",
+   "enablers": [
+    "Masquerading Spiders",
+    "Incognito Spiders",
+    "Muffled Spiders",
+    "Malice out of Casket",
+    "Zombie Taxman",
+    "Zombie Liquidator",
+    "Ungoliant-Phobia",
+    "Madame Ghoulish",
+    "Countess Ghoulish",
+    "Lady Ghoulish",
+    "Infesting Spider Mama",
+    "Triplet Spider Mama",
+    "Spider Mama",
+    "Riptide Revenant",
+    "Review-Bombed Summoner",
+    "Abusive Necro-Daddy",
+    "Hereditary Necro-Daddy",
+    "Smooth Necro-Daddy",
+    "Necro-daddy",
+    "Patient Necro-Daddy",
+    "Brutal Fishman",
+    "Grave Bookmakers",
+    "Soul Blast Seti",
+    "Empress Ghoulish",
+    "Zombie Frightful Baggins",
+    "Cursed Spiders",
+    "Risen",
+    "Bonewarden",
+    "Zombie Betty",
+    "Zombie Squeaker",
+    "Zombie Necroplenty",
+    "Voidbound Blade",
+    "Revival Scroll",
+    "Phantom Flyer",
+    "Philosopher's Stone",
+    "Rejuvenate Elixir",
+    "Mini-Scythe",
+    "Viktor Soul",
+    "Mince Malone",
+    "Leroy Soulfyre",
+    "Crimsonhowl",
+    "Shaman Pyra",
+    "Torah Two-face",
+    "The Tri-Regent",
+    "Double-Trouble Bjorn",
+    "Booker Bjorn",
+    "Charging Unity"
+   ],
+   "payoffs": [
+    "Madame Ghoulish",
+    "Countess Ghoulish",
+    "Lady Ghoulish",
+    "Baron Von Buffed",
+    "Baron Von Buffs",
+    "Baron Von Boost",
+    "Baron Von Buff",
+    "Baron Von Blast",
+    "Zombie Baron II",
+    "Zombie Baron",
+    "Infesting Spider Mama",
+    "Triplet Spider Mama",
+    "Spider Mama",
+    "Hatchling-Phobia",
+    "Brood-Phobia",
+    "Spinner-Phobia",
+    "Arachno-Phobia",
+    "Ungoliant-Phobia",
+    "Masquerading Spiders",
+    "Incognito Spiders",
+    "Muffled Spiders",
+    "Lending Hand",
+    "Creeping Hand",
+    "Zombie Squeaking Hand",
+    "Zombie Taxman",
+    "Zombie Liquidator",
+    "Zombie Mogul",
+    "Zombie Necroplenty",
+    "Ragtag Baggins",
+    "Surprise Baggins",
+    "Boogieman Baggins",
+    "Zombie Frightful Baggins",
+    "Jump Scare",
+    "Re-Jump Scare",
+    "Twofold Jump Scare",
+    "Mega Jump Scare",
+    "Recurring Jump Scare",
+    "Dubious Summoner",
+    "Skeptical Summoner",
+    "Sketchy Summoner",
+    "Sussy Summoner",
+    "Grave High Rollers",
+    "Blooded Mary",
+    "Bloodshed Mary",
+    "Bloodlust Mary",
+    "Smooth Necro-Daddy",
+    "Hereditary Necro-Daddy",
+    "Brutal Fishman",
+    "Riptide Reaver",
+    "Riptide Revenant",
+    "Deathly Surrogate",
+    "Soul Bomb Seti",
+    "Soul Nuke Seti",
+    "Soul Nuke Nufu",
+    "Duchess Syphi",
+    "Syphi, Spider Supreme",
+    "Viktor Soul",
+    "Rorik The Lich",
+    "Deadly Elixir",
+    "Burial Benefit",
+    "Soul Prison",
+    "Double-Trouble Bjorn",
+    "Booker Bjorn",
+    "Bloodbound Bjorn",
+    "Brawny Bjorn",
+    "Graveshift Lora Craft",
+    "Death Metal Pays",
+    "Shay Everlight",
+    "Plagiarized Joke",
+    "Deadly Joke",
+    "Practical Joke",
+    "Loving Dogsitter",
+    "K-9 Dogsitter"
+   ],
+   "notes": "Death fires when the unit dies; Cursed ('dies immediately after it attacks') makes that happen on Mortimer's schedule, and Revive ('Resurrects with 1 HP the first time it dies') gives a second death. Extra triggers WITHOUT dying: Voidbound Blade (Dec T4, Epic 'Kickstart: Trigger the Death ability of a random ally' - unlimited at Epic), Soul Blast Seti ('Kickstart: Trigger the Death ability of the ally to my left (1 left!)'; golden: all allies in its row), Phantom Flyer (not in Dec), Triggered Demise (Dec week-1 dealer spell, Clan War Prep Runs / Gauntlet only, cast in the Recruit phase), Torah Two-face (1 use). Multipliers: Double-Trouble Bjorn 'Your Death abilities trigger twice in combat (5 left!)', Booker Bjorn (ally in front only), Shaman Pyra (first one only). Death summons need an empty slot - Lending Hand / Bloodlust Mary / Baron Von Buffed's granted ability say 'when you have space'. Viktor Soul turns the first 6 Death triggers into +1 DMG permanently for your units. Clan War Prep Runs / Gauntlet only (dealer spells): Cursed Heartstone gives Revive; Nightmare Fuel and Bad Dream Drum add extra Death triggers when they rotate in."
+  },
+  {
+   "trigger": "Cursed (dies after attacking)",
+   "enablers": [
+    "Review-Bombed Summoner",
+    "Abusive Necro-Daddy",
+    "Grave Bluffers",
+    "Grave Gamblers",
+    "Grave Dealers",
+    "Grave Bookmakers",
+    "Knitting Spider Mama",
+    "Baron Von Buffed",
+    "Masquerading Spiders",
+    "Disguised Spiders",
+    "Incognito Spiders",
+    "Muffled Spiders",
+    "Malice heftin' Casket",
+    "Malice out of Casket",
+    "Zombie Accounting",
+    "Zombie Auditor",
+    "Zombie Liquidator",
+    "Zombie Taxman",
+    "Ungoliant-Phobia",
+    "Riptide Revenant",
+    "Spider Mama",
+    "Triplet Spider Mama",
+    "Infesting Spider Mama",
+    "Lady Ghoulish",
+    "Countess Ghoulish",
+    "Madame Ghoulish",
+    "Cursed Spiders",
+    "Risen",
+    "Bonewarden",
+    "Zombie Squeaker",
+    "Zombie Necroplenty",
+    "Zombie Betty",
+    "Morpheus the Undying",
+    "Archmage MacLaren",
+    "Pygmy Skull"
+   ],
+   "payoffs": [
+    "Jammin' Skele-tone",
+    "Skele-tone",
+    "Rattle Skele-tone",
+    "Offbeat Skele-tone",
+    "Macabre Skele-tone",
+    "Malice heftin' Casket",
+    "Dubious Summoner",
+    "Skeptical Summoner",
+    "Sketchy Summoner",
+    "Sussy Summoner",
+    "Fishman",
+    "Visceral Fishman",
+    "Violent Fishman",
+    "Riptide Finhead",
+    "Riptide Reaver",
+    "Riptide Revenant",
+    "Soul Reap Seti",
+    "Soul Bomb Seti",
+    "Soul Nuke Seti",
+    "Soul Nuke Nufu",
+    "Jinxed Juju"
+   ],
+   "notes": "Every Mortimer token is Cursed (Cursed Spiders, Risen, Bonewarden, Zombie Squeaker, Zombie Necroplenty, Zombie Betty all start with 'Cursed.'), so token floods feed 'Cursed ally died' counters: Riptide Finhead/Reaver +6/+6 permanently instead of +3/+3, Soul Nuke Nufu 6 DMG per Cursed death THIS GAME, Soul Bomb Seti 4 DMG per Cursed death this combat. Bloodiest Mary and Hexed Spider Mama Curse ENEMIES instead (anti-carry tools). Anti-synergy: Multistrike (e.g. the Oaken Edge dealer spell in Clan War Prep Runs / Gauntlet) on a Cursed unit is wasted - it dies after the first attack. Barrier probably does not save a Cursed unit (Cursed says 'dies immediately after it attacks', which is not damage), so Barrier/Taunt on Cursed units only change who the enemy hits. The Scream Scheme dealer spell (Clan War Prep Runs / Gauntlet only) gives Cursed to your first 2 summons each combat."
+  },
+  {
+   "trigger": "Avenge (allies dying)",
+   "enablers": [
+    "Hatchling-Phobia",
+    "Infesting Spider Mama",
+    "Masquerading Spiders",
+    "Incognito Spiders",
+    "Brood-Phobia",
+    "Bloodless Mary",
+    "Bloodshed Mary",
+    "Bloodlust Mary",
+    "Grabbin' Hand",
+    "Lending Hand",
+    "Malice out of Casket",
+    "Ungoliant-Phobia",
+    "Empress Ghoulish",
+    "Zombie Frightful Baggins",
+    "Recurring Jump Scare",
+    "Madame Ghoulish",
+    "Baron Von Buffed"
+   ],
+   "payoffs": [
+    "Riptide Finhead",
+    "Riptide Reaver",
+    "Riptide Rex",
+    "Deathly Risen",
+    "Surely-Not-Spiders",
+    "Empress Ghoulish",
+    "Fishman",
+    "Visceral Fishman",
+    "Grave Bluffers",
+    "Grave Gamblers",
+    "Grave Dealers",
+    "Grave Bookmakers",
+    "Hexed Spider Mama",
+    "Syphi, Spider Supreme",
+    "Zombie Seti",
+    "Zombie Deathly",
+    "Bramblehorn",
+    "Hangry Skulga",
+    "Captain Jollybeak",
+    "Fred",
+    "The Velvet Prince",
+    "Baron Grimsbane",
+    "Broky the Rude",
+    "Archmage MacLaren",
+    "Scarecrow",
+    "Torah Two-face",
+    "Runelord Forgeborn",
+    "Midnight Snack",
+    "Cursed Doll"
+   ],
+   "notes": "Avenge(X) = 'when this unit sees X allies die in combat' - the payoff must be ALIVE to see the deaths, so Avenge banks (Riptide, Deathly Risen) go in the back row behind Taunt bodies. Mortimer reaches 8-15 ally deaths in a combat with a spider/Risen flood. Avenge(1) cards fire on every death: Riptide Finhead/Reaver +6/+6 permanently per Cursed death, Deathly Risen +4/+4 permanently (+8/+8 if a Risen died), Empress Ghoulish pings and buffs. Hero Avenges (Captain Jollybeak, Fred, The Velvet Prince) turn deaths into shop-upgrade discounts and coins."
+  },
+  {
+   "trigger": "Summon (in combat)",
+   "enablers": [
+    "Masquerading Spiders",
+    "Disguised Spiders",
+    "Incognito Spiders",
+    "Muffled Spiders",
+    "Helping Hand",
+    "Grabbin' Hand",
+    "Creeping Hand",
+    "Lending Hand",
+    "Zombie Squeaking Hand",
+    "Zombie Mogul",
+    "Scarecrow Baggins",
+    "Ragtag Baggins",
+    "Surprise Baggins",
+    "Boogieman Baggins",
+    "Recurring Jump Scare",
+    "Arachno-Phobia",
+    "Spinner-Phobia",
+    "Brood-Phobia",
+    "Hatchling-Phobia",
+    "Bloodless Mary",
+    "Blooded Mary",
+    "Bloodshed Mary",
+    "Bloodlust Mary",
+    "Zombie Mary",
+    "Riptide Revenant",
+    "Deathly Surrogate",
+    "Zombie Deathly",
+    "Zombie Fishman II",
+    "Spider Mama",
+    "Triplet Spider Mama",
+    "Infesting Spider Mama",
+    "Zombie Spider Mama II",
+    "Zombie Spider Mama",
+    "Baron Von Buffed",
+    "Zombie Baron II",
+    "Zombie Baron",
+    "Syphi",
+    "Duchess Syphi",
+    "Syphi, Spider Supreme",
+    "Lady Ghoulish",
+    "Countess Ghoulish",
+    "Madame Ghoulish",
+    "Midnight Snack",
+    "Archmage MacLaren",
+    "Scarecrow"
+   ],
+   "payoffs": [
+    "Deathly Invoker",
+    "Deathly Warlock",
+    "Deathly Summoner",
+    "Soul Reap Seti",
+    "Doyenne Ghoulish",
+    "Spider Queen Syphi",
+    "Macabre Skele-tone",
+    "Ascended Syphi",
+    "Risen",
+    "Bravehowl",
+    "Morana Hellbane",
+    "Tiny Tomb",
+    "Midnight Snack"
+   ],
+   "notes": "Deathly Invoker '+10/+10 and Taunt' and the Deathly Summoner/Warlock line only buff UNDEAD summons (all Mortimer tokens are Undead); Soul Reap Seti only doubles units WITH Cursed (all Mortimer tokens; not Ascended Syphi). Doyenne Ghoulish pays even when the summon fails: 'If there is no space gain +8/+8 permanently instead.' Spider Queen Syphi pays 'When you summon a unit while your board is full' (+5/+5 to Undead everywhere) - read literally, summon attempts into a full board count. Ascended Syphi counts every unit you summoned in combat THIS GAME. Risen tokens: 'When this is summoned, give your Risen everywhere +2/+2' (Rare token text; other token versions in the data give +1 DMG to +5 DMG). Clan War Prep Runs / Gauntlet only (dealer spells): Twinned Tricorn adds a Kickstart summon; Jingle-Go-Round, Scream Scheme, Reanimated Jack, Yuletide Chime, Swole Maker 3000 and Shady Soup buff your first summons each combat."
+  },
+  {
+   "trigger": "Hurt / takes damage",
+   "enablers": [
+    "Zombie Frightful Baggins",
+    "Brutal Fishman",
+    "Ungoliant-Phobia",
+    "Empress Ghoulish",
+    "Zombie Summoner",
+    "Masquerading Spiders",
+    "Hatchling-Phobia",
+    "Mega Jump Scare",
+    "Rattle Skele-tone",
+    "Offbeat Skele-tone",
+    "Deathly Invoker",
+    "Review-Bombed Summoner"
+   ],
+   "payoffs": [
+    "Zombie Shelob Syphi",
+    "Riptide Bulwark",
+    "Zombie Fishman II",
+    "Zombie Fishman",
+    "Malice in a Casket",
+    "Malice carryin' Casket",
+    "Malice haulin' Casket",
+    "Malice heftin' Casket",
+    "Skele-tone",
+    "Rattle Skele-tone",
+    "Offbeat Skele-tone",
+    "Recurring Jump Scare",
+    "Zombie Squeaker",
+    "Fortunate Son",
+    "Death Metal Rider",
+    "Shay the Vanguard"
+   ],
+   "notes": "Hurt = 'when this unit takes damage (even if the unit dies)'; the Ongoing 'when an ally Undead / a Zombie takes damage' cards count EVERY unit hit. A self-ping that hits your whole board (Zombie Frightful Baggins 'Deal 1 DMG to your units', Brutal Fishman 'give allies +1 HP, then deal 1 DMG to them', Ungoliant-Phobia 'Deal 1 DMG to all units', Empress Ghoulish 'Deal 1 DMG to Undead allies', Zombie Summoner 'deal 1 DMG to them') produces one damage event per unit hit - 5-6 Zombie Shelob Syphi triggers (each '+5/+5 permanently' to its row, '+10/+5' for Zombies) and 5-6 Riptide Bulwark triggers ('+2/+6 permanently') per wave. Enemy hits on Taunt bodies also count. 1-HP tokens die to the pings, which feeds Death/Avenge too."
+  },
+  {
+   "trigger": "Kickstart",
+   "enablers": [
+    "Vengeful Shakka"
+   ],
+   "payoffs": [
+    "Disguised Spiders",
+    "Helping Hand",
+    "Grabbin' Hand",
+    "Scarecrow Baggins",
+    "Boogieman Baggins",
+    "Zombie Frightful Baggins",
+    "Offbeat Skele-tone",
+    "Bloodless Mary",
+    "Blooded Mary",
+    "Zombie Mary",
+    "Zombie Grave",
+    "Necro-daddy",
+    "Zombie Fishman II",
+    "Zombie Spider Mama II",
+    "Zombie Spider Mama",
+    "Baron Von Buffs",
+    "Soul Blast Seti",
+    "Syphi",
+    "Voidbound Blade",
+    "Phantom Flyer",
+    "Staff of Power",
+    "Philosopher's Stone",
+    "Leroy Soulfyre",
+    "Crimsonhowl",
+    "Charging Unity",
+    "Bloodbound Bjorn",
+    "Brawny Bjorn",
+    "Getova the Mighty"
+   ],
+   "notes": "Kickstart = start of combat. The resolution order between your Kickstarts is not confirmed (community data only confirms attack order 1->6); if it is left to right: Zombie Frightful Baggins in slot 1 pings before later Kickstart summons arrive (tokens summoned after the ping survive it); Soul Blast Seti must sit directly RIGHT of its target ('ally to my left'); Zombie Grave needs the ally to its left to be the copy target. Kickstart summons into a full board fail - which is exactly what Doyenne Ghoulish ('no space: gain +8/+8 permanently') and Spider Queen Syphi want. Clan War Prep Runs / Gauntlet only: the Cool Boots and Temporal Catalyst dealer spells add Kickstart triggers."
+  },
+  {
+   "trigger": "Play",
+   "enablers": [
+    "Triggered Squire"
+   ],
+   "payoffs": [
+    "Review-Bombed Summoner",
+    "Sussy Summoner",
+    "Abusive Necro-Daddy",
+    "Violent Fishman",
+    "Benevolent Fishman",
+    "Knitting Spider Mama"
+   ],
+   "notes": "Play effects resolve in the Recruit phase, so their stats are permanent ('+10 DMG everywhere this game', '+4/+4', '+6/+6 everywhere') and Abusive Necro-Daddy's Revive/Cursed grant stays on the target. Replaying them: Rebounding Trinket (Dec week-1 dealer spell, Clan War Prep Runs / Gauntlet only, 'Return an ally to your hand') or Triggered Squire (Jingle Jack, 'trigger its Play ability', 1 use)."
+  },
+  {
+   "trigger": "End Turn",
+   "enablers": [
+    "Patient Necro-Daddy"
+   ],
+   "payoffs": [
+    "Patient Necro-Daddy",
+    "Zombie Deathly",
+    "Blessed Sage",
+    "Wayward Son",
+    "Shakka",
+    "Overseer Shakka"
+   ],
+   "notes": "End Turn is in the Recruit phase, so gains are permanent. Zombie Deathly: 'End Turn: Give Zombies everywhere +6/+1 for every Undead that died last turn' - a 12-death combat is +72/+12 to every Zombie. Patient Necro-Daddy hands out one Revive per turn (two when golden)."
+  },
+  {
+   "trigger": "Sell",
+   "enablers": [
+    "Burial Benefit"
+   ],
+   "payoffs": [
+    "Zombie Accounting",
+    "Zombie Auditor",
+    "Progressive Hoarder"
+   ],
+   "notes": "Mortimer's only Sell cards are the two cheap versions of the Zombie coin slot: Zombie Auditor 'Sell: Get 1 extra Coin' (sells for 2) and Zombie Accounting '1 extra Coin next turn' - they are the SAME slot, so you equip only one. Burial Benefit (not in Dec) raises the sell price of units with a Death ability. Clan War Prep Runs / Gauntlet only: the Frost Purse dealer spell pays 1 Coin per unit sold that turn."
+  },
+  {
+   "trigger": "Bloodthirst (enemies dying)",
+   "enablers": [
+    "Ungoliant-Phobia",
+    "Baron Von Blast",
+    "Soul Nuke Nufu",
+    "Soul Bomb Seti",
+    "Zombie Seti",
+    "Baron Grimsbane",
+    "Broky the Rude"
+   ],
+   "payoffs": [
+    "Zombie Spider Mama II",
+    "Zombie Spider Mama",
+    "Zombie Baron II",
+    "Zombie Baron",
+    "Cake On The Moon",
+    "Witchfire Pot"
+   ],
+   "notes": "Bloodthirst(X) = after X ENEMIES die in combat. Zombie Baron/Zombie Baron II summon a Zombie Betty per enemy death (2 uses; 4 when golden) 'when you have space'; Zombie Spider Mama II passes a keyword and half its DMG to the next Zombie you summon. Ungoliant-Phobia's 1-DMG waves and Soul Nuke damage kill enemy tokens to feed it."
+  },
+  {
+   "trigger": "Attack",
+   "enablers": [
+    "Zombie Mary",
+    "Riptide Revenant"
+   ],
+   "payoffs": [
+    "Ungoliant-Phobia",
+    "Zombie Summoner",
+    "Riptide Revenant",
+    "Bloodiest Mary",
+    "Conjurer's Secret"
+   ],
+   "notes": "Only Ungoliant-Phobia has an Attack ability ('Attack and Death: Deal 1 DMG to all units'). Zombie Summoner's 'When a Zombie attacks' is an Ongoing watcher (3 uses); Zombie Mary's summon 'attacks immediately', firing it at Kickstart. Riptide Revenant: 'The next time a different ally with Cursed attacks, summon me to attack first.' Bloodiest Mary: 'Before this is attacked, give the attacking enemy Cursed.'"
+  },
+  {
+   "trigger": "Revive",
+   "enablers": [
+    "Abusive Necro-Daddy",
+    "Patient Necro-Daddy",
+    "Hereditary Necro-Daddy",
+    "Smooth Necro-Daddy",
+    "Necro-daddy",
+    "Malice out of Casket",
+    "Brutal Fishman",
+    "Grave Bookmakers",
+    "Infesting Spider Mama",
+    "Revival Scroll",
+    "Philosopher's Stone",
+    "Rejuvenate Elixir",
+    "Ghostflame Lantern",
+    "Mini-Scythe",
+    "Pygmy Skull",
+    "Mince Malone",
+    "Leroy Soulfyre",
+    "Crimsonhowl",
+    "The Tri-Regent",
+    "Valerius Conductus",
+    "Charging Unity"
+   ],
+   "payoffs": [
+    "Madame Ghoulish",
+    "Infesting Spider Mama",
+    "Baron Von Buffed",
+    "Zombie Taxman",
+    "Grave High Rollers",
+    "Hatchling-Phobia",
+    "Countess Ghoulish",
+    "Soul Nuke Nufu"
+   ],
+   "notes": "Revive = a second Death trigger (and a second Cursed death for Avenge/Soul Nuke counters). Grants made in the Recruit phase (Abusive/Patient Necro-Daddy, the Revival Scroll spell, and in Clan War Prep Runs / Gauntlet the Cursed Heartstone / Swole Maker 3000 dealer spells) are in place for the next combat; Revive is spent 'the first time it dies' and the official permanence rule only covers DMG/HP, so whether it returns the combat after is not confirmed. Infesting Spider Mama golden gives its 8 Spiders Revive."
+  },
+  {
+   "trigger": "Start Turn",
+   "enablers": [],
+   "payoffs": [
+    "Soul Gem",
+    "Tome of the Damned",
+    "Shadow Shroom",
+    "Necrolantern",
+    "Unity Unleashed",
+    "Keeper of Unity",
+    "Self-Absorbed Son"
+   ],
+   "notes": "No Mortimer unit uses Start Turn. Relevant pieces are relics (Soul Gem: 'Start Turn: Get a plain copy of the last Undead ally to die in the previous combat'; Tome of the Damned: +DMG to your units at the start of your turn after N combat deaths) and coin sources (Unity Unleashed; the Unyielding Helmet dealer spell in Clan War Prep Runs / Gauntlet only)."
+  },
+  {
+   "trigger": "Ongoing (auras and watchers)",
+   "enablers": [
+    "Masquerading Spiders",
+    "Hatchling-Phobia",
+    "Infesting Spider Mama",
+    "Bloodless Mary",
+    "Zombie Frightful Baggins",
+    "Zombie Mary",
+    "Recurring Jump Scare"
+   ],
+   "payoffs": [
+    "Jammin' Skele-tone",
+    "Macabre Skele-tone",
+    "Zombie Summoner",
+    "Bloodiest Mary",
+    "Zombie Fishman II",
+    "Zombie Fishman",
+    "Riptide Bulwark",
+    "Deathly Summoner",
+    "Deathly Warlock",
+    "Deathly Invoker",
+    "Soul Reap Seti",
+    "Zombie Seti",
+    "Spider Queen Syphi",
+    "Zombie Shelob Syphi",
+    "Doyenne Ghoulish",
+    "Risen",
+    "Double-Trouble Bjorn",
+    "Booker Bjorn",
+    "Pumped-Up Shakka"
+   ],
+   "notes": "Ongoing = 'Something happens while this unit is on the board' - these units only pay while alive, so they belong in the back row behind Taunt bodies. Mortimer's Ongoing units split into auras (Jammin' Skele-tone: Cursed units have +3 DMG) and watchers that fire on summons (Deathly line, Soul Reap Seti, Doyenne, Spider Queen, Macabre), on damage (Zombie Fishman/II, Riptide Bulwark, Zombie Shelob Syphi), on Zombie attacks/deaths (Zombie Summoner, Zombie Seti) or on being attacked (Bloodiest Mary). Only Riptide Bulwark, Zombie Shelob Syphi and Doyenne's no-space clause say 'permanently' - the rest are combat gains."
+  }
+ ],
+ "combos": [
+  {
+   "id": "zombie-hurt-ladder",
+   "name": "Zombie Hurt Ladder",
+   "category": "engine",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Zombie Frightful Baggins",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Zombie Shelob Syphi",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Zombie Fishman II",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Riptide Bulwark",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Zombie Summoner",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Ungoliant-Phobia",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Zombie Mary",
+     "role": "enabler"
+    },
+    {
+     "type": "keyword",
+     "name": "Hurt",
+     "role": "trigger"
+    }
+   ],
+   "howItWorks": [
+    "Zombie Frightful Baggins: 'Kickstart and Death: Deal 1 DMG to your units, then give them +2 DMG.' - a full board means 5-6 damage events at the start of combat and again when it dies.",
+    "Zombie Shelob Syphi: 'When an ally Undead takes damage, give units in my row +5/+5 permanently. If they are Zombies give them +10/+5 instead.' - each of those events is a separate trigger, so one Baggins wave = +25/+25 to +30/+30 PERMANENT on every unit in Shelob's row (Zombies +50/+25 to +60/+30).",
+    "Riptide Bulwark: 'When an ally Undead takes damage, gain +2/+6 permanently.' - same events, +10/+30 to +12/+36 per wave.",
+    "Zombie Fishman II: 'When a Zombie takes damage, give Zombies everywhere +2/+2' - every Zombie hit (Baggins, Summoner and Mary are all Zombies) grows all Zombies.",
+    "More waves: Zombie Summoner 'When a Zombie attacks, give your units +3/+2 and deal 1 DMG to them (3 left!)'; Zombie Mary's Kickstart Zombie 'attacks immediately' and fires the Summoner before anyone else swings; Ungoliant-Phobia 'Attack and Death: Deal 1 DMG to all units' is two more waves (and hits the enemy board too)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Baggins/Summoner from turn 3-5, Fishman II at Tier 4 (turn 6-7), Shelob at Tier 5 (turn 8+)",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Shelob in the BACK row (slot 5) with the two units you want to keep - Zombie Fishman II and Riptide Bulwark (slots 4 and 6) - so the permanent row buffs land on survivors. Zombie Frightful Baggins slot 1 (if Kickstarts resolve left to right it pings before the Kickstart summons arrive - unconfirmed), Zombie Mary slot 2, Zombie Summoner slot 3: their swings and pings happen in front. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "Per combat (Baggins Kickstart + Baggins Death + 3 Zombie Summoner waves, ~5 Undead hit each): ~25 Shelob triggers = ~+125/+125 permanent (~+250/+125 for Zombies) on each unit in Shelob's row, Riptide Bulwark ~+50/+150, Zombie Fishman II +2/+2 to all Zombies per Zombie hit. (Zombie Summoner's '(3 left!)' may be per game rather than per combat - verify.)",
+   "counters": [
+    "Getova Here ('Enemy units swap rows') moves your back row forward and breaks the row layout",
+    "Enemy Barrier walls absorb your swings while you self-damage",
+    "Deadly Joke / Plagiarized Joke trading with your one big back-row carry",
+    "Losing Shelob early to Flying attackers (it is a back-row Ongoing unit)"
+   ],
+   "notes": "'Zombie' is read from the card names (Zombie Frightful Baggins, Zombie Summoner, Zombie Mary, Zombie Betty...); Ungoliant-Phobia and Riptide Bulwark are NOT Zombies, so they trigger Shelob (Undead) but not Zombie Fishman II. Shelob, Spider Queen Syphi and Syphi share slot SK_16_19 - this engine uses the Shelob version. Budget: Zombie Fishman (Epic, '+3/+1') instead of Zombie Fishman II; Riptide Finhead if you lack Bulwark. The 1-DMG pings kill your own 1-HP tokens (Zombie Betty 1/1, Cursed Spiders 2/1) - that is fine: they feed Avenge and Zombie Seti. Golden Shelob doubles to +10/+10 (+20/+10 Zombies)."
+  },
+  {
+   "id": "madame-death-stack",
+   "name": "Madame's Encore",
+   "category": "engine",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Madame Ghoulish",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Review-Bombed Summoner",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Abusive Necro-Daddy",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Baron Von Buffed",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Masquerading Spiders",
+     "role": "fodder"
+    },
+    {
+     "type": "hero",
+     "name": "Viktor Soul",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Madame Ghoulish: 'Cursed. Death: Give your Undead +10/+10 everywhere, then summon an exact copy of me without this Death ability.'",
+    "Review-Bombed Summoner on Madame: 'Play: Give an Undead Cursed, Taunt and +10 DMG everywhere this game' - Madame becomes a 20/10 Taunt that soaks hits and still dies on its own swing.",
+    "Abusive Necro-Daddy on Madame: 'Play: Give an Undead ally Revive and Cursed' - granted in the Recruit phase, so Madame can die TWICE in that combat: two +10/+10 waves and two copies ('Exact copy: copies everything' - the copies keep the Taunt and the +10 DMG).",
+    "Baron Von Buffed: 'Death: Give a different Undead ally \"Death: Summon a Baron Von Buffed when you have space and give it Cursed\"' - each Baron death hands the ability to ONE ally; when that ally dies a new 12/4 Baron arrives with Cursed, swings, dies and passes the ability on again (a relay, one Baron at a time).",
+    "Viktor Soul: 'After an ally's Death ability triggers, give your units +1 DMG permanently (6 left!)' - its 6 uses are spent within the first combats, +6 DMG permanently on the board."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Review-Bombed/Abusive from Tier 3-4 (turns 5-7), Madame at Tier 5 (turn 8+)",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Madame in slot 1 or 2 (front, swings early so the +10/+10 lands before the back row attacks; with Taunt it also eats the first enemy hits). Baron Von Buffed in the front row too so it dies early and hands its ability to a back-row unit. Keep one slot free if you want the copy/Baron summons to land. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "+20/+20 to every Undead 'everywhere' per combat from Madame alone (+40/+40 with Double-Trouble Bjorn), plus two copies and a Baron chain. 'Everywhere' is not defined in the glossary; the official wiki's Fishman note reads Cursed 'everywhere' buffs as lasting 'for the rest of your run', and Mortimer's own temporary versions say 'until next turn' explicitly - so treat un-qualified 'everywhere' buffs as persistent, but verify in game.",
+   "counters": [
+    "Enemy Barrier soaks a 20-DMG Madame swing",
+    "Enemy board-wide damage kills the 1-HP Revived Madame before it swings again",
+    "An enemy Plagiarized Joke ('Death: Summon an exact copy of the different unit that killed me in combat and give it Cursed') gives the enemy a Madame copy if Madame is the unit that kills it"
+   ],
+   "notes": "Budget: Lady Ghoulish (Rare) 'Cursed. Death: Summon an exact copy of myself without this Death ability' - just bodies; Countess Ghoulish (Epic) '+6/+6 permanently and summon an exact copy'. Golden Madame: '+20/+20'. Madame and Doyenne/Empress Ghoulish share the SK_16_20 slot; Review-Bombed and Sussy Summoner share SK_16_9; Abusive and Hereditary/Patient Necro-Daddy share SK_16_12. ORDER: Review-Bombed and Abusive are Play cards that target an ally already on the board - hold them in hand (6-card hand) until Madame (Tier 5) is placed, or replay them later with Triggered Squire (Jingle Jack) - or, in Clan War Prep Runs / Gauntlet only, the Rebounding Trinket dealer spell. Revive is spent 'the first time it dies'; the official permanence rule covers DMG/HP gains only, so whether a Recruit-phase Revive grant comes back next combat is not confirmed - re-check the unit after each combat."
+  },
+  {
+   "id": "baron-von-buffed-chain",
+   "name": "Baron Relay",
+   "category": "engine",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Baron Von Buffed",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Deathly Invoker",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Soul Reap Seti",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Masquerading Spiders",
+     "role": "fodder"
+    },
+    {
+     "type": "unit",
+     "name": "Hatchling-Phobia",
+     "role": "fodder"
+    },
+    {
+     "type": "unit",
+     "name": "Riptide Finhead",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Baron Von Buffed (12/4) dies: 'Give a different Undead ally \"Death: Summon a Baron Von Buffed when you have space and give it Cursed.\"'",
+    "When that ally dies, a new Baron Von Buffed is summoned and given Cursed - it swings, dies (Cursed) and its own Death passes the ability to another Undead ally. It is a one-at-a-time relay: one new Baron per Baron death, as long as an Undead ally and a free slot exist.",
+    "Deathly Invoker: 'Whenever you summon an Undead in combat, give it +10/+10 and Taunt' - every relayed Baron arrives 22/14 with Taunt.",
+    "Soul Reap Seti: 'When you summon a unit with Cursed in combat, double its stats' - the relay text summons the Baron THEN gives it Cursed, so whether Soul Reap sees it as a Cursed summon is not confirmed (if it does: 44/28 or 34/18 depending on buff order).",
+    "Riptide Finhead counts each Cursed Baron death: '+6/+6 permanently ... if the ally that died is Cursed'."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5, turns 8+ (Invoker from Tier 4)",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Baron Von Buffed front row (slot 1-3) so it dies first; the ability should land on Cursed fodder (spiders) that will die soon. Invoker and Soul Reap Seti in the back row (Ongoing - they must stay alive). Leave space: the relay only summons 'when you have space', and Cursed attackers free slots constantly. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "A repeating 22/14 Taunt Cursed Baron (Invoker) after each relay death, possibly doubled by Soul Reap - each one also a Death trigger (Viktor Soul) and a Cursed death (Riptide/Soul Nuke).",
+   "counters": [
+    "A full enemy Taunt/Barrier wall absorbs the Baron swings",
+    "Killing the back-row Invoker/Seti first with Flying",
+    "If no Undead ally is alive when a Baron dies, the chain stops"
+   ],
+   "notes": "Golden Baron Von Buffed relays a Golden Baron Von Buffed (24/8). Budget in the slot: Baron Von Boost (Epic) 'Death: Give Undead units everywhere +7/+7 until next turn'. Baron, Seti, Syphi, Ghoulish and Spider Mama are five different T5 slots, so this coexists with Madame Ghoulish and Spider Queen Syphi."
+  },
+  {
+   "id": "overflow-full-house",
+   "name": "Full House Overflow",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Spider Queen Syphi",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Doyenne Ghoulish",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Infesting Spider Mama",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Hatchling-Phobia",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Bloodless Mary",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Grabbin' Hand",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Macabre Skele-tone",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Keep all 6 slots filled. Kickstart summons then have no space: Bloodless Mary 'Kickstart: Summon 2 Risen', Grabbin' Hand 'Kickstart: Summon a Risen'.",
+    "Doyenne Ghoulish: 'When you summon a unit in combat, give it +8/+8. If there is no space gain +8/+8 permanently instead.' - each failed summon is +8/+8 PERMANENT on Doyenne (explicit in the text).",
+    "Spider Queen Syphi: 'When you summon a unit while your board is full, give your Undead +5/+5 everywhere.' - read literally, each of those summons into a full board is +5/+5 to every Undead.",
+    "Infesting Spider Mama dies (it is Cursed): 'Summon 8 Cursed Spiders' - 1 fills its slot, the other 7 hit a full board: Doyenne +56/+56 permanently, Spider Queen up to 7-8 x (+5/+5).",
+    "Macabre Skele-tone: 'Gain +2/+2 each time you summon a unit with Cursed' - every Spider/Risen that does land."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Bloodless Mary/Hand from turn 1-5; Spider Queen/Doyenne/Infesting at Tier 5 (turn 8+)",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Doyenne and Spider Queen in the back row (slots 4-6, Ongoing, must survive). Infesting Spider Mama and Hatchling-Phobia front row so they die early while the board is still full. Kickstart summoners anywhere - the board is full at combat start either way. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "Per combat: Kickstart overflows (3 with Bloodless Mary + Grabbin' Hand) + Infesting's 7 = ~10 failed summons = Doyenne +80/+80 permanent; Spider Queen up to ~10 x (+5/+5) to all Undead.",
+   "counters": [
+    "Enemy board-wide damage that clears your board (then summons land instead of overflowing)",
+    "Single-target destroy/scam effects on Doyenne (Deadly Joke)",
+    "Doyenne and Madame/Empress share a slot - no Madame in this list"
+   ],
+   "notes": "Spider Queen's 'summon a unit while your board is full' is a literal reading - the Doyenne half is explicit and does not depend on it. Golden Doyenne: '+16/+16'; golden Spider Queen: '+10/+10'. Spider Queen shares its slot with Zombie Shelob Syphi and Syphi."
+  },
+  {
+   "id": "cursed-funeral-bank",
+   "name": "Cursed Funeral Bank",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Riptide Reaver",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Deathly Risen",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Masquerading Spiders",
+     "role": "fodder"
+    },
+    {
+     "type": "unit",
+     "name": "Hatchling-Phobia",
+     "role": "fodder"
+    },
+    {
+     "type": "unit",
+     "name": "Bloodless Mary",
+     "role": "fodder"
+    },
+    {
+     "type": "unit",
+     "name": "Malice out of Casket",
+     "role": "fodder"
+    }
+   ],
+   "howItWorks": [
+    "Riptide Reaver: 'Avenge(1): Gain +3/+3 permanently. Gain +6/+6 permanently instead if the ally that died is Cursed.' - every Mortimer token is Cursed.",
+    "Deathly Risen: 'Avenge(1): Gain +4/+4 permanently. If the ally that died was a Risen, gain +8/+8 permanently instead.' - Riptide (SK_16_14) and Deathly (SK_16_15) are different slots, so both bank side by side.",
+    "Feed: Masquerading Spiders (Cursed, Death: 2 Cursed Spiders with Taunt) = 3 Cursed deaths; Hatchling-Phobia (not Cursed itself; Death: 3 Cursed Spiders with Taunt) = 1 death + up to 3 Cursed deaths (space permitting); Bloodless Mary 'Kickstart: Summon 2 Risen' (Cursed Risen) = 2 Risen deaths; Malice out of Casket 'Cursed. Revive' = 2 Cursed deaths from one T1 card.",
+    "When Reaver finally dies: 'Death: Give my stats to a random ally' - the banked stats move on instead of being lost."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Tier 4, turns 6-7 onward; feeders from Tier 1-3",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Reaver and Deathly Risen in the back row (slots 4-6) behind Taunt spiders - Avenge only counts while they are alive to 'see' deaths. Feeders front row. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "A 10-death combat (Masquerading 3 + Hatchling 4 + 2 Risen + Casket 2 ~ 11, mostly Cursed): Reaver ~+60/+60, Deathly Risen ~+50/+50 (Risen deaths +8/+8), all PERMANENT, every combat.",
+   "counters": [
+    "Flying attackers reaching the back row early",
+    "Enemies that kill your banks before your fodder dies (Overwhelm spill, Cleave into slot 2 exposes slot 5)",
+    "Low-death opponents who stall - but your Taunt spiders force them to attack"
+   ],
+   "notes": "Budget: Riptide Finhead (Epic) has the identical Avenge without the Death hand-off; Riptide Rex (Rare) only '+1/+1'. Deathly Risen competes with Deathly Invoker for SK_16_15. Golden Reaver/Finhead: '+6/+6 ... +12/+12 if Cursed'; golden Deathly Risen '+8/+8 ... +16/+16'."
+  },
+  {
+   "id": "ascended-syphi-count",
+   "name": "Ascension Counter",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Syphi",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Ascended Syphi",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Deathly Invoker",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Hatchling-Phobia",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Infesting Spider Mama",
+     "role": "enabler"
+    },
+    {
+     "type": "relic",
+     "name": "Midnight Snack",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Syphi (Rare): 'Kickstart: Summon an Ascended Syphi.' Duchess Syphi does it on Death; Syphi, Spider Supreme on 'Avenge(10) and Death'.",
+    "Ascended Syphi: 'Has +5/+5 for each unit you summoned in combat this game (wherever this is).' - THIS GAME: every Spider, Risen, Bonewarden and Zombie you ever summoned in combat counts.",
+    "Ascended Syphi is an Undead summon: Deathly Invoker adds '+10/+10 and Taunt' on arrival.",
+    "Midnight Snack (Dec T5): 'Avenge(6): Summon a copy of a random unit that you summoned this combat' - if it picks the Ascended Syphi, the copy (a base 'copy', per the official copy terms) still has the same 'Has +5/+5 for each unit...' text and arrives at full size."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5 (turn 8+); start summoning from turn 1 because the counter is run-long",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Syphi in slot 1 (its Kickstart summons first and the token takes a free slot - leave one open or the summon fails). Ascended Syphi has no Cursed, so it stays and fights; Invoker's Taunt pulls enemy attacks onto it. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "~6-10 summons per combat: if the 'this game' counter includes summons made before you owned Syphi (the text says 'this game'), 50-80 summons by Tier 5 = Ascended Syphi 251/251 to 401/401 (+10/+10 Invoker) from a RARE card.",
+   "counters": [
+    "Destroy/scam effects (Deadly Joke) on the single big token",
+    "Full board at Kickstart (Syphi's summon has no space)"
+   ],
+   "notes": "Best F2P carry in the dealer: Syphi is Rare. The token text comes from the associated Rare token (SK_16_23_1); other Ascended Syphi versions in the data read '+6/+6', '+8/+4' or '+4/+8' per summon. Golden Syphi summons a Golden Ascended Syphi ('+10/+10' per summon). Conflicts with Spider Queen and Shelob (same slot)."
+  },
+  {
+   "id": "cursed-aura-nufu",
+   "name": "Cursed Crescendo",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Sussy Summoner",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Jammin' Skele-tone",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Visceral Fishman",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Soul Nuke Nufu",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Malice heftin' Casket",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Hatchling-Phobia",
+     "role": "fodder"
+    }
+   ],
+   "howItWorks": [
+    "Stack Cursed DMG: Jammin' Skele-tone 'Ongoing: Your Cursed units everywhere have +3 DMG'; Sussy Summoner 'Play and Death: Give your Cursed units everywhere +5 DMG this game'; Visceral Fishman 'Avenge(4): Give your Cursed units everywhere +6 DMG' (read as repeating every 4 deaths, like other Avenge counters - verify); Malice heftin' Casket 'Hurt: Give your Cursed units +1 DMG everywhere'.",
+    "Every Cursed token now swings for its buffed DMG and dies - each swing is a big hit that removes itself, so the tokens trade up into enemy units.",
+    "Soul Nuke Nufu: 'Death: For each Cursed ally that died this game, deal 6 DMG randomly split across enemies.' - the counter never resets, so a token-heavy run hands Nufu hundreds of damage by Tier 5."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Jammin'/Sussy from Tier 2-3; Visceral at Tier 4; Nufu at Tier 5",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Nufu in the back row so it dies late with the biggest counter (Voidbound Blade may also pick it at Kickstart - the target is a random ally). Taunt spiders front. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "+3 (Jammin') +5 per Sussy Play/Death +6 per 4 deaths (Visceral) to every Cursed unit; Nufu = 6 DMG x Cursed deaths this game (50 Cursed deaths = 300 DMG split).",
+   "counters": [
+    "High-HP Taunt walls absorb many small Cursed swings",
+    "Barrier on enemy units blanks one Cursed attack each"
+   ],
+   "notes": "Soul Nuke Seti (Epic) is the budget Nufu ('3 DMG' per Cursed death this game). Golden Nufu '12 DMG'. Sketchy Summoner (Epic, 'Death: Give your Cursed units +3 DMG this game') is the budget Sussy."
+  },
+  {
+   "id": "review-bombed-madame",
+   "name": "Five-Star Funeral",
+   "category": "pair",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Review-Bombed Summoner",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Madame Ghoulish",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Play Review-Bombed Summoner targeting Madame Ghoulish: 'Give an Undead Cursed, Taunt and +10 DMG everywhere this game'.",
+    "Madame (now 20/10 Taunt) is hit first, swings, dies (Cursed) and fires 'Give your Undead +10/+10 everywhere, then summon an exact copy of me without this Death ability' - the copy is also a 20/10 Taunt (exact copy)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Madame slot 1 or 2; Taunt makes position less important for absorbing hits, but front-row slot order makes her swing early. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "+10/+10 to all Undead everywhere + a 20/10 Taunt body every combat, from two cards.",
+   "counters": [
+    "Barrier on the unit Madame attacks",
+    "Ping effects killing the copy"
+   ],
+   "notes": "Also works on Infesting Spider Mama (+10 DMG, Taunt -> dies early -> 8 spiders) or Baron Von Buffed (dies early -> starts the relay). Budget: Sketchy Summoner does not grant Taunt. Review-Bombed's Play needs Madame already on board: keep it in hand until Madame (Tier 5) arrives."
+  },
+  {
+   "id": "abusive-high-rollers",
+   "name": "High Roller Payroll",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Abusive Necro-Daddy",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Grave High Rollers",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Abusive Necro-Daddy: 'Play: Give an Undead ally Revive and Cursed' on Grave High Rollers (4/5, 'Death: Get an Undead').",
+    "High Rollers now attacks, dies (Cursed), Revives, attacks, dies again: 'Get an Undead' twice every combat."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turn 6-7",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Slot 1-2 so it attacks early (before combat can end). Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "2 free Undead cards per combat while the Revive lasts (each unit costs 3 coins in the shop); golden High Rollers 'Get 2 Undead' = 4.",
+   "counters": [
+    "Losing the combat before High Rollers attacks twice",
+    "Full hand - the official hand limit is 6 cards and extra cards are destroyed"
+   ],
+   "notes": "Alternatives in the Necro-Daddy slot: Patient Necro-Daddy gives Revive to a random Undead ally each End Turn but not Cursed. Revive is spent 'the first time it dies'; the official permanence rule covers DMG/HP gains only, so whether a Recruit-phase Revive grant comes back next combat is not confirmed - re-check the unit after each combat."
+  },
+  {
+   "id": "casket-revive-finhead",
+   "name": "Twice-Buried Casket",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Malice out of Casket",
+     "role": "fodder"
+    },
+    {
+     "type": "unit",
+     "name": "Riptide Finhead",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Malice out of Casket: 'Cursed. Revive.' - it attacks, dies, Revives at 1 HP, attacks again, dies again: two Cursed deaths from one Tier-1 card.",
+    "Riptide Finhead: 'Avenge(1): Gain +3/+3 permanently. Gain +6/+6 permanently instead if the ally that died is Cursed.'"
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turn 6 onward (Casket bought turn 1-3)",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Casket front, Finhead back row behind a Taunt. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "+12/+12 permanent on Finhead per combat from the Casket alone.",
+   "counters": [
+    "Enemy attacks killing Finhead first"
+   ],
+   "notes": "Malice out of Casket has no golden effect text in the data (golden is a 4/4 body). Riptide Reaver can replace Finhead."
+  },
+  {
+   "id": "risen-choir",
+   "name": "Risen Choir",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Bloodless Mary",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Deathly Risen",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Grabbin' Hand",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Risen",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Bloodless Mary 'Kickstart: Summon 2 Risen' and Grabbin' Hand 'Kickstart: Summon a Risen' put 3 Risen on the board at combat start.",
+    "Each Risen: 'Cursed. Ongoing: When this is summoned, give your Risen everywhere +2/+2' (Rare token) - the third Risen arrives after two buffs.",
+    "Risen are Cursed: each attacks and dies. Deathly Risen: 'If the ally that died was a Risen, gain +8/+8 permanently instead.'"
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Mary/Hand from turns 1-5, Deathly Risen at Tier 4",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Leave 3 open slots for the Kickstart summons (or put Deathly Risen behind 2 front units and keep the rest open). Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "3 Risen deaths = +24/+24 permanent on Deathly Risen per combat (golden Bloodless Mary summons Golden Risen).",
+   "counters": [
+    "Enemy that attacks first and kills Deathly Risen",
+    "Board too full for the Kickstart summons"
+   ],
+   "notes": "Bloodless Mary is Common and Grabbin' Hand Rare - an F2P core. Blooded Mary ('Kickstart and Death: Summon a Risen') is an alternative."
+  },
+  {
+   "id": "ungoliant-casket",
+   "name": "Spider Bite Savings",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Ungoliant-Phobia",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Malice haulin' Casket",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Offbeat Skele-tone",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Ungoliant-Phobia: 'Cursed. Attack and Death: Deal 1 DMG to all units.' - one swing = 2 waves (golden: 4).",
+    "Malice haulin' Casket: 'Hurt: Gain +3 DMG permanently' per wave; Offbeat Skele-tone: 'Kickstart and Hurt: Give your Cursed units everywhere +3 DMG until next turn' per wave."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turn 4-6",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Ungoliant front (it must attack); Casket (1/3) behind a unit so enemies don't kill it before the pings. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "+6 DMG permanent on the Casket per combat (+12 with golden Ungoliant); +6 DMG to all Cursed units for the combat via Offbeat; also 2 DMG to every enemy.",
+   "counters": [
+    "The pings also kill your own 1-HP tokens - plan for it"
+   ],
+   "notes": "Budget: Malice carryin' Casket (Rare) '+2 DMG permanently'. The enemy-side damage pops Barriers and kills enemy 1-HP tokens (feeds Bloodthirst)."
+  },
+  {
+   "id": "mega-jump-scare-relay",
+   "name": "Jump Scare Relay",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Mega Jump Scare",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Masquerading Spiders",
+     "role": "fodder"
+    },
+    {
+     "type": "unit",
+     "name": "Cursed Spiders",
+     "role": "fodder"
+    }
+   ],
+   "howItWorks": [
+    "Mega Jump Scare: 'Taunt. Death: In combat, give 2 Undead allies +3/+3 and this Death ability.'",
+    "Give it to Cursed bodies: Masquerading Spiders and its Cursed Spiders die after every attack, so the ability hops to 2 new allies with each death, stacking +3/+3 on survivors."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 3-6",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Mega Jump Scare front (Taunt) so it dies first and starts the relay. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "+3/+3 to two Undead per death in the chain - in a 6-death early fight, ~+18/+18 spread across your board (combat only).",
+   "counters": [
+    "Enemy kills all small bodies at once (no one left to inherit)"
+   ],
+   "notes": "Golden: '+2/+2 and this Death ability twice'. Budget: Twofold Jump Scare (Epic, one ally +2/+2) or Re-Jump Scare (Rare, +1/+1)."
+  },
+  {
+   "id": "zombie-grave-mirror",
+   "name": "Grave Mirror",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Zombie Grave",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Zombie Shelob Syphi",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Zombie Fishman II",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Zombie Grave: 'Kickstart: Transform into a random Zombie. If all allies are Zombies, transform me into a plain copy of the ally to my left.'",
+    "With an all-Zombie board, put Grave directly right of Zombie Shelob Syphi (or Zombie Fishman II): it becomes a second Shelob for this combat - every Undead damage event now pays the row twice."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Shelob slot 4, Zombie Grave slot 5 (same row, right of Shelob) - both back row so the doubled row buff hits slot 4-6. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "Doubles the Zombie Hurt Ladder: +10/+10 (+20/+10 Zombies) per damage event on the back row.",
+   "counters": [
+    "A single non-Zombie ally (neutral glue, Spiders) turns Grave into a random Zombie instead"
+   ],
+   "notes": "All-Zombie means EVERY ally: Zombie-named Mortimer units, Zombie Betty, Zombie Squeaker, Zombie Necroplenty. Golden Grave transforms into 'a copy' (not plain). The all-Zombie condition excludes Riptide Bulwark, Empress Ghoulish, Ungoliant-Phobia, spiders and every neutral unit, so this is a separate all-Zombie build, not an add-on to the full Hurt Ladder. B because the condition is strict."
+  },
+  {
+   "id": "zombie-mary-summoner",
+   "name": "Opening Act",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Zombie Mary",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Zombie Summoner",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Zombie Mary: 'Kickstart: Summon a random Zombie when you have space, it attacks immediately.'",
+    "Zombie Summoner: 'When a Zombie attacks, give your units +3/+2 and deal 1 DMG to them. (3 left!)' - fires during Kickstart, before the enemy swings."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turn 4-6",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Mary in slot 1-2 with one open slot. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "+3/+2 and a full-board damage wave before combat starts (feeds Shelob/Bulwark/Fishman II).",
+   "counters": [
+    "No space at Kickstart"
+   ],
+   "notes": "Golden Zombie Mary summons 2 that both attack; golden Summoner does the buff/ping twice."
+  },
+  {
+   "id": "soul-reap-hatchling",
+   "name": "Double Brood",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Soul Reap Seti",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Hatchling-Phobia",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Infesting Spider Mama",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Soul Reap Seti: 'When you summon a unit with Cursed in combat, double its stats.'",
+    "Hatchling-Phobia: 'Death: Summon 3 Cursed Spiders with Taunt'; Infesting Spider Mama: 'Summon 8 Cursed Spiders'. Every spider enters doubled."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Seti back row (Ongoing). Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "Each Cursed Spider (2/1) enters 4/2; with Deathly Invoker 14/12 or 24/22 depending on which Ongoing applies first. Hatchling + Infesting attempt 11 summons, but the board holds 6 - only landed spiders are doubled, and only Hatchling's have Taunt.",
+   "counters": [
+    "Board-wide pings clear even doubled 1-HP spiders without Invoker"
+   ],
+   "notes": "Golden Soul Reap Seti 'triple its stats'."
+  },
+  {
+   "id": "invoker-taunt-spiders",
+   "name": "Invoked Taunt Wall",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Deathly Invoker",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Masquerading Spiders",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Hatchling-Phobia",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Deathly Invoker: 'Whenever you summon an Undead in combat, give it +10/+10 and Taunt.'",
+    "Masquerading Spiders and Hatchling-Phobia summon Cursed Spiders (2/1) that become 12/11 Taunt: they absorb attacks, then swing for 12 and die (Cursed) - more Avenge fuel."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turn 6-7",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Invoker back row behind a front unit. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "Every token = 12/11 Taunt; 5 spiders = 60 DMG of swings and ~55 HP of bait per combat.",
+   "counters": [
+    "Cleave hits the target's row neighbours for full damage (one swing can clear adjacent spiders)",
+    "Enemy Taunt-steal (Vengeful Shakka 'Kickstart: Steal Taunt from all enemy units')"
+   ],
+   "notes": "Budget: Deathly Warlock (Epic) '+7/+7', Deathly Summoner (Rare) '+4/+4' - no Taunt."
+  },
+  {
+   "id": "soul-blast-madame",
+   "name": "Pre-Show Encore",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Soul Blast Seti",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Madame Ghoulish",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Infesting Spider Mama",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Soul Blast Seti: 'Kickstart: Trigger the Death ability of the ally to my left. (1 left!)'",
+    "Put Madame Ghoulish (or Infesting Spider Mama) directly left: Madame's +10/+10 lands on all Undead before anyone attacks and her copy is summoned; she still dies later for a second trigger."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Target in slot 1 with Seti in slot 2 (or 4 and 5) - 'to my left' is read as the lower slot number in the same row. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "+10/+10 to all Undead at combat start (base Soul Blast says '(1 left!)' - one use, whether per game or per combat is not stated; golden has no use counter).",
+   "counters": [
+    "The copy needs an empty slot"
+   ],
+   "notes": "Golden Soul Blast: 'Trigger the Death abilities of allies in my row' with no use count - Madame + Infesting + Baron in one row = a full death round at Kickstart. Soul Blast shares SK_16_18 with Soul Reap Seti and Soul Nuke Nufu."
+  },
+  {
+   "id": "revenant-invoker",
+   "name": "Revenant Encore",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Riptide Revenant",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Deathly Invoker",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Soul Reap Seti",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Riptide Revenant: 'Cursed. Death: The next time a different ally with Cursed attacks, summon me to attack first.'",
+    "Each return is an Undead Cursed summon: Invoker '+10/+10 and Taunt', Soul Reap 'double its stats'."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turn 6+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Revenant front row; plenty of Cursed attackers behind. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "A 6/3 that returns as 16/13 (Invoker) and up to 32/26 (Invoker then Soul Reap) to attack again whenever a Cursed ally swings.",
+   "counters": [
+    "No other Cursed attackers left"
+   ],
+   "notes": "Riptide Revenant has no golden effect text. It takes the Riptide slot (no Reaver/Bulwark)."
+  },
+  {
+   "id": "zombie-deathly-endturn",
+   "name": "Mourning Pay",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Zombie Deathly",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Hatchling-Phobia",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Zombie Squeaking Hand",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Zombie Deathly: 'End Turn: Give Zombies everywhere +6/+1 for every Undead that died last turn. Avenge(3): When you have space, summon a Zombie Betty. (3 left!)'",
+    "Any Undead death counts (spiders included); the buff goes to Zombies - Zombie Squeaking Hand's Zombie Squeaker, Zombie Bettys and all Zombie-named units."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turn 6+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Deathly back row so it survives to summon Bettys. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "12 Undead deaths -> +72/+12 permanently to every Zombie each turn (golden '+12/+2').",
+   "counters": [
+    "Few deaths in a fast loss"
+   ],
+   "notes": "Shares SK_16_15 with Deathly Invoker."
+  },
+  {
+   "id": "empress-shelob-cascade",
+   "name": "Empress Cascade",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Empress Ghoulish",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Zombie Shelob Syphi",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Riptide Bulwark",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Empress Ghoulish: 'Avenge(1): Deal 1 DMG to Undead allies and give Undead everywhere +5/+5 until next turn.'",
+    "Every ally death = a damage wave on all Undead = one Shelob trigger per unit hit ('+5/+5 permanently' to its row) and one Bulwark trigger per unit ('+2/+6 permanently'). Pings that kill 1-HP tokens cause more deaths and more waves."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Empress and Shelob in the back row; tokens front. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "10 deaths x 5 Undead hit = ~50 Shelob triggers: +250/+250 permanent to the back row (the +5/+5 per death keeps your board alive through its own pings).",
+   "counters": [
+    "Empress dying early (10 HP)"
+   ],
+   "notes": "Golden Empress does it twice. Empress (Ghoulish slot) and Shelob (Syphi slot) are compatible; Madame is not (same slot as Empress)."
+  },
+  {
+   "id": "macabre-infesting",
+   "name": "Eight-Legged Gains",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Macabre Skele-tone",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Infesting Spider Mama",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Macabre Skele-tone: 'Gain +2/+2 each time you summon a unit with Cursed.'",
+    "Infesting Spider Mama: 'Death: Summon 8 Cursed Spiders' (with space for them)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Macabre back row (2/5); keep slots open. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "+2/+2 per landed spider (combat).",
+   "counters": [
+    "Full board - only landed summons count"
+   ],
+   "notes": "Better as a Tier-2 stat sink early (Masquerading/Hatchling); golden '+4/+4'."
+  },
+  {
+   "id": "brutal-fishman-bulwark",
+   "name": "Painless Ping",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Brutal Fishman",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Riptide Bulwark",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Recurring Jump Scare",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Brutal Fishman: 'Taunt. Revive. Death: Give allies +1 HP, then deal 1 DMG to them.' - a free damage event on every ally, twice (Revive).",
+    "Riptide Bulwark +2/+6 permanently per Undead hit; Recurring Jump Scare 'Hurt and Death: Summon a Bonewarden (3 left!)'."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turn 6+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Fishman front (Taunt). Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "~10 damage events per combat -> Bulwark +20/+60 permanent.",
+   "counters": [
+    "Enemy board-wide damage stacked on your own pings",
+    "Brutal Fishman takes the Fishman slot, so no Zombie Fishman II in the same loadout"
+   ],
+   "notes": "Non-Zombie version of the Hurt ladder."
+  },
+  {
+   "id": "zombie-mama-baron",
+   "name": "Bloodthirsty Bettys",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Zombie Spider Mama II",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Zombie Baron II",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Zombie Betty",
+     "role": "fodder"
+    }
+   ],
+   "howItWorks": [
+    "Zombie Baron II: 'Bloodthirst(1): When you have space, summon a Zombie Betty (2 left!). Death: Summon a different Zombie then give it the DMG of all Zombies that died this combat.'",
+    "Zombie Spider Mama II: 'Kickstart: summon a Zombie Betty. Bloodthirst(1): Give the next Zombie you summon a random keyword and half my DMG.' - the Betty/Zombie summons pick up keywords and 5+ DMG."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Both back row (summoners must live). Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "Up to 2 Bettys from Zombie Baron II's Bloodthirst ('(2 left!)', 4 golden) plus Mama II's Kickstart Betty; the Baron's Death Zombie carries the DMG of every Zombie that died.",
+   "counters": [
+    "Losing before enemies die (Bloodthirst needs enemy deaths)"
+   ],
+   "notes": "Budget: Zombie Spider Mama (Epic, 'a quarter of my DMG'), Zombie Baron (Epic, 'Death: Summon a Zombie')."
+  },
+  {
+   "id": "zombie-seti-tokens",
+   "name": "Zombie Seti Collector",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Zombie Seti",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Zombie Squeaking Hand",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Zombie Mary",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Zombie Seti: 'Ongoing: When a Zombie dies I gain half of its DMG. Avenge(7): Deal my DMG randomly split across enemies.'",
+    "Zombies buffed by Zombie Fishman II / Zombie Deathly die constantly (Cursed Zombie tokens, Zombie Taxman); Seti absorbs half their DMG and fires it on Avenge(7) (read as every 7 deaths)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Slot 6 (last to attack, protected). Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "Converts the Zombie buffs into board-wide damage bursts.",
+   "counters": [
+    "Flying back-row attackers"
+   ],
+   "notes": "Golden: 'I gain its DMG' (full)."
+  },
+  {
+   "id": "bloodiest-mary-trap",
+   "name": "Cursed Kiss Trap",
+   "category": "pair",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Bloodiest Mary",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Review-Bombed Summoner",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Bloodiest Mary: 'Before this is attacked, give the attacking enemy Cursed.' - the attacker dies right after that attack.",
+    "Review-Bombed Summoner gives it Taunt (and +10 DMG, no HP) so the first enemy attacker must hit it - but it also makes Mary Cursed, and a 4/3 usually dies to that first hit anyway."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turn 5+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Anywhere (Taunt). Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "Usually one enemy attacker Cursed per combat (two with a Revive) - a trade, not a wall: the attacker kills Mary and then dies after its swing.",
+   "counters": [
+    "Ranged/ability damage; Mary also gains Cursed and dies on its own attack"
+   ],
+   "notes": "Bloodiest Mary has no golden effect text. Proactive Battle Caster (Jingle Jack) gives Taunt without the Cursed."
+  },
+  {
+   "id": "baron-von-blast-review",
+   "name": "Return to Sender",
+   "category": "pair",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Baron Von Blast",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Review-Bombed Summoner",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Baron Von Blast: 'Death: Deal my DMG to an enemy.'",
+    "Review-Bombed: +10 DMG everywhere this game, Cursed (dies after its swing) - two hits of 22+ DMG per combat."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Front row. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "Two 22-DMG hits per combat (its 22-DMG swing, then 'Deal my DMG to an enemy' on death); golden 'Deal double my DMG' and a 24+10 base = 34 swing + 68 death hit.",
+   "counters": [
+    "Random target"
+   ],
+   "notes": "Weaker than Baron Von Buffed; only if Buffed is not owned."
+  },
+  {
+   "id": "necro-daddy-revive-web",
+   "name": "Patient Revive Web",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Patient Necro-Daddy",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Infesting Spider Mama",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Patient Necro-Daddy: 'End Turn: Give an Undead ally Revive.' - End Turn is the Recruit phase, right before combat, so the Revive is in place for the next fight.",
+    "On Infesting Spider Mama that is two Deaths = two 'Summon 8 Cursed Spiders' (summons only land in free slots; the overflow feeds Doyenne Ghoulish)."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turn 6+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Patient anywhere (End Turn). Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "One extra Death trigger per combat on a random Undead (two with golden Patient).",
+   "counters": [
+    "Random target may land on a non-Death unit"
+   ],
+   "notes": "Patient, Hereditary, Smooth, Abusive and Necro-daddy are ONE slot (SK_16_12) - equip one. Hereditary ('Death: Give 2 different Undead allies Revive') is the in-combat alternative: put it front so it dies early. Golden Patient: 2 Revives per turn; golden Hereditary: 4. Revive is spent 'the first time it dies'; the official permanence rule covers DMG/HP gains only, so whether a Recruit-phase Revive grant comes back next combat is not confirmed - re-check the unit after each combat."
+  },
+  {
+   "id": "hero-viktor-soul",
+   "name": "Fertilized Graveyard",
+   "category": "hero",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Viktor Soul",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Masquerading Spiders",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Zombie Taxman",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Creeping Hand",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Viktor Soul (Rare, passive): 'After an ally's Death ability triggers, give your units +1 DMG permanently. (6 left!)'",
+    "Tier-1/2 Death units fire it from the first combat: Masquerading Spiders ('Death: Summon 2 Cursed Spiders with Taunt'), Creeping Hand ('Death: Summon a Risen'), Zombie Taxman ('Death: Get a Coin Spell'). Cursed units die on their own swing, so the triggers are guaranteed.",
+    "Because the buff is permanent and hits 'your units', units bought later do not get it - fire it early when the board is full of keepers, or accept it as a flat early-game tempo boost."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "turns 1-3 (done in 1-2 combats)",
+    "stage": "Group Stage"
+   },
+   "positioning": "Death units in the front row (slots 1-3) so they attack and die early. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "+6 DMG permanently on every unit on board within the first two combats - a T1 board of 1/1s becomes 7/1s.",
+   "counters": [
+    "Opponents who kill nothing early (you still trigger it yourself through Cursed)"
+   ],
+   "notes": "Equip in hero slot 1. Community S/score 8, recommended. Heroes: equip exactly 5 per dealer; a run offers heroes from the 3 active dealers. Recommended Mortimer five: Viktor Soul, Bramblehorn, Captain Jollybeak (or Fred), Leroy Soulfyre, Hexa Swampsigh - swap Leroy/Hexa for Bravehowl or Mince Malone per plan."
+  },
+  {
+   "id": "hero-bramblehorn",
+   "name": "Gnarled Funeral",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Bramblehorn",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Hatchling-Phobia",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Infesting Spider Mama",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Ascended Syphi",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Doyenne Ghoulish",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Bramblehorn (Epic): 'Avenge(1): Give your units DMG equal to your Shop Tier.' - fires on EVERY ally death.",
+    "Token floods supply the deaths: Hatchling-Phobia 4 deaths, Infesting Spider Mama 1 + however many of its 8 spiders land, Masquerading 3.",
+    "The DMG lands on whoever is still alive - your non-Cursed carries (Ascended Syphi, Doyenne Ghoulish, Riptide Bulwark) collect all of it."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Tier 4-5, turns 6+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Carries in the back row (slots 4-6) so they outlive the deaths. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "At Tier 5, 10 ally deaths = +50 DMG on every surviving unit for that combat.",
+   "counters": [
+    "Combat gain only (no 'permanently') - resets next turn",
+    "Fast enemy boards that kill your carries before the deaths stack"
+   ],
+   "notes": "Equip in hero slot 2. Community A, recommended."
+  },
+  {
+   "id": "hero-jollybeak-upgrades",
+   "name": "Vengeful Discount",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Captain Jollybeak",
+     "role": "economy"
+    },
+    {
+     "type": "hero",
+     "name": "Fred",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Masquerading Spiders",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Malice out of Casket",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Captain Jollybeak: 'Avenge(3): Reduce the Shop upgrade cost by 1.' Fred: 'Avenge(6): Reduce the Shop upgrade cost by 2.' - both pay 1 coin per 3 ally deaths.",
+    "Early Mortimer boards already produce 4-6 deaths per combat (Masquerading 3, Malice out of Casket 2 with Revive, Creeping Hand 2), later 10+.",
+    "The shop upgrade cost also drops by 1 every turn you do not upgrade (official rule: 'Every turn that you do not upgrade the shop, the cost to upgrade decreases by 1'), so the two stack."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "turns 2-7 (every upgrade)",
+    "stage": "Group Stage"
+   },
+   "positioning": "n/a - just maximise deaths.",
+   "payoff": "~2 coins off each upgrade early, 3-4 later: Tier 5 one or two turns ahead of curve.",
+   "counters": [
+    "Losing early combats quickly (fewer deaths)"
+   ],
+   "notes": "Equip one of them in hero slot 3 (Fred community B, Jollybeak D but identical rate; Jollybeak pays out in smaller, more frequent steps)."
+  },
+  {
+   "id": "hero-leroy-slot1",
+   "name": "Phoenix Matron",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Leroy Soulfyre",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Madame Ghoulish",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Infesting Spider Mama",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Masquerading Spiders",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Leroy Soulfyre (Epic): 'Kickstart: Give your front-left unit Revive and Taunt.'",
+    "Front-left is read as slot 1. Put your best Death unit there: Masquerading Spiders early (two Deaths = 4 Cursed Spiders with Taunt), Infesting Spider Mama (two 8-spider Deaths, space permitting) or Madame Ghoulish (two +10/+10 waves) late.",
+    "Taunt pulls the enemy's attacks onto it, so it also dies on the enemy's turn even before it swings."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "all game",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Best Death unit in slot 1. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "A guaranteed second Death trigger on your best unit every combat.",
+   "counters": [
+    "Enemy Taunt-steal (Vengeful Shakka)"
+   ],
+   "notes": "Equip in hero slot 4. Community note: Taunt is not always wanted - on a carry you want to keep, use Crimsonhowl instead."
+  },
+  {
+   "id": "hero-hexa-cryptomancer",
+   "name": "Shopkeeper's Patience",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Hexa Swampsigh",
+     "role": "economy"
+    },
+    {
+     "type": "hero",
+     "name": "Cryptomancer",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Zombie Taxman",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Hexa Swampsigh: 'The first unit you buy each turn costs (1) less Coin.' - +1 coin every turn of the run.",
+    "Cryptomancer: 'Your unspent Gold carries over to next turn.' - bank Taxman Coin Spells/Necroplenty coins for a Tier-5 rolling turn."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "all game",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "~10+ coins over a run (Hexa) or a single huge Tier-5 turn (Cryptomancer).",
+   "counters": [],
+   "notes": "Hexa = hero slot 5 (community A, recommended). Cryptomancer community B."
+  },
+  {
+   "id": "hero-mince-malone",
+   "name": "Second Wind Spiders",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Mince Malone",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Masquerading Spiders",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Madame Ghoulish",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Zombie Taxman",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Mince Malone: 'Your first ally to die each combat is Revived.'",
+    "The first death is almost always your slot-1 Cursed unit (it attacks first and dies right after). Make that a Death unit: Zombie Taxman early (2 Coin Spells), Madame later."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "all game",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Best Death unit in slot 1, attacking first. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "One extra Death trigger per combat.",
+   "counters": [
+    "The enemy may kill a token first (if they attack first) - then the Revive lands on that token"
+   ],
+   "notes": "Alternative to Leroy (no Taunt). Community B."
+  },
+  {
+   "id": "hero-crimsonhowl",
+   "name": "Back-Right Encore",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Crimsonhowl",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Riptide Reaver",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Baron Von Buffed",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Crimsonhowl: 'Kickstart: Give your back-right unit Revive.' - back-right is read as slot 6, the last to attack and the best-protected slot.",
+    "Slot 6 = Riptide Reaver: it banks Avenge stats, dies, 'Give my stats to a random ally', Revives at 1 HP and keeps banking. Or Baron Von Buffed: two relay hand-offs."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "all game",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Slot 6. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "Revive on your late-acting unit every combat.",
+   "counters": [
+    "Flying attackers targeting the back row"
+   ],
+   "notes": "Use instead of Leroy when slot 1 should be a non-Death Taunt. Community B."
+  },
+  {
+   "id": "hero-bravehowl-invoker",
+   "name": "Summon Catalyst",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Bravehowl",
+     "role": "payoff"
+    },
+    {
+     "type": "hero",
+     "name": "Morana Hellbane",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Deathly Invoker",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Hatchling-Phobia",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Bravehowl: 'When you summon a unit in combat, give it +3 DMG.' Morana Hellbane: 'When you summon a unit in combat, give it a random keyword.'",
+    "Stack with Deathly Invoker '+10/+10 and Taunt' and Soul Reap Seti doubling (if Bravehowl applies before Soul Reap, the +3 is doubled too)."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "all game",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "+3 DMG on every token (10 summons = +30 DMG of swings per combat).",
+   "counters": [],
+   "notes": "Overflow/Baron plans: put Bravehowl in hero slot 5 instead of Hexa. Morana is random (Barrier/Taunt good, Multistrike wasted on Cursed)."
+  },
+  {
+   "id": "hero-velvet-prince",
+   "name": "Vengeful Wealth",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "The Velvet Prince",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Hatchling-Phobia",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Masquerading Spiders",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "The Velvet Prince: 'Avenge(3): Get 1 extra coin next turn.' - like other Avenge effects, read as firing every 3 ally deaths.",
+    "A 9-death combat -> 3 extra coins next turn."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "turns 2+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "~2-4 extra coins per turn.",
+   "counters": [],
+   "notes": "Verify there is no per-turn cap. Community B."
+  },
+  {
+   "id": "hero-morpheus",
+   "name": "Cursed Wish",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Morpheus the Undying",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Hatchling-Phobia",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Masquerading Spiders",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Zombie Taxman",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Morpheus the Undying: 'When you upgrade the Shop, make a random ally Golden and give it Cursed.' - 4 upgrades (T2-T5) = 4 free goldens.",
+    "Before upgrading, keep only units where Golden+Cursed is pure upside: Masquerading Spiders (golden spiders), Zombie Taxman (golden: 2 Coin Spells), Hatchling-Phobia (golden: 6 spiders)."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "each upgrade turn",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "Up to 4 goldens without buying triples.",
+   "counters": [],
+   "notes": "Cursed on a carry you want alive (Bulwark, Doyenne, Ascended Syphi) is a real drawback - sell/bench them before upgrading if possible. Community B."
+  },
+  {
+   "id": "hero-baron-grimsbane",
+   "name": "Cruel Retribution",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Baron Grimsbane",
+     "role": "payoff"
+    },
+    {
+     "type": "hero",
+     "name": "Broky the Rude",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Infesting Spider Mama",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Zombie Baron II",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Baron Grimsbane: 'Avenge(1): Deal 1 DMG to all enemies.' Broky the Rude: 'Avenge(1): Deal 1 DMG to the lowest HP enemy.'",
+    "10 ally deaths = 10 DMG to every enemy: pops Barriers, kills enemy tokens and feeds Bloodthirst (Zombie Baron II summons a Zombie Betty per enemy death, '(2 left!)')."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "all game",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "Board-wide chip damage that scales with your death count.",
+   "counters": [
+    "High-HP single carries shrug it off"
+   ],
+   "notes": "Good tech into token/Barrier opponents. Community C."
+  },
+  {
+   "id": "hero-pyra-torah",
+   "name": "One More Time",
+   "category": "hero",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Shaman Pyra",
+     "role": "enabler"
+    },
+    {
+     "type": "hero",
+     "name": "Torah Two-face",
+     "role": "enabler"
+    },
+    {
+     "type": "hero",
+     "name": "Archmage MacLaren",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Madame Ghoulish",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Shaman Pyra: 'The first ally's Death ability to trigger in combat triggers an extra time.' Torah Two-face: 'Avenge(1): Trigger a random Death ability. (1 left!)' Archmage MacLaren: 'Avenge(5): Summon an exact copy of a random ally that died in this combat and give it Cursed. (3 left!)'",
+    "All three add one or a few extra Death triggers - fine but smaller than Leroy/Mince/Viktor."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "all game",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Best Death unit dies first (slot 1). Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "~1-3 extra Death triggers per combat.",
+   "counters": [],
+   "notes": "Bench options; community C."
+  },
+  {
+   "id": "relic-voidbound-blade",
+   "name": "Voidbound Overture",
+   "category": "relic",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Voidbound Blade",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Madame Ghoulish",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Infesting Spider Mama",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Zombie Taxman",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Soul Nuke Nufu",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Voidbound Blade (Dec rotation, Tier 4, Epic level): 'Kickstart: Trigger the Death ability of a random ally.' - the Epic level has no use counter.",
+    "The trigger happens WITHOUT the unit dying, so it still dies later for its normal Death. Targets: Madame Ghoulish (+10/+10 to Undead everywhere + a copy), Infesting Spider Mama (8 Cursed Spiders before the first swing), Soul Nuke Nufu (6 DMG per Cursed death this game before combat), Zombie Taxman (a Coin Spell).",
+    "Random target: the fewer Death units you field, the better it aims - by Tier 5 keep 2-3 big Death units and non-Death carries."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "pick on the Tier 4 upgrade (turn 6-7)",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Leave a free slot if the likely target summons. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "One free Death trigger every combat for the rest of the run (Madame: +10/+10 to all Undead per combat).",
+   "counters": [
+    "Hitting a weak Death unit (random)"
+   ],
+   "notes": "IN the Dec 2026 rotation (Relic_Seasonal_Dec). The best Mortimer relic this month: the only Dec relic that adds a Death trigger every combat."
+  },
+  {
+   "id": "relic-revival-scroll",
+   "name": "Scroll on the Matron",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Revival Scroll",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Hatchling-Phobia",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Madame Ghoulish",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Zombie Taxman",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Revival Scroll (Dec rotation, Tier 3, Epic): 'After (3) allies die. Get a Spell: Give an ally Revive. (1 use left!)'",
+    "3 ally deaths happen in your first combat after picking it; the spell is TARGETED (Epic+ level), so cast it in the Recruit phase on your best Death unit: Hatchling-Phobia now, or hold it for Madame/Infesting at Tier 5 (it uses one of 6 hand slots)."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "pick on the Tier 3 upgrade (turn 4-5)",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "One Revive on the unit you choose = one extra Death trigger. Revive is spent 'the first time it dies'; the official permanence rule covers DMG/HP gains only, so whether a Recruit-phase Revive grant comes back next combat is not confirmed - re-check the unit after each combat.",
+   "counters": [],
+   "notes": "IN the Dec 2026 rotation. One use only."
+  },
+  {
+   "id": "relic-midnight-snack",
+   "name": "Midnight Snack Encore",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Midnight Snack",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Ascended Syphi",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Deathly Invoker",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Baron Von Buffed",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Doyenne Ghoulish",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Midnight Snack (Dec rotation, Tier 5, dealer-exclusive): 'Avenge(6): Summon a copy of a random unit that you summoned this combat. (1 left!)'",
+    "6 deaths come quickly; the copy is itself a summon - Deathly Invoker gives it +10/+10 and Taunt, Doyenne +8/+8 (or +8/+8 permanent if no space), Spider Queen +5/+5 if the board is full.",
+    "Best hits: an Ascended Syphi (the copy has the same run-long '+5/+5 for each unit you summoned' text) or a relayed Baron Von Buffed (keeps the relay going)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "pick on the Tier 5 upgrade (turn 8+)",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "One extra summon per combat - occasionally a 200+/200+ Ascended Syphi copy.",
+   "counters": [
+    "Random: with many spiders summoned the copy is usually a spider"
+   ],
+   "notes": "IN the Dec 2026 rotation. B: one random summon per combat ('(1 left!)'); a 'copy' is the base card (official copy terms), so a copied spider/Risen is small."
+  },
+  {
+   "id": "relic-metal-spikewheel",
+   "name": "Spikewheel Tempo",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Metal Spikewheel",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Zombie Taxman",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Metal Spikewheel (Dec rotation, Tier 2, Epic): 'After you spend (18) Coins Discover a unit of your Tier. (2 uses left!)'",
+    "Zombie Taxman's Coin Spells (or Zombie Mogul's Necroplenty coins - Mogul is the same slot, equip one) are extra spend, so you hit 18 spent coins sooner."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "pick on the Tier 2 upgrade (turn 2-3)",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "Two Discovers of your current tier (~turns 5 and 8).",
+   "counters": [],
+   "notes": "IN the Dec 2026 rotation. Generic tempo; take it unless another active dealer offers a stronger Tier 2 relic."
+  },
+  {
+   "id": "relic-phantom-flyer",
+   "name": "Front-Row Requiem",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Phantom Flyer",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Madame Ghoulish",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Infesting Spider Mama",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Hatchling-Phobia",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Phantom Flyer (Tier 5): Epic 'Kickstart: Trigger a random unit's Death ability.'; Legendary/Ancient 'Kickstart: Trigger the Death ability of all units in your front row.'",
+    "At Legendary+, a front row of Madame + Infesting + Hatchling resolves Madame's +10/+10 and 11 spider summon attempts (only free slots get filled) before the first attack."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Death units in slots 1-3. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "A full extra death round at combat start (high levels).",
+   "counters": [],
+   "notes": "NOT in the Dec rotation (last Nov 2026) - use when it rotates back. Epic text says 'a random unit' (not 'ally') - it may pick an enemy's Death ability."
+  },
+  {
+   "id": "relic-jinxed-juju",
+   "name": "Juju Cursed Wall",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Jinxed Juju",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Masquerading Spiders",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Madame Ghoulish",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Infesting Spider Mama",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Jinxed Juju (Tier 5): Epic 'Give your Cursed units +12/+12 and Taunt.'; Ancient 'Get spell: Give your Cursed units +20/+20 and Taunt.'",
+    "Picked in the Recruit phase, so permanent: field as many Cursed units as possible on the upgrade turn."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5 upgrade turn",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "+12/+12 and Taunt on every Cursed unit on board (4 Cursed units = +48/+48 of stats).",
+   "counters": [],
+   "notes": "Collection relic, NOT in the Dec seasonal rotation."
+  },
+  {
+   "id": "relic-reapers-toll",
+   "name": "Reaper's Paycheck",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Reaper's Toll",
+     "role": "economy"
+    },
+    {
+     "type": "relic",
+     "name": "Death Gratuity",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Hatchling-Phobia",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Reaper's Toll (Tier 5) Epic: 'After (5) allies die, get 7 Coins. (1 use left!)'",
+    "Death Gratuity (Tier 3) Epic: 'After (1) turn, gain 1 Coin for each 2 allies died last combat. (3 uses left!)' - a 10-death combat = 5 coins, three times."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turn 4-8",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "7 coins at once; ~15 coins over three turns from Gratuity.",
+   "counters": [],
+   "notes": "NOT in the Dec rotation (Death Gratuity last May 2026)."
+  },
+  {
+   "id": "relic-tome-pipe",
+   "name": "Mourning Ledger",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Tome of the Damned",
+     "role": "payoff"
+    },
+    {
+     "type": "relic",
+     "name": "Exhumed Pipe",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Infesting Spider Mama",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Masquerading Spiders",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Tome of the Damned (T3) Epic: 'After (6) allies die in combat, give your units +4 DMG at the start of your turn. (1 use left!)'",
+    "Exhumed Pipe (T2) Epic: 'When an ally dies in combat give your units +4 HP permanently. (3 uses left!)' - all three uses fire in the first combat."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 3-5",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "+12 HP permanent (Pipe) and +4 DMG (Tome) to the whole board within a combat or two.",
+   "counters": [],
+   "notes": "Collection relics, NOT in the Dec rotation."
+  },
+  {
+   "id": "relic-tiny-tomb-undying",
+   "name": "Summoner's Reward",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Tiny Tomb",
+     "role": "economy"
+    },
+    {
+     "type": "relic",
+     "name": "Undying Tincture",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Infesting Spider Mama",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Hatchling-Phobia",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Tiny Tomb (T4) Epic: 'After you summon (7) units in combat, get a Tier 5 Undead. (1 use left!)'",
+    "Undying Tincture (T5) Epic: 'After (10) allies die in combat, discover a Golden unit. (1 use left!)' (whether a discovered golden also gives the merge Discover is not stated)."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turn 6+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "A free Tier-5 Undead or a Golden discover after one flood combat.",
+   "counters": [],
+   "notes": "NOT in the Dec rotation (Undying Tincture last July 2026)."
+  },
+  {
+   "id": "spell-triggered-demise-madame",
+   "name": "Recruit-Phase Wake",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Triggered Demise",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Madame Ghoulish",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Hereditary Necro-Daddy",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Sussy Summoner",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Triggered Demise (Dec week 1, Rare): 'Trigger an ally's Death ability.' - cast in the Recruit phase, where DMG/HP gains are permanent (official rule).",
+    "Best targets: Madame Ghoulish ('Give your Undead +10/+10 everywhere, then summon an exact copy of me without this Death ability' - needs a free slot for the copy), Sussy Summoner ('Give your Cursed units everywhere +5 DMG this game'), Hereditary Necro-Daddy (Revive on 2 Undead before combat), Zombie Taxman (a Coin Spell). If you run Countess Ghoulish instead of Madame (same slot), it gives '+6/+6 permanently' + a copy."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "whenever it is offered (Madame at Tier 5; Sussy from Tier 3)",
+    "stage": "Clan War Prep Runs / Gauntlet only"
+   },
+   "positioning": "Keep one slot free for Madame's copy. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "+10/+10 permanently to every Undead from one Rare spell, plus a spare 10/10+ Madame copy.",
+   "counters": [],
+   "notes": "The 18-spell pool rotates weekly; Dec week 1 (Spell_Seasonal_Dec_w1) runs 2026-12-01 to 12-11. Re-Jump Scare's 'In combat' wording implies Death abilities can be triggered outside combat - verify the Madame copy appears in the shop. A, not S: it is a one-shot spell. Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
+  },
+  {
+   "id": "spell-cursed-heartstone",
+   "name": "Heartstone Gamble",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Cursed Heartstone",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Infesting Spider Mama",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Madame Ghoulish",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Grave High Rollers",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Cursed Heartstone (Dec week 1, Epic): 'Give Revive to a random ally.'",
+    "Random target - cast it on a turn when your board is mostly big Death units (Infesting, Madame, High Rollers, Hatchling) so it lands on one."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "any turn",
+    "stage": "Clan War Prep Runs / Gauntlet only"
+   },
+   "positioning": "n/a",
+   "payoff": "A second Death trigger (e.g. a second 8-spider Death from Infesting, space permitting).",
+   "counters": [],
+   "notes": "The 18-spell pool rotates weekly; Dec week 1 (Spell_Seasonal_Dec_w1) runs 2026-12-01 to 12-11. Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
+  },
+  {
+   "id": "spell-rebounding-trinket",
+   "name": "Encore Review",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Rebounding Trinket",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Review-Bombed Summoner",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Benevolent Fishman",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Abusive Necro-Daddy",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Rebounding Trinket (Dec week 1, Rare): 'Return an ally to your hand.'",
+    "Replay a Play unit for a second Play: Benevolent Fishman 'Give Undead units everywhere +6/+6' (or Violent Fishman 'Give your Cursed units everywhere +4/+4' - same slot, equip one), Review-Bombed Summoner (another Undead gets Cursed, Taunt, +10 DMG everywhere this game), Abusive Necro-Daddy (another Revive+Cursed)."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "any turn",
+    "stage": "Clan War Prep Runs / Gauntlet only"
+   },
+   "positioning": "n/a",
+   "payoff": "e.g. +6/+6 to every Undead again for 0 coins.",
+   "counters": [],
+   "notes": "The 18-spell pool rotates weekly; Dec week 1 (Spell_Seasonal_Dec_w1) runs 2026-12-01 to 12-11. Also the fix for Play-order problems: return Review-Bombed/Abusive after Madame lands and replay them on her. Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
+  },
+  {
+   "id": "spell-jingle-go-round",
+   "name": "First Summon Spotlight",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Jingle-Go-Round",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Zombie Mary",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Syphi",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Baron Von Buffed",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Jingle-Go-Round (Dec week 1, Legendary): 'The first (1) unit you summon each combat gains DMG equal to your strongest unit.'",
+    "Control which summon is first: a slot-1 Kickstart summoner - Zombie Mary (its Zombie 'attacks immediately') or Syphi (Ascended Syphi stays)."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "any turn",
+    "stage": "Clan War Prep Runs / Gauntlet only"
+   },
+   "positioning": "Kickstart summoner in slot 1 (assuming Kickstarts resolve left to right - unconfirmed). Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "A copy of your best DMG on a token every combat.",
+   "counters": [],
+   "notes": "The 18-spell pool rotates weekly; Dec week 1 (Spell_Seasonal_Dec_w1) runs 2026-12-01 to 12-11. Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
+  },
+  {
+   "id": "spell-nightmare-fuel",
+   "name": "Nightmare Encore",
+   "category": "spell",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Nightmare Fuel",
+     "role": "enabler"
+    },
+    {
+     "type": "spell",
+     "name": "Bad Dream Drum",
+     "role": "enabler",
+     "id": "Dealer_Spell_12"
+    },
+    {
+     "type": "unit",
+     "name": "Madame Ghoulish",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Infesting Spider Mama",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Hatchling-Phobia",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Nightmare Fuel (Legendary): 'Your units trigger their Death abilities an extra time in combat.' - no use limit, unlike Double-Trouble Bjorn.",
+    "Bad Dream Drum (Epic): 'Give a random ally with a Death ability: \"Ongoing: My Death abilities trigger an extra time in combat.\"'"
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "any turn",
+    "stage": "Clan War Prep Runs / Gauntlet only"
+   },
+   "positioning": "n/a",
+   "payoff": "Every Death payoff doubled: Madame +20/+20, Hatchling 6 spider summons, Infesting 16 (only free slots get filled).",
+   "counters": [],
+   "notes": "NOT in Dec week 1 (Nightmare Fuel last seen June 2026) - grab it whenever it rotates in. Bad Dream Drum here is Dealer_Spell_12 (the 'trigger an extra time' version); Dealer_Spell_15 shares the name but summons a copy after death. Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
+  },
+  {
+   "id": "spell-scream-scheme",
+   "name": "First-Summon Doubling",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Scream Scheme",
+     "role": "payoff"
+    },
+    {
+     "type": "spell",
+     "name": "Reanimated Jack",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Syphi",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Disguised Spiders",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Soul Reap Seti",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Scream Scheme: 'Double the DMG and give Cursed to the first (2) units you summon each combat.' Reanimated Jack: 'Double the stats of the first unit you summon each combat.'",
+    "Reanimated Jack: make the first summon your Ascended Syphi (Syphi in slot 1, Kickstart) - its run-long stats are doubled each combat.",
+    "Scream Scheme: make the first two summons Cursed tokens (Disguised Spiders' Kickstart spider, Bloodless Mary's Risen) - already Cursed, so they just get double DMG and Soul Reap Seti doubles them again."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "any turn",
+    "stage": "Clan War Prep Runs / Gauntlet only"
+   },
+   "positioning": "Kickstart summoner in slot 1. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "x2 on the first summons every combat.",
+   "counters": [],
+   "notes": "NOT in Dec week 1. Do not combine Scream Scheme with a slot-1 Syphi: the Ascended Syphi would gain Cursed and die after one attack. Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
+  },
+  {
+   "id": "spell-temporal-kickstart",
+   "name": "Double Kickstart",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Cool Boots",
+     "role": "enabler"
+    },
+    {
+     "type": "spell",
+     "name": "Temporal Catalyst",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Zombie Frightful Baggins",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Bloodless Mary",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Cool Boots: 'Give an ally: \"Ongoing: I trigger my Kickstart ability 1 more time.\"' - on Zombie Frightful Baggins = one more full-board ping wave every combat (5-6 more Shelob/Bulwark triggers).",
+    "Temporal Catalyst: 'Trigger an ally's Kickstart abilities.' (one-off) - on Bloodless Mary during the Recruit phase it should summon 2 Risen onto your board (untested outside combat)."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "any turn",
+    "stage": "Clan War Prep Runs / Gauntlet only"
+   },
+   "positioning": "Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "+1 Hurt wave per combat permanently (Cool Boots).",
+   "counters": [],
+   "notes": "NOT in Dec week 1 (last seen Nov 2026). Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
+  },
+  {
+   "id": "spell-twinned-tricorn-madame",
+   "name": "Twin Matrons",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Twinned Tricorn",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Madame Ghoulish",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Infesting Spider Mama",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Twinned Tricorn (Legendary): 'Give an ally \"Kickstart: Summon a copy of me and give it my stats.\"' - granted in the Recruit phase, so it fires every combat.",
+    "On Madame Ghoulish the copy is a normal copy (unlike her own Death copy it KEEPS 'Death: Give your Undead +10/+10 everywhere...'), so two Madames die each combat: +20/+20 to all Undead. On Infesting Spider Mama: two 8-spider Deaths."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "whenever offered",
+    "stage": "Clan War Prep Runs / Gauntlet only"
+   },
+   "positioning": "Needs a free slot at Kickstart; the copy is summoned (Deathly Invoker +10/+10 Taunt). Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "Doubles your best Death unit every combat.",
+   "counters": [
+    "Full board at Kickstart (no space)"
+   ],
+   "notes": "NOT in Dec week 1 (last seen Sep 2026). Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
+  },
+  {
+   "id": "spell-safeguard-carry",
+   "name": "Shielded Bank",
+   "category": "spell",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Safeguard",
+     "role": "protection"
+    },
+    {
+     "type": "spell",
+     "name": "Oaken Edge",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Riptide Bulwark",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Doyenne Ghoulish",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Safeguard (Dec week 1): 'Give Barrier to a random ally.' Oaken Edge (Dec week 1): 'Give Multistrike to a random ally.'",
+    "Both are random - cast them when your non-Cursed carries make up most of the board. On a Cursed unit Multistrike is wasted (it dies after the first attack)."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "any turn",
+    "stage": "Clan War Prep Runs / Gauntlet only"
+   },
+   "positioning": "n/a",
+   "payoff": "Barrier/Multistrike on a 100+ stat carry.",
+   "counters": [],
+   "notes": "The 18-spell pool rotates weekly; Dec week 1 (Spell_Seasonal_Dec_w1) runs 2026-12-01 to 12-11. Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
+  },
+  {
+   "id": "econ-taxman-revive",
+   "name": "Death and Taxes",
+   "category": "economy",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Zombie Taxman",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Patient Necro-Daddy",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Double-Trouble Bjorn",
+     "role": "enabler"
+    },
+    {
+     "type": "hero",
+     "name": "Viktor Soul",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Zombie Taxman (T2): 'Cursed. Death: Get a Coin Spell.' - Cursed = it dies after every attack, so it pays one Coin Spell every combat from turn 2-3.",
+    "Patient Necro-Daddy ('End Turn: Give an Undead ally Revive' - random target) or a Revival Scroll spell (targeted at Epic+) on Taxman = 2 Coin Spells that combat; Double-Trouble Bjorn doubles each Death.",
+    "Coin Spells sit in hand (official limit 6 cards; extra cards are destroyed) - cast them on upgrade turns or Tier-5 roll turns."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 2+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Slot 1 so it always gets its swing before the combat ends. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "1 coin per combat; 2 with Revive; golden 'Get 2 Coin Spells' = 4 with Revive.",
+   "counters": [
+    "Losing the combat before it attacks"
+   ],
+   "notes": "Budget: Zombie Liquidator (Epic) 'Cursed. Death: Get a Coin next turn'. Taxman is a Zombie too (Zombie Fishman II / Deathly buffs)."
+  },
+  {
+   "id": "econ-mogul-necroplenty",
+   "name": "Necroplenty Dividend",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Zombie Mogul",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Zombie Necroplenty",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Deathly Invoker",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Zombie Mogul (T2, 4/2): 'Death: Summon a Zombie Necroplenty.'",
+    "Zombie Necroplenty: 'Cursed. Death: Gain 1 Coin next turn.' - it attacks and dies, paying a coin; it is also a Zombie and a Cursed death."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 2+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Front row with a free slot for the summon. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "1 coin per combat (golden Mogul summons a Golden Necroplenty: 'Gain 2 Coins next turn') + 2 deaths.",
+   "counters": [
+    "Mogul is not Cursed - if it survives, no coin"
+   ],
+   "notes": "Pick Taxman over Mogul unless you are on the Zombie Hurt line (Mogul adds a second Zombie body)."
+  },
+  {
+   "id": "econ-auditor-purse",
+   "name": "Audited Sell Loop",
+   "category": "economy",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Zombie Auditor",
+     "role": "economy"
+    },
+    {
+     "type": "spell",
+     "name": "Frost Purse",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Zombie Auditor: 'Cursed. Sell: Get 1 extra Coin.' - sells for 2 instead of the normal 1. (Zombie Accounting, same slot, pays its extra coin next turn instead - equip one of the two.)",
+    "Frost Purse (Dec week-1 dealer spell, Clan War Prep Runs / Gauntlet only): 'Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.' - on a turn you sell 4-5 Tier-1/2 units while upgrading."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "transition turns (Tier 3-4 upgrades)",
+    "stage": "Clan War Prep Runs / Gauntlet only"
+   },
+   "positioning": "n/a",
+   "payoff": "+1 coin per Auditor sold; Frost Purse up to 12 on a big sell turn.",
+   "counters": [],
+   "notes": "Weak compared with Taxman's every-combat coin; only for Sell-heavy pivots. In a standard run only the Auditor half applies. Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
+  },
+  {
+   "id": "econ-coin-spell-hand",
+   "name": "Coin Spell Hand",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Yule Express",
+     "role": "economy"
+    },
+    {
+     "type": "spell",
+     "name": "Hodler's Fallacy",
+     "role": "economy"
+    },
+    {
+     "type": "spell",
+     "name": "Unyielding Helmet",
+     "role": "economy"
+    },
+    {
+     "type": "spell",
+     "name": "Arcane Contract",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Yule Express (Dec week 1): 'Fill your hand with a random assortment of your most common faction's Spells (Brews, Treasures, Focus Spells, or Augments), or Coin Spells.' - Undead has none of the listed spell types, so with Undead as your most common faction it should give Coin Spells; cast it with an empty hand.",
+    "Hodler's Fallacy: 'Get (1) Coin. This increases each turn, up to a max of 5.' - hold it 4 turns for 5 coins. Unyielding Helmet: 'Start Turn: Gain Coins equal to your Shop Tier.' Arcane Contract: 'Get a unit of your most common faction' (a free Undead)."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "Dec week 1",
+    "stage": "Clan War Prep Runs / Gauntlet only"
+   },
+   "positioning": "n/a",
+   "payoff": "Up to 6 Coin Spells at once (hand limit 6) from Yule Express, plus 1-5 coins per turn from Hodler's Fallacy / Unyielding Helmet.",
+   "counters": [],
+   "notes": "The 18-spell pool rotates weekly; Dec week 1 (Spell_Seasonal_Dec_w1) runs 2026-12-01 to 12-11. Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
+  },
+  {
+   "id": "econ-grave-bookmakers",
+   "name": "Bookmaker Cards",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Grave Bookmakers",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Hatchling-Phobia",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Grave Bookmakers (T3): 'Avenge(4): Get a random unit and give it Cursed and Revive. (2 left!)' - 8 deaths = 2 free units that arrive with Cursed and Revive.",
+    "Grave High Rollers ('Death: Get an Undead') is the alternative version of the SAME slot - equip one; High Rollers is better with Abusive Necro-Daddy (see High Roller Payroll), Bookmakers when you want hands-free card generation."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turn 4+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Back row so it survives to see 4/8 deaths. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "2 free units over 8 deaths ('(2 left!)' - per game or per combat is not stated; 6 coins of shop value); golden '2 random units' per trigger.",
+   "counters": [
+    "Full hand (6 cards) destroys extra cards"
+   ],
+   "notes": "Budget: Grave Dealers (Epic, no Revive)."
+  },
+  {
+   "id": "econ-death-metal-blade",
+   "name": "Warhorse Payout",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Death Metal Pays",
+     "role": "economy"
+    },
+    {
+     "type": "relic",
+     "name": "Voidbound Blade",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Double-Trouble Bjorn",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Death Metal Pays (Jingle Jack T5): 'Death: Get a Warhorse that sells for 4 coins.'",
+    "Voidbound Blade can trigger it at Kickstart (no death needed); Double-Trouble Bjorn doubles it. A Warhorse can also be played ('Give an ally of each faction and a different Neutral unit +4/+4')."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "4 coins per Warhorse sold: 2 per combat with Double-Trouble Bjorn (8 coins); Voidbound Blade adds one more only when its random pick lands on Death Metal Pays.",
+   "counters": [],
+   "notes": "Neutral glue for Mortimer's Death economy."
+  },
+  {
+   "id": "golden-infesting",
+   "name": "Golden Infestation",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Infesting Spider Mama",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Riptide Reaver",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Deathly Invoker",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Doyenne Ghoulish",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Golden Infesting Spider Mama: 'Cursed. Death: Summon 8 Cursed Spiders with Revive.' (20/10 body).",
+    "Every spider that LANDS dies twice (Cursed + Revive): with 5-6 free slots that is 10-12 Cursed deaths from one card - each a Riptide '+6/+6 permanently' and a Bramblehorn/Avenge tick; the spiders that do not fit on a full board feed Doyenne '+8/+8 permanently' instead."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 9+ (third copy)",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Slot 1-2 so it dies early. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "~+60/+72 permanent on Riptide Reaver per combat from this card alone (if 5-6 spiders land).",
+   "counters": [
+    "Board-wide pings clearing 1-HP Revived spiders"
+   ],
+   "notes": "Top Tier-5 triple target."
+  },
+  {
+   "id": "golden-baron-relay",
+   "name": "Golden Relay",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Baron Von Buffed",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Deathly Invoker",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Soul Reap Seti",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Golden: 'Death: Give a different Undead ally \"Death: Summon a Golden Baron Von Buffed when you have space and give it Cursed.\"'",
+    "Each relayed Baron is golden (24/8) and passes on the GOLDEN ability."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 9+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Front row. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "24/8 Barons -> 34/18 with Invoker, up to 68/36 with Soul Reap.",
+   "counters": [],
+   "notes": "Soul Reap doubling depends on the Baron counting as a Cursed summon (the relay gives Cursed after summoning) - unconfirmed."
+  },
+  {
+   "id": "golden-soul-blast",
+   "name": "Golden Blast Row",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Soul Blast Seti",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Madame Ghoulish",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Infesting Spider Mama",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Base Soul Blast Seti: 'Kickstart: Trigger the Death ability of the ally to my left. (1 left!)' - golden: 'Kickstart: Trigger the Death abilities of allies in my row.' with no use counter.",
+    "Row of Madame + Soul Blast + Infesting: every combat opens with +10/+10 to all Undead and 8 spiders before anyone attacks; both still die later for their normal triggers."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 9+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Seti in the middle of the front row (slot 2) with Madame (1) and Infesting (3). Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "A free full death round at Kickstart every combat.",
+   "counters": [
+    "Row-swapping (Getova Here)"
+   ],
+   "notes": "Takes the Seti slot (no Soul Reap/Nufu). The Kickstart-triggered Madame copy and spiders need free slots."
+  },
+  {
+   "id": "golden-hereditary",
+   "name": "Golden Inheritance",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Hereditary Necro-Daddy",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Madame Ghoulish",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Infesting Spider Mama",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Golden: 'Death: Give 4 different Undead allies Revive.' (14/6 body)",
+    "Dies early (front row, 6 HP) and Revives most of your Death units for the rest of the fight."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turn 7+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Front row so it dies early. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "4 extra Death triggers per combat.",
+   "counters": [],
+   "notes": "Hereditary is not Cursed - it must be killed by the enemy; Taunt from Leroy Soulfyre or Review-Bombed makes that happen early."
+  },
+  {
+   "id": "golden-zombie-fishman",
+   "name": "Golden Bettys",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Zombie Fishman II",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Zombie Frightful Baggins",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Zombie Betty",
+     "role": "fodder"
+    }
+   ],
+   "howItWorks": [
+    "Golden: 'Kickstart: When you have space, summon 2 Zombie Bettys. Ongoing: When a Zombie takes damage, give Zombies everywhere +6/+6.'",
+    "Each Baggins ping on ~5 Zombies = +30/+30 to all Zombies (vs +10/+10 base)."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turn 7+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Back row. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "Triples the Zombie Fishman II engine.",
+   "counters": [],
+   "notes": "Only Zombie-named units count; the two Kickstart Bettys need free slots."
+  },
+  {
+   "id": "golden-hatchling",
+   "name": "Golden Hatchery",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Hatchling-Phobia",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Deathly Invoker",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Riptide Finhead",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Golden: 'Death: Summon 6 Golden Cursed Spiders with Taunt.' (Golden Cursed Spiders are 4/2)",
+    "Easiest early triple: Tier 3, and the golden deploy gives a Tier-4 Discover (Invoker/Riptide)."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turn 5+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Front row. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "Up to 6 Taunt Cursed spider deaths (space-limited; +36/+36 Finhead if all 6 land over the combat), 14/12 spiders with Invoker.",
+   "counters": [],
+   "notes": ""
+  },
+  {
+   "id": "neutral-double-trouble-bjorn",
+   "name": "Bjorn Encore",
+   "category": "neutral",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Double-Trouble Bjorn",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Madame Ghoulish",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Infesting Spider Mama",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Zombie Taxman",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Double-Trouble Bjorn (Jingle Jack T5): 'Ongoing: Your Death abilities trigger twice in combat. (5 left!)'",
+    "Spend the 5 doubles on the big ones: Madame (+20/+20 and two copies), Infesting (16 spider summons), Hatchling (6) - only free slots get filled, Taxman (2 Coin Spells)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Back row (Ongoing - must be alive). Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "5 extra Death triggers per combat.",
+   "counters": [
+    "Killing Bjorn first (12/4 body)"
+   ],
+   "notes": "Powers the Mortimer (Undead) Death engine; also used by other Death factions. Golden: 'trigger three times'."
+  },
+  {
+   "id": "neutral-booker-bjorn",
+   "name": "Booker Front Seat",
+   "category": "neutral",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Booker Bjorn",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Madame Ghoulish",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Infesting Spider Mama",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Booker Bjorn: 'Ongoing: The ally in front of me triggers its Death abilities twice in combat. (5 left!)' - golden: 'Allies in the front row trigger their Death abilities twice'."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Madame slot 1, Booker slot 4 (directly behind, in its column). Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "Madame +20/+20 per death.",
+   "counters": [],
+   "notes": "Neutral glue for Mortimer's Madame/Infesting."
+  },
+  {
+   "id": "neutral-bloodbound-bjorn",
+   "name": "Bloodbound Twin",
+   "category": "neutral",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Bloodbound Bjorn",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Infesting Spider Mama",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Madame Ghoulish",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Bloodbound Bjorn: 'Kickstart: If the ally on my left has a Death ability, transform into a plain copy of it.' (Brawny Bjorn is the other version of the same neutral slot: 'Transform into a plain copy of a unit with Death ability on the board' - less control, equip one.)",
+    "Bloodbound right of Infesting Spider Mama = a second plain Infesting (10/5 Cursed, Death: 8 Cursed Spiders) every combat; right of Madame = a second +10/+10 wave."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Target in slot 1, Bloodbound in slot 2. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "A second copy of your best Death unit each combat.",
+   "counters": [],
+   "notes": "Neutral glue for Mortimer. Golden Bloodbound copies as golden."
+  },
+  {
+   "id": "neutral-pumped-up-shakka",
+   "name": "Shakka Absorbs",
+   "category": "neutral",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Pumped-Up Shakka",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Deathly Invoker",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Hatchling-Phobia",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Pumped-Up Shakka: 'Revive. Ongoing: When an ally dies in combat, I gain half of its DMG.'",
+    "Invoker-buffed 12/11 spiders die constantly: +6 DMG each."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Back row. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "+60 DMG over a 10-death combat; Revive for a second life.",
+   "counters": [],
+   "notes": "Neutral carry for Mortimer token boards."
+  },
+  {
+   "id": "neutral-triggered-squire",
+   "name": "Squire's Second Review",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Triggered Squire",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Benevolent Fishman",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Review-Bombed Summoner",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Triggered Squire: 'Play: Choose a different ally to trigger its Play ability. (1 left!)' - golden 'twice'.",
+    "Benevolent Fishman's 'Give Undead units everywhere +6/+6' or Review-Bombed's '+10 DMG everywhere this game' again."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turn 6+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "+6/+6 to all Undead again (permanent).",
+   "counters": [],
+   "notes": "Neutral glue for Mortimer's Play units."
+  },
+  {
+   "id": "neutral-fortunate-son",
+   "name": "Fortunate Pings",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Fortunate Son",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Zombie Frightful Baggins",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Ungoliant-Phobia",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Fortunate Son: 'Taunt. Hurt: Give +2/+2 to allies in my row.'",
+    "Your own pings ('Deal 1 DMG to your units', 'to all units') hit it: +2/+2 to its row per ping."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turn 3+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "In the row of your carries. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "+2/+2 to the row per ping wave (combat).",
+   "counters": [],
+   "notes": "Neutral glue for Mortimer's Hurt line (not Undead, so it does not trigger Shelob itself)."
+  },
+  {
+   "id": "neutral-charging-unity",
+   "name": "Unity Revival",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Charging Unity",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Madame Ghoulish",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Infesting Spider Mama",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Charging Unity: 'Taunt. Kickstart: Give the ally to my left Revive.' - golden: 'allies in my row'."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turn 6+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Madame slot 1, Unity slot 2. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "Revive every combat on the left neighbour (6/6 Taunt body too).",
+   "counters": [],
+   "notes": "Neutral glue for Mortimer."
+  },
+  {
+   "id": "neutral-battle-caster-mary",
+   "name": "Taunted Kiss",
+   "category": "neutral",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Proactive Battle Caster",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Bloodiest Mary",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Proactive Battle Caster: 'Play: Give an ally Taunt.' on Bloodiest Mary ('Before this is attacked, give the attacking enemy Cursed')."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turn 5+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Anywhere (Taunt ignores shielding). Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "The first enemy that attacks Mary is Cursed and dies after that swing; Mary (4/3) usually dies to it - one trade per combat, more with Revive or HP buffs.",
+   "counters": [
+    "Ability damage"
+   ],
+   "notes": "Neutral glue for Mortimer's scam line; keeps Mary non-Cursed (unlike Review-Bombed)."
+  },
+  {
+   "id": "baron-von-buffs-revive",
+   "name": "Snowballing Baron",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Baron Von Buffs",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Hereditary Necro-Daddy",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Baron Von Buffs: 'Kickstart and Death: Give Undead units everywhere +8/+8 until next turn and improve this by +4/+4.' - Kickstart = +8/+8 to every Undead, its first Death = +12/+12.",
+    "Hereditary Necro-Daddy: 'Death: Give 2 different Undead allies Revive.' - if one Revive lands on the Baron, its second Death = +16/+16: +36/+36 to every Undead in one combat."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+ (Hereditary from Tier 4)",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Hereditary front row so it dies early and hands out Revive while the Baron (12/4, not Cursed) is still alive; Baron in the front row so it dies and fires again. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "+8/+8 at Kickstart, +12/+12 and +16/+16 on its Deaths to every Undead 'until next turn' (combat-long); golden: flat '+16/+16' per trigger without the improve clause.",
+   "counters": [
+    "The Revive is random among 2 Undead allies - it may miss the Baron",
+    "Golden Baron Von Buffs loses the '+4/+4 improve' text"
+   ],
+   "notes": "Baron Von Buffs shares SK_16_17 with Baron Von Buffed (relay) - pick one. Voidbound Blade and Double-Trouble Bjorn also add Baron Von Buffs Deaths; each trigger also improves the next."
+  },
+  {
+   "id": "surrogate-doyenne",
+   "name": "Surrogate Delivery",
+   "category": "pair",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Deathly Surrogate",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Doyenne Ghoulish",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Deathly Surrogate (8/5, not Cursed): 'Death: Summon a different Tier 4-5 Undead.' - a random Tier 4-5 Mortimer unit enters mid-combat.",
+    "Doyenne Ghoulish: 'When you summon a unit in combat, give it +8/+8.' - the replacement arrives +8/+8 (or Doyenne gains +8/+8 permanently if there is no space)."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turn 6+ (Doyenne at Tier 5)",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Surrogate front row so it dies and is replaced in the same slot (the summon takes over its attack order). Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "A random Tier 4-5 body (+8/+8) replaces the Surrogate - occasionally a Madame/Infesting whose own Death fires later.",
+   "counters": [
+    "Random result - can be a weak Ongoing unit that does nothing mid-fight"
+   ],
+   "notes": "Deathly Surrogate takes the Deathly slot (no Invoker/Deathly Risen/Zombie Deathly). Golden: '2 different Tier 4-5 Undead'. C because the result is random."
+  },
+  {
+   "id": "hexed-mama-curse",
+   "name": "Hex the Front Line",
+   "category": "pair",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Hexed Spider Mama",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Hatchling-Phobia",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Hexed Spider Mama: 'Avenge(4): Give 1 random enemy Cursed.' (golden: 2 enemies) - a Cursed enemy 'dies immediately after it attacks'.",
+    "Hatchling-Phobia (1 death + 3 Cursed Spiders that die on their swings) supplies the 4 deaths quickly."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Hexed Spider Mama in the back row (it must be alive to see the deaths). Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "One random enemy Cursed per 4 ally deaths (read as repeating) - removes a big enemy carry after its next swing if the random pick lands on it.",
+   "counters": [
+    "Random target",
+    "Enemy units that already died or never attack again"
+   ],
+   "notes": "Anti-carry tech; Hexed shares SK_16_16 with Infesting Spider Mama, so it costs you the best spider flood. Bloodiest Mary is the other way Mortimer curses enemies."
+  },
+  {
+   "id": "hero-hangry-skulga",
+   "name": "Hungry for Funerals",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Hangry Skulga",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Masquerading Spiders",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Hatchling-Phobia",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Hangry Skulga (Common, passive): 'Avenge(2): Give your units +1 DMG.' - every 2 ally deaths (read as repeating), +1 DMG to your whole board.",
+    "Mortimer's Cursed fodder produces deaths without help: Masquerading Spiders 3, Hatchling-Phobia up to 4, so a 10-death combat = +5 DMG to everything still alive."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "all game",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "n/a - just maximise deaths; the DMG lands on survivors (back row carries).",
+   "payoff": "+1 DMG per 2 deaths to the board for that combat (no 'permanently' in the text).",
+   "counters": [
+    "Fast losses with few deaths"
+   ],
+   "notes": "Community A (score 6), but strictly weaker than Bramblehorn on the same axis (Shop Tier DMG per death). Use it as a Common replacement for Bramblehorn in hero slot 2 or for Bravehowl in slot 5."
+  },
+  {
+   "id": "neutral-vengeful-shakka-kickstart",
+   "name": "Encore Kickstart",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Vengeful Shakka",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Baron Von Buffs",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Zombie Frightful Baggins",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Vengeful Shakka (Jingle Jack T5): 'Kickstart: Steal Taunt from all enemy units. Death: In combat trigger an ally's Kickstart ability. (1 left!)'",
+    "Its Death replays a Mortimer Kickstart mid-fight: Baron Von Buffs (+8/+8 or more to all Undead, and it improves itself) or Zombie Frightful Baggins (another 'Deal 1 DMG to your units, then give them +2 DMG' wave = 5-6 more Shelob/Bulwark triggers).",
+    "Stealing enemy Taunt also frees your Cursed swings to pick their targets."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Shakka front row (10/7, not Cursed - it must be killed) so its Death comes mid-combat. Board = 6 slots, front row 1-3, back row 4-6; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks alternate between the sides in slot order 1->6 and a summon into a dead unit's slot takes its place in the attack order (community-tested); the order in which Kickstart and End Turn abilities resolve is NOT confirmed. Taunt ignores shielding.",
+   "payoff": "One extra Kickstart per combat plus Taunt removal on the enemy board.",
+   "counters": [
+    "The 'an ally' pick may be a weak Kickstart unit if you run several"
+   ],
+   "notes": "Neutral glue for Mortimer's Kickstart units (Baron Von Buffs, Zombie Frightful Baggins, Bloodless Mary, Syphi). Golden: 'trigger an ally's Kickstart ability twice'."
+  },
+  {
+   "id": "spell-staff-of-devotion-purse",
+   "name": "Devoted Bank Run",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Staff of Devotion",
+     "role": "enabler"
+    },
+    {
+     "type": "spell",
+     "name": "Frost Purse",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Riptide Reaver",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Staff of Devotion (Dec week 1, Epic): 'Sacrifice a unit, then give its stats to a random ally.' Sacrifice = 'Remove a unit ...' - it is a removal, not a death, so do not expect Death abilities to fire.",
+    "Frost Purse (Dec week 1, Epic): 'Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.'",
+    "Sacrifice an outgrown early unit that has banked permanent stats (a Malice haulin' Casket with stacked DMG, an old Riptide Finhead) on a turn when the rest of your board is your carries - the stats move onto a random ally, and Frost Purse pays 2 coins for it plus 1 per unit you sold that turn."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "transition turns, Dec week 1",
+    "stage": "Clan War Prep Runs / Gauntlet only"
+   },
+   "positioning": "n/a - cast in the Recruit phase with as few non-carries on board as possible (random recipient).",
+   "payoff": "Banked stats are recycled instead of sold for 1 coin, plus up to 12 coins from Frost Purse on a selling turn.",
+   "counters": [],
+   "notes": "The 18-spell pool rotates weekly; both are in Dec week 1 (Spell_Seasonal_Dec_w1, 2026-12-01 to 12-11). DMG/HP moved in the Recruit phase is permanent (official rule). Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
+  }
+ ],
+ "economy": {
+  "summary": "Mortimer's coin engine is the Zombie coin slot: Zombie Taxman (and Liquidator/Mogul) are Cursed or spawn Cursed tokens, so they die and pay EVERY combat. 'Max profit' = (1) one guaranteed Coin Spell per combat from turn 2-3, (2) death-count heroes that discount upgrades (Captain Jollybeak/Fred) and pay coins (The Velvet Prince), (3) free-card generators (Grave Bookmakers, Grave High Rollers with Abusive Necro-Daddy) that replace shop buys, and (4) in Clan War Prep Runs / Gauntlet only, dealer coin spells.",
+  "loop": [
+   "Turn 1 (3 coins): Masquerading Spiders or Malice out of Casket in slot 1 - each is 2-3 Cursed deaths for Viktor Soul and the Jollybeak/Fred counters.",
+   "Turns 2-3: upgrade to Tier 2 (cost already discounted by early deaths); buy Zombie Taxman and put it in slot 1 - it pays a Coin Spell every combat from now on. Take Metal Spikewheel (Dec T2).",
+   "Tier 2-3: hold Coin Spells for upgrade turns; Hexa Swampsigh makes the first buy each turn 2 coins.",
+   "Tier 3 upgrade (turn 4-5): Revival Scroll (Dec T3) - its targeted Revive spell (Epic+ level) goes on Taxman for 2 Coin Spells that combat, or on Hatchling-Phobia. Grave Bookmakers starts printing free Cursed+Revive units (or Grave High Rollers - same slot - paired with Abusive Necro-Daddy once you reach Tier 4).",
+   "Tier 4 (turn 6-7): Voidbound Blade (Dec T4) - with few Death units it can hit Taxman for an extra Coin Spell. Patient Necro-Daddy gives a random Undead ally (often Taxman on a small board) Revive at End Turn.",
+   "Tier 5 (turn 8+): Midnight Snack; spend banked coins (Cryptomancer) rolling for Madame/Baron/Syphi slots and third copies of Infesting/Hatchling; sell the Taxman once the board needs the slot more than 1-2 coins.",
+   "Clan War Prep Runs / Gauntlet only (Dec week-1 dealer spells): Frost Purse on the turn you sell your Tier-1/2 fodder (1 coin per sale, 2 per Staff of Devotion sacrifice, max 12); Yule Express with an empty hand for up to 6 Coin Spells; Hodler's Fallacy, Unyielding Helmet and Arcane Contract as extra coins or a free Undead."
+  ],
+  "bestCoinCards": [
+   "Zombie Taxman",
+   "Zombie Liquidator",
+   "Zombie Mogul",
+   "Zombie Auditor",
+   "Zombie Accounting",
+   "Grave High Rollers",
+   "Grave Bookmakers",
+   "Grave Dealers",
+   "Death Metal Pays",
+   "Unity Unleashed",
+   "Keeper of Unity",
+   "Progressive Hoarder"
+  ],
+  "refreshTips": [
+   "Refresh hardest at Tier 3 (Review-Bombed Summoner, Hatchling-Phobia, Zombie Summoner) and Tier 4 (Deathly Invoker, Riptide Reaver/Bulwark, Zombie Fishman II) - those slots decide which line you are on.",
+   "Freeze a shop holding a second Hatchling-Phobia or Infesting Spider Mama - the official rule is 6 copies of every unit in the shop pool (a bought copy leaves the pool until it is sold), and goldens of these are your strongest triples.",
+   "At Tier 5 you need ONE specific version per slot (Madame / Baron Von Buffed / Spider Queen or Shelob); roll with banked Coin Spells rather than leveling past a weak board.",
+   "Fatal Refresh (a dealer spell, Clan War Prep Runs / Gauntlet only: 'Refresh the shop, including only units with Death abilities') and Hellflame (relic: first refresh free for several turns) are the best refresh tools when they rotate in; neither is in the Dec rotation.",
+   "Don't refresh for Tier-1 units after Tier 3: Grave Bookmakers (or High Rollers - same slot) and Boogieman Baggins already provide bodies.",
+   "Shop facts that set the math (official): every unit costs 3 and sells for 1, a refresh costs 1 and shows 3 units, the hand holds 6 cards - so a Coin Spell is a third of a unit or one refresh, and Zombie Auditor's sell value (2) is double the norm."
+  ],
+  "upgradeTiming": "Tier 2 on turn 2-3 (Taxman online), Tier 3 on turn 4-5 (Revival Scroll + Hatchling/Review-Bombed), Tier 4 on turn 6 (Voidbound Blade + Invoker/Riptide) and Tier 5 on turn 7-8 - Captain Jollybeak/Fred shave 2-4 coins off every upgrade because Mortimer's own units die each combat. Accept one early Group Stage loss to hit Tier 4 on time; the power spike is Tier 4-5."
+ },
+ "goldenPriorities": [
+  {
+   "name": "Infesting Spider Mama",
+   "why": "Golden: 'Cursed. Death: Summon 8 Cursed Spiders with Revive.' - every spider that lands dies twice (10-12 Cursed deaths with 5-6 free slots)."
+  },
+  {
+   "name": "Hatchling-Phobia",
+   "why": "Golden: 'Death: Summon 6 Golden Cursed Spiders with Taunt.' (Golden Cursed Spiders are 4/2; space-limited) - the easiest early triple (Tier 3) and its deploy Discover is Tier 4."
+  },
+  {
+   "name": "Madame Ghoulish",
+   "why": "Golden: 'Give your Undead +20/+20 everywhere, then summon an exact copy of me without this Death ability.'"
+  },
+  {
+   "name": "Baron Von Buffed",
+   "why": "Golden: relays 'Summon a Golden Baron Von Buffed when you have space and give it Cursed' - 24/8 Barons."
+  },
+  {
+   "name": "Zombie Shelob Syphi",
+   "why": "Golden: 'give units in my row +10/+10 permanently. If they are Zombies give them +20/+10 instead.'"
+  },
+  {
+   "name": "Zombie Fishman II",
+   "why": "Golden: 'summon 2 Zombie Bettys ... When a Zombie takes damage, give Zombies everywhere +6/+6.'"
+  },
+  {
+   "name": "Deathly Invoker",
+   "why": "Golden: 'Whenever you summon an Undead in combat, give it +20/+20 and Taunt.'"
+  },
+  {
+   "name": "Soul Blast Seti",
+   "why": "Golden: 'Kickstart: Trigger the Death abilities of allies in my row.' - no use limit vs '(1 left!)' on the base."
+  },
+  {
+   "name": "Hereditary Necro-Daddy",
+   "why": "Golden: 'Death: Give 4 different Undead allies Revive.'"
+  },
+  {
+   "name": "Zombie Taxman",
+   "why": "Golden: 'Cursed. Death: Get 2 Coin Spells.' - doubles the every-combat income."
+  },
+  {
+   "name": "Soul Reap Seti",
+   "why": "Golden: 'When you summon a unit with Cursed in combat, triple its stats.'"
+  },
+  {
+   "name": "Riptide Reaver",
+   "why": "Golden: 'Avenge(1): Gain +6/+6 permanently. Gain +12/+12 permanently instead if the ally that died is Cursed.'"
+  },
+  {
+   "name": "Baron Von Buffs",
+   "why": "Golden: 'Kickstart and Death: Give Undead units everywhere +16/+16 until next turn.' - flat +16/+16 per trigger (base starts at +8/+8 and improves +4/+4 per trigger)."
+  }
+ ],
+ "gamePlans": [
+  {
+   "name": "Zombie Hurt Ladder (current meta)",
+   "opener": "Turn 1 Zombie Squeaking Hand or Masquerading Spiders; Tier 2 on turn 2-3: Zombie Taxman (slot 1) and Zombie Frightful Baggins - its Kickstart ping already grows Malice haulin' Casket (+3 DMG permanently per hit). Metal Spikewheel at T2.",
+   "midgame": "Tier 3: Zombie Summoner + Zombie Mary (Mary's Zombie attacks at Kickstart and fires Summoner's +3/+2-and-ping), Ungoliant-Phobia for extra waves; Revival Scroll. Tier 4: Zombie Fishman II and Riptide Bulwark in the back row - every self-ping now banks permanent stats; Voidbound Blade.",
+   "endgame": "Tier 5: Zombie Shelob Syphi in the back row with Bulwark/Fishman II (each damage event = +5/+5 or +10/+5 permanent to the row), Empress Ghoulish for a ping on every death, Zombie Seti in the back row, Zombie Spider Mama II/Zombie Baron II for Bettys. Zombie Grave only copies Shelob on an ALL-Zombie board (no Bulwark, Empress, Ungoliant, spiders or neutrals); on this mixed board it just becomes a random Zombie at Kickstart, which still adds a Zombie body.",
+   "keyPieces": [
+    "Zombie Frightful Baggins",
+    "Zombie Shelob Syphi",
+    "Zombie Fishman II",
+    "Riptide Bulwark",
+    "Zombie Summoner",
+    "Zombie Mary",
+    "Empress Ghoulish",
+    "Ungoliant-Phobia"
+   ],
+   "heroes": [
+    "Viktor Soul",
+    "Bramblehorn",
+    "Captain Jollybeak",
+    "Hexa Swampsigh",
+    "Crimsonhowl"
+   ],
+   "relics": [
+    "Metal Spikewheel",
+    "Revival Scroll",
+    "Voidbound Blade",
+    "Midnight Snack"
+   ],
+   "loadout": [
+    {
+     "card": "Masquerading Spiders",
+     "budget": "Incognito Spiders",
+     "why": "T1 Cursed fodder: 3 deaths, 2 Taunt spiders"
+    },
+    {
+     "card": "Zombie Squeaking Hand",
+     "budget": "Creeping Hand",
+     "why": "Death: Zombie Squeaker (Cursed Taunt Zombie)"
+    },
+    {
+     "card": "Malice haulin' Casket",
+     "budget": "Malice carryin' Casket",
+     "why": "Hurt: +3 DMG permanently per ping"
+    },
+    {
+     "card": "Zombie Taxman",
+     "budget": "Zombie Liquidator",
+     "why": "Cursed Zombie that pays a Coin Spell every combat"
+    },
+    {
+     "card": "Offbeat Skele-tone",
+     "budget": "Rattle Skele-tone",
+     "why": "Taunt; Kickstart and Hurt: Cursed +3 DMG"
+    },
+    {
+     "card": "Zombie Frightful Baggins",
+     "why": "Kickstart and Death: 1 DMG to your units - the ping engine"
+    },
+    {
+     "card": "Recurring Jump Scare",
+     "budget": "Twofold Jump Scare",
+     "why": "Hurt and Death: Bonewarden bodies"
+    },
+    {
+     "card": "Ungoliant-Phobia",
+     "budget": "Brood-Phobia",
+     "why": "Attack and Death: 1 DMG to all units"
+    },
+    {
+     "card": "Zombie Summoner",
+     "budget": "Sketchy Summoner",
+     "why": "Zombie attacks: +3/+2 and ping (3 uses)"
+    },
+    {
+     "card": "Zombie Grave",
+     "budget": "Grave Dealers",
+     "why": "all-Zombie board: copies Shelob to its left"
+    },
+    {
+     "card": "Zombie Mary",
+     "budget": "Blooded Mary",
+     "why": "Kickstart Zombie attacks immediately"
+    },
+    {
+     "card": "Patient Necro-Daddy",
+     "budget": "Smooth Necro-Daddy",
+     "why": "End Turn Revive (Taxman, Baggins)"
+    },
+    {
+     "card": "Zombie Fishman II",
+     "budget": "Zombie Fishman",
+     "why": "Zombie hit -> Zombies everywhere +2/+2; Betty"
+    },
+    {
+     "card": "Riptide Bulwark",
+     "budget": "Riptide Finhead",
+     "why": "+2/+6 permanently per Undead hit"
+    },
+    {
+     "card": "Zombie Deathly",
+     "budget": "Deathly Summoner",
+     "why": "End Turn: Zombies +6/+1 per Undead death"
+    },
+    {
+     "card": "Zombie Spider Mama II",
+     "budget": "Zombie Spider Mama",
+     "why": "Betty + keyword/DMG to next Zombie"
+    },
+    {
+     "card": "Zombie Baron II",
+     "budget": "Zombie Baron",
+     "why": "Bloodthirst Bettys; Death Zombie with banked DMG"
+    },
+    {
+     "card": "Zombie Seti",
+     "budget": "Soul Nuke Seti",
+     "why": "eats Zombie DMG, Avenge(7) burst"
+    },
+    {
+     "card": "Zombie Shelob Syphi",
+     "budget": "Syphi",
+     "why": "the permanent row bank"
+    },
+    {
+     "card": "Empress Ghoulish",
+     "budget": "Countess Ghoulish",
+     "why": "Avenge(1): ping all Undead + +5/+5"
+    }
+   ]
+  },
+  {
+   "name": "Cursed Death Stack (Madame + Baron relay)",
+   "opener": "Masquerading Spiders / Malice out of Casket in slot 1 (Viktor Soul's 6 triggers); Tier 2: Zombie Taxman, Mega Jump Scare (Taunt, hops its buff along the Cursed line), Boogieman Baggins.",
+   "midgame": "Tier 3: Hatchling-Phobia (triple it early), Review-Bombed Summoner, Jammin' Skele-tone already on board; Revival Scroll on Hatchling. Tier 4: Riptide Reaver in the back row banking +6/+6 per Cursed death, Deathly Invoker, Visceral Fishman; Voidbound Blade.",
+   "endgame": "Tier 5: Madame Ghoulish (Review-Bombed -> 20/10 Taunt; Abusive or Hereditary Necro-Daddy Revive) for +10/+10 everywhere per death, Baron Von Buffed relay, Infesting Spider Mama front, Soul Reap Seti, Spider Queen Syphi. Hold Review-Bombed / Abusive in hand until Madame is on the board (Play targets an ally). In Clan War Prep Runs / Gauntlet only, cast the Triggered Demise dealer spell on Madame in the Recruit phase if you draw it.",
+   "keyPieces": [
+    "Madame Ghoulish",
+    "Review-Bombed Summoner",
+    "Baron Von Buffed",
+    "Hatchling-Phobia",
+    "Riptide Reaver",
+    "Deathly Invoker",
+    "Infesting Spider Mama",
+    "Soul Reap Seti"
+   ],
+   "heroes": [
+    "Viktor Soul",
+    "Bramblehorn",
+    "Fred",
+    "Leroy Soulfyre",
+    "Hexa Swampsigh"
+   ],
+   "relics": [
+    "Metal Spikewheel",
+    "Revival Scroll",
+    "Voidbound Blade",
+    "Midnight Snack"
+   ],
+   "loadout": [
+    {
+     "card": "Masquerading Spiders",
+     "budget": "Incognito Spiders",
+     "why": "3 Cursed deaths per copy"
+    },
+    {
+     "card": "Lending Hand",
+     "budget": "Creeping Hand",
+     "why": "Death: Risen when space"
+    },
+    {
+     "card": "Malice out of Casket",
+     "budget": "Malice heftin' Casket",
+     "why": "Cursed + Revive = 2 Cursed deaths"
+    },
+    {
+     "card": "Zombie Taxman",
+     "budget": "Zombie Liquidator",
+     "why": "coin every combat"
+    },
+    {
+     "card": "Jammin' Skele-tone",
+     "budget": "Skele-tone",
+     "why": "Cursed units everywhere +3 DMG"
+    },
+    {
+     "card": "Boogieman Baggins",
+     "budget": "Surprise Baggins",
+     "why": "Kickstart and Death: T1-3 Undead"
+    },
+    {
+     "card": "Mega Jump Scare",
+     "budget": "Twofold Jump Scare",
+     "why": "Taunt; relaying +3/+3 Death"
+    },
+    {
+     "card": "Hatchling-Phobia",
+     "budget": "Brood-Phobia",
+     "why": "3 Taunt Cursed Spiders (6 golden)"
+    },
+    {
+     "card": "Review-Bombed Summoner",
+     "budget": "Sketchy Summoner",
+     "why": "Cursed + Taunt + 10 DMG on Madame"
+    },
+    {
+     "card": "Grave Bookmakers",
+     "budget": "Grave Dealers",
+     "why": "free Cursed+Revive units"
+    },
+    {
+     "card": "Bloodlust Mary",
+     "budget": "Bloodshed Mary",
+     "why": "Death: 2 Risen"
+    },
+    {
+     "card": "Abusive Necro-Daddy",
+     "budget": "Smooth Necro-Daddy",
+     "why": "Play: Revive + Cursed on Madame (Revive spent on first death)"
+    },
+    {
+     "card": "Visceral Fishman",
+     "budget": "Fishman",
+     "why": "Avenge(4): Cursed +6 DMG everywhere"
+    },
+    {
+     "card": "Riptide Reaver",
+     "budget": "Riptide Finhead",
+     "why": "+6/+6 permanently per Cursed death"
+    },
+    {
+     "card": "Deathly Invoker",
+     "budget": "Deathly Warlock",
+     "why": "summons +10/+10 Taunt"
+    },
+    {
+     "card": "Infesting Spider Mama",
+     "budget": "Triplet Spider Mama",
+     "why": "8 Cursed Spiders"
+    },
+    {
+     "card": "Baron Von Buffed",
+     "budget": "Baron Von Boost",
+     "why": "self-relaying Cursed Barons"
+    },
+    {
+     "card": "Soul Reap Seti",
+     "budget": "Soul Nuke Seti",
+     "why": "doubles Cursed summons"
+    },
+    {
+     "card": "Spider Queen Syphi",
+     "budget": "Syphi",
+     "why": "+5/+5 Undead per full-board summon"
+    },
+    {
+     "card": "Madame Ghoulish",
+     "budget": "Lady Ghoulish",
+     "why": "+10/+10 Undead everywhere per death"
+    }
+   ]
+  },
+  {
+   "name": "Full House Overflow (Doyenne bank)",
+   "opener": "Grabbin' Hand + Masquerading Spiders; Tier 2: Macabre Skele-tone (grows per Cursed summon), Zombie Mogul, Scarecrow/Boogieman Baggins.",
+   "midgame": "Tier 3: Bloodless Mary (Kickstart: 2 Risen), Hatchling-Phobia, Sussy Summoner. Tier 4: Deathly Invoker, Riptide Finhead, Hereditary Necro-Daddy. Start keeping the board at 6 units from Tier 4 on.",
+   "endgame": "Tier 5: Doyenne Ghoulish + Spider Queen Syphi in the back row; Infesting Spider Mama front. With a full board every Kickstart summon (Bloodless Mary 2, Grabbin' Hand 1, Boogieman 1) and Infesting's 7 overflow spiders give Doyenne +8/+8 PERMANENTLY each and (literal reading) +5/+5 to all Undead from Spider Queen. Midnight Snack adds one more summon.",
+   "keyPieces": [
+    "Doyenne Ghoulish",
+    "Spider Queen Syphi",
+    "Infesting Spider Mama",
+    "Bloodless Mary",
+    "Grabbin' Hand",
+    "Deathly Invoker",
+    "Soul Reap Seti"
+   ],
+   "heroes": [
+    "Viktor Soul",
+    "Bramblehorn",
+    "Captain Jollybeak",
+    "Bravehowl",
+    "Leroy Soulfyre"
+   ],
+   "relics": [
+    "Metal Spikewheel",
+    "Revival Scroll",
+    "Voidbound Blade",
+    "Midnight Snack"
+   ],
+   "loadout": [
+    {
+     "card": "Disguised Spiders",
+     "budget": "Muffled Spiders",
+     "why": "Kickstart summon = overflow trigger"
+    },
+    {
+     "card": "Grabbin' Hand",
+     "budget": "Helping Hand",
+     "why": "Kickstart Risen"
+    },
+    {
+     "card": "Malice heftin' Casket",
+     "budget": "Malice haulin' Casket",
+     "why": "Cursed units +1 DMG per hit"
+    },
+    {
+     "card": "Zombie Mogul",
+     "budget": "Zombie Liquidator",
+     "why": "Necroplenty summon + coin"
+    },
+    {
+     "card": "Macabre Skele-tone",
+     "budget": "Jammin' Skele-tone",
+     "why": "+2/+2 per Cursed summon"
+    },
+    {
+     "card": "Boogieman Baggins",
+     "budget": "Scarecrow Baggins",
+     "why": "Kickstart + Death summons"
+    },
+    {
+     "card": "Recurring Jump Scare",
+     "budget": "Mega Jump Scare",
+     "why": "Bonewarden summons"
+    },
+    {
+     "card": "Hatchling-Phobia",
+     "budget": "Brood-Phobia",
+     "why": "3 Taunt spiders"
+    },
+    {
+     "card": "Sussy Summoner",
+     "budget": "Sketchy Summoner",
+     "why": "Cursed +5 DMG this game"
+    },
+    {
+     "card": "Grave Bookmakers",
+     "budget": "Grave Bluffers",
+     "why": "free units"
+    },
+    {
+     "card": "Bloodless Mary",
+     "budget": "Blooded Mary",
+     "why": "Kickstart 2 Risen"
+    },
+    {
+     "card": "Hereditary Necro-Daddy",
+     "budget": "Necro-daddy",
+     "why": "Revive 2 summoners"
+    },
+    {
+     "card": "Benevolent Fishman",
+     "budget": "Violent Fishman",
+     "why": "Undead everywhere +6/+6"
+    },
+    {
+     "card": "Riptide Finhead",
+     "budget": "Riptide Rex",
+     "why": "Cursed death bank"
+    },
+    {
+     "card": "Deathly Invoker",
+     "budget": "Deathly Warlock",
+     "why": "summons +10/+10 Taunt"
+    },
+    {
+     "card": "Infesting Spider Mama",
+     "budget": "Triplet Spider Mama",
+     "why": "8 spiders into a full board"
+    },
+    {
+     "card": "Baron Von Buffs",
+     "budget": "Baron Von Boost",
+     "why": "Kickstart and Death: Undead +8/+8"
+    },
+    {
+     "card": "Soul Reap Seti",
+     "budget": "Soul Bomb Seti",
+     "why": "doubles landed Cursed summons"
+    },
+    {
+     "card": "Spider Queen Syphi",
+     "budget": "Syphi",
+     "why": "full-board summon payoff"
+    },
+    {
+     "card": "Doyenne Ghoulish",
+     "budget": "Countess Ghoulish",
+     "why": "+8/+8 permanently per failed summon"
+    }
+   ]
+  },
+  {
+   "name": "F2P Funeral Bank (Rare/Epic only)",
+   "opener": "Incognito Spiders (Death: 2 Cursed Spiders) and Grabbin' Hand; Tier 2 Zombie Liquidator for coins, Twofold Jump Scare, Surprise Baggins.",
+   "midgame": "Tier 3: Bloodshed Mary, Brood-Phobia, Sketchy Summoner ('Cursed units +3 DMG this game' per death). Tier 4: Riptide Finhead (same Avenge as Reaver: +6/+6 permanently per Cursed death) in the back row, Deathly Warlock (+7/+7 per Undead summon), Violent Fishman.",
+   "endgame": "Tier 5: Syphi (Rare) - its Ascended Syphi has +5/+5 for every unit summoned in combat this game (40+ summons by now = 200+/200+) and gets Warlock's +7/+7; Triplet Spider Mama, Baron Von Boost, Soul Nuke Seti as the finisher, Countess Ghoulish.",
+   "keyPieces": [
+    "Syphi",
+    "Riptide Finhead",
+    "Deathly Warlock",
+    "Brood-Phobia",
+    "Incognito Spiders",
+    "Soul Nuke Seti"
+   ],
+   "heroes": [
+    "Viktor Soul",
+    "Hexa Swampsigh",
+    "Fred",
+    "Mince Malone",
+    "Hangry Skulga"
+   ],
+   "relics": [
+    "Metal Spikewheel",
+    "Revival Scroll",
+    "Voidbound Blade",
+    "Midnight Snack"
+   ],
+   "loadout": [
+    {
+     "card": "Incognito Spiders",
+     "budget": "Muffled Spiders",
+     "why": "Cursed, Death: 2 Cursed Spiders"
+    },
+    {
+     "card": "Grabbin' Hand",
+     "budget": "Helping Hand",
+     "why": "Kickstart Risen (summon count)"
+    },
+    {
+     "card": "Malice haulin' Casket",
+     "budget": "Malice carryin' Casket",
+     "why": "permanent DMG from hits"
+    },
+    {
+     "card": "Zombie Liquidator",
+     "budget": "Zombie Auditor",
+     "why": "Cursed, Death: coin next turn"
+    },
+    {
+     "card": "Jammin' Skele-tone",
+     "budget": "Skele-tone",
+     "why": "Cursed +3 DMG"
+    },
+    {
+     "card": "Surprise Baggins",
+     "budget": "Ragtag Baggins",
+     "why": "Death: T1-2 Undead"
+    },
+    {
+     "card": "Twofold Jump Scare",
+     "budget": "Re-Jump Scare",
+     "why": "relaying +2/+2"
+    },
+    {
+     "card": "Brood-Phobia",
+     "budget": "Spinner-Phobia",
+     "why": "Death: 3 Cursed Spiders"
+    },
+    {
+     "card": "Sketchy Summoner",
+     "budget": "Dubious Summoner",
+     "why": "Cursed +3 DMG this game"
+    },
+    {
+     "card": "Grave Dealers",
+     "budget": "Grave Bluffers",
+     "why": "Avenge(4) free Cursed units"
+    },
+    {
+     "card": "Bloodshed Mary",
+     "budget": "Bloodless Mary",
+     "why": "Death: 2 Risen"
+    },
+    {
+     "card": "Smooth Necro-Daddy",
+     "budget": "Necro-daddy",
+     "why": "Death: Revive an Undead"
+    },
+    {
+     "card": "Violent Fishman",
+     "budget": "Fishman",
+     "why": "Play: Cursed everywhere +4/+4"
+    },
+    {
+     "card": "Riptide Finhead",
+     "budget": "Riptide Rex",
+     "why": "+6/+6 permanently per Cursed death"
+    },
+    {
+     "card": "Deathly Warlock",
+     "budget": "Deathly Summoner",
+     "why": "Undead summons +7/+7"
+    },
+    {
+     "card": "Triplet Spider Mama",
+     "budget": "Spider Mama",
+     "why": "Cursed, Death: 3 spiders"
+    },
+    {
+     "card": "Baron Von Boost",
+     "budget": "Baron Von Buff",
+     "why": "Death: Undead +7/+7"
+    },
+    {
+     "card": "Soul Nuke Seti",
+     "budget": "Soul Bomb Seti",
+     "why": "3 DMG per Cursed death this game"
+    },
+    {
+     "card": "Syphi",
+     "why": "Rare; Ascended Syphi run-long carry"
+    },
+    {
+     "card": "Countess Ghoulish",
+     "budget": "Lady Ghoulish",
+     "why": "+6/+6 permanently + copy"
+    }
+   ]
+  }
+ ]
+}

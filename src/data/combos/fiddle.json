@@ -1,0 +1,3644 @@
+{
+ "dealer": "fiddle",
+ "faction": "Goblin",
+ "asOfSeason": 9,
+ "summary": "Fiddle's Goblins win by making the enemy's own attacks pay for them: Taunt and Revive Traps stretch every fight, each enemy swing fires every living Heckle unit (Delirious Duo, Rampant-Ref Dodo, Hecklers, Stragglers) for PERMANENT stats, and Overhead/Crash-Course Outriders cash the Heckle count or the Goblin death count in at End Turn. The four combo axes are Heckle scaling, the Apex Dodo Reviving Trap wall, the Requiem/Death relay (Holy Diver, Groupie Sapper, Fumigator got Rhythm!, Naughty Spanker) and Poison stat-theft (Frothing Guzzler into Glowcap Cherisher/Reverie).",
+ "triggers": [
+  {
+   "trigger": "Heckle",
+   "enablers": [
+    "Rampant-Ref Dodo",
+    "Flagrant Dodo",
+    "Absolute Stinker",
+    "Spring-Loaded Trickster",
+    "Over-Cranked Trickster",
+    "Trickster Joyride",
+    "Smug Rigger",
+    "Euphoric Sapper",
+    "Manic Sapper",
+    "Junkpiled Sapper",
+    "Reckless Scavenger",
+    "Cultured Shroomer",
+    "Grooming Shroomer",
+    "Prize-Winning Shroomer",
+    "Ruinous Convoy",
+    "Protective Pranksters",
+    "Borka Whitefang",
+    "Gobbo's No.1 Fan",
+    "Ritualist Riona"
+   ],
+   "payoffs": [
+    "Heckler Cheeks",
+    "Smooching Heckler",
+    "Jeering Heckler",
+    "Tossed Heckler",
+    "Nasty Heckler",
+    "Batter-Bruised Sweeper",
+    "Tangled Dangler",
+    "Cornered Dangler",
+    "Scorching Dangler",
+    "Dangler Surprise",
+    "Tap-In Scavenger",
+    "Scrapkin Straggler",
+    "Sock-Waving Straggler",
+    "After-You Straggler",
+    "Hedging Straggler",
+    "Experimental Duo",
+    "Unlicensed Duo",
+    "Delirious Duo",
+    "Fumbling Duo",
+    "Up-to-Eleven Duo",
+    "Halfback Glowcap",
+    "Flagrant Dodo",
+    "Rampant-Ref Dodo",
+    "Chant-Charged Outrider",
+    "Overhead Outrider",
+    "Megashroom Mayhem",
+    "Megashroom Munchers",
+    "Megashroom Meltdown",
+    "Clean-Sheet Fumigator",
+    "Turf-Tampering Rigger"
+   ],
+   "notes": "Heckle(X) = 'Before an enemy attacks X times, do something.' Every living Heckle unit fires per enemy attack (Megashroom Mayhem's 'the attacking enemy' and Clean-Sheet Fumigator's 'force the attack to target me' show it is ANY enemy attack, not only attacks on that unit). Enablers either make the enemy attack more (Taunt/Revive bodies that stretch the fight, Booby Trap's forced attack; Gobbo's No.1 Fan is off-rotation in Dec) or trigger Heckles directly (Absolute Stinker 'Attack and Death: Trigger a Heckle ability', Flagrant/Rampant-Ref Dodo). Ritualist Riona only enables Heckle through Absolute Stinker (an extra Kickstart attack + Cursed death). Oaken Edge was removed: Multistrike on your unit gives no enemy attacks (it only helps via Absolute Stinker, see spell-oaken-stinker)."
+  },
+  {
+   "trigger": "Kickstart",
+   "enablers": [
+    "Vengeful Shakka",
+    "Ritualist Riona",
+    "Buffy Spectralis"
+   ],
+   "payoffs": [
+    "Ladle-Licked Guzzler",
+    "Wobbly Guzzler",
+    "Frothing Guzzler",
+    "Taunting Rigger",
+    "Roped Rigger",
+    "Baiting Rigger",
+    "Smug Rigger",
+    "Frontman Straggler",
+    "Apex Dodo",
+    "Scrapkin Trickster",
+    "Spring-Loaded Trickster",
+    "Over-Cranked Trickster",
+    "Megashroom Fumes",
+    "Encore Megashroom",
+    "Vyper Shroom",
+    "Barbarian Jordani",
+    "Borka Whitefang",
+    "Naughty Spanker"
+   ],
+   "notes": "Kickstarts resolve in slot order 1->6 (official rules: 'Attack order; Kickstart trigger order; End Turn trigger order'). Put Apex Dodo in an earlier slot than the Kickstart summoners. Enablers GIVE or re-fire Kickstarts: Vengeful Shakka 'Death: In combat trigger an ally's Kickstart ability. (1 left!)', Ritualist Riona and Buffy Spectralis grant a Kickstart until next turn. Naughty Spanker (Dec relic) and Vyper Shroom are Kickstart effects themselves."
+  },
+  {
+   "trigger": "Death",
+   "enablers": [
+    "Spring-Loaded Pranksters",
+    "Punting Pranksters",
+    "Naughty Spanker",
+    "Double-Trouble Bjorn",
+    "Booker Bjorn",
+    "Up-to-Eleven Duo",
+    "Ritualist Riona",
+    "Houdini III",
+    "Holy Diver Straggler",
+    "Groupie Sapper",
+    "Fumigator got Rhythm!",
+    "Charging Unity"
+   ],
+   "payoffs": [
+    "Cornered Dangler",
+    "Dangler Surprise",
+    "Stinker",
+    "Smell-Tested Stinker",
+    "Second-Hand Stinker",
+    "Boot-Slinging Stinker",
+    "Absolute Stinker",
+    "Scrapkin Scavenger",
+    "Reckless Scavenger",
+    "Calculated Scavenger",
+    "Scheming Scavenger",
+    "Frontman Straggler",
+    "Holy Diver Straggler",
+    "Manic Sapper",
+    "Euphoric Sapper",
+    "Groupie Sapper",
+    "Tubby Shroomer",
+    "Cultured Shroomer",
+    "Grooming Shroomer",
+    "Prize-Winning Shroomer",
+    "Distracted Dodo",
+    "Romping Dodo",
+    "Unbothered Dodo",
+    "Trickster Joyride",
+    "Prundling Pranksters",
+    "Flinching Pranksters",
+    "Protective Pranksters",
+    "Blissful Fumigator",
+    "Gassed Fumigator",
+    "Frantic Fumigator",
+    "Floored Fumigator",
+    "Blistering Fumigator",
+    "Fumigator got Rhythm!",
+    "Megashroom Munchers",
+    "Megashroom Fumes",
+    "Opener Megashroom",
+    "Encore Megashroom",
+    "Scrapkin Convoy",
+    "Wheezing Convoy",
+    "Ruinous Convoy",
+    "Juiced-Up Convoy",
+    "Tumbler Trap",
+    "Toxic Trap",
+    "Flinger Trap",
+    "Bone-Rattling Madcap",
+    "Fumbling Duo",
+    "Foolhardy Outrider"
+   ],
+   "notes": "Traps are Goblins with Death abilities. Fumbling Duo and Foolhardy Outrider pay extra to Death-ability allies. Clan War Prep Runs / Gauntlet only: the Triggered Demise and Cursed Heartstone dealer spells add Death triggers."
+  },
+  {
+   "trigger": "Requiem",
+   "enablers": [
+    "Holy Diver Straggler",
+    "Groupie Sapper",
+    "Opener Megashroom",
+    "Encore Megashroom",
+    "Blistering Fumigator",
+    "Fumigator got Rhythm!"
+   ],
+   "payoffs": [
+    "Tumbler Trap",
+    "Toxic Trap",
+    "Flinger Trap",
+    "Bone-Rattling Madcap"
+   ],
+   "notes": "Passes Death abilities to a Goblin ally. Bone-Rattling Madcap and Up-to-Eleven Duo print Requiem but no Death ability."
+  },
+  {
+   "trigger": "Goblin died (End Turn counters)",
+   "enablers": [
+    "Smug Rigger",
+    "Scheming Scavenger",
+    "Junkpiled Sapper",
+    "Scrapkin Sapper",
+    "Punting Pranksters",
+    "Floored Fumigator"
+   ],
+   "payoffs": [
+    "Mayday Outrider",
+    "Crash-Course Outrider",
+    "Foolhardy Outrider",
+    "Romping Dodo",
+    "Bone-Rattling Madcap",
+    "Zephytos Stormscale",
+    "Ratt"
+   ],
+   "notes": "'(Died: 0)' counters count Goblin deaths last combat; Traps count."
+  },
+  {
+   "trigger": "Attack",
+   "enablers": [
+    "Ritualist Riona",
+    "Fumigator got Rhythm!",
+    "Prosperous Norin"
+   ],
+   "payoffs": [
+    "Sludge Guzzler",
+    "Boot-Slinging Stinker",
+    "Absolute Stinker",
+    "Madcapper",
+    "Madcap Forager",
+    "Madcap Gourmet",
+    "Madcap Enjoyer",
+    "Scrapkin Sapper",
+    "Junkpiled Sapper",
+    "Airborne Pranksters",
+    "Punting Pranksters",
+    "Prundling Pranksters",
+    "Spring-Loaded Pranksters",
+    "Gassed Fumigator"
+   ],
+   "notes": "Multistrike (the Oaken Edge dealer spell, Clan War Prep Runs / Gauntlet only) doubles Attack triggers."
+  },
+  {
+   "trigger": "Summon",
+   "enablers": [
+    "Smug Rigger",
+    "Baiting Rigger",
+    "Scheming Scavenger",
+    "Euphoric Sapper",
+    "Prize-Winning Shroomer",
+    "Spring-Loaded Trickster",
+    "Ruinous Convoy",
+    "Fumigator got Rhythm!"
+   ],
+   "payoffs": [
+    "Apex Dodo"
+   ],
+   "notes": "Apex Dodo ('the next Goblin you summon this combat') and, in Clan War Prep Runs / Gauntlet only, the Jingle-Go-Round dealer spell ('The first (1) unit you summon each combat') both hit the first summon, so line up which unit summons first. Distracted/Romping/Unbothered Dodo are NOT summon payoffs: they are Death abilities that buff 'your Traps everywhere until next turn' (see the Trap buff row)."
+  },
+  {
+   "trigger": "Ambush",
+   "enablers": [
+    "Spring-Loaded Trickster",
+    "Over-Cranked Trickster",
+    "Trickster Joyride"
+   ],
+   "payoffs": [
+    "Booby Trap"
+   ],
+   "notes": "Booby Trap's forced enemy attack also counts for Heckle."
+  },
+  {
+   "trigger": "Poisoned",
+   "enablers": [
+    "Sludge Guzzler",
+    "Ladle-Licked Guzzler",
+    "Wobbly Guzzler",
+    "Frothing Guzzler",
+    "Smell-Tested Stinker",
+    "Second-Hand Stinker",
+    "Boot-Slinging Stinker",
+    "Madcap Forager",
+    "Madcap Gourmet",
+    "Madcap Enjoyer",
+    "Toxic Trap",
+    "Megashroom Mayhem",
+    "Megashroom Munchers",
+    "Megashroom Meltdown",
+    "Megashroom Fumes",
+    "Encore Megashroom",
+    "Gassed Fumigator"
+   ],
+   "payoffs": [
+    "Glowcap Go-Getter",
+    "Glowcap Reverie",
+    "Glowcap Gourmand",
+    "Glowcap Cherisher",
+    "Madcap Forager",
+    "Madcap Gourmet",
+    "Blissful Fumigator",
+    "Gassed Fumigator",
+    "Frantic Fumigator"
+   ],
+   "notes": "Poisoned recoil cannot kill."
+  },
+  {
+   "trigger": "End Turn",
+   "enablers": [
+    "Scheming Scavenger",
+    "Smug Rigger",
+    "Junkpiled Sapper",
+    "Punting Pranksters",
+    "Rampant-Ref Dodo",
+    "Absolute Stinker",
+    "Delirious Duo"
+   ],
+   "payoffs": [
+    "Unlicensed Outrider",
+    "Mayday Outrider",
+    "Crash-Course Outrider",
+    "Foolhardy Outrider",
+    "Overhead Outrider",
+    "Houdini III"
+   ],
+   "notes": "End Turn happens in the Recruit Phase, so every Outrider buff is permanent, and the Outrider does NOT need to survive combat to pay out: its counters read 'last combat'. Enablers are whatever raised the counters last combat: Goblin deaths (Trap summoners, Punting Pranksters destroying its own Trap) for Mayday/Crash-Course/Foolhardy, Heckle triggers (any Heckle unit, Rampant-Ref cascades, Absolute Stinker) for Overhead. Houdini III is an End Turn hero (random ally gets Revive until next turn). Unlicensed Outrider needs no counter ('units in my row +7/+7')."
+  },
+  {
+   "trigger": "Start Turn",
+   "enablers": [
+    "Frothing Guzzler",
+    "Training Cap"
+   ],
+   "payoffs": [
+    "Glowcap Go-Getter",
+    "Glowcap Reverie",
+    "Glowcap Cherisher",
+    "Rokka"
+   ],
+   "notes": "Start Turn is Recruit Phase, so stats gained are permanent. Glowcaps read enemies 'that received Poisoned last combat' - Frothing/Wobbly Guzzler make that the strongest enemy. In Clan War Prep Runs / Gauntlet only, the Unyielding Helmet dealer spell (Dec_w1) is the coin payoff."
+  },
+  {
+   "trigger": "Ongoing",
+   "enablers": [],
+   "payoffs": [
+    "Bone-Rattling Madcap",
+    "Chant-Charged Outrider",
+    "Glowcap Gourmand",
+    "Frantic Fumigator",
+    "Turf-Tampering Rigger",
+    "Batter-Bruised Sweeper"
+   ],
+   "notes": "Ongoing abilities work only while the unit is on the board: protect these in the back row or with Vyper Shroom (slot 6). Chant-Charged/Bone-Rattling/Gourmand gains are combat-only; Turf-Tampering's counter and Sweeper's +10 DMG are kept."
+  },
+  {
+   "trigger": "Play",
+   "enablers": [],
+   "payoffs": [
+    "Suspended Haggler",
+    "Desperate Haggler",
+    "Gummed-Up Haggler",
+    "Caged Haggler"
+   ],
+   "notes": "Fiddle's only Play cards are the Haggler slot (tempo/economy). In Clan War Prep Runs / Gauntlet only, the Rebounding Trinket dealer spell (Dec_w1) returns a Haggler to hand to replay it."
+  },
+  {
+   "trigger": "Sell",
+   "enablers": [],
+   "payoffs": [
+    "Turf-Tampering Rigger",
+    "Hedging Straggler"
+   ],
+   "notes": "Base sell = 1 Coin. Turf-Tampering Rigger adds up to +4 (golden +8) from ally Heckles; Hedging Straggler converts banked Heckle stats into a transfer. In Clan War Prep Runs / Gauntlet only, the Frost Purse dealer spell (Dec_w1) adds 1 Coin per sell / 2 per sacrifice (Staff of Devotion)."
+  },
+  {
+   "trigger": "Refresh / Golden",
+   "enablers": [
+    "Count Orin",
+    "Makeshift Spork",
+    "Prosperous Norin",
+    "Rorik Goldvein"
+   ],
+   "payoffs": [
+    "Arcane Alchemist",
+    "Smug Rigger",
+    "Rampant-Ref Dodo",
+    "Delirious Duo",
+    "Prize-Winning Shroomer"
+   ],
+   "notes": "Shop-side triggers: free/filtered refreshes find copies; Rorik makes goldens from 2 copies; Arcane Alchemist refills Coins when a golden is played (once per turn). Clan War Prep Runs / Gauntlet only: the Spyglass and Arcane Contract dealer spells give a free unit toward goldens."
+  },
+  {
+   "trigger": "Trap buff (Dodo Death)",
+   "enablers": [
+    "Junkpiled Sapper",
+    "Scrapkin Sapper",
+    "Scheming Scavenger",
+    "Calculated Scavenger",
+    "Smug Rigger",
+    "Floored Fumigator",
+    "Prize-Winning Shroomer",
+    "Euphoric Sapper"
+   ],
+   "payoffs": [
+    "Distracted Dodo",
+    "Romping Dodo",
+    "Unbothered Dodo",
+    "Tumbler Trap",
+    "Toxic Trap",
+    "Flinger Trap"
+   ],
+   "notes": "Distracted Dodo 'Death: Give +5 DMG to your Traps everywhere until next turn. Repeat this for each Goblin ally', Romping Dodo '+8 ... Repeat for each Goblin that died last combat', Unbothered Dodo 'Taunt. Death: Give half my DMG to your Traps'. Only Traps get it, so have Traps already on board when the Dodo dies. Tumbler/Toxic Trap Death damage is a fixed number, so the DMG matters for their attacks and for Flinger Trap ('Your strongest Goblin deals half its DMG') when a buffed Trap is your strongest Goblin. Whether Traps summoned after the Dodo died also get the buff ('everywhere until next turn') is not officially defined."
+  }
+ ],
+ "combos": [
+  {
+   "id": "heckle-storm-overhead",
+   "name": "Heckle Storm",
+   "category": "engine",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Delirious Duo",
+     "role": "carry-scaler"
+    },
+    {
+     "type": "unit",
+     "name": "Rampant-Ref Dodo",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Overhead Outrider",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Nasty Heckler",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "After-You Straggler",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Grooming Shroomer",
+     "role": "protection"
+    },
+    {
+     "type": "unit",
+     "name": "Euphoric Sapper",
+     "role": "protection"
+    },
+    {
+     "type": "keyword",
+     "name": "Heckle",
+     "role": "keyword"
+    },
+    {
+     "type": "keyword",
+     "name": "Taunt",
+     "role": "keyword"
+    }
+   ],
+   "howItWorks": [
+    "Heckle is 'Before an enemy attacks X times, do something.' Every Heckle(1) unit you have alive fires once per enemy attack, so N Heckle(1) units turn one enemy swing into N triggers.",
+    "Delirious Duo: 'Heckle(1): Give your units +6/+3 permanently.' After-You Straggler: 'Heckle(1): Give allies +3/+1 permanently.' Nasty Heckler: 'Heckle(1): Give 2 allies +2 DMG permanently.' None of them print a use limit, so every enemy attack is permanent board growth.",
+    "Rampant-Ref Dodo: 'Heckle(1): Trigger different allies' Heckle abilities and give your units +8/+4 permanently. (3 left!)' For the first 3 enemy attacks each of the other Heckle units fires a second time, plus +8/+4 permanent each time (+24/+12 per combat).",
+    "Overhead Outrider: 'End Turn: Give your units +9/+1 for every Heckle triggered last combat.' End Turn is in the Recruit Phase, so this is permanent and counts every trigger from the steps above.",
+    "Grooming Shroomer (Taunt, Death: a Taunt Toxic Trap) and Euphoric Sapper (Death: Tumbler Trap with Taunt and Revive) give the enemy extra bodies to swing at, which means more enemy attacks and more Heckle triggers while the scalers stay behind them."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Heckle units from turn 2-4 (Tier 1-3); Duo at Tier 4; Dodo/Outrider turns 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Front: Taunt bodies (Euphoric Sapper slot 1, Grooming Shroomer slot 2, Nasty Heckler slot 3). Back: Rampant-Ref Dodo slot 4, Overhead Outrider slot 5, Delirious Duo slot 6 (Vyper Shroom target). Heckle needs the Heckle unit ALIVE when the enemy swings, so the Duo gets the Barrier+Stealth slot; Overhead Outrider is End Turn (Recruit Phase) and reads 'last combat', so it does not need to survive and can even fill a front slot. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "Per enemy attack (Duo + Straggler + Heckler alive): +6/+3 to every unit, +3/+1 more to allies, +2 DMG to 2 allies, all permanent. First 3 attacks double that and add +8/+4 permanent (Rampant-Ref). Example: 4 Heckle(1) units alive for 5 enemy attacks = 20 triggers + up to 9 Rampant re-triggers = 29 Heckles -> Overhead Outrider +261/+29 to every unit at End Turn.",
+   "counters": [
+    "Kickstart/ability burst or Flying back-row hitters that kill the Duo/Dodo before the enemy attacks",
+    "Enemy boards with few attackers (fewer swings = fewer Heckles)",
+    "Getova Here (Jingle Jack) row swap that drags your back-row scalers to the front",
+    "Cleave/Piercing that clears the Taunt front so the game ends quickly"
+   ],
+   "notes": "Delirious Duo, Rampant-Ref Dodo and Overhead Outrider are Legendary; budget slots: Unlicensed Duo ('units in my row +4/+4 permanently'), Flagrant Dodo (+12/+6, not permanent, 2 uses), Chant-Charged Outrider (Epic). The Dodo slot also holds Apex Dodo - you cannot run both Dodos."
+  },
+  {
+   "id": "chant-cascade",
+   "name": "Chant Cascade",
+   "category": "engine",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Chant-Charged Outrider",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Rampant-Ref Dodo",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Absolute Stinker",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Tossed Heckler",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Halfback Glowcap",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Spring-Loaded Trickster",
+     "role": "enabler"
+    },
+    {
+     "type": "keyword",
+     "name": "Heckle",
+     "role": "keyword"
+    }
+   ],
+   "howItWorks": [
+    "Chant-Charged Outrider: 'Ongoing: When a Heckle is triggered, give your units +7/+1.' It counts every Heckle trigger, from every unit, in the same fight.",
+    "Spring-Loaded Trickster: 'Kickstart: Summon a Booby Trap.' Booby Trap: 'Ambush: Give Confused to a random enemy. It attacks me immediately.' That forced enemy swing happens at Kickstart, so your Heckle(1) units all fire before normal attacks begin.",
+    "Absolute Stinker: 'Attack and Death: Trigger a Heckle ability.' It creates Heckle triggers on your own turn of the attack order, without waiting for the enemy.",
+    "Rampant-Ref Dodo re-fires 'different allies' Heckle abilities' on its first 3 Heckles, each one another +7/+1 from the Outrider.",
+    "Halfback Glowcap: 'Heckle(1): Gain +10 DMG. Heckle(4): Gain Revive. Has +3/+3 for each Heckle triggered this game.' It grows game-long from the same triggers and becomes the carry."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8-11",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Outrider in slot 6 (shielded by slot 3; Vyper Shroom gives it Barrier and Stealth). Spring-Loaded Trickster in the front row so its Booby Trap lands in a free slot at Kickstart; leave one slot empty for it. Absolute Stinker in slot 1 so it attacks first. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "+7/+1 to every unit per Heckle (combat-long). 4 Heckle units x 1 Booby Trap forced attack = +28/+4 before the first normal attack; Rampant-Ref's 3 cascades with 3 other Heckle units add 9 more triggers = +63/+9.",
+   "counters": [
+    "Killing the Outrider (it only works while on board)",
+    "Silence of attacks: enemies that win via Kickstart damage",
+    "Multi-hit (Cleave, Overwhelm) clearing the Booby Trap and front before Heckles accumulate"
+   ],
+   "notes": "Chant-Charged gives combat-only stats (no 'permanently'); Overhead Outrider is the permanent version - same slot, pick one. Chant-Charged is Epic, so it is also the F2P Outrider. Golden: +14/+2 per Heckle."
+  },
+  {
+   "id": "reviving-trap-wall-apex",
+   "name": "Apex Trap Wall",
+   "category": "engine",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Apex Dodo",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Smug Rigger",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Euphoric Sapper",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Prize-Winning Shroomer",
+     "role": "protection"
+    },
+    {
+     "type": "unit",
+     "name": "Scheming Scavenger",
+     "role": "enabler"
+    },
+    {
+     "type": "keyword",
+     "name": "Revive",
+     "role": "keyword"
+    },
+    {
+     "type": "keyword",
+     "name": "Taunt",
+     "role": "keyword"
+    }
+   ],
+   "howItWorks": [
+    "Apex Dodo: 'Kickstart: Give double my DMG and Revive to the next Goblin you summon this combat.' Traps are Goblins in the data (Tumbler/Toxic/Booby/Flinger Trap race = Goblin), so the first Trap summoned becomes a 20-DMG (base 10 x2) Reviving body.",
+    "Kickstarts resolve in slot order 1->6 (official). Put Apex Dodo in an earlier slot than Smug Rigger ('Kickstart: Summon a Tumbler Trap and give it Revive') so the Rigger's Trap is the 'next Goblin summoned'.",
+    "Euphoric Sapper ('Death: Summon a Tumbler Trap, then give it Taunt and Revive'), Prize-Winning Shroomer ('Taunt. Death: Summon a Toxic Trap, then give it Taunt and half my DMG') and Scheming Scavenger ('Death: Summon 2 Tumbler Traps and give them +3 DMG') refill the front every time something dies.",
+    "Each Tumbler Trap death: 'Deal 2 DMG to an enemy and improve this by 2 DMG everywhere', so the wall also chips the enemy and its Death damage keeps growing."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "wall from turns 3-6 (Tier 1-3), Apex Dodo turns 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Apex Dodo in slot 4 (back, shielded by slot 1) and Smug Rigger in slot 5 or 6: front-row units have no Kickstart, so Dodo fires before the Rigger. Run 5 units so the Kickstart Trap has a slot. Prize-Winning Shroomer slot 1 (Taunt), Euphoric Sapper slot 2, Scheming Scavenger slot 3. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "One 2x-Dodo-DMG Reviving Goblin per combat (20 DMG base, 60 with golden Apex Dodo: 'triple my DMG' x golden 20 DMG) plus a 4-8 body Trap wall: Smug Trap (2 lives), Euphoric Trap (2 lives, Taunt), Toxic Trap (Taunt, half Shroomer DMG, 5 DMG + Poisoned on death), 2 Tumbler Traps at +3 DMG.",
+   "counters": [
+    "Cleave / Overwhelm spill / Piercing killing 1-HP Traps two or three at a time",
+    "Enemy Barrier units and huge-HP goldens that absorb Trap death pings",
+    "Full board on your side (summons with no space fizzle)"
+   ],
+   "notes": "Apex Dodo shares the Dodo slot with Rampant-Ref Dodo. Apex's buff scales with Dodo's own DMG, so every permanent DMG you give Dodo (Nasty Heckler, Delirious Duo, Glowcap Cherisher) is doubled onto the Trap. Smug Rigger's own Revive is redundant on the one Trap Apex already gives Revive to; Baiting Rigger ('Summon a Tumbler Trap, then give your units +1 DMG') loses nothing on that Trap. Budget: Baiting Rigger, Manic Sapper, Grooming Shroomer, Calculated Scavenger; Unbothered Dodo if you don't own Apex."
+  },
+  {
+   "id": "requiem-relay",
+   "name": "Requiem Relay",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Holy Diver Straggler",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Groupie Sapper",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Fumigator got Rhythm!",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Encore Megashroom",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Bone-Rattling Madcap",
+     "role": "payoff"
+    },
+    {
+     "type": "keyword",
+     "name": "Requiem",
+     "role": "keyword"
+    },
+    {
+     "type": "keyword",
+     "name": "Death",
+     "role": "keyword"
+    }
+   ],
+   "howItWorks": [
+    "Requiem: 'When I die in combat, give my Death abilities to an ally of the same faction.' Every Trap is a Goblin, so a fresh Trap can inherit the Death ability and die again almost immediately.",
+    "Holy Diver Straggler: 'Requiem. Death: Give Goblins everywhere +6 DMG.' Dies -> +6 DMG to every Goblin -> passes the Death to another Goblin -> fires again when that one dies.",
+    "Groupie Sapper: 'Requiem. Death: Give your units +4/+4 and give quarter my DMG split across ally Goblins.' Same relay, +4/+4 per firing.",
+    "Fumigator got Rhythm!: 'Requiem. Death: Summon a different Goblin or Trap with a Death ability, it attacks immediately.' Every Fumigator death adds a new Death body that swings at once, and Requiem hands that summon effect on too.",
+    "Bone-Rattling Madcap: 'Ongoing: When a Goblin dies, give Goblins everywhere +4 DMG.' Each death in the chain (Traps included) adds +4 DMG to every Goblin."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Holy Diver/Groupie at Tier 3 (turns 5-7), Fumigator at Tier 5",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Requiem givers in the front row where they die first (Holy Diver slot 1, Groupie Sapper slot 2); Bone-Rattling Madcap behind them (slot 4/5) so it survives to count deaths; Fumigator got Rhythm! slot 3 so its summon attacks into a damaged enemy front. Keep the board Goblin-only: Requiem needs 'an ally of the same faction'. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "Each Holy Diver firing: +6 DMG to every Goblin; each Groupie firing: +4/+4 to your units; Madcap: +4 DMG to every Goblin per Goblin death. A 6-death fight with Madcap alive = +24 DMG to every Goblin from Madcap alone.",
+   "counters": [
+    "Non-Goblin allies dilute Requiem targets (Jingle Jack units, Doggos)",
+    "Enemies that kill the Madcap early",
+    "Barrier units soaking the immediate-attack summons"
+   ],
+   "notes": "Bone-Rattling Madcap and Up-to-Eleven Duo print Requiem but no Death ability, so their Requiem passes nothing unless they gain one; value Madcap for its Ongoing. Whether a Goblin that inherited a Death ability can pass it on again depends on that Goblin having Requiem itself (only Requiem units pass). Combat-phase buffs are temporary unless 'permanently'; 'everywhere' also reaches Goblins in hand/shop (not officially defined for permanence)."
+  },
+  {
+   "id": "body-count-outrider",
+   "name": "Body Count Outrider",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Crash-Course Outrider",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Scheming Scavenger",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Junkpiled Sapper",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Smug Rigger",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Punting Pranksters",
+     "role": "enabler"
+    },
+    {
+     "type": "keyword",
+     "name": "End Turn",
+     "role": "keyword"
+    }
+   ],
+   "howItWorks": [
+    "Crash-Course Outrider: 'End Turn: Give me +7/+7 and allies +3/+3. Repeat for each Goblin that died last combat.' Traps are Goblins, so every Trap death counts as a repeat.",
+    "Junkpiled Sapper: 'Attack: Summon 2 Tumbler Traps and give them Taunt.' Scheming Scavenger: 'Death: Summon 2 Tumbler Traps and give them +3 DMG.' Smug Rigger's Trap has Revive and can die twice.",
+    "Punting Pranksters: 'Attack: Destroy an ally Trap and summon a Flinger Trap with Taunt.' Destroying your own Trap is an extra Goblin death on every Pranksters attack.",
+    "End Turn is Recruit Phase, so every repeat is permanent."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+ (summoners from Tier 1-3)",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Crash-Course Outrider is End Turn (Recruit Phase) and counts 'each Goblin that died last combat', so it needs no protection: put it in the FRONT row, where its own death adds to the count. Summoners and Punting Pranksters in the front row too; leave 1 slot open so summons land. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "Per Goblin death last combat: +7/+7 to the Outrider and +3/+3 to every ally, permanently. 8 deaths (easy with Traps) = Outrider +56/+56, allies +24/+24 per turn.",
+   "counters": [
+    "Quick losses where few Goblins die (the counter is 'died last combat')",
+    "Enemy Stealth/Flying killing the Outrider is irrelevant (End Turn fires from the shop) - the real counter is opponents who out-tempo you before the stats compound"
+   ],
+   "notes": "Same slot alternatives: Foolhardy Outrider (allies +4/+4 per death, +6/+2 for Death-ability allies), Mayday Outrider (units in my row +5/+5 per death, Epic budget). The '(Died: 0)' counter means losing the fight still pays as long as Goblins died."
+  },
+  {
+   "id": "poison-siphon",
+   "name": "Poison Siphon",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Frothing Guzzler",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Glowcap Cherisher",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Apex Dodo",
+     "role": "carry"
+    },
+    {
+     "type": "keyword",
+     "name": "Poisoned",
+     "role": "keyword"
+    },
+    {
+     "type": "keyword",
+     "name": "Start Turn",
+     "role": "keyword"
+    }
+   ],
+   "howItWorks": [
+    "Frothing Guzzler: 'Kickstart: Deal 2 DMG to the strongest enemy, then give it Poisoned.' The enemy's carry is now an enemy 'that received Poisoned last combat'.",
+    "Glowcap Cherisher: 'Start Turn: Give the ally to my left half the stats of a random enemy that received Poisoned last combat.' Start Turn is Recruit Phase, so the stolen stats are permanent. If Frothing Guzzler is your only Poison source, the 'random' enemy is the strongest one.",
+    "Put Apex Dodo to Cherisher's left: Dodo's DMG grows by half the enemy carry's DMG every turn, and Apex then hands double that DMG to its Trap.",
+    "Keep Frothing Guzzler as your ONLY Poison source if you want the steal to hit the carry: every other Poison card (Megashroom Meltdown, Madcap Enjoyer, Toxic Traps, Stinkers) adds more enemies to the 'random enemy that received Poisoned last combat' pool and dilutes the pick."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Guzzler turns 1-3, Cherisher at Tier 4 (turns 6-8), Apex Dodo at Tier 5",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Apex Dodo slot 4, Glowcap Cherisher slot 5 (Dodo is to its left in the back row). Frothing Guzzler anywhere - its Kickstart ignores position. Madcap Enjoyer front so it attacks early. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "Half of the Poisoned enemy's DMG and HP onto the ally left of Cherisher, permanently, every turn (example: vs a 60/60 carry = +30/+30 per turn; Golden Cherisher gives the full stats). Apex Dodo then hands double its (grown) DMG to its Trap.",
+   "counters": [
+    "Enemy Barrier on the strongest unit (Frothing's 2 DMG pops Barrier; Poisoned is still applied per text, but verify)",
+    "Opponents with spread-out stats (half of a 'strongest' 20/20 is small)"
+   ],
+   "notes": "Glowcap slot alternatives: Glowcap Reverie (gives the stats to itself), Glowcap Go-Getter (half DMG only, Rare budget), Glowcap Gourmand (combat-only DMG). Golden Frothing Guzzler poisons the 2 strongest, making Cherisher's 'random' pick a coin-flip between them."
+  },
+  {
+   "id": "booby-trap-heckle-bait",
+   "name": "Booby Bait",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Over-Cranked Trickster",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Delirious Duo",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Dangler Surprise",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Megashroom Meltdown",
+     "role": "payoff"
+    },
+    {
+     "type": "keyword",
+     "name": "Ambush",
+     "role": "keyword"
+    },
+    {
+     "type": "keyword",
+     "name": "Confused",
+     "role": "keyword"
+    },
+    {
+     "type": "keyword",
+     "name": "Heckle",
+     "role": "keyword"
+    }
+   ],
+   "howItWorks": [
+    "Booby Trap: 'Ambush: Give Confused to a random enemy. It attacks me immediately.' The forced attack is an enemy attack, so every Heckle(1) you have fires before it.",
+    "Confused: 'The next time I attack, deal half my damage to a random ally first.' The forced enemy hits its own board for half its DMG before hitting the Booby Trap.",
+    "Over-Cranked Trickster: 'Kickstart: Summon a Booby Trap when you have space' (waits for a free slot; golden summons 2). Trickster Joyride ('Death: Summon a Booby Trap') is the SAME unit slot (Trickster) - equip one or the other, not both.",
+    "Payoffs per forced attack: Delirious Duo +6/+3 permanent to your units, Dangler Surprise 4 DMG to a random enemy, Megashroom Meltdown Poisoned on 2 enemies (+2/+2 permanent to your Goblins)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Trickster + Duo turns 6-9 (Tier 4); Meltdown at Tier 5",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Tricksters in the front row (they have 6/5 bodies). Payoffs in slots 4-6. Over-Cranked's 'when you have space' means it still works on a full board once something dies. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "Each Booby Trap = 1 extra enemy attack (one extra trigger for each Heckle unit) + that enemy deals half its DMG to a random ally of its own. Against a 60-DMG enemy carry: 30 self-damage before combat.",
+   "counters": [
+    "Low-DMG enemies make Confused weak",
+    "Enemy Barrier allies absorb the Confused self-hit"
+   ],
+   "notes": "Trickster slot: Spring-Loaded (plain Kickstart summon, golden 2 Booby Traps) / Over-Cranked (waits for space, golden 2) / Trickster Joyride (Death) / Scrapkin Trickster (Kickstart: Confused only, no golden text). Only one per loadout."
+  },
+  {
+   "id": "tumbler-escalation",
+   "name": "Tumbler Escalation",
+   "category": "engine",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Junkpiled Sapper",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Scheming Scavenger",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Smug Rigger",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Punting Pranksters",
+     "role": "enabler"
+    },
+    {
+     "type": "keyword",
+     "name": "Death",
+     "role": "keyword"
+    }
+   ],
+   "howItWorks": [
+    "Tumbler Trap: 'Death: Deal 2 DMG to an enemy and improve this by 2 DMG everywhere.' Each Tumbler Trap death raises the Death damage of every Tumbler Trap, including later ones.",
+    "Junkpiled Sapper: 'Attack: Summon 2 Tumbler Traps and give them Taunt' - two per attack. Scheming Scavenger: 2 on Death. Smug Rigger: 1 with Revive at Kickstart (dies twice).",
+    "Punting Pranksters: 'Attack: Destroy an ally Trap and summon a Flinger Trap with Taunt' - kill your own Tumbler Trap on demand to fire its Death and bump the counter."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Riggers/Scavenger/Sapper from turn 2-5 (Tier 1-3); Punting Pranksters at Tier 5",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Junkpiled Sapper in slot 1 (attacks first, Taunt Traps then protect it); summons need empty slots. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "After n Tumbler Trap deaths, each Tumbler Trap death deals 2 + 2n DMG (golden Tumbler Traps from golden Scrapkin/Junkpiled/Scheming improve by 4).",
+   "counters": [
+    "Enemy Barriers absorb the pings",
+    "Multi-target damage clears Traps before they matter (but their deaths still raise the counter)"
+   ],
+   "notes": "'Improve this ... everywhere' is the same wording other dealers use for game-long scaling; how long it persists is not officially defined, so treat long-game value as likely but unconfirmed."
+  },
+  {
+   "id": "stinker-duo",
+   "name": "Self-Heckling Duo",
+   "category": "pair",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Absolute Stinker",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Delirious Duo",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Absolute Stinker: 'Attack and Death: Trigger a Heckle ability.'",
+    "If Delirious Duo is your only Heckle unit, the triggered Heckle is Duo's: 'Give your units +6/+3 permanently' - on Stinker's attack AND on its death, independent of enemy attacks."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6-8",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Stinker slot 1 (attacks first, dies early = second trigger); Duo slot 5 behind a Taunt. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "+12/+6 permanent to every unit per combat from Stinker alone (golden Stinker 'twice': +24/+12), on top of Duo's normal +6/+3 per enemy attack.",
+   "counters": [
+    "Stinker killed before it attacks (only the Death trigger fires)"
+   ],
+   "notes": "With several Heckle units the triggered one may not be the Duo (text does not say which); the pair is most reliable with few Heckle units."
+  },
+  {
+   "id": "apex-smug",
+   "name": "Apex Opener",
+   "category": "pair",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Apex Dodo",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Smug Rigger",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Kickstarts fire 1->6. Apex Dodo (slot 4) fires first: 'Give double my DMG and Revive to the next Goblin you summon this combat.'",
+    "Smug Rigger (slot 5/6): 'Kickstart: Summon a Tumbler Trap and give it Revive' - that Trap is the next Goblin summoned and gets 20 DMG (10 x2)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Apex Dodo slot 4, Smug Rigger slot 5, no Kickstart summoners in slots 1-3, one slot empty. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "A 20/1 Tumbler Trap (60/1 with golden Apex Dodo: triple x 20 DMG) that can be killed twice (Revive) and pings 2+ on each death.",
+   "counters": [
+    "Board full at Kickstart: the Trap fizzles and the buff goes to the next summon later"
+   ],
+   "notes": "Golden Smug Rigger summons 2 Reviving Traps; only the first gets Apex's buff. Apex already grants Revive, so Smug's Revive is wasted on that first Trap - Baiting Rigger ('then give your units +1 DMG') or Roped Rigger ('+1 DMG') lose nothing. Without a Kickstart summoner, the buff goes to the first Death summon (e.g. Prize-Winning Shroomer's Taunt Toxic Trap)."
+  },
+  {
+   "id": "apex-fumigator-rhythm",
+   "name": "Dodo Drop-In",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Apex Dodo",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Fumigator got Rhythm!",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "With no Kickstart summoners, Apex Dodo's buff waits for 'the next Goblin you summon this combat'.",
+    "Fumigator got Rhythm!: 'Death: Summon a different Goblin or Trap with a Death ability, it attacks immediately.' That summon receives double Dodo DMG + Revive and swings at once."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 9+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Fumigator got Rhythm! in front (slot 2) so it dies first; Apex Dodo slot 4. Do not run Kickstart summoners. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "An immediate 20+ DMG attack (10 x2 + the summon's own DMG) from a Revive body, and the summon's Death ability fires twice thanks to Revive.",
+   "counters": [
+    "Any earlier summon (e.g. a Death Trap from another unit) consumes the buff first"
+   ],
+   "notes": "Blistering Fumigator (Epic budget) summons the same but without 'attacks immediately'."
+  },
+  {
+   "id": "sweeper-rampant",
+   "name": "Sweeper Megaphone",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Protective Pranksters",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Batter-Bruised Sweeper",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Rampant-Ref Dodo",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Protective Pranksters: 'Taunt. Death: Summon a Batter-Bruised Sweeper and give it Barrier.'",
+    "Batter-Bruised Sweeper: 'Heckle(1): Give an ally +10 DMG permanently. Ongoing: When an ally Goblin would take damage, I take it instead.' Barrier absorbs the first redirected hit, so it Heckles at least twice.",
+    "Rampant-Ref Dodo re-fires the Sweeper's Heckle on its own triggers."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 9+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Protective Pranksters slot 1 or 2 (Taunt, 7/10 soaks hits). Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "+10 DMG permanently to an ally per Sweeper Heckle (+20 with the golden Sweeper from golden Pranksters, which also has Revive). 3-4 triggers = +30-40 permanent DMG.",
+   "counters": [
+    "Ability/Cleave damage pops Barrier without an enemy attack, so no Heckle"
+   ],
+   "notes": "Flinching Pranksters (Epic budget) summons the Sweeper without Barrier. The Sweeper also protects your other Goblins by soaking their damage."
+  },
+  {
+   "id": "spring-pranksters-holy-diver",
+   "name": "Encore Encore",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Spring-Loaded Pranksters",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Holy Diver Straggler",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Spring-Loaded Pranksters: 'Attack: Trigger an ally's Death ability, then summon a Flinger Trap when you have space.'",
+    "If Holy Diver Straggler is your only Death-ability ally, each Pranksters attack fires 'Give Goblins everywhere +6 DMG' without anything dying, and Holy Diver still fires again when it dies."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 9+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Pranksters slot 1 (attacks first, 7/10 body). Holy Diver behind (slot 4) so it lives long. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "+6 DMG to every Goblin per Pranksters attack (+12 with golden Holy Diver), plus a Flinger Trap each time ('Death: Your strongest Goblin deals half its DMG to an enemy').",
+   "counters": [
+    "Many Death allies dilute which Death fires (text says 'an ally's'): after the first Pranksters attack its own Flinger Trap ('Death: ...') is also a Death ally, so later triggers can land on it",
+    "Enemies that kill Pranksters before it attacks"
+   ],
+   "notes": "Also great on Groupie Sapper (+4/+4 to your units each fire) or Ruinous Convoy (summon AND get a Goblin per Pranksters attack)."
+  },
+  {
+   "id": "madcap-trap-deaths",
+   "name": "Rattling Bones",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Bone-Rattling Madcap",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Scheming Scavenger",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Bone-Rattling Madcap: 'Ongoing: When a Goblin dies, give Goblins everywhere +4 DMG.' Traps are Goblins.",
+    "Scheming Scavenger dies -> +4, summons 2 Tumbler Traps (+3 DMG); each Trap dies -> +4 each."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5-8",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Madcap slot 5 (behind the Scavenger in slot 2) so it survives; Scavenger front. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "+12 DMG to every Goblin from one Scavenger (3 deaths); the surviving Tumbler Traps also attack with that DMG. Golden Madcap: +8 per death.",
+   "counters": [
+    "Killing Madcap first (Flying, ability damage)"
+   ],
+   "notes": "Its Requiem passes no Death ability (Madcap prints none). Budget: Madcap Gourmet in the same slot is a different (Poison) card - there is no cheaper Madcap with this Ongoing."
+  },
+  {
+   "id": "fumbling-death-units",
+   "name": "Fumbling Death Squad",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Fumbling Duo",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Prize-Winning Shroomer",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Fumbling Duo: 'Heckle(1): Give allies +4/+4 permanently. If they have a Death ability, give them +8 DMG instead.'",
+    "Prize-Winning Shroomer: 'Death: Summon a Toxic Trap, then give it Taunt and half my DMG.' Every +8 DMG on the Shroomer is +4 on its Toxic Trap."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6-9",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Shroomer slot 1/2 (Taunt), Fumbling Duo slot 5 behind it. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "+8 DMG permanent to every Death-ability ally per enemy attack (golden +16). 5 enemy attacks = +40 DMG on the Shroomer -> +20 DMG Toxic Trap.",
+   "counters": [
+    "Same as all Heckle: early Duo death"
+   ],
+   "notes": "Better than Delirious Duo when most of the board has Death abilities (Death-line loadouts)."
+  },
+  {
+   "id": "megashroom-gourmand",
+   "name": "Spore Feast",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Megashroom Meltdown",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Glowcap Gourmand",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Megashroom Meltdown: 'Heckle(1): Give Poisoned to 2 enemies and give your Goblins +2/+2 permanently.'",
+    "Glowcap Gourmand: 'Ongoing: When an enemy is Poisoned, give me half its DMG.' Two Poisons per enemy attack = half of two enemies' DMG on the Gourmand."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 9+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Meltdown (4/12) front as a sponge, Gourmand slot 6. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "Against two 40-DMG enemies: +40 DMG to the Gourmand per enemy attack (combat-only), plus +2/+2 permanent to every Goblin.",
+   "counters": [
+    "Gourmand's gain is combat-only; a fast enemy kill on it wastes the stack"
+   ],
+   "notes": "Re-Poisoning an already Poisoned enemy may not count as 'is Poisoned' - unconfirmed."
+  },
+  {
+   "id": "convoy-apex",
+   "name": "Convoy Courier",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Ruinous Convoy",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Apex Dodo",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Ruinous Convoy: 'Taunt. Death: Summon and get a different Goblin with a Death ability.'",
+    "If no Trap was summoned yet, the Convoy's summon is Apex Dodo's 'next Goblin you summon' and gets double Dodo DMG + Revive - and you also get a Death-Goblin card in hand ('Summon and get')."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Convoy slot 1 (Taunt, dies first). Apex Dodo slot 4. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "A real Goblin (not a 1-HP Trap) with +20 DMG and Revive, plus a free card.",
+   "counters": [
+    "Earlier summons steal the buff"
+   ],
+   "notes": "Wheezing Convoy (Epic budget) summons and gets any different Goblin."
+  },
+  {
+   "id": "up-to-eleven-revive",
+   "name": "Turn It Up",
+   "category": "pair",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Up-to-Eleven Duo",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Holy Diver Straggler",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Up-to-Eleven Duo: 'Requiem. Poisoned. Heckle(2): Give Revive to a different Goblin ally and deal 5 DMG to myself. (5 left!)'",
+    "Revive on a Death unit = it dies twice = its Death fires twice. Holy Diver gives Goblins everywhere +6 DMG each time."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6-9",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Duo (3/8) back row so it lives; Death units front. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "One Revive per 2 enemy attacks (golden: per attack), max 5 - but the base 3/8 Duo is itself 'Poisoned' and deals 5 DMG to itself per use, so the recoil leaves it near death after the first use; realistically 1-2 Revives unless you have stacked HP on it (Delirious Duo, Hecklers). Each Revive = one extra Goblin Death trigger.",
+   "counters": [
+    "The Duo is Poisoned and damages itself 5 per trigger - it dies on its own after a few uses"
+   ],
+   "notes": "Golden is Heckle(1) instead of Heckle(2). Revive target is not chosen; with Traps on board it may land on a Trap (still a Goblin death for Outriders)."
+  },
+  {
+   "id": "clean-sheet-shield",
+   "name": "Clean Sheet Keeper",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Clean-Sheet Fumigator",
+     "role": "protection"
+    },
+    {
+     "type": "unit",
+     "name": "Delirious Duo",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Clean-Sheet Fumigator: 'Heckle(1): Gain Barrier and force the attack to target me. (2 left!)' The next 2 enemy attacks are redirected into an 8/8 with Barrier.",
+    "Those attacks still trigger Delirious Duo's Heckle (+6/+3 permanent) while your Traps and back row take nothing."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 9+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Fumigator front; Duo behind. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "2 enemy attacks (4 golden) absorbed by Barrier: two Heckle cycles at no board cost.",
+   "counters": [
+    "Ability damage that pops the Barrier"
+   ],
+   "notes": "Uses are limited (2/4)."
+  },
+  {
+   "id": "frothing-cherisher",
+   "name": "Strongest-Target Theft",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Frothing Guzzler",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Glowcap Cherisher",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Frothing Guzzler Poisons 'the strongest enemy' at Kickstart.",
+    "Glowcap Cherisher at Start Turn gives the ally to its left half the stats of 'a random enemy that received Poisoned last combat' - only one such enemy if Frothing is your sole Poison source."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turn 6+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Cherisher slot 5 or 6 with the carry to its left (slot 4 or 5). Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "Half of the enemy carry's DMG and HP, permanently, every turn.",
+   "counters": [
+    "The opponent changes each round - value depends on that opponent's strongest unit",
+    "Extra Poison sources on your own board widen the random pick"
+   ],
+   "notes": "Frothing is Legendary; Wobbly Guzzler (Epic) Poisons 'the strongest enemy without Poisoned' - identical at Kickstart."
+  },
+  {
+   "id": "hedging-bank",
+   "name": "Hedge Fund",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Hedging Straggler",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Delirious Duo",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Hedging Straggler: 'Heckle(1): Give me +4/+4 permanently. Sell: Give my stats to a random ally.'",
+    "Delirious Duo adds +6/+3 permanently to it as well; at Tier 5 sell the Straggler when your board is small so the 'random ally' is a carry."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Straggler banks from Tier 3 (turns 5-9); Duo at Tier 4; cash out turn 10+",
+    "stage": "Group Stage"
+   },
+   "positioning": "Back row (slot 5) so it survives many enemy attacks. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "+4/+4 per enemy attack banked (golden +8/+8), +6/+3 more per Duo trigger, then transferred whole.",
+   "counters": [
+    "'Random ally' can hit a Trap-summoner you will replace - sell when only carries are on board"
+   ],
+   "notes": "In Clan War Prep Runs / Gauntlet only, the Staff of Devotion dealer spell (Dec_w1) is the alternative cash-out: Sacrifice the Straggler instead of selling it ('give its stats to a random ally' too), and the Frost Purse dealer spell pays 2 Coins per sacrifice instead of 1 per sell."
+  },
+  {
+   "id": "punting-flinger",
+   "name": "Punt and Fling",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Punting Pranksters",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Halfback Glowcap",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Punting Pranksters: 'Attack: Destroy an ally Trap and summon a Flinger Trap with Taunt.'",
+    "Flinger Trap: 'Death: Your strongest Goblin deals half its DMG to an enemy.' Halfback Glowcap, with +3/+3 per Heckle this game and +10 DMG per Heckle in combat, is the strongest Goblin."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 9+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Pranksters front (attacks early), Glowcap back. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "Each Flinger death = half the carry's DMG as direct damage; each Punt also fires the destroyed Trap's Death (Tumbler 2+ DMG, Toxic 5 + Poisoned).",
+   "counters": [
+    "No Trap on board when Pranksters attacks (then nothing is destroyed)"
+   ],
+   "notes": "Golden Punting summons a Golden Flinger Trap (full DMG)."
+  },
+  {
+   "id": "dangler-heckle-ping",
+   "name": "Dangling Pings",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Dangler Surprise",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Rampant-Ref Dodo",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Dangler Surprise: 'Heckle(1) and Death: Deal 4 DMG to a random enemy.'",
+    "Rampant-Ref Dodo re-fires it on 3 enemy attacks; against Poisoned enemies each ping also adds recoil."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Back row. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "4 DMG per enemy attack + 3 extra (8 golden) plus 4 on death.",
+   "counters": [
+    "Barrier enemies"
+   ],
+   "notes": "Scorching Dangler (Epic) is the Heckle(1) budget without the Death ping."
+  },
+  {
+   "id": "frontman-baiting",
+   "name": "Opening Act",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Frontman Straggler",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Baiting Rigger",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Frontman Straggler: 'Kickstart and Death: Give Goblins everywhere +4 DMG.'",
+    "Baiting Rigger: 'Kickstart: Summon a Tumbler Trap, then give your units +1 DMG.' Both Kickstarts fire before the first attack; Frontman fires again when it dies."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5-7",
+    "stage": "Group Stage"
+   },
+   "positioning": "Baiting Rigger in a LOWER slot than Frontman (Kickstarts go 1->6), so its Tumbler Trap already exists when Frontman's Kickstart buffs Goblins. Frontman in the front row so it dies and fires its Death half. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "+8 DMG to every Goblin per combat from Frontman (16 golden) and +1 DMG to your units from Rigger.",
+   "counters": [
+    "Wide enemy damage"
+   ],
+   "notes": "F2P-friendly: both are Epic."
+  },
+  {
+   "id": "hero-riona-stinker",
+   "name": "Rude Awakening Stinker",
+   "category": "hero",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Ritualist Riona",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Absolute Stinker",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Delirious Duo",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Ritualist Riona (Active, 0 Coins): 'Choose a unit to give it \"Kickstart: Gain Revive, Cursed then immediately attack an enemy\" until next turn.'",
+    "On Absolute Stinker: it attacks at Kickstart (Attack: trigger a Heckle), Cursed kills it right after (Death: trigger a Heckle), then Revive brings it back with 1 HP to attack and die again later - up to 4 Heckle triggers instead of 2 (the Revived Stinker must still attack and die again in normal combat)."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Riona on Stinker from turn 3 (Tier 2); full value once Delirious Duo lands at Tier 4",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Stinker slot 1. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "With Delirious Duo: 4 x (+6/+3 permanent to your units) per combat from one Tier-2 unit.",
+   "counters": [
+    "Enemy Barrier on the target of the Kickstart attack (Stinker's Attack trigger still fires)"
+   ],
+   "notes": "Hero slot 1 of 5. Free every turn - recast in each Recruit Phase."
+  },
+  {
+   "id": "hero-riona-death",
+   "name": "Double Funeral",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Ritualist Riona",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Holy Diver Straggler",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Prize-Winning Shroomer",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Riona's granted Kickstart makes the unit attack, die (Cursed), and come back (Revive).",
+    "Holy Diver Straggler: Death fires twice (+6 DMG to Goblins everywhere x2) and its Requiem ('When I die in combat, give my Death abilities to an ally of the same faction') moves the ability to a Goblin ally. Prize-Winning Shroomer: two Taunt Toxic Traps."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turn 5+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Target in the front row. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "Doubles any Death unit's output; with Holy Diver +12 DMG to every Goblin before normal combat.",
+   "counters": [
+    "Taunt-less boards are fine; counter is enemy Barrier soaking the Kickstart attack"
+   ],
+   "notes": "Combine with Training Cap: Riona's target dies first, so it becomes the 'first ally that died' to copy."
+  },
+  {
+   "id": "hero-jordani-wall",
+   "name": "Come Over Here",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Barbarian Jordani",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Apex Dodo",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Prize-Winning Shroomer",
+     "role": "protection"
+    }
+   ],
+   "howItWorks": [
+    "Barbarian Jordani: 'Kickstart: Enemy units swap rows. Your units deal double damage to enemies in the back row.'",
+    "The enemy's fragile back-row scalers are now in front where your attackers hit them first; its tanks are behind, taking double damage from anything that reaches them (column shielding still applies until the front column dies)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "whole game (passive from turn 1; the listed Dodo/Shroomer pieces arrive at Tier 3-5)",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "No special slots. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "The enemy's former front row (usually its Taunt tanks) now stands in its back row, where your units deal double damage; its former back-row carries/scalers are exposed in front. Applies to every one of your units every fight, including Trap Death pings that land on the back row.",
+   "counters": [
+    "Enemies built symmetrically (no carry in back)"
+   ],
+   "notes": "Hero slot 2 of 5. Passive, no cost."
+  },
+  {
+   "id": "hero-rorik-goldens",
+   "name": "Double Trouble Goldens",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Rorik Goldvein",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Rampant-Ref Dodo",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Smug Rigger",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Rorik Goldvein: 'You only need 2 copies of a unit to make it Golden. Playing a Golden unit no longer gives a Triple Reward. Your shop upgrade costs 1 more.'",
+    "Fiddle's best goldens change the card: Rampant-Ref Dodo 6 uses instead of 3, Smug Rigger 2 Reviving Traps, Delirious Duo +12/+6."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "whole game (Smug Rigger goldens from Tier 1; Rampant-Ref at Tier 5)",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "n/a. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "Goldens with 2 copies = 33% fewer buys per golden (6 coins instead of 9).",
+   "counters": [
+    "Lose the Triple Reward Discover; +1 upgrade cost slows tempo"
+   ],
+   "notes": "Hero slot 3 of 5. Pairs with Arcane Alchemist (coin refill on golden play)."
+  },
+  {
+   "id": "hero-borka-heckle",
+   "name": "Doggo Decoy",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Borka Whitefang",
+     "role": "protection"
+    },
+    {
+     "type": "unit",
+     "name": "Delirious Duo",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Nasty Heckler",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Borka Whitefang: 'Kickstart: Summon 1/1 Triggered Doggo and give it Taunt.'",
+    "A Taunt body = one more enemy attack absorbed = one more trigger for each Heckle unit."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "whole game (Nasty Heckler from Tier 1; Duo at Tier 4)",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "The Doggo needs a free slot at Kickstart. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "+1 enemy attack per combat for free (+6/+3 permanent with Delirious Duo).",
+   "counters": [
+    "Full board"
+   ],
+   "notes": "Hero slot 4 of 5. The Doggo is Neutral: it does NOT receive Apex Dodo's buff, is not a Goblin for Requiem or Outrider death counts."
+  },
+  {
+   "id": "hero-alchemist-rorik",
+   "name": "Golden Refill",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Arcane Alchemist",
+     "role": "economy"
+    },
+    {
+     "type": "hero",
+     "name": "Rorik Goldvein",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Smug Rigger",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Arcane Alchemist: 'When you play a Golden unit, set your Coin back to the maximum value. (1 left this turn!)'",
+    "Rorik makes goldens from 2 copies, so you can play one golden most turns: buy the 2nd copy, play the golden, coins refill."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "turns 3-10",
+    "stage": "Group Stage"
+   },
+   "positioning": "n/a. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "Effectively a second full turn of coins once per turn whenever you play a golden.",
+   "counters": [
+    "Rorik's +1 upgrade cost"
+   ],
+   "notes": "Hero slot 5 of 5 (or Zephytos Stormscale in a Trap-death build)."
+  },
+  {
+   "id": "hero-zephytos-trap-deaths",
+   "name": "Vengeful Wealth Wall",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Zephytos Stormscale",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Scheming Scavenger",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Junkpiled Sapper",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Zephytos Stormscale: 'Avenge (4): Gain 1 Coin next turn.' Avenge counts allies you see die - Traps count.",
+    "A Trap wall loses 8-12 bodies per fight."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "Scavenger from Tier 2 (turn 4); Junkpiled Sapper Tier 3",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "n/a. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "About 2-3 Coins per turn from Trap deaths (no use limit is printed).",
+   "counters": [
+    "Short fights"
+   ],
+   "notes": "Alternative 5th hero slot. Ratt ('Avenge(1): Give your units +1 HP') is the stat version of the same idea."
+  },
+  {
+   "id": "hero-houdini-death",
+   "name": "Last Trick Revive",
+   "category": "hero",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Houdini III",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Groupie Sapper",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Houdini III: 'End Turn: Give a random ally Revive until next turn.'",
+    "On any Death unit (most of a Death loadout) the Death fires twice."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "whole game; Groupie Sapper at Tier 3",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "n/a. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "One random free Revive per combat.",
+   "counters": [
+    "Randomness"
+   ],
+   "notes": "Weaker than Riona (which chooses its target)."
+  },
+  {
+   "id": "hero-norin-multistrike",
+   "name": "Pick your Weapon",
+   "category": "hero",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Prosperous Norin",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Absolute Stinker",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Prosperous Norin: 'After each Refresh, give a unit in the shop Taunt, Multistrike, Revive or Barrier.'",
+    "Buy the Absolute Stinker that rolled Multistrike (2 attacks = 2 Heckle triggers) or Revive (2 deaths)."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 3-8",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "n/a. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "Random keyword per refresh on a shop unit.",
+   "counters": [
+    "Random keyword choice"
+   ],
+   "notes": "Situational hero."
+  },
+  {
+   "id": "relic-spanker-shroomer",
+   "name": "Spanked Shroomer",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Naughty Spanker",
+     "role": "enabler",
+     "id": "Relic_SK_4_4"
+    },
+    {
+     "type": "unit",
+     "name": "Prize-Winning Shroomer",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Naughty Spanker (Dec, T5): 'Kickstart: Destroy your front left unit and summon a copy of it when you have space.'",
+    "Golden Prize-Winning Shroomer in slot 1: 'Death: Summon a Toxic Trap, then give it Revive, Taunt and half my DMG.' Then the copy (golden, because a 'copy' keeps golden) comes back with Taunt and the same Death."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Shroomer in slot 1 (front-left). Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "Two Shroomer deaths per fight = two Reviving Taunt Toxic Traps (each 5 DMG + Poisoned on death).",
+   "counters": [
+    "Full board (copy needs space)"
+   ],
+   "notes": "Rotation: Relic_Seasonal_Dec (Relic_SK_4_4). Rated A not S: a 'copy' is the base card (rules: 'Copy: Means it gives a base version of the card and can be golden'), so the returning Shroomer has base 8/4 golden stats and its Toxic Trap gets only half of that. so stats gained during the run are lost - never put a stat-stacked carry in slot 1. The other Naughty Spanker (Sep/Nov) gives a golden Death unit instead."
+  },
+  {
+   "id": "relic-spanker-holy-diver",
+   "name": "Spanked Diver",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Naughty Spanker",
+     "role": "enabler",
+     "id": "Relic_SK_4_4"
+    },
+    {
+     "type": "unit",
+     "name": "Holy Diver Straggler",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Bone-Rattling Madcap",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Spanker destroys Holy Diver in slot 1 at Kickstart: 'Give Goblins everywhere +6 DMG', Requiem passes it, and the copy returns to fire again when it dies.",
+    "Bone-Rattling Madcap adds +4 DMG to every Goblin per death."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Holy Diver slot 1, Madcap slot 5. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "+10 DMG to every Goblin before the first attack, then again on the copy's death.",
+   "counters": [
+    "Same as above"
+   ],
+   "notes": "Rotation: Relic_Seasonal_Dec."
+  },
+  {
+   "id": "relic-vyper-outrider",
+   "name": "Shroom Cloak",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Vyper Shroom",
+     "role": "protection"
+    },
+    {
+     "type": "unit",
+     "name": "Chant-Charged Outrider",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Vyper Shroom (Dec, T4): 'Kickstart: Give Barrier and Stealth to your back-right unit.'",
+    "Slot 6 Chant-Charged Outrider cannot be targeted until it attacks and ignores the first damage - it stays alive to collect +7/+1 per Heckle."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "relic at Tier 4 (turn 7); Chant-Charged Outrider at Tier 5",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Payoff in slot 6. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "Keeps your Ongoing/Heckle scaler alive for most of the fight.",
+   "counters": [
+    "Stealth does not stop ability damage, Cleave splash or Overwhelm spill"
+   ],
+   "notes": "Rotation: Relic_Seasonal_Dec (Relic_SK_4_3). Also good on Delirious Duo or Halfback Glowcap. Do NOT waste it on End Turn Outriders (Overhead/Crash-Course/Mayday/Foolhardy): they pay out in the Recruit Phase whether or not they survived."
+  },
+  {
+   "id": "relic-spork-death",
+   "name": "Spork Dig",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Makeshift Spork",
+     "role": "economy",
+     "id": "Relic_SK_4_1"
+    },
+    {
+     "type": "unit",
+     "name": "Prize-Winning Shroomer",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Ruinous Convoy",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Makeshift Spork (Dec, T2): 'Your first Refresh each turn only contain units with Death abilities.'",
+    "Fiddle's Death slots: Stinker, Scavenger, Dangler (Cornered/Surprise), Straggler (Frontman/Holy Diver), Sapper (Manic/Euphoric/Groupie), Shroomer, Dodo, Trickster Joyride, Pranksters, Fumigator, Megashroom, Convoy - one refresh finds goldens for the Death line."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "relic at Tier 2 (turn 3+); Prize-Winning Shroomer Tier 3, Ruinous Convoy Tier 4",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "n/a. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "1 Coin refresh that skips non-Death units -> faster golden Shroomer/Scavenger.",
+   "counters": [
+    "Heckle builds don't want it (few Heckle units have Death)"
+   ],
+   "notes": "Rotation: Relic_Seasonal_Dec (Relic_SK_4_1). The other Makeshift Spork (Aug/Oct: 'Reduce the cost to upgrade the Shop by 1 for each ally that died last combat') is off-rotation; with Traps it would be a free upgrade most turns."
+  },
+  {
+   "id": "relic-training-cap-riona",
+   "name": "Recycled Rookie",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Training Cap",
+     "role": "economy"
+    },
+    {
+     "type": "hero",
+     "name": "Ritualist Riona",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Smug Rigger",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Training Cap (Dec, T3): 'Get a spell: \"At the start of your turn, get a plain copy of the first ally that died last combat.\" (1 use left!)'",
+    "Riona's Cursed unit dies right after its Kickstart attack - make it the unit you want copied (the 3rd copy for a golden)."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turn 5-6",
+    "stage": "Group Stage"
+   },
+   "positioning": "Riona target in slot 1. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "One free plain copy (worth 3 Coins) aimed at a golden.",
+   "counters": [
+    "A Trap dying first (Kickstart Traps) - the copy could be a Trap"
+   ],
+   "notes": "Rotation: Relic_Seasonal_Dec (Relic_SK_4_6). 1 use."
+  },
+  {
+   "id": "relic-fan-heckle",
+   "name": "Number One Fan",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Gobbo's No.1 Fan",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Delirious Duo",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Gobbo's No.1 Fan: 'Kickstart: A random back-row enemy attacks immediately.'",
+    "That is an enemy attack - every Heckle(1) fires."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "n/a. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "+1 Heckle cycle per combat.",
+   "counters": [
+    "Enemy back row empty"
+   ],
+   "notes": "Off-rotation (July/Aug only) - not available in Dec."
+  },
+  {
+   "id": "relic-vuvuzela-death",
+   "name": "Vuvuzela Revive",
+   "category": "relic",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Tricksta Vuvuzela",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Holy Diver Straggler",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Tricksta Vuvuzela: 'Kickstart: Give an ally Revive.'",
+    "Revive on a Death unit doubles its Death."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turn 7+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "n/a. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "One extra Death trigger per combat.",
+   "counters": [
+    "Random target"
+   ],
+   "notes": "Off-rotation (Jul/Sep/Nov) - not in Dec."
+  },
+  {
+   "id": "spell-demise-holy-diver",
+   "name": "Recruit-Phase Requiem",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Triggered Demise",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Holy Diver Straggler",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Triggered Demise (Dec_w1, Rare): 'Trigger an ally's Death ability.'",
+    "Cast in the Recruit Phase on Holy Diver: 'Give Goblins everywhere +6 DMG' - Recruit Phase gains are permanent (official)."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "any",
+    "stage": "Clan War Prep Runs / Gauntlet only"
+   },
+   "positioning": "n/a. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "+6 DMG permanent to every Goblin (+12 golden) for one spell.",
+   "counters": [
+    "Spell rotates weekly"
+   ],
+   "notes": "Also on Groupie Sapper (+4/+4 to your units, permanent in Recruit) or Frontman Straggler. Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
+  },
+  {
+   "id": "spell-demise-convoy",
+   "name": "Convoy Dispatch",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Triggered Demise",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Ruinous Convoy",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Triggered Demise on Ruinous Convoy: 'Summon and get a different Goblin with a Death ability.'"
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "any",
+    "stage": "Clan War Prep Runs / Gauntlet only"
+   },
+   "positioning": "Needs a free board slot for the summon. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "2 units (one on board, one in hand) = 6 Coins of value from a Rare spell; golden Convoy = 4 units.",
+   "counters": [
+    "Full board/hand"
+   ],
+   "notes": "Dec_w1 rotation. Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
+  },
+  {
+   "id": "spell-jingle-apex",
+   "name": "Jingle Bell Trap",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Jingle-Go-Round",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Apex Dodo",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Smug Rigger",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Jingle-Go-Round (Dec_w1, Legendary): 'The first (1) unit you summon each combat gains DMG equal to your strongest unit.'",
+    "Same first summon as Apex Dodo's target: Smug Rigger's Reviving Tumbler Trap gets your strongest unit's DMG + double Dodo DMG."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Clan War Prep Runs / Gauntlet only"
+   },
+   "positioning": "Apex Dodo slot 4, Smug Rigger slot 5. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "With a 60-DMG carry and 10-DMG Dodo: an 80-DMG Reviving Trap at Kickstart.",
+   "counters": [
+    "Spell rotates"
+   ],
+   "notes": "Works without Apex too: any Kickstart Trap becomes a copy of your carry's DMG. Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
+  },
+  {
+   "id": "spell-heartstone-death",
+   "name": "Heartstone Encore",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Cursed Heartstone",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Prize-Winning Shroomer",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Cursed Heartstone (Dec_w1): 'Give Revive to a random ally.'",
+    "Cast when the Shroomer (or another Death unit) is your only/most valuable target: two deaths = two Toxic Traps."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "early (small board) for a predictable target",
+    "stage": "Clan War Prep Runs / Gauntlet only"
+   },
+   "positioning": "n/a. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "Doubles one Death unit.",
+   "counters": [
+    "Random target on wide boards"
+   ],
+   "notes": "Safeguard (Dec_w1: Barrier to random ally) is the Heckle-line version - Barrier on a Heckle scaler. Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
+  },
+  {
+   "id": "spell-oaken-stinker",
+   "name": "Double Stink",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Oaken Edge",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Absolute Stinker",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Delirious Duo",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Oaken Edge (Dec_w1): 'Give Multistrike to a random ally.'",
+    "Multistrike Absolute Stinker attacks twice = 2 'Attack: Trigger a Heckle ability'."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "cast while Absolute Stinker is the only ally (random target); Duo at Tier 4",
+    "stage": "Clan War Prep Runs / Gauntlet only"
+   },
+   "positioning": "n/a. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "+1 self-Heckle per attack cycle.",
+   "counters": [
+    "Random target"
+   ],
+   "notes": "Dec_w1 rotation. Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
+  },
+  {
+   "id": "spell-staff-transfer",
+   "name": "Sacrificial Straggler",
+   "category": "spell",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Staff of Devotion",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Hedging Straggler",
+     "role": "carry"
+    },
+    {
+     "type": "spell",
+     "name": "Frost Purse",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Staff of Devotion (Dec_w1): 'Sacrifice a unit, then give its stats to a random ally.'",
+    "Sacrifice a stat-banked Hedging Straggler or Jeering Heckler; Frost Purse then pays 2 Coins per sacrifice."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turn 8+",
+    "stage": "Clan War Prep Runs / Gauntlet only"
+   },
+   "positioning": "n/a. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "Moves permanent stats onto your carry + 2 Coins.",
+   "counters": [
+    "Random ally"
+   ],
+   "notes": "Dec_w1 rotation. Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
+  },
+  {
+   "id": "eco-convoy-cards",
+   "name": "Convoy Card Mill",
+   "category": "economy",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Ruinous Convoy",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Booker Bjorn",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Ruinous Convoy dies every combat (Taunt, 7/3): 'Summon and get a different Goblin with a Death ability' = a free card in hand each fight.",
+    "Booker Bjorn behind it: 'Ongoing: The ally in front of me triggers its Death abilities twice in combat.'"
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 6+ (Convoy T4)",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Convoy slot 1, Booker Bjorn slot 4. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "1-2 free Goblin cards per combat (3-6 Coins of value) + summons on board.",
+   "counters": [
+    "Full hand (6) destroys extra cards"
+   ],
+   "notes": "Scrapkin Convoy (Rare budget) only 'gets'; Wheezing (Epic) summons and gets any Goblin. Surplus Goblins can be played and sold for 1 Coin each; hand limit is 6 (extra cards are destroyed)."
+  },
+  {
+   "id": "eco-tap-in",
+   "name": "Tap-In Tips",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Tap-In Scavenger",
+     "role": "economy"
+    },
+    {
+     "type": "keyword",
+     "name": "Heckle",
+     "role": "keyword"
+    }
+   ],
+   "howItWorks": [
+    "Tap-In Scavenger: 'Heckle(1): Gain 1 Coin next turn. (2 left!)'",
+    "Two enemy attacks while it lives = +2 Coins next turn (golden: +4)."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 3-7",
+    "stage": "Group Stage"
+   },
+   "positioning": "Back row so it lives 2 enemy attacks. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "+2 Coins/turn from a Tier-2 unit (pays back its 3-Coin cost in 2 turns).",
+   "counters": [
+    "Dies before 2 enemy attacks"
+   ],
+   "notes": "Takes the Scavenger slot (no Scheming Scavenger). Whether '(2 left!)' refreshes every combat is not stated - the counter display in game tells you."
+  },
+  {
+   "id": "eco-turf-rigger",
+   "name": "Turf Flip",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Turf-Tampering Rigger",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Nasty Heckler",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Turf-Tampering Rigger: 'Sell: Gain (0) extra Coins. Ongoing: Increase by 1 after an ally triggers a Heckle ability, up to 4.'",
+    "One combat with 4 ally Heckles (any Heckler + 4 enemy attacks) maxes it; sell for 1 + 4 = 5 Coins, rebuy a fresh copy for 3."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "turns 2-6",
+    "stage": "Group Stage"
+   },
+   "positioning": "Back row. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "+2 net Coins per sell/rebuy cycle (golden: up to +8 extra = 9 Coins).",
+   "counters": [
+    "Takes the Rigger slot (no Smug Rigger)"
+   ],
+   "notes": "In Clan War Prep Runs / Gauntlet only, combine with the Frost Purse dealer spell on the sell turn."
+  },
+  {
+   "id": "eco-haggler-discount",
+   "name": "Haggle Loop",
+   "category": "economy",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Gummed-Up Haggler",
+     "role": "economy"
+    },
+    {
+     "type": "spell",
+     "name": "Rebounding Trinket",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Gummed-Up Haggler: 'Play: Give +1/+1 to the next unit you buy. It costs 1 less.'",
+    "Rebounding Trinket (Dec_w1): 'Return an ally to your hand.' - replay it for another discount."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 3-6",
+    "stage": "Clan War Prep Runs / Gauntlet only"
+   },
+   "positioning": "n/a. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "Each Play = next unit costs 1 less and gets +1/+1. The Haggler itself costs 3 and sells for 1, so one Play is net -1 Coin (you are buying +1/+1 and a body); every Rebounding Trinket replay adds another 1-Coin discount and +1/+1 for free.",
+   "counters": [
+    "Low impact late"
+   ],
+   "notes": "Desperate Haggler is the flat +1 Coin version; Caged Haggler gives a Tier-2+ Goblin (+2/+2) - 2 units for 3 Coins, once. Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
+  },
+  {
+   "id": "eco-frost-purse-sell",
+   "name": "Frost Purse Flip",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Frost Purse",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Turf-Tampering Rigger",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Hedging Straggler",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Frost Purse (Dec_w1): 'Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.'",
+    "On a pivot turn sell Turf-Tampering Rigger (+4 extra), Hedging Straggler (stats to an ally), spare Convoy cards, then cast."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "pivot turn (Tier 4->5)",
+    "stage": "Clan War Prep Runs / Gauntlet only"
+   },
+   "positioning": "n/a. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "4 sells = +4 Coins on top of the sell value.",
+   "counters": [
+    "Spell rotates"
+   ],
+   "notes": "Dec_w1 rotation. Yule Express (Dec_w1) fills your hand with Coin Spells for a faction without Brews/Treasures/Focus/Augments - Goblins have none of those (our reading). Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
+  },
+  {
+   "id": "golden-rampant-ref",
+   "name": "Golden Referee",
+   "category": "golden",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Rampant-Ref Dodo",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Delirious Duo",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "After-You Straggler",
+     "role": "payoff"
+    },
+    {
+     "type": "hero",
+     "name": "Rorik Goldvein",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Base Rampant-Ref Dodo: 'Heckle(1): Trigger different allies' Heckle abilities and give your units +8/+4 permanently. (3 left!)'. Golden: same text with '(6 left!)'.",
+    "Six enemy attacks each re-fire every other Heckle unit and add +8/+4 permanently; with Delirious Duo + After-You Straggler alive each cascade adds another +6/+3 to your units and +3/+1 to allies.",
+    "Rorik Goldvein makes it golden from 2 copies instead of 3 - the cheapest route to the 6-use version."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 10+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Rampant-Ref Dodo slot 4 (shielded by slot 1). Heckle units it re-fires in slots 5-6 and behind Taunt bodies. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "Dodo alone: +48/+24 permanent to every unit per combat (vs +24/+12 base). With Duo + Straggler: 6 cascades x (+6/+3 and +3/+1) = +54/+24 more to allies.",
+   "counters": [
+    "Dodo killed before 6 enemy attacks (Flying, ability damage)",
+    "Few enemy attackers"
+   ],
+   "notes": "Without Rorik, deploying the golden also gives the Triple Reward Discover (shop tier +1)."
+  },
+  {
+   "id": "golden-smug-rigger",
+   "name": "Golden Rigging",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Smug Rigger",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Apex Dodo",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Crash-Course Outrider",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Golden Smug Rigger: 'Kickstart: Summon 2 Tumbler Traps and give them Revive.' (base: 1).",
+    "4 Trap lives from a Tier-1 card: 4 enemy attacks soaked, 4 Goblin deaths for Crash-Course Outrider's '(Died)' counter and Bone-Rattling Madcap, 4 Tumbler Trap Death pings that each 'improve this by 2 DMG everywhere'.",
+    "With Apex Dodo in an earlier slot the first of the two Traps also gets double Dodo DMG + Revive."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "golden Rigger turns 2-5 (Tier 1-2), keep it to the end; Apex Dodo/Outrider at Tier 5",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Back-row Kickstart slot (5 or 6) after Apex Dodo; keep 2 slots empty at Kickstart or the second Trap fizzles. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "+4 Goblin deaths per combat -> +28/+28 to Crash-Course Outrider and +12/+12 to allies at End Turn.",
+   "counters": [
+    "Board space",
+    "Cleave/Overwhelm killing two Traps per swing"
+   ],
+   "notes": "Deploying the golden at Tier 1-2 also yields a Discover one tier above your shop (official merge rule) - an early tempo spike. Budget: golden Baiting Rigger (2 Traps + your units +1 DMG)."
+  },
+  {
+   "id": "golden-protective-pranksters",
+   "name": "Golden Bodyguard",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Protective Pranksters",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Batter-Bruised Sweeper",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Rampant-Ref Dodo",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Golden Protective Pranksters: 'Taunt. Death: Summon a Golden Batter-Bruised Sweeper and give it Revive and Barrier.' (base: Sweeper with Barrier only).",
+    "Golden Sweeper: 'Heckle(1): Give an ally +20 DMG permanently. Ongoing: When an ally Goblin would take damage, I take it instead.' Barrier absorbs one redirected hit, Revive gives a second life, so it sees roughly 3 enemy attacks.",
+    "Rampant-Ref Dodo re-fires the Sweeper's Heckle on its cascades."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 10+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Pranksters in a front slot (Taunt, 14/20 golden body) so it dies mid-fight with allies still alive to receive +20 DMG. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "About +60 permanent DMG spread over allies per combat (+20 per Sweeper Heckle), plus the Sweeper soaking damage aimed at your Goblins.",
+   "counters": [
+    "Ability or splash damage popping Barrier without an enemy attack",
+    "Pranksters surviving the whole fight (no Sweeper)"
+   ],
+   "notes": "'An ally' is not chosen - it may land on a Trap token (lost after combat). Budget: Flinching Pranksters (Sweeper, no Barrier)."
+  },
+  {
+   "id": "golden-scheming-scavenger",
+   "name": "Golden Tumblers",
+   "category": "golden",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Scheming Scavenger",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Bone-Rattling Madcap",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Golden Scheming Scavenger: 'Death: Summon 2 Golden Tumbler Traps and give them +6 DMG.'",
+    "Golden Tumbler Trap: 'Death: Deal 2 DMG to an enemy and improve this by 4 DMG everywhere.' - double the escalation rate of a normal Tumbler Trap.",
+    "Every Trap death also fires Bone-Rattling Madcap (+4 DMG to Goblins everywhere)."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "golden Scavenger turns 4-7; Madcap at Tier 3",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Front row (it should die). Madcap behind it. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "3 Goblin deaths per Scavenger (+12 DMG to all Goblins with Madcap) and +8 to future Tumbler Trap Death damage per fight.",
+   "counters": [
+    "Multi-target damage (still feeds the death counters)"
+   ],
+   "notes": "Calculated Scavenger golden: 2 Golden Tumbler Traps without the +6 DMG (Epic budget)."
+  },
+  {
+   "id": "golden-glowcap-reverie",
+   "name": "Golden Reverie",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Glowcap Reverie",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Frothing Guzzler",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Megashroom Meltdown",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Base Glowcap Reverie: 'Start Turn: Give me half the stats of a random enemy that received Poisoned last combat.' Golden: 'Give me the stats of ...' (full stats).",
+    "Frothing Guzzler Poisons the strongest enemy at Kickstart; Start Turn gains are permanent (Recruit Phase).",
+    "Megashroom Meltdown adds more Poisoned enemies - which widens the 'random' pick, so drop it if you want only the strongest enemy."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Reverie turn 8+ (Tier 4); Meltdown optional at Tier 5",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Back row (slot 5/6). Start Turn fires in the Recruit Phase, so it does not need to survive the combat; it only needs a Poisoned enemy from that combat. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "+ the full DMG/HP of an enemy carry every turn (e.g. +80/+80 vs an 80/80 carry).",
+   "counters": [
+    "Low-stat enemy boards",
+    "Multiple Poisoned enemies make the pick random"
+   ],
+   "notes": "Shares the Glowcap slot with Glowcap Cherisher (gives it to the ally on its left) and Halfback Glowcap (Heckle carry)."
+  },
+  {
+   "id": "golden-absolute-stinker",
+   "name": "Twice the Stink",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Absolute Stinker",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Delirious Duo",
+     "role": "payoff"
+    },
+    {
+     "type": "hero",
+     "name": "Ritualist Riona",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Golden Absolute Stinker: 'Attack and Death: Trigger a Heckle ability (twice).'",
+    "Each attack and the death fire Delirious Duo's Heckle twice; Riona's Kickstart (attack, Cursed death, Revive) adds a full extra attack + death."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "golden Stinker turn 4+ (Tier 2); Duo at Tier 4",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Slot 1 so it attacks first. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "4 Heckle triggers per combat without enemy attacks (8 with Riona) = up to +48/+24 permanent to your units with Delirious Duo.",
+   "counters": [
+    "Killed before attacking (only the Death half fires)"
+   ],
+   "notes": "Golden Tier-2 deploy gives a Tier-3 Discover early."
+  },
+  {
+   "id": "golden-delirious-duo",
+   "name": "Golden Delirium",
+   "category": "golden",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Delirious Duo",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Overhead Outrider",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Golden Delirious Duo: 'Heckle(1): Give your units +12/+6 permanently.' (base +6/+3).",
+    "No use limit: every enemy attack while it lives is +12/+6 to the whole board, forever."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "golden Duo turn 8+ (Tier 4); Overhead Outrider at Tier 5",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Duo in slot 6 behind a Taunt unit in slot 3 (Vyper Shroom target); Overhead Outrider anywhere - it pays at End Turn from 'last combat'. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "6 enemy attacks = +72/+36 permanent to every unit per combat.",
+   "counters": [
+    "Flying / back-row damage"
+   ],
+   "notes": "The highest-priority golden for any Heckle loadout."
+  },
+  {
+   "id": "neutral-double-trouble-traps",
+   "name": "Double-Tap Traps",
+   "category": "neutral",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Double-Trouble Bjorn",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Scheming Scavenger",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Prize-Winning Shroomer",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Holy Diver Straggler",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Double-Trouble Bjorn (Jingle Jack): 'Ongoing: Your Death abilities trigger twice in combat. (5 left!)'",
+    "Scheming Scavenger -> 4 Tumbler Traps at +3 DMG instead of 2; Prize-Winning Shroomer -> 2 Taunt Toxic Traps; Holy Diver -> +12 DMG to Goblins everywhere.",
+    "Each Tumbler Trap death pings and improves itself twice (+4 per death instead of +2)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Bjorn (12/4) in the back row - it must be alive for the Ongoing. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "The first 5 Death triggers each combat happen twice: roughly doubles the Trap wall (e.g. 2 extra Toxic/Tumbler Traps + 2 extra pings).",
+   "counters": [
+    "Killing Bjorn (4 HP) early",
+    "Uses cap at 5 (golden: 'three times', 5 uses)"
+   ],
+   "notes": "Faction powered: Fiddle (Goblin Trap/Death line). Bjorn is Neutral, so it does not count as a Goblin for Requiem or Outrider '(Died)' counters."
+  },
+  {
+   "id": "neutral-booker-shroomer",
+   "name": "Booker's Front",
+   "category": "neutral",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Booker Bjorn",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Prize-Winning Shroomer",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Ruinous Convoy",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Booker Bjorn: 'Ongoing: The ally in front of me triggers its Death abilities twice in combat. (5 left!)' Golden: 'Allies in the front row trigger their Death abilities twice in combat.'",
+    "Slot 1 Prize-Winning Shroomer / slot 4 Booker: 2 Taunt Toxic Traps per death. Or Ruinous Convoy in front: 2 summons and 2 cards."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Death unit slot 1-3, Booker directly behind it (slot 4-6 in the same column) - Booker is then shielded by the unit it boosts until it dies. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "Doubles one front Death unit (golden: the whole front row).",
+   "counters": [
+    "Front unit replaced by a summon (the Trap in that slot also benefits if it has Death)"
+   ],
+   "notes": "Faction powered: Fiddle. Same slot as Double-Trouble Bjorn - pick one."
+  },
+  {
+   "id": "neutral-vengeful-shakka-kickstart",
+   "name": "Encore Kickstart",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Vengeful Shakka",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Apex Dodo",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Smug Rigger",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Vengeful Shakka: 'Kickstart: Steal Taunt from all enemy units. Death: In combat trigger an ally's Kickstart ability. (1 left!)'",
+    "Kickstart steal: enemy Taunts move to Shakka, so your attackers can hit the enemy back row/carries freely and the enemy's attacks are drawn to Shakka (10/7). It does NOT create extra enemy attacks. Death (once): re-fire an ally's Kickstart - ideally Apex Dodo (another doubled-DMG Revive Goblin) or Smug Rigger (another Reviving Trap); the ally is not chosen, so run few Kickstart units."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 9+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Front row (10/7 body, gains Taunt). Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "A second Apex buff or Reviving Trap mid-combat.",
+   "counters": [
+    "'An ally's Kickstart' is not chosen"
+   ],
+   "notes": "Faction powered: Fiddle Kickstart line (Apex Dodo, Riggers, Frontman Straggler, Megashroom Fumes/Encore). Neutral body: not a Goblin for Requiem/Outrider counts."
+  },
+  {
+   "id": "neutral-well-balanced-heckle",
+   "name": "Joke Magnet",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Well-Balanced Joke",
+     "role": "protection"
+    },
+    {
+     "type": "unit",
+     "name": "Delirious Duo",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Well-Balanced Joke: 'Taunt. Ongoing: When I would take damage, deal it to a random enemy instead. (1 left!)' (golden 2).",
+    "The enemy attack still happens, so every Heckle(1) fires, and the hit is reflected."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turn 6+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Front row (Taunt draws the attack). Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "1-2 free Heckle cycles + the attacker's DMG dealt to a random enemy.",
+   "counters": [
+    "Limited uses"
+   ],
+   "notes": "Faction powered: Fiddle Heckle line."
+  },
+  {
+   "id": "neutral-charging-unity",
+   "name": "Unity Revive",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Charging Unity",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Holy Diver Straggler",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Charging Unity: 'Taunt. Kickstart: Give the ally to my left Revive.' Golden: 'Give allies in my row Revive.'",
+    "Holy Diver in slot 1, Unity in slot 2: Holy Diver dies twice = +12 DMG to Goblins everywhere plus Requiem."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turn 6+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Death unit slot 1, Unity slot 2 (Taunt 6/6 front). Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "One (golden: up to 2 more) extra Death trigger per combat.",
+   "counters": [
+    "Neutral body takes a Goblin slot (Requiem target pool smaller)"
+   ],
+   "notes": "Faction powered: Fiddle Death line."
+  },
+  {
+   "id": "neutral-honest-fellow-heckle",
+   "name": "Honest Punching Bag",
+   "category": "neutral",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Honest Fellow",
+     "role": "protection"
+    },
+    {
+     "type": "unit",
+     "name": "Nasty Heckler",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Honest Fellow: 'Taunt. Barrier. Kickstart: Gain +2/+2 for each different faction on the board.' Barrier + Taunt soaks at least 2 enemy attacks on Tier 1.",
+    "Each soaked attack = 1 trigger per Heckle unit."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "turns 1-4",
+    "stage": "Group Stage"
+   },
+   "positioning": "Front row. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "Early Heckle cycles while the Heckler sits behind it.",
+   "counters": [
+    "Splash damage"
+   ],
+   "notes": "Faction powered: Fiddle early Heckle."
+  },
+  {
+   "id": "neutral-hoarder-death",
+   "name": "Hoarder's Wall",
+   "category": "neutral",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Progressive Hoarder",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Booker Bjorn",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Progressive Hoarder: 'Sell: Get (1) extra Coins. Death: Improve my Sell ability by 1 Coin.'",
+    "Put it in the front row so it dies most fights; Booker Bjorn (Tier 5) directly behind it doubles each improvement."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Hoarder from turn 3 (Tier 2); Booker Bjorn only at Tier 5",
+    "stage": "Group Stage"
+   },
+   "positioning": "Front row. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "+1 sell value per combat (+2 with Booker); sell for 4-6 Coins at your pivot turn.",
+   "counters": [
+    "Slow"
+   ],
+   "notes": "Faction powered: Fiddle economy."
+  },
+  {
+   "id": "romping-dodo-trap-pump",
+   "name": "Trap Pep Rally",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Romping Dodo",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Junkpiled Sapper",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Scheming Scavenger",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Romping Dodo: 'Death: Give +8 DMG to your traps everywhere until next turn. Repeat for each Goblin that died last combat.' Traps count as Goblins, so a Trap-heavy previous fight sets a big multiplier.",
+    "Junkpiled Sapper ('Attack: Summon 2 Tumbler Traps and give them Taunt') and Scheming Scavenger ('Death: Summon 2 Tumbler Traps and give them +3 DMG') make sure Traps are standing when the Dodo dies.",
+    "Each buffed Trap swings with that DMG, and a big Trap can become 'your strongest Goblin' for Flinger Trap's 'deals half its DMG to an enemy'."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+ (Sapper/Scavenger from Tier 2-3)",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Romping Dodo in the FRONT row (slot 1-2) so it dies mid-fight while Traps are on board; Junkpiled Sapper slot 1 or 3 to start summoning early; keep 1-2 slots open. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "+8 DMG per Goblin that died last combat to every Trap: after a 6-death fight, +48 DMG on each Trap for the rest of that combat (golden +16 per death).",
+   "counters": [
+    "Short previous fight (low '(Died)' counter)",
+    "Cleave/splash killing the 1-HP Traps before they attack"
+   ],
+   "notes": "Distracted Dodo (Rare budget) counts Goblin allies instead (+5 each); Unbothered Dodo gives half its own DMG and has Taunt. All three share the Dodo slot with Apex/Rampant-Ref."
+  },
+  {
+   "id": "fumes-gourmet-double-tap",
+   "name": "Pre-Seasoned",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Megashroom Fumes",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Madcap Gourmet",
+     "role": "payoff"
+    },
+    {
+     "type": "keyword",
+     "name": "Poisoned",
+     "role": "keyword"
+    }
+   ],
+   "howItWorks": [
+    "Megashroom Fumes: 'Kickstart and Death: Give Poisoned to 2 enemies.' Two enemies are Poisoned before the first attack.",
+    "Madcap Gourmet: 'Attack: Give Poisoned to my target. If it already had Poisoned, then deal my DMG to it.' Hitting a pre-Poisoned target adds its DMG as ability damage before the swing.",
+    "Poisoned: 'After this unit is damaged, it takes DMG equal to the total DMG it received this combat' - each of those hits then recoils for the running total (cannot kill)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Gourmet at Tier 3; Fumes at Tier 5",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Megashroom Fumes (4/12) front as a sponge so its Death re-Poisons 2 more; Madcap Gourmet in slot 1-3 so it attacks early, while targets are already Poisoned. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "Gourmet's attacks deal roughly double its DMG (ability hit + swing) into Poisoned targets, each hit followed by Poisoned recoil; golden Gourmet deals the bonus 'twice'.",
+   "counters": [
+    "Barrier on the target (the first hit is ignored)",
+    "Gourmet's target is random among legal targets - it may pick an unpoisoned one (then it just Poisons it)"
+   ],
+   "notes": "Encore Megashroom (same slot) also has 'Kickstart: Give Poisoned to 2 enemies' plus Requiem. Madcap Enjoyer ('Give Poisoned to my target, then deal my DMG to it') does the bonus hit unconditionally and needs no pre-Poison."
+  },
+  {
+   "id": "hero-orin-spork",
+   "name": "Free Death Dig",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Count Orin",
+     "role": "economy"
+    },
+    {
+     "type": "relic",
+     "name": "Makeshift Spork",
+     "role": "economy",
+     "id": "Relic_SK_4_1"
+    },
+    {
+     "type": "unit",
+     "name": "Prize-Winning Shroomer",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Count Orin: 'After the first time you buy a unit this turn, your next Refresh costs 0.'",
+    "Makeshift Spork (Dec, T2): 'Your first Refresh each turn only contain units with Death abilities.'",
+    "Buy first, then make the free refresh: it is both your first refresh (Death units only) and costs 0 - a free targeted dig for Shroomer/Scavenger/Holy Diver copies every turn."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "Spork at Tier 2 (turn 3); Shroomer copies from Tier 3",
+    "stage": "Group Stage"
+   },
+   "positioning": "n/a (shop-phase combo).",
+   "payoff": "1 Coin saved per turn plus a Death-only shop each turn = faster goldens of the Death line.",
+   "counters": [
+    "Heckle builds (few Death units) waste the filtered roll"
+   ],
+   "notes": "Hero slot pick for Trap/Requiem lineups. Makeshift Spork version with this text is the Dec rotation one (Relic_Seasonal_Dec)."
+  },
+  {
+   "id": "neutral-bloodbound-diver",
+   "name": "Bloodbound Understudy",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Bloodbound Bjorn",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Holy Diver Straggler",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Bloodbound Bjorn (Jingle Jack): 'Kickstart: If the ally on my left has a Death ability, transform into a plain copy of it.' Golden: 'a plain Golden copy'.",
+    "Holy Diver Straggler to its left: Bjorn becomes a second Holy Diver ('Requiem. Death: Give Goblins everywhere +6 DMG') - now a Goblin, so it counts for Requiem and the Outriders' '(Died)' counters.",
+    "Works the same with Prize-Winning Shroomer (a second Taunt + Toxic Trap) or Groupie Sapper (+4/+4 to your units on death)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Death unit in slot 1, Bjorn in slot 2 (or slot 4 left of slot 5) - 'the ally on my left' means the lower slot in the same row. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "payoff": "Doubles one Death unit's output per combat (e.g. +12 DMG to Goblins everywhere instead of +6 from two Holy Divers dying).",
+   "counters": [
+    "No Death unit on its left at Kickstart (it stays a 12/4 Neutral)",
+    "'Plain copy' loses the left unit's permanent stat gains"
+   ],
+   "notes": "Faction powered: Fiddle Death/Requiem line. Same Jingle Jack slot as Double-Trouble Bjorn and Booker Bjorn - pick one."
+  }
+ ],
+ "economy": {
+  "summary": "Fiddle's 'max profit' is card advantage and Coins from things that happen anyway: Heckles (Tap-In Scavenger, Turf-Tampering Rigger), Goblin deaths (Ruinous/Wheezing Convoy cards, Zephytos Stormscale) and cheap goldens (Rorik Goldvein + Arcane Alchemist). Every unit costs 3 and sells for 1, a refresh costs 1, so a free card is worth 3 Coins and a +2 Coin turn is two extra refreshes.",
+  "loop": [
+   "Turn 1 (3 Coins): buy Smug Rigger or Nasty Heckler (Tier 1 engine piece); Turf-Tampering Rigger instead if you plan a Heckle economy start.",
+   "Turns 2-3: upgrade to Tier 2 when the cost falls; take Makeshift Spork (Dec T2) for Death lines. Buy Tap-In Scavenger or a Haggler (Gummed-Up/Desperate Haggler refunds 1 Coin).",
+   "Turns 3-5: sell Turf-Tampering Rigger once it shows +4 (5 Coins back), rebuy a fresh copy if the Heckle engine continues; Tap-In Scavenger pays +2 next turn.",
+   "Tier 3 (turns 5-6): Training Cap (Dec T3) for a free copy toward a golden; Prize-Winning Shroomer / Holy Diver / Hedging Straggler.",
+   "Tier 4: Ruinous Convoy in slot 1 every fight = a free Death-Goblin card per combat; in Clan War Prep Runs / Gauntlet, the Triggered Demise dealer spell on it in the shop = another.",
+   "Tier 4->5 pivot turn: sell the economy units (Turf Rigger, Tap-In, Hedging Straggler for its stats, spare Convoy cards), cast the Frost Purse dealer spell if you drew it (Clan War Prep Runs / Gauntlet only), buy the Tier-5 Dodo/Outrider.",
+   "Late: Arcane Alchemist refills Coins on the first golden you play each turn ('1 left this turn!') (Rorik makes them from 2 copies) - play goldens before refreshing."
+  ],
+  "bestCoinCards": [
+   "Ruinous Convoy",
+   "Wheezing Convoy",
+   "Tap-In Scavenger",
+   "Turf-Tampering Rigger",
+   "Desperate Haggler",
+   "Gummed-Up Haggler",
+   "Caged Haggler"
+  ],
+  "refreshTips": [
+   "Makeshift Spork (Dec T2): your first refresh each turn shows only Death units - in Trap/Requiem builds always make that first 1-Coin refresh.",
+   "Count Orin: after your first buy each turn, the next refresh is free - buy first, then roll.",
+   "Freeze a shop with a second copy of Smug Rigger / Delirious Duo / Rampant-Ref Dodo when running Rorik Goldvein (2 copies = golden).",
+   "Heckle units are scattered across 9 slots; in a Heckle build do not roll for Death-only shops (skip Makeshift Spork, take Training Cap/Vyper Shroom).",
+   "Clan War Prep Runs / Gauntlet only: the Spyglass / Arcane Contract dealer spells (Dec_w1) give a unit of your shop tier / most common faction - effectively a free buy toward goldens."
+  ],
+  "upgradeTiming": "Tier 2 by turn 2-3 (Stinker/Scavenger/Haggler + a Dec T2 relic); Tier 3 by turn 5 (Shroomer/Straggler/Sapper are the core bodies of every plan); Tier 4 when you can buy Delirious Duo or Ruinous Convoy the same turn (turn 7); Tier 5 once the Heckle or Trap front is stable (turn 8-9) - the Dodo and Outrider are the finishers. With Rorik Goldvein upgrades cost 1 more: delay each upgrade one turn and spend the Coins on 2-copy goldens instead."
+ },
+ "goldenPriorities": [
+  {
+   "name": "Delirious Duo",
+   "why": "'Heckle(1): Give your units +12/+6 permanently.' Doubles the strongest uncapped Heckle payoff."
+  },
+  {
+   "name": "Rampant-Ref Dodo",
+   "why": "'(6 left!)' instead of 3: six Heckle cascades and +48/+24 permanent per combat."
+  },
+  {
+   "name": "Smug Rigger",
+   "why": "'Kickstart: Summon 2 Tumbler Traps and give them Revive.' 4 Trap lives from a Tier-1 card; early golden also gives a Tier-2/3 Discover."
+  },
+  {
+   "name": "Prize-Winning Shroomer",
+   "why": "'Taunt. Death: Summon a Toxic Trap, then give it Revive, Taunt and half my DMG.' - the Toxic Trap gains Revive; the Naughty Spanker slot-1 target."
+  },
+  {
+   "name": "Absolute Stinker",
+   "why": "'Attack and Death: Trigger a Heckle ability (twice).' Four self-made Heckles per combat."
+  },
+  {
+   "name": "Apex Dodo",
+   "why": "'Give triple my DMG and Revive to the next Goblin you summon' (vs double) - and golden stats 20/10 mean 60 DMG on the Trap."
+  },
+  {
+   "name": "Overhead Outrider",
+   "why": "'+18/+2 for every Heckle triggered last combat' - double the End Turn payout."
+  },
+  {
+   "name": "Glowcap Reverie",
+   "why": "'Give me the stats of a random enemy that received Poisoned last combat' - full stats instead of half, every turn."
+  },
+  {
+   "name": "Protective Pranksters",
+   "why": "'Summon a Golden Batter-Bruised Sweeper and give it Revive and Barrier' - Sweeper Heckles for +20 DMG permanently and survives longer."
+  },
+  {
+   "name": "Holy Diver Straggler",
+   "why": "'Death: Give Goblins everywhere +12 DMG.' - every Requiem relay step (and, in Clan War Prep Runs / Gauntlet, every Triggered Demise dealer-spell cast) doubles."
+  }
+ ],
+ "gamePlans": [
+  {
+   "name": "Heckle Storm (Rampant-Ref + Overhead)",
+   "opener": "Nasty Heckler or Tossed Heckler turn 1; Absolute Stinker and a Revive body (Smug Rigger) plus Tap-In Scavenger for coins at Tier 2. Riona every turn on Absolute Stinker. Accept early losses - Heckle stats are permanent.",
+   "midgame": "Tier 3: After-You Straggler (allies +3/+1 permanently per enemy attack), Grooming Shroomer for Taunt, Euphoric Sapper. Tier 4: Delirious Duo in slot 5 behind the Taunt; Halfback Glowcap. Training Cap (T3) / Vyper Shroom (T4).",
+   "endgame": "Tier 5: Rampant-Ref Dodo slot 4, Delirious Duo slot 6 (Vyper Shroom), Overhead Outrider anywhere (End Turn, no need to survive), Megashroom Meltdown or Protective Pranksters as the Taunt front. Golden Duo/Dodo via Rorik. Overhead alone pays +9/+1 per Heckle last combat, so 10+ Heckles is already +90/+10 to every unit per turn.",
+   "keyPieces": [
+    "Delirious Duo",
+    "Rampant-Ref Dodo",
+    "Overhead Outrider",
+    "Absolute Stinker",
+    "After-You Straggler",
+    "Nasty Heckler",
+    "Halfback Glowcap",
+    "Grooming Shroomer"
+   ],
+   "heroes": [
+    "Ritualist Riona",
+    "Rorik Goldvein",
+    "Borka Whitefang",
+    "Barbarian Jordani",
+    "Arcane Alchemist"
+   ],
+   "relics": [
+    "Makeshift Spork#Relic_SK_4_1",
+    "Training Cap",
+    "Vyper Shroom",
+    "Naughty Spanker#Relic_SK_4_4"
+   ],
+   "loadout": [
+    {
+     "card": "Nasty Heckler",
+     "budget": "Jeering Heckler",
+     "why": "uncapped +2 DMG to 2 allies permanently per enemy attack"
+    },
+    {
+     "card": "Frothing Guzzler",
+     "budget": "Wobbly Guzzler",
+     "why": "Poisons the enemy carry; filler in this plan"
+    },
+    {
+     "card": "Smug Rigger",
+     "budget": "Baiting Rigger",
+     "why": "Reviving Trap = 2 enemy attacks absorbed (Turf-Tampering Rigger if you want the coin loop)"
+    },
+    {
+     "card": "Dangler Surprise",
+     "budget": "Scorching Dangler",
+     "why": "4 DMG per Heckle"
+    },
+    {
+     "card": "Caged Haggler",
+     "budget": "Gummed-Up Haggler",
+     "why": "tempo: 2 Goblins for 3 Coins"
+    },
+    {
+     "card": "Absolute Stinker",
+     "why": "self-triggered Heckles on Attack and Death"
+    },
+    {
+     "card": "Tap-In Scavenger",
+     "budget": "Reckless Scavenger",
+     "why": "+2 Coins/turn from Heckles"
+    },
+    {
+     "card": "Bone-Rattling Madcap",
+     "budget": "Madcap Gourmet",
+     "why": "Trap deaths = +4 DMG to Goblins"
+    },
+    {
+     "card": "After-You Straggler",
+     "budget": "Sock-Waving Straggler",
+     "why": "allies +3/+1 permanently per enemy attack"
+    },
+    {
+     "card": "Euphoric Sapper",
+     "budget": "Manic Sapper",
+     "why": "Taunt+Revive Trap absorbs 2 attacks"
+    },
+    {
+     "card": "Grooming Shroomer",
+     "budget": "Cultured Shroomer",
+     "why": "Taunt body + Taunt Toxic Trap"
+    },
+    {
+     "card": "Rampant-Ref Dodo",
+     "budget": "Flagrant Dodo",
+     "why": "cascades every other Heckle, +8/+4 permanent"
+    },
+    {
+     "card": "Delirious Duo",
+     "budget": "Unlicensed Duo",
+     "why": "+6/+3 permanently to your units per enemy attack"
+    },
+    {
+     "card": "Halfback Glowcap",
+     "why": "+3/+3 per Heckle this game; Revive at Heckle(4)"
+    },
+    {
+     "card": "Over-Cranked Trickster",
+     "budget": "Spring-Loaded Trickster",
+     "why": "Booby Trap forces an extra enemy attack"
+    },
+    {
+     "card": "Overhead Outrider",
+     "budget": "Chant-Charged Outrider",
+     "why": "+9/+1 permanent per Heckle last combat"
+    },
+    {
+     "card": "Megashroom Meltdown",
+     "budget": "Megashroom Mayhem",
+     "why": "4/12 Heckle body: Poison 2 + Goblins +2/+2 permanently"
+    },
+    {
+     "card": "Protective Pranksters",
+     "budget": "Flinching Pranksters",
+     "why": "Taunt 7/10 then a Heckling Sweeper"
+    },
+    {
+     "card": "Clean-Sheet Fumigator",
+     "budget": "Blistering Fumigator",
+     "why": "Barrier + forces attacks onto itself (2 uses)"
+    },
+    {
+     "card": "Ruinous Convoy",
+     "budget": "Wheezing Convoy",
+     "why": "Taunt front + free card"
+    }
+   ]
+  },
+  {
+   "name": "Apex Trap Wall",
+   "opener": "Smug Rigger turn 1 (golden it early with Rorik), Scheming Scavenger and Absolute Stinker/Boot-Slinging Stinker at Tier 2, Makeshift Spork (Dec T2) to dig Death units.",
+   "midgame": "Tier 3: Prize-Winning Shroomer (golden first), Euphoric Sapper, Bone-Rattling Madcap behind the Traps. Tier 4: Fumbling Duo (Death allies +8 DMG permanently per Heckle), Ruinous Convoy, Trickster Joyride.",
+   "endgame": "Tier 5: Apex Dodo slot 4 with Smug Rigger slot 5 (Baiting Rigger is as good here: Apex already gives Revive) (or Fumigator got Rhythm! in front for an immediate-attack summon), Crash-Course Outrider in the front row (its own death counts; End Turn pays regardless), Naughty Spanker on golden Shroomer in slot 1. In Clan War Prep Runs / Gauntlet, add the Jingle-Go-Round dealer spell if you draw it.",
+   "keyPieces": [
+    "Apex Dodo",
+    "Smug Rigger",
+    "Prize-Winning Shroomer",
+    "Euphoric Sapper",
+    "Scheming Scavenger",
+    "Crash-Course Outrider",
+    "Bone-Rattling Madcap",
+    "Double-Trouble Bjorn"
+   ],
+   "heroes": [
+    "Barbarian Jordani",
+    "Rorik Goldvein",
+    "Ritualist Riona",
+    "Zephytos Stormscale",
+    "Arcane Alchemist"
+   ],
+   "relics": [
+    "Makeshift Spork#Relic_SK_4_1",
+    "Training Cap",
+    "Vyper Shroom",
+    "Naughty Spanker#Relic_SK_4_4"
+   ],
+   "loadout": [
+    {
+     "card": "Tossed Heckler",
+     "budget": "Heckler Cheeks",
+     "why": "self + ally +1/+1 permanently; cheap early body"
+    },
+    {
+     "card": "Frothing Guzzler",
+     "budget": "Ladle-Licked Guzzler",
+     "why": "Kickstart Poison on the strongest enemy"
+    },
+    {
+     "card": "Smug Rigger",
+     "budget": "Baiting Rigger",
+     "why": "Apex Dodo's Reviving Trap"
+    },
+    {
+     "card": "Cornered Dangler",
+     "budget": "Tangled Dangler",
+     "why": "Death ping keeps Death density"
+    },
+    {
+     "card": "Caged Haggler",
+     "budget": "Desperate Haggler",
+     "why": "tempo"
+    },
+    {
+     "card": "Boot-Slinging Stinker",
+     "budget": "Second-Hand Stinker",
+     "why": "Attack and Death: 3 DMG + Poisoned"
+    },
+    {
+     "card": "Scheming Scavenger",
+     "budget": "Calculated Scavenger",
+     "why": "2 Tumbler Traps +3 DMG on death"
+    },
+    {
+     "card": "Bone-Rattling Madcap",
+     "why": "+4 DMG to Goblins per Trap death (no cheaper version has this Ongoing)"
+    },
+    {
+     "card": "Holy Diver Straggler",
+     "budget": "Frontman Straggler",
+     "why": "Death +6 DMG to Goblins everywhere"
+    },
+    {
+     "card": "Euphoric Sapper",
+     "budget": "Manic Sapper",
+     "why": "Taunt+Revive Trap"
+    },
+    {
+     "card": "Prize-Winning Shroomer",
+     "budget": "Grooming Shroomer",
+     "why": "Taunt + Toxic Trap with half its DMG; Spanker target"
+    },
+    {
+     "card": "Apex Dodo",
+     "budget": "Romping Dodo",
+     "why": "double DMG + Revive to the first Goblin summoned"
+    },
+    {
+     "card": "Fumbling Duo",
+     "budget": "Unlicensed Duo",
+     "why": "+8 DMG permanently to Death allies per Heckle"
+    },
+    {
+     "card": "Glowcap Cherisher",
+     "budget": "Glowcap Go-Getter",
+     "why": "feeds enemy stats to Apex Dodo on its left"
+    },
+    {
+     "card": "Trickster Joyride",
+     "budget": "Spring-Loaded Trickster",
+     "why": "Death: Booby Trap"
+    },
+    {
+     "card": "Crash-Course Outrider",
+     "budget": "Mayday Outrider",
+     "why": "+7/+7 me, +3/+3 allies per Goblin death"
+    },
+    {
+     "card": "Encore Megashroom",
+     "budget": "Opener Megashroom",
+     "why": "Requiem + Kickstart Poison 2"
+    },
+    {
+     "card": "Punting Pranksters",
+     "budget": "Airborne Pranksters",
+     "why": "destroys own Traps for extra Deaths and Flinger Traps"
+    },
+    {
+     "card": "Fumigator got Rhythm!",
+     "budget": "Blistering Fumigator",
+     "why": "summons a Death Goblin that attacks immediately"
+    },
+    {
+     "card": "Ruinous Convoy",
+     "budget": "Wheezing Convoy",
+     "why": "Taunt; summon AND get a Death Goblin"
+    }
+   ]
+  },
+  {
+   "name": "Requiem Relay",
+   "opener": "Smug Rigger / Nasty Heckler, Second-Hand or Absolute Stinker, Scheming Scavenger. Makeshift Spork at Tier 2.",
+   "midgame": "Tier 3: Holy Diver Straggler + Groupie Sapper in the front row, Bone-Rattling Madcap behind. In Clan War Prep Runs / Gauntlet only, the Triggered Demise dealer spell on Holy Diver in the shop is permanent +6 DMG to Goblins. Tier 4: Fumbling Duo, Ruinous Convoy, Up-to-Eleven Duo alternative.",
+   "endgame": "Tier 5: Fumigator got Rhythm!, Foolhardy Outrider, Spring-Loaded Pranksters (Attack: trigger an ally's Death), Encore Megashroom. Naughty Spanker on Holy Diver. Keep the board Goblin-only.",
+   "keyPieces": [
+    "Holy Diver Straggler",
+    "Groupie Sapper",
+    "Bone-Rattling Madcap",
+    "Fumigator got Rhythm!",
+    "Foolhardy Outrider",
+    "Spring-Loaded Pranksters",
+    "Encore Megashroom"
+   ],
+   "heroes": [
+    "Ritualist Riona",
+    "Barbarian Jordani",
+    "Rorik Goldvein",
+    "Houdini III",
+    "Zephytos Stormscale"
+   ],
+   "relics": [
+    "Makeshift Spork#Relic_SK_4_1",
+    "Training Cap",
+    "Vyper Shroom",
+    "Naughty Spanker#Relic_SK_4_4"
+   ],
+   "loadout": [
+    {
+     "card": "Nasty Heckler",
+     "budget": "Heckler Cheeks",
+     "why": "early permanent DMG"
+    },
+    {
+     "card": "Ladle-Licked Guzzler",
+     "budget": "Sludge Guzzler",
+     "why": "filler Poison"
+    },
+    {
+     "card": "Smug Rigger",
+     "budget": "Taunting Rigger",
+     "why": "Goblin body that dies twice"
+    },
+    {
+     "card": "Dangler Surprise",
+     "budget": "Cornered Dangler",
+     "why": "Heckle and Death ping"
+    },
+    {
+     "card": "Desperate Haggler",
+     "budget": "Suspended Haggler",
+     "why": "+1 Coin"
+    },
+    {
+     "card": "Second-Hand Stinker",
+     "budget": "Stinker",
+     "why": "Death: 3 DMG + Poisoned"
+    },
+    {
+     "card": "Scheming Scavenger",
+     "budget": "Scrapkin Scavenger",
+     "why": "Trap bodies for Requiem targets"
+    },
+    {
+     "card": "Bone-Rattling Madcap",
+     "budget": "Madcap Gourmet",
+     "why": "+4 DMG to Goblins per death"
+    },
+    {
+     "card": "Holy Diver Straggler",
+     "budget": "Frontman Straggler",
+     "why": "Requiem +6 DMG to Goblins everywhere"
+    },
+    {
+     "card": "Groupie Sapper",
+     "budget": "Manic Sapper",
+     "why": "Requiem +4/+4 to your units"
+    },
+    {
+     "card": "Prize-Winning Shroomer",
+     "budget": "Cultured Shroomer",
+     "why": "Taunt Toxic Traps"
+    },
+    {
+     "card": "Romping Dodo",
+     "budget": "Distracted Dodo",
+     "why": "Traps +8 DMG per Goblin died last combat"
+    },
+    {
+     "card": "Fumbling Duo",
+     "budget": "Experimental Duo",
+     "why": "Death allies +8 DMG permanently"
+    },
+    {
+     "card": "Halfback Glowcap",
+     "budget": "Glowcap Go-Getter",
+     "why": "flex carry"
+    },
+    {
+     "card": "Trickster Joyride",
+     "budget": "Spring-Loaded Trickster",
+     "why": "Death: Booby Trap"
+    },
+    {
+     "card": "Foolhardy Outrider",
+     "budget": "Mayday Outrider",
+     "why": "+6/+2 to Death allies per Goblin death"
+    },
+    {
+     "card": "Encore Megashroom",
+     "budget": "Opener Megashroom",
+     "why": "Requiem + half DMG on death"
+    },
+    {
+     "card": "Spring-Loaded Pranksters",
+     "budget": "Punting Pranksters",
+     "why": "Attack: trigger an ally's Death"
+    },
+    {
+     "card": "Fumigator got Rhythm!",
+     "budget": "Blistering Fumigator",
+     "why": "Requiem summon chain"
+    },
+    {
+     "card": "Ruinous Convoy",
+     "budget": "Scrapkin Convoy",
+     "why": "Taunt; free Death Goblins"
+    }
+   ]
+  },
+  {
+   "name": "Poison Siphon",
+   "opener": "Frothing Guzzler turn 1 (Poisons the strongest enemy every fight), Boot-Slinging Stinker, Tap-In Scavenger.",
+   "midgame": "Tier 3: Madcap Enjoyer (Poison + my DMG to target), Prize-Winning Shroomer (Toxic Traps Poison on death). Tier 4: Glowcap Reverie or Cherisher (half the Poisoned enemy's stats each Start Turn).",
+   "endgame": "Tier 5: Apex Dodo left of Glowcap Cherisher so the stolen DMG is doubled onto the Trap, or golden Glowcap Reverie; Megashroom Meltdown, Frantic Fumigator.",
+   "keyPieces": [
+    "Frothing Guzzler",
+    "Glowcap Cherisher",
+    "Apex Dodo",
+    "Madcap Enjoyer",
+    "Megashroom Meltdown",
+    "Boot-Slinging Stinker"
+   ],
+   "heroes": [
+    "Barbarian Jordani",
+    "Rorik Goldvein",
+    "Ritualist Riona",
+    "Count Orin",
+    "Borka Whitefang"
+   ],
+   "relics": [
+    "Makeshift Spork#Relic_SK_4_1",
+    "Training Cap",
+    "Vyper Shroom",
+    "Naughty Spanker#Relic_SK_4_4"
+   ],
+   "loadout": [
+    {
+     "card": "Tossed Heckler",
+     "budget": "Heckler Cheeks",
+     "why": "early stats"
+    },
+    {
+     "card": "Frothing Guzzler",
+     "budget": "Wobbly Guzzler",
+     "why": "Poisons the strongest enemy at Kickstart"
+    },
+    {
+     "card": "Smug Rigger",
+     "budget": "Roped Rigger",
+     "why": "Trap body"
+    },
+    {
+     "card": "Scorching Dangler",
+     "budget": "Tangled Dangler",
+     "why": "pings add Poisoned recoil"
+    },
+    {
+     "card": "Gummed-Up Haggler",
+     "budget": "Suspended Haggler",
+     "why": "discount + stats"
+    },
+    {
+     "card": "Boot-Slinging Stinker",
+     "budget": "Second-Hand Stinker",
+     "why": "Attack and Death: 3 DMG + Poisoned"
+    },
+    {
+     "card": "Tap-In Scavenger",
+     "budget": "Reckless Scavenger",
+     "why": "coins"
+    },
+    {
+     "card": "Madcap Enjoyer",
+     "budget": "Madcap Gourmet",
+     "why": "Poison + my DMG to target"
+    },
+    {
+     "card": "After-You Straggler",
+     "budget": "Sock-Waving Straggler",
+     "why": "allies +3/+1 permanently"
+    },
+    {
+     "card": "Euphoric Sapper",
+     "budget": "Manic Sapper",
+     "why": "Taunt+Revive Trap"
+    },
+    {
+     "card": "Prize-Winning Shroomer",
+     "budget": "Tubby Shroomer",
+     "why": "Toxic Trap: 5 DMG + Poisoned"
+    },
+    {
+     "card": "Apex Dodo",
+     "budget": "Romping Dodo",
+     "why": "doubles stolen DMG"
+    },
+    {
+     "card": "Delirious Duo",
+     "budget": "Unlicensed Duo",
+     "why": "permanent board scaling"
+    },
+    {
+     "card": "Glowcap Cherisher",
+     "budget": "Glowcap Reverie",
+     "why": "half Poisoned enemy's stats to the ally on its left"
+    },
+    {
+     "card": "Scrapkin Trickster",
+     "why": "Kickstart Confused: the enemy hits its own (Poisoned) ally for half its DMG; Rare already"
+    },
+    {
+     "card": "Chant-Charged Outrider",
+     "budget": "Unlicensed Outrider",
+     "why": "+7/+1 per Heckle"
+    },
+    {
+     "card": "Megashroom Meltdown",
+     "budget": "Megashroom Munchers",
+     "why": "Poison 2 per Heckle"
+    },
+    {
+     "card": "Prundling Pranksters",
+     "budget": "Airborne Pranksters",
+     "why": "Flinger Traps"
+    },
+    {
+     "card": "Frantic Fumigator",
+     "budget": "Gassed Fumigator",
+     "why": "Traps take its damage; Death hits Poisoned enemies"
+    },
+    {
+     "card": "Juiced-Up Convoy",
+     "budget": "Scrapkin Convoy",
+     "why": "Taunt; get a Goblin with half its DMG"
+    }
+   ]
+  }
+ ]
+}

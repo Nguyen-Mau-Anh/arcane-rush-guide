@@ -1,0 +1,897 @@
+{
+ "format": "paragraphs use light markdown: '**bold**', '- ' bullet items, '1. ' numbered items, 3-space indent = continuation",
+ "attribution": "Official text from the Arcane Rush wiki by Gear Games, reproduced for reference.",
+ "index": [
+  {
+   "slug": "beginner",
+   "title": "Beginner Guide",
+   "date": "Nov 15",
+   "description": "Understanding the fundamentals of Arcane Rush",
+   "cover": "/img/guide/guide_1.webp",
+   "sourceUrl": "https://wiki.arcanerush.geargames.com/guide/beginner"
+  },
+  {
+   "slug": "overhaul-faq",
+   "title": "OVERHAUL FAQ",
+   "date": "Nov 15",
+   "description": "Frequently Asked Questions about the OVERHAUL update",
+   "cover": "/img/guide/guide_2.webp",
+   "sourceUrl": "https://wiki.arcanerush.geargames.com/guide/overhaul-faq"
+  },
+  {
+   "slug": "gauntlet",
+   "title": "Gauntlet Guide",
+   "date": "Nov 15",
+   "description": "A comprehensive guide to mastering the Gaunlet",
+   "cover": "/img/guide/guide_4_1.webp",
+   "sourceUrl": "https://wiki.arcanerush.geargames.com/guide/gauntlet"
+  },
+  {
+   "slug": "clan-war",
+   "title": "Clan War",
+   "date": "Nov 15",
+   "description": "Strategies and tips for excelling in Clan Wars",
+   "cover": "/img/guide/clan_war_guide.webp",
+   "sourceUrl": "https://wiki.arcanerush.geargames.com/guide/clan-war"
+  }
+ ],
+ "guides": [
+  {
+   "slug": "beginner",
+   "title": "Beginner Guide",
+   "wikiTitle": "Beginner's Guide",
+   "description": "Understanding the fundamentals of Arcane Rush",
+   "date": "Nov 15",
+   "cover": "/img/guide/guide_1.webp",
+   "sourceUrl": "https://wiki.arcanerush.geargames.com/guide/beginner",
+   "attribution": "Official text from the Arcane Rush wiki by Gear Games, reproduced for reference.",
+   "status": "published",
+   "sections": [
+    {
+     "title": "Basic Game Run",
+     "paragraphs": [
+      "Players face off in a series of 1vs1 rounds with the goal of being the last man standing among 16 players.",
+      "The battles alternate between a Recruit Phase and a Combat Phase.",
+      "During a game run you will go through 2 Stages:",
+      "- Group Stage",
+      "- Final Stage",
+      "The last man standing wins."
+     ],
+     "image": "/img/guide/basic.webp",
+     "images": [
+      "/img/guide/basic.webp"
+     ]
+    },
+    {
+     "title": "Dealers and Factions for each run",
+     "paragraphs": [
+      "Players can equip 7 faction dealers and 1 neutral dealer to form their main lineup.",
+      "Each dealer is tied to a fixed faction and contains 20 units of varying rarities.",
+      "The neutral dealer does not include relics or heroes.",
+      "At the start of every run, 3 of the 7 equipped factions are randomly chosen. Only units from these selected factions, together with the neutral dealer units, will be available in the shop for that run.",
+      "Every faction dealer features exclusive cards and heroes unique to that dealer."
+     ],
+     "image": "/img/guide/dealers.webp",
+     "images": [
+      "/img/guide/dealers.webp"
+     ]
+    },
+    {
+     "title": "Run Stages",
+     "paragraphs": [
+      "The Group Stage requires you to compete against 7 other players during 5 rounds. During each round you score points based off of the following rules:",
+      "- Win = 3 points",
+      "- Draw = 1 point",
+      "- Lose = 0 points",
+      "At the end of the 5 rounds, the top 4 players are promoted and qualify for the final Stage.",
+      "The players who fail to finish in the top 4 at the end of the 5 rounds are eliminated.",
+      "During the Final Stage all players start with 3 Hearts.",
+      "Players are matched against each other and the following rules apply:",
+      "- Win = No heart lost",
+      "- Draw = No heart lost",
+      "- Lose = 1 heart lost",
+      "When a player has 0 hearts they are eliminated.",
+      "The last player standing wins."
+     ],
+     "image": "/img/guide/roundA.webp",
+     "images": [
+      "/img/guide/roundA.webp",
+      "/img/guide/final.webp"
+     ]
+    },
+    {
+     "title": "Run Phases",
+     "paragraphs": [
+      "The Recruit Phase is where you can buy and sell units to assemble your team.",
+      "There are 6 copies of every unit in the shop pool. After you purchase a unit, it is removed from the pool. After you sell a unit, it is added back to the pool.",
+      "You start with 3 coins and gain 1 extra gold per turn. Every unit costs 3 coins to buy and sell for 1 coin.",
+      "The shop starts at Tier 1 (only has Tier 1 units) and can be upgraded for an amount of coins. Every turn that you do not upgrade the shop, the cost to upgrade decreases by 1. When the shop is upgraded it contains units of its current tier and below.",
+      "It costs 1 coin to refresh the shop (replace the units available to purchase with 3 new units randomly selected from the pool). It's possible to freeze the shop, so the units in the shop stay until the next Recruit phase.",
+      "During the Combat Phase is where teams autobattle until all of a player's units have been killed. If both players have their last unit die at the same time it's a draw.",
+      "The player with the most units on the board attacks first, if both players have the same amount of units on the board the game selects randomly which player attacks first.",
+      "The units of a player attack following a specific order, from top left to bottom right, following the order shown here from 1 to 6.",
+      "This order of operations is used for multiple aspects of the game:",
+      "- Attack order",
+      "- Kickstart trigger order",
+      "- End Turn trigger order",
+      "Units in the back row are protected by the units in front of them if there is one and can only be attacked if the unit in front of them dies first."
+     ],
+     "image": "/img/guide/recruit_phase.webp",
+     "images": [
+      "/img/guide/recruit_phase.webp",
+      "/img/guide/combat_1.webp",
+      "/img/guide/combat_2.webp"
+     ]
+    },
+    {
+     "title": "Unit Details",
+     "paragraphs": [],
+     "image": "/img/guide/unit_details.webp",
+     "images": [
+      "/img/guide/unit_details.webp"
+     ]
+    },
+    {
+     "title": "Hand Size",
+     "paragraphs": [
+      "You can keep up to 6 cards in hand (Spells and Units). These cards are kept throughout the run until played. If you are to receive another unit or spell while your hand is full this card is destroyed."
+     ],
+     "image": "/img/guide/hand_size.webp",
+     "images": [
+      "/img/guide/hand_size.webp"
+     ]
+    },
+    {
+     "title": "Merging Units",
+     "paragraphs": [
+      "Units automatically merge together when you own 3 of them. They transform into a golden unit combining the stats of the 2 strongest units merged and have a stronger ability.",
+      "When a golden unit is deployed on the board, it creates a Discover spell of your current shop tier +1 (if your shop tier is 2 and you deploy a golden unit, you will receive a discover spell allowing you to discover a tier 3 unit).",
+      "When using a discover spell you can select 1 out of 3 units to claim."
+     ],
+     "image": "/img/guide/merging_units.webp",
+     "images": [
+      "/img/guide/merging_units.webp"
+     ]
+    },
+    {
+     "title": "Relics",
+     "paragraphs": [
+      "Relics are unlocked when reaching Silver IV with Fiddle.",
+      "Relics of Tier 2 to Tier 5 can be equipped on each one of your factions.",
+      "Every time you upgrade your shop to a higher Tier, you can select a relic of that tier that you have equipped on your factions.",
+      "During a run, you can see what relics you have equipped by tapping on your hero icon."
+     ],
+     "image": "/img/guide/relics.webp",
+     "images": [
+      "/img/guide/relics.webp"
+     ]
+    },
+    {
+     "title": "Matchmaking",
+     "paragraphs": [
+      "Every team you face was created by real players, but instead of battling it out in real time, you encounter teams from other players' completed runs. Likewise, when you finish a run, your team's data is recorded on the game server, making it available for other players to fight against even while you're offline. Asynchronous matchmaking offers the flexibility to pause and resume matches at your convenience for a more adaptable gameplay experience. Rest assured, though—you're still up against real players!",
+      "Every time a balance patch is made, the teams recorded on the game server are removed within 30 minutes of the new balance patch going live."
+     ],
+     "image": null,
+     "images": []
+    },
+    {
+     "title": "Game Terminology",
+     "paragraphs": [
+      "DMG and HP gain during a Run",
+      "- When your units gain DMG or HP during the Recruit phase these stat gains are Permanent for the duration of the run",
+      "- When your units gain DMG or HP during the Combat phase these stat gains are Temporary and last only for the duration of the current combat. Any stats gained during combat is removed when the next Recruit Phase starts",
+      "- When a unit specifically calls out that DMG and HP gains are Permanent, the gains from this unit during Combat are also Permanent for the duration of the run",
+      "Occurrences of a given action",
+      "- When a unit counts the amount of occurrences of an action This Game it will take into account all occurrences that happened for the entire run in all Combat and Recruit phases up to now.",
+      "- When a unit counts the amount of occurrences of an action This Turn it will take into account the amount of occurrences that happened in the current Recruit Phase or Current Combat Phase only.",
+      "Copy terminology",
+      "- Plain copy: Means non-golden base version of the card even if you are copying a golden unit.",
+      "- Plain golden copy: Means a golden base version of the card.",
+      "- Copy: Means it gives a base version of the card and can be golden if the copied unit was golden.",
+      "- Exact copy: Copies everything."
+     ],
+     "image": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "slug": "overhaul-faq",
+   "title": "Overhaul FAQ",
+   "wikiTitle": "OVERHAUL FAQ",
+   "description": "Frequently Asked Questions about the OVERHAUL update",
+   "date": "Nov 15",
+   "cover": "/img/guide/guide_2.webp",
+   "sourceUrl": "https://wiki.arcanerush.geargames.com/guide/overhaul-faq",
+   "attribution": "Official text from the Arcane Rush wiki by Gear Games, reproduced for reference.",
+   "status": "published",
+   "sections": [
+    {
+     "title": "Dealers",
+     "paragraphs": [
+      "**How are new Dealers unlocked?**",
+      "New Dealers can be unlocked through three primary methods: reaching specific Division Thresholds on the Ranked Path, opening a designated number of Packs, or opening specific Event Packs that include the Dealer's cards. If a Dealer has multiple unlock conditions, meeting any one of them will trigger the unlock.",
+      "**What is the release schedule for new Dealers?**",
+      "Our first new Dealer release event is currently scheduled for Season 3 in June. We intend to introduce a new Dealer (including a new Faction and 80+ cards) on a quarterly basis.",
+      "**How do runs work with the new Dealer system?**",
+      "At the start of a run, the game randomly selects 3 Faction Dealers and 1 Neutral Dealer from your equipped Dealer Lineup. This selection determines which faction-specific units, heroes, and relics will appear in your shop during that match.",
+      "**What’s up with Neutral Dealers? Why can’t I remove Jingle Jack from my lineup?**",
+      "Every run includes Neutrals, which is why Jingle Jack (currently our only Neutral Dealer) is forced into all players’ Dealer lineups.",
+      "**Does “Main Dealer” selection affect gameplay?**",
+      "No, the “Main Dealer” setting is purely cosmetic and has no impact on gameplay. It determines which Dealer appears on your home screen and in your Shop during runs. The selected Dealer does not need to be part of your active 8-dealer lineup, so feel free to pick whichever Dealer you like the best!"
+     ],
+     "image": null,
+     "images": [],
+     "qa": [
+      {
+       "q": "How are new Dealers unlocked?",
+       "a": [
+        "New Dealers can be unlocked through three primary methods: reaching specific Division Thresholds on the Ranked Path, opening a designated number of Packs, or opening specific Event Packs that include the Dealer's cards. If a Dealer has multiple unlock conditions, meeting any one of them will trigger the unlock."
+       ]
+      },
+      {
+       "q": "What is the release schedule for new Dealers?",
+       "a": [
+        "Our first new Dealer release event is currently scheduled for Season 3 in June. We intend to introduce a new Dealer (including a new Faction and 80+ cards) on a quarterly basis."
+       ]
+      },
+      {
+       "q": "How do runs work with the new Dealer system?",
+       "a": [
+        "At the start of a run, the game randomly selects 3 Faction Dealers and 1 Neutral Dealer from your equipped Dealer Lineup. This selection determines which faction-specific units, heroes, and relics will appear in your shop during that match."
+       ]
+      },
+      {
+       "q": "What’s up with Neutral Dealers? Why can’t I remove Jingle Jack from my lineup?",
+       "a": [
+        "Every run includes Neutrals, which is why Jingle Jack (currently our only Neutral Dealer) is forced into all players’ Dealer lineups."
+       ]
+      },
+      {
+       "q": "Does “Main Dealer” selection affect gameplay?",
+       "a": [
+        "No, the “Main Dealer” setting is purely cosmetic and has no impact on gameplay. It determines which Dealer appears on your home screen and in your Shop during runs. The selected Dealer does not need to be part of your active 8-dealer lineup, so feel free to pick whichever Dealer you like the best!"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Cards",
+     "paragraphs": [
+      "**How do I equip new cards to my deck?**",
+      "You can manage your deck via the “UNITS” screen for each Dealer. Dealers have a fixed loadout of 20 units, each with 5+ unique cards. To equip a new card, just tap the unit and select the card you want to use.",
+      "**How does the “CARD QUICK EQUIP” function work?**",
+      "This button is found on the bottom left of each Dealer's unit management screen. Tapping it will automatically equip the rarest card you have for each unit. If you own multiple cards of the same rarity for a given unit, then the one which is currently equipped will stay equipped.",
+      "**What are the Card Drop Rates?**",
+      "You can find a detailed breakdown of the contents and drop rates for each pack within the PACK INFO popup.",
+      "**What happens if I receive a duplicate card?**",
+      "Duplicates are automatically converted into Shards. Higher rarity duplicates will convert to more Shards, which can be spent in their respective Shard Shops. For example, Premium Shards are acquired by opening Premium Packs and can be spent in the Premium Pack's Shard Shop.",
+      "**How does the pity system work? Do pity counters carry over across packs?**",
+      "Arcane Rush currently features three pack types: Premium, Standard, and Hero. A pity counter is active exclusively for Premium and Standard card packs, guaranteeing a Legendary card within 15 packs. Each pity counter resets immediately upon acquiring a Legendary card through its associated pack. Pity counters DO carry over across different pack events (e.g. between different time-limited Premium Packs).",
+      "**What does the \"UNOWNED\" tag on card rewards signify?**",
+      "This tag is used in different areas of the game (reward paths, shard shops…) and indicates that the associated card reward cannot be a duplicate.",
+      "**How will you handle card balance?**",
+      "Given the sheer amount of new cards and possible interactions, Season 1 is sure to be very volatile. Our immediate priority is to hunt down infinite loops and rein in the most egregious combos (and yes, there will be plenty!).",
+      "We have created a dedicated Discord channel specifically for you to share direct feedback on cards that feel out of whack or downright broken. Once game balance feels relatively stable, we intend to reserve major balance passes for the start of each new season.",
+      "**Why do only certain cards feature unique names and artwork?**",
+      "We will be adding more card art to the game over time with the end goal that every card has unique artwork. When a card receives its unique artwork, we'll also give it a unique name!"
+     ],
+     "image": null,
+     "images": [],
+     "qa": [
+      {
+       "q": "How do I equip new cards to my deck?",
+       "a": [
+        "You can manage your deck via the “UNITS” screen for each Dealer. Dealers have a fixed loadout of 20 units, each with 5+ unique cards. To equip a new card, just tap the unit and select the card you want to use."
+       ]
+      },
+      {
+       "q": "How does the “CARD QUICK EQUIP” function work?",
+       "a": [
+        "This button is found on the bottom left of each Dealer's unit management screen. Tapping it will automatically equip the rarest card you have for each unit. If you own multiple cards of the same rarity for a given unit, then the one which is currently equipped will stay equipped."
+       ]
+      },
+      {
+       "q": "What are the Card Drop Rates?",
+       "a": [
+        "You can find a detailed breakdown of the contents and drop rates for each pack within the PACK INFO popup."
+       ]
+      },
+      {
+       "q": "What happens if I receive a duplicate card?",
+       "a": [
+        "Duplicates are automatically converted into Shards. Higher rarity duplicates will convert to more Shards, which can be spent in their respective Shard Shops. For example, Premium Shards are acquired by opening Premium Packs and can be spent in the Premium Pack's Shard Shop."
+       ]
+      },
+      {
+       "q": "How does the pity system work? Do pity counters carry over across packs?",
+       "a": [
+        "Arcane Rush currently features three pack types: Premium, Standard, and Hero. A pity counter is active exclusively for Premium and Standard card packs, guaranteeing a Legendary card within 15 packs. Each pity counter resets immediately upon acquiring a Legendary card through its associated pack. Pity counters DO carry over across different pack events (e.g. between different time-limited Premium Packs)."
+       ]
+      },
+      {
+       "q": "What does the \"UNOWNED\" tag on card rewards signify?",
+       "a": [
+        "This tag is used in different areas of the game (reward paths, shard shops…) and indicates that the associated card reward cannot be a duplicate."
+       ]
+      },
+      {
+       "q": "How will you handle card balance?",
+       "a": [
+        "Given the sheer amount of new cards and possible interactions, Season 1 is sure to be very volatile. Our immediate priority is to hunt down infinite loops and rein in the most egregious combos (and yes, there will be plenty!).",
+        "We have created a dedicated Discord channel specifically for you to share direct feedback on cards that feel out of whack or downright broken. Once game balance feels relatively stable, we intend to reserve major balance passes for the start of each new season."
+       ]
+      },
+      {
+       "q": "Why do only certain cards feature unique names and artwork?",
+       "a": [
+        "We will be adding more card art to the game over time with the end goal that every card has unique artwork. When a card receives its unique artwork, we'll also give it a unique name!"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Heroes",
+     "paragraphs": [
+      "**How are new Heroes acquired?**",
+      "New Heroes are obtained primarily by using Hero Tokens to open Hero Packs. Heroes are also sprinkled throughout many of Arcane Rush's reward systems.",
+      "**How do I equip new Heroes?**",
+      "All Heroes are Dealer-specific. Exactly 5 Heroes must be equipped to each Dealer via the dedicated \"HEROES\" tab in the Dealer management screen.",
+      "**Which Heroes will appear during a run?**",
+      "The Heroes offered during a match are dictated by the Dealers currently in play. Since each run randomly selects 3 Faction Dealers from your lineup, only Heroes associated with those specific Dealers can appear.",
+      "**Has the maximum rarity for Heroes changed?**",
+      "Yes, the maximum rarity for Heroes has been increased to Legendary. Previously, the power gap between strong and weak Epic Heroes was simply too large; we didn't want to nerf all the OP Heroes that players have come to know and love, so raising the ceiling was the natural solution."
+     ],
+     "image": null,
+     "images": [],
+     "qa": [
+      {
+       "q": "How are new Heroes acquired?",
+       "a": [
+        "New Heroes are obtained primarily by using Hero Tokens to open Hero Packs. Heroes are also sprinkled throughout many of Arcane Rush's reward systems."
+       ]
+      },
+      {
+       "q": "How do I equip new Heroes?",
+       "a": [
+        "All Heroes are Dealer-specific. Exactly 5 Heroes must be equipped to each Dealer via the dedicated \"HEROES\" tab in the Dealer management screen."
+       ]
+      },
+      {
+       "q": "Which Heroes will appear during a run?",
+       "a": [
+        "The Heroes offered during a match are dictated by the Dealers currently in play. Since each run randomly selects 3 Faction Dealers from your lineup, only Heroes associated with those specific Dealers can appear."
+       ]
+      },
+      {
+       "q": "Has the maximum rarity for Heroes changed?",
+       "a": [
+        "Yes, the maximum rarity for Heroes has been increased to Legendary. Previously, the power gap between strong and weak Epic Heroes was simply too large; we didn't want to nerf all the OP Heroes that players have come to know and love, so raising the ceiling was the natural solution."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Seasons & New Content",
+     "paragraphs": [
+      "**How long will seasons last and what will happen to my progress?**",
+      "A new Season will begin at the start of each month. There will be some rank resets (below), but all of your other progression and collections will carry over across Seasons.",
+      "**How will League Rankings be adjusted at the start of a new season?**",
+      "Ranked play will undergo a soft reset. Players at or above Masters League will have their trophy counts reset to Masters 10. Player ranks below Masters will not be adjusted at the start of a new season.",
+      "**What is the release process for new cards?**",
+      "Starting from Season 2, we plan to introduce roughly 12 new cards every 2 weeks. Our goal with this new card release cadence is to have content updates be more controlled, but also much more frequent than the 2-month seasonal schedule we used previously. Hold tight for more details, we don’t want to reveal all our plans just yet!",
+      "**What is the release process for new Dealers?**",
+      "New Dealers (and their associated new Factions) will be released every 3 months. The first one is currently scheduled for Season 3.",
+      "**What is the release process for new Heroes?**",
+      "A fresh batch of new heroes will be introduced alongside new Dealers. Aside from that, we don’t want to commit to a fixed plan yet; for now, our undivided focus is on cards and establishing a fun/healthy metagame."
+     ],
+     "image": null,
+     "images": [],
+     "qa": [
+      {
+       "q": "How long will seasons last and what will happen to my progress?",
+       "a": [
+        "A new Season will begin at the start of each month. There will be some rank resets (below), but all of your other progression and collections will carry over across Seasons."
+       ]
+      },
+      {
+       "q": "How will League Rankings be adjusted at the start of a new season?",
+       "a": [
+        "Ranked play will undergo a soft reset. Players at or above Masters League will have their trophy counts reset to Masters 10. Player ranks below Masters will not be adjusted at the start of a new season."
+       ]
+      },
+      {
+       "q": "What is the release process for new cards?",
+       "a": [
+        "Starting from Season 2, we plan to introduce roughly 12 new cards every 2 weeks. Our goal with this new card release cadence is to have content updates be more controlled, but also much more frequent than the 2-month seasonal schedule we used previously. Hold tight for more details, we don’t want to reveal all our plans just yet!"
+       ]
+      },
+      {
+       "q": "What is the release process for new Dealers?",
+       "a": [
+        "New Dealers (and their associated new Factions) will be released every 3 months. The first one is currently scheduled for Season 3."
+       ]
+      },
+      {
+       "q": "What is the release process for new Heroes?",
+       "a": [
+        "A fresh batch of new heroes will be introduced alongside new Dealers. Aside from that, we don’t want to commit to a fixed plan yet; for now, our undivided focus is on cards and establishing a fun/healthy metagame."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Spells & Relics",
+     "paragraphs": [
+      "**Why was the option to purchase Spells and Relics removed?**",
+      "The management and progression systems for Spells and Relics were removed to reduce complexity and strategic redundancy. Standardizing these tools ensures a fairer environment where player skill and card collection are the primary focus.",
+      "**What is the rotation schedule for Spells and Relics?**",
+      "Spells and Relics will rotate on a seasonal basis. We plan to experiment with the volume of this seasonal content and may even implement mid-season updates to keep the metagame evolving and fresh."
+     ],
+     "image": null,
+     "images": [],
+     "qa": [
+      {
+       "q": "Why was the option to purchase Spells and Relics removed?",
+       "a": [
+        "The management and progression systems for Spells and Relics were removed to reduce complexity and strategic redundancy. Standardizing these tools ensures a fairer environment where player skill and card collection are the primary focus."
+       ]
+      },
+      {
+       "q": "What is the rotation schedule for Spells and Relics?",
+       "a": [
+        "Spells and Relics will rotate on a seasonal basis. We plan to experiment with the volume of this seasonal content and may even implement mid-season updates to keep the metagame evolving and fresh."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Clans and Clan Wars",
+     "paragraphs": [
+      "**What happened to Clan Donations?**",
+      "Clan Donations were removed because the new resource ecosystem does not yet include items that function effectively within a donation-based system. Providing ways for clanmates to help each other is clearly important for the Arcane Rush community, however we’re going to hold off until we come up with a solution that has our full confidence and doesn’t require any major compromises. Until then, we’re open to suggestions!",
+      "**How does the new Dealer system work with Clan Wars?**",
+      "Players select a lineup of 9 Faction Dealers and 1 Neutral Dealer. In each of the 3 Prep Runs, the game randomly selects 3 Faction Dealers from this pool. Once a Dealer is used in a Prep Run, it cannot be used again for the remainder of that war.",
+      "**Will Clan Rankings be reset at the start of each new season?**",
+      "Shorter seasons make the issue of seasonal rank resets harder to handle, especially for Clan Wars. Season 1 in particular is too short to have a meaningful Clan War ladder, so we have increased the initial War Medals for top-ranking clans to compensate.",
+      "**Why have Clan War season end rewards shifted towards cosmetics?**",
+      "Season End rewards have shifted towards cosmetics to prioritize community building over cutthroat competition. Resource-heavy prizing also leads to a \"snowball effect\" that makes top clans and top players untouchable; a dynamic we find unhealthy for the game’s competitive integrity. We believe that reaching the top should be a prestigious achievement in its own right! To celebrate those victories, we are developing a new cosmetics system that allows players to showcase their status in a more exciting and meaningful way (ETA: Season 2 or 3)."
+     ],
+     "image": null,
+     "images": [],
+     "qa": [
+      {
+       "q": "What happened to Clan Donations?",
+       "a": [
+        "Clan Donations were removed because the new resource ecosystem does not yet include items that function effectively within a donation-based system. Providing ways for clanmates to help each other is clearly important for the Arcane Rush community, however we’re going to hold off until we come up with a solution that has our full confidence and doesn’t require any major compromises. Until then, we’re open to suggestions!"
+       ]
+      },
+      {
+       "q": "How does the new Dealer system work with Clan Wars?",
+       "a": [
+        "Players select a lineup of 9 Faction Dealers and 1 Neutral Dealer. In each of the 3 Prep Runs, the game randomly selects 3 Faction Dealers from this pool. Once a Dealer is used in a Prep Run, it cannot be used again for the remainder of that war."
+       ]
+      },
+      {
+       "q": "Will Clan Rankings be reset at the start of each new season?",
+       "a": [
+        "Shorter seasons make the issue of seasonal rank resets harder to handle, especially for Clan Wars. Season 1 in particular is too short to have a meaningful Clan War ladder, so we have increased the initial War Medals for top-ranking clans to compensate."
+       ]
+      },
+      {
+       "q": "Why have Clan War season end rewards shifted towards cosmetics?",
+       "a": [
+        "Season End rewards have shifted towards cosmetics to prioritize community building over cutthroat competition. Resource-heavy prizing also leads to a \"snowball effect\" that makes top clans and top players untouchable; a dynamic we find unhealthy for the game’s competitive integrity. We believe that reaching the top should be a prestigious achievement in its own right! To celebrate those victories, we are developing a new cosmetics system that allows players to showcase their status in a more exciting and meaningful way (ETA: Season 2 or 3)."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Compensation",
+     "paragraphs": [
+      "**How is the compensation total calculated?**",
+      "Compensation is calculated based on each player’s individual progress, collection, and total value of resources (Gold, Shards, Relics, Spells,..) owned or spent prior to the overhaul.",
+      "**Why is compensation distributed over four weeks instead of a single lump sum?**",
+      "Compensation is divided into four weekly installments to provide a steady influx of resources to kickstart your new collections while still allowing for a sense of long-term progression as you learn and master Arcane Rush’s updated systems."
+     ],
+     "image": null,
+     "images": [],
+     "qa": [
+      {
+       "q": "How is the compensation total calculated?",
+       "a": [
+        "Compensation is calculated based on each player’s individual progress, collection, and total value of resources (Gold, Shards, Relics, Spells,..) owned or spent prior to the overhaul."
+       ]
+      },
+      {
+       "q": "Why is compensation distributed over four weeks instead of a single lump sum?",
+       "a": [
+        "Compensation is divided into four weekly installments to provide a steady influx of resources to kickstart your new collections while still allowing for a sense of long-term progression as you learn and master Arcane Rush’s updated systems."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Misc",
+     "paragraphs": [
+      "**What happened to Gauntlet? Will it come back!?**",
+      "The Gauntlet system has been completely redesigned and is scheduled to return in Season 2. The rework addresses a lot of the negative feedback we received on the previous version, specifically focusing on reducing the overall time commitment and resolving frustrations caused by unbalanced matchmaking or inactive opponents.",
+      "**Why are there so many Divisions now?**",
+      "The number of Divisions was increased to accommodate for the overhaul’s persistent progression and to provide more frequent progression milestones."
+     ],
+     "image": null,
+     "images": [],
+     "qa": [
+      {
+       "q": "What happened to Gauntlet? Will it come back!?",
+       "a": [
+        "The Gauntlet system has been completely redesigned and is scheduled to return in Season 2. The rework addresses a lot of the negative feedback we received on the previous version, specifically focusing on reducing the overall time commitment and resolving frustrations caused by unbalanced matchmaking or inactive opponents."
+       ]
+      },
+      {
+       "q": "Why are there so many Divisions now?",
+       "a": [
+        "The number of Divisions was increased to accommodate for the overhaul’s persistent progression and to provide more frequent progression milestones."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "clan-war",
+   "title": "Clan War Guide",
+   "wikiTitle": "Clan War",
+   "description": "Strategies and tips for excelling in Clan Wars",
+   "date": "Nov 15",
+   "cover": "/img/guide/clan_war_guide.webp",
+   "sourceUrl": "https://wiki.arcanerush.geargames.com/guide/clan-war",
+   "attribution": "Official text from the Arcane Rush wiki by Gear Games, reproduced for reference.",
+   "status": "published",
+   "sections": [
+    {
+     "title": "Clan Wars",
+     "paragraphs": [
+      "Clan War is a recurring competitive event where clans battle each other for glory, rewards, and ranking on the Clan War leaderboard.",
+      "Each war is a large-scale showdown where players use their **saved teams** from Gauntlet-style runs to **defend their clan’s territory** and attack enemy defenses.",
+      "Victory in Clan Wars earns your clan **War Medals**, which determine your position in the global rankings and the strength of your opponents in future wars."
+     ],
+     "image": "/img/guide/attacking_enemy_flow.webp",
+     "images": [
+      "/img/guide/attacking_enemy_flow.webp"
+     ]
+    },
+    {
+     "title": "Registration",
+     "paragraphs": [
+      "To be eligible for Clan Wars, a clan must have at least 15 active members registered for war.",
+      "Players can register for the upcoming war at any time before it begins, but not for a war that’s already in progress."
+     ],
+     "image": "/img/guide/hub_during_registration_phase.webp",
+     "images": [
+      "/img/guide/hub_during_registration_phase.webp"
+     ]
+    },
+    {
+     "title": "War Schedule",
+     "paragraphs": [
+      "Clan Wars take place **twice a week**, following a fixed schedule.",
+      "Each war occurs over the course of 3 days and is split into two main phases:",
+      "1. **Preparation Phase** (45 hours) is when players can do Prep Runs to save their War Teams for attack and defense.",
+      "2. **War Day** (23 hours) is when players attack the enemy clan’s defenses and earn War Score; the clan with the highest War Score wins the war."
+     ],
+     "image": null,
+     "images": []
+    },
+    {
+     "title": "Preparation",
+     "paragraphs": [
+      "During Preparation, players do Prep Runs with selected dealers to save teams for War Day.",
+      "Key Rules:",
+      "- Each player can do up to **3 runs per war**.",
+      "- Each dealer can only be used once per week (dealers go on cooldown after being used).",
+      "- Lobby difficulty for the Prep Runs of each dealer is based on the average rank of the enemy clan’s players with that dealer.",
+      "- You can use **Dealer Spells** during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total.",
+      "- After completing your Prep Runs, select your strongest team to be your **Defense Team**.",
+      "- All teams created during Prep Runs (including your Defense Team!) can be used for attacks during War Day.",
+      "After Preparation Phase ends:",
+      "- Defense teams are locked.",
+      "- Players who didn’t complete any Prep Runs are removed from the war.",
+      "- Any ongoing Prep Runs are automatically forfeited."
+     ],
+     "image": "/img/guide/hub_during_prep_phase.webp",
+     "images": [
+      "/img/guide/hub_during_prep_phase.webp"
+     ]
+    },
+    {
+     "title": "War Day",
+     "paragraphs": [
+      "The real battle begins! During War Day, players use their **saved teams** to **attack enemy defenses** and earn **War Score** for their clan.",
+      "At the end of War Day, the clan with the highest total War Score emerges victorious!",
+      "Attacking in war:",
+      "- Attacks cost 1 War Energy. Everyone gets a total of **6 War Energy** (3 at the start and 3 more at halftime). Each saved team can be used to attack up to 3 times.",
+      "- Players can attack any **available enemy defense** that isn’t already defeated or under attack.",
+      "- Multiple players can attack the same defense team. **Damage dealt to a defense persists until it is defeated!**",
+      "- Ability counters like “Once per Combat” for defense teams only reset when the team is eliminated.",
+      "- “Kickstart” abilities will only trigger the first time that a defense team is attacked (or after the team has been eliminated)."
+     ],
+     "image": "/img/guide/battlefield_during_war_day.webp",
+     "images": [
+      "/img/guide/battlefield_during_war_day.webp"
+     ]
+    },
+    {
+     "title": "Team Resets and Halftime",
+     "paragraphs": [
+      "Defense teams can be reset during the war, allowing the attacking clan to earn more War Score.",
+      "Defense team resets happen in two ways:",
+      "1. **Automatically at halftime:**",
+      "   All currently dead defense teams on both sides are revived to their original state.",
+      "2. **Full wipe reset:**",
+      "   If all of a clan’s defense teams are eliminated, that clan’s defenses are immediately reset.",
+      "When a team is reset:",
+      "- Only **dead** teams are revived; teams still alive remain unchanged.",
+      "- Their board state and buffs are wiped — they return to their **start-of-war state**.",
+      "- **Kickstart** abilities can trigger again and ability counters are reset."
+     ],
+     "image": null,
+     "images": []
+    },
+    {
+     "title": "Strategy",
+     "paragraphs": [
+      "Coordinating with your clan to use War Energy efficiently is crucial to victory!",
+      "In practice, this means strong players should aim to eliminate the strongest enemy defenses. Weaker players can contribute by cleaning up leftovers and the weaker defense teams."
+     ],
+     "image": null,
+     "images": []
+    },
+    {
+     "title": "War Score",
+     "paragraphs": [
+      "Every clan defense team contributes a portion of total War Score based on its team power relative to the rest of the clan’s defenses; **stronger teams are worth more War Score when defeated!**",
+      "There are 2 ways to earn War Score when attacking a defense team:",
+      "1. You earn **Initial Unit Score** for every enemy unit you kill that was on the original defense team. Summons don’t count!",
+      "2. You earn **Victory Score** for completely eliminating an enemy defense team.,"
+     ],
+     "image": "/img/guide/attacking enemy flow_1.webp",
+     "images": [
+      "/img/guide/attacking enemy flow_1.webp"
+     ]
+    },
+    {
+     "title": "Matchmaking",
+     "paragraphs": [
+      "Clan War matchmaking is primarily based on **War Medals** — the more your clan wins, the stronger your opponents will be.",
+      "When matchmaking begins:",
+      "- Clans are paired with another clan that has a **similar number of War Medals**.",
+      "- Matchmaking avoids repeating the same opponents for at least **three consecutive wars**.",
+      "When Clan Wars first releases, all clans will be assigned an **initial number of War Medals** based on their **total power across all dealers**. This ensures that top clans face each other right away."
+     ],
+     "image": "/img/guide/end_of_war flow_1.webp",
+     "images": [
+      "/img/guide/end_of_war flow_1.webp"
+     ]
+    },
+    {
+     "title": "Rewards",
+     "paragraphs": [
+      "Players will earn participation rewards for doing all their Prep Runs and using all their War Energy.",
+      "The winning clan will earn Victory Rewards.",
+      "At the end of each season, clans will earn rewards based on their placement in the Clan War Leaderboard."
+     ],
+     "image": "/img/guide/clan_war_leaderboard.webp",
+     "images": [
+      "/img/guide/clan_war_leaderboard.webp"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "gauntlet",
+   "title": "Gauntlet Guide",
+   "wikiTitle": "Gauntlet Guide",
+   "description": "A comprehensive guide to mastering the Gaunlet",
+   "date": "Nov 15",
+   "cover": "/img/guide/guide_4_1.webp",
+   "sourceUrl": "https://wiki.arcanerush.geargames.com/guide/gauntlet",
+   "attribution": "Official text from the Arcane Rush wiki by Gear Games, reproduced for reference.",
+   "status": "placeholder",
+   "sections": [
+    {
+     "title": "Gauntlet Guide",
+     "paragraphs": [
+      "The official wiki page shows only a placeholder: \"Coming May 1st, 2026\".",
+      "Official facts about Gauntlet elsewhere on the wiki: Spells are used in both Clan War and Gauntlet (Spells codex), and the Overhaul FAQ says the Gauntlet system was redesigned to return in Season 2 with a shorter time commitment and fixes for unbalanced matchmaking and inactive opponents."
+     ],
+     "image": null,
+     "images": []
+    }
+   ]
+  },
+  {
+   "slug": "code-of-conduct",
+   "title": "Code of Conduct",
+   "wikiTitle": "Code of Conduct",
+   "description": "Rules of behaviour and the account penalties Gear Games may apply.",
+   "date": null,
+   "cover": null,
+   "sourceUrl": "https://wiki.arcanerush.geargames.com/about/code-of-conduct",
+   "attribution": "Official text from the Arcane Rush wiki by Gear Games, reproduced for reference.",
+   "status": "published",
+   "sections": [
+    {
+     "title": "Code of Conduct",
+     "paragraphs": [
+      "To keep Arcane Rush a fun and fair place for everyone, we expect all players to follow the rules outlined below. These rules apply to everyone and it’s your responsibility to understand them. You can also review our Terms of Service for more information.",
+      "We take fairness and player safety seriously. Cheating, disruptive, or abusive behavior is not tolerated. Below are some examples of behaviors that may lead to account penalties:",
+      "**1. Disruptive Behavior**",
+      "- Using offensive, hurtful, or threatening language",
+      "- Bullying or harassing other players",
+      "- Spamming, scamming, or misusing chat and other communication channels",
+      "- Making inflammatory or provocative statements meant to upset others",
+      "**2. Cheating**",
+      "- Using third-party tools or software to gain an unfair advantage",
+      "- Abusing bugs or exploits to gain an unfair advantage",
+      "- Modifying or tampering with the Arcane Rush game client",
+      "**3. Fraudulent Activity**",
+      "- Pretending to be Gear Games staff",
+      "- Attempting to phish or steal account information",
+      "- Abusing refund systems or policies",
+      "- Sharing or asking for personal or sensitive information",
+      "- Falsely reporting other players or intentionally submitting misleading claims",
+      "Engaging in any of the above—or encouraging others to do so—can result in penalties applied to your account. You can learn more about how we apply penalties below."
+     ],
+     "image": null,
+     "images": [],
+     "qa": [
+      {
+       "q": "1. Disruptive Behavior",
+       "a": [
+        "Using offensive, hurtful, or threatening language",
+        "Bullying or harassing other players",
+        "Spamming, scamming, or misusing chat and other communication channels",
+        "Making inflammatory or provocative statements meant to upset others"
+       ]
+      },
+      {
+       "q": "2. Cheating",
+       "a": [
+        "Using third-party tools or software to gain an unfair advantage",
+        "Abusing bugs or exploits to gain an unfair advantage",
+        "Modifying or tampering with the Arcane Rush game client"
+       ]
+      },
+      {
+       "q": "3. Fraudulent Activity",
+       "a": [
+        "Pretending to be Gear Games staff",
+        "Attempting to phish or steal account information",
+        "Abusing refund systems or policies",
+        "Sharing or asking for personal or sensitive information",
+        "Falsely reporting other players or intentionally submitting misleading claims"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Account Penalties",
+     "paragraphs": [
+      "We reserve the right to take action against accounts that violate our Terms of Service or Code of Conduct. Our goal is always to maintain a fair, respectful, and enjoyable experience for the community.",
+      "Most penalties fall into one of the following categories:",
+      "**Warning**",
+      "- An in-game message to let the player know their behavior is unacceptable. Repeating the behavior may lead to stronger penalties.",
+      "**Resource Removal**",
+      "- Removal of in-game items or progress (e.g. Gems, Gold, Trophies, Rank Points) that were gained unfairly.",
+      "**Temporary Suspension**",
+      "- The account will be locked and inaccessible for a set amount of time.",
+      "**Permanent Ban**",
+      "- The account will be permanently disabled and access to the game will be revoked.",
+      "The enforcement team will decide which action is appropriate depending on the nature and severity of the violation. As a general rule, the more serious or repeated the behavior, the more serious the penalty.",
+      "For example: If a player exploits a bug to gain Rank Points, we may remove those points. If they continue abusing the same or other exploits, their account may be suspended or even banned.",
+      "Gear Games may also choose to publicly disclose when an account has been penalized."
+     ],
+     "image": null,
+     "images": [],
+     "qa": [
+      {
+       "q": "Warning",
+       "a": [
+        "An in-game message to let the player know their behavior is unacceptable. Repeating the behavior may lead to stronger penalties."
+       ]
+      },
+      {
+       "q": "Resource Removal",
+       "a": [
+        "Removal of in-game items or progress (e.g. Gems, Gold, Trophies, Rank Points) that were gained unfairly."
+       ]
+      },
+      {
+       "q": "Temporary Suspension",
+       "a": [
+        "The account will be locked and inaccessible for a set amount of time."
+       ]
+      },
+      {
+       "q": "Permanent Ban",
+       "a": [
+        "The account will be permanently disabled and access to the game will be revoked."
+       ]
+      }
+     ]
+    }
+   ],
+   "links": [
+    {
+     "label": "Terms of Service",
+     "url": "https://geargames.com/termsofservice"
+    }
+   ]
+  },
+  {
+   "slug": "about",
+   "title": "About Arcane Rush (official wiki home)",
+   "wikiTitle": "Home",
+   "description": "Official game description and wiki snapshot numbers.",
+   "date": null,
+   "cover": null,
+   "sourceUrl": "https://wiki.arcanerush.geargames.com",
+   "attribution": "Official text from the Arcane Rush wiki by Gear Games, reproduced for reference.",
+   "status": "published",
+   "sections": [
+    {
+     "title": "About the game",
+     "paragraphs": [
+      "ARCANE RUSH is a PvP-focused card battler game based on the high fantasy theme. Players face off in a series of 1vs1 rounds with the goal of being the last man standing among 16 players. The game features 260+ units from 13 different factions."
+     ],
+     "image": null,
+     "images": []
+    },
+    {
+     "title": "Wiki snapshot",
+     "paragraphs": [
+      "Latest Patch: 2.8.2",
+      "Factions Available: 14",
+      "Cards: 1609"
+     ],
+     "image": null,
+     "images": [],
+     "stats": {
+      "patchVersion": "2.8.2",
+      "factionsCount": 14,
+      "cardsCount": 1609
+     }
+    },
+    {
+     "title": "Contact",
+     "paragraphs": [
+      "Please fill out this form so we can have all the details needed to help solve your problem as quickly as possible.",
+      "Information: support@geargames.com",
+      "You can also find more information on our Discord server!"
+     ],
+     "image": null,
+     "images": []
+    },
+    {
+     "title": "Card packs",
+     "paragraphs": [
+      "Featured Units have a 50% chance to appear when you pull from <pack name>."
+     ],
+     "image": null,
+     "images": []
+    },
+    {
+     "title": "Spells",
+     "paragraphs": [
+      "Spells are used in both Clan War and Gauntlet. All players share a pool of 18 spells, which changes each season."
+     ],
+     "image": null,
+     "images": []
+    }
+   ],
+   "note": "The home text says '260+ units from 13 different factions' while the snapshot counter lists 14 factions; both are reproduced as published."
+  }
+ ]
+}

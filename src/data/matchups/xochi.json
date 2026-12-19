@@ -1,0 +1,650 @@
+{
+  "dealer": "xochi",
+  "vs": [
+    {
+      "opponent": "thunk",
+      "score": -1,
+      "verdict": "Unfavored",
+      "why": "Thunk peaks a full tier earlier. Uruk Captain (Tier 3) gives its row Multistrike and Rage at Kickstart, while Xochi's big bodies (Paragons, Guardians, Crimson Tonalli) arrive at Tier 4-5. Thunk's damage also grows with the number of swings inside the fight. Two-Time Kaz has Multistrike and 'Attack: Double my DMG', and Tyrranical Tul'Rag gives all allies +12/+4 every time an Orc attacks. A tall Xochi board with few, large units gets chewed through even at 25/25+. Xochi's edges: no Orc prints Barrier or healing, Rage only protects an Orc during its own attack, and every Xochi stat source (Sacrificial Chalchi, Imperial Urn, Beach Bod Chalchi, Floating Ghost Stepper) resolves in the Recruit Phase where Thunk cannot touch it. Late, Crimson Tonalli's +10/+10 to your units per sacrifice this game matches Tyrranical's in-combat growth.",
+      "howToWin": [
+        "Don't fall behind in Group rounds 1-3. Take the Ritual(1) tempo line (Flowing Ameyalli, Gift-Knitting Bloodblade, Floating Ghost Stepper, Swung Drummer sells) instead of greedy Altar of Quetzal timers.",
+        "Make Crimson Tonalli the first Tier 4 priority. Its Taunt soaks the Multistrike swings, and by turn 7 five or more sacrifices give every unit +50/+50 at Kickstart.",
+        "Thunk goes wide with Orcs, so Blood Bond pays off. Aquamarine Devil or Acolmiztli Bloodblade bond 2 enemies at Kickstart, and Huitzilopochtli Paragon's Death deals its DMG to every bonded enemy.",
+        "In the Final Stage, Beach Bod Chalchi (Start Turn: allies +3/+3 per sacrifice this game) and Bloodthirsty Ruler keep you ahead of Taskmaster Tul'Rag's +7/+4 per attack."
+      ],
+      "positioning": "Taunt bodies go in front: Crimson Tonalli or Metztli Paragon in slot 2, so its column (slot 5) stays shielded. Metztli Paragon's Death gives the allies in its row Barrier and Mend, which helps against the second wave of Multistrike. Keep Playday Oracle and the unit to its right in the back row. Overwhelm spill (Breathstealer at relic level 4+ gives Overwhelm to the strongest Orc) lands on a random enemy, so don't leave a fragile carry anywhere exposed.",
+      "threats": [
+        "Uruk Captain (Taunt, Kickstart: Orc allies in its row get Multistrike and Rage)",
+        "Two-Time Kaz (Multistrike, Attack: Double my DMG)",
+        "Tyrranical Tul'Rag (+12/+4 to all allies per Orc attack, combat)",
+        "Taskmaster Tul'Rag (End Turn: Orcs +7/+4 per attack made last combat)",
+        "Whetstone Armsbearer rebuy loop (+4/+4 permanent to Orcs, growing +3/+3 everywhere)",
+        "Breathstealer relic (Dec, Tier 5)"
+      ],
+      "tech": [
+        "Crimson Tonalli",
+        "Metztli Paragon",
+        "Huitzilopochtli Paragon",
+        "Aquamarine Devil",
+        "Beach Bod Chalchi",
+        "Shieldbasher's Tactics (front row First Strike: your oversized hits kill the target, so no return damage; dealer spell, Clan War prep runs / Gauntlet only)",
+        "Safeguard (dealer spell: Clan War prep runs / Gauntlet only)"
+      ]
+    },
+    {
+      "opponent": "roni",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Both decks bank permanent stats in the Recruit Phase (Roni through Combo: Faelan Twinspell +7/+5, Recurring Archivist +6/+4 to allies per Combo; Xochi through Sacrifice and Ritual), so neither can stop the other's engine. Roni's Windstrike Grandmaster gives it real Tier 2 pressure, and its 18 Barrier cards each blank the first hit. That hurts Xochi, which has no Cleave, Overwhelm or pings to strip Barrier cheaply. Xochi's answer is Blood Bond. Barrier is removed by any damage, and Blood Bond passes damage a bonded unit takes on to another bonded unit, which pops that unit's Barrier. Xolotl Guardian's Attack deals half its DMG to a bonded enemy before the swing lands. Roni has few Taunts (6 cards) and its back-row Ranged carries can't be reached, but they also can't stop Crimson Tonalli's Kickstart lump. Roni's 6-card hand limit chokes its replays the same way Offerings and Paragons clog Xochi's.",
+      "howToWin": [
+        "Hold the early line with Ritual(1) bodies plus Swung Drummer sells. Roni's Grandmaster row (+4/+4 and Multistrike) is its only real early threat.",
+        "From Tier 4, convert sacrifices into Crimson Tonalli stacks and 25/25 Guardians. Roni's Barrier-heavy front absorbs one hit per unit, so you need more bodies than usual: Sunspear Warden, Altar of Divinity and Gold-Sleigh Sunspear Paragons.",
+        "Field Blood Bond sources (Aquamarine Devil, Acolmiztli Bloodblade, Huitzilopochtli Paragon, Xolotl Guardian) so damage spreads through and pops Barriers.",
+        "Don't summon in combat into Quickshot Archer: Gravebound Wind Splitter and Kukulkan Guardian summons get shot immediately."
+      ],
+      "positioning": "Roni's Ranged attackers take no return damage, so Taunt on Crimson Tonalli only buys time. Put real HP in front: Guardians or Paragons in slots 1-3 to shield the back row by column. Xolotl Guardian goes in an early slot so it bonds and pings before Roni's Barrier givers (Oakheart Warden: Attack gives 2 allies Barrier) refresh them.",
+      "threats": [
+        "Windstrike Grandmaster (Kickstart: row allies +4/+4 and Multistrike)",
+        "Unifying Swordmaster + Recaller Lyrielle Combo chain",
+        "Recurring Archivist (End Turn: allies +6/+4 per Combo)",
+        "Faelan Twinspell (+7/+5 permanent per Combo, Ranged or Barrier)",
+        "Oakheart Warden (Barrier; Attack: give 2 allies Barrier)",
+        "Quickshot Archer (Ranged; attacks every enemy summon)"
+      ],
+      "tech": [
+        "Xolotl Guardian",
+        "Huitzilopochtli Paragon",
+        "Aquamarine Devil",
+        "Acolmiztli Bloodblade",
+        "Crimson Tonalli",
+        "Oaken Edge (Multistrike on a big body: two swings, two Barriers removed; dealer spell, Clan War prep runs / Gauntlet only)"
+      ]
+    },
+    {
+      "opponent": "jingle_jack",
+      "score": 0,
+      "verdict": "Even",
+      "why": "A neutral-heavy board is weak early and its big Tier 5 pieces are fragile (Double-Trouble Bjorn 12/4, Shay Everlight 9/2). Xochi's mid-game Paragons (15/15) and Crimson-buffed bodies trade well against it. The neutral toolbox also holds the cleanest answers to a tall board. Deadly Joke's 'Death: Destroy the enemy that killed me' trades an 8/4 for your biggest stat stack. Plagiarized Joke (same slot) gives them a Cursed copy of your killer. Vengeful Shakka's 'Kickstart: Steal Taunt from all enemy units' strips Crimson Tonalli, Metztli Paragon and Tribal Etching. Late, Sovereign Shakka's +4/+4 per faction each End Turn is slower than Sacrificial Chalchi plus Beach Bod Chalchi, but Thrashing Death Metal and Warhorses give their economy an edge. Net: Even, decided by whether a Joke lands on your carry.",
+      "howToWin": [
+        "Spread stats instead of stacking one carry. Crimson Tonalli and Sacrificial Chalchi buff all your units, so one destroyed body costs less than losing a Starbound Ruler that holds everything.",
+        "Use Deadly Joke's random targeting: more bodies means a smaller chance that a big one gets the kill. Fill all 6 slots with Paragons and Guardians from Gold-Sleigh Sunspear, Sunspear Warden and Altar of Divinity.",
+        "Their glass cannons die to any hit. Push damage early with Ritual(1) bodies and Eclipse Manifest (allies +5/+5 each Ritual(2)).",
+        "In Clan War prep runs / Gauntlet only, keep the Tuck's Last Shot or Anvil of Fates dealer spells for the round a Joke swings it."
+      ],
+      "positioning": "Expect Vengeful Shakka to remove your Taunts. Don't rely on Crimson Tonalli to protect the back row. Use column shielding instead: big Guardians in slots 1-3 and the Playday Oracle pair behind them. If Arrogant Itzpapa is your hero, the Taunt it gives the back-right unit at Kickstart may also be stolen, so pick another hero.",
+      "threats": [
+        "Deadly Joke (Death: destroy the enemy that killed me)",
+        "Plagiarized Joke (Death: Cursed copy of your killer)",
+        "Vengeful Shakka (Kickstart: steal Taunt from all your units)",
+        "Double-Trouble Bjorn + Shay Everlight (doubled Death keywords)",
+        "Shay the Warden (Barrier to their Taunt units)",
+        "Sovereign Shakka (+4/+4 per faction each End Turn)"
+      ],
+      "tech": [
+        "Sacrificial Chalchi",
+        "Beach Bod Chalchi",
+        "Sunspear Warden",
+        "Altar of Divinity",
+        "The Golden Sentinel",
+        "Tuck's Last Shot (dealer spell: Clan War prep runs / Gauntlet only)",
+        "Anvil of Fates (dealer spell: Clan War prep runs / Gauntlet only)"
+      ]
+    },
+    {
+      "opponent": "barmund",
+      "score": 0,
+      "verdict": "Even",
+      "why": "This is a pure scaling race. Barmund's Cheers engine (Cheerer's Union +5/+5 to your units per Cheers, Toastmaster Thorim doubling hand Brews, Gunnar Copperhammer's End Turn Brews) and Xochi's Sacrifice and Ritual engine both run in the Recruit Phase, and neither deck can disrupt the other in combat. Both start their engines at Tier 4 (turns 6-7). Barmund's economy is stronger (Strongarm Flexer refreshes, Grand Heist Grifter steals the whole Shop). Its walls carry Barrier (Grand Vaultkeeper Taunt, Skab's Shield gives the front-left ally Barrier), and AWOL Warcrier and Dromlim Smash have Overwhelm. Xochi's edge is Crimson Tonalli: at Kickstart it adds +10/+10 to every unit per unit sacrificed this game (golden +20/+20), a lump that Barmund's per-turn growth has to match every combat.",
+      "howToWin": [
+        "Count sacrifices from turn 1: Devoted Spear Thrower, Blood-Pledge Spear Thrower and Mazatl Sprite are cheap counter fuel. Crimson Tonalli's value is the whole game's total.",
+        "Take Imperial Urn at Tier 3 and Fortune Blade at Tier 5. Every sacrifice or sell becomes stats and coins, which keeps your Shop pace close to Barmund's Heist economy.",
+        "Aim for golden Crimson Tonalli or golden Sacrificial Chalchi. Barmund aims for golden Cheerer's Union, and the first golden payoff usually decides this race.",
+        "Bring Blood Bond so damage spreads onto a second bonded unit and can pop its Barrier: Huitzilopochtli Paragon or Xolotl Guardian."
+      ],
+      "positioning": "Skab's Shield (Dec relic, level 5) gives Barrier to Barmund's front-left ally, so expect slot 1 to absorb your first hit. Put your earliest strong attacker where it doesn't waste the first swing on that Barrier. AWOL and Smash Overwhelm spill onto random units, so keep your fragile engine units (Floating Ghost Stepper 2/3) off the final board once their job is done.",
+      "threats": [
+        "Cheerer's Union (golden = +10/+10 per Cheers)",
+        "Toastmaster Thorim",
+        "Gunnar Copperhammer",
+        "Brew-Mammy Boima + Dromlim Smash",
+        "AWOL Warcrier (Cheers: a Dwarf gets Overwhelm and +15 DMG)",
+        "Grand Heist Grifter (Cheers: steal all Shop units)",
+        "Skab's Shield relic"
+      ],
+      "tech": [
+        "Crimson Tonalli",
+        "Sacrificial Chalchi",
+        "Bloodthirsty Ruler",
+        "Imperial Urn",
+        "Fortune Blade",
+        "Huitzilopochtli Paragon",
+        "Xolotl Guardian"
+      ]
+    },
+    {
+      "opponent": "gorm",
+      "score": -1,
+      "verdict": "Unfavored",
+      "why": "Frostbite punishes a tall board. 'This unit's DMG is reduced by its DMG until it Attacks or takes damage': Hailwing Zenith's Kickstart Frostbites 3 random enemy units and Battle-scarred Mountaineer one more. On a 6-unit Xochi board that wastes half your first swings, and those swings carry all your Crimson Tonalli damage. Glacial Gains: Icebreaker then gives Gorm +3/+3 permanently every time one of your units hits 0 DMG. Glacial Gains: Warcry (same slot) cashes in Frostbites per Nord attack instead. Gorm's Survive line (Volley Yeti Huckster plus Rhino Ravager: +6 DMG permanently per Survive ally on every trigger) makes huge permanent DMG, and Cold as Ice Queen adds a Barrier Taunt. Its payoffs (Volley 8/4, Warcry 4/6) sit in the back row, where Xochi's only reach is Blood Bond. Xochi's own engine is untouchable, so Final-Stage stat totals keep it close.",
+      "howToWin": [
+        "Win on bodies, not on single swings. More units means more of your attackers escape Zenith's 3 random Frostbites: use Paragons from Gold-Sleigh Sunspear or Pa-Rum-Pum Drummer, Guardians from Sunspear Warden or Altar of Divinity.",
+        "A Frostbitten unit thaws when it takes damage. Taunt on Crimson Tonalli or Metztli Paragon draws their swings, and the Taunt unit thaws after the first hit.",
+        "In Clan War prep runs / Gauntlet, the Oaken Edge dealer spell's Multistrike is worth more here: the first attack spends the Frostbite and the second hits at full DMG.",
+        "Race the Survive spike. Gorm needs Volley Yeti Huckster at Tier 4, so press with the Ritual(1) cascade and Eclipse Manifest in turns 4-6."
+      ],
+      "positioning": "Your Kickstart buffer Crimson Tonalli should not be your only big attacker. Spread DMG across slots 1-3. Metztli Paragon's Mend clears negative status once it drops below half HP, so it is a good Taunt anchor in front. Gorm's Ranged units (5 cards) take no return damage from your Taunt, so don't over-invest HP in a Taunt that can't hit back.",
+      "threats": [
+        "Hailwing Zenith (Kickstart: Frostbite 3 random enemies)",
+        "Glacial Gains: Icebreaker (+3/+3 permanent per DMG reduced to 0)",
+        "Glacial Gains: Warcry",
+        "Volley Yeti Huckster + Rhino Ravager",
+        "Cold as Ice Queen (Barrier, Taunt)",
+        "Battle-scarred Mountaineer"
+      ],
+      "tech": [
+        "Metztli Paragon",
+        "Oaken Edge (dealer spell: Clan War prep runs / Gauntlet only)",
+        "Sunspear Warden",
+        "Gold-Sleigh Sunspear",
+        "Huitzilopochtli Paragon",
+        "Crimson Tonalli"
+      ]
+    },
+    {
+      "opponent": "saya",
+      "score": -1,
+      "verdict": "Unfavored",
+      "why": "Saya's Summon Storm makes permanent stats even in fights it loses. Shuriken Savant gives allies +6/+6 permanently per Ninja summoned in combat, and Nightclaw Posse adds +8/+8 per summon at End Turn. Its self-replacing Taunt front (Kabukingpin, Waylayer Lotus) soaks Xochi's few, oversized swings one chump at a time. Xochi has no Cleave or Overwhelm, so every excess point of DMG is wasted. Stealth back-row carries (Rin Shadowstrike's slot-6 Stealth and double DMG) can't be targeted by attacks. Xochi's answers: Saya is weak before Tier 3, its summons need free slots, and Blood Bond spreads damage (Stealth does not stop ability damage). Huitzilopochtli Paragon's Death hits every bonded enemy at once.",
+      "howToWin": [
+        "Punish Saya's weak Tier 1-2 bodies (1/2 to 3/1) with the Ritual(1) cascade and an early Eclipse Manifest. Group rounds 1-3 are your window.",
+        "Give big bodies more swings: Oaken Edge (Multistrike; dealer spell, Clan War prep runs / Gauntlet only) and any keyword hits from Celestial Weaver or Unmasked Weaver. Each extra attack clears another chump summon.",
+        "Bring Blood Bond into their wide board: Aquamarine Devil (2 random enemies at Kickstart), Acolmiztli Bloodblade, Huitzilopochtli Paragon (Kickstart and Attack bonds, Death deals its DMG to all bonded enemies).",
+        "Let Crimson Tonalli scale through the Final Stage. Your stats also grow every turn, so don't panic-sell the engine after one loss."
+      ],
+      "positioning": "Saya summons into its own free slots. You can't block that, so focus on killing order: big attackers in slots 1-2 swing first and clear the Taunt chumps before Savant and Posse stack. Waylayer Lotus's summoned Ninjas have First Strike, which only skips return damage when the attack kills its target, so high HP in front (Guardians at 25/25+) makes those First Strike hits trade badly for them.",
+      "threats": [
+        "Shuriken Savant (+6/+6 permanently to allies per Ninja summoned in combat)",
+        "Nightclaw Posse (Taunt, End Turn +8/+8 per summon)",
+        "Waylayer Lotus",
+        "Iron-Grip Ambushido (+4/+4 permanently per Ninja attack, repeated per Ambush)",
+        "Kunoichi Twinblade via Scarlet Ruse or Kabukingpin",
+        "Rin Shadowstrike (hero)"
+      ],
+      "tech": [
+        "Huitzilopochtli Paragon",
+        "Aquamarine Devil",
+        "Acolmiztli Bloodblade",
+        "Oaken Edge (dealer spell: Clan War prep runs / Gauntlet only)",
+        "Eclipse Manifest",
+        "Crimson Tonalli"
+      ]
+    },
+    {
+      "opponent": "tuck",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "Tuck is slow on Tier 1-3 and its key pieces are Tier 5 Legendaries (Admiral Booty Bill, Bodacious Booty, Staycation Leviathan). Xochi spikes a tier earlier with Crimson Tonalli, Gold-Sleigh Sunspear Paragons and Gloating Weaver at Tier 4, so it usually wins the Group-Stage middle. Tuck has only 2 Taunt cards and almost no Barrier, so Xochi's oversized hits trade cleanly. Tuck's Bounty axis needs enemies to take damage and die: Zahara Deadshot deals its DMG to every Bountied enemy, and Bountied deaths drop Treasures. Against Crimson-buffed 100+ HP bodies that chip damage does little and deaths come slowly. The risk is Bill's late shop-phase snowball (+3/+3 permanently to your units per Plunder trigger), which Xochi cannot disrupt, so keep pressure on before turns 8-10.",
+      "howToWin": [
+        "Use the Tier 4 window: get Crimson Tonalli, Imperial Urn sacrifices and Paragons by turns 6-7, while Tuck is still assembling Bill and Bodacious.",
+        "Keep the sacrifice counter climbing every turn (Playday Oracle at Tier 5). Crimson Tonalli's lump has to match Bill's permanent growth in the Final Stage.",
+        "Stay tall. Bounty pings and Deadshot area damage barely dent 25/25+ Guardians, so a few huge bodies beat a wide board here.",
+        "In Clan War prep runs / Gauntlet only, hold the Tuck's Last Shot or Anvil of Fates dealer spells for late in the run, when a Golden Staycation Leviathan turn can steal a round."
+      ],
+      "positioning": "Tuck's engine (Bill 4/7, Sun-Kissed Seraphine 7/9) hides in the back row, and you can't reach it except through Blood Bond. Just win the front-row race. Put Crimson Tonalli or a Guardian in slot 1 so your first swing comes from a huge body. Cursed Bounty Board's Death sets Bounties on 2 random enemies. Their Bounty damage is spread, so no special placement is needed.",
+      "threats": [
+        "Admiral Booty Bill (+3/+3 permanently to your units per Plunder)",
+        "Bodacious Booty",
+        "Staycation Leviathan + Sun-Kissed Seraphine (Baewatch: +4/+4 permanent per Treasure opened in combat)",
+        "Zahara Deadshot (Attack and Death: DMG to all Bountied enemies)",
+        "Bloodhound Bounty Hunter",
+        "Frostgild hero (+6/+6 per End Turn with a Golden on board)"
+      ],
+      "tech": [
+        "Crimson Tonalli",
+        "Gold-Sleigh Sunspear",
+        "Gloating Weaver",
+        "Imperial Urn",
+        "Beach Bod Chalchi",
+        "Huitzilopochtli Paragon"
+      ]
+    },
+    {
+      "opponent": "brimlet",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Brimlet is even slower (its payoffs are all Tier 5, turns 7-8), so Xochi's Tier 4 Crimson Tonalli and Paragon spike wins more Group-Stage rounds. In the Final Stage, Brimlet's Mild Gorgon Zola (+6/+6 to your units per discard, with Balrock the Fallen discarding 3 every End Turn) matches Sacrificial Chalchi's +6/+6 per sacrifice one for one, and Brimlet's ceiling is at least as high. Its Lucifair slot holds the scariest answers to a tall board: Lucifair, Lucifair Eveningstar and Terrorizer Lucifair destroy a random enemy at Kickstart, and Calculated Lucifair turns one into a Sturdy Mimic with the same stats, which drops its abilities. These share the slot with MVP Lucifair, so Brimlet has to give up its combat-discard burst to run them. Combat-discard summons (Ankle-Breaker Bullish) need free slots on Brimlet's side, and Xochi can't block them.",
+      "howToWin": [
+        "Bank Group Stage points with the Tier 4 spike (turns 6-7). Brimlet is weakest then.",
+        "Spread stats across the board (Crimson Tonalli, Sacrificial Chalchi, Beach Bod Chalchi) so a random Lucifair destroy costs one body, not the game.",
+        "Keep the sacrifice count high every turn. Bloodthirsty Ruler's quadratic growth and golden Crimson Tonalli are the outs against a Final-Stage Mild Gorgon Zola.",
+        "Use The Golden Sentinel as insurance: if a destroy or transform leaves you with 1 unit, it turns Golden with 3 keywords."
+      ],
+      "positioning": "Lucifair's destroy picks a random enemy, so there is no safe slot. Just avoid putting all value on one unit. Fangirl Gorgon Zola (Barrier; Attack: summons the hand Demon with the highest DMG to attack first) has a Barrier that eats your first hit, so lead with a medium attacker in slot 1 and keep the biggest swing for slot 2.",
+      "threats": [
+        "Mild Gorgon Zola (+6/+6 per discard; golden +12/+12)",
+        "Balrock the Fallen",
+        "MVP Lucifair + Ankle-Breaker Bullish",
+        "Lucifair / Terrorizer Lucifair (Kickstart: destroy a random enemy)",
+        "Calculated Lucifair (Kickstart: transform an enemy into a Sturdy Mimic)",
+        "Fangirl Gorgon Zola"
+      ],
+      "tech": [
+        "Crimson Tonalli",
+        "Bloodthirsty Ruler",
+        "Sacrificial Chalchi",
+        "The Golden Sentinel",
+        "Sunspear Warden",
+        "Cursed Heartstone (dealer spell: Clan War prep runs / Gauntlet only)"
+      ]
+    },
+    {
+      "opponent": "mimi",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Both decks are slow on turns 1-4 and bank permanent stats. Link works partly in Xochi's favour: 'When a Gnome ally takes damage, allies with Link split the damage instead', so one oversized Xochi hit split across 1-HP Tink and Botsitter tokens can kill several at once. Mimi has only 1 Taunt card, so your swings reach what you want. Every Linked death still pays Mimi, though: Watts the Freak gives Gnomes +3/+3 permanently per Linked death, and Timely Deliverer pays per Gnome ally. Aegis Wall-o-matic (Link, Barrier, Revive) eats a share of the split for free. Bro Over 9000 and Ho-Ho-Bro 9000 are Kickstart lumps that match Crimson Tonalli's. The ongoing payoffs (Wrenching Outmaneuver, Watts the Freak, Junkyard Assembly) sit in the back row, out of Xochi's reach.",
+      "howToWin": [
+        "Race the Module count: Mimi's Wrenching Outmaneuver needs Tier 4 and many Modules, so press with Eclipse Manifest and the Ritual(1) cascade in turns 4-6.",
+        "Expect the Linked swarm to die and feed Watts. Win on total stats with Crimson Tonalli plus Sacrificial Chalchi rather than on kill count.",
+        "Blood Bond on a wide board pays: Huitzilopochtli Paragon's Death hits every bonded enemy, and Aquamarine Devil bonds 2 at Kickstart.",
+        "Golden Crimson Tonalli (+20/+20 per sacrifice) is the cleanest answer to Ho-Ho-Bro 9000's per-MegaMod lump."
+      ],
+      "positioning": "Your big attackers belong in slots 1-3. They swing early into the Linked line, before Mimi's Death summons (Botsitter Legion: 3 Buddy Bots when it has space) refill it. Mimi's damage is mostly Kickstart-buffed swings, not reach, so a normal column-shielded layout with Taunt Crimson Tonalli in front is fine.",
+      "threats": [
+        "Watts the Freak (+3/+3 to Gnomes per Linked death)",
+        "Wrenching Outmaneuver",
+        "Bro Over 9000 (Kickstart +4/+4 per Module per unit)",
+        "Ho-Ho-Bro 9000 (+10/+10 per MegaMod gained this game)",
+        "Aegis Wall-o-matic (Link, Barrier, Revive)",
+        "Botsitter Legion"
+      ],
+      "tech": [
+        "Crimson Tonalli",
+        "Huitzilopochtli Paragon",
+        "Aquamarine Devil",
+        "Eclipse Manifest",
+        "Sacrificial Chalchi"
+      ]
+    },
+    {
+      "opponent": "gulfang",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Gulfang's main engine, Shop devour (Overcharged Voltara: +11/+11 to your units per devour this turn), is a Recruit-Phase race against Xochi's sacrifices, which run at about the same pace (Sacrificial Chalchi +6/+6 per sacrifice plus Crimson Tonalli's Kickstart lump). Against its combat-summon line, Xochi has a real edge. Funkadelic Noxious Drake's 3 Dragons 'attack immediately', and Taunt walls soak those swings: Crimson Tonalli, Metztli Paragon and big Guardians absorb hits that Bonzo Guardian's +10 DMG can't push through. Gulfang has the most back-row reach in the game (7 Flying, 6 Cleave cards) and one tall-board killer, the Maw slot: 'Taunt. Kickstart: Capture the enemy opposite to me' (Roosted Maw then deals 50 DMG to it when hurt, Gluttonous Maw keeps its stats if it survives). The lean board (Lonewing Alpha, Drakeheart doubling the last unit) loses to a wide Xochi board of Paragons.",
+      "howToWin": [
+        "Keep the sacrifice counter in step with Gulfang's devour count. Playday Oracle with Pa-Rum-Pum or Jolly Drummer to its right gives a sacrifice and a Paragon every Start Turn.",
+        "Taunt bodies blunt the summon line. Crimson Tonalli or Metztli Paragon takes the 'attack immediately' swings from Noxious Drake summons.",
+        "If you see Maw, put a cheap body in the slot facing it (Tribal Etching: Taunt, Death gives 2 Offering Spells). Don't feed it your carry.",
+        "Against the lean board, go wide. Lonewing Alpha's End Turn pays per empty slot on Gulfang's side, and many 25/25s beat one Drakeheart-doubled carry."
+      ],
+      "positioning": "Flying targets the back row but must deal with Taunt first, so a Taunt unit (Crimson Tonalli, Metztli Paragon, Tribal Etching) protects your back-row Playday Oracle pair from Flying Dragons. Cleave hits the neighbours in the same row, so don't put three key bodies side by side in a row Cleave can hit. Mix in one fodder unit.",
+      "threats": [
+        "Overcharged Voltara (+11/+11 per devour this turn)",
+        "Funkadelic Noxious Drake + Bonzo Guardian",
+        "Maw / Roosted Maw / Gluttonous Maw (Kickstart: capture the enemy opposite)",
+        "High-Pitch Sore Loser (End Turn +4/+4 to allies per Dragon summoned last combat)",
+        "Guardian Subjugator",
+        "Drakeheart relic (Dec)"
+      ],
+      "tech": [
+        "Crimson Tonalli",
+        "Metztli Paragon",
+        "Tribal Etching",
+        "Playday Oracle",
+        "Pa-Rum-Pum Drummer",
+        "Sunspear Warden"
+      ]
+    },
+    {
+      "opponent": "mortimer",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Mortimer's Cursed units die right after attacking, so its Death and Avenge value fires whatever Xochi does. Madame Ghoulish gives its Undead +10/+10 per death, and its 18 Taunt cards (Review-Bombed Summoner gives Cursed, Taunt and +10 DMG) soak Xochi's few big swings. Blood Bond, Xochi's main combat tool, can backfire. Zombie Shelob Syphi gives its row +5/+5 permanently every time an Undead takes damage, so extra Blood Bond damage on Undead feeds the Hurt ladder. Xochi's 25/25+ bodies shrug off the 1-DMG pings (Zombie Frightful Baggins, Ungoliant-Phobia), Xochi's engine is all Recruit Phase, and Mortimer stalls if it loses fast early. Even.",
+      "howToWin": [
+        "Punish Mortimer's tempo-light start. It needs early deaths to start its counters, so win Group rounds 2-4 with the Ritual(1) cascade.",
+        "Don't run Blood Bond sources against a Zombie Hurt board (Aquamarine Devil, Acolmiztli Bloodblade). Pick Crimson Tonalli and Sacrificial Chalchi stats instead.",
+        "Plan to chew through Taunt. The extra bodies from Gloating Weaver and Altar of Quetzal (plus the Oaken Edge dealer spell's Multistrike in Clan War prep runs / Gauntlet) let you clear their refilling Taunt line.",
+        "Ungoliant-Phobia pings all units at Attack and on Death, so treat your Barriers (Arrogant Itzpapa; Safeguard in Clan War prep runs / Gauntlet) as gone after the first ping."
+      ],
+      "positioning": "Mortimer's damage comes from Cursed swings and board pings, not Flying, so standard columns work. Put your biggest HP units in front to absorb Review-Bombed's +10 DMG Cursed hits. Shelob Syphi buffs her own row, so you can't target her. Plan to out-stat it.",
+      "threats": [
+        "Zombie Shelob Syphi (row +5/+5 per Undead damaged)",
+        "Madame Ghoulish + Review-Bombed Summoner",
+        "Ungoliant-Phobia (Cursed; 1 DMG to all units on Attack and Death)",
+        "Doyenne Ghoulish / Spider Queen Syphi full-board summons",
+        "Voidbound Blade relic (Dec)"
+      ],
+      "tech": [
+        "Crimson Tonalli",
+        "Sacrificial Chalchi",
+        "Beach Bod Chalchi",
+        "Oaken Edge (dealer spell: Clan War prep runs / Gauntlet only)",
+        "Gloating Weaver",
+        "Altar of Quetzal"
+      ]
+    },
+    {
+      "opponent": "fiddle",
+      "score": -1,
+      "verdict": "Unfavored",
+      "why": "Fiddle scales on your attacks. Heckle fires 'before an enemy attacks': Delirious Duo gives its units +6/+3 permanently each time, Rampant-Ref Dodo re-fires the other Heckles, and Overhead Outrider pays +9/+1 per Heckle at End Turn. The Trap wall (Revive and Taunt Traps, with Apex Dodo doubling the first summon) stretches the fight. Every extra Xochi swing feeds a Heckle, and Xochi has no Flying, Cleave or Overwhelm to reach the back-row Heckle units. The Poison Siphon side plan targets your biggest unit. Frothing Guzzler's Kickstart deals 2 DMG to the strongest enemy and Poisons it, then Glowcap Cherisher hands half of that unit's stats to a Goblin every Start Turn. Xochi's mitigations: its team-wide buffs (Crimson Tonalli, Sacrificial Chalchi) spread stats so half of the strongest is a smaller share, and Metztli Paragon's Mend clears negative status once HP drops below half.",
+      "howToWin": [
+        "Pressure early: Fiddle's Heckle storm needs Tier 4-5 Legendaries. Use Eclipse Manifest and Swung Drummer buffs to win rounds 2-5.",
+        "Fewer, bigger swings feed fewer Heckles. Each Xochi attack should kill its target, so stack DMG rather than going wide with weak attackers that hit Traps for nothing.",
+        "Don't build a single carry against Frothing Guzzler and Glowcap Cherisher. Starbound Ruler or Bloodthirsty Ruler holding all your stats is exactly what Glowcap steals. Prefer board-wide Crimson Tonalli and Sacrificial Chalchi.",
+        "Use Blood Bond on Traps: when one bonded Trap takes damage, another bonded enemy takes it too, and Huitzilopochtli Paragon's Death hits every bonded enemy, which helps clear 1-HP Trap walls."
+      ],
+      "positioning": "Put the Kickstart-buffed heavy hitters in slots 1-2 so they swing first and kill before the Heckle count climbs. Metztli Paragon goes front as the Taunt anchor (its Mend cleans Poisoned). Frothing Guzzler picks the strongest enemy, so if one unit is far ahead, make it a Taunt or Revive body you can afford to have siphoned.",
+      "threats": [
+        "Delirious Duo (Heckle(1): +6/+3 permanently to its units)",
+        "Rampant-Ref Dodo (re-triggers Heckles; 3 left)",
+        "Overhead Outrider (+9/+1 per Heckle)",
+        "Apex Dodo Trap wall (Revive Taunt Traps)",
+        "Frothing Guzzler + Glowcap Cherisher (steal half your strongest unit's stats)",
+        "Absolute Stinker (Attack and Death: trigger a Heckle)"
+      ],
+      "tech": [
+        "Metztli Paragon",
+        "Huitzilopochtli Paragon",
+        "Crimson Tonalli",
+        "Sacrificial Chalchi",
+        "Eclipse Manifest",
+        "Aquamarine Devil"
+      ]
+    },
+    {
+      "opponent": "elyra",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Both are slow late-game engines that spike at Tier 4. Elyra's comes from Harmonic Astrolabe (End Turn: +10/+10 to your units, repeated per unique Focus Spell cast), Xochi's from Crimson Tonalli, Gloating Weaver and Paragons. Elyra is weaker before Tier 4 than Xochi's Ritual(1) cascade, so Xochi usually takes more early Group rounds. Late, Starbound Zephyr's Focus recast on Recursive Fizzlewick grows one unit by hundreds a turn, and Xochi has no destroy, transform or Capture to answer a single carry. Elyra's Piercing (10 cards, such as Moonlit Strix and Titanic Talos) hits the whole column of its target, including your back row. Its Taunts (Monolithic Talos with +20 HP and Mend from its Focus, Archmagus Fizzlewick) stall your swings. The 6-card hand limit chokes both decks (Focus spells for them, Offerings and Paragons for you).",
+      "howToWin": [
+        "Use your earlier tempo: Ritual(1) bodies, Swung Drummer sells and Eclipse Manifest beat Elyra's weak Tier 1-3 boards.",
+        "From Tier 4, don't let Offering Spells and Paragons clog your hand. Play or use them every turn so you don't overflow, just as Elyra has to.",
+        "Answer the single Fizzlewick or Zephyr carry with Blood Bond: Xolotl Guardian's Attack bonds an enemy and deals half its DMG to it, and Huitzilopochtli Paragon's Death hits every bonded enemy.",
+        "Match their per-turn growth with Beach Bod Chalchi and Bloodthirsty Ruler in the Final Stage."
+      ],
+      "positioning": "Piercing hits the target's whole column. Put a cheap body behind your Taunt unit (the most-hit column), not your Playday Oracle pair. Keep the Oracle pair behind a non-Taunt front unit. Elyra's Spellweaver Beatrix (4/4) and the Focus-count units are fragile, but you can't reach the back row, so race the front.",
+      "threats": [
+        "Harmonic Astrolabe (+10/+10 per unique Focus cast)",
+        "Spellweaver Beatrix + Attack-Mode Talos (Multistrike Focus)",
+        "Recursive Fizzlewick + Starbound Zephyr",
+        "Moonlit Strix (Piercing, Channel(1): +12/+6 permanent)",
+        "Monolithic Talos (Taunt; Focus: +20 HP and Mend)"
+      ],
+      "tech": [
+        "Xolotl Guardian",
+        "Huitzilopochtli Paragon",
+        "Eclipse Manifest",
+        "Beach Bod Chalchi",
+        "Bloodthirsty Ruler",
+        "Swung Drummer"
+      ]
+    }
+  ],
+  "pairings": [
+    {
+      "partner": "roni",
+      "rating": "A",
+      "why": "Combo fires when you play ANY unit of at least the Combo unit's Tier, whatever its faction. Xochi turns plays into high-Tier units for free: Altar of Divinity (Tier 5) discovers a Tier 5 Guardian, Sunspear Guardian (Tier 4) gets a Guardian, and Gold-Sleigh Sunspear (Tier 4) discovers a Paragon. Each of those plays is a Combo trigger, so Xochi's hand of Guardians feeds Roni's Faelan Twinspell and Recurring Archivist, and the Archivist's End Turn buff (allies, any faction) lands on your 25/25s.",
+      "crossCombos": [
+        {
+          "name": "Guardian Combo Chain",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Altar of Divinity"
+            },
+            {
+              "type": "unit",
+              "name": "Faelan Twinspell"
+            },
+            {
+              "type": "unit",
+              "name": "Recurring Archivist"
+            },
+            {
+              "type": "keyword",
+              "name": "Combo"
+            }
+          ],
+          "howItWorks": [
+            "Have Faelan Twinspell (Tier 5, 'Combo: Give me +7/+5 permanently and Ranged or Barrier until next turn') and Recurring Archivist (Tier 5, 'End Turn: Give allies +6/+4 for each Combo triggered this turn') on board.",
+            "Play Altar of Divinity (Tier 5, 'Play: Discover a Guardian'). Playing a Tier 5 unit fires Faelan's Combo: +7/+5 permanently.",
+            "Play the discovered Guardian (Tier 5, 25/25). That is another Tier 5 play, so Faelan fires again.",
+            "At End Turn, Recurring Archivist gives every ally +6/+4 for each Combo triggered this turn. With 2 Combos that is +12/+8 to your Aztecs and Elves alike."
+          ]
+        },
+        {
+          "name": "Paragon Enchantment",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Gold-Sleigh Sunspear"
+            },
+            {
+              "type": "unit",
+              "name": "Glorious Enchanter"
+            },
+            {
+              "type": "unit",
+              "name": "Sacrificial Chalchi"
+            },
+            {
+              "type": "keyword",
+              "name": "Sacrifice"
+            }
+          ],
+          "howItWorks": [
+            "Glorious Enchanter (Tier 3) has 'Combo: Give an ally stats equal to its Tier permanently and Barrier until next turn.'",
+            "Play Gold-Sleigh Sunspear (Tier 4, 'Play: Sacrifice me to discover a Paragon and give it half my stats'). The Tier 4 play fires Enchanter's Combo, and the self-sacrifice fires Sacrificial Chalchi ('When a unit is sacrificed, give your units +6/+6') and lowers every Ritual by 1.",
+            "If the discovered Paragon is Tier 3 or higher (Ehecatl, Xipe Totec or a Tier 5 Paragon), playing it fires Enchanter's Combo again."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "saya",
+      "rating": "A",
+      "why": "Saya's hand carry counts the DMG of every unit in your hand, whatever its faction, and Xochi fills the hand with 15-25 DMG Paragons and Guardians. Xochi's Legendary hero Elder Tezozomoc pays per card in hand at Kickstart, so one held hand powers both decks. Saya's Shuriken Savant gives 'allies' +6/+6 permanently per Ninja summoned in combat, which grows your Aztecs too.",
+      "crossCombos": [
+        {
+          "name": "Guardian-Loaded Twinblade",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Kunoichi Twinblade"
+            },
+            {
+              "type": "unit",
+              "name": "Scarlet Ruse"
+            },
+            {
+              "type": "unit",
+              "name": "Sunspear Guardian"
+            },
+            {
+              "type": "hero",
+              "name": "Elder Tezozomoc"
+            },
+            {
+              "type": "keyword",
+              "name": "Ambush"
+            }
+          ],
+          "howItWorks": [
+            "Keep Kunoichi Twinblade in hand ('Revive. Ambush: Gain DMG equal to the total DMG of units in your hand').",
+            "Play Sunspear Guardian ('Play: Get a Guardian') and hold the 25/25 Guardian in hand instead of playing it. Paragons from Gold-Sleigh Sunspear or Pa-Rum-Pum Drummer can be held the same way.",
+            "When Scarlet Ruse dies in combat ('Death: Summon an exact copy of a unit with Ambush from your hand'), the Twinblade copy's Ambush adds the DMG of every unit still in hand, including the held Guardian's 25+.",
+            "With Elder Tezozomoc as hero, the same full hand also gives your units stats equal to your Shop Tier per unit or spell in hand at Kickstart. Watch the 6-card hand limit."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "tuck",
+      "rating": "B",
+      "why": "Both December Xochi relics pay on sells as well as sacrifices: Imperial Urn ('When you sacrifice or sell a unit, give other units +2/+2') and Fortune Blade ('The first 2 times you sacrifice or sell a unit each turn, get a Coin'). Tuck's sell axis replaces each sold Pirate with a new one, and Admiral Booty Bill's permanent +3/+3 per Plunder goes to all your units, Aztecs included.",
+      "crossCombos": [
+        {
+          "name": "Pirate Sell Parade",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Blacklisted Bounty Board"
+            },
+            {
+              "type": "unit",
+              "name": "Lily-Livered Lockbeak"
+            },
+            {
+              "type": "relic",
+              "name": "Imperial Urn"
+            },
+            {
+              "type": "relic",
+              "name": "Fortune Blade"
+            },
+            {
+              "type": "keyword",
+              "name": "Sell"
+            }
+          ],
+          "howItWorks": [
+            "Keep Lily-Livered Lockbeak on board ('When you sell a Pirate, give allies +3/+2').",
+            "Sell Blacklisted Bounty Board ('Sell: Get a Pirate'): Lockbeak gives allies +3/+2, Imperial Urn gives your other units +2/+2, and Fortune Blade gives a Coin (first 2 sacrifices or sells each turn).",
+            "Replay the free Pirate and repeat with the next Sell unit. Every sale is about +5/+4 to the board and the first two also pay a Coin back."
+          ]
+        },
+        {
+          "name": "Treasure Fodder",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Hoarding Scavenger"
+            },
+            {
+              "type": "unit",
+              "name": "Mazatl Sprite"
+            },
+            {
+              "type": "unit",
+              "name": "Admiral Booty Bill"
+            },
+            {
+              "type": "keyword",
+              "name": "Sacrifice"
+            }
+          ],
+          "howItWorks": [
+            "Play Hoarding Scavenger (Tier 1, 'Play: Get 2 Treasures'). Its job is done once the Treasures are in hand.",
+            "Play Mazatl Sprite ('Play: Sacrifice a unit to get an Aztec of its Tier') on the spent Scavenger. You get a Tier 1 Aztec back, +1 to every 'sacrificed this game' counter, and every Ritual goes down by 1.",
+            "Open the Treasures with Plunder units out: each Plunder trigger makes Admiral Booty Bill give your units (Aztecs too) +3/+3 permanently."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "mortimer",
+      "rating": "B",
+      "why": "Xochi has two in-combat summoners that Mortimer pays for: Gravebound Wind Splitter (Attack: summon a copy of a sacrificed Aztec or Neutral) and Kukulkan Guardian (Death: summon an exact copy of the strongest Aztec you sacrificed, with Cursed). Mortimer's summon payoffs count 'a unit', not only Undead: Doyenne Ghoulish and the Ascended Syphi counter. Riptide Reaver pays extra when the ally that died is Cursed.",
+      "crossCombos": [
+        {
+          "name": "Grave Splitter Summons",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Gravebound Wind Splitter"
+            },
+            {
+              "type": "unit",
+              "name": "Doyenne Ghoulish"
+            },
+            {
+              "type": "unit",
+              "name": "Ascended Syphi"
+            }
+          ],
+          "howItWorks": [
+            "Sacrifice Aztecs during the game so Gravebound Wind Splitter has copies to summon ('Attack: Summon a copy of a different non-Guardian Aztec or Neutral you sacrificed this game and give it my DMG').",
+            "Doyenne Ghoulish: 'When you summon a unit in combat, give it +8/+8. If there is no space gain +8/+8 permanently instead.' The summoned copy gets +8/+8, and on a full board Doyenne itself grows permanently.",
+            "Ascended Syphi 'Has +5/+5 for each unit you summoned in combat this game (wherever this is)', so every Gravebound summon raises it permanently."
+          ]
+        },
+        {
+          "name": "Cursed Guardian Echo",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Kukulkan Guardian"
+            },
+            {
+              "type": "unit",
+              "name": "Riptide Reaver"
+            },
+            {
+              "type": "keyword",
+              "name": "Cursed"
+            }
+          ],
+          "howItWorks": [
+            "Kukulkan Guardian: 'Death: Summon an exact copy of different strongest Aztec you sacrificed this game and give it Cursed.' It needs a free slot.",
+            "The Cursed copy dies right after it attacks (Cursed keyword).",
+            "Riptide Reaver's 'Avenge(1): Gain +3/+3 permanently. Gain +6/+6 permanently instead if the ally that died is Cursed' gives it +3/+3 when Kukulkan dies and +6/+6 when the Cursed copy dies."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "elyra",
+      "rating": "B",
+      "why": "Elyra pays for spells cast and cards added, whatever their faction. Elder Tezozomoc's End Turn Coin Spell is a Coin spell for Channel, and Xochi's Offering Spell generators (Surging Tide Oracle, Lunging Spear Thrower) count as 'cards added' for Supreme Beatrix. The Offerings then reduce your Rituals too.",
+      "crossCombos": [
+        {
+          "name": "Coin-Spell Channel",
+          "pieces": [
+            {
+              "type": "hero",
+              "name": "Elder Tezozomoc"
+            },
+            {
+              "type": "unit",
+              "name": "Moonlit Strix"
+            },
+            {
+              "type": "keyword",
+              "name": "Channel (X)"
+            }
+          ],
+          "howItWorks": [
+            "Elder Tezozomoc: 'End Turn: Get a Coin Spell.'",
+            "Channel(X) counts Focus, Keyword or Coin spells cast. Cast the Coin Spell next turn and Moonlit Strix's 'Channel(1): Give me +12/+6 permanently' fires: +12/+6 every turn from the hero alone, plus the Coin."
+          ]
+        },
+        {
+          "name": "Offering Delivery",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Supreme Beatrix"
+            },
+            {
+              "type": "unit",
+              "name": "Surging Tide Oracle"
+            },
+            {
+              "type": "spell",
+              "name": "Offering Spell"
+            },
+            {
+              "type": "keyword",
+              "name": "Ritual"
+            }
+          ],
+          "howItWorks": [
+            "Surging Tide Oracle: 'Start Turn: Get 2 Offering Spells.' Supreme Beatrix: 'When you add a card, give allies +1/+2.' That is +2/+4 to allies every Start Turn.",
+            "Cast each Offering ('Reduce a unit's Ritual by 1') on a Ritual(1) unit such as Flowing Ameyalli or Gift-Knitting Bloodblade so it fires again. Floating Ghost Stepper then adds +2/+2 to your units per Ritual triggered."
+          ]
+        }
+      ]
+    }
+  ]
+}

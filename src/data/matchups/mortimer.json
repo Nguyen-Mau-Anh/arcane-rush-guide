@@ -1,0 +1,739 @@
+{
+  "dealer": "mortimer",
+  "vs": [
+    {
+      "opponent": "thunk",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Thunk wins by attack volume: Uruk Captain gives its row's Orcs Multistrike and Rage, and Tyrranical Tul'Rag ('When an Orc attacks, give all allies +12/+4') or Taskmaster Tul'Rag pay per swing. Mortimer floods the board with Taunt: Masquerading Spiders and Hatchling-Phobia summon Cursed Spiders with Taunt, and Deathly Invoker gives every Undead summoned in combat '+10/+10 and Taunt'. So many of Thunk's extra swings go into tokens that die anyway, and every one of those deaths still pays Mortimer (Riptide Reaver +6/+6 permanently per Cursed death, Viktor Soul +1 DMG per Death ability). Thunk has real reach onto Mortimer's back-row banks, though. Farshot Volley ('Attack: Deal 6 DMG to units in the back row') kills Riptide Bulwark (6/3) and puts Zombie Shelob Syphi (9/6) to 0 in one swing, Double-Nocked Farshot's Kickstart shot kills the 1-HP Cursed openers before they attack, and Overwhelm (Axers, Breathstealer) spills onto the back row. Each Cursed token killed is also a free Slay for Grimgut Skullcleaver. Both sides bank permanent stats (Whetstone Armsbearer vs Shelob/Madame Ghoulish). Even.",
+      "howToWin": [
+        "Get Zombie Shelob Syphi and Riptide Bulwark big early. Bulwark gains +2/+6 permanently per Undead damage event, so after a few Zombie Frightful Baggins pings it survives a Farshot Volley (6 DMG).",
+        "Use Bloodiest Mary ('Before this is attacked, give the attacking enemy Cursed') against Two-Time Kaz and Multistrike Orcs: a Cursed attacker dies right after its first attack (whether Rage stops this is untested; Cursed is not damage).",
+        "Keep a Taunt token in front of every bank column. Deathly Invoker turns each Spider into a 12/11 Taunt wall in combat, which absorbs Captain's Multistrike swings.",
+        "In the Final Stage play Madame Ghoulish with Soul Blast Seti seated to her right, so the +10/+10 to Undead lands at Kickstart before Tyrranical's burst. Voidbound Blade (December Epic level: 'Kickstart: Trigger the Death ability of a random ally.') only does it when its random pick lands on Madame."
+      ],
+      "positioning": "Banks (Zombie Shelob Syphi, Riptide Bulwark, Deathly Invoker) in the back row behind non-Cursed front units, because a Cursed front unit dies after its swing and opens the column. Put Masquerading Spiders or Hatchling-Phobia in front of a bank: their Death refills the slot with Taunt Spiders. If Farshot Volley is on their board, hold Bulwark until it has grown past 6 HP.",
+      "threats": [
+        "Farshot Volley",
+        "Double-Nocked Farshot",
+        "Uruk Captain",
+        "Tyrranical Tul'Rag",
+        "Two-Time Kaz",
+        "Breathstealer",
+        "Grimgut Skullcleaver"
+      ],
+      "tech": [
+        "Riptide Bulwark",
+        "Deathly Invoker",
+        "Bloodiest Mary",
+        "Masquerading Spiders",
+        "Hatchling-Phobia",
+        "Madame Ghoulish",
+        "Voidbound Blade"
+      ]
+    },
+    {
+      "opponent": "roni",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Roni defends with Barrier (Oakheart Warden, Oakheart Stalwart, Peak Caedrel), and a Cursed unit that hits a Barrier deals nothing and dies anyway. Quickshot Archer ('When an enemy unit is summoned, I attack it immediately', 5 uses, Ranged) shoots Mortimer's summoned Spiders, Risen and Bettys. But Ungoliant-Phobia's 'Attack and Death: Deal 1 DMG to all units' strips every Barrier on Roni's board at once. Each Cursed token Quickshot kills still counts as an ally death for Riptide Reaver, Hangry Skulga and Madame-style counters. Roni grows in the Recruit Phase (Recurring Archivist, Faelan Twinspell, Unifying Swordmaster), so neither side can stop the other's permanent scaling. Roni has little reach into the back row besides Cleave on the Aeris line and Aerion Cloudscale's Flying. Even.",
+      "howToWin": [
+        "Lead with Ungoliant-Phobia: its Attack ping fires the moment before it attacks, so the Barrier it hits is already gone.",
+        "Rely on Death value that does not need hits: Madame Ghoulish, Hatchling-Phobia and Infesting Spider Mama pay on death, even if Quickshot Archer shoots their tokens.",
+        "Scale in the back row: Zombie Shelob Syphi and Riptide Bulwark grow from your own Zombie Frightful Baggins pings, which Barrier on Roni's side does not stop.",
+        "Against Windstrike Grandmaster tempo in Group rounds 1-3, Masquerading Spiders' Taunt tokens soak its Multistrike row."
+      ],
+      "positioning": "Taunt tokens in front, banks in the back row. Roni's Ranged units do not reach the back row on their own, so the column shield holds unless Aerion Cloudscale gives Flying (Taunt still comes first). Put Ungoliant-Phobia in slot 1 so it attacks first and strips Barriers before your other Cursed swings.",
+      "threats": [
+        "Quickshot Archer",
+        "Oakheart Warden",
+        "Oakheart Stalwart",
+        "Peak Caedrel",
+        "Recurring Archivist",
+        "Aerion Cloudscale"
+      ],
+      "tech": [
+        "Ungoliant-Phobia",
+        "Zombie Shelob Syphi",
+        "Madame Ghoulish",
+        "Infesting Spider Mama",
+        "Masquerading Spiders",
+        "Riptide Reaver"
+      ]
+    },
+    {
+      "opponent": "jingle_jack",
+      "score": -1,
+      "verdict": "Unfavored",
+      "why": "A neutral-heavy board carries exactly the tools Mortimer's weak points list. Shay the Warden ('Kickstart: Give Barrier to your units with Taunt') means every Cursed attacker that hits a Taunt unit deals nothing and dies. Vengeful Shakka ('Kickstart: Steal Taunt from all enemy units') removes the Taunt from Masquerading Spiders, Hatchling-Phobia and Review-Bombed targets that are on the board at Kickstart, so Jack's attackers reach the back-row banks. Getova Here ('Kickstart: Enemy units swap rows') moves Zombie Shelob Syphi and Riptide Bulwark into the front row. Mortimer keeps it close: Ungoliant-Phobia's 1-DMG-to-all ping strips Shay's Barriers, Taunt given to Spiders summoned after Kickstart by Deathly Invoker is not stolen, and Mortimer's Death value doesn't depend on winning trades. Jack's Hurt units (Fortunate Son, Death Metal Rider, Shay the Vanguard) also profit from Ungoliant's ping, so the ping cuts both ways.",
+      "howToWin": [
+        "Make the Taunt late: Deathly Invoker gives Taunt to Undead summoned in combat, after Vengeful Shakka's Kickstart steal.",
+        "Open with Ungoliant-Phobia in slot 1 to pop Shay the Warden's Barriers before your other Cursed swings.",
+        "Do not feed Deadly Joke your carry. A Cursed token that kills Deadly Joke loses nothing; Madame Ghoulish or a big Shelob row unit that kills it is destroyed.",
+        "Score with Death value (Madame Ghoulish, Infesting Spider Mama, Voidbound Blade) rather than with trades into Barrier Taunt walls."
+      ],
+      "positioning": "If Getova Here is on their board, mirror your rows: put the banks (Zombie Shelob Syphi, Riptide Bulwark) in the front row and the Taunt fodder in the back, so the swap puts the banks behind the fodder. Without Getova, keep banks in the back row as usual.",
+      "threats": [
+        "Shay the Warden",
+        "Vengeful Shakka",
+        "Getova Here",
+        "Deadly Joke",
+        "Double-Trouble Bjorn",
+        "Fortunate Son"
+      ],
+      "tech": [
+        "Ungoliant-Phobia",
+        "Deathly Invoker",
+        "Madame Ghoulish",
+        "Infesting Spider Mama",
+        "Voidbound Blade",
+        "Soul Nuke Nufu"
+      ]
+    },
+    {
+      "opponent": "barmund",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Barmund grows almost entirely in the Recruit Phase (Cheerer's Union, Toastmaster Thorim, Gunnar Copperhammer, Brew-Mammy Boima), and Mortimer cannot touch that. In combat Barmund's defence is Taunt and Barrier (Grand Vaultkeeper, Adventurous Attendant, Ruffled Rock Bouncer, Splashguard Skab, Skab's Shield), which wastes Cursed swings, but Ungoliant-Phobia's 'Deal 1 DMG to all units' removes every Barrier at once. The ping also triggers Barmund's Hurt units (Adventurous Attendant and Brewful Protector 'Hurt: Get a Brew'), so it feeds their Cheers engine a little. Barmund's only reach is Overwhelm (AWOL Warcrier, Dromlim Smash), which spills once onto a random enemy and can hit a back-row bank. Neither side punishes the other's core engine, so it comes down to who scales faster: Barmund's golden Cheerer's Union against Shelob/Madame stacks. Even.",
+      "howToWin": [
+        "Win the early rounds: Barmund's T1-T2 boards are weak, and Zombie Taxman plus Masquerading Spiders is steady pressure while you bank Coin Spells.",
+        "Save Ungoliant-Phobia for Barrier-heavy boards (Skab's Shield, Ruffled Rock Bouncer). Against Attendant-heavy Taunt walls the ping gives them Brews.",
+        "Grow Riptide Bulwark (+2/+6 permanently per Undead damage event) so a single Overwhelm spill does not kill it.",
+        "Late, Madame Ghoulish's +10/+10 to Undead matches the big Dwarf bodies; Voidbound Blade (December Epic level: 'Kickstart: Trigger the Death ability of a random ally.') can fire it at Kickstart when its random pick lands on her."
+      ],
+      "positioning": "Barmund has no Flying or Cleave, so the column shield protects the back row. Put durable bodies (Brutal Fishman: Taunt and Revive) in front of Zombie Shelob Syphi so Overwhelm excess has fewer low-HP targets to spill onto.",
+      "threats": [
+        "Cheerer's Union",
+        "Toastmaster Thorim",
+        "AWOL Warcrier",
+        "Dromlim Smash",
+        "Skab's Shield",
+        "Splashguard Skab",
+        "Adventurous Attendant"
+      ],
+      "tech": [
+        "Ungoliant-Phobia",
+        "Zombie Taxman",
+        "Riptide Bulwark",
+        "Brutal Fishman",
+        "Madame Ghoulish",
+        "Voidbound Blade"
+      ]
+    },
+    {
+      "opponent": "gorm",
+      "score": -1,
+      "verdict": "Unfavored",
+      "why": "Survive means 'When you survive an attack (either you attack an enemy or an enemy attacks you)'. Mortimer's plan is many small Cursed swings, and every one that does not kill a Gorm unit is a Survive trigger for it: Rhino Ravager ('Kickstart and Survive: Give your units +6 DMG permanently for each ally with Survive'), Peerless Protector (+4/+4 permanently to different allies) and Rampaging Yeti on the Rocks (Survive: +6/+6 permanently and Cleave). Gorm's Taunt and Barrier bodies (Cold as Ice Queen, Rhino Ravager) soak the first swings. Gorm's Yeti Munchkins also have Hurt (Scheming Yeti Munchkins: 'Hurt: Give your Yetis everywhere +8 DMG'), so Ungoliant-Phobia's ping helps them. Mortimer's edges: Frostbite ends when the unit takes damage, so Zombie Frightful Baggins' self-ping clears Frostbite from your units if Gorm's Kickstart resolved first (order untested). Madame Ghoulish and Infesting Spider Mama pay on Death no matter what they hit.",
+      "howToWin": [
+        "Attack less often but harder: the Zombie Hurt ladder and Madame Ghoulish give fewer, bigger swings than Spider floods, which gives Gorm fewer Survive triggers.",
+        "Give damage to the units that do not have Survive. Review-Bombed Summoner's +10 DMG on a Cursed attacker can kill a Survive unit in one hit instead of feeding it.",
+        "Use Zombie Frightful Baggins against Frostbite boards (Battle-scarred Mountaineer, Hailwing Zenith, Giant Jurgen): its ping clears Frostbite on your units.",
+        "Hold Ungoliant-Phobia if their board is built on Yeti Munchkins' Hurt; use it if Barrier sits on Rhino Ravager or Cold as Ice Queen."
+      ],
+      "positioning": "Gorm's payoffs Volley Yeti Huckster (8/4) and Glacial Gains: Warcry (4/6) are low-HP back-row units; you have little reach, so Soul Nuke Nufu's random split damage is the main way to hit them. Keep your banks behind Taunt tokens: Cael Splitshot and Rampaging Yeti on the Rocks have Cleave, so don't put a bank next to the Taunt token they will be hitting in the same row.",
+      "threats": [
+        "Rhino Ravager",
+        "Volley Yeti Huckster",
+        "Peerless Protector",
+        "Rampaging Yeti on the Rocks",
+        "Cold as Ice Queen",
+        "Glacial Gains: Warcry",
+        "Scheming Yeti Munchkins"
+      ],
+      "tech": [
+        "Zombie Frightful Baggins",
+        "Review-Bombed Summoner",
+        "Madame Ghoulish",
+        "Soul Nuke Nufu",
+        "Voidbound Blade",
+        "Zombie Shelob Syphi"
+      ]
+    },
+    {
+      "opponent": "tuck",
+      "score": -1,
+      "verdict": "Unfavored",
+      "why": "Several of Mortimer's tools pay Tuck. Ungoliant-Phobia's 'Attack and Death: Deal 1 DMG to all units' hits Tuck's units too, and each ping on Underhanded Bounty Hunter fires its Hurt ('Get a Treasure and give me +3 DMG permanently'). With Tubular Turncoat that Treasure is opened in combat as a Baewatch, and Sun-Kissed Seraphine gives +4/+4 permanently per open. Cursed units die right after they attack, so a Cursed attacker that Ruthless or Intimidating Bounty Hunter marks ('Before I am attacked, set a Bounty on my attacker') dies with its Bounty and drops a Treasure for Tuck. Tuck also has back-row reach: Seismic Titan's Attack splits its DMG across your back row, and Zahara Deadshot/Niceshot hit every Bountied enemy. Mortimer stays in the game because Tuck's engine pieces are fragile back-row units (Admiral Booty Bill 4/7, the 9/3 Titans) and Soul Nuke Nufu's split damage reaches them, and because Madame Ghoulish and Zombie Shelob Syphi still grow huge. Unfavored, not a hard counter.",
+      "howToWin": [
+        "Leave Ungoliant-Phobia out against Bounty Hunter boards; use Zombie Frightful Baggins, which pings only your own units.",
+        "Ruthless Bounty Hunter (2/6) has Taunt, so your first swings go into it and each attacker gets a Bounty. Let a big hitter go first (Madame Ghoulish 10/10, or the unit Review-Bombed Summoner gave +10 DMG) so the first hit kills it before the Cursed tokens swing.",
+        "Late, Soul Nuke Nufu and Zombie Seti split damage across enemies and can kill Admiral Booty Bill (4/7) and the 9/3 Titans in the back row.",
+        "Get ahead early: Tuck is slow on T1-T3, and Zombie Taxman plus Masquerading Spiders gives steady Group Stage pressure."
+      ],
+      "positioning": "Seismic Titan splits damage over your back row, so don't leave a lone low-HP bank there. Put Riptide Bulwark (it gains +2/+6 per Undead damage event) next to Zombie Shelob Syphi. Put Madame Ghoulish in the front row, where her Cursed swing and Death happen early.",
+      "threats": [
+        "Underhanded Bounty Hunter",
+        "Ruthless Bounty Hunter",
+        "Tubular Turncoat",
+        "Sun-Kissed Seraphine",
+        "Seismic Titan",
+        "Zahara Deadshot",
+        "Admiral Booty Bill"
+      ],
+      "tech": [
+        "Zombie Frightful Baggins",
+        "Soul Nuke Nufu",
+        "Zombie Seti",
+        "Riptide Bulwark",
+        "Madame Ghoulish",
+        "Zombie Taxman"
+      ]
+    },
+    {
+      "opponent": "saya",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Both decks turn their own deaths and summons into permanent stats, and neither can stop the other's engine. Saya's Death front line (Waylayer Lotus, Straw Hat Outcast, Kabukingpin) replaces itself when Mortimer kills it, and each Ninja summon pays Shuriken Savant (+6/+6 permanently to allies) and Nightclaw Posse. Pouncing Nightclaw's Avenge(1) gives Saya +5/+5 permanently per Saya death. So killing Saya's front line feeds it. Saya has wide damage that kills Mortimer's 1-HP tokens: Straw Hat Ronin ('Ambush and Death: Deal 2 DMG to all enemies') and Tekko Master's random split damage. Those deaths still fire Mortimer's Death and Avenge payoffs (Riptide Reaver, Madame). Mortimer's reach is ability damage, which ignores Stealth: Ungoliant-Phobia's 'Deal 1 DMG to all units' and Soul Nuke Nufu's random split hit Rin Shadowstrike's slot-6 carry. Saya's summons also need free slots, which Mortimer's Taunt bodies do not block. Even.",
+      "howToWin": [
+        "Do not try to win by killing Saya's front line. Win by out-scaling: Zombie Shelob Syphi and Madame Ghoulish give permanent stats too.",
+        "Use Soul Nuke Nufu and Zombie Seti for back-row reach: random split damage ignores Stealth and hits Shuriken Savant (8/4) or Iron-Grip Ambushido (5/4).",
+        "Keep Taunt Spiders up so Saya's summoned Ambush Ninjas attack tokens rather than your banks.",
+        "Against Straw Hat Ronin, open with units whose value is in their Death (Masquerading Spiders, Hatchling-Phobia), so its 2 DMG pings fire your Deaths early."
+      ],
+      "positioning": "Banks in the back row behind Death-summoners (Masquerading Spiders, Hatchling-Phobia) so their Death refills the column with Taunt Spiders. Saya has no Flying or Cleave in its main lines, so the column shield holds. Its threat is ability damage.",
+      "threats": [
+        "Shuriken Savant",
+        "Nightclaw Posse",
+        "Pouncing Nightclaw",
+        "Straw Hat Ronin",
+        "Tekko Master",
+        "Kunoichi Twinblade",
+        "Rin Shadowstrike"
+      ],
+      "tech": [
+        "Soul Nuke Nufu",
+        "Zombie Seti",
+        "Ungoliant-Phobia",
+        "Zombie Shelob Syphi",
+        "Madame Ghoulish",
+        "Hatchling-Phobia"
+      ]
+    },
+    {
+      "opponent": "brimlet",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Brimlet scales from discards in the shop (Mild Gorgon Zola +6/+6 to its units per discard) and bursts in combat (MVP Lucifair, Ankle-Breaker Bullish summons). Mortimer cannot interact with the shop engine, and Brimlet cannot stop Mortimer's Death value. Brimlet has real tools against Mortimer: Cleaving Cerberus's Cleave hits neighbours in the target's row (so a Taunt token's neighbours die too), and Lucifair Eveningstar's Kickstart destroys a random enemy (a Shelob or Madame can be the target). Triple-Threat Cerberus ('When a Demon takes damage, give it +2 DMG permanently for each Demon you have discarded this game') turns Ungoliant-Phobia's ping into permanent DMG for Brimlet. Mortimer's edges: the Taunt token wall soaks Fangirl Gorgon Zola's summoned attackers, Ungoliant strips Fangirl's and Auric Mimic's Barrier, and Brimlet's combat-discard stats are temporary while Shelob/Riptide gains are permanent. Even.",
+      "howToWin": [
+        "Do not run Ungoliant-Phobia into a Triple-Threat Cerberus board; every Demon it pings gains permanent DMG. Use Zombie Frightful Baggins, which pings only your own units.",
+        "Spread value across many units so Lucifair Eveningstar's random destroy cannot remove your whole engine; Madame Ghoulish's stats are already given to all Undead before she dies.",
+        "Out-scale in the Final Stage: Brimlet's Ankle-Breaker and Lucifair gains last one combat, while your Shelob, Bulwark and Riptide Reaver gains are permanent.",
+        "Keep Taunt Spiders up against Fangirl Gorgon Zola, whose summoned Demon attacks first."
+      ],
+      "positioning": "Put a non-bank in the middle of each row: Cleaving Cerberus hitting slot 2 also hits 1 and 3 (and 5 hits 4 and 6). Keep Zombie Shelob Syphi in a corner of the back row behind a durable front unit.",
+      "threats": [
+        "Cleaving Cerberus",
+        "Triple-Threat Cerberus",
+        "Lucifair Eveningstar",
+        "MVP Lucifair",
+        "Ankle-Breaker Bullish",
+        "Mild Gorgon Zola",
+        "Fangirl Gorgon Zola"
+      ],
+      "tech": [
+        "Zombie Frightful Baggins",
+        "Zombie Shelob Syphi",
+        "Riptide Reaver",
+        "Madame Ghoulish",
+        "Masquerading Spiders",
+        "Brutal Fishman"
+      ]
+    },
+    {
+      "opponent": "mimi",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "Mimi's own notes list its counters as ability damage that wipes Linked 1-HP tokens and strips Barriers, and back-row reach. Mortimer has the first: Ungoliant-Phobia ('Attack and Death: Deal 1 DMG to all units') pops every Barrier on Mimi's board (Aegis Wall-o-matic, Scuttler: Fortify Mode) at once. Soul Nuke Nufu's random split damage reaches back-row payoffs (Wrenching Outmaneuver, Watts the Freak). Mimi has almost no reach into Mortimer's back row (Scuttler's 1 DMG death ping), so Zombie Shelob Syphi, Riptide Bulwark and Deathly Invoker live through the fight. The edge is small. Watts the Freak pays +3/+3 permanently per Linked death, so mass token kills still help Mimi. Ho-Ho-Bro 9000's Hurt summons a MegaMod each time Ungoliant pings it. Bro Over 9000's Kickstart spike is big but lasts one combat.",
+      "howToWin": [
+        "Use Ungoliant-Phobia early in the fight to remove Barriers before your other Cursed swings, but watch for Watts the Freak: each Linked death gives Mimi's Gnomes +3/+3 permanently.",
+        "Bank permanent stats faster than their Gnome-only buffs: Zombie Shelob Syphi grows from your own Frightful Baggins pings, and Mimi cannot reach it.",
+        "Late, Soul Nuke Nufu's split damage picks off low-HP back-row payoffs (Watts the Freak 6/2).",
+        "Against Bro Over 9000 Kickstart boards, add Taunt tokens: one-combat stat spikes run out against recursion."
+      ],
+      "positioning": "Mimi has no Flying or Cleave, so standard back-row banks behind a Death-summoner front are safe. Put Ungoliant-Phobia in slot 1 so its Attack ping lands first.",
+      "threats": [
+        "Watts the Freak",
+        "Bro Over 9000",
+        "Ho-Ho-Bro 9000",
+        "Aegis Wall-o-matic",
+        "Wrenching Outmaneuver",
+        "Timely Deliverer"
+      ],
+      "tech": [
+        "Ungoliant-Phobia",
+        "Soul Nuke Nufu",
+        "Zombie Shelob Syphi",
+        "Riptide Bulwark",
+        "Deathly Invoker",
+        "Madame Ghoulish"
+      ]
+    },
+    {
+      "opponent": "xochi",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "Xochi scales in the shop through Rituals and Sacrifices, and in combat it relies on big bodies (Paragons, Guardians, Crimson Tonalli's Kickstart '+10/+10 for each unit you sacrificed this game'). Its in-pool units have no Flying, Cleave, Overwhelm or back-row damage; its Captures are Play effects on its own units. So Mortimer's back-row banks (Zombie Shelob Syphi, Riptide Bulwark, Deathly Invoker) survive the whole fight. Xochi's interactive axis, Blood Bond (Binder Lady Tonalli, Crimson Tonalli's Death), is listed as weak into Taunt walls, and Mortimer is mostly Taunt walls. Blood Bond damage on Undead also counts as 'an ally Undead takes damage' for Shelob and Bulwark. Xochi has no Barrier, so Cursed swings land. Xochi's big Guardians still out-stat Mortimer early, and its Final Stage ceiling is real. Slightly favored.",
+      "howToWin": [
+        "Stall the early big bodies with Taunt tokens (Masquerading Spiders, Hatchling-Phobia) and keep banking Coin Spells with Zombie Taxman.",
+        "Build the Zombie Hurt ladder: Xochi cannot reach Zombie Shelob Syphi, so every Frightful Baggins ping becomes permanent row stats.",
+        "Use Hexed Spider Mama ('Avenge(4): Give 1 random enemy Cursed') against a Starbound Ruler or Crimson Tonalli carry board; a Cursed carry dies after its first swing.",
+        "Madame Ghoulish's +10/+10 to Undead, fired at Kickstart by Soul Blast Seti or (when its random pick lands on her) Voidbound Blade ('Kickstart: Trigger the Death ability of a random ally.'), matches Crimson Tonalli's +10/+10-per-sacrifice burst."
+      ],
+      "positioning": "Standard layout: banks in the back row, Taunt fodder in front. Xochi cannot reach the back row, so put Zombie Shelob Syphi's row together with Riptide Bulwark and Zombie Fishman II and let them grow.",
+      "threats": [
+        "Crimson Tonalli",
+        "Binder Lady Tonalli",
+        "Beach Bod Chalchi",
+        "Starbound Ruler",
+        "Sunspear Guardian",
+        "Playday Oracle"
+      ],
+      "tech": [
+        "Zombie Shelob Syphi",
+        "Riptide Bulwark",
+        "Hexed Spider Mama",
+        "Masquerading Spiders",
+        "Madame Ghoulish",
+        "Voidbound Blade"
+      ]
+    },
+    {
+      "opponent": "gulfang",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Gulfang has more reach than most dealers: Flying Menaces (Flying aims at the back row, though Taunt comes first), Cleave Chaos units (Surging Chaos always targets the middle unit, ignoring keywords) and the Maws. Roosted Maw ('Taunt. Kickstart: Capture the enemy opposite to me. Hurt: Deal 50 DMG to the captured unit') is a direct problem: every Cursed swing into its Taunt triggers Hurt on your captured unit. Bountiful Sore Loser gives +6/+6 permanently per Dragon kill, and Spider tokens are easy kills. Mortimer has answers to Gulfang's two main boards. The Taunt wall soaks the 'attack immediately' Dragons from Funkadelic Noxious Drake, and Gulfang's notes list this as a weakness. Against the lean board, Hexed Spider Mama gives a random enemy Cursed; with only one or two enemies, the carry is likely to get it and die after its swing. The Voltara devour engine is shop-phase and out of reach. Even.",
+      "howToWin": [
+        "Against a Maw board, put a cheap Cursed Death-unit (Masquerading Spiders) opposite the Maw so that is what gets captured, and keep Ungoliant-Phobia off (its ping triggers the Maw's Hurt on your captured unit).",
+        "Against the lean Lonewing Alpha/Drakeheart board, Hexed Spider Mama's Avenge(4) Curse has 1-2 targets; Bloodiest Mary also curses an attacker.",
+        "Against Funkadelic/Death Disco, a Deathly Invoker Taunt wall absorbs the immediate attacks.",
+        "Don't rely on Spider floods against Bountiful Sore Loser; Madame Ghoulish's Death gives stats without trading tokens."
+      ],
+      "positioning": "Surging Chaos and Pinpoint Chaos hit the middle unit and Cleave its row neighbours, so leave slot 2 and slot 5 to fodder, and keep Zombie Shelob Syphi in slot 4 or 6. Keep a Taunt token alive at all times so Flying Menaces cannot reach the back row.",
+      "threats": [
+        "Roosted Maw",
+        "Surging Chaos",
+        "Engulfing Menace",
+        "Funkadelic Noxious Drake",
+        "Bountiful Sore Loser",
+        "Overcharged Voltara",
+        "Drakeheart"
+      ],
+      "tech": [
+        "Hexed Spider Mama",
+        "Bloodiest Mary",
+        "Deathly Invoker",
+        "Masquerading Spiders",
+        "Madame Ghoulish",
+        "Soul Nuke Nufu"
+      ]
+    },
+    {
+      "opponent": "fiddle",
+      "score": -1,
+      "verdict": "Unfavored",
+      "why": "Heckle reads 'Before an enemy attacks X times, do something', and Mortimer is the dealer that attacks most often: every Cursed unit and token swings once and dies. Each Mortimer attack can pay Fiddle: Delirious Duo ('Heckle(1): Give your units +6/+3 permanently'), Dangler Surprise ('Heckle(1) and Death: Deal 4 DMG to a random enemy', which can hit your back-row banks), After-You Straggler and Chant-Charged Outrider, and Rampant-Ref Dodo re-fires them. Infesting Spider Mama's 8 Cursed Spiders become up to 8 Heckles. Fiddle's Taunt Traps (Euphoric Sapper, Prize-Winning Shroomer) soak swings. Mortimer has answers: Ungoliant-Phobia's ping clears 1-HP Traps (though Tumbler Traps shoot back on Death), and Soul Nuke Nufu or Zombie Seti random split damage reaches the Heckle units that must stay alive. It is not a full hard counter, because Mortimer can cut its attack count by playing the Madame/Hurt-ladder lines.",
+      "howToWin": [
+        "Play fewer, bigger attackers: Madame Ghoulish, Review-Bombed Summoner's +10 DMG Cursed Taunt unit and the Hurt ladder, not Infesting Spider floods.",
+        "Kill the Heckle units, not the Traps: Soul Nuke Nufu ('For each Cursed ally that died this game, deal 6 DMG randomly split across enemies') and Zombie Seti's Avenge(7) split reach Delirious Duo in the back row.",
+        "Take Group Stage wins before Rampant-Ref Dodo and Overhead Outrider (Tier 5) come online; Zombie Taxman coins speed up your Tier 5 turn.",
+        "Value deaths that don't attack: Voidbound Blade and Soul Blast Seti fire Death abilities at Kickstart without an attack, so they give no Heckle."
+      ],
+      "positioning": "Dangler random pings and Tumbler Trap death shots hit anywhere, so give Zombie Shelob Syphi and Riptide Bulwark HP before relying on them. Put your few real attackers in the front row so they swing before the Taunt Traps multiply.",
+      "threats": [
+        "Delirious Duo",
+        "Rampant-Ref Dodo",
+        "Dangler Surprise",
+        "Overhead Outrider",
+        "Chant-Charged Outrider",
+        "Euphoric Sapper",
+        "Apex Dodo"
+      ],
+      "tech": [
+        "Soul Nuke Nufu",
+        "Zombie Seti",
+        "Madame Ghoulish",
+        "Review-Bombed Summoner",
+        "Voidbound Blade",
+        "Soul Blast Seti"
+      ]
+    },
+    {
+      "opponent": "elyra",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Elyra scales in the shop (Harmonic Astrolabe, Starbound Zephyr on Recursive Fizzlewick), and End Turn payoffs do not need to survive combat, so Mortimer cannot slow them by killing them. Elyra's damage is Piercing ('When attacking, this unit deals its damage to enemies in its target's column'): Lightweaver Ambrose (Multistrike, Piercing, Attack: double DMG), Moonlit Strix and Talos-granted Piercing. A swing into your front Taunt Spider also hits the bank behind it, so the column shield does not protect against Piercing. Mortimer's ping hurts Elyra's 1-HP pieces (Relentless Spellwhip 4/1, Synchronized Magister 2/1) and Riposting Timebender's Barrier, and Relentless Spellwhip's buff only becomes permanent on units that survive combat. Both are late-game decks with similar ceilings. Even.",
+      "howToWin": [
+        "Put Taunt units in columns with no bank behind them, so Piercing into the Taunt hits only fodder.",
+        "Kill Spellweaver Beatrix (4/4) before her Attack trigger: Ungoliant-Phobia's pings plus Soul Nuke Nufu's split damage reach her anywhere.",
+        "Win the early rounds: Elyra is weak before Tier 4, and Zombie Taxman, Masquerading Spiders and Zombie Frightful Baggins are steady pressure from Tier 2.",
+        "Late, rely on Madame Ghoulish's +10/+10 to all Undead rather than one carry; Lightweaver Ambrose's doubled Piercing swings overkill single big units."
+      ],
+      "positioning": "Columns, not rows: slot 1 covers 4, 2 covers 5, 3 covers 6, and Piercing hits the whole column. Keep Zombie Shelob Syphi behind a non-Taunt front unit (Taunt draws the Piercing swing to its column) and put Masquerading Spiders/Hatchling-Phobia in a column with fodder behind it.",
+      "threats": [
+        "Lightweaver Ambrose",
+        "Moonlit Strix",
+        "Titanic Talos",
+        "Harmonic Astrolabe",
+        "Spellweaver Beatrix",
+        "Archmagus Fizzlewick"
+      ],
+      "tech": [
+        "Ungoliant-Phobia",
+        "Soul Nuke Nufu",
+        "Zombie Taxman",
+        "Madame Ghoulish",
+        "Masquerading Spiders",
+        "Riptide Bulwark"
+      ]
+    }
+  ],
+  "pairings": [
+    {
+      "partner": "saya",
+      "rating": "S",
+      "why": "Saya has the best faction-free payoff for Mortimer's death count. Pouncing Nightclaw's Avenge(1) gives 'your units', not just Ninjas, +5/+5 permanently for each ally death, and Mortimer makes more ally deaths per combat than any other dealer. Saya's Death and Kickstart summons are also 'units summoned in combat', so they get Doyenne Ghoulish's +8/+8, and Shuriken Savant turns each Ninja summon into permanent stats for all allies, Undead included.",
+      "crossCombos": [
+        {
+          "name": "Funeral Dividend",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Pouncing Nightclaw"
+            },
+            {
+              "type": "unit",
+              "name": "Masquerading Spiders"
+            },
+            {
+              "type": "unit",
+              "name": "Hatchling-Phobia"
+            },
+            {
+              "type": "unit",
+              "name": "Infesting Spider Mama"
+            },
+            {
+              "type": "unit",
+              "name": "Riptide Reaver"
+            },
+            {
+              "type": "keyword",
+              "name": "Avenge (X)"
+            }
+          ],
+          "howItWorks": [
+            "Pouncing Nightclaw: 'Kickstart and Avenge(1): Give an ally Ninja First Strike until next turn and give your units +5/+5 permanently.' Only the First Strike part needs a Ninja; the +5/+5 goes to all your units.",
+            "Avenge(1) fires each time it sees an ally die in combat. Cursed units 'die immediately after attacking', so every Mortimer swing is a death.",
+            "Masquerading Spiders (Cursed, Death: 2 Cursed Spiders with Taunt) is 3 deaths; Hatchling-Phobia is 1 + 3 Spiders; Infesting Spider Mama (Cursed, Death: 8 Cursed Spiders) is up to 9 if there is space.",
+            "Each death is +5/+5 permanently to the whole board (+10/+10 with golden Nightclaw). Riptide Reaver adds +6/+6 permanently to itself per Cursed death.",
+            "Pouncing Nightclaw (5/8) must stay alive to keep counting, so put it in the back row behind a Death-summoner."
+          ]
+        },
+        {
+          "name": "Ambush Encore",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Doyenne Ghoulish"
+            },
+            {
+              "type": "unit",
+              "name": "Waylayer Lotus"
+            },
+            {
+              "type": "unit",
+              "name": "Straw Hat Outcast"
+            },
+            {
+              "type": "unit",
+              "name": "Shuriken Savant"
+            },
+            {
+              "type": "hero",
+              "name": "Bravehowl"
+            }
+          ],
+          "howItWorks": [
+            "Doyenne Ghoulish: 'When you summon a unit in combat, give it +8/+8' counts any unit, so Ninjas count too. Deathly Invoker would not, because it only buffs Undead.",
+            "Waylayer Lotus: 'Kickstart and Death: Summon a Ninja with Ambush and give it First Strike'; Straw Hat Outcast: 'Death: Summon a Ninja with Ambush'. Each summon gets +8/+8, and +3 DMG from the Bravehowl hero.",
+            "Shuriken Savant: 'When a Ninja is summoned in combat, give allies +6/+6 permanently', so each of those summons also gives your Undead permanent stats.",
+            "Every summon needs a free slot, so run this on a board of 4-5 units."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "brimlet",
+      "rating": "A",
+      "why": "Brimlet's combat burst is set off by discards, and its best in-combat discarder, Maestro Soulflame, does it on Death. Mortimer is the dealer with tools to fire a Death ability at Kickstart without the unit dying (Soul Blast Seti, Voidbound Blade). Ankle-Breaker Bullish's payoff reads 'give your units +10/+10', which is not Demon-locked, so the Undead get it too. Triple-Threat Cerberus also turns Mortimer's self-pings into permanent DMG on every Demon.",
+      "crossCombos": [
+        {
+          "name": "Kickstart Encore Discard",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Soul Blast Seti"
+            },
+            {
+              "type": "unit",
+              "name": "Maestro Soulflame"
+            },
+            {
+              "type": "unit",
+              "name": "Ankle-Breaker Bullish"
+            },
+            {
+              "type": "unit",
+              "name": "Doyenne Ghoulish"
+            },
+            {
+              "type": "keyword",
+              "name": "Discarded"
+            }
+          ],
+          "howItWorks": [
+            "Seat Maestro Soulflame directly to the left of Soul Blast Seti: 'Kickstart: Trigger the Death ability of the ally to my left. (1 left!)'.",
+            "Maestro's Death: 'Give all units in your hand +4/+4 and improve this by +2/+1 then discard them', so the hand is discarded at Kickstart, in combat, while Maestro is still alive.",
+            "Ankle-Breaker Bullish in hand: 'Discarded: If it was in combat, give your units +10/+10 and summon me, then get an exact copy of this.' All your units get +10/+10, Undead included, and Bullish is summoned (Doyenne Ghoulish gives it +8/+8).",
+            "The copy returns to hand, so when Maestro (Taunt) really dies later its Death discards the hand again for a second +10/+10.",
+            "Voidbound Blade (December Epic level: 'Kickstart: Trigger the Death ability of a random ally.') can do the same, but its target is random."
+          ]
+        },
+        {
+          "name": "Hellfire Pings",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Zombie Frightful Baggins"
+            },
+            {
+              "type": "unit",
+              "name": "Triple-Threat Cerberus"
+            },
+            {
+              "type": "unit",
+              "name": "Brutal Fishman"
+            },
+            {
+              "type": "unit",
+              "name": "Ungoliant-Phobia"
+            }
+          ],
+          "howItWorks": [
+            "Triple-Threat Cerberus: 'When a Demon takes damage, give it +2 DMG permanently for each Demon you have discarded this game.' Brimlet's Fading cards push the discard count up from turn 1.",
+            "Zombie Frightful Baggins: 'Kickstart and Death: Deal 1 DMG to your units, then give them +2 DMG', so every Demon you have on board takes damage twice per combat.",
+            "Brutal Fishman ('Death: Give allies +1 HP, then deal 1 DMG to them') and Ungoliant-Phobia ('Attack and Death: Deal 1 DMG to all units') add more ping events.",
+            "With 10 Demons discarded, each ping is +20 DMG permanently on every Demon you have on the board. Give the Demons HP, because each ping also costs 1 HP."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "gulfang",
+      "rating": "A",
+      "why": "Gulfang's Death Disco line has faction-free Death triggers. Wyrm Reanimator's Attack triggers 'an ally's Death ability', and Mortimer's board is full of strong Death abilities. In return, Mortimer's Soul Blast Seti can wake Funkadelic Noxious Drake at Kickstart. Doyenne Ghoulish buffs any summon, Dragons included.",
+      "crossCombos": [
+        {
+          "name": "Reanimated Matron",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Wyrm Reanimator"
+            },
+            {
+              "type": "unit",
+              "name": "Madame Ghoulish"
+            },
+            {
+              "type": "unit",
+              "name": "Infesting Spider Mama"
+            },
+            {
+              "type": "unit",
+              "name": "Hatchling-Phobia"
+            }
+          ],
+          "howItWorks": [
+            "Wyrm Reanimator: 'Attack: Trigger an ally's Death ability.' It does not need the ally to die.",
+            "If it hits Madame Ghoulish ('Death: Give your Undead +10/+10 everywhere, then summon an exact copy of me without this Death ability'), your Undead get +10/+10 and a copy, and Madame's own death later pays again.",
+            "Infesting Spider Mama (8 Cursed Spiders) and Hatchling-Phobia (3 Taunt Spiders) are other good targets. Fill the board with Death units so whichever ally it picks is worth it.",
+            "Reanimator is 7/5 and attacks normally, so it fires once per combat."
+          ]
+        },
+        {
+          "name": "Disco Opener",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Soul Blast Seti"
+            },
+            {
+              "type": "unit",
+              "name": "Funkadelic Noxious Drake"
+            },
+            {
+              "type": "unit",
+              "name": "Bonzo Guardian"
+            },
+            {
+              "type": "unit",
+              "name": "Doyenne Ghoulish"
+            },
+            {
+              "type": "hero",
+              "name": "Bravehowl"
+            }
+          ],
+          "howItWorks": [
+            "Seat Funkadelic Noxious Drake to the left of Soul Blast Seti; Seti's Kickstart triggers its Death: 'Summon 3 different Dragons with a Death ability. They attack immediately.'",
+            "Bonzo Guardian gives each summoned Dragon +10 DMG; Doyenne Ghoulish gives each +8/+8; Bravehowl adds +3 DMG.",
+            "Funkadelic is still alive, so its real death later in the fight summons 3 more.",
+            "It needs 3 free slots at Kickstart: run 3 units (Seti, Funkadelic, one buffer) in the opening slots and leave the rest empty."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "tuck",
+      "rating": "B",
+      "why": "Mortimer's Hurt ladder damages your own units every combat, and Tuck has a faction-free Hurt payoff that makes Treasures. With Tubular Turncoat and Sun-Kissed Seraphine those Treasures become permanent stats for every unit. Tuck's Bounty units have Death abilities that Mortimer's Kickstart Death triggers can fire.",
+      "crossCombos": [
+        {
+          "name": "Ping for Plunder",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Zombie Frightful Baggins"
+            },
+            {
+              "type": "unit",
+              "name": "Underhanded Bounty Hunter"
+            },
+            {
+              "type": "unit",
+              "name": "Tubular Turncoat"
+            },
+            {
+              "type": "unit",
+              "name": "Sun-Kissed Seraphine"
+            },
+            {
+              "type": "unit",
+              "name": "Zombie Summoner"
+            }
+          ],
+          "howItWorks": [
+            "Zombie Frightful Baggins: 'Kickstart and Death: Deal 1 DMG to your units, then give them +2 DMG' hits Underhanded Bounty Hunter (2/6): 'Hurt: Get a Treasure and give me +3 DMG permanently.'",
+            "In combat, Tubular Turncoat: 'When you get a Treasure in combat, replace it with a Baewatch Treasure and open it.'",
+            "Sun-Kissed Seraphine: 'When you open a Treasure in combat give your units +4/+4 permanently', so all your units, Undead included, get it.",
+            "Zombie Summoner ('When a Zombie attacks, give your units +3/+2 and deal 1 DMG to them', 3 uses) adds pings and gives HP first, so the Hunter survives them."
+          ]
+        },
+        {
+          "name": "Bounty at Kickstart",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Soul Blast Seti"
+            },
+            {
+              "type": "unit",
+              "name": "Cursed Bounty Board"
+            },
+            {
+              "type": "unit",
+              "name": "Zahara Deadshot"
+            },
+            {
+              "type": "keyword",
+              "name": "Bounty"
+            }
+          ],
+          "howItWorks": [
+            "Seat Cursed Bounty Board to the left of Soul Blast Seti; Seti's Kickstart fires its Death: 'Set a Bounty on 2 random enemies.'",
+            "Zahara Deadshot: 'Attack and Death: Deal my DMG to all enemies with a Bounty', so both marked enemies are hit on its first swing.",
+            "Bounty: 'This unit drops a Treasure upon death', so each marked enemy that dies gives you a Treasure.",
+            "Cursed Bounty Board has Taunt and still fires the same Death again when it really dies."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "thunk",
+      "rating": "B",
+      "why": "Thunk's grinder payoffs count things Mortimer does all the time. Taskmaster Tul'Rag counts 'each attack your units made', Undead included, and Grimsnout Revenger's Avenge(1) counts any ally death. The gains go to Orcs only, so Mortimer supplies the attacks and deaths and the Orcs carry the stats.",
+      "crossCombos": [
+        {
+          "name": "Cursed Attack Ledger",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Taskmaster Tul'Rag"
+            },
+            {
+              "type": "unit",
+              "name": "Grimsnout Revenger"
+            },
+            {
+              "type": "unit",
+              "name": "Masquerading Spiders"
+            },
+            {
+              "type": "unit",
+              "name": "Infesting Spider Mama"
+            },
+            {
+              "type": "unit",
+              "name": "Zombie Mary"
+            }
+          ],
+          "howItWorks": [
+            "Taskmaster Tul'Rag: 'End Turn: Give your Orcs +7/+4 for each attack your units made last combat.' Every Cursed token swing counts.",
+            "Masquerading Spiders gives 3 attackers (itself plus 2 Cursed Spiders), Infesting Spider Mama up to 9, and Zombie Mary summons a Zombie that 'attacks immediately' at Kickstart.",
+            "Grimsnout Revenger: 'Avenge(1): Give your Orcs +4/+2 permanently.' Each Cursed attacker dies right after attacking, so each one is also a death.",
+            "Only Orcs get the stats, so keep 2-3 Orcs as the carries. Taskmaster shares its slot with Tyrranical Tul'Rag, so pick the grinder version."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "mimi",
+      "rating": "C",
+      "why": "Most of Mimi's payoffs are Gnome-locked, but its Botsitter Death summons and Buddy Bots' 'Death: Give your units +2 DMG' are not. Mortimer's Kickstart Death triggers and summon payoffs make use of them.",
+      "crossCombos": [
+        {
+          "name": "Buddy Bot Wake",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Soul Blast Seti"
+            },
+            {
+              "type": "unit",
+              "name": "Botsitter Legion"
+            },
+            {
+              "type": "unit",
+              "name": "Doyenne Ghoulish"
+            },
+            {
+              "type": "unit",
+              "name": "Riptide Reaver"
+            },
+            {
+              "type": "keyword",
+              "name": "Link"
+            }
+          ],
+          "howItWorks": [
+            "Seat Botsitter Legion to the left of Soul Blast Seti; Seti's Kickstart fires its Death: 'Give your Gnomes +5 DMG and summon 3 Buddy Bots when you have space.'",
+            "Doyenne Ghoulish gives each summoned Buddy Bot +8/+8.",
+            "Each Buddy Bot has 'Link. Death: Give your units +2 DMG', which buffs your Undead too when it dies.",
+            "Riptide Reaver's Avenge(1) gains +3/+3 permanently per Bot death (+6/+6 only for Cursed deaths). Legion still has its real Death later for 3 more Bots."
+          ]
+        }
+      ]
+    }
+  ]
+}

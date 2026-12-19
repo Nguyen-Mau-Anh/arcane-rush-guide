@@ -1,0 +1,4004 @@
+{
+ "dealer": "thunk",
+ "faction": "Orc",
+ "asOfSeason": 9,
+ "summary": "Thunk's Orcs win by attacking more often than the opponent and turning every swing into stats: Uruk Captain hands out Multistrike and Rage, and attack-count payoffs (Tyrranical Tul'Rag in combat, Taskmaster Tul'Rag/Chillin' Orclops/Thyra permanently) cash it in. The second axis is permanent Orc stacking from Whetstone Armsbearer, Redfang Rager, Frolicking Double Trouble and Grimsnout Packleader/Revenger; a third, Death/Avenge line turns Prankster Clubbers into Revenger stacks and Implacable/Studs-Up summons.",
+ "triggers": [
+  {
+   "trigger": "Attack",
+   "enablers": [
+    "Uruk Captain",
+    "Frolicking Double Trouble",
+    "Escaping Double Trouble",
+    "Two-Time Kaz",
+    "Double-Nocked Farshot",
+    "Flexing Double Trouble",
+    "Triple Trouble",
+    "Double Trouble",
+    "Costume-Winner Soothsayer",
+    "Ghost-Bride Soothsayer",
+    "Omega Orclops",
+    "Sidekick Orclops",
+    "Orclops",
+    "Uruk Tosser",
+    "Uruk Runner",
+    "Uruk Charger",
+    "Stalwart Uruk",
+    "Trophy-Toasting Grimsnout",
+    "Drenchlord Drakosh",
+    "Twinfang Vanguard",
+    "Redfang Rampage",
+    "Mad Monk Morgaz",
+    "Vroshak",
+    "Greda",
+    "Battle Shield",
+    "Oaken Edge"
+   ],
+   "payoffs": [
+    "Frolicking Double Trouble",
+    "Altruistic Toothpicker",
+    "Whetstone Wielder",
+    "Duty-Calls Doomcaller",
+    "Certified Gold Rush",
+    "Problematic Gold Rush",
+    "Charismatic Prankster",
+    "Two-Time Kaz",
+    "Kaz Double-Strike",
+    "Kaz the Crusher",
+    "Raging Axer",
+    "Posing Axer",
+    "Chopping Axer",
+    "Escaping Double Trouble",
+    "Double-Nocked Farshot",
+    "Farshot Hunter",
+    "Farshot Volley",
+    "Siphoning Orclops",
+    "Surging Drakosh",
+    "Drakosh",
+    "Drakosh Stormborn",
+    "Beefy Toothpicker",
+    "Sharp Toothpicker",
+    "Whimpy Axer",
+    "Heavy Axer",
+    "Chillin' Orclops",
+    "Haunter Orclops"
+   ],
+   "notes": "Attack: fires the moment before the unit attacks, so every extra swing (Multistrike, 'attacks immediately', Morgaz's Kickstart attack) re-fires it. Costume-Winner Soothsayer doubles ALL Attack and Slay abilities (3 uses), Ghost-Bride only the ally in front of it (2 uses). Chillin'/Haunter Orclops count Attack or Slay abilities triggered last turn, so every Attack trigger also pays out next combat. Ongoing 'when an Orc attacks' effects (Tyrranical Tul'Rag) are NOT Attack abilities and are not doubled by Costume-Winner. Filler versions: Sharp/Beefy Toothpicker, Whimpy/Heavy Axer only buff themselves (Beefy/Posing/Raging do it permanently); Drakosh Stormborn ('Attack: Give my DMG randomly split across allies', combat-only) is a weaker Tyrant-style spreader. Captain's Multistrike is redundant on units that already print it (Frolicking/Escaping Double Trouble, Two-Time Kaz, Double-Nocked Farshot). Dealer spells in this row (Oaken Edge) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Attacks made (attack count / 'when an Orc attacks')",
+   "enablers": [
+    "Uruk Captain",
+    "Frolicking Double Trouble",
+    "Two-Time Kaz",
+    "Double-Nocked Farshot",
+    "Escaping Double Trouble",
+    "Implacable Warchief",
+    "Studs-Up Twinfang",
+    "Unshakable Uruk",
+    "Uruk Tosser",
+    "Omega Orclops",
+    "Trophy-Toasting Grimsnout",
+    "Drenchlord Drakosh",
+    "Twinfang Alpha",
+    "Twinfang Avengers",
+    "Frenzied Twinfang",
+    "Dancing Soothsayer",
+    "Mad Monk Morgaz",
+    "Vroshak",
+    "Battle Shield"
+   ],
+   "payoffs": [
+    "Tyrranical Tul'Rag",
+    "Tul'Rag the Strongarm",
+    "Taskmaster Tul'Rag",
+    "Vuvuzela Tul‘Rag",
+    "Aggro Orclops",
+    "Drakosh the Conduit",
+    "Overexcited Redfang",
+    "Thyra",
+    "Robert Rex",
+    "Wildslash",
+    "Orclops"
+   ],
+   "notes": "Separate from Attack abilities: these cards count actual attacks. Tyrranical gives +12/+4 to ALL allies (combat-only) per Orc attack; Taskmaster gives +7/+4 to your Orcs per attack your units made last combat at End Turn (Recruit phase = permanent). Thyra: Start Turn +1 DMG per attack each unit made. Drakosh the Conduit only feeds Orcs WITH Rage."
+  },
+  {
+   "trigger": "Kickstart",
+   "enablers": [
+    "Cool Boots",
+    "Temporal Catalyst",
+    "Vengeful Shakka"
+   ],
+   "payoffs": [
+    "Uruk Captain",
+    "Redfang Rager",
+    "Last-Stand Redfang",
+    "Doubling Grimsnout",
+    "Chillin' Orclops",
+    "Haunter Orclops",
+    "Charismatic Prankster",
+    "Disgruntled Prankster",
+    "Baiting Prankster",
+    "Coin-Counter Gold Rush",
+    "Whetstone Warrior",
+    "Whetstone Striker",
+    "Whetstone Worker",
+    "Victorious Soothsayer",
+    "Wisened Soothsayer",
+    "Grave Soothsayer",
+    "Soothsayer",
+    "Dancing Soothsayer",
+    "Farshot Hunter",
+    "Double-Nocked Farshot",
+    "Tactical Tul'Rag",
+    "Redfang",
+    "Redfang Shieldbearer",
+    "Redfang Rampage",
+    "Twinfang Psycho-Killers",
+    "Mad Monk Morgaz",
+    "Blazed Helm",
+    "Savage Jersey",
+    "Axe of Savagery"
+   ],
+   "notes": "Kickstart = start of combat. The order in which your own Kickstarts resolve is NOT confirmed, so do not count on a buffer landing before Doubling Grimsnout doubles. Combat gains are temporary unless the text says 'permanently' (Redfang Rager, Whetstone Striker/Warrior, Chillin'/Haunter Orclops, Last-Stand Redfang are permanent). Cool Boots / Temporal Catalyst are rotating dealer spells (not in Dec week 1); Vengeful Shakka (neutral) re-triggers an ally's Kickstart on its death. Dealer spells in this row (Cool Boots, Temporal Catalyst) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Death",
+   "enablers": [
+    "Triggered Demise",
+    "Cursed Heartstone",
+    "Double-Trouble Bjorn",
+    "Booker Bjorn",
+    "Charging Unity",
+    "Last-Stand Redfang",
+    "Savage Jersey",
+    "Backup Prankster",
+    "Uruk Tosser",
+    "Uruk Charger",
+    "Stalwart Uruk"
+   ],
+   "payoffs": [
+    "Whetstone Warrior",
+    "Uruk Tosser",
+    "Unshakable Uruk",
+    "Stalwart Uruk",
+    "Uruk Charger",
+    "Uruk Runner",
+    "Backup Prankster",
+    "Merciless Doomcaller",
+    "Mirrored Doomcaller",
+    "Uruk Doomcaller",
+    "Grave Soothsayer",
+    "Dancing Soothsayer",
+    "Trophy-Toasting Grimsnout",
+    "Victory-Lap Grimsnout",
+    "The Definitive Kaz",
+    "Studs-Up Twinfang",
+    "Overloading Twinfang",
+    "Twinfang Psycho-Killers",
+    "Vindictive Warchief",
+    "Unrelenting Warchief",
+    "Phantom Warchief",
+    "Warchief"
+   ],
+   "notes": "Death payoffs want to die: the Taunt Death units (Backup Prankster, Uruk Tosser, Uruk Charger, Stalwart Uruk) draw attacks and die early. Revive (Cursed Heartstone, Charging Unity) gives a second death. Rage does not stop a unit dying when it is attacked, but it keeps a Death unit alive during its own swing, which delays the payoff. Double-Trouble Bjorn (neutral) makes every Death ability trigger twice (5 uses); Booker Bjorn only the ally in front of it. Dealer spells in this row (Triggered Demise, Cursed Heartstone) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Ally dies (Avenge / Ongoing on death)",
+   "enablers": [
+    "Charismatic Prankster",
+    "Backup Prankster",
+    "Baiting Prankster",
+    "Disgruntled Prankster",
+    "Uruk Captain",
+    "Redfang Rager",
+    "Redfang Shieldbearer",
+    "Uruk Tosser",
+    "Stalwart Uruk",
+    "Vindictive Warchief",
+    "Implacable Warchief"
+   ],
+   "payoffs": [
+    "Grimsnout Revenger",
+    "Studs-Up Twinfang",
+    "Twinfang Alpha",
+    "Twinfang Avengers",
+    "Twinfang Vanguard",
+    "Frenzied Twinfang",
+    "Twinfang Ogres",
+    "Implacable Warchief",
+    "Tul'Rag",
+    "Grimgut Skullcleaver",
+    "Drudge Rotgut"
+   ],
+   "notes": "Avenge(X) fires when the unit SEES X allies die in combat; Clubbers summoned by the Prankster line are allies and count. Grimsnout Revenger Avenge(1) gives your Orcs +4/+2 permanently on every ally death."
+  },
+  {
+   "trigger": "Slay",
+   "enablers": [
+    "Duty-Calls Doomcaller",
+    "Twinfang Psycho-Killers",
+    "Costume-Winner Soothsayer",
+    "Ghost-Bride Soothsayer"
+   ],
+   "payoffs": [
+    "Drenchlord Drakosh",
+    "Trophy-Toasting Grimsnout",
+    "Unshakable Uruk",
+    "Counter-Attack Kaz",
+    "Twinfang Psycho-Killers",
+    "Grimgut Skullcleaver",
+    "Chillin' Orclops",
+    "Haunter Orclops",
+    "Brutal Charm"
+   ],
+   "notes": "Slay(X) = when THIS unit kills X enemies. Duty-Calls Doomcaller's Attack and Twinfang Psycho-Killers' Kickstart trigger an ally's Slay without a kill; Costume-Winner/Ghost-Bride make Slay abilities trigger extra times. Keep only one or two Slay units so the random 'an ally's Slay' pick lands where you want it. Big hitters (Two-Time Kaz, Overwhelming Kaz, Overwhelm from Breathstealer) only enable Slay if they ARE the Slay unit - their kills feed Grimgut Skullcleaver and Brutal Charm instead (see the kills row)."
+  },
+  {
+   "trigger": "Kills (enemy deaths)",
+   "enablers": [
+    "Two-Time Kaz",
+    "Overwhelming Kaz",
+    "Raging Axer",
+    "Posing Axer",
+    "Heavy Axer",
+    "Chopping Axer",
+    "Breathstealer",
+    "Khurn Poison-Blade",
+    "Farshot Volley",
+    "Double-Nocked Farshot",
+    "Patient Farshot",
+    "Surging Drakosh"
+   ],
+   "payoffs": [
+    "Grimgut Skullcleaver",
+    "Brutal Charm",
+    "Trophy-Toasting Grimsnout",
+    "Drenchlord Drakosh",
+    "Unshakable Uruk",
+    "Twinfang Psycho-Killers",
+    "Counter-Attack Kaz"
+   ],
+   "notes": "Overwhelm spill (Axers, Overwhelming Kaz, Breathstealer, Khurn) and ability damage aimed at the lowest-HP enemy (Patient/Double-Nocked Farshot) finish units for kill counters: Grimgut 'When you slay (2) enemies' and Brutal Charm (not in Dec rotation). A Slay unit only counts its own kills."
+  },
+  {
+   "trigger": "Play",
+   "enablers": [
+    "Rebounding Trinket",
+    "Triggered Squire",
+    "Uruk Banner",
+    "War Drums",
+    "Forceful Replay"
+   ],
+   "payoffs": [
+    "Whetstone Armsbearer",
+    "Manic Wyrda",
+    "Resourceful Wyrda",
+    "Irongrip Wyrda",
+    "Wyrda",
+    "Warcry Wyrda",
+    "Greedy Gold Rush",
+    "Flexing Double Trouble",
+    "Triple Trouble",
+    "Double Trouble",
+    "Bolg Grimtooth"
+   ],
+   "notes": "Play fires when you play the unit from your hand during Recruit, so its stats are permanent. Rebounding Trinket (Dec week-1 spell) returns an ally to hand to replay it. War Drums / Uruk Banner relics are not in current rotations. Dealer spells in this row (Rebounding Trinket, Forceful Replay) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Sell",
+   "enablers": [
+    "Tuhakk the Magnate",
+    "Frost Purse",
+    "Gladiator Titus"
+   ],
+   "payoffs": [
+    "Gold Rush",
+    "Coin-Counter Gold Rush",
+    "Triple Trouble",
+    "Frost Purse",
+    "Gladiator Titus"
+   ],
+   "notes": "Selling returns the unit to the pool and pays 1 coin (more with Coin-Counter Gold Rush or Tuhakk). Triple Trouble is the only Orc with a combat-relevant Sell: Play AND Sell both hand out +6/+3 and Multistrike. Dealer spells in this row (Frost Purse) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "End Turn",
+   "enablers": [
+    "Uruk Captain",
+    "Frolicking Double Trouble",
+    "Two-Time Kaz",
+    "Manic Wyrda",
+    "Resourceful Wyrda"
+   ],
+   "payoffs": [
+    "Taskmaster Tul'Rag",
+    "Vuvuzela Tul‘Rag",
+    "Grimsnout Packleader",
+    "Grimsnout Charger",
+    "Grimsnout Rider",
+    "Flexing Double Trouble",
+    "Sovereign Doomcaller",
+    "Doomcaller",
+    "The Definitive Kaz",
+    "Borkula Warchant",
+    "Grukk Thunderfoot",
+    "Overseer Shakka"
+   ],
+   "notes": "End Turn happens at the end of the Recruit phase, so these gains are permanent. Attack-count enablers (Captain, Multistrike units) feed Taskmaster/Vuvuzela Tul'Rag; Wyrda's extra Orcs fill the board for Packleader/Charger, which count Orcs on the board (6 Orcs maximises them)."
+  },
+  {
+   "trigger": "Start Turn",
+   "enablers": [],
+   "payoffs": [
+    "Thyra",
+    "Greda",
+    "Smirk Lord",
+    "Ring of Power",
+    "Unyielding Helmet",
+    "Brutal Charm"
+   ],
+   "notes": "Recruit-phase triggers: permanent stats (Thyra) and economy (Smirk Lord, Unyielding Helmet spell). Ring of Power checks total team DMG > 100 at Start Turn. Dealer spells in this row (Unyielding Helmet) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Stat gain (Ongoing watchers)",
+   "enablers": [
+    "Tyrranical Tul'Rag",
+    "Tul'Rag the Strongarm",
+    "Redfang Rager",
+    "Altruistic Toothpicker",
+    "Whetstone Armsbearer",
+    "Chillin' Orclops",
+    "Bolg Grimtooth",
+    "Drakosh the Conduit",
+    "Victorious Soothsayer",
+    "Getova the Mighty"
+   ],
+   "payoffs": [
+    "Tree Tusk the Restful",
+    "Tree Tusk Chick-Chaser",
+    "Tree Tusk Gourmet",
+    "Roving Tree Tusk",
+    "Tree Tusk",
+    "Spook-Officer Warchief"
+   ],
+   "notes": "Tree Tusk the Restful: whenever an Orc gains DMG, +2 HP permanently. Spook-Officer Warchief copies every in-combat stat gain of each different Orc ally. Gourmet/Roving need DMG from DIFFERENT sources. Getova the Mighty (neutral, 'Kickstart: Allies gain my DMG') is an extra in-combat gain for every Orc, i.e. a Spook copy per Orc."
+  },
+  {
+   "trigger": "Summon (in combat)",
+   "enablers": [
+    "Charismatic Prankster",
+    "Backup Prankster",
+    "Baiting Prankster",
+    "Disgruntled Prankster",
+    "Implacable Warchief",
+    "Vindictive Warchief",
+    "Unrelenting Warchief",
+    "Merciless Doomcaller",
+    "Mirrored Doomcaller",
+    "Uruk Doomcaller",
+    "Unshakable Uruk",
+    "Studs-Up Twinfang",
+    "Overloading Twinfang",
+    "Dancing Soothsayer"
+   ],
+   "payoffs": [
+    "Post-Pounded Axer",
+    "Jingle-Go-Round",
+    "Kaz the Crusher",
+    "Drakosh",
+    "Grimsnout Revenger",
+    "Taskmaster Tul'Rag"
+   ],
+   "notes": "Summons need an empty slot. Post-Pounded Axer gives its keywords (Overwhelm + any granted Rage/Multistrike) to the next Orc you summon in combat (2 uses). Kaz the Crusher (+8 DMG per Orc on board) and Drakosh (10 DMG per Orc ally) count summoned Clubbers. Summoned units that die feed Grimsnout Revenger's Avenge, and summons that 'attack immediately' add to Taskmaster's attack count. Summoned bodies are gone by the next Recruit phase, so they do NOT raise Packleader's End Turn count. Dealer spells in this row (Jingle-Go-Round) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Shop upgrade / buy / win-lose",
+   "enablers": [],
+   "payoffs": [
+    "Mohawk Jerr",
+    "Breg Iron-Back",
+    "Shaman Gnashla",
+    "Tome-Keeper Alira",
+    "Naamah",
+    "Battle Shield",
+    "Trophy Necklace",
+    "Raider's Lunchbox",
+    "Bloodcall Horn",
+    "Skullsplitter",
+    "Master's Order",
+    "Ornate Spearhead",
+    "Smirk Lord",
+    "Conquest Hammer"
+   ],
+   "notes": "Run-economy triggers. Dec 2026 Thunk relic rotation: Raider's Lunchbox (T2), Trophy Necklace (T3), Ring of Power (T4), Breathstealer (T5). Dealer spells in this row (Conquest Hammer) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  }
+ ],
+ "combos": [
+  {
+   "id": "rage-multistrike-tyrant",
+   "name": "Tyrant's Drumbeat",
+   "category": "engine",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Uruk Captain",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Tyrranical Tul'Rag",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Frolicking Double Trouble",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Two-Time Kaz",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Redfang Rager",
+     "role": "protection"
+    },
+    {
+     "type": "keyword",
+     "name": "Multistrike",
+     "role": "keyword"
+    },
+    {
+     "type": "keyword",
+     "name": "Rage",
+     "role": "keyword"
+    }
+   ],
+   "howItWorks": [
+    "Uruk Captain: 'Kickstart: Give Orc allies in my row Multistrike and Rage' - every Orc beside it in the front row now attacks twice per cycle and cannot drop below 1 HP during its own swings.",
+    "Tyrranical Tul'Rag: 'Ongoing: When an Orc attacks, give all allies +12/+4' - each of those doubled swings pumps the whole board, including non-Orc allies.",
+    "Frolicking Double Trouble and Two-Time Kaz print Multistrike themselves, so Captain's Multistrike is WASTED on them (only its Rage matters). Put Orcs WITHOUT native Multistrike next to Captain (Tyrranical Tul'Rag itself, The Definitive Kaz/Kaz the Crusher, Spook-Officer Warchief, Altruistic Toothpicker) and let the native Multistrike units attack from other slots - they still swing twice.",
+    "Redfang Rager in the back row ('Kickstart: Give your Orcs +4/+4 permanently and give Orc allies in my row Rage') gives the back-row attackers Rage too. Rager has Taunt, and a back-row Taunt is still targetable (community rule), so it soaks hits for its column."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+ (Tul'Rag is Tier 5); Captain online from Tier 3",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Front row: Uruk Captain in slot 2 (Taunt) with two non-Multistrike Orcs in slots 1 and 3 so Captain's row-only Multistrike + Rage is not wasted. Back row: Redfang Rager (row Rage), Frolicking/Two-Time Kaz (native Multistrike) and Tyrranical Tul'Rag in slot 5 behind the Taunt Captain (column 2 shields it) - Tul'Rag only needs to be alive. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "+12/+4 to every ally per Orc attack (combat-only). Example first cycle: 2 Captain-row Orcs x2 swings + Frolicking x2 + Two-Time Kaz x2 + Captain x1 = 9 Orc attacks = +108/+36 to every ally.",
+   "counters": [
+    "Units that kill Tul'Rag before Orcs swing (Flying back-row hitters, ability damage to the back row)",
+    "Barrier and Taunt walls that absorb the first doubled swings",
+    "Getova Here (neutral) swaps your rows at Kickstart, moving carries out of Captain's row"
+   ],
+   "notes": "Combat-only buff: nothing carries to the next turn, and Taskmaster Tul'Rag shares this slot, so this engine trades permanent scaling for burst. Golden Tyrranical: +24/+8. Budget: Tul'Rag the Strongarm (Epic) gives +4/+1 per Orc attack. Golden Uruk Captain extends Multistrike+Rage to ALL Orc allies."
+  },
+  {
+   "id": "taskmaster-attack-count",
+   "name": "Taskmaster's Ledger",
+   "category": "engine",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Taskmaster Tul'Rag",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Uruk Captain",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Double-Nocked Farshot",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Frolicking Double Trouble",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Escaping Double Trouble",
+     "role": "enabler",
+     "alternative": true
+    },
+    {
+     "type": "hero",
+     "name": "Thyra",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Taskmaster Tul'Rag: 'End Turn: Give your Orcs +7/+4 for each attack your units made last combat.' End Turn is in the Recruit phase, so the gain is permanent.",
+    "Every Multistrike unit doubles attacks per cycle: Double-Nocked Farshot has Multistrike printed; Uruk Captain hands Multistrike+Rage to its row. The Double Trouble slot holds ONE version: Frolicking Double Trouble ('Multistrike. Attack: Give your Orcs +4/+2 permanently') or Escaping Double Trouble ('Multistrike. Attack: Give 1 of my keywords to an ally Orc permanently. (2 left!)', which spreads Multistrike permanently). Both print Multistrike, so either adds attacks.",
+    "Rage keeps attackers alive through their own swings, so they reach the second and third cycles and add more attacks.",
+    "Thyra ('Start Turn: Give your units +1 DMG for each time they attacked in the previous combat') reads the same attack count for a second permanent payout."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier-5 turn onward; set up Multistrike from Tier 3-4",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Multistrike/Rage attackers in Captain's row (front). Taskmaster Tul'Rag does not need to survive combat - its End Turn reads the finished combat - so it can sit in a front Taunt-less slot or back row. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "+7/+4 permanent to every Orc per attack. A modest 12-attack combat = +84/+48 to every Orc each turn, compounding.",
+   "counters": [
+    "Fast boards that kill your attackers before they swing twice",
+    "Anti-Taunt/row tricks: Getova Here swaps your rows so Captain's row-only Multistrike misses the carries"
+   ],
+   "notes": "Shares the Tul'Rag slot with Tyrranical - pick one. Taskmaster wins long games (Final Stage hearts) because the stats are permanent; Tyrranical wins single fights. Golden: +14/+8 per attack. Budget: Vuvuzela Tul'Rag (Epic) +4/+2 per attack."
+  },
+  {
+   "id": "permanent-orc-stacking",
+   "name": "Whetstone Snowball",
+   "category": "engine",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Whetstone Armsbearer",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Redfang Rager",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Frolicking Double Trouble",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Grimsnout Packleader",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Altruistic Toothpicker",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Chillin' Orclops",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Whetstone Armsbearer: 'Play: Give your Orcs +4/+4 permanently and increase this by +3/+3 everywhere' - each copy you play gives more than the last (+4, +7, +10...).",
+    "Redfang Rager: 'Kickstart: Give your Orcs +4/+4 permanently' fires every combat; Frolicking Double Trouble: 'Multistrike. Attack: Give your Orcs +4/+2 permanently' fires twice per cycle.",
+    "Altruistic Toothpicker: 'Attack: Allies gain +3 DMG Permanently' (all allies, not only Orcs).",
+    "Grimsnout Packleader: 'End Turn: Your Orcs gain +2/+2 for each Orc on the board' = +12/+12 per turn with 6 Orcs; Chillin' Orclops converts last turn's Attack/Slay triggers into '+5/+3 permanently' per trigger."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Armsbearer from Tier 2 (turns 2-4); full engine Tier 4 (turns 6-8)",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Redfang Rager (Taunt) front; Frolicking front in a Rage row so it survives both swings; Packleader anywhere (End Turn ignores position). Keep 6 Orcs on the board for Packleader. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "Per turn with 6 Orcs: +4/+4 (Rager) + 2x(+4/+2) (Frolicking one cycle) + 12/+12 (Packleader) = +24/+20 to every Orc permanently, plus Armsbearer plays and Orclops.",
+   "counters": [
+    "Very fast early aggro before the stack builds",
+    "Removal of a single carry matters less here - six fat Orcs is the counter to Deadly Joke-style answers"
+   ],
+   "notes": "Every buff says 'Orcs' - neutral splash units do not get them (Altruistic Toothpicker is the exception: 'Allies'). Budget versions: Whetstone Striker (Kickstart +1/+1 permanently), Redfang Shieldbearer, Flexing Double Trouble, Grimsnout Charger, Haunter Orclops."
+  },
+  {
+   "id": "trigger-doubling",
+   "name": "Costume Party",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Costume-Winner Soothsayer",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Frolicking Double Trouble",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Duty-Calls Doomcaller",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Trophy-Toasting Grimsnout",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Chillin' Orclops",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Altruistic Toothpicker",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Costume-Winner Soothsayer: 'Ongoing: Attack and Slay abilities trigger twice. (3 left!)'.",
+    "Spend the 3 uses on permanent Attack abilities: Frolicking ('+4/+2 permanently' becomes +8/+4), Duty-Calls Doomcaller ('Give your Orcs +3/+3 permanently and trigger an ally's Slay' - twice = +6/+6 and two Slay triggers), Altruistic Toothpicker (+6 DMG to allies permanently).",
+    "Duty-Calls' Slay triggers land on Trophy-Toasting Grimsnout ('Slay(1): Attack immediately', 2 uses), producing extra attacks.",
+    "Chillin' Orclops next combat pays '+5/+3 permanently for each Attack or Slay ability triggered last turn', so the doubled triggers also feed it."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Soothsayer at Tier 3, payoffs Tier 4 (turns 6-8)",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Slot 1 should hold the best Attack-ability unit (Frolicking or Duty-Calls) because the 3 uses are consumed by the first triggers in attack order. Costume-Winner itself has no positional requirement - back row (slot 4-6) keeps it alive. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "Each of the 3 uses adds one extra copy of an Attack/Slay trigger: e.g. 2 extra Frolicking triggers (+8/+4 to all Orcs, permanent) + 1 extra Duty-Calls (+3/+3 permanent and one more Slay trigger) = +11/+7 extra permanent to every Orc per combat, plus +3 Chillin' Orclops counts.",
+   "counters": [
+    "Early-slot units with junk Attack abilities eat the 3 uses (e.g. Farshot pings) - plan the order",
+    "Barrier blocks Slay kills but not the Duty-Calls forced Slay"
+   ],
+   "notes": "Does NOT double Ongoing 'when an Orc attacks' effects (Tyrranical, Aggro Orclops) - only Attack and Slay abilities. Golden: 'trigger three times'. Budget: Ghost-Bride Soothsayer (Epic) doubles only the ally in front of it (2 uses). Duty-Calls' 'trigger an ally's Slay ability' does nothing unless you run a Slay unit (Trophy-Toasting Grimsnout, Drenchlord Drakosh, Unshakable Uruk, Twinfang Psycho-Killers, Counter-Attack Kaz - avoid the last)."
+  },
+  {
+   "id": "summon-avenge-chain",
+   "name": "Clubber Graveyard",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Charismatic Prankster",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Backup Prankster",
+     "role": "enabler",
+     "alternative": true
+    },
+    {
+     "type": "unit",
+     "name": "Grimsnout Revenger",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Implacable Warchief",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Studs-Up Twinfang",
+     "role": "payoff",
+     "alternative": true
+    },
+    {
+     "type": "unit",
+     "name": "Twinfang Alpha",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "The Prankster slot holds ONE version: Charismatic Prankster ('Kickstart and Attack: Summon a Clubber and give your units +1 HP. (3 left!)') or Backup Prankster ('Taunt. Death: Summon 2 Clubbers.'). Either one makes Clubbers, 2/2 Taunt Orcs that die fast.",
+    "Every ally death feeds Avenge: Grimsnout Revenger 'Avenge(1): Give your Orcs +4/+2 permanently' - Avenge(1) means it fires each time it sees 1 ally die (assuming the counter resets, as Avenge(X) counters normally do).",
+    "Implacable Warchief: 'When an Orc ally dies, summon a random Orc and give it my DMG, it attacks immediately. (3 left!)' turns deaths into attacks.",
+    "The Twinfang slot holds ONE version to cash in the late deaths: Twinfang Alpha ('Rage. Avenge(5): I double my DMG, gain Overwhelm and attack immediately') or Studs-Up Twinfang ('Avenge(4) and Death: Summon a Drakosh. It attacks immediately. (2 left!)')."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Revenger at Tier 4, Twinfang/Warchief at Tier 5",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Pranksters and Clubbers (Taunt) front so they die first; Revenger, your Twinfang and Implacable in the back row (slots 4-6) - they must stay alive to see deaths. Leave 1-2 slots empty: every summon (Clubbers, Implacable, Studs-Up Drakosh) needs a free slot. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "Revenger: +4/+2 permanent to all Orcs per ally death (5 deaths = +20/+10 permanent per combat). Implacable: up to 3 extra attackers carrying Warchief's DMG.",
+   "counters": [
+    "Back-row damage (Flying, Farshot Volley-style abilities) that kills Revenger/Twinfang before deaths pile up",
+    "Slow, low-DMG opponents who do not kill your Clubbers quickly starve Avenge counts",
+    "Enemy Deadly Joke / Plagiarized Joke punishing the unit that kills them"
+   ],
+   "notes": "Summons need empty slots: don't fill all 6 with bodies if you rely on Implacable/Clubbers. Budget: Disgruntled Prankster, Grimsnout Charger (not an Avenge card), Frenzied Twinfang, Phantom Warchief."
+  },
+  {
+   "id": "kaz-doubling-carry",
+   "name": "Kaz Squared",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "The Definitive Kaz",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Doubling Grimsnout",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Uruk Captain",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Redfang Rager",
+     "role": "enabler"
+    },
+    {
+     "type": "relic",
+     "name": "Breathstealer",
+     "role": "enabler",
+     "id": "Relic_71"
+    }
+   ],
+   "howItWorks": [
+    "The Definitive Kaz: 'End Turn: Double my DMG until next turn' - the doubled DMG lasts through the coming combat.",
+    "Doubling Grimsnout: 'Kickstart: Double the stats of the Orc in front of me' - put Kaz in slot 1-3 and Grimsnout directly behind it (slot 4-6) for x2 on top of the End Turn x2.",
+    "Uruk Captain gives The Definitive Kaz (which has no printed Multistrike) Multistrike + Rage. Whether Captain's / Redfang Rager's Kickstart buffs land BEFORE Doubling Grimsnout's Kickstart (and so get doubled) depends on Kickstart resolution order, which is not confirmed - treat it as a bonus, not a given.",
+    "When Kaz finally dies: 'Death: Give my DMG to a random Orc ally' passes the quadrupled DMG on."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5, turns 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Kaz slot 1 or 3 next to Uruk Captain (slot 2) for row Multistrike/Rage; Doubling Grimsnout directly behind Kaz (slot 4 behind 1, or 6 behind 3). Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "Kaz DMG x4 per combat (x6 with golden Grimsnout 'Triple the stats'), swinging twice with Rage.",
+   "counters": [
+    "Taunt bodies that soak a single big hit",
+    "Urzak Bonecrush-style 'destroy the highest DMG unit' effects",
+    "Getova Here swapping rows so Grimsnout is no longer behind Kaz"
+   ],
+   "notes": "Two-Time Kaz works too ('Multistrike. Attack: Double my DMG' - x4 over its two swings). Breathstealer (Dec T5 relic) 'Give Overwhelm to your strongest Orc' gives the carry spill damage."
+  },
+  {
+   "id": "spook-officer-mirror",
+   "name": "Spook's Mirror",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Spook-Officer Warchief",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Tyrranical Tul'Rag",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Redfang Rager",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Uruk Captain",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Tree Tusk the Restful",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Spook-Officer Warchief: 'Rage. Ongoing: When a different Orc ally gains stats in combat I gain the same amount.'",
+    "Every team-wide in-combat buff now counts once for Spook itself and once more per other Orc that receives it: Redfang Rager's Kickstart '+4/+4' to 5 other Orcs = +20/+20 extra on Spook.",
+    "Tyrranical Tul'Rag's '+12/+4 to all allies' per Orc attack becomes +12/+4 (own) + 5 x +12/+4 (copied) = +72/+24 on Spook per Orc attack.",
+    "Uruk Captain gives the row Multistrike so the Orc attacks (and Spook's copies) double."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5 (both Spook and Tul'Rag are Tier 5)",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Spook in Captain's row (Rage is printed, but Multistrike comes from Captain). Keep 6 Orcs on board - every non-Orc reduces copies. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "+72/+24 per Orc attack on Spook with Tyrranical and 6 Orcs; golden Spook doubles the copied amount.",
+   "counters": [
+    "Taunt chump walls (Spook still has to hit things)",
+    "Removal on Spook before it swings"
+   ],
+   "notes": "Two Tier-5 slots for one carry; best in the Tyrant engine plan. Budget for the slot: Phantom Warchief (different function)."
+  },
+  {
+   "id": "captain-two-time-kaz",
+   "name": "Rage Doubles Kaz",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Uruk Captain",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Two-Time Kaz",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Two-Time Kaz: 'Multistrike. Attack: Double my DMG.' Each swing doubles before it hits: 12 -> 24 -> 48 over one Multistrike cycle.",
+    "Two-Time Kaz already prints Multistrike, so Captain only adds Rage here (row-only until golden): Kaz cannot drop below 1 HP while it attacks, so it survives its own swings into the next cycle (x4 again). Captain's Multistrike is better spent on a neighbour without it."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Kaz and Captain in the same row; Kaz in slot 1 attacks first. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "Kaz DMG x4 per cycle (x9 golden: 'Triple my DMG' twice).",
+   "counters": [
+    "Taunt chumps",
+    "Being attacked to death on the enemy's turn (Rage only protects during its own attack)"
+   ],
+   "notes": "Budget: Kaz Double-Strike (Epic, no Multistrike) - then add Multistrike with Vroshak or Double Trouble."
+  },
+  {
+   "id": "restful-tyrant",
+   "name": "Rested Giants",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Tree Tusk the Restful",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Tyrranical Tul'Rag",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Tyrranical: each Orc attack gives all allies +12/+4 (combat-only).",
+    "Tree Tusk the Restful: 'Ongoing: When an Orc unit gains DMG give it +2 HP permanently' - every Orc gets +2 permanent HP per Orc attack."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Tree Tusk in the back row so it survives the whole combat. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "10 Orc attacks in a combat = +20 permanent HP on every Orc.",
+   "counters": [
+    "Killing Tree Tusk early"
+   ],
+   "notes": "Also triggers off Altruistic Toothpicker, Bolg Grimtooth and Redfang/Armsbearer DMG gains."
+  },
+  {
+   "id": "duty-calls-drenchlord",
+   "name": "Call to the Drench",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Duty-Calls Doomcaller",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Drenchlord Drakosh",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Duty-Calls Doomcaller: 'Attack: Give your Orcs +3/+3 permanently and trigger an ally's Slay ability.'",
+    "Drenchlord Drakosh: 'Slay(1): Gain +5 DMG permanently and a different Orc ally in my row attacks immediately. (2 left!)' - fired without needing a kill."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Drenchlord in the row of your best attacker so the bonus swing comes from the carry. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "+3/+3 permanent to Orcs plus +5 permanent DMG on Drakosh and an extra carry attack, twice per combat.",
+   "counters": [
+    "Killing the Doomcaller (5/2 base) before it attacks"
+   ],
+   "notes": "Run only one or two Slay units so 'an ally's Slay' is predictable."
+  },
+  {
+   "id": "duty-calls-trophy-toasting",
+   "name": "Toast on Command",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Duty-Calls Doomcaller",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Trophy-Toasting Grimsnout",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Duty-Calls' Attack triggers an ally's Slay.",
+    "Trophy-Toasting Grimsnout: 'Slay(1): Attack immediately (2 left!). Death: Give half of my DMG to Orcs everywhere until next turn.' - two free attacks, then its death buffs every Orc."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6-8",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Grimsnout in the front so it dies after its bonus swings and spreads DMG. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "2 extra attacks (count for Taskmaster/Tyrranical) + half its DMG to every Orc on death.",
+   "counters": [
+    "Rage on Grimsnout delays its Death payoff - keep it out of Captain's row"
+   ],
+   "notes": "Golden Trophy-Toasting: 4 Slay attacks and full DMG on death."
+  },
+  {
+   "id": "escaping-keyword-spread",
+   "name": "Escape Artist",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Escaping Double Trouble",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Uruk Captain",
+     "role": "enabler"
+    },
+    {
+     "type": "keyword",
+     "name": "Multistrike",
+     "role": "keyword"
+    },
+    {
+     "type": "keyword",
+     "name": "Rage",
+     "role": "keyword"
+    }
+   ],
+   "howItWorks": [
+    "Uruk Captain gives Escaping Double Trouble Rage (same row); it already has Multistrike.",
+    "Escaping Double Trouble: 'Multistrike. Attack: Give 1 of my keywords to an ally Orc permanently. (2 left!)' - its two swings hand Multistrike or Rage permanently to two Orcs."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6-8",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Same row as Captain. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "Up to two permanent keyword grants per combat (the '(2 left!)' counter) - which keyword is passed is not chosen, so Rage may go instead of Multistrike.",
+   "counters": [
+    "Random keyword pick may give Rage instead of Multistrike"
+   ],
+   "notes": "Golden: 2 keywords per trigger."
+  },
+  {
+   "id": "chopping-axer-overwhelm",
+   "name": "Axe Handoff",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Chopping Axer",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Two-Time Kaz",
+     "role": "carry"
+    },
+    {
+     "type": "keyword",
+     "name": "Overwhelm",
+     "role": "keyword"
+    }
+   ],
+   "howItWorks": [
+    "Chopping Axer: 'Overwhelm. Attack: Give 1 of my keywords to an Orc ally permanently. (1 left!)'.",
+    "The recipient is 'an Orc ally' (not chosen by you), so the Overwhelm only lands on Two-Time Kaz reliably if Kaz is the only other Orc on board at that moment - otherwise it is a random Orc. Kaz's doubled hits then spill excess onto a second enemy."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Axer from Tier 3, pair complete when Kaz arrives at Tier 5 (turns 8+)",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Axer (1/7) in a front slot - its 7 HP tanks. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "One permanent keyword per combat (Overwhelm, or Rage/Multistrike if Captain gave them).",
+   "counters": [
+    "Random ally target"
+   ],
+   "notes": "Budget: Posing Axer ('Overwhelm. Attack: Gain +5 DMG permanently')."
+  },
+  {
+   "id": "conduit-rage-row",
+   "name": "Conduit Row",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Drakosh the Conduit",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Uruk Captain",
+     "role": "enabler"
+    },
+    {
+     "type": "keyword",
+     "name": "Rage",
+     "role": "keyword"
+    }
+   ],
+   "howItWorks": [
+    "Drakosh the Conduit: 'Ongoing: When an Orc with Rage attacks, give it half my DMG.'",
+    "Uruk Captain gives its row Rage and Multistrike - every swing of those Orcs gets half of Conduit's (permanently-stacked) DMG."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Conduit in the back row (it only needs to live). Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "With 60 DMG on Conduit, each Raging swing gains +30 DMG.",
+   "counters": [
+    "Killing Conduit"
+   ],
+   "notes": "Golden gives its full DMG."
+  },
+  {
+   "id": "studs-up-clubbers",
+   "name": "Studs-Up Stampede",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Studs-Up Twinfang",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Charismatic Prankster",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Charismatic Prankster summons up to 3 Clubbers (Kickstart + Attacks) - Taunt bodies that die quickly.",
+    "Studs-Up Twinfang: 'Avenge(4) and Death: Summon a Drakosh. It attacks immediately. (2 left!)' - the Drakosh ('Attack: Deal 10 DMG for every Orc ally to a random enemy' on the base card) arrives while the board is still full of Orcs."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Studs-Up in the back row; Prankster front. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "A summoned Drakosh that attacks at once - with 5 Orc allies the base Drakosh text deals 50 DMG to a random enemy.",
+   "counters": [
+    "Board full: Drakosh needs an empty slot"
+   ],
+   "notes": "Which Drakosh version is summoned is not printed; the base Drakosh text is shown in the data. Budget: Overloading Twinfang ('Death: Summon a Drakosh')."
+  },
+  {
+   "id": "implacable-backup",
+   "name": "Backup Plan",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Implacable Warchief",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Backup Prankster",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Backup Prankster: 'Taunt. Death: Summon 2 Clubbers.' Prankster and Clubbers all die early.",
+    "Implacable Warchief: 'When an Orc ally dies, summon a random Orc and give it my DMG, it attacks immediately. (3 left!)'."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Warchief (9/4) in the back row behind a Taunt. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "Three free attacks from random Orcs carrying Warchief's DMG.",
+   "counters": [
+    "No empty slot for the summons"
+   ],
+   "notes": "Golden: double my DMG."
+  },
+  {
+   "id": "revenger-clubbers",
+   "name": "Every Death Counts",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Grimsnout Revenger",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Charismatic Prankster",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Grimsnout Revenger: 'Avenge(1): Give your Orcs +4/+2 permanently' - Avenge(1) fires on every single ally death it sees.",
+    "Charismatic Prankster's Clubbers (and the Prankster) are cheap deaths: each one is +4/+2 permanent to all living Orcs - but each Clubber needs an EMPTY slot to be summoned, so this only works with 1-2 open slots."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6-8",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Revenger (7/5) in the back row so it sees the most deaths. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "5 deaths per combat = +20/+10 permanent to every Orc, win or lose.",
+   "counters": [
+    "Revenger dying early"
+   ],
+   "notes": "Golden: +8/+4 per death. Assumes the Avenge(1) counter resets after each trigger. One of Thunk's best permanent scalers even in a losing fight."
+  },
+  {
+   "id": "altruist-captain",
+   "name": "Sharpened Pair",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Altruistic Toothpicker",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Uruk Captain",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Altruistic Toothpicker: 'Attack: Allies gain +3 DMG Permanently.'",
+    "With Captain's Multistrike+Rage it attacks twice per cycle and survives (3/2 body) - +6 DMG permanent to every ally per cycle."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 4-6",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Toothpicker beside Captain in the front row, slot 1 to fire first. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "+6 permanent DMG to all allies per cycle from a Tier-1 card.",
+   "counters": [
+    "Getting killed by the first enemy attack before its turn (Rage doesn't help when defending)"
+   ],
+   "notes": "Golden: +6 per trigger. Budget: Minor Toothpicker (combat-only +2)."
+  },
+  {
+   "id": "omega-kaz",
+   "name": "Omega Follow-Up",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Omega Orclops",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Two-Time Kaz",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Omega Orclops: 'Rage. Ongoing: The different Orc ally with the highest DMG attacks immediately after I do.'",
+    "Two-Time Kaz is that ally when it holds your highest DMG - every Omega attack gives Kaz one extra 'Attack: Double my DMG' swing."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Omega in an early slot so the extra Kaz swings come before the enemy acts. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "One extra Kaz attack per Omega attack (two per cycle only if Omega also gets Multistrike, e.g. from Uruk Captain's row or Vroshak); Kaz natively strikes twice on that extra attack too (Multistrike), each strike doubling DMG.",
+   "counters": [
+    "Kaz dying"
+   ],
+   "notes": "Golden: the 2 highest-DMG Orcs follow up."
+  },
+  {
+   "id": "tosser-carry",
+   "name": "Toss the Big One",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Uruk Tosser",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "The Definitive Kaz",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Uruk Tosser: 'Taunt. Death: The strongest Orc ally gains +6 DMG permanently and attacks immediately.'",
+    "Taunt draws attacks so it tends to die early, giving your strongest Orc (make sure that is the carry) a permanent +6 DMG and an out-of-turn attack."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tosser from Tier 3, carry (The Definitive Kaz) at Tier 5",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Tosser front (Taunt). Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "+6 permanent DMG per combat and an extra attack on the carry.",
+   "counters": [
+    "Cleave or Overwhelm killing the carry first"
+   ],
+   "notes": "Golden hits the 2 strongest. Pairs with Double-Trouble Bjorn for a double trigger."
+  },
+  {
+   "id": "unshakable-slay",
+   "name": "Unshakable Wave",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Unshakable Uruk",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Duty-Calls Doomcaller",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Unshakable Uruk: 'Slay(1) and Death: Summon an Orc and give Orc everywhere +10 DMG until next turn. It attacks immediately. (2 left!)'.",
+    "Duty-Calls' forced Slay triggers it without a kill; its death triggers it again."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Unshakable Uruk (6/3, no Taunt on this version) in the front row so its Death comes early; keep one slot free for its summon. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "Up to two summons that attack immediately with +10 DMG (possibly to all Orcs, see notes).",
+   "counters": [
+    "Full board blocks the summon"
+   ],
+   "notes": "Golden: +20 DMG, 3 uses. The printed text reads 'give Orc everywhere +10 DMG' - it is unclear whether that means the summoned Orc or all Orcs; the safe reading is that the summoned Orc gets +10 DMG."
+  },
+  {
+   "id": "sovereign-front",
+   "name": "Front Row Coronation",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Sovereign Doomcaller",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Uruk Captain",
+     "role": "beneficiary"
+    }
+   ],
+   "howItWorks": [
+    "Sovereign Doomcaller: 'End Turn: Give your front row +9/+2.' End Turn is Recruit phase, so it's permanent.",
+    "Your Captain row (carries + Captain) is the front row - they grow +9/+2 every turn."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 4+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Doomcaller itself in the back row; Captain row in front. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "+27/+6 permanent per turn across three front units.",
+   "counters": [
+    "Getova Here row swap"
+   ],
+   "notes": "Golden +18/+4. Budget: Doomcaller (+2 DMG)."
+  },
+  {
+   "id": "aggro-orclops-tail",
+   "name": "Last Swing Aggro",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Aggro Orclops",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Frolicking Double Trouble",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Aggro Orclops: 'Ongoing: When an Orc ally attacks, gain its DMG.'",
+    "Slot it 6: every Orc swing before it (Multistrike counts twice) adds that Orc's DMG, so by its first attack it is the biggest unit."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Slot 6 (attacks last, protected behind slot 3). Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "Sum of all your Orcs' DMG per cycle.",
+   "counters": [
+    "Dies before swinging if column 3 falls"
+   ],
+   "notes": "Golden doubles."
+  },
+  {
+   "id": "crusher-clubbers",
+   "name": "Crowd Crusher",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Kaz the Crusher",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Charismatic Prankster",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Kaz the Crusher: 'Attack: Gain +8 DMG for each Orc on the board.'",
+    "Clubbers summoned by Charismatic Prankster are Orcs on the board, raising the count."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Kaz in Captain's row for Multistrike. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "+48 DMG per swing with 6 Orcs.",
+   "counters": [
+    "Board shrinking as Orcs die"
+   ],
+   "notes": "Budget Rare. Golden +16 per Orc."
+  },
+  {
+   "id": "psycho-killer-kickstart-slay",
+   "name": "Opening Kill",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Twinfang Psycho-Killers",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Trophy-Toasting Grimsnout",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Twinfang Psycho-Killers: 'Kickstart: Trigger an ally's Slay ability.'",
+    "Trophy-Toasting Grimsnout's 'Slay(1): Attack immediately' fires at the start of combat - a free opening swing (counts for Taskmaster/Tyrranical)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Psycho-Killers anywhere; the Slay unit in front. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "One extra attack at Kickstart (two golden).",
+   "counters": [
+    "Other Slay units diluting the random pick"
+   ],
+   "notes": "Psycho-Killers' own Death passes a keyword permanently."
+  },
+  {
+   "id": "last-stand-warrior",
+   "name": "Last Stand Whetstone",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Last-Stand Redfang",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Whetstone Warrior",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Last-Stand Redfang: 'Kickstart: Give your allies +4/+4 permanently and gain an ally's Death ability until next turn.'",
+    "With Whetstone Warrior ('Kickstart and Death: Give your Orcs +2/+2 permanently') as the main Death unit, Redfang's death also gives Orcs +2/+2 permanently."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Last-Stand Redfang (4/8, no Taunt on this version) in the front so it dies and fires the copied Death; Whetstone Warrior anywhere (its Kickstart fires regardless).",
+   "payoff": "+4/+4 permanent to all allies each combat + two Whetstone Death triggers.",
+   "counters": [
+    "Random Death ability pick"
+   ],
+   "notes": "Golden copies 2 Death abilities. Last-Stand Redfang shares the SK_1_13 slot with Redfang Rager and Overexcited Redfang - you equip only one of them. 'An ally's Death ability' is not chosen: keep Whetstone Warrior as the only Death unit so the copy is reliable."
+  },
+  {
+   "id": "siphoning-multistrike",
+   "name": "Siphon Twice",
+   "category": "pair",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Siphoning Orclops",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Uruk Captain",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Siphoning Orclops: 'Attack: Gain the DMG of the ally with the highest DMG.'",
+    "Multistrike from Captain fires it twice per cycle."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Captain's row. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "Doubles into the team's top DMG each cycle.",
+   "counters": [
+    "Low-DMG boards"
+   ],
+   "notes": "Combat-only gain."
+  },
+  {
+   "id": "tactical-equalizer",
+   "name": "Tactical Twin",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Tactical Tul'Rag",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Frolicking Double Trouble",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Tactical Tul'Rag: 'Kickstart: Give the Orc to my left Rage and equalize its DMG to your Strongest Orc.'",
+    "Put Frolicking (Multistrike) to its left: it becomes a second carry with the strongest Orc's DMG and Rage."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Frolicking in slot n-1 of Tul'Rag's row. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "A second carry-sized Multistrike attacker.",
+   "counters": [
+    "Takes the Tul'Rag slot from Tyrranical/Taskmaster"
+   ],
+   "notes": "Golden: whole row."
+  },
+  {
+   "id": "counter-attack-kaz-trap",
+   "name": "Kaz Captures (anti-synergy)",
+   "category": "pair",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Counter-Attack Kaz",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Duty-Calls Doomcaller",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Counter-Attack Kaz: 'Rage. Slay(1): Capture the different strongest ally to gain half its stats.'",
+    "Duty-Calls can force that Slay - it REMOVES your strongest other ally mid-combat (summoned back when Kaz dies). Instructive: only do this if Kaz is your intended sole carry."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "Kaz gains half your best ally's stats.",
+   "counters": [
+    "Self-inflicted: loses an attacker"
+   ],
+   "notes": "Usually avoid; listed so players don't combine them by accident."
+  },
+  {
+   "id": "hero-grimgut-slays",
+   "name": "Veteran Scars (hero slot 1)",
+   "category": "hero",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Grimgut Skullcleaver",
+     "role": "hero"
+    },
+    {
+     "type": "unit",
+     "name": "Two-Time Kaz",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Uruk Captain",
+     "role": "enabler"
+    },
+    {
+     "type": "keyword",
+     "name": "Overwhelm",
+     "role": "keyword"
+    }
+   ],
+   "howItWorks": [
+    "Grimgut Skullcleaver: 'When you slay (2) enemies, give your units +3 HP permanently.'",
+    "Thunk's Multistrike + Rage attackers and Overwhelm spill kill many enemies per combat."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "whole run",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "+3 permanent HP to all units per 2 kills.",
+   "counters": [
+    "Barrier/Taunt stall boards"
+   ],
+   "notes": "Equip in your 5 hero slots (slot 1). Community tier S."
+  },
+  {
+   "id": "hero-morgaz-opening-swing",
+   "name": "Monk's Opening (hero slot 2)",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Mad Monk Morgaz",
+     "role": "hero"
+    },
+    {
+     "type": "unit",
+     "name": "Two-Time Kaz",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Tyrranical Tul'Rag",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Mad Monk Morgaz: 'Kickstart: Give your strongest unit Barrier, it attacks the weakest enemy immediately.'",
+    "The free attack fires Kaz's 'Attack: Double my DMG' before combat proper, triggers Tyrranical's +12/+4, and Barrier is rare for Thunk (no Orc card prints or grants Barrier)."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "whole run",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "One extra attack per combat + Barrier on the carry.",
+   "counters": [
+    "Enemy Barrier on the weakest enemy wastes the swing",
+    "Urzak Bonecrush-style removal of the strongest unit"
+   ],
+   "notes": "Equip (slot 2)."
+  },
+  {
+   "id": "hero-thyra-attack-count",
+   "name": "Combat Momentum (hero slot 3)",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Thyra",
+     "role": "hero"
+    },
+    {
+     "type": "unit",
+     "name": "Uruk Captain",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Frolicking Double Trouble",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Thyra: 'Start Turn: Give your units +1 DMG for each time they attacked in the previous combat.' Start Turn is Recruit phase - permanent.",
+    "Multistrike units attack twice per cycle, so they collect double."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "whole run",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "~+2 to +6 permanent DMG per unit per turn.",
+   "counters": [
+    "Losing fast (fewer attacks)"
+   ],
+   "notes": "Equip (slot 3)."
+  },
+  {
+   "id": "hero-vroshak-multistrike",
+   "name": "Relentless Assault (hero slot 4)",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Vroshak",
+     "role": "hero"
+    },
+    {
+     "type": "unit",
+     "name": "Altruistic Toothpicker",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Certified Gold Rush",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Duty-Calls Doomcaller",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Taskmaster Tul'Rag",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Vroshak (Active, 2 gold): 'Give a unit Multistrike.'",
+    "Use it on Attack-ability units that do NOT print Multistrike and sit outside Captain's row (Altruistic Toothpicker, Certified Gold Rush, Duty-Calls Doomcaller) - never on Frolicking/Escaping Double Trouble, Two-Time Kaz or Double-Nocked Farshot, which already have it. Each extra swing re-fires the Attack ability and adds to Taskmaster's attack count."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 3+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "Doubles one unit's attacks for 2 gold.",
+   "counters": [
+    "Gold-tight turns"
+   ],
+   "notes": "Equip (slot 4). Recruit-phase keyword grants last the run."
+  },
+  {
+   "id": "hero-mohawk-upgrade-econ",
+   "name": "Prospecting (hero slot 5)",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Mohawk Jerr",
+     "role": "hero"
+    },
+    {
+     "type": "relic",
+     "name": "Trophy Necklace",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Mohawk Jerr: 'After you upgrade the Shop, get 3 Coins next turn.'",
+    "Upgrade turns are your poorest turns; Jerr refunds them and Trophy Necklace (Dec T3) adds 4 coins after your next buy."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "every upgrade",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "+3 coins after each of 4 upgrades = 12 coins per run.",
+   "counters": [
+    "None"
+   ],
+   "notes": "Equip (slot 5); swap for Greda if you prefer tempo."
+  },
+  {
+   "id": "hero-greda-shop-multistrike",
+   "name": "Random Arsenal",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Greda",
+     "role": "hero"
+    },
+    {
+     "type": "unit",
+     "name": "Two-Time Kaz",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Greda: 'Start Turn: Give Taunt, Multistrike or Barrier to a random unit in the Shop.'",
+    "Buy the keyworded unit when it is useful: Multistrike on a non-Multistrike Attack Orc (Altruistic Toothpicker, Certified Gold Rush, Duty-Calls), Barrier on a carry (no Orc prints Barrier). The unit and keyword are random."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "whole run",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "One free keyword per turn if you buy it.",
+   "counters": [
+    "Random"
+   ],
+   "notes": "Alternate for slot 5."
+  },
+  {
+   "id": "hero-bolg-restful",
+   "name": "Orcish Enthusiasm",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Bolg Grimtooth",
+     "role": "hero"
+    },
+    {
+     "type": "unit",
+     "name": "Tree Tusk the Restful",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Whetstone Armsbearer",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Bolg Grimtooth: 'When you play an Orc, give it +1 DMG.'",
+    "Each played Orc gains DMG, which Tree Tusk the Restful converts into +2 HP permanently."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 2-6",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "+1/+2 per Orc played.",
+   "counters": [
+    "None"
+   ],
+   "notes": "Early-game alternate."
+  },
+  {
+   "id": "hero-old-zirguk",
+   "name": "Solitary Anger",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Old Zirguk",
+     "role": "hero"
+    },
+    {
+     "type": "unit",
+     "name": "Two-Time Kaz",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Old Zirguk: 'When you have 1 unit left, give it Rage.'",
+    "A lone Multistrike Kaz with Rage keeps swinging and doubling - turns lost fights into draws/wins."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "Final Stage",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "Clutch Rage once.",
+   "counters": [
+    "Being out-valued"
+   ],
+   "notes": "Insurance hero for Final Stage hearts."
+  },
+  {
+   "id": "hero-kaela-first-rage",
+   "name": "Fury's Embrace",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Sea Witch Kaela",
+     "role": "hero"
+    },
+    {
+     "type": "unit",
+     "name": "Frolicking Double Trouble",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Sea Witch Kaela: 'Give Rage to the first ally that attacks each combat.'",
+    "Slot 1 attacks first: put a Multistrike Orc there outside Captain's row to give it Rage."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "whole run",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Slot 1. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "Free Rage on slot 1.",
+   "counters": [
+    "Losing the first-attack coin flip only delays it"
+   ],
+   "notes": "Not needed if Captain covers slot 1."
+  },
+  {
+   "id": "hero-robert-rex-free-buys",
+   "name": "All-out Assault",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Robert Rex",
+     "role": "hero"
+    },
+    {
+     "type": "unit",
+     "name": "Uruk Captain",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Robert Rex: 'After 14 friendly units attack, the first unit you buy each turn is free.'",
+    "Multistrike boards reach 14 attacks in one or two combats."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "+3 coins of value every turn afterwards.",
+   "counters": [
+    "None"
+   ],
+   "notes": "Economy alternative to Mohawk Jerr."
+  },
+  {
+   "id": "hero-naamah-t5-hand",
+   "name": "Apocalyptic Prophecy",
+   "category": "hero",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Naamah",
+     "role": "hero"
+    },
+    {
+     "type": "unit",
+     "name": "Tyrranical Tul'Rag",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Naamah: 'When you reach Shop Tier 5, fill your hand with units of your most common faction.'",
+    "Empty your hand before upgrading to Tier 5: the hand holds 6 cards, so up to 6 random Orcs (any tier, only if Orcs are your most common faction)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier-5 upgrade turn",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "Up to 6 free random Orcs (hand limit 6).",
+   "counters": [
+    "Full hand"
+   ],
+   "notes": "Community tier D - the Orcs are random and Tier 5 often comes late. Only worth a slot if your other heroes are weak."
+  },
+  {
+   "id": "hero-transmuter-grish",
+   "name": "Golden Start",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Transmuter Grish",
+     "role": "hero"
+    },
+    {
+     "type": "unit",
+     "name": "Whetstone Armsbearer",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Transmuter Grish: 'On turn 3 get a random golden Tier 2 unit.'",
+    "Deploying a golden creates a Discover of shop tier +1 - early Tier 3 (Uruk Captain)."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turn 3",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "Golden T2 + Tier-3 discover on turn 3.",
+   "counters": [
+    "Random unit"
+   ],
+   "notes": "Tempo alternate."
+  },
+  {
+   "id": "relic-breathstealer-kaz",
+   "name": "Breathstealer Carry (Dec T5)",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Breathstealer",
+     "role": "relic",
+     "id": "Relic_71"
+    },
+    {
+     "type": "unit",
+     "name": "Two-Time Kaz",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Breathstealer (Relic_71, Dec rotation, Epic text): 'Give your units +12/+6. Give Overwhelm to your strongest Orc.'",
+    "Picked in Recruit = permanent. Overwhelm on Kaz makes each doubled hit spill onto a second enemy."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier-5 upgrade",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "+12/+6 to every unit + Overwhelm on carry.",
+   "counters": [
+    "None"
+   ],
+   "notes": "IN the Dec 2026 rotation. Not to be confused with the T4 signature 'Breathstealer' (Relic_SK_1_2)."
+  },
+  {
+   "id": "relic-ring-of-power",
+   "name": "Ring of Power Golden (Dec T4)",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Ring of Power",
+     "role": "relic"
+    },
+    {
+     "type": "unit",
+     "name": "Whetstone Armsbearer",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Redfang Rager",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Ring of Power (Dec, Epic): 'Start Turn: If total team DMG is above 100, discover a Golden unit. (1 use left!)'.",
+    "Two Armsbearer plays (+4 then +7 DMG to each Orc) on a 6-Orc board already add 66 DMG; Thunk clears 100 by Tier 4."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "pick at the Tier-4 upgrade; it fires on the first Start Turn where total team DMG > 100",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "A Golden discover (whose deploy then grants a Tier+1 discover).",
+   "counters": [
+    "None"
+   ],
+   "notes": "IN the Dec 2026 rotation."
+  },
+  {
+   "id": "relic-trophy-necklace",
+   "name": "Necklace Refund (Dec T3)",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Trophy Necklace",
+     "role": "economy"
+    },
+    {
+     "type": "hero",
+     "name": "Mohawk Jerr",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Trophy Necklace (Dec, Epic): 'After you buy (1) unit get 4 Coins. (1 use left!)'.",
+    "Buy one unit right after taking it: net +1 coin and a free unit."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "Tier-3 upgrade turn",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "+4 coins once.",
+   "counters": [
+    "None"
+   ],
+   "notes": "IN the Dec 2026 rotation."
+  },
+  {
+   "id": "relic-raiders-lunchbox",
+   "name": "Lunchbox Insurance (Dec T2)",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Raider's Lunchbox",
+     "role": "relic"
+    },
+    {
+     "type": "unit",
+     "name": "Uruk Captain",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Raider's Lunchbox (Dec, Epic): 'After you lose (1) combat discover a Tier 3 unit. (1 use left!)'.",
+    "Turn an early Group-Stage loss into a Tier-3 discover. The discover is not faction-locked by its text, so Uruk Captain / Costume-Winner Soothsayer are possible but not guaranteed."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "Group Stage",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "One Tier-3 discover.",
+   "counters": [
+    "Winning (no trigger)"
+   ],
+   "notes": "IN the Dec 2026 rotation."
+  },
+  {
+   "id": "relic-battle-shield",
+   "name": "Upgrade Multistrike",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Battle Shield",
+     "role": "relic"
+    },
+    {
+     "type": "unit",
+     "name": "Taskmaster Tul'Rag",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Battle Shield (Epic): 'When you upgrade the Shop, give an ally Multistrike and +2/+2.'",
+    "Picked at Tier 2, it fires on the Tier 3, 4 and 5 upgrades: three permanent Multistrikes."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "every upgrade",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "3 Multistrike grants.",
+   "counters": [
+    "None"
+   ],
+   "notes": "NOT in Dec rotation (last Oct 2026) - after the overhaul only the 4 rotating relics per dealer are offered, so this is reference for months it returns. Rated as if available."
+  },
+  {
+   "id": "relic-apex-cleaver",
+   "name": "Apex Rage",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Apex Cleaver",
+     "role": "relic"
+    },
+    {
+     "type": "unit",
+     "name": "Two-Time Kaz",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Apex Cleaver (Epic): 'Get spell: Give a unit +12/+8. If it was an Orc, give it Rage.'",
+    "Permanent Rage on Kaz outside Captain's row."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Tier 4",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "+12/+8 and Rage.",
+   "counters": [
+    "None"
+   ],
+   "notes": "NOT in Dec rotation (last Nov 2026) - after the overhaul only the 4 rotating relics per dealer are offered (Dec: Raider's Lunchbox, Trophy Necklace, Ring of Power, Breathstealer)."
+  },
+  {
+   "id": "relic-savage-jersey",
+   "name": "Jersey Death Swap",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Savage Jersey",
+     "role": "relic"
+    },
+    {
+     "type": "unit",
+     "name": "Whetstone Warrior",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Savage Jersey (signature): 'Kickstart: Give your back-right unit the Death ability of a random ally.'",
+    "With Whetstone Warrior as your only Death unit, slot 6 gains 'Give your Orcs +2/+2 permanently' on death."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Slot 6. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "An extra permanent +2/+2 trigger.",
+   "counters": [
+    "Random"
+   ],
+   "notes": "NOT in Dec rotation (last Nov 2026) - after the overhaul only the 4 rotating relics per dealer are offered (Dec: Raider's Lunchbox, Trophy Necklace, Ring of Power, Breathstealer)."
+  },
+  {
+   "id": "relic-blazed-helm",
+   "name": "Helm on Slot 1",
+   "category": "relic",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Blazed Helm",
+     "role": "relic"
+    },
+    {
+     "type": "unit",
+     "name": "Frolicking Double Trouble",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Blazed Helm: 'Kickstart: Give Rage to your front left-most unit.'",
+    "Rage for slot 1 if Captain sits in the other row."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Slot 1. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "Rage on slot 1.",
+   "counters": [
+    "None"
+   ],
+   "notes": "NOT in Dec rotation - after the overhaul only the 4 rotating relics per dealer are offered (Dec: Raider's Lunchbox, Trophy Necklace, Ring of Power, Breathstealer)."
+  },
+  {
+   "id": "spell-rebounding-armsbearer",
+   "name": "Rebound the Whetstone",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Rebounding Trinket",
+     "role": "spell"
+    },
+    {
+     "type": "unit",
+     "name": "Whetstone Armsbearer",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Rebounding Trinket (Dec week 1): 'Return an ally to your hand.'",
+    "Replay Whetstone Armsbearer: its Play gives all Orcs the (already increased) +X/+X permanently and grows again by +3/+3."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "any turn",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "A free extra Armsbearer play (+7/+7 or more to every Orc).",
+   "counters": [
+    "None"
+   ],
+   "notes": "Dealer spells rotate weekly; used in Clan War Prep / Gauntlet. Dealer spells are only drawn in Clan War Prep Runs and Gauntlet (1 random draw every other turn, max 6 per run, from the weekly 18-spell pool), so treat this as a bonus when it shows up, not a plan."
+  },
+  {
+   "id": "spell-triggered-demise-grimsnout",
+   "name": "Early Toast",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Triggered Demise",
+     "role": "spell"
+    },
+    {
+     "type": "unit",
+     "name": "Trophy-Toasting Grimsnout",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Whetstone Warrior",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Triggered Demise (Dec week 1): 'Trigger an ally's Death ability.'",
+    "Cast in Recruit on Whetstone Warrior: '+2/+2 permanently' to Orcs; or on Trophy-Toasting Grimsnout: half its DMG to Orcs everywhere until next turn (covers the coming combat)."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "One extra Death payoff.",
+   "counters": [
+    "None"
+   ],
+   "notes": "Rotates weekly. Dealer spells are only drawn in Clan War Prep Runs and Gauntlet (1 random draw every other turn, max 6 per run, from the weekly 18-spell pool), so treat this as a bonus when it shows up, not a plan."
+  },
+  {
+   "id": "spell-chieftains-seat",
+   "name": "Shop Rage",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Chieftain's Seat",
+     "role": "spell"
+    },
+    {
+     "type": "unit",
+     "name": "Two-Time Kaz",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Chieftain's Seat: 'Give Rage to units in the current Shop.'",
+    "Buy a Kaz/Frolicking with permanent Rage."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "Rage on all shop units.",
+   "counters": [
+    "Bad shop"
+   ],
+   "notes": "Rotates weekly. Dealer spells are only drawn in Clan War Prep Runs and Gauntlet (1 random draw every other turn, max 6 per run, from the weekly 18-spell pool), so treat this as a bonus when it shows up, not a plan."
+  },
+  {
+   "id": "spell-oaken-edge",
+   "name": "Oaken Multistrike",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Oaken Edge",
+     "role": "spell"
+    },
+    {
+     "type": "unit",
+     "name": "Certified Gold Rush",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Oaken Edge: 'Give Multistrike to a random ally.'",
+    "Cast with a small board for control: Multistrike doubles Attack coin triggers or Taskmaster count."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "early",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "Permanent Multistrike.",
+   "counters": [
+    "Random target"
+   ],
+   "notes": "Rotates weekly. Dealer spells are only drawn in Clan War Prep Runs and Gauntlet (1 random draw every other turn, max 6 per run, from the weekly 18-spell pool), so treat this as a bonus when it shows up, not a plan."
+  },
+  {
+   "id": "spell-jingle-go-round",
+   "name": "Jingle Summon",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Jingle-Go-Round",
+     "role": "spell"
+    },
+    {
+     "type": "unit",
+     "name": "Implacable Warchief",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Jingle-Go-Round: 'The first (1) unit you summon each combat gains DMG equal to your strongest unit.'",
+    "Implacable's first summon attacks immediately with carry DMG."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "A carry-sized immediate attacker.",
+   "counters": [
+    "Prankster Clubbers taking the first summon"
+   ],
+   "notes": "Rotates weekly. Dealer spells are only drawn in Clan War Prep Runs and Gauntlet (1 random draw every other turn, max 6 per run, from the weekly 18-spell pool), so treat this as a bonus when it shows up, not a plan."
+  },
+  {
+   "id": "spell-cursed-heartstone",
+   "name": "Revived Death",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Cursed Heartstone",
+     "role": "spell"
+    },
+    {
+     "type": "unit",
+     "name": "Backup Prankster",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Cursed Heartstone: 'Give Revive to a random ally.'",
+    "Revive means a Death unit dies twice and triggers twice."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "mid",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "Second Death trigger.",
+   "counters": [
+    "Random"
+   ],
+   "notes": "Rotates weekly. Dealer spells are only drawn in Clan War Prep Runs and Gauntlet (1 random draw every other turn, max 6 per run, from the weekly 18-spell pool), so treat this as a bonus when it shows up, not a plan."
+  },
+  {
+   "id": "spell-shieldbasher-front",
+   "name": "First Strike Front",
+   "category": "spell",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Shieldbasher's Tactics",
+     "role": "spell"
+    },
+    {
+     "type": "unit",
+     "name": "Uruk Captain",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Shieldbasher's Tactics: 'Give your front row units First Strike.'",
+    "Front-row attackers skip return damage when they kill."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "mid",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "No return hit on kills.",
+   "counters": [
+    "Non-lethal hits"
+   ],
+   "notes": "Rotates weekly. Dealer spells are only drawn in Clan War Prep Runs and Gauntlet (1 random draw every other turn, max 6 per run, from the weekly 18-spell pool), so treat this as a bonus when it shows up, not a plan."
+  },
+  {
+   "id": "spell-blade-of-fury-frolicking",
+   "name": "Fury Blade Frolic",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Blade of Fury",
+     "role": "spell"
+    },
+    {
+     "type": "unit",
+     "name": "Frolicking Double Trouble",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Blade of Fury: 'Give an ally: \"Ongoing: My Attack ability triggers 1 more time.\"'",
+    "On Frolicking Double Trouble each swing gives your Orcs +8/+4 permanently instead of +4/+2, and the extra triggers also count for Chillin' Orclops."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6+ when the spell is in rotation",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Frolicking in Captain's row so it lives through both Multistrike swings. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "+8/+4 permanent to all Orcs per Frolicking swing (no use limit printed, unlike Costume-Winner's 3).",
+   "counters": [
+    "Frolicking dying before it swings"
+   ],
+   "notes": "NOT in Dec week 1 (last seen Nov weeks 3-4). Dealer spells rotate weekly and are used in Clan War Prep Runs and Gauntlet. Dealer spells are only drawn in Clan War Prep Runs and Gauntlet (1 random draw every other turn, max 6 per run, from the weekly 18-spell pool), so treat this as a bonus when it shows up, not a plan."
+  },
+  {
+   "id": "spell-staff-of-devotion",
+   "name": "Devotion Transfer",
+   "category": "spell",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Staff of Devotion",
+     "role": "spell"
+    },
+    {
+     "type": "spell",
+     "name": "Frost Purse",
+     "role": "spell"
+    },
+    {
+     "type": "unit",
+     "name": "Whetstone Armsbearer",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Staff of Devotion (Dec week 1): 'Sacrifice a unit, then give its stats to a random ally.'",
+    "Sacrifice a stale early Orc that has soaked up Armsbearer/Packleader stacks; a RANDOM ally inherits its stats. Frost Purse ('2 Coins for each unit you sacrificed this turn') refunds it - but both are random draws, so expect to have only one."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "mid game when you need a slot",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "Keeps the stacked stats when upgrading a slot.",
+   "counters": [
+    "Random recipient - cast with few units on board"
+   ],
+   "notes": "Rotates weekly. Dealer spells are only drawn in Clan War Prep Runs and Gauntlet (1 random draw every other turn, max 6 per run, from the weekly 18-spell pool), so treat this as a bonus when it shows up, not a plan."
+  },
+  {
+   "id": "econ-certified-gold-rush",
+   "name": "Paid per Swing",
+   "category": "economy",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Certified Gold Rush",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Uruk Captain",
+     "role": "enabler"
+    },
+    {
+     "type": "hero",
+     "name": "Vroshak",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Certified Gold Rush: 'Rage. Attack: Gain 1 Coin next turn.' Rage is printed, so the 3/1 body survives its own swings.",
+    "Every extra attack is another coin: Multistrike from Uruk Captain (same row) or Vroshak's active turns it into 2 coins per attack cycle; a second cycle pays again."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "turn 1 buy; best turns 2-8",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Slot 1 (attacks first, before the enemy can kill it) and in Captain's row once Captain arrives. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "1 coin per attack: 2-4 coins next turn with Multistrike. Golden: 'Gain 2 Coins' per attack.",
+   "counters": [
+    "Enemy attacking first and killing the 3/1 (Rage does not protect while defending)"
+   ],
+   "notes": "Budget: Problematic Gold Rush (Epic) has the same Attack text without Rage. Greedy Gold Rush pays once on Play; Gold Rush (Common) pays on Sell."
+  },
+  {
+   "id": "econ-coin-counter-hold",
+   "name": "Coin Counter Bank",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Coin-Counter Gold Rush",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Coin-Counter Gold Rush: 'Kickstart: Gain +1 Coin next turn and I sell for 1 more, up to 5 Coins. (Currently: 1)'.",
+    "Kickstart fires every combat regardless of survival: keep it for 4 combats (+4 coins) and then sell it for 5 when you need the slot."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "turns 1-5, sell around Tier 3",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Back row (slot 4-6) - only Kickstart matters, so hide it. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "Roughly +4 coins over 4 turns plus a 5-coin sale = 9 coins from a 3-coin buy. Golden: +2/turn, sells up to 10.",
+   "counters": [
+    "None (Kickstart can't be stopped)"
+   ],
+   "notes": "Pick this over Certified when you expect to lose early fights (Certified needs to attack)."
+  },
+  {
+   "id": "econ-armsbearer-rebuy",
+   "name": "Armsbearer Rebuy Loop",
+   "category": "economy",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Whetstone Armsbearer",
+     "role": "payoff"
+    },
+    {
+     "type": "hero",
+     "name": "Tuhakk the Magnate",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Whetstone Armsbearer: 'Play: Give your Orcs +4/+4 permanently and increase this by +3/+3 everywhere.' 'Everywhere' grows every copy, including copies still in the pool/shop.",
+    "Selling returns the unit to the pool (official rule) and pays 1 coin; buying a copy costs 3. Sell an old Armsbearer and buy the next one you see: each play gives +3/+3 more than the last (+4, +7, +10, +13...).",
+    "Keep at most 2 copies owned at once unless you WANT the golden merge (3 copies auto-merge)."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 2-7",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Position irrelevant - Play happens in Recruit. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "For a net 2 coins per cycle (3 buy - 1 sell), +X/+X permanently to every Orc, with X growing by 3 each play (+4, +7, +10, +13...).",
+   "counters": [
+    "Only 6 copies of each unit are in the shop pool (official); if the pool is shared between players in a lobby (unconfirmed), another Thunk player buying Armsbearers would thin it"
+   ],
+   "notes": "Tuhakk the Magnate ('Choose a unit. It sells for 2 more', costs 1 gold) makes the old copy sell for 3: buy 3 - sell 3 + Tuhakk 1 = net 1 coin per cycle."
+  },
+  {
+   "id": "econ-wyrda-dancing",
+   "name": "Free Orc Pipeline",
+   "category": "economy",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Manic Wyrda",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Dancing Soothsayer",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Manic Wyrda: 'Play: Get an Orc and give it Rage.' - 3 coins buys two Orcs, one with permanent Rage.",
+    "Dancing Soothsayer: 'Kickstart: Get an Orc. Death: Summon it, it attacks immediately.' 'Get' is the game's word for adding a card to your hand, so read literally it is a free Orc card every combat (3 coins of value); the Death clause then summons that Orc. Verify in game whether the Orc stays in your hand after the Death summon.",
+    "Optional, Clan War prep runs / Gauntlet only: the dealer spell Rebounding Trinket ('Return an ally to your hand') returns Wyrda to hand to replay its Play. Standard runs do not draw dealer spells."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "Wyrda from Tier 2, Dancing from Tier 3",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Dancing Soothsayer anywhere (Kickstart). Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "+1 free Orc per Wyrda play (certain) and, per the literal text, per combat with Dancing Soothsayer - more cards toward goldens.",
+   "counters": [
+    "Full hand (6 cards) destroys the extra card"
+   ],
+   "notes": "Budget: Resourceful Wyrda (Orc +3/+1), Irongrip Wyrda (Tier 1-2 Orc)."
+  },
+  {
+   "id": "econ-triple-trouble-sell",
+   "name": "Play-Sell Trouble",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Triple Trouble",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Triple Trouble: 'Play and Sell: Give an ally +6/+3 and Multistrike.'",
+    "Play it (grant 1), then sell it when you need the slot (grant 2 + 1 coin): two permanent Multistrike/+6/+3 grants for a net 2 coins. Optional, Clan War prep runs / Gauntlet only: the dealer spell Frost Purse (Dec week 1: 'Gain 1 Coin for each unit you sold') adds a coin per sale."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6-8",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "No board slot needed after selling. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "Two Multistrikes for 2 coins net.",
+   "counters": [
+    "Granting a non-attacking unit by mistake"
+   ],
+   "notes": "Golden: +12/+6 per grant."
+  },
+  {
+   "id": "econ-upgrade-refunds",
+   "name": "Upgrade Refunds",
+   "category": "economy",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Mohawk Jerr",
+     "role": "economy"
+    },
+    {
+     "type": "relic",
+     "name": "Trophy Necklace",
+     "role": "economy"
+    },
+    {
+     "type": "hero",
+     "name": "Breg Iron-Back",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Mohawk Jerr: 'After you upgrade the Shop, get 3 Coins next turn.'",
+    "Trophy Necklace (Dec T3 relic): 'After you buy (1) unit get 4 Coins.' Taken on the Tier-3 upgrade turn, it refunds that turn immediately.",
+    "Breg Iron-Back: 'When you upgrade the Shop, your next Refresh is free.'"
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "each upgrade turn",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "Tier-3 upgrade turn: +4 coins now, +3 next turn, 1 free refresh.",
+   "counters": [
+    "None"
+   ],
+   "notes": "Only one of Mohawk/Breg fits if you run the slot-1 to slot-4 heroes above."
+  },
+  {
+   "id": "econ-robert-rex-multistrike",
+   "name": "Free Buys from Swings",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Robert Rex",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Uruk Captain",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Frolicking Double Trouble",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Robert Rex: 'After 14 friendly units attack, the first unit you buy each turn is free.'",
+    "Multistrike boards produce 8-14 attacks per combat, so the condition is met in 1-2 combats."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "3 coins saved every turn for the rest of the run.",
+   "counters": [
+    "Early losses where few units attack"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "golden-uruk-captain",
+   "name": "Golden Captain",
+   "category": "golden",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Uruk Captain",
+     "role": "enabler"
+    },
+    {
+     "type": "keyword",
+     "name": "Multistrike",
+     "role": "keyword"
+    },
+    {
+     "type": "keyword",
+     "name": "Rage",
+     "role": "keyword"
+    }
+   ],
+   "howItWorks": [
+    "Golden Uruk Captain: 'Taunt. Kickstart: Give Orc allies Multistrike and Rage.' - the row restriction disappears; ALL Orcs attack twice with Rage.",
+    "Deploying it also creates a Discover of shop tier +1 (official merge rule)."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5-8",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "No row planning needed anymore; keep Captain front for Taunt. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "Every Orc WITHOUT native Multistrike now attacks twice with Rage, so their Attack triggers and the attack counts (Taskmaster/Tyrranical/Thyra/Robert Rex) roughly double.",
+   "counters": [
+    "Taunt-stall and Barrier"
+   ],
+   "notes": "The single most important golden on Thunk."
+  },
+  {
+   "id": "golden-armsbearer",
+   "name": "Golden Armsbearer Tempo",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Whetstone Armsbearer",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Golden: 'Play: Give your Orcs +8/+8 permanently and increase this by +6/+6 everywhere.'",
+    "A Tier-2 golden deployed at Tier 2 gives a Tier-3 Discover (shop tier +1). Discovers are not faction-locked, so Uruk Captain / Costume-Winner are possible picks, not guaranteed."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 3-5",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "+8/+8 to every Orc + early Tier-3 discover.",
+   "counters": [
+    "Only 6 copies of each unit in the shop pool (official); copies you sell go back to it. Whether other players draw from the same pool is unconfirmed"
+   ],
+   "notes": "Weighed against the rebuy loop: golden ends the loop for that slot."
+  },
+  {
+   "id": "golden-redfang-rager",
+   "name": "Golden Rager",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Redfang Rager",
+     "role": "enabler"
+    },
+    {
+     "type": "keyword",
+     "name": "Rage",
+     "role": "keyword"
+    }
+   ],
+   "howItWorks": [
+    "Golden: 'Taunt. Kickstart: Give your Orcs +8/+8 permanently and give Orc allies Rage.' - Rage for every Orc, not just its row."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 7+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "+8/+8 permanent per combat to all Orcs; board-wide Rage.",
+   "counters": [
+    "None"
+   ],
+   "notes": "With golden Captain, Thunk needs no row planning."
+  },
+  {
+   "id": "golden-tyrranical",
+   "name": "Golden Tyrant",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Tyrranical Tul'Rag",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Golden: 'When an Orc attacks, give all allies +24/+8.'"
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "late",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Back row. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "+24/+8 to all allies per Orc attack.",
+   "counters": [
+    "Back-row snipers"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "golden-costume-winner",
+   "name": "Three-Time Costume",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Costume-Winner Soothsayer",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Frolicking Double Trouble",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Golden: 'Attack and Slay abilities trigger three times. (3 left!)'"
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "mid-late",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "Frolicking's +4/+2 becomes +12/+6 per swing for 3 uses.",
+   "counters": [
+    "None"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "golden-two-time-kaz",
+   "name": "Golden Two-Time",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Two-Time Kaz",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Golden: 'Multistrike. Attack: Triple my DMG.' Base golden DMG 24 -> 72 -> 216 in one cycle."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "late",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "x9 DMG per cycle.",
+   "counters": [
+    "Taunt chumps",
+    "Barrier"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "golden-chillin-orclops",
+   "name": "Golden Chill",
+   "category": "golden",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Chillin' Orclops",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Golden: 'Kickstart: Give Orc allies +10/+6 permanently for each Attack or Slay ability triggered last turn.'"
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "mid-late",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "Double payout per trigger.",
+   "counters": [
+    "None"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "neutral-double-trouble-bjorn",
+   "name": "Bjorn Doubles the Dead",
+   "category": "neutral",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Double-Trouble Bjorn",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Whetstone Warrior",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Uruk Tosser",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Backup Prankster",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Double-Trouble Bjorn (Jingle Jack, Tier 5): 'Ongoing: Your Death abilities trigger twice in combat. (5 left!)'",
+    "Whetstone Warrior Death = +2/+2 permanently twice; Uruk Tosser = +6 DMG permanently and an immediate attack twice; Backup Prankster = 4 Clubbers."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Bjorn (12/4) in the back row. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "Up to 5 doubled Death triggers per combat.",
+   "counters": [
+    "Bjorn dying first"
+   ],
+   "notes": "Powers Thunk's Summon/Death line. Bjorn is Neutral: no Orc buffs. Booker Bjorn (same slot, Epic) only doubles the ally in front of it - put Backup Prankster/Uruk Tosser in the front slot of its column. Summons still need empty slots."
+  },
+  {
+   "id": "neutral-castigating-captain",
+   "name": "Noble Golden Captain",
+   "category": "neutral",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Castigating Noble",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Uruk Captain",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Jabbing Noble",
+     "role": "enabler",
+     "alternative": true
+    }
+   ],
+   "howItWorks": [
+    "The Noble slot holds ONE version: Castigating Noble ('Play: Make a random Tier 1-3 ally Golden', permanent) or, weaker, Jabbing Noble (same effect but only 'until next turn').",
+    "Make Uruk Captain the only Tier 1-3 unit on the board when you play it (sell/hold Gold Rush, Toothpicker, Wyrda) so the random pick is forced."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5-7",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "Golden Uruk Captain without 3 copies.",
+   "counters": [
+    "Other Tier 1-3 units on board"
+   ],
+   "notes": "Castigating Noble and Jabbing Noble are versions of the SAME neutral slot (SK_3_9) - equip only one; Castigating's golden is permanent, Jabbing's lasts until next turn. Whether the Noble (itself Tier 3) can pick itself is not stated ('ally' normally excludes the unit itself). Neutral unit powering the Orc Rage/Multistrike engine."
+  },
+  {
+   "id": "neutral-triggered-squire",
+   "name": "Squire Replays Armsbearer",
+   "category": "neutral",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Triggered Squire",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Whetstone Armsbearer",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Triggered Squire: 'Play: Choose a different ally to trigger its Play ability. (1 left!)' (golden: twice)."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 4-7",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "One extra Armsbearer Play.",
+   "counters": [
+    "None"
+   ],
+   "notes": "Neutral powering the Orc permanent-stacking engine."
+  },
+  {
+   "id": "neutral-overseer-shakka",
+   "name": "Two-Faction Shakka",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Overseer Shakka",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Grimsnout Packleader",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Overseer Shakka: 'End Turn: Give allies +3/+3, repeat if you have 2 or more different factions.' Orc + Neutral = 2 factions, so +6/+6 to every ally per turn, permanently (Recruit)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "+6/+6 per turn to all allies.",
+   "counters": [
+    "None"
+   ],
+   "notes": "Costs one Orc slot - Packleader loses +2/+2 per missing Orc. Assumes Neutral counts as a 'faction' for the repeat; if your run has a second faction's unit on board the repeat is certain."
+  },
+  {
+   "id": "neutral-barrier-patch",
+   "name": "Barrier Patch",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Shay the Bulwark",
+     "role": "protection"
+    },
+    {
+     "type": "unit",
+     "name": "Two-Time Kaz",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Shay the Bulwark: 'Kickstart: Give an ally of each faction Barrier.' No Orc unit prints Barrier; this gives one Orc a Barrier (and one ally of each other faction on board). Which Orc receives it is not chosen."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "late",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "Barrier on a carry.",
+   "counters": [
+    "Ability damage pops Barrier"
+   ],
+   "notes": "Neutral covering an Orc weakness."
+  },
+  {
+   "id": "neutral-unity-economy",
+   "name": "Unity Income",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Unity Unleashed",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Certified Gold Rush",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Unity Unleashed: 'Start Turn: Gain 3 Coins.' Stacks with Certified Gold Rush attack coins."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "+3 coins/turn.",
+   "counters": [
+    "Slot cost"
+   ],
+   "notes": "Neutral economy for any faction."
+  },
+  {
+   "id": "overexcited-rage-chain",
+   "name": "Overexcited Echo",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Overexcited Redfang",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Uruk Captain",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Tyrranical Tul'Rag",
+     "role": "payoff"
+    },
+    {
+     "type": "keyword",
+     "name": "Rage",
+     "role": "keyword"
+    }
+   ],
+   "howItWorks": [
+    "Overexcited Redfang: 'Rage. Ongoing: When a different ally with Rage attacks, I attack. (2 left!)'.",
+    "Uruk Captain gives its row Rage at Kickstart, and Certified Gold Rush / Spook-Officer Warchief / Raging Axer print Rage - so the first two Rage-ally swings each give Overexcited a free attack.",
+    "Each of those free swings is an Orc attack: +12/+4 to all allies with Tyrranical Tul'Rag, +1 to Taskmaster Tul'Rag's count."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Overexcited from Tier 4; Tyrranical at Tier 5",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Overexcited anywhere it survives (back row); Rage allies attack in slot order, so the first two Rage swings of the combat spend its 2 uses. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "2 extra Orc attacks per combat = +24/+8 to every ally with Tyrranical (+48/+16 golden Overexcited: 4 uses).",
+   "counters": [
+    "Killing Overexcited before the Rage allies swing"
+   ],
+   "notes": "Overexcited Redfang shares the SK_1_13 slot with Redfang Rager and Last-Stand Redfang - choosing it gives up Rager's +4/+4 permanent Kickstart, so it is a niche pick for the Tyrant burst plan."
+  },
+  {
+   "id": "victorious-spook",
+   "name": "Victory Mirror",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Victorious Soothsayer",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Spook-Officer Warchief",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Victorious Soothsayer: 'Kickstart: Give your Orcs +7/+3 and gain a random keyword. Improve this by +2/+2 each turn.' - an in-combat stat gain for every Orc that grows every turn you keep it.",
+    "Spook-Officer Warchief: 'Ongoing: When a different Orc ally gains stats in combat I gain the same amount.' - with 5 other Orcs, Spook gets its own +7/+3 plus 5 copies.",
+    "Stacks with Redfang Rager's Kickstart +4/+4 and Tyrranical Tul'Rag's per-attack +12/+4, all copied."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Soothsayer from Tier 3 (start it early so the +2/+2 per turn accumulates), Spook at Tier 5",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Victorious Soothsayer anywhere (Kickstart); Spook in Uruk Captain's row to gain Multistrike. Fill the board with Orcs - each non-Orc is one fewer copy. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "Turn the Soothsayer was bought +0 turns: Spook gains 6 x (+7/+3) = +42/+18 at Kickstart; after 5 turns of improvement (+17/+13 per Orc) it is +102/+78. Combat-only.",
+   "counters": [
+    "Removal on Spook",
+    "Taunt walls that stall Spook's swings"
+   ],
+   "notes": "Victorious Soothsayer shares SK_1_9 with Costume-Winner Soothsayer - choose Victorious for the Spook plan, Costume-Winner for the Attack-trigger plan. Golden Victorious: +14/+6, improves +4/+4 per turn; golden Spook copies double."
+  },
+  {
+   "id": "post-pounded-summons",
+   "name": "Keyword Hand-Me-Down",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Post-Pounded Axer",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Uruk Captain",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Implacable Warchief",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Post-Pounded Axer: 'Overwhelm. Ongoing: Give my keywords to the next Orc you summon in combat. (2 left!)'.",
+    "In Uruk Captain's row it also holds Multistrike and Rage from Captain's Kickstart, so the next two summoned Orcs inherit Overwhelm + Multistrike + Rage.",
+    "Implacable Warchief's summons ('summon a random Orc and give it my DMG, it attacks immediately') then swing twice with Warchief's DMG, spill excess and survive their own swing."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Axer from Tier 3, Implacable at Tier 5",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Axer (1/7 body) in Captain's front row; keep 1-2 slots empty. Prankster Clubbers summoned at Kickstart would take the keywords first - do not combine with Charismatic/Baiting Prankster if you want them on Implacable summons. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "Two summoned Orcs with Overwhelm + Multistrike + Rage carrying Warchief's DMG (double with golden Implacable).",
+   "counters": [
+    "Full board: no summons",
+    "Other summons (Clubbers) consuming the 2 uses"
+   ],
+   "notes": "Golden Post-Pounded Axer: 4 uses. Works with Unshakable Uruk and Studs-Up Twinfang summons too."
+  },
+  {
+   "id": "vindictive-revenger",
+   "name": "Vengeful Refill",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Vindictive Warchief",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Grimsnout Revenger",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Vindictive Warchief: 'Death: Summon a random Orc for each empty slot on the board and split my DMG between them.'",
+    "Its own death and every death of the refill Orcs is an ally death for Grimsnout Revenger: 'Avenge(1): Give your Orcs +4/+2 permanently'."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Vindictive (9/4) front so it dies mid-combat when several slots are already empty; Revenger in the back row to see every death. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "Several new attackers sharing Vindictive's DMG, and each later death is another +4/+2 permanent to all Orcs.",
+   "counters": [
+    "Vindictive dying first while the board is still full (0 summons)"
+   ],
+   "notes": "Vindictive Warchief and Implacable Warchief share SK_1_20 - pick one. Golden splits double DMG."
+  },
+  {
+   "id": "wielder-captain",
+   "name": "Whetstone Swings",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Whetstone Wielder",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Uruk Captain",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Whetstone Wielder: 'Attack: Give your Orcs +2/+2 permanently.'",
+    "Next to Uruk Captain it gets Multistrike + Rage: two swings per cycle = +4/+4 permanent to every Orc per cycle, and it survives its own swings to keep cycling."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "Wielder from Tier 2, Captain at Tier 3",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Wielder (3/3) in slot 1 or 3 beside Captain in slot 2. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "+4/+4 permanent to every Orc per attack cycle (+8/+8 golden).",
+   "counters": [
+    "Being killed while defending before its first swing"
+   ],
+   "notes": "Whetstone Wielder shares SK_1_6 with Whetstone Armsbearer and Whetstone Warrior - Armsbearer is usually better; Wielder is the pick if you expect long fights with Captain."
+  },
+  {
+   "id": "flexing-gold-rush",
+   "name": "Paid Twice",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Flexing Double Trouble",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Certified Gold Rush",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Flexing Double Trouble: 'Play: Give an ally Multistrike. End Turn: Give your Orcs +3/+3.' - you choose the ally in Recruit, so the Multistrike is permanent.",
+    "Give it to Certified Gold Rush ('Rage. Attack: Gain 1 Coin next turn.'): it now swings twice per cycle with Rage, paying 2+ coins every combat without needing Captain's row.",
+    "Flexing then keeps paying +3/+3 to all Orcs every End Turn."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6-8",
+    "stage": "Group Stage"
+   },
+   "positioning": "Gold Rush in slot 1 so it swings before the enemy can kill the 3/1 body. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "+1 coin per extra swing (2 coins per cycle; 4 with golden Gold Rush) plus +3/+3 per turn to every Orc.",
+   "counters": [
+    "Enemy attacking first and killing the 3/1 Gold Rush"
+   ],
+   "notes": "Flexing shares SK_1_15 with Frolicking/Escaping Double Trouble and Triple Trouble - this is the economy-flavoured choice for that slot."
+  },
+  {
+   "id": "hero-khurn-overwhelm",
+   "name": "Poisoned Edge (hero alternate)",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Khurn Poison-Blade",
+     "role": "hero"
+    },
+    {
+     "type": "unit",
+     "name": "Two-Time Kaz",
+     "role": "carry"
+    },
+    {
+     "type": "hero",
+     "name": "Grimgut Skullcleaver",
+     "role": "hero"
+    }
+   ],
+   "howItWorks": [
+    "Khurn Poison-Blade (Active, 0 gold): 'Give Overwhelm to a unit until next turn.' - free every turn, so your carry always has Overwhelm for the next combat.",
+    "On Two-Time Kaz (doubling DMG each strike) the excess spills onto a second enemy, adding kills for Grimgut Skullcleaver ('When you slay (2) enemies, give your units +3 HP permanently')."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "every turn once you have a carry",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Cast it on the unit that deals the most excess damage (the doubling Kaz or a Tyrant-buffed Orc). Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "Free Overwhelm each combat; more kills = more Grimgut HP.",
+   "counters": [
+    "Taunt chumps with high HP absorb the excess"
+   ],
+   "notes": "Community tier B. Redundant if Breathstealer already gave the carry permanent Overwhelm - then swap Khurn for Mohawk Jerr or Greda."
+  },
+  {
+   "id": "neutral-charging-unity-death",
+   "name": "Revive the Taunt",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Charging Unity",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Backup Prankster",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Uruk Tosser",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Charging Unity (Jingle Jack, Tier 4): 'Taunt. Kickstart: Give the ally to my left Revive.' (golden: allies in its row).",
+    "Put a Death Orc to its left: Backup Prankster ('Death: Summon 2 Clubbers') or Uruk Tosser ('Death: The strongest Orc ally gains +6 DMG permanently and attacks immediately') dies, revives with 1 HP and can die again - two Death triggers."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Front row: Death Orc in slot 1, Charging Unity in slot 2 (its own Taunt draws hits too). Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "payoff": "A second Death trigger per combat (2 more Clubbers, or another +6 permanent DMG and extra carry attack).",
+   "counters": [
+    "Enemies that skip Taunt units (Vengeful Shakka steals Taunt)"
+   ],
+   "notes": "Neutral glue for Thunk's Death line (also works for any faction's Death units)."
+  }
+ ],
+ "economy": {
+  "summary": "Thunk has no coin engine as strong as its stat engines, so 'max profit' means converting coins into PERMANENT Orc stats as cheaply as possible (Armsbearer rebuys, Play units that give free Orcs) and stacking small coin sources that scale with attacks (Certified Gold Rush + Multistrike). Upgrade on the turns its key tiers unlock: Tier 2 (Armsbearer), Tier 3 (Uruk Captain), Tier 4 (Redfang Rager / Frolicking), Tier 5 (Tul'Rag).",
+  "loop": [
+   "Turn 1 (3 coins): buy Certified Gold Rush (or Coin-Counter Gold Rush if you expect to lose early) - put it in slot 1.",
+   "Turns 2-3: upgrade to Tier 2 as soon as the cost ticks down; take Raider's Lunchbox (Dec T2) - an early loss now discovers a Tier-3 unit.",
+   "Tier 2: buy every Whetstone Armsbearer you see (each play grows the next by +3/+3 'everywhere'); sell the old copy to make room and rebuy later - net 2 coins (3 buy - 1 sell) per +X/+X to all Orcs.",
+   "Tier 3 upgrade turn: take Trophy Necklace (Dec T3) and immediately buy a unit to get the 4 coins back; Mohawk Jerr adds 3 more next turn.",
+   "Tier 3-4: Manic Wyrda and Dancing Soothsayer generate free Orcs (card advantage = coins saved) toward golden Uruk Captain / Redfang Rager.",
+   "Tier 4: take Ring of Power (Dec T4) at the upgrade - it then fires on the first Start Turn where total team DMG > 100 (a Golden discover, whose deploy gives another Tier+1 discover).",
+   "Tier 5: Breathstealer (Dec T5) +12/+6 to all units; then roll for Tul'Rag/Kaz/Twinfang/Warchief and the third copies of your goldens."
+  ],
+  "bestCoinCards": [
+   "Certified Gold Rush",
+   "Coin-Counter Gold Rush",
+   "Problematic Gold Rush",
+   "Greedy Gold Rush",
+   "Gold Rush",
+   "Manic Wyrda",
+   "Dancing Soothsayer",
+   "Unity Unleashed",
+   "Keeper of Unity",
+   "Opportunistic Unity",
+   "Progressive Hoarder"
+  ],
+  "refreshTips": [
+   "Refresh (1 coin) mainly at Tier 2 for Armsbearer copies and at Tier 3 for Uruk Captain - those are the two cards that decide Thunk's tempo.",
+   "Breg Iron-Back gives a free refresh after each upgrade; Borka Shadowsight (1 gold) refreshes with only your most common faction - use it at Tier 5 hunting the Tul'Rag/Kaz slot.",
+   "Freeze a shop holding an Armsbearer or Uruk Captain you can't afford yet; the pool only has 6 copies of each unit.",
+   "Don't refresh for Tier-1 units after Tier 3 - Wyrda/Dancing Soothsayer give free Orcs instead.",
+   "In Clan War prep runs / Gauntlet only (dealer spells are not drawn in standard runs), Dec week-1 coin spells Frost Purse ('Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins'), Unyielding Helmet ('Start Turn: Gain Coins equal to your Shop Tier') and Hodler's Fallacy ('Get (1) Coin. This increases each turn, up to a max of 5') may be drawn - Unyielding Helmet is best cast early, Hodler's Fallacy is best held until it reaches 5."
+  ],
+  "upgradeTiming": "Tier 2 on turn 2-3 (Armsbearer is the best early card), Tier 3 by turn 4-5 (Uruk Captain), Tier 4 around turn 6-7 once you have Captain + 2 Armsbearer plays (Redfang Rager, Frolicking, Ring of Power), Tier 5 around turn 8-9. Delay one turn instead if a loss is likely and you hold Raider's Lunchbox - the discover replaces a buy. Mohawk Jerr / Trophy Necklace make the Tier-3 upgrade almost free."
+ },
+ "goldenPriorities": [
+  {
+   "name": "Uruk Captain",
+   "why": "Golden: 'Taunt. Kickstart: Give Orc allies Multistrike and Rage.' - removes the row restriction; every Orc without native Multistrike attacks twice with Rage, roughly doubling Attack triggers and attack counts."
+  },
+  {
+   "name": "Whetstone Armsbearer",
+   "why": "Golden: 'Play: Give your Orcs +8/+8 permanently and increase this by +6/+6 everywhere.' Tier-2 golden also discovers a Tier-3 unit early."
+  },
+  {
+   "name": "Redfang Rager",
+   "why": "Golden: 'Give your Orcs +8/+8 permanently and give Orc allies Rage.' - board-wide Rage and double permanent growth every combat."
+  },
+  {
+   "name": "Frolicking Double Trouble",
+   "why": "Golden: 'Multistrike. Attack: Give your Orcs +8/+4 permanently.' - +16/+8 per cycle."
+  },
+  {
+   "name": "Tyrranical Tul'Rag",
+   "why": "Golden: 'When an Orc attacks, give all allies +24/+8.'"
+  },
+  {
+   "name": "Taskmaster Tul'Rag",
+   "why": "Golden: 'End Turn: Give your Orcs +14/+8 for each attack your units made last combat.'"
+  },
+  {
+   "name": "Two-Time Kaz",
+   "why": "Golden: 'Multistrike. Attack: Triple my DMG.' - x9 per cycle."
+  },
+  {
+   "name": "Costume-Winner Soothsayer",
+   "why": "Golden: 'Attack and Slay abilities trigger three times. (3 left!)'"
+  },
+  {
+   "name": "Chillin' Orclops",
+   "why": "Golden: 'Give Orc allies +10/+6 permanently for each Attack or Slay ability triggered last turn.'"
+  },
+  {
+   "name": "Altruistic Toothpicker",
+   "why": "Golden: 'Attack: Allies gain +6 DMG Permanently.' - a Tier-1 golden whose deploy gives a Tier-2 Discover (shop tier +1; e.g. a Whetstone Armsbearer if offered)."
+  },
+  {
+   "name": "Grimsnout Revenger",
+   "why": "Golden: 'Avenge(1): Give your Orcs +8/+4 permanently.' per ally death."
+  },
+  {
+   "name": "Spook-Officer Warchief",
+   "why": "Golden: 'When a different Orc ally gains stats in combat I gain double the amount.'"
+  }
+ ],
+ "gamePlans": [
+  {
+   "name": "Rage-Multistrike Tyrant (single-fight burst)",
+   "opener": "Certified Gold Rush slot 1 for coins; Altruistic Toothpicker; level to Tier 2 and play every Whetstone Armsbearer. Raider's Lunchbox at T2.",
+   "midgame": "Tier 3: Uruk Captain (slot 2) with non-Multistrike Orcs in its row (Altruistic Toothpicker, Certified Gold Rush, Duty-Calls Doomcaller); Costume-Winner Soothsayer to double their Attack triggers. Tier 4: Redfang Rager (back-row Rage), Frolicking Double Trouble, Doubling Grimsnout behind the carry. Ring of Power at the Tier-4 upgrade for a golden.",
+   "endgame": "Tier 5: Tyrranical Tul'Rag in slot 5 behind the Taunt Captain; Spook-Officer Warchief (Rage printed, no Multistrike) and Duty-Calls/Altruistic in Captain's row so the row Multistrike is not wasted; Two-Time Kaz and Frolicking Double Trouble (native Multistrike) in the back row. Spook copies every Tyrant buff. Breathstealer gives your strongest Orc Overwhelm. Every Orc swing gives all allies +12/+4.",
+   "keyPieces": [
+    "Uruk Captain",
+    "Tyrranical Tul'Rag",
+    "Two-Time Kaz",
+    "Frolicking Double Trouble",
+    "Redfang Rager",
+    "Costume-Winner Soothsayer",
+    "Whetstone Armsbearer"
+   ],
+   "heroes": [
+    "Grimgut Skullcleaver",
+    "Mad Monk Morgaz",
+    "Thyra",
+    "Vroshak",
+    "Mohawk Jerr"
+   ],
+   "relics": [
+    "Raider's Lunchbox",
+    "Trophy Necklace",
+    "Ring of Power",
+    "Breathstealer#Relic_71"
+   ],
+   "loadout": [
+    {
+     "card": "Certified Gold Rush",
+     "budget": "Problematic Gold Rush",
+     "why": "Rage + coin per attack"
+    },
+    {
+     "card": "Charismatic Prankster",
+     "budget": "Disgruntled Prankster",
+     "why": "Clubbers + HP; Attack triggers"
+    },
+    {
+     "card": "Altruistic Toothpicker",
+     "budget": "Minor Toothpicker",
+     "why": "permanent +3 DMG to allies per attack"
+    },
+    {
+     "card": "Manic Wyrda",
+     "budget": "Resourceful Wyrda",
+     "why": "free Orc with Rage"
+    },
+    {
+     "card": "Double-Nocked Farshot",
+     "budget": "Farshot Hunter",
+     "why": "Multistrike pings, extra attacks"
+    },
+    {
+     "card": "Whetstone Armsbearer",
+     "budget": "Whetstone Striker",
+     "why": "best early permanent buff"
+    },
+    {
+     "card": "Tree Tusk the Restful",
+     "budget": "Tree Tusk Chick-Chaser",
+     "why": "turns Tyrant DMG gains into permanent HP"
+    },
+    {
+     "card": "Duty-Calls Doomcaller",
+     "budget": "Doomcaller",
+     "why": "+3/+3 permanent per swing (its Slay trigger is idle - no Slay unit in this list)"
+    },
+    {
+     "card": "Costume-Winner Soothsayer",
+     "budget": "Ghost-Bride Soothsayer",
+     "why": "doubles Attack/Slay"
+    },
+    {
+     "card": "Uruk Captain",
+     "budget": "Stalwart Uruk",
+     "why": "Multistrike + Rage row"
+    },
+    {
+     "card": "Raging Axer",
+     "budget": "Posing Axer",
+     "why": "self-scaling Rage Overwhelm closer"
+    },
+    {
+     "card": "Doubling Grimsnout",
+     "budget": "Grimsnout Charger",
+     "why": "doubles carry at Kickstart"
+    },
+    {
+     "card": "Redfang Rager",
+     "budget": "Redfang Shieldbearer",
+     "why": "+4/+4 permanent every combat, Rage row"
+    },
+    {
+     "card": "Omega Orclops",
+     "budget": "Sidekick Orclops",
+     "why": "extra carry attacks"
+    },
+    {
+     "card": "Frolicking Double Trouble",
+     "budget": "Flexing Double Trouble",
+     "why": "Multistrike +4/+2 permanent"
+    },
+    {
+     "card": "Two-Time Kaz",
+     "budget": "Kaz Double-Strike",
+     "why": "doubling carry"
+    },
+    {
+     "card": "Tyrranical Tul'Rag",
+     "budget": "Tul'Rag the Strongarm",
+     "why": "+12/+4 per Orc attack"
+    },
+    {
+     "card": "Twinfang Alpha",
+     "budget": "Frenzied Twinfang",
+     "why": "late Avenge finisher with Overwhelm"
+    },
+    {
+     "card": "Drakosh the Conduit",
+     "budget": "Drakosh the Static",
+     "why": "feeds Raging attackers"
+    },
+    {
+     "card": "Spook-Officer Warchief",
+     "budget": "Phantom Warchief",
+     "why": "copies Tyrant buffs"
+    }
+   ]
+  },
+  {
+   "name": "Permanent Orc Snowball (Taskmaster, Final-Stage grinder)",
+   "opener": "Coin-Counter Gold Rush in the back row; Altruistic Toothpicker; Tier 2 Armsbearer rebuy loop.",
+   "midgame": "Uruk Captain + Sovereign Doomcaller (front row grows +9/+2 each End Turn); Costume-Winner; Tier 4 Redfang Rager, Frolicking, Grimsnout Packleader, Chillin' Orclops. Keep 6 Orcs on board.",
+   "endgame": "Taskmaster Tul'Rag converts every attack into +7/+4 permanent; The Definitive Kaz doubles at End Turn; Implacable Warchief refills. You win long Final-Stage series because every turn adds permanent stats.",
+   "keyPieces": [
+    "Whetstone Armsbearer",
+    "Redfang Rager",
+    "Frolicking Double Trouble",
+    "Grimsnout Packleader",
+    "Chillin' Orclops",
+    "Taskmaster Tul'Rag",
+    "Uruk Captain"
+   ],
+   "heroes": [
+    "Grimgut Skullcleaver",
+    "Thyra",
+    "Mad Monk Morgaz",
+    "Mohawk Jerr",
+    "Vroshak"
+   ],
+   "relics": [
+    "Raider's Lunchbox",
+    "Trophy Necklace",
+    "Ring of Power",
+    "Breathstealer#Relic_71"
+   ],
+   "loadout": [
+    {
+     "card": "Coin-Counter Gold Rush",
+     "budget": "Gold Rush",
+     "why": "Kickstart income, sells up to 5"
+    },
+    {
+     "card": "Charismatic Prankster",
+     "budget": "Disgruntled Prankster",
+     "why": "bodies + HP"
+    },
+    {
+     "card": "Altruistic Toothpicker",
+     "budget": "Minor Toothpicker",
+     "why": "permanent DMG"
+    },
+    {
+     "card": "Manic Wyrda",
+     "budget": "Irongrip Wyrda",
+     "why": "free Orc"
+    },
+    {
+     "card": "Farshot Hunter",
+     "budget": "Patient Farshot",
+     "why": "Kickstart+Attack pings"
+    },
+    {
+     "card": "Whetstone Armsbearer",
+     "budget": "Whetstone Striker",
+     "why": "core"
+    },
+    {
+     "card": "Tree Tusk the Restful",
+     "budget": "Tree Tusk Chick-Chaser",
+     "why": "permanent HP"
+    },
+    {
+     "card": "Sovereign Doomcaller",
+     "budget": "Doomcaller",
+     "why": "front row +9/+2 per turn"
+    },
+    {
+     "card": "Costume-Winner Soothsayer",
+     "budget": "Ghost-Bride Soothsayer",
+     "why": "doubles permanent Attack buffs"
+    },
+    {
+     "card": "Uruk Captain",
+     "budget": "Stalwart Uruk",
+     "why": "Multistrike = more attacks"
+    },
+    {
+     "card": "Chopping Axer",
+     "budget": "Posing Axer",
+     "why": "permanent keyword handoff"
+    },
+    {
+     "card": "Grimsnout Packleader",
+     "budget": "Grimsnout Charger",
+     "why": "+2/+2 per Orc each turn"
+    },
+    {
+     "card": "Redfang Rager",
+     "budget": "Redfang Shieldbearer",
+     "why": "+4/+4 permanent per combat"
+    },
+    {
+     "card": "Chillin' Orclops",
+     "budget": "Haunter Orclops",
+     "why": "+5/+3 per trigger"
+    },
+    {
+     "card": "Frolicking Double Trouble",
+     "budget": "Flexing Double Trouble",
+     "why": "permanent Attack buff"
+    },
+    {
+     "card": "The Definitive Kaz",
+     "budget": "Kaz Double-Strike",
+     "why": "End Turn double + DMG handoff"
+    },
+    {
+     "card": "Taskmaster Tul'Rag",
+     "budget": "Vuvuzela Tul‘Rag",
+     "why": "+7/+4 per attack, permanent"
+    },
+    {
+     "card": "Twinfang Avengers",
+     "budget": "Frenzied Twinfang",
+     "why": "Avenge(2) attacks"
+    },
+    {
+     "card": "Surging Drakosh",
+     "budget": "Drakosh the Static",
+     "why": "split DMG strips Barriers"
+    },
+    {
+     "card": "Implacable Warchief",
+     "budget": "Phantom Warchief",
+     "why": "death refills"
+    }
+   ]
+  },
+  {
+   "name": "Summon & Avenge (Clubber graveyard)",
+   "opener": "Charismatic Prankster + Altruistic Toothpicker; Whetstone Warrior at Tier 2 (Kickstart and Death +2/+2 permanently).",
+   "midgame": "Dancing Soothsayer (Kickstart: Get an Orc; Death: summon it and it attacks), Uruk Tosser, Merciless Doomcaller; Tier 4 Grimsnout Revenger (+4/+2 permanent per death) and Last-Stand Redfang.",
+   "endgame": "Studs-Up Twinfang, Implacable Warchief, Taskmaster Tul'Rag. Add Double-Trouble Bjorn (neutral) to double Death triggers. Leave 1-2 slots open for summons.",
+   "keyPieces": [
+    "Charismatic Prankster",
+    "Grimsnout Revenger",
+    "Studs-Up Twinfang",
+    "Implacable Warchief",
+    "Last-Stand Redfang",
+    "Dancing Soothsayer",
+    "Uruk Tosser"
+   ],
+   "heroes": [
+    "Grimgut Skullcleaver",
+    "Thyra",
+    "Mad Monk Morgaz",
+    "Generalissimo Vrax",
+    "Mohawk Jerr"
+   ],
+   "relics": [
+    "Raider's Lunchbox",
+    "Trophy Necklace",
+    "Ring of Power",
+    "Breathstealer#Relic_71"
+   ],
+   "loadout": [
+    {
+     "card": "Coin-Counter Gold Rush",
+     "budget": "Gold Rush",
+     "why": "income without attacking"
+    },
+    {
+     "card": "Charismatic Prankster",
+     "budget": "Disgruntled Prankster",
+     "why": "3 Clubbers = Avenge fodder (Backup Prankster with Bjorn)"
+    },
+    {
+     "card": "Altruistic Toothpicker",
+     "budget": "Minor Toothpicker",
+     "why": "permanent DMG"
+    },
+    {
+     "card": "Manic Wyrda",
+     "budget": "Resourceful Wyrda",
+     "why": "free Orc"
+    },
+    {
+     "card": "Farshot Hunter",
+     "budget": "Farshot",
+     "why": "pings"
+    },
+    {
+     "card": "Whetstone Warrior",
+     "budget": "Whetstone Striker",
+     "why": "Kickstart AND Death +2/+2 permanent"
+    },
+    {
+     "card": "Tree Tusk the Restful",
+     "budget": "Tree Tusk Chick-Chaser",
+     "why": "HP"
+    },
+    {
+     "card": "Merciless Doomcaller",
+     "budget": "Mirrored Doomcaller",
+     "why": "Death: Rage summon"
+    },
+    {
+     "card": "Dancing Soothsayer",
+     "budget": "Grave Soothsayer",
+     "why": "Kickstart gets an Orc, Death summons it attacking"
+    },
+    {
+     "card": "Uruk Tosser",
+     "budget": "Stalwart Uruk",
+     "why": "Death: +6 permanent + attack"
+    },
+    {
+     "card": "Post-Pounded Axer",
+     "budget": "Posing Axer",
+     "why": "keywords to summons"
+    },
+    {
+     "card": "Grimsnout Revenger",
+     "budget": "Victory-Lap Grimsnout",
+     "why": "+4/+2 per death"
+    },
+    {
+     "card": "Last-Stand Redfang",
+     "budget": "Redfang Shieldbearer",
+     "why": "+4/+4 allies, copies Death"
+    },
+    {
+     "card": "Chillin' Orclops",
+     "budget": "Haunter Orclops",
+     "why": "triggers"
+    },
+    {
+     "card": "Flexing Double Trouble",
+     "budget": "Double Trouble",
+     "why": "Play Multistrike + End Turn +3/+3"
+    },
+    {
+     "card": "The Definitive Kaz",
+     "budget": "Kaz Double-Strike",
+     "why": "Death passes DMG"
+    },
+    {
+     "card": "Taskmaster Tul'Rag",
+     "budget": "Vuvuzela Tul‘Rag",
+     "why": "summon attacks count"
+    },
+    {
+     "card": "Studs-Up Twinfang",
+     "budget": "Overloading Twinfang",
+     "why": "Avenge(4)+Death Drakosh"
+    },
+    {
+     "card": "Drakosh",
+     "why": "Attack: 10 DMG per Orc ally - Clubbers and other summons raise the count (Drenchlord's Slay has no trigger enabler in this list)"
+    },
+    {
+     "card": "Implacable Warchief",
+     "budget": "Phantom Warchief",
+     "why": "death -> attacking summon"
+    }
+   ]
+  }
+ ]
+}

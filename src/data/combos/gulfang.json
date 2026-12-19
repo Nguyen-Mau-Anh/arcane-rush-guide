@@ -1,0 +1,4124 @@
+{
+ "dealer": "gulfang",
+ "faction": "Dragon",
+ "asOfSeason": 9,
+ "summary": "Gulfang's Dragons win by eating their own side. Each Devour moves an ally's stats onto a Dragon and fires 'when an ally is devoured' and 'devoured this turn/game' payoffs: Overcharged Voltara, Guardian Subjugator, Extremely Sore Loser, Ru the Tyrant and Maw Incubator. The second axis is combat summoning: Kickstart and Death summoners (Basilisk Broodmaster, Metalhead Emberclaw, the Noxious Drakes, Lonewing Huffer, Wyrm Reanimator) feed Dragon Jam and 'summoned in combat' payoffs (Bonzo/Tempo Guardian, Thunderstrucked Voltara, Slashy Rong), and High-Pitch Sore Loser turns them into permanent stats; Ru the Smasher instead eats every summon to feed the devour payoffs. A third, smaller axis rewards a lean board: Lonewing Alpha, Voltara the Cyclone and the Drakeheart relic.",
+ "triggers": [
+  {
+   "trigger": "Devour (shop phase: 'Play: Devour', End Turn self-devour, row devour)",
+   "enablers": [
+    "Hatchling",
+    "Hungry Hatchling",
+    "Deft Hatchling",
+    "Hatchling Doubler",
+    "Hatchling Reflux",
+    "Disco Beast",
+    "Downhill Disco Beast",
+    "Offensive Disco Beast",
+    "Breakbeat Disco Beast",
+    "Disco Beast Remix",
+    "Wyrmlings",
+    "Wily Wyrmlings",
+    "Bickering Wyrmlings",
+    "Gluttonous Wyrmlings",
+    "Shielded Wyrmlings",
+    "Spiteful Sore Loser",
+    "Salty Sore Loser",
+    "Menace",
+    "Flaming Menace",
+    "Engulfing Menace",
+    "Inferno Menace",
+    "Echoing Menace",
+    "Rong",
+    "Betrayer Rong",
+    "Rong the Creator",
+    "Righteous Rong",
+    "Broodbane Rong",
+    "Sacrificial Guardian",
+    "Tragic Drake Charmer",
+    "Snack-Time Drake Charmer",
+    "Ru",
+    "Rage-fueled Ru",
+    "Ru the Tyrant",
+    "Ru the Vengeful",
+    "Noxious Drake",
+    "Noxious Drake Vanguard",
+    "Noxious Drake Transfuser",
+    "Greedy Noxious Drake",
+    "Ancestral Noxious Drake",
+    "Slythor the Feastmaster",
+    "Drake Scale"
+   ],
+   "payoffs": [
+    "Overcharged Voltara",
+    "Striking Voltara",
+    "Tempest Queen Voltara",
+    "Voltara the Cyclone",
+    "Voltara",
+    "Guardian Subjugator",
+    "Prowling Guardian",
+    "Watchful Guardian",
+    "Guardian",
+    "Extremely Sore Loser",
+    "Ru",
+    "Rage-fueled Ru",
+    "Ru the Tyrant",
+    "Maw Incubator",
+    "Ancient Subjugator",
+    "Wyrm Surprise",
+    "Greedy Noxious Drake",
+    "Posing Little Horn",
+    "Selfless Lonewing",
+    "Ramping Lonewing",
+    "Righteous Rong",
+    "Betrayer Rong",
+    "Hungry Hatchling",
+    "Deft Hatchling",
+    "Hatchling Doubler",
+    "Hatchling",
+    "Emberclaws",
+    "Wyrmlord's Sigil",
+    "Draconic Band",
+    "Infernoheart"
+   ],
+   "notes": "Gains from a shop-phase Devour are permanent, because they happen in the Recruit phase. 'Devoured this turn' counters (Overcharged/Striking/Tempest/Cyclone Voltara, Greedy Noxious Drake) are read at End Turn, and End Turn resolves in slot order 1->6 (official rules: the 1-6 order is used for attacks, Kickstart and End Turn). Put End Turn devourers (Rong family, Sacrificial Guardian, Snack-Time/Tragic Drake Charmer, Menace/Flaming/Inferno Menace) in lower slots than the Voltara. Row devourers (Salty/Spiteful Sore Loser, Engulfing Menace) score 2 devours from one Play. Some payoffs only count Dragons: Extremely Sore Loser ('each Dragon devoured'), Hatchling coin/upgrade bonuses ('If it was a Dragon') and Echoing Menace's copy. Posing Little Horn and Selfless/Ramping Lonewing have their own 'When I am devoured' triggers. Unverified rule: Devour is officially 'Destroy an ally and gain its stats'. No official text says whether a devoured unit's Death ability fires. Snack-Time Drake Charmer pairs a Death payoff with 'End Turn: A Dragon ally devours me', which suggests it does, but test it in game before you build around it. Shop-unit devours are NOT ally devours: Slythor the Feastmaster ('Your back-right unit devours a random unit in the shop') and Drake Scale ('An ally devours one of them') eat a unit in the Shop, so they do not fire the 'when an ally is devoured' payoffs (Guardian, Guardian Subjugator, Prowling/Watchful Guardian, base Voltara) or Wyrm Surprise ('After (2) allies are devoured'). They do count for 'each unit devoured this turn' (Overcharged/Striking/Tempest Queen/Cyclone Voltara), Ru's 'each unit you've devoured this game', Maw Incubator, and Extremely Sore Loser's 'each Dragon devoured' when the shop unit is a Dragon."
+  },
+  {
+   "trigger": "Devour (combat: Kickstart/Attack/Ongoing devours)",
+   "enablers": [
+    "Metalhead Emberclaw",
+    "Concertgoer Emberclaw",
+    "Flame Show Menace",
+    "Pyrotechnics Subjugator",
+    "Ru the Shredder",
+    "Ru the Smasher"
+   ],
+   "payoffs": [
+    "Guardian Subjugator",
+    "Prowling Guardian",
+    "Watchful Guardian",
+    "Guardian",
+    "Voltara",
+    "Maw Incubator",
+    "Posing Little Horn",
+    "Wyrm Surprise",
+    "Extremely Sore Loser",
+    "Ancient Subjugator",
+    "Ru the Tyrant"
+   ],
+   "notes": "Combat devours add the stats only for that fight. The Ongoing 'when an ally is devoured' buffs (Guardian family, base Voltara) also fire in combat, but those buffs are temporary too. They do add to 'this game' counters (Ru, Extremely Sore Loser, Maw Incubator, Wyrm Reanimator's 'strongest Dragon you devoured this game'). The 'this turn' counters are read at End Turn in the Recruit phase, so a combat devour from the previous fight is probably not counted. Unverified. Ru the Smasher/Shredder ('When a different ally Dragon is summoned in combat, I Devour it') turn every combat summon into a combat devour, which feeds the Guardian payoffs for that fight and the 'this game' counters for good."
+  },
+  {
+   "trigger": "Summon in combat / Dragon Jam (X)",
+   "enablers": [
+    "Basilisk Broodmaster",
+    "Metalhead Emberclaw",
+    "Lonewing Huffer",
+    "Roadie Disco Beast",
+    "Wyrmlings",
+    "Wily Wyrmlings",
+    "Bickering Wyrmlings",
+    "Gluttonous Wyrmlings",
+    "Salty Sore Loser",
+    "Wyrm Reanimator",
+    "Wyrm Surprise",
+    "Surprise Egg",
+    "Pyrotechnics Subjugator",
+    "Ravenous Ru",
+    "Ru the Vengeful",
+    "Ru the Smasher",
+    "Ancestral Noxious Drake",
+    "Jamming Noxious Drake",
+    "Funkadelic Noxious Drake",
+    "Voltara the Cyclone",
+    "Posing Little Horn",
+    "Maw Incubator",
+    "Varnak Ashbeard",
+    "Double-Trouble Bjorn"
+   ],
+   "payoffs": [
+    "Bonzo Guardian",
+    "Tempo Guardian",
+    "Thunderstrucked Voltara",
+    "Electrifying Voltara",
+    "Ru the Smasher",
+    "Ru the Shredder",
+    "Slashy Rong",
+    "High-Pitch Sore Loser",
+    "Drankariff",
+    "Jingle-Go-Round"
+   ],
+   "notes": "Dragon Jam (X): 'When a Dragon is summoned in combat X times, do something.' Bonzo Guardian and Slashy Rong are Jam(1), so they fire on every summon. Thunderstrucked Voltara is Jam(4); Ru the Smasher is Jam(10) with 2 uses. Kickstart summons (Broodmaster, Metalhead, Reanimator, Voltara the Cyclone) are reliable every fight. Death summons need the summoner to die. The board has 6 slots, so a summon with no free slot presumably fails (not stated in rules.json; test it). Plan 2 open slots beyond Funkadelic's own for its 3 bodies. Ru the Smasher/Shredder devour every other Dragon summoned in combat, so they eat Funkadelic's attackers before those can swing. Keep them out of Funkadelic/Bonzo/Tempo lists. They are fine with High-Pitch (the Dragon was still summoned) and turn summons into devours for Guardian Subjugator and Extremely Sore Loser (see combo smasher-summon-feast). Drankariff and High-Pitch Sore Loser count any summon; the Guardian, Voltara and Ru payoffs need the summoned unit to be a Dragon. Dealer spells here (Jingle-Go-Round) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Death",
+   "enablers": [
+    "Master Drake Charmer",
+    "Wyrm Reanimator",
+    "Copycat Drake Charmer",
+    "Mystic Drake Charmer",
+    "Menacing Little Horn",
+    "Starchild Hatchling",
+    "Flame Show Menace",
+    "Double-Trouble Bjorn",
+    "Booker Bjorn",
+    "Triggered Demise",
+    "Cursed Heartstone",
+    "Isla Dreadmore",
+    "Kaelus Fyreheart"
+   ],
+   "payoffs": [
+    "Funkadelic Noxious Drake",
+    "Jamming Noxious Drake",
+    "Ancestral Noxious Drake",
+    "Noxious Drake",
+    "Noxious Drake Vanguard",
+    "Noxious Drake Transfuser",
+    "Sunbloom Skyterror",
+    "Composed Skyterror",
+    "Fledgeling Skyterror",
+    "Skyterror",
+    "Shielding Skyterror",
+    "Cascading Chaos",
+    "Munificent Chaos",
+    "Wyrm Archon",
+    "Roost-Rally Wyrm",
+    "Wyrm",
+    "Wyrm Donor",
+    "Snack-Time Drake Charmer",
+    "Lonewing Huffer",
+    "Roadie Disco Beast",
+    "Starchild Hatchling",
+    "Little Horn Puffer",
+    "Puckish Little Horn",
+    "Menacing Little Horn",
+    "Wyrmlings",
+    "Wily Wyrmlings",
+    "Bickering Wyrmlings",
+    "Gluttonous Wyrmlings",
+    "Salty Sore Loser",
+    "Engulfing Menace",
+    "Maw Incubator",
+    "Surprise Egg"
+   ],
+   "notes": "Death in combat gives temporary stats. Triggered Demise in the shop (Clan War prep runs / Gauntlet only) gives permanent ones: Wyrm Archon '+5/+5 per Dragon you control', Sunbloom '+6/+6', Snack-Time '+4/+4 everywhere and get a Dragon', Cascading Chaos '+6/+6 and improve this by +4/+4 everywhere'. Repeat Death triggers: Master Drake Charmer Kickstart (1 use; golden has no use limit printed), Wyrm Reanimator 'Attack: Trigger an ally's Death ability' (every attack), Revive (Menacing Little Horn, Starchild Hatchling, Cursed Heartstone, Isla/Kaelus heroes) and the Bjorns. Cascading Chaos and Snack-Time also use the word 'everywhere'. Read literally, the stats they give stay after combat, but this is unconfirmed. Dealer spells here (Triggered Demise, Cursed Heartstone) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Play",
+   "enablers": [
+    "Rebounding Trinket",
+    "Moonshroud",
+    "Triggered Squire",
+    "Shielded Wyrmlings",
+    "Emberclaws",
+    "Tragic Drake Charmer",
+    "Offensive Disco Beast",
+    "Rong the Creator",
+    "Tyrannical Subjugator",
+    "Prodigal Son"
+   ],
+   "payoffs": [
+    "Wyrm Archon",
+    "Wyrm Donor",
+    "Roost-Rally Wyrm",
+    "Wyrm",
+    "Ru the Tyrant",
+    "Rage-fueled Ru",
+    "Ru",
+    "Sacrificial Guardian",
+    "Snack-Time Drake Charmer",
+    "Salty Sore Loser",
+    "Engulfing Menace",
+    "Echoing Menace",
+    "Inferno Menace",
+    "Ramping Lonewing",
+    "Selfless Lonewing",
+    "Lonewing",
+    "Huffing Emberclaw",
+    "Emberclaw",
+    "Maw Incubator",
+    "Hatchling Doubler",
+    "Greedy Noxious Drake",
+    "Ancestral Noxious Drake",
+    "Stray Lonewing"
+   ],
+   "notes": "Every Play effect resolves in the Recruit phase, so its stats are permanent. Returning a unit to your hand (Rebounding Trinket spell, Moonshroud hero, Shielded Wyrmlings' own Start Turn) replays its Play. So do Triggered Squire (once) and re-buying a copy with Emberclaws. Best targets: Ru the Tyrant (count grows each time), Wyrm Archon (+5/+5 per Dragon to all units), Sacrificial Guardian (+4/+4 per unit played this turn). Tyrannical Subjugator, Rong the Creator and Tragic/Snack-Time Drake Charmer hand you extra Dragons, and each one adds a play to Sacrificial Guardian's count. Dealer spells here (Rebounding Trinket) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Kickstart",
+   "enablers": [
+    "Vengeful Shakka",
+    "Cool Boots",
+    "Temporal Catalyst"
+   ],
+   "payoffs": [
+    "Basilisk Broodmaster",
+    "Metalhead Emberclaw",
+    "Concertgoer Emberclaw",
+    "Little Horn",
+    "Sunbloom Skyterror",
+    "Master Drake Charmer",
+    "Flame Show Menace",
+    "Wyrm Reanimator",
+    "Voltara the Cyclone",
+    "Maw",
+    "Roosted Maw",
+    "Meatshield Maw",
+    "Gluttonous Maw",
+    "Varnak Ashbeard",
+    "Augustus Sunstone",
+    "Kaelus Fyreheart",
+    "Jill Sharpeye"
+   ],
+   "notes": "Kickstart runs at the start of combat in slot order 1->6 (official), and its gains are temporary. Hero Kickstarts (Varnak, Augustus, Kaelus, Jill) have no stated position in that order. Order matters. Sunbloom's +6/+6 in slot 1 lands before later summons, but the summoned Dragons arrive afterwards and miss it. Put Broodmaster/Metalhead/Reanimator ahead of nothing that needs them; their summons trigger Bonzo/Tempo/Thunderstrucked whenever they arrive. Vengeful Shakka's 'Death: In combat trigger an ally's Kickstart ability' (1 use) can re-run Wyrm Reanimator or Metalhead. Cool Boots and Temporal Catalyst are dealer spells that are not in the December week-1 pool. Dealer spells here (Cool Boots, Temporal Catalyst) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "End Turn",
+   "enablers": [
+    "Rong",
+    "Betrayer Rong",
+    "Rong the Creator",
+    "Righteous Rong",
+    "Broodbane Rong",
+    "Sacrificial Guardian",
+    "Tragic Drake Charmer",
+    "Snack-Time Drake Charmer",
+    "Menace",
+    "Flaming Menace",
+    "Inferno Menace",
+    "Slythor the Feastmaster"
+   ],
+   "payoffs": [
+    "Overcharged Voltara",
+    "Striking Voltara",
+    "Tempest Queen Voltara",
+    "Voltara the Cyclone",
+    "Lonewing Alpha",
+    "High-Pitch Sore Loser",
+    "Righteous Rong",
+    "Betrayer Rong",
+    "Sovereign Shakka"
+   ],
+   "notes": "End Turn happens in the Recruit phase, so it gives permanent stats. Lonewing Alpha pays '+3/+3 for each empty slot', so a board shrunk by End Turn devours earlier in slot order raises its payout in the same End Turn. High-Pitch Sore Loser counts 'Dragon summoned last combat', so it turns every combat summon into permanent stats."
+  },
+  {
+   "trigger": "Start Turn",
+   "enablers": [],
+   "payoffs": [
+    "Pouncing Emberclaw",
+    "Huffing Emberclaw",
+    "Shielded Wyrmlings",
+    "Tyrannical Subjugator",
+    "Unyielding Helmet"
+   ],
+   "notes": "Huffing Emberclaw gains DMG equal to your Tier each Start Turn (+5 at Tier 5, permanent), so it is good food to grow and then feed to a Ru or Hatchling. Shielded Wyrmlings returns to your hand each Start Turn, which makes it a free repeatable 'Play: Devour'. Tyrannical Subjugator summons a Surprise Egg (a Dragon body to devour) and gives you a Dragon with a Play ability every turn. Pouncing Emberclaw's '+2 DMG' has no 'permanently', but it is a Recruit-phase gain, so it should stay. Dealer spells here (Unyielding Helmet) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Kill (a Dragon ally kills an enemy) / Slay",
+   "enablers": [
+    "Rampant Chaos",
+    "Chaos Embodiment",
+    "Pinpoint Chaos",
+    "Surging Chaos",
+    "Munificent Chaos",
+    "Cascading Chaos",
+    "Funkadelic Noxious Drake",
+    "Ravenous Ru",
+    "Emberking’s Visage",
+    "Oaken Edge",
+    "Drogo Rend",
+    "Jill Sharpeye"
+   ],
+   "payoffs": [
+    "Bountiful Sore Loser",
+    "Escalating Sore Loser",
+    "Very Sore Loser",
+    "Sore Loser",
+    "Rampant Chaos",
+    "Snoozing Emberclaw",
+    "Playful Emberclaw",
+    "Dragonknight's Pauldron"
+   ],
+   "notes": "The Sore Losers trigger on each enemy a Dragon ally kills. Bountiful '+6/+6 permanently' and Escalating '+4/+4 permanently' give those stats to all your units, and they keep them after combat. Cleave (the whole Chaos family) can kill 3 enemies with one swing. Funkadelic's summons 'attack immediately'. Rampant Chaos 'After an ally Dragon kills an enemy, I attack immediately (2 left)'. Slay(1) on Snoozing/Playful Emberclaw counts only the Emberclaw's own kills. Dealer spells here (Oaken Edge) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Attack",
+   "enablers": [
+    "Oaken Edge",
+    "Jill Sharpeye",
+    "Rampant Chaos"
+   ],
+   "payoffs": [
+    "Wyrm Reanimator",
+    "Pyrotechnics Subjugator",
+    "Subjugator",
+    "Vigilant Subjugator",
+    "Grand Subjugator",
+    "Insatiable Maw",
+    "Ravenous Ru",
+    "Playful Emberclaw"
+   ],
+   "notes": "Attack fires just before the unit attacks. Multistrike from Oaken Edge or Jill Sharpeye gives a second Attack trigger. Wyrm Reanimator (trigger an ally's Death ability) and Pyrotechnics Subjugator (devour the ally to my right, re-summon a Dragon copy with the same DMG) are the strong ones. The Subjugators that 'Capture the strongest ally' remove your own best unit to grow. Grand Subjugator gains 'its DMG'; Vigilant gains half. The captured unit returns when the Subjugator dies (Capture: 'When I die, summon it'). Dealer spells here (Oaken Edge) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Hurt",
+   "enablers": [
+    "Maw",
+    "Roosted Maw",
+    "Basilisk Lurker",
+    "Snarling Basilisk",
+    "Basilisk"
+   ],
+   "payoffs": [
+    "Roosted Maw",
+    "Maw",
+    "Basilisk Lurker",
+    "Snarling Basilisk",
+    "Basilisk"
+   ],
+   "notes": "Roosted Maw: 'Taunt. Kickstart: Capture the enemy opposite to me. Hurt: Deal 50 DMG to the captured unit.' A Taunt tank that gets hit kills the enemy it captured. Basilisk Lurker/Snarling Basilisk grow permanently when hurt (Lurker +2 HP, 2 uses; Snarling +2 DMG)."
+  },
+  {
+   "trigger": "Avenge (X)",
+   "enablers": [
+    "Funkadelic Noxious Drake",
+    "Jamming Noxious Drake",
+    "Menacing Little Horn"
+   ],
+   "payoffs": [
+    "Drake Charmer",
+    "Diving Drake Charmer",
+    "Copycat Drake Charmer",
+    "Mystic Drake Charmer"
+   ],
+   "notes": "Drake Charmers transform after seeing 2-3 allies die. Mystic is the best of them: 'Avenge(2): Transform into an exact copy of a Dragon ally with a Death ability'. Copying a Funkadelic Noxious Drake gives you a second 3-Dragon death later in the fight. In most loadouts this slot is better spent on Snack-Time or Master Drake Charmer."
+  },
+  {
+   "trigger": "Sell",
+   "enablers": [],
+   "payoffs": [
+    "Greedy Noxious Drake",
+    "Wyrm Donor",
+    "Frost Purse",
+    "Brother Vlad"
+   ],
+   "notes": "Greedy Noxious Drake: 'Sell: Gain 1 Coin (up to 7) for each Dragon devoured this turn and give my stats to an ally.' Sell it at the end of a big devour turn. Wyrm Donor: 'Death and Sell: Give my stats to an ally.' It grows +8/+8 per Dragon on Play, then hands the stats to your carry when you sell it. Frost Purse (December week-1 spell) pays 1 Coin per unit sold this turn (2 per unit sacrificed, up to 12). Brother Vlad (hero) gives units in the Shop +1/+1 per sell, which also fattens Slythor's next shop meal. Dealer spells here (Frost Purse) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Empty slots",
+   "enablers": [
+    "Salty Sore Loser",
+    "Engulfing Menace",
+    "Spiteful Sore Loser",
+    "Righteous Rong",
+    "Sacrificial Guardian",
+    "Staff of Devotion"
+   ],
+   "payoffs": [
+    "Lonewing Alpha",
+    "Aerislea",
+    "Drakeheart",
+    "Skybound Egg",
+    "Drake Boots",
+    "Voltara the Cyclone",
+    "Krilla Sandstorm"
+   ],
+   "notes": "Every Devour leaves an empty slot. Lonewing Alpha: 'End Turn: Dragon allies gain +3/+3 for each empty slot.' Voltara the Cyclone's 'Summon an exact copy of me when you have space' needs a free slot. Drakeheart (December T5 relic, Relic_SK_12_2, not the coin relic of the same name) doubles your last unit's stats in combat. The cost: officially 'The player with the most units on the board attacks first', so a lean board usually swings second. Dealer spells here (Staff of Devotion) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Capture",
+   "enablers": [
+    "Maw",
+    "Roosted Maw",
+    "Meatshield Maw",
+    "Gluttonous Maw",
+    "Insatiable Maw",
+    "Maw Incubator",
+    "Ravenous Ru",
+    "Subjugator",
+    "Vigilant Subjugator",
+    "Grand Subjugator"
+   ],
+   "payoffs": [
+    "Maw Incubator",
+    "Gluttonous Maw",
+    "Ravenous Ru"
+   ],
+   "notes": "Capture: 'Remove a unit. When I die, summon it.' A Maw that captures an enemy removes that enemy from the fight. Maw Incubator's 'Play: Capture a different unit' can take your own fodder. When the Incubator dies, the released unit gets its stats plus a Dragon-wide '+5/+5 for each unit devoured this game'."
+  },
+  {
+   "trigger": "Lose a combat",
+   "enablers": [],
+   "payoffs": [
+    "Hatchling Reflux",
+    "Terrifying Orb",
+    "Boss Grolak",
+    "Sylvana Accorn"
+   ],
+   "notes": "Pay-offs for losing. Hatchling Reflux gives 'a plain copy' of what it devoured each lost combat. Terrifying Orb (December T3 relic) gives one Skyterror. These are weak in Group Stage, where every loss is 0 points."
+  }
+ ],
+ "combos": [
+  {
+   "id": "overcharged-devour-turn",
+   "name": "The Voltara Feast",
+   "category": "engine",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Overcharged Voltara",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Salty Sore Loser",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Engulfing Menace",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Righteous Rong",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Hatchling Doubler",
+     "role": "enabler/economy"
+    },
+    {
+     "type": "unit",
+     "name": "Posing Little Horn",
+     "role": "fodder"
+    },
+    {
+     "type": "hero",
+     "name": "Slythor the Feastmaster",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Overcharged Voltara: 'End Turn: Give your units +11/+11 for each unit devoured this turn.' It counts devours from the whole Recruit turn, Play and End Turn alike.",
+    "Salty Sore Loser ('Play: Give allies in my row +4/+4 and devour them') and Engulfing Menace ('Play: Devour allies in my row') each score 2 devours if you play them into a row with 2 fodder units.",
+    "Hatchling Doubler devours 1 more ('If it was a Dragon, get 2 Coin Spells'), which pays for the next fodder buy.",
+    "End Turn devourers in lower slots than Voltara add more (official: End Turn triggers in slot order 1-6): Righteous Rong eats the ally to its left. Slythor the Feastmaster's back-right unit devours a shop unit; put Voltara in slot 6 so Voltara eats it. The hero's place in the End Turn order is not stated, so whether that devour lands before Voltara counts is unconfirmed.",
+    "Posing Little Horn as fodder: 'When I am devoured, summon a Dragon and give it half of my DMG.' It refills the slot, and that Dragon can be eaten too."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8-10 (Tier 5), plan one 'feast turn' per Voltara",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Overcharged Voltara in slot 6, back-right, where it is shielded by slot 3 and is Slythor's mouth. Put the row devourer's 2 fodder units together in the front row, then play Salty/Engulfing into that row. Righteous Rong goes in slot 5 with fodder in slot 4 to its left, so its End Turn resolves before slot 6. Never play Salty/Engulfing into Voltara's row: 'devour allies in my row' would eat the Voltara.",
+   "payoff": "Per devour: +11/+11 to every unit, permanently. A realistic Tier 5 turn has 2 (Salty) + 1 (Hatchling) + 1 (Rong) + 1 (Slythor) = 5 devours = +55/+55 to every unit (+44/+44 if Slythor's devour resolves after Voltara's count). Golden Overcharged doubles it to +110/+110.",
+   "counters": [
+    "Players who kill Voltara before the next feast turn. Its value comes at End Turn, so Capture/destroy in combat only costs you future turns.",
+    "Running out of fodder: each devour needs a body, and units cost 3 coins."
+   ],
+   "notes": "Voltara is one slot. Striking Voltara (Epic, +7/+7 per devour) is the budget version. Tempest Queen (+24/+24 to one ally in front) suits a one-carry plan. Don't devour before Voltara is on the board: the 'this turn' counter starts at 0 each turn. Unverified rule: Devour is officially 'Destroy an ally and gain its stats'. No official text says whether a devoured unit's Death ability fires. Snack-Time Drake Charmer pairs a Death payoff with 'End Turn: A Dragon ally devours me', which suggests it does, but test it in game before you build around it."
+  },
+  {
+   "id": "guardian-subjugator-feeding",
+   "name": "Feeding Frenzy",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Guardian Subjugator",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Hatchling Doubler",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Offensive Disco Beast",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Posing Little Horn",
+     "role": "fodder"
+    },
+    {
+     "type": "unit",
+     "name": "Metalhead Emberclaw",
+     "role": "combat enabler"
+    },
+    {
+     "type": "keyword",
+     "name": "Devour",
+     "role": "mechanic"
+    }
+   ],
+   "howItWorks": [
+    "Guardian Subjugator: 'Ongoing: When an ally is devoured, give your Dragons +7/+7.' It fires on every devour, in the shop (permanent) and in combat (temporary).",
+    "Tier 2 Play devourers (Hatchling Doubler, Offensive Disco Beast) each give 1 shop devour = +7/+7 to every Dragon for good.",
+    "Offensive Disco Beast ('Devour an ally to get a Dragon') replaces the card you ate. Posing Little Horn replaces the board body. So the engine runs without shrinking your hand or board.",
+    "Metalhead Emberclaw ('Kickstart: Summon a Dragon and Devour it') adds a combat devour every fight: +7/+7 to Dragons for that fight."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5-7",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Guardian Subjugator only needs to be alive. Keep it in the back row (slot 4-6) behind a tank. In combat it must survive until the Kickstart devours resolve, which happens before any attack.",
+   "payoff": "+7/+7 to every Dragon per devour. 3 shop devours per turn = +21/+21 permanent to each Dragon. Golden: +14/+14 per devour.",
+   "counters": [
+    "Non-Dragon units on your board get nothing ('your Dragons')",
+    "Area damage that kills Subjugator before combat devours (rare; Kickstart comes first)"
+   ],
+   "notes": "Guardian slot alternatives: Prowling Guardian (Epic, +5/+5 to Dragon allies) is the budget pick. Watchful (+2/+2 to its row) and Guardian (+3/+3 to itself) are filler. You give up Bonzo/Tempo/Sacrificial Guardian when you take this slot."
+  },
+  {
+   "id": "high-pitch-summon-factory",
+   "name": "Encore Factory",
+   "category": "engine",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "High-Pitch Sore Loser",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Basilisk Broodmaster",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Metalhead Emberclaw",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Lonewing Huffer",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Roadie Disco Beast",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Funkadelic Noxious Drake",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Wyrm Reanimator",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Double-Trouble Bjorn",
+     "role": "amplifier"
+    }
+   ],
+   "howItWorks": [
+    "High-Pitch Sore Loser: 'End Turn: Give your allies +4/+4 for each Dragon summoned last combat.' This is a Recruit-phase End Turn, so the stats are permanent.",
+    "Guaranteed summons every fight: Basilisk Broodmaster Kickstart (1), Metalhead Emberclaw Kickstart (1; golden 2), Wyrm Reanimator Kickstart (1 once you have devoured a Dragon; golden 2).",
+    "Death summons add more: Lonewing Huffer (1), Roadie Disco Beast (1, once), Funkadelic Noxious Drake (3 different Dragons with Death abilities, which then die and summon again). Double-Trouble Bjorn: 'Your Death abilities trigger twice in combat (5 left!)' doubles them.",
+    "The count includes Dragons that were devoured right away, such as Metalhead's. They were still summoned."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "online at Tier 3 (turns 5-6) with Broodmaster + Metalhead; peaks at Tier 5",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "High-Pitch only needs to be on the board at End Turn, so it does not need to survive combat. Keep 2 slots open for Funkadelic's 3 summons. Broodmaster/Metalhead in slots 1-2 fire first. Never pair with Ru the Shredder/Smasher: they eat the summons, which still count but then never attack or die to chain.",
+   "payoff": "+4/+4 to all allies per Dragon summoned. Early: 2 summons/turn = +8/+8 permanent. Late: Broodmaster 1 + Metalhead 1 + Reanimator 1 + Funkadelic 3 + 2-3 chained deaths = 8+ summons = +32/+32 to every ally each turn. Golden High-Pitch: +8/+8 per summon.",
+   "counters": [
+    "Losing slots: with a full board a summon presumably fails and is not counted (not confirmed)",
+    "Capture on Funkadelic (it never dies)",
+    "Destroy/Curse effects that end the fight early"
+   ],
+   "notes": "The Sore Loser slot is contested by Bountiful, Salty and Extremely. This is the summon-deck pick. Counter text '(Summoned: 0)' tracks the number. It is the best bridge from combat-only summons to permanent stats."
+  },
+  {
+   "id": "funkadelic-jam-chain",
+   "name": "Death Disco",
+   "category": "engine",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Funkadelic Noxious Drake",
+     "role": "carry/enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Bonzo Guardian",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Thunderstrucked Voltara",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Master Drake Charmer",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Wyrm Reanimator",
+     "role": "enabler"
+    },
+    {
+     "type": "keyword",
+     "name": "Dragon Jam (X)",
+     "role": "mechanic"
+    }
+   ],
+   "howItWorks": [
+    "Funkadelic Noxious Drake: 'Death: Summon 3 different Dragons with a Death ability. They attack immediately.'",
+    "Bonzo Guardian: 'When a Dragon ally is summoned in combat, give it +10 DMG. Dragon Jam(1): Improve this by +5 DMG until next turn.' Each of the 3 summons arrives with +10, +15, +20 DMG or more and swings at once.",
+    "Thunderstrucked Voltara: 'When an ally Dragon is summoned in combat, give it half my DMG. Dragon Jam(4): Double my DMG.' After 4 summons its own DMG doubles, and later summons get the bigger half.",
+    "You can start the chain without waiting for Funkadelic to die. Master Drake Charmer ('Kickstart: Trigger a random ally's Death ability', 1 use) and Wyrm Reanimator ('Attack: Trigger an ally's Death ability') can fire Funkadelic's Death while it is still alive. Which ally they pick is random/unspecified."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+ (Tier 5)",
+    "stage": "Final Stage especially"
+   },
+   "positioning": "Funkadelic in the front row so it dies early. Keep 2+ empty slots for its 3 summons: it frees its own slot when it dies. Bonzo and Thunderstrucked go in the back (slots 4-6) so they stay alive while the summons arrive.",
+   "payoff": "3 attackers that arrive with at least 10/15/20 bonus DMG from Bonzo plus half Thunderstrucked's DMG each, and each one has a Death ability of its own (more summons, more Jam stacks). Golden Funkadelic summons 3 Golden Dragons.",
+   "counters": [
+    "Full board (summons presumably fail)",
+    "Capture effects on Funkadelic",
+    "Taunt walls that absorb the 'attack immediately' swings"
+   ],
+   "notes": "Noxious slot: Jamming Noxious Drake (Epic, 2 Dragons that don't attack immediately) is the budget pick. Bonzo/Tempo share the Guardian slot, and Thunderstrucked/Electrifying share the Voltara slot. All stats here are combat-only."
+  },
+  {
+   "id": "bountiful-cleave-kills",
+   "name": "Sore Winners",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Bountiful Sore Loser",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Rampant Chaos",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Funkadelic Noxious Drake",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Pyrotechnics Subjugator",
+     "role": "enabler"
+    },
+    {
+     "type": "keyword",
+     "name": "Cleave",
+     "role": "mechanic"
+    }
+   ],
+   "howItWorks": [
+    "Bountiful Sore Loser: 'Ongoing: Give your units +6/+6 permanently each time a Dragon ally kills an enemy.' The word 'permanently' makes these combat gains stay.",
+    "Rampant Chaos has Cleave, so one swing can kill up to 3 enemies: the target and both neighbours. 'After an ally Dragon kills an enemy, I attack immediately (2 left!)' adds 2 extra attacks.",
+    "Funkadelic's 3 summons 'attack immediately', which means more kill chances. Pyrotechnics Subjugator flies to the back row, where enemy support units are usually weaker."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "Bountiful from Tier 3; peaks at Tier 4-5",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Bountiful sits in the back (slot 5) where it can't be focused. Rampant Chaos in the front middle (slot 2) has the most Cleave neighbours to hit.",
+   "payoff": "+6/+6 to every unit, permanently, per Dragon kill. 4 kills in a fight = +24/+24 to everything for the rest of the game. Golden Bountiful = +12/+12 per kill.",
+   "counters": [
+    "High-HP Taunt tanks that soak hits without dying",
+    "Opponents who kill Bountiful first (it only counts while it is alive)"
+   ],
+   "notes": "Budget: Escalating Sore Loser (Epic, +4/+4 permanently). This competes with High-Pitch/Salty for the Sore Loser slot. Pick Bountiful when your board is full of strong Dragon attackers rather than summoners."
+  },
+  {
+   "id": "lean-alpha-board",
+   "name": "The Lone Wyrm",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Lonewing Alpha",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Voltara the Cyclone",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Engulfing Menace",
+     "role": "enabler"
+    },
+    {
+     "type": "relic",
+     "name": "Drakeheart",
+     "role": "protection",
+     "id": "Relic_SK_12_2"
+    },
+    {
+     "type": "unit",
+     "name": "Menacing Little Horn",
+     "role": "protection"
+    }
+   ],
+   "howItWorks": [
+    "Lonewing Alpha: 'End Turn: Dragon allies gain +3/+3 for each empty slot on the board.' 3 units on board = 3 empty slots = +9/+9 to every Dragon per turn, permanently.",
+    "Row devourers (Engulfing Menace, Salty Sore Loser) empty 2 slots at once and add the eaten stats to one Dragon.",
+    "Voltara the Cyclone: 'End Turn: Gain +22/+22 for each unit devoured this turn. Kickstart: Summon an exact copy of me when you have space.' A lean board always has space, so you fight with two giant Voltaras.",
+    "Drakeheart (December T5 relic): 'When you have 1 unit left in combat, double its stats.' A lean board reaches that state quickly."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "Alpha from Tier 2; Cyclone/Drakeheart at Tier 5",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "3-4 units. A Taunt or high-HP body in front of the carry's column. The Cyclone copy lands in an empty slot. Keep the carry in the back row (slot 5) until it is big, as the community advises.",
+   "payoff": "+3/+3 per empty slot to all Dragons each turn (+9/+9 with 3 empty; golden +18/+18). Cyclone: +22/+22 to itself per devour, then a full exact copy every combat.",
+   "counters": [
+    "You usually attack second: 'The player with the most units on the board attacks first'",
+    "Capture/destroy on the lone carry",
+    "Wide boards with Cleave/Taunt spread"
+   ],
+   "notes": "Alpha shares the Lonewing slot with Ramping/Selfless (Play buffs) and Lonewing Huffer (summons). Only take Alpha for this plan."
+  },
+  {
+   "id": "ru-tyrant-devour-count",
+   "name": "Tyrant's Tally",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Ru the Tyrant",
+     "role": "payoff"
+    },
+    {
+     "type": "hero",
+     "name": "Moonshroud",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Triggered Squire",
+     "role": "enabler"
+    },
+    {
+     "type": "hero",
+     "name": "Slythor the Feastmaster",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Ru the Tyrant: 'Play: Devour an ally, then give 2 Dragon allies +5/+5 for each unit you've devoured this game.' The counter covers every devour of the game: shop, combat and Slythor's.",
+    "Replay it: Moonshroud (hero, 2 gold: 'Choose a unit to return to your hand') or Triggered Squire (neutral, 'Choose a different ally to trigger its Play ability', 1 use). In Clan War prep runs / Gauntlet only, the Rebounding Trinket dealer spell ('Return an ally to your hand') does it too.",
+    "Each replay is another devour (+1 to the count), then +5/+5 per devour to 2 Dragons, permanently."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+ (Tier 5, after 8-12 devours)",
+    "stage": "Final Stage"
+   },
+   "positioning": "Ru itself can be the shield in front (6/9 base plus what it eats). The 2 Dragon allies it buffs are unspecified/random, so keep only 2-3 Dragons if you want the buffs concentrated.",
+   "payoff": "At 10 devours this game: +50/+50 to 2 Dragons per play (golden +100/+100). Each Moonshroud cast (or Rebounding Trinket in Clan War prep runs / Gauntlet) repeats it.",
+   "counters": [
+    "Running out of fodder for the 'Devour an ally' part",
+    "Fast decks that win before Ru's count is high"
+   ],
+   "notes": "Ru slot alternatives: Rage-fueled Ru (Epic, 1 random Dragon +5/+5 per devour) is the budget pick. Ru (Rare) gives DMG only. Ancient Subjugator gives you a Ru the Vengeful card after 5 devours, not a Tyrant."
+  },
+  {
+   "id": "reanimator-feast-recall",
+   "name": "Recall the Feast",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Wyrm Reanimator",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Echoing Menace",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Ru the Tyrant",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Huffing Emberclaw",
+     "role": "fodder"
+    },
+    {
+     "type": "unit",
+     "name": "Tempo Guardian",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Wyrm Reanimator: 'Kickstart: Summon the strongest Dragon you devoured this game. Attack: Trigger an ally's Death ability.'",
+    "Grow a Dragon, then devour it in the shop. A Ru, Hatchling or Echoing Menace gains its stats permanently, and Reanimator brings the eaten Dragon back every combat as an extra body.",
+    "Echoing Menace ('Play: Devour an ally. If it was a Dragon, summon a copy of it') gives you the eater, a fresh copy on the board and a Reanimator target, all from one play.",
+    "The reanimated Dragon is 'summoned in combat', so Tempo Guardian gives it '+4 DMG for each Dragon on the board' and it counts for High-Pitch and Dragon Jam."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 7+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Reanimator early (slot 1-3) so its Kickstart fires early, with an empty slot left for the summon. The summoned Dragon goes into the free slot.",
+   "payoff": "One free extra Dragon every combat. With Tempo Guardian and 5 Dragons on board it gets +20 DMG on arrival. Golden Reanimator brings back the 2 strongest.",
+   "counters": [
+    "Full board",
+    "If the summoned copy uses base stats rather than the stats it had when eaten (not stated on the card), the body is smaller. Check in game"
+   ],
+   "notes": "Reanimator takes the Wyrm slot away from Wyrm Archon. Pick Reanimator for combat decks and Archon for shop stat decks."
+  },
+  {
+   "id": "posing-horn-disco",
+   "name": "Horn Remix",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Posing Little Horn",
+     "role": "fodder"
+    },
+    {
+     "type": "unit",
+     "name": "Offensive Disco Beast",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Offensive Disco Beast: 'Play: Devour an ally to get a Dragon.' Posing Little Horn: 'Ongoing: When I am devoured, summon a Dragon and give it half of my DMG.'",
+    "One play gives you: Disco gains the Horn's stats, a new Dragon lands on the board in the Horn's old slot, and another Dragon card goes to your hand. Your board keeps its size and your hand grows by 1."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 3-5",
+    "stage": "Group Stage"
+   },
+   "positioning": "Horn in any slot. The summon needs the slot the Horn frees, which it does. Keep 1 hand slot open for the Disco card.",
+   "payoff": "Spend 1 card, get 2 Dragons (1 on board, 1 in hand) plus 1 devour trigger. Golden Disco: 2 Dragon cards. Golden Horn: the summon gets its full DMG.",
+   "counters": [
+    "Full hand (6): the card from Disco is destroyed"
+   ],
+   "notes": "Budget: Downhill Disco Beast (Rare, 'get a Tier 1-2 Dragon'). Breakbeat Disco Beast (Leg) gives a Dragon 'of the same Tier or higher'. Strong in any devour deck because it counts as a devour without costing card advantage."
+  },
+  {
+   "id": "broodmaster-bonzo",
+   "name": "Taunt Bomb",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Basilisk Broodmaster",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Bonzo Guardian",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Basilisk Broodmaster: 'Kickstart: Summon a different Dragon, give it Taunt and set its stats to 1/3.'",
+    "Bonzo Guardian: 'When a Dragon ally is summoned in combat, give it +10 DMG.' The 1/3 Taunt becomes an 11/3 Taunt that soaks a hit and trades back."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5-6",
+    "stage": "Group Stage"
+   },
+   "positioning": "Broodmaster in slot 1 so the Taunt summon arrives first. Bonzo in the back row.",
+   "payoff": "A free 11/3 Taunt every combat (golden Broodmaster 2/6, golden Bonzo +20 → 22/6), plus 1 Dragon Jam stack for Bonzo (+5 to later summons).",
+   "counters": [
+    "Cleave/Overwhelm that kill the Taunt and splash"
+   ],
+   "notes": "The summoned Dragon is a random 'different' Dragon. Its stats are always set to 1/3 (2/6 golden), so it doesn't matter which one you get."
+  },
+  {
+   "id": "metalhead-guardian-combat",
+   "name": "Headbang Buffet",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Metalhead Emberclaw",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Guardian Subjugator",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Metalhead Emberclaw: 'Kickstart: Summon a Dragon and Devour it.' That's one summon and one devour every fight from a Tier 1 card.",
+    "Guardian Subjugator sees the devour: your Dragons +7/+7 for the fight. Golden Metalhead does it twice: +14/+14."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5-6",
+    "stage": "Group Stage"
+   },
+   "positioning": "Metalhead needs an empty slot to summon into. Run 5 units, or accept the fizzle. Any slot works.",
+   "payoff": "+7/+7 combat buff to every Dragon per combat (golden 14). Metalhead also eats the summon's stats. The summon also counts for High-Pitch Sore Loser.",
+   "counters": [
+    "Full board: no summon, no devour"
+   ],
+   "notes": "Metalhead (Legendary) is the best Emberclaw for combat decks. Concertgoer Emberclaw (Epic, 'Devour the ally to my right') is the budget combat devourer, but it eats a real unit."
+  },
+  {
+   "id": "snack-time-guardian",
+   "name": "Snack Break",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Snack-Time Drake Charmer",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Guardian Subjugator",
+     "role": "payoff"
+    },
+    {
+     "type": "keyword",
+     "name": "Devour",
+     "role": "mechanic"
+    }
+   ],
+   "howItWorks": [
+    "Snack-Time Drake Charmer: 'Play and Death: Give Dragons everywhere +4/+4 and get a different Dragon. End Turn: A Dragon ally devours me.'",
+    "On Play, every Dragon (board, hand and shop: 'everywhere') gets +4/+4 and you get a Dragon card. At End Turn a Dragon eats it: +1 devour for Guardian Subjugator (+7/+7 to Dragons) and for Overcharged Voltara.",
+    "If a devoured unit's Death fires, it also gives another +4/+4 everywhere and another Dragon card."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5-7",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Snack-Time in a low slot so its End Turn devour resolves before Voltara-style counters. The eater is 'a Dragon ally' (unspecified, probably random). Keep few Dragons if you want a specific one to eat it.",
+   "payoff": "+4/+4 to all Dragons everywhere, plus 1 Dragon card, plus 1 devour (+7/+7 with Subjugator) per Snack-Time played. Golden: +8/+8.",
+   "counters": [
+    "None in combat: it is gone before the fight"
+   ],
+   "notes": "Budget: Tragic Drake Charmer (Epic, 'Play: Get a Dragon. End Turn: A Dragon ally devours me'). Unverified rule: Devour is officially 'Destroy an ally and gain its stats'. No official text says whether a devoured unit's Death ability fires. Snack-Time Drake Charmer pairs a Death payoff with 'End Turn: A Dragon ally devours me', which suggests it does, but test it in game before you build around it."
+  },
+  {
+   "id": "sacrificial-guardian-last-play",
+   "name": "Last Call Guardian",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Sacrificial Guardian",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Tragic Drake Charmer",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Offensive Disco Beast",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Sacrificial Guardian: 'Play: Give your Dragons +4/+4 for each unit you played this turn (Played: 0). End Turn: A Dragon ally Devours me.'",
+    "Fill the turn with cheap plays first. Tragic Drake Charmer and Offensive Disco Beast each hand you another Dragon card, so one purchase becomes two plays. Then play Sacrificial Guardian last.",
+    "At End Turn a Dragon eats the Guardian (3/5 plus whatever it gained): one more devour for Voltara/Guardian payoffs."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 6-8",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Play it last each turn. Its End Turn devour happens in slot order, so place it before your Voltara.",
+   "payoff": "With 5 plays before it: +20/+20 to every Dragon (golden +40/+40), permanently, plus 1 devour.",
+   "counters": [
+    "Low-coin turns: few plays, small payoff"
+   ],
+   "notes": "This takes the Guardian slot. You can't also run Guardian Subjugator or Bonzo. Emberclaws (December relic) can re-buy it after it is eaten."
+  },
+  {
+   "id": "wyrm-archon-wide",
+   "name": "Archon's Census",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Wyrm Archon",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Tyrannical Subjugator",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Posing Little Horn",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Wyrm Archon: 'Play and Death: Give your units +5/+5 for each Dragon you control.' Play it with a full board of Dragons.",
+    "Bodies: Tyrannical Subjugator ('Start Turn: Summon a Surprise Egg', a Dragon) and Posing Little Horn (replaces itself when devoured). Both keep your Dragon count high even while you devour."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 7-8",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Six Dragons on board when you play Archon. Neutral and other-faction units don't count.",
+   "payoff": "6 Dragons = +30/+30 to every unit, permanently (golden +60/+60). Its Death in combat repeats the buff for that fight.",
+   "counters": [
+    "Mixed-faction boards lower the count"
+   ],
+   "notes": "Budget: Roost-Rally Wyrm (Epic, row only, +3/+3 per Dragon). In Clan War prep runs / Gauntlet, the Triggered Demise dealer spell fires its Death in the shop for a second permanent copy of the buff."
+  },
+  {
+   "id": "wyrm-donor-transfer",
+   "name": "Organ Donor",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Wyrm Donor",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Ru the Tyrant",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Wyrm Donor: 'Play: Gain +8/+8 for each Dragon you control. Death and Sell: Give my stats to an ally.'",
+    "With 6 Dragons it is a 55/53 on Play. Sell it for 1 coin plus the transfer of all its stats to an ally, or let Ru the Tyrant devour it (Ru gains its stats, +1 devour to Ru's count)."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 7-9",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Play with a full Dragon board, then sell or feed it the same turn.",
+   "payoff": "+48/+48 (golden +96/+96) moved onto one carry for a 3-coin Tier 4 buy.",
+   "counters": [
+    "None: it all happens in the shop"
+   ],
+   "notes": "Shares the Wyrm slot with Archon/Reanimator. Archon buffs the whole board; Donor focuses one carry. The Sell target is unspecified ('an ally'), so with a sell the stats may go to a random unit."
+  },
+  {
+   "id": "echoing-menace-copy",
+   "name": "Echo Chamber",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Echoing Menace",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Posing Little Horn",
+     "role": "fodder"
+    }
+   ],
+   "howItWorks": [
+    "Echoing Menace: 'Flying. Play: Devour an ally. If it was a Dragon, summon a copy of it.'",
+    "Eat a Posing Little Horn. The Horn's own trigger summons a Dragon with half its DMG and Echoing summons a copy of the Horn. You gain stats and end up with 1 more unit on board than before.",
+    "Late game: eat a Dragon whose Play you want again (Wyrm Archon, Snack-Time, Ru the Tyrant). Official copy terminology: a 'copy' is the base version of the card (golden if the original was golden), so the copy does not keep the stats the original gained. Whether a summoned copy fires 'Play' is unconfirmed (probably not: it was summoned, not played)."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 7-8",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Echoing has Flying, so it fights from any slot and reaches the back row. Keep a free slot for the copy.",
+   "payoff": "One play: +1 devour and +1 body (+2 with the Horn). Golden Echoing also 'gain[s] double its stats'.",
+   "counters": [
+    "Full board stops the copy"
+   ],
+   "notes": "Menace slot alternatives: Engulfing Menace (row devour + Surprise Egg on Death) and Inferno Menace (+14/+14 to itself on Play)."
+  },
+  {
+   "id": "righteous-rong-horn",
+   "name": "Rong Way Home",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Righteous Rong",
+     "role": "enabler/payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Posing Little Horn",
+     "role": "fodder"
+    }
+   ],
+   "howItWorks": [
+    "Righteous Rong: 'End Turn: Give the ally to my left +4/+4, then Devour it. Give allies +4/+2 for each unit I devoured. (Devoured: 0)'. The counter grows every turn.",
+    "Put Posing Little Horn to its left. Rong eats it, and the Horn summons a Dragon with half its DMG. The card does not say which slot the summon takes; if it lands in the eaten slot, it is next turn's food and the feeder refills itself. Otherwise move a fodder unit to Rong's left each turn."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 7+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Rong in slot 2 or 5 with the fodder slot directly to its left (slot 1 or 4). Check after each End Turn that a unit sits to Rong's left.",
+   "payoff": "After N Rong devours: +4N/+2N to all allies every End Turn, permanently. Turn 5 of Rong = +20/+10 each turn. It also adds 1 devour per turn to Voltara/Guardian.",
+   "counters": [
+    "None in combat; Rong only acts in the shop"
+   ],
+   "notes": "Budget: Rong (Rare, no ally buff) or Betrayer Rong (Epic, +1/+1 per devour to one ally). Rong the Creator gives you a Dragon with a Devour ability each turn instead."
+  },
+  {
+   "id": "pyrotechnics-right-hand",
+   "name": "Fireworks Twin",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Pyrotechnics Subjugator",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Bonzo Guardian",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Pyrotechnics Subjugator: 'Flying. Attack: Devour the ally to my right. If it was a Dragon, summon a copy of it with the same DMG.'",
+    "On each attack it gains its right neighbour's stats and re-summons that Dragon. Official copy terminology: a copy is the base card, so the re-summon has the eaten unit's DMG ('with the same DMG') but only base HP. The Subjugator grows; the neighbour comes back fragile.",
+    "The re-summon is 'summoned in combat': Bonzo Guardian adds +10 DMG to it (and +5 more per Jam stack), and it counts for High-Pitch Sore Loser."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Pyrotechnics in slot 1/2 (or 4/5) with a strong Dragon directly to its right. Flying sends its attacks to the back row.",
+   "payoff": "Every attack: +X/+Y to Pyrotechnics (X = neighbour's stats) and a fresh copy with the same DMG plus 10+ from Bonzo. Golden devours its whole row.",
+   "counters": [
+    "Taunt walls block Flying",
+    "Killing the right neighbour before Pyrotechnics attacks"
+   ],
+   "notes": "Subjugator slot alternative: Tyrannical Subjugator for shop value."
+  },
+  {
+   "id": "cascading-chaos-retrigger",
+   "name": "Cascade Loop",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Cascading Chaos",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Master Drake Charmer",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Cascading Chaos: 'Cleave. Death: Give your Dragons +6/+6 and improve this by +4/+4 everywhere.' Each trigger permanently raises the next one.",
+    "Master Drake Charmer ('Kickstart: Trigger a random ally's Death ability', 1 use; golden: 2 random allies, no use count printed) fires it without the Chaos dying. In Clan War prep runs / Gauntlet, the Triggered Demise dealer spell does the same in the shop."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 7+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Cascading Chaos in the front middle (slot 2) for Cleave value. It also dies first, which fires its Death again for real.",
+   "payoff": "Trigger n gives +(6+4(n-1)) to all Dragons. 3 triggers = +6, +10, +14. In Clan War prep runs / Gauntlet, Triggered Demise in the shop makes a trigger permanent.",
+   "counters": [
+    "Random targeting of Master Drake Charmer"
+   ],
+   "notes": "Budget: Munificent Chaos (Death: give an ally Cleave). Chaos Embodiment is filler."
+  },
+  {
+   "id": "tempo-guardian-summons",
+   "name": "Tempo Drop",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Tempo Guardian",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Jamming Noxious Drake",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Tempo Guardian: 'When a Dragon ally is summoned in combat, give it +4 DMG for each Dragon on the board.'",
+    "Jamming Noxious Drake: 'Death: Summon 2 different Dragons with a Death ability.' With 5 Dragons on board each summon arrives with +20 DMG, and their own Deaths keep the chain going."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 7+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "A Dragon-only board maximises 'each Dragon on the board'. Tempo in the back.",
+   "payoff": "+4 DMG × Dragons on board for each combat summon (golden +8 ×). Compared with Bonzo: Tempo is better from 3 Dragons on board (12 vs 10), Bonzo is flat +10 and grows with Jam.",
+   "counters": [
+    "Boards thinned by enemy Cleave lower the count"
+   ],
+   "notes": "Shares the Guardian slot with Bonzo/Guardian Subjugator."
+  },
+  {
+   "id": "extremely-sore-loser-dragon-diet",
+   "name": "Dragon Diet",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Extremely Sore Loser",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Hatchling Doubler",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Posing Little Horn",
+     "role": "fodder"
+    }
+   ],
+   "howItWorks": [
+    "Extremely Sore Loser: 'Flying. Has +7/+7 for each Dragon devoured this game.' It is an aura that never resets, and it counts every Dragon you have eaten, shop or combat.",
+    "Every Dragon fodder eaten by any devourer raises it. Hatchling Doubler also pays 2 Coin Spells per Dragon eaten. Posing Little Horn replaces itself with another Dragon to eat next."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Flying carry. Back row (slot 5/6) so it isn't hit first.",
+   "payoff": "+7/+7 per Dragon devoured. 10 Dragons = 74/74 at Tier 3 base (golden +14/+14 per Dragon = 148/148).",
+   "counters": [
+    "Capture/destroy on the carry",
+    "Non-Dragon fodder (Doggos, neutrals) doesn't count"
+   ],
+   "notes": "Shares the Sore Loser slot with High-Pitch/Bountiful/Salty. Take it in devour-heavy lists without a summon engine."
+  },
+  {
+   "id": "maw-incubator-payout",
+   "name": "Incubation Period",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Maw Incubator",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Wyrm Donor",
+     "role": "fodder"
+    }
+   ],
+   "howItWorks": [
+    "Maw Incubator: 'Play: Capture a different unit. Death: Give it my stats and give your Dragons +5/+5 for each unit devoured this game.'",
+    "Capture something useful, such as a grown Wyrm Donor. When the 4/12 Taunt-less Incubator dies, that unit comes back with the Incubator's stats added, and all your Dragons get the devour-count buff for the rest of the fight."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Incubator in the front so it dies early and the buff lasts most of the fight. Keep a free slot for the released unit.",
+   "payoff": "10 devours this game = +50/+50 to every Dragon mid-combat (golden +100/+100), plus a returning unit.",
+   "counters": [
+    "Opponents who kill everything else first",
+    "Its stats are combat-only"
+   ],
+   "notes": "Maw slot alternative: Roosted Maw (Taunt removal tool) for defense."
+  },
+  {
+   "id": "menacing-horn-starchild",
+   "name": "Twice-Born Horn",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Menacing Little Horn",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Starchild Hatchling",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Menacing Little Horn: 'Revive. Death: Give my DMG to an ally.' It dies twice, so it hands its DMG over twice.",
+    "Starchild Hatchling: 'Death: Give a Dragon ally Revive.' It re-arms a Death unit such as the Horn or a Noxious Drake."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 3-5",
+    "stage": "Group Stage"
+   },
+   "positioning": "Both in the front row so they die early and pass value back.",
+   "payoff": "2-3 Death triggers from 2 cheap units, and extra Death triggers for High-Pitch/Funkadelic lines.",
+   "counters": [
+    "Exile/Capture effects"
+   ],
+   "notes": "Budget: Puckish Little Horn (Death: give my DMG to an ally) without Revive."
+  },
+  {
+   "id": "sunbloom-reanimator",
+   "name": "Sunrise Strikes",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Sunbloom Skyterror",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Wyrm Reanimator",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Sunbloom Skyterror: 'Kickstart and Death: Give your units +6/+6.'",
+    "Wyrm Reanimator: 'Attack: Trigger an ally's Death ability.' If it picks Sunbloom, that's another +6/+6 to all units per Reanimator attack. The target ally is unspecified, so fewer Death units on board make the hit more likely."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 7+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Sunbloom in slot 1 so its Kickstart is first.",
+   "payoff": "+6/+6 at Kickstart, +6/+6 on death, +6/+6 per Reanimator hit (golden Sunbloom +12/+12).",
+   "counters": [
+    "Random ally choice"
+   ],
+   "notes": "Composed Skyterror (Epic, Death only, +4/+4) is the budget version."
+  },
+  {
+   "id": "concertgoer-horn",
+   "name": "Mosh Pit",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Concertgoer Emberclaw",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Posing Little Horn",
+     "role": "fodder"
+    },
+    {
+     "type": "unit",
+     "name": "Tempo Guardian",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Concertgoer Emberclaw: 'Kickstart: Devour the ally to my right.' Put Posing Little Horn to its right.",
+    "In combat the Horn is eaten. 'When I am devoured, summon a Dragon and give it half of my DMG' then gives you a combat summon, which Tempo/Bonzo boost and High-Pitch counts."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 4-6",
+    "stage": "Group Stage"
+   },
+   "positioning": "Concertgoer in slot 1, Horn in slot 2 (or 4/5).",
+   "payoff": "1 devour + 1 summon every combat for 2 Tier 1 cards. Golden Concertgoer devours its whole row.",
+   "counters": [
+    "None special"
+   ],
+   "notes": "Concertgoer and Metalhead share the Emberclaw slot. Metalhead does this without fodder, so it is better whenever you own it."
+  },
+  {
+   "id": "tempest-queen-front-carry",
+   "name": "Queen's Champion",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Tempest Queen Voltara",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Roosted Maw",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Tempest Queen Voltara: 'End Turn: Give an ally in front of me +24/+24 for each unit devoured this turn.'",
+    "Put a Taunt tank such as Roosted Maw (Taunt, captures the opposite enemy, Hurt: 50 DMG to it) in front of it. Three devours = +72/+72 on one unit."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Tempest in slot 4/5/6 directly behind the carry in slot 1/2/3 (same column).",
+   "payoff": "+24/+24 per devour to one unit (golden +48/+48).",
+   "counters": [
+    "Cleave and Flying go around one big Taunt",
+    "Capture"
+   ],
+   "notes": "Overcharged is usually better (+11/+11 to every unit). Use Tempest only if you play 3 or fewer units."
+  },
+  {
+   "id": "tyrannical-egg-row",
+   "name": "Egg Roll",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Tyrannical Subjugator",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Salty Sore Loser",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Surprise Egg",
+     "role": "fodder"
+    }
+   ],
+   "howItWorks": [
+    "Tyrannical Subjugator: 'Start Turn: Summon a Surprise Egg and get a Dragon with a Play ability.' A free 3/9 Dragon body and a free card every turn.",
+    "Salty Sore Loser eats the Egg and its row mate: 2 devours. The Egg's 'Death: Summon a Dragon' may also fire (see the caveat)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Leave a slot open each Start Turn for the Egg.",
+   "payoff": "Free fodder and a free Dragon card per turn: about 6 coins of value per turn.",
+   "counters": [
+    "Full board blocks the Egg"
+   ],
+   "notes": "Unverified rule: Devour is officially 'Destroy an ally and gain its stats'. No official text says whether a devoured unit's Death ability fires. Snack-Time Drake Charmer pairs a Death payoff with 'End Turn: A Dragon ally devours me', which suggests it does, but test it in game before you build around it."
+  },
+  {
+   "id": "wyrm-surprise-eggs",
+   "name": "Surprise Party",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Wyrm Surprise",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Engulfing Menace",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Surprise Egg",
+     "role": "fodder"
+    }
+   ],
+   "howItWorks": [
+    "Wyrm Surprise: 'Ongoing: After (2) allies are devoured, summon a Surprise Egg. (3 left!)' Engulfing Menace's row devour is exactly 2 and gives an Egg at once.",
+    "Engulfing Menace's own 'Death: Get a Surprise Egg' adds another one later."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 7-8",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Keep a free slot for each Egg.",
+   "payoff": "Up to 3 free 3/9 Dragon bodies (golden: Golden Surprise Eggs).",
+   "counters": [
+    "Limited to 3 uses"
+   ],
+   "notes": "Mostly fodder value. Archon/Reanimator are stronger uses of the Wyrm slot."
+  },
+  {
+   "id": "huffing-emberclaw-feed",
+   "name": "Slow Roast",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Huffing Emberclaw",
+     "role": "fodder"
+    },
+    {
+     "type": "unit",
+     "name": "Rage-fueled Ru",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Huffing Emberclaw: 'Play and Start Turn: Gain DMG equal to your Tier.' A Tier 1 that keeps gaining permanent DMG every turn (+5 per turn at Tier 5).",
+    "Leave it on the board for several turns, then let a Ru or Hatchling eat it. The eater gets all the DMG it collected, and the devour also counts for Ru's 'devoured this game'."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "bought turns 1-3, eaten turn 7+",
+    "stage": "Group Stage"
+   },
+   "positioning": "Any back slot. It doesn't need to fight.",
+   "payoff": "About +20 DMG banked by turn 7, all moved onto a carry.",
+   "counters": [
+    "Selling it early wastes the bank"
+   ],
+   "notes": "Shares the Emberclaw slot with Metalhead. Use it in shop-devour plans."
+  },
+  {
+   "id": "ramping-lonewing-improve",
+   "name": "Ramp Up",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Ramping Lonewing",
+     "role": "payoff"
+    },
+    {
+     "type": "relic",
+     "name": "Emberclaws",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Ramping Lonewing: 'Play: Give your different Dragons +6/+6. When I am devoured improve this by +2/+2 everywhere.' 'Everywhere' means the improvement also reaches the other copies of the card (shop and hand).",
+    "Play it, then let a devourer eat it. The next Ramping Lonewing you buy or get then plays for +8/+8, the one after for +10/+10.",
+    "Emberclaws (December T4 relic, Epic level: one spell 'Get a copy of the last unit that you devoured and give it +10/+10') hands you one extra copy right after the devour, so you don't have to find another copy in the shop."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "Ramping from Tier 2; Emberclaws loop from Tier 4",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "None.",
+   "payoff": "+6/+6, then +8/+8, then +10/+10 to every different Dragon per play, permanently. Emberclaws gives one extra loop; further loops need more copies (official: 6 copies of every unit in the shop pool).",
+   "counters": [
+    "Slow; each extra loop needs another copy",
+    "Other Gulfang players buying the copies, if the shop pool is shared between players (unconfirmed)"
+   ],
+   "notes": "Budget: Selfless Lonewing (+4/+4, same improve)."
+  },
+  {
+   "id": "roosted-maw-snarling-wall",
+   "name": "Hostage Wall",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Roosted Maw",
+     "role": "protection"
+    },
+    {
+     "type": "unit",
+     "name": "Snarling Basilisk",
+     "role": "protection"
+    }
+   ],
+   "howItWorks": [
+    "Roosted Maw: 'Taunt. Kickstart: Capture the enemy opposite to me. Hurt: Deal 50 DMG to the captured unit.' Capture removes that enemy from the fight (it returns when the Maw dies), and every hit the Maw takes deals 50 DMG to it.",
+    "Snarling Basilisk ('Taunt. Barrier. Hurt: Gain +2 DMG permanently') is a second Taunt that soaks the first hit for free. Your devour carry stays safe behind them."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Maw in front opposite the enemy's carry (Capture targets 'the enemy opposite to me'). Basilisk in the other front slot.",
+   "payoff": "Removes 1 enemy and kills it with 50 DMG (golden 100). A 4/12 Taunt tank.",
+   "counters": [
+    "Flying ignores the front row only when there is no Taunt; Taunt still comes first"
+   ],
+   "notes": "Defense slot for any plan. Snarling Basilisk shares its slot (SK_12_2) with Basilisk Broodmaster, so a summon deck can't run both."
+  },
+  {
+   "id": "drankariff-summon-dmg",
+   "name": "Fan Service",
+   "category": "hero",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Drankariff",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Basilisk Broodmaster",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Funkadelic Noxious Drake",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Lonewing Huffer",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Drankariff (passive): 'When you summon a unit, give it +3 DMG everywhere.' It applies to every summon, in the shop (Posing Horn, Tyrannical Egg, Echoing copies) and in combat (Broodmaster, Metalhead, Funkadelic, Reanimator).",
+    "It stacks with Bonzo/Tempo/Thunderstrucked on Dragons and also works on non-Dragon summons. 'Everywhere' suggests the DMG sticks to the card."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "from turn 1",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "None.",
+   "payoff": "+3 DMG per summon. A Funkadelic chain of 6+ summons = +18 DMG spread across attackers.",
+   "counters": [
+    "None"
+   ],
+   "notes": "Hero slot 1 of 5: equip it in any summon deck. Community tier A."
+  },
+  {
+   "id": "slythor-free-devour",
+   "name": "The Feastmaster's Table",
+   "category": "hero",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Slythor the Feastmaster",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Overcharged Voltara",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Ru the Tyrant",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Extremely Sore Loser",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Slythor the Feastmaster: 'End Turn: Your back-right unit devours a random unit in the shop.' A free devour every turn that costs no card or coin, and the slot-6 unit keeps the shop unit's stats.",
+    "It eats a unit in the Shop, not an ally. So it counts for 'each unit devoured this turn' (Overcharged/Striking/Tempest Queen/Cyclone Voltara), Ru the Tyrant's 'each unit you've devoured this game', Maw Incubator, Draconic Band-style counters, and Extremely Sore Loser when the shop unit is a Dragon.",
+    "It does NOT fire 'When an ally is devoured' (Guardian Subjugator, Prowling/Watchful Guardian, base Voltara) or Wyrm Surprise's 'After (2) allies are devoured'."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "from turn 1",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Back-right is slot 6. Put your carry there, ideally Overcharged Voltara, so the eater is the payoff.",
+   "payoff": "1 extra permanent devour per turn: about 10 over a game. That is about +10 to Ru the Tyrant's count (+50/+50 more per Ru play) and +7/+7 to Extremely Sore Loser per Dragon eaten. With Overcharged in slot 6, +11/+11 to every unit per turn if the devour counts that turn.",
+   "counters": [
+    "None"
+   ],
+   "notes": "Hero slot 1 of 5 in shop-devour lists: the best devour hero (community tier A). Whether it fires before or after slot End Turns (and therefore whether Overcharged counts it the same turn) is unconfirmed. Put Voltara in slot 6 so it eats regardless. Keep the shop stocked (freeze) so the meal is big."
+  },
+  {
+   "id": "varnak-echo",
+   "name": "Echo of Power",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Varnak Ashbeard",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Bonzo Guardian",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "High-Pitch Sore Loser",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Varnak Ashbeard: 'Kickstart: Summon an exact copy of a random ally unit.' On a board of giant Dragons that is a free giant every fight.",
+    "The copy is summoned in combat: Bonzo/Tempo/Thunderstrucked boost it if it's a Dragon, and High-Pitch counts it."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "from turn 1 (scales late)",
+    "stage": "Final Stage"
+   },
+   "positioning": "Keep a free slot. A board of all-carry Dragons makes the random pick safe.",
+   "payoff": "1 exact copy of a random ally per combat.",
+   "counters": [
+    "Full board",
+    "Random pick of a weak unit"
+   ],
+   "notes": "Hero slot 3 of 5. Community planner rates it tier B and calls it very strong for late builds."
+  },
+  {
+   "id": "draconis-goldclaw-tempo",
+   "name": "Golden Pact",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Draconis Goldclaw",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Wyrm Archon",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Snack-Time Drake Charmer",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Draconis Goldclaw (active, 0 gold): 'Destroy an ally. Reduce the cost of upgrading the Shop by 4.' That is 4 coins of upgrade discount for a spare unit.",
+    "If a destroyed unit's Death fires in the shop (unverified), destroying Wyrm Archon gives your units +5/+5 per Dragon permanently and destroying Snack-Time gives +4/+4 everywhere plus a Dragon."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 2-4 to rush Tier 3-4",
+    "stage": "Group Stage"
+   },
+   "positioning": "None.",
+   "payoff": "-4 upgrade cost per use, which can mean a full shop tier early.",
+   "counters": [
+    "Losing a body in early fights"
+   ],
+   "notes": "Hero slot 4 of 5 for tempo decks. Whether the active can be used more than once per game isn't stated."
+  },
+  {
+   "id": "moonshroud-replay",
+   "name": "Revocation Loop",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Moonshroud",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Ru the Tyrant",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Wyrm Archon",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Sacrificial Guardian",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Moonshroud (active, 2 gold): 'Choose a unit to return to your hand.' Return a Play payoff and play it again.",
+    "Ru the Tyrant: +1 devour and 2 Dragons +5/+5 per devour this game. Wyrm Archon: units +5/+5 per Dragon. Sacrificial Guardian: Dragons +4/+4 per unit played this turn (play it last)."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 7+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Keep a hand slot free.",
+   "payoff": "Each 2 gold = another full Play payoff, e.g. +30/+30 to every unit from Archon with 6 Dragons.",
+   "counters": [
+    "Gold-hungry"
+   ],
+   "notes": "Community-rated D, but a strong Play engine in Gulfang. Use it as hero slot 5 if your loadout runs Ru the Tyrant + Archon."
+  },
+  {
+   "id": "isla-revive-noxious",
+   "name": "Phoenix Drake",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Isla Dreadmore",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Funkadelic Noxious Drake",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Ancestral Noxious Drake",
+     "role": "payoff (same Noxious Drake slot as Funkadelic: equip one)",
+     "alternative": true
+    }
+   ],
+   "howItWorks": [
+    "Isla Dreadmore (active, 0 gold): 'Give an ally unit Revive until next turn.' Revive: 'Resurrects with 1 HP the first time it dies.'",
+    "A Death-summon Noxious Drake with Revive dies twice: Funkadelic summons 6 Dragons; if you equip Ancestral Noxious Drake in that slot instead, it leaves 2 heirs."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Keep slots free for the doubled summons.",
+   "payoff": "Doubles one Noxious Drake's Death each combat for 0 gold.",
+   "counters": [
+    "Full board"
+   ],
+   "notes": "Kaelus Fyreheart ('Kickstart: Give your weakest unit Revive') is the passive alternative, but its target is your weakest unit, not your choice."
+  },
+  {
+   "id": "kaelus-weakest-revive",
+   "name": "Second Wind",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Kaelus Fyreheart",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Menacing Little Horn",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Lonewing Huffer",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Kaelus Fyreheart: 'Kickstart: Give your weakest unit Revive.' On a Gulfang board the weakest unit is usually a cheap Death unit (Little Horn, Lonewing Huffer, Roadie Disco Beast).",
+    "Revive = another Death trigger: more summons for High-Pitch and Bonzo."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "from turn 3",
+    "stage": "Group Stage"
+   },
+   "positioning": "None.",
+   "payoff": "1 extra Death trigger per combat.",
+   "counters": [
+    "The weakest unit may be a non-Death fodder piece"
+   ],
+   "notes": "Passive; no gold."
+  },
+  {
+   "id": "augustus-golden-kickstart",
+   "name": "Gilded Opening",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Augustus Sunstone",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Metalhead Emberclaw",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Basilisk Broodmaster",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Augustus Sunstone: 'Kickstart: Make a random ally Golden until next turn.' Hero Kickstart timing relative to slot 1 is unknown. If it lands first, Metalhead ('Summon 2 Dragons and Devour them') or Funkadelic ('3 different Golden Dragons') get golden effects."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "from turn 1",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "A small board makes the random pick likelier to hit a key unit.",
+   "payoff": "One temporary golden per fight.",
+   "counters": [
+    "Randomness"
+   ],
+   "notes": "Medium-value filler for hero slot 5."
+  },
+  {
+   "id": "jill-sharpeye-front",
+   "name": "Armed Chaos",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Jill Sharpeye",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Rampant Chaos",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Jill Sharpeye: 'Kickstart: Give your left-most unit Taunt, Multistrike, and Barrier.' On a Cleave Chaos in slot 1 that is 2 Cleave swings with a Barrier and Taunt."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 7+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Rampant Chaos in slot 1 (left-most, assuming slot 1 is leftmost).",
+   "payoff": "Two Cleave attacks per turn from the front.",
+   "counters": [
+    "Enemy first strikers"
+   ],
+   "notes": "Good with Bountiful Sore Loser (more kills)."
+  },
+  {
+   "id": "father-tedd-golden",
+   "name": "Father's Blessing",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Father Tedd",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Overcharged Voltara",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Father Tedd: 'When you reach Shop Tier 5, make an ally Golden.' Upgrade to Tier 5 with only one high-value ally on the board, such as Guardian Subjugator, or the turn you play Voltara."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn of Tier 5 upgrade",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Shrink the board to the target if the pick is random.",
+   "payoff": "A free golden on your key payoff (e.g. Guardian Subjugator +14/+14 per devour).",
+   "counters": [
+    "Random target"
+   ],
+   "notes": "Whether the ally is chosen or random isn't specified."
+  },
+  {
+   "id": "emberclaws-recast",
+   "name": "Second Helping",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Emberclaws",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Sacrificial Guardian",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Snack-Time Drake Charmer",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Wyrm Archon",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Emberclaws (December rotation, T4, Epic): 'Get a spell: Get a copy of the last unit that you devoured and give it +10/+10.'",
+    "Sacrificial Guardian and Snack-Time are eaten by their own End Turn. If nothing else devours after them (a higher-slot Rong, Slythor's shop devour), they are 'the last unit that you devoured'. Cast the spell and you get the card back with +10/+10, ready to replay its Play.",
+    "Official copy terminology: a 'copy' is the base version of the card and is golden if the copied unit was golden. The stats the eaten unit had gained are not copied."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Tier 4 upgrade pick (December)",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Cast before your next devour, or 'last devoured' changes. With Slythor, its End Turn shop devour may become the 'last devoured' unit.",
+   "payoff": "A second play of your best Play payoff + 10/10.",
+   "counters": [
+    "One use"
+   ],
+   "notes": "December rotation relic. Community pick for Devour."
+  },
+  {
+   "id": "drakeheart-last-stand",
+   "name": "Last Dragon Standing",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Drakeheart",
+     "role": "protection",
+     "id": "Relic_SK_12_2"
+    },
+    {
+     "type": "unit",
+     "name": "Lonewing Alpha",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Extremely Sore Loser",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Drakeheart (December rotation, T5, signature): 'When you have 1 unit left in combat, double its stats.' One-carry Gulfang builds get to the last-unit state often, and then the carry doubles."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5 pick (December)",
+    "stage": "Final Stage"
+   },
+   "positioning": "Carry in the back.",
+   "payoff": "Doubles the final unit's stats, e.g. a 150/150 Extremely Sore Loser becomes 300/300.",
+   "counters": [
+    "Capture or destroy removes the last unit outright"
+   ],
+   "notes": "December rotation. There is a same-name Relic_62 'Drakeheart' (coins per Dragon), so check the in-game text."
+  },
+  {
+   "id": "drakeheart-ruby-income",
+   "name": "Ruby Reserve",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Drakeheart Ruby",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Hatchling Doubler",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Drakeheart Ruby (December, T2, Epic): 'After (3) turns increase your maximum Coins by 1. (2 uses left!)' That is +1 maximum coin from turn ~5 and +2 from turn ~8 for the rest of the game.",
+    "The extra coin pays for more fodder on feast turns."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "Tier 2 pick (December)",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "None.",
+   "payoff": "+1 then +2 coins per turn.",
+   "counters": [
+    "Slow"
+   ],
+   "notes": "December rotation. The best of a weak T2 slate."
+  },
+  {
+   "id": "terrifying-orb-insurance",
+   "name": "Skyterror Insurance",
+   "category": "relic",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Terrifying Orb",
+     "role": "fodder"
+    },
+    {
+     "type": "unit",
+     "name": "Skyterror",
+     "role": "fodder"
+    }
+   ],
+   "howItWorks": [
+    "Terrifying Orb (December, T3): 'The next time you lose combat, get a Skyterror. (1 use left!)' One free Skyterror (Common, 'Death: Give an ally +3/+3') as devour fodder."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "Tier 3 pick (December)",
+    "stage": "Group Stage"
+   },
+   "positioning": "None.",
+   "payoff": "One Tier 2 card after a loss.",
+   "counters": [
+    "You stop losing"
+   ],
+   "notes": "December rotation. It is the only T3 relic on offer this month."
+  },
+  {
+   "id": "wyrmlords-sigil-payday",
+   "name": "Sigil Payday",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Wyrmlord's Sigil",
+     "role": "economy",
+     "id": "Relic_SK_12_1"
+    },
+    {
+     "type": "unit",
+     "name": "Hatchling Doubler",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Wyrmlord's Sigil (signature, August rotation): 'After your units devour something, get 7 Coins. (1 use left!)' The next devour after picking it pays 7 coins."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Tier 4 pick (when rotated in)",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "None.",
+   "payoff": "+7 coins once.",
+   "counters": [
+    "Not in the December rotation"
+   ],
+   "notes": "Out of rotation in December. A different Relic_44 with the same name needs 3 devours."
+  },
+  {
+   "id": "draconic-band-count",
+   "name": "Band of Gluttons",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Draconic Band",
+     "role": "payoff"
+    },
+    {
+     "type": "hero",
+     "name": "Slythor the Feastmaster",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Draconic Band (T5, Epic): 'Give your units +4/+4 for each time you triggered a Devour ability this game.' Picked at Tier 5 it pays for every devour so far. Whether Slythor's hero devour counts as 'a Devour ability' you triggered is unconfirmed."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5 pick (not in a recent rotation)",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "None.",
+   "payoff": "15 devours = +60/+60 to every unit at once.",
+   "counters": [
+    "Not in the December rotation"
+   ],
+   "notes": "Out of rotation."
+  },
+  {
+   "id": "drake-scale-shop-devour",
+   "name": "Scale Feast",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Drake Scale",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Overcharged Voltara",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Drake Scale (T2, Epic, May/Aug rotations): 'Give units in the Shop +4/+4. An ally devours one of them.' A free devour of a buffed shop unit.",
+    "The eaten unit is in the Shop, not an ally, so Guardian-family 'when an ally is devoured' payoffs don't fire. Voltara 'each unit devoured this turn' counters do."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "Tier 2 pick when rotated in",
+    "stage": "Group Stage"
+   },
+   "positioning": "None.",
+   "payoff": "1 free devour of a shop unit that has been buffed +4/+4.",
+   "counters": [
+    "Not in the December rotation"
+   ],
+   "notes": "Out of rotation."
+  },
+  {
+   "id": "firescale-emblem-handoff",
+   "name": "Ember Handoff",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Firescale Emblem",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Wyrm Donor",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Firescale Emblem (T5, Nov rotation): 'Your first unit to die in combat gives its stats to a random ally.' Front-line big units pass their stats on."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5 pick when rotated in",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Big unit in front.",
+   "payoff": "One stat handoff per combat.",
+   "counters": [
+    "Not in the December rotation"
+   ],
+   "notes": "Out of rotation."
+  },
+  {
+   "id": "triggered-demise-archon",
+   "name": "Demise of the Archon",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Triggered Demise",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Wyrm Archon",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Cascading Chaos",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Funkadelic Noxious Drake",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Triggered Demise (December week 1 dealer spell): 'Trigger an ally's Death ability.' Cast in the shop, so the gains are permanent.",
+    "Wyrm Archon: +5/+5 per Dragon to all your units again. Cascading Chaos: +6/+6 to Dragons and improve its Death by +4/+4 everywhere. Funkadelic: summon 3 Dragons with Death abilities onto the board, as long as you have space."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "any turn it shows up",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "Free slots for summons.",
+   "payoff": "+30/+30 to every unit with Archon and 6 Dragons, or 3 free Dragon bodies from Funkadelic.",
+   "counters": [
+    "Rotates weekly"
+   ],
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. In the December week-1 pool (one of 18 equally weighted spells), so you can't plan on seeing it. Rated A rather than S for that reason."
+  },
+  {
+   "id": "rebounding-trinket-replay",
+   "name": "Encore Trinket",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Rebounding Trinket",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Ru the Tyrant",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Wyrm Archon",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Rebounding Trinket (December week 1): 'Return an ally to your hand.' Replay a Play payoff: Ru the Tyrant counts again, Wyrm Archon fires again, Sacrificial Guardian at the end of a turn."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "whenever",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "None.",
+   "payoff": "1 extra play of your best Play payoff.",
+   "counters": [
+    "Rotates"
+   ],
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. December week-1 pool. Don't waste it on Shielded Wyrmlings: that card already returns itself to your hand every Start Turn."
+  },
+  {
+   "id": "jingle-go-round-metalhead",
+   "name": "Merry-Go-Feast",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Jingle-Go-Round",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Metalhead Emberclaw",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Basilisk Broodmaster",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Jingle-Go-Round (December week 1): 'The first (1) unit you summon each combat gains DMG equal to your strongest unit.'",
+    "If Metalhead Emberclaw makes the first summon (slot 1), the summon gets your carry's DMG and Metalhead devours it, so Metalhead gains that DMG. With Broodmaster in slot 1 instead, the 1/3 Taunt hits as hard as your carry."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "any",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "Summoner in slot 1.",
+   "payoff": "A second carry-level DMG body every combat.",
+   "counters": [
+    "Rotates"
+   ],
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. December week-1 pool."
+  },
+  {
+   "id": "cursed-heartstone-noxious",
+   "name": "Heartstone Encore",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Cursed Heartstone",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Funkadelic Noxious Drake",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Cursed Heartstone (December week 1): 'Give Revive to a random ally.' On a small board with a Noxious Drake, Revive means another Death trigger."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "late",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "Small board improves the odds.",
+   "payoff": "One more Death chain.",
+   "counters": [
+    "Random target",
+    "Rotates"
+   ],
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. December week-1 pool."
+  },
+  {
+   "id": "staff-of-devotion-transfer",
+   "name": "Devotion Transfer",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Staff of Devotion",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Lonewing Alpha",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Staff of Devotion (December week 1): 'Sacrifice a unit, then give its stats to a random ally.' The stats move like a devour, but it is NOT a devour, so Voltara/Guardian don't count it. It does empty a slot for Lonewing Alpha, and Frost Purse pays 2 coins for it."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "any",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "None.",
+   "payoff": "Stats moved + 1 empty slot.",
+   "counters": [
+    "Random recipient"
+   ],
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. December week-1 pool."
+  },
+  {
+   "id": "oaken-edge-cleave",
+   "name": "Double Cleave",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Oaken Edge",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Bountiful Sore Loser",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Oaken Edge (December week 1): 'Give Multistrike to a random ally.' On a Cleave Chaos this is 2 Cleave swings, which means more kills for Bountiful Sore Loser."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "any",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "Small board improves the odds.",
+   "payoff": "Extra kills = +6/+6 each with Bountiful.",
+   "counters": [
+    "Random",
+    "Rotates"
+   ],
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. December week-1 pool."
+  },
+  {
+   "id": "nightmare-fuel-chains",
+   "name": "Nightmare Encore",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Nightmare Fuel",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Funkadelic Noxious Drake",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Nightmare Fuel (when in rotation): 'Your units trigger their Death abilities an extra time in combat.' It doubles the whole Death-summon chain."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "late",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "Keep slots free.",
+   "payoff": "Double summons.",
+   "counters": [
+    "Not in the December rotation (spells.json lists only Spell_Seasonal_June_w1)"
+   ],
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Out of rotation in December. Kept for when it returns: it doubles every Death summon, like Double-Trouble Bjorn without the 5-use limit."
+  },
+  {
+   "id": "hatchling-coin-loop",
+   "name": "Coin Hatch",
+   "category": "economy",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Hatchling Doubler",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Posing Little Horn",
+     "role": "fodder"
+    },
+    {
+     "type": "item",
+     "name": "Coin Spell",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Hatchling Doubler: 'Play: Devour an ally. If it was a Dragon, get 2 Coin Spells.' The 3-coin buy refunds 2 coins as Coin Spells, which take hand slots until you cast them.",
+    "Eat Posing Little Horn: the Horn summons a Dragon with half its DMG, so your board stays the same size."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 3-6",
+    "stage": "Group Stage"
+   },
+   "positioning": "None.",
+   "payoff": "A net cost of about 1 coin (assuming each Coin Spell gives 1 coin) for a 3/4 plus the eaten stats. Golden: 4 Coin Spells.",
+   "counters": [
+    "Full hand burns Coin Spells"
+   ],
+   "notes": "Budget: Deft Hatchling (1 Coin Spell), Hungry Hatchling (1 coin), Hatchling (-1 upgrade cost)."
+  },
+  {
+   "id": "greedy-noxious-payday",
+   "name": "Greedy Payday",
+   "category": "economy",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Greedy Noxious Drake",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Salty Sore Loser",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Greedy Noxious Drake: 'Play: Devour an ally. Sell: Gain 1 Coin (up to 7) for each Dragon devoured this turn and give my stats to an ally.'",
+    "On a feast turn, sell Greedy last: 1 base coin + up to 7, and its stats go to an ally."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "feast turns",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "None.",
+   "payoff": "Up to 8 coins per sell (golden up to 15).",
+   "counters": [
+    "Only counts Dragons"
+   ],
+   "notes": "Shares the Noxious slot with Ancestral/Funkadelic."
+  },
+  {
+   "id": "disco-card-advantage",
+   "name": "Disco Economy",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Offensive Disco Beast",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Rong the Creator",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Tyrannical Subjugator",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Each of these replaces a devoured card with a new Dragon: Offensive Disco Beast ('Devour an ally to get a Dragon'), Rong the Creator ('End Turn: Devour the ally to my left and get a Dragon with a Devour ability'), Tyrannical Subjugator ('Start Turn: Summon a Surprise Egg and get a Dragon with a Play ability')."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "throughout",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "None.",
+   "payoff": "~3 coins of card value per trigger.",
+   "counters": [
+    "Hand space"
+   ],
+   "notes": "Card advantage keeps the feast fed."
+  },
+  {
+   "id": "goldclaw-upgrade-rush",
+   "name": "Upgrade Rush",
+   "category": "economy",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Draconis Goldclaw",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Hatchling",
+     "role": "economy"
+    },
+    {
+     "type": "hero",
+     "name": "Boss Grolak",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Draconis Goldclaw: '-4 upgrade cost' per use. Hatchling: 'If it was a Dragon, reduce the cost to upgrade your shop by 1'. Boss Grolak: 'When you lose a combat, your next Shop upgrade costs 1 less.'"
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 2-5",
+    "stage": "Group Stage"
+   },
+   "positioning": "None.",
+   "payoff": "Reach Tier 4-5 a turn or two early.",
+   "counters": [
+    "Losing tempo bodies"
+   ],
+   "notes": "Rush Tier 5 for Voltara/Funkadelic."
+  },
+  {
+   "id": "december-coin-spells",
+   "name": "December Bank",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Unyielding Helmet",
+     "role": "economy"
+    },
+    {
+     "type": "spell",
+     "name": "Hodler's Fallacy",
+     "role": "economy"
+    },
+    {
+     "type": "spell",
+     "name": "Frost Purse",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Unyielding Helmet: 'Start Turn: Gain Coins equal to your Shop Tier.' Hodler's Fallacy: 'Get (1) Coin. This increases each turn, up to a max of 5.' Frost Purse: 'Gain 1 Coin for each unit you sold and 2 for each unit you sacrificed this turn, up to 12.'"
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "any",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "None.",
+   "payoff": "Several coins per turn.",
+   "counters": [
+    "Rotates weekly"
+   ],
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. December week-1 pool."
+  },
+  {
+   "id": "golden-overcharged",
+   "name": "Supercharged",
+   "category": "golden",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Overcharged Voltara",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Offensive Disco Beast",
+     "role": "enabler (same Disco Beast slot as Breakbeat: equip one)",
+     "alternative": true
+    },
+    {
+     "type": "unit",
+     "name": "Breakbeat Disco Beast",
+     "role": "enabler"
+    },
+    {
+     "type": "hero",
+     "name": "Father Tedd",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Golden Overcharged Voltara: 'End Turn: Give your units +22/+22 for each unit devoured this turn.' That is twice the base +11/+11.",
+    "Ways to find copies 2 and 3: Breakbeat Disco Beast ('get a Dragon of the same Tier or higher') or, if you equip it in that slot instead, Offensive Disco Beast ('get a Dragon') hands you random Dragon cards that can hit a Voltara. Tyrannical Subjugator can't: it gives 'a Dragon with a Play ability', and Voltara has none. Freeze a shop with a copy. Father Tedd ('When you reach Shop Tier 5, make an ally Golden') can gild it outright, if it is the ally chosen.",
+    "Deploying a golden gives a Discover of shop tier +1 (official). At Tier 5 there is no Tier 6, so the effect at max tier is unconfirmed."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Slot 6 (back-right), shielded by slot 3 and the target of Slythor's devour.",
+   "payoff": "A 5-devour feast turn = +110/+110 to every unit.",
+   "counters": [
+    "Players who win before Tier 5"
+   ],
+   "notes": "The top golden target. Official: 'There are 6 copies of every unit in the shop pool.' Whether that pool is shared between players in a lobby is unconfirmed; if it is, another Gulfang player can take copies."
+  },
+  {
+   "id": "golden-funkadelic",
+   "name": "Golden Disco",
+   "category": "golden",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Funkadelic Noxious Drake",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Bonzo Guardian",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Double-Trouble Bjorn",
+     "role": "amplifier"
+    }
+   ],
+   "howItWorks": [
+    "Golden: 'Death: Summon 3 different Golden Dragons with a Death ability. They attack immediately.' Each summon is golden, so its own Death is the golden version (e.g. golden Lonewing Huffer summons 2, golden Sunbloom gives +12/+12).",
+    "With Bonzo each summon also arrives with +10 DMG or more. With Double-Trouble Bjorn the Funkadelic Death fires twice: 6 golden Dragons, limited by free slots."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Front row so it dies early. Keep 2+ free slots.",
+   "payoff": "3 golden Death Dragons that attack at once, and the chain continues from their Deaths.",
+   "counters": [
+    "Full board",
+    "Capture"
+   ],
+   "notes": "Golden Jamming Noxious Drake (2 golden Death Dragons) is the cheaper alternative."
+  },
+  {
+   "id": "golden-metalhead",
+   "name": "Double Headbang",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Metalhead Emberclaw",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Guardian Subjugator",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "High-Pitch Sore Loser",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Golden: 'Kickstart: Summon 2 Dragons and Devour them.' 2 summons + 2 devours every fight from a Tier 1 slot.",
+    "Tier 1 units are the easiest to triple early. Deploying the golden gives a Tier 2 Discover on turn 2-3 (official: Discover of shop tier +1)."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "turns 2-4",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Keep 2 free slots for the double summon.",
+   "payoff": "+14/+14 combat buff with Guardian Subjugator and +8/+8 permanent per turn with High-Pitch from this card alone.",
+   "counters": [
+    "Full board"
+   ],
+   "notes": "An easy early triple with a big long-term payoff."
+  },
+  {
+   "id": "golden-guardian-subjugator",
+   "name": "Royal Guard",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Guardian Subjugator",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Castigating Noble",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Golden: 'When an ally is devoured, give your Dragons +14/+14.'",
+    "Castigating Noble (Jingle Jack): 'Play: Make a random Tier 1-3 ally Golden.' If Subjugator is your only Tier 1-3 ally on the board, it is the one that turns golden."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5-7",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Back row.",
+   "payoff": "+14/+14 per devour: a 3-devour turn = +42/+42 to every Dragon.",
+   "counters": [
+    "None"
+   ],
+   "notes": "Strong early golden because Tier 3 copies are common in the shop."
+  },
+  {
+   "id": "golden-hatchling-doubler",
+   "name": "Golden Hatch",
+   "category": "golden",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Hatchling Doubler",
+     "role": "economy"
+    },
+    {
+     "type": "item",
+     "name": "Coin Spell",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Golden: 'Play: Devour an ally. If it was a Dragon, get 4 Coin Spells.' It costs 3 coins and returns 4 Coin Spells per play, plus a Discover of shop tier +1 when deployed."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 3-5",
+    "stage": "Group Stage"
+   },
+   "positioning": "None.",
+   "payoff": "The golden is played once: 4 Coin Spells from that one play (about +1 net coin after the 3-coin buy, assuming 1 coin per Coin Spell) plus a Discover of shop tier +1.",
+   "counters": [
+    "Hand space: 4 Coin Spells need 4 free slots"
+   ],
+   "notes": "Economy golden. It's a one-time play, so take it only when tripling is free."
+  },
+  {
+   "id": "golden-high-pitch",
+   "name": "Falsetto",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "High-Pitch Sore Loser",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Basilisk Broodmaster",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Golden: 'End Turn: Give your allies +8/+8 for each Dragon summoned last combat.' With golden Broodmaster ('set its stats to 2/6') and Metalhead running, every turn gives permanent stats."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5-7",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Anywhere. It only needs to be on the board at End Turn.",
+   "payoff": "5 summons = +40/+40 to all allies each turn.",
+   "counters": [
+    "Full board"
+   ],
+   "notes": "The summon deck's best golden after Funkadelic."
+  },
+  {
+   "id": "bjorn-double-death",
+   "name": "Double-Trouble Drakes",
+   "category": "neutral",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Double-Trouble Bjorn",
+     "role": "amplifier"
+    },
+    {
+     "type": "unit",
+     "name": "Funkadelic Noxious Drake",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "High-Pitch Sore Loser",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Ancestral Noxious Drake",
+     "role": "payoff (same Noxious Drake slot as Funkadelic: equip one)",
+     "alternative": true
+    }
+   ],
+   "howItWorks": [
+    "Double-Trouble Bjorn (Jingle Jack, Tier 5): 'Ongoing: Your Death abilities trigger twice in combat. (5 left!)' Golden: three times.",
+    "Funkadelic summons 6 (or Ancestral, the other version of that slot, leaves 2 heirs), Lonewing Huffer summons 2, and Sunbloom gives +12/+12 total. High-Pitch counts every summon."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Bjorn in the back. Keep 2-3 slots free for the doubled summons.",
+   "payoff": "Doubles the summon count, and High-Pitch's permanent payout with it.",
+   "counters": [
+    "5 uses per game",
+    "Community reports mention a Bjorn change in Oct 2026; check the in-game text"
+   ],
+   "notes": "Neutral glue for Gulfang's Death-summon engine (Jingle Jack, Tier 5). Double-Trouble, Booker and Bloodbound Bjorn are versions of the same neutral slot (SK_3_17): equip one. Booker Bjorn ('The ally in front of me triggers its Death abilities twice in combat') is the single-target version: put Funkadelic in front of it (same column)."
+  },
+  {
+   "id": "bloodbound-bjorn-funkadelic",
+   "name": "Blood Brothers",
+   "category": "neutral",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Bloodbound Bjorn",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Funkadelic Noxious Drake",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Bloodbound Bjorn: 'Kickstart: If the ally on my left has a Death ability, transform into a plain copy of it.' Put Funkadelic to its left and you have two Funkadelics in combat.",
+    "Each one dies into 3 Death Dragons."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Funkadelic in slot 1, Bloodbound in slot 2. Keep free slots.",
+   "payoff": "A second Funkadelic chain for one neutral slot.",
+   "counters": [
+    "Board space for 6 summons"
+   ],
+   "notes": "Neutral glue: Gulfang summon decks. Same neutral slot as Double-Trouble Bjorn (SK_3_17), so pick one. Brawny Bjorn (same slot) copies any Death unit on the board."
+  },
+  {
+   "id": "triggered-squire-replay",
+   "name": "Squire's Encore",
+   "category": "neutral",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Triggered Squire",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Wyrm Archon",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Ru the Tyrant",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Triggered Squire: 'Play: Choose a different ally to trigger its Play ability. (1 left!)' Golden: twice.",
+    "Re-fires Wyrm Archon (+5/+5 to units per Dragon) or Ru the Tyrant (devour + 2 Dragons +5/+5 per devour this game)."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 7+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "None. Squire itself (5/5) is devour fodder afterwards.",
+   "payoff": "+30/+30 to all units with Archon and 6 Dragons. Feeding the Squire to a devourer next adds +1 devour.",
+   "counters": [
+    "1 use"
+   ],
+   "notes": "Neutral glue: Gulfang Play payoffs."
+  },
+  {
+   "id": "castigating-noble-golden",
+   "name": "Noble Gilding",
+   "category": "neutral",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Castigating Noble",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Guardian Subjugator",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "High-Pitch Sore Loser",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Castigating Noble: 'Play: Make a random Tier 1-3 ally Golden.' The random pick only sees Tier 1-3 allies. If your board's only Tier 1-3 unit is the payoff you want, it is guaranteed."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5-7",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Sell or devour other Tier 1-3 units first.",
+   "payoff": "A free golden Guardian Subjugator (+14/+14 per devour) or High-Pitch (+8/+8 per summon).",
+   "counters": [
+    "Random when several Tier 1-3 allies are on the board"
+   ],
+   "notes": "Neutral glue for both Gulfang engines."
+  },
+  {
+   "id": "dogsitter-fodder",
+   "name": "Doggo Snacks",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Questing Dogsitter",
+     "role": "fodder"
+    },
+    {
+     "type": "unit",
+     "name": "Overcharged Voltara",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Guardian Subjugator",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Questing Dogsitter: 'Play: Get a Triggered Doggo.' One Tier 1 buy gives 2 bodies to feed.",
+    "Unit counters (Overcharged 'each unit devoured', Guardian Subjugator 'when an ally is devoured') count Doggos. 'Dragon' counters (Extremely Sore Loser, Hatchling coin bonus, Greedy Noxious Drake) don't."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "any",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Fodder in the row your row devourer will be played into.",
+   "payoff": "2 devours for 3 coins.",
+   "counters": [
+    "Not Dragons"
+   ],
+   "notes": "Neutral glue for shop devour. Ruh-Roh Dogsitter's Doggo 'sells for 2 Coins' if you need cash instead."
+  },
+  {
+   "id": "sovereign-shakka-wide",
+   "name": "Sovereign Feast",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Sovereign Shakka",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Sovereign Shakka: 'End Turn: Give different allies +4/+4 for each different faction on the board.' Dragons + Shakka (Neutral) = 2 factions = +8/+8 per turn to different allies. A partner-faction unit (or a devour-fodder unit from it) makes it 3 = +12/+12."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Back row.",
+   "payoff": "+8/+8 to +12/+12 to each different ally per turn, permanently.",
+   "counters": [
+    "Shrinks with devour-thinned boards"
+   ],
+   "notes": "Neutral glue. Weaker than the faction's own Overcharged Voltara, so use it as a secondary End Turn source."
+  },
+  {
+   "id": "vengeful-shakka-rekick",
+   "name": "Encore Kickstart",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Vengeful Shakka",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Wyrm Reanimator",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Metalhead Emberclaw",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Vengeful Shakka: 'Kickstart: Steal Taunt from all enemy units. Death: In combat trigger an ally's Kickstart ability. (1 left!)'",
+    "Stealing Taunt opens the enemy board to Flying/Cleave Dragons. Its Death re-runs a Kickstart: Reanimator's 'Summon the strongest Dragon you devoured' or Metalhead's summon + devour."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Front row so it dies and passes the Kickstart on.",
+   "payoff": "1 extra Kickstart summon, and enemy Taunts removed.",
+   "counters": [
+    "1 use"
+   ],
+   "notes": "Neutral glue for combat decks."
+  },
+  {
+   "id": "prodigal-son-upgrade",
+   "name": "Prodigal Dragon",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Prodigal Son",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Wyrm Archon",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Prodigal Son: 'Play: Transform a unit into another of the same faction from 1 Tier higher and return it to your hand.' Turn a spent Tier 3 Dragon into a random Tier 4 Dragon in hand, then replay it. With luck that is Wyrm Archon or Echoing Menace."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 3-6",
+    "stage": "Group Stage"
+   },
+   "positioning": "None.",
+   "payoff": "1 tier of value + another Play trigger.",
+   "counters": [
+    "Random result"
+   ],
+   "notes": "Neutral glue: card quality for the Dragon curve."
+  },
+  {
+   "id": "slashy-rong-jam",
+   "name": "Slash and Jam",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Slashy Rong",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Basilisk Broodmaster",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Funkadelic Noxious Drake",
+     "role": "enabler"
+    },
+    {
+     "type": "keyword",
+     "name": "Dragon Jam (X)",
+     "role": "mechanic"
+    }
+   ],
+   "howItWorks": [
+    "Slashy Rong: 'Dragon Jam(1): Give your Dragons everywhere +5/+5 until next turn and improve this by +5/+2 until next turn.' Each Dragon summoned in combat buffs all your Dragons, and the next summon buffs them by more.",
+    "Broodmaster's Kickstart summon starts it (+5/+5). A Funkadelic death (3 summons) then gives +10/+7, +15/+9 and +20/+11, because each Jam improves the buff by +5 DMG but only +2 HP. After those 4 summons every Dragon has +50/+32 for the fight."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 7+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Slashy Rong only needs to be alive, so put it in the back row. Summoners go in front.",
+   "payoff": "n summons = +(5n + 5n(n-1)/2) DMG and +(5n + n(n-1)) HP to every Dragon for the fight. 4 summons = +50/+32. Golden doubles both numbers (+100/+64).",
+   "counters": [
+    "Fights that end before the summons happen"
+   ],
+   "notes": "Rong slot: you give up Righteous Rong's permanent shop engine. Pick Slashy only for summon decks. 'Until next turn' means these are combat stats."
+  },
+  {
+   "id": "ancestral-heir-tempo",
+   "name": "Dynasty",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Ancestral Noxious Drake",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Tempo Guardian",
+     "role": "payoff"
+    },
+    {
+     "type": "hero",
+     "name": "Drankariff",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Ancestral Noxious Drake: 'Play: Devour an ally. Death: Summon a Dragon and give it half of my DMG.' Feed it in the shop: its Play devour plus later devours make it the carry.",
+    "When it dies its heir arrives 'summoned in combat': Tempo Guardian adds +4 DMG per Dragon on board, and Drankariff adds +3 DMG."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Ancestral up front as a big shield. The card doesn't say where the heir lands; its own slot is freed when it dies, so no extra space should be needed.",
+   "payoff": "A 100-DMG Ancestral leaves a 50+ DMG heir, plus +20 from Tempo with 5 Dragons. Golden passes the full DMG.",
+   "counters": [
+    "Capture (it never dies)",
+    "Destroy effects like Deadly Joke still trigger the Death"
+   ],
+   "notes": "Community S-tier. Shares the Noxious slot with Funkadelic and Greedy."
+  },
+  {
+   "id": "flame-show-revive-devour",
+   "name": "Encore Performance",
+   "category": "pair",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Flame Show Menace",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Menacing Little Horn",
+     "role": "fodder"
+    },
+    {
+     "type": "keyword",
+     "name": "Revive",
+     "role": "mechanic"
+    }
+   ],
+   "howItWorks": [
+    "Flame Show Menace: 'Taunt. Kickstart: Give the ally to my left Revive, then Devour it.' The Menace gets the left ally's stats for the fight. Devour 'destroys' the ally, so if Revive works on a destroyed unit it comes back at 1 HP (unverified)."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 7+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Fodder in the slot to the Menace's left.",
+   "payoff": "Combat stats + a Taunt, + 1 devour for Guardian/Voltara payoffs.",
+   "counters": [
+    "Unverified Revive interaction"
+   ],
+   "notes": "Niche; mostly a Taunt body for summon decks."
+  },
+  {
+   "id": "smasher-summon-feast",
+   "name": "Smasher's Buffet",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Ru the Smasher",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Basilisk Broodmaster",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Lonewing Huffer",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Guardian Subjugator",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Extremely Sore Loser",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Ru the Smasher: 'Ongoing: When a different ally Dragon is summoned in combat, I Devour it. Dragon Jam(10): Summon an exact copy of me. (2 left!)' Every combat summon becomes a combat devour.",
+    "Summoners: Basilisk Broodmaster (Kickstart, every fight), Lonewing Huffer (Death), Wily Wyrmlings (Death), Posing Little Horn eaten by Concertgoer Emberclaw. Smasher gains each summon's stats for the fight.",
+    "Each devour fires Guardian Subjugator ('When an ally is devoured, give your Dragons +7/+7') for the fight, and permanently adds +7/+7 to Extremely Sore Loser ('Has +7/+7 for each Dragon devoured this game'), because that counter runs all game.",
+    "After 10 Dragon summons in one fight, Smasher summons an exact copy of itself (2 uses)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Smasher at Tier 5 (turns 8+); Broodmaster/Huffer/Subjugator/Extremely set up from Tier 1-3",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Smasher in the back row (slot 4-6) behind a tank so it stays alive; its Ongoing only works while it is on the board. Broodmaster in slot 1. Keep 1-2 slots free for summons.",
+   "payoff": "Per summon: Smasher gains its stats, Dragons +7/+7 for the fight (golden Subjugator +14/+14), and Extremely Sore Loser +7/+7 for the rest of the game. 3 summons a fight for 5 fights = +105/+105 on Extremely Sore Loser.",
+   "counters": [
+    "Killing Smasher first (then the summons stay and Guardian/Extremely get nothing)",
+    "Full board blocks summons",
+    "Broodmaster's Taunt body is eaten, so you lose that free Taunt"
+   ],
+   "notes": "Do not combine with Funkadelic/Bonzo/Tempo/Thunderstrucked: Smasher eats the summons they would boost. Ru the Smasher takes the Ru slot (no Ru the Tyrant). Budget: Ru the Shredder (Epic, same devour, no Jam copy). Golden Smasher 'gain[s] double its stats'. Extremely Sore Loser and High-Pitch share a slot; High-Pitch also works here (the eaten Dragons were still summoned)."
+  },
+  {
+   "id": "inferno-menace-voltara-feed",
+   "name": "Inferno Hand-off",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Inferno Menace",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Overcharged Voltara",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Inferno Menace: 'Play: Devour an ally and give me +14/+14. End Turn: The Dragon ally to my right devours me and summons a Surprise Egg.'",
+    "Play Inferno in slot 5 with Overcharged Voltara in slot 6. The Play devour is devour 1. At End Turn Inferno (slot 5) resolves before Voltara (slot 6), because End Turn runs in slot order (official), so Voltara eats Inferno: devour 2, plus Inferno's stats and the +14/+14.",
+    "Voltara's 'End Turn: Give your units +11/+11 for each unit devoured this turn' then counts both. The Surprise Egg (3/9 Dragon) is next turn's fodder."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+ (Inferno is Tier 4, Voltara Tier 5)",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Inferno in slot 4 or 5 with Voltara directly to its right (slot 5 or 6). If Slythor is your hero, Voltara in slot 6 also gets the shop devour.",
+   "payoff": "One card = 2 devours = +22/+22 to every unit with Overcharged (golden +44/+44), plus Inferno's body moved onto Voltara and a free Egg.",
+   "counters": [
+    "None in the shop; Voltara can still be killed in combat"
+   ],
+   "notes": "Golden Inferno gives itself +28/+28 and summons a Golden Surprise Egg. Flaming Menace (Epic, 'a random Dragon ally devours me and gains +6/+6') is the budget version, but the eater is random. Inferno shares the Menace slot with Engulfing/Echoing."
+  },
+  {
+   "id": "gluttonous-wyrmlings-recycle",
+   "name": "Second Helping",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Gluttonous Wyrmlings",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Sunbloom Skyterror",
+     "role": "fodder"
+    },
+    {
+     "type": "unit",
+     "name": "Bonzo Guardian",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Gluttonous Wyrmlings: 'Play: Devour an ally. Death: Summon a plain copy of the last unit I devoured and give it a random keyword.'",
+    "Eat a Sunbloom Skyterror in the shop: Wyrmlings keeps its stats. When Wyrmlings dies in combat, a plain Sunbloom comes back with a random keyword. Its Kickstart has passed, but its 'Death: Give your units +6/+6' still fires when it dies.",
+    "The comeback Sunbloom is a Dragon summoned in combat, so Bonzo Guardian gives it +10 DMG and High-Pitch counts it."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5-7",
+    "stage": "Group Stage"
+   },
+   "positioning": "Wyrmlings in the front row so it dies early and the copy fights for most of the combat.",
+   "payoff": "One body that dies twice: the eaten stats on Wyrmlings, then a Sunbloom with +6/+6 to your units on its death.",
+   "counters": [
+    "Capture on Wyrmlings (it never dies)"
+   ],
+   "notes": "Golden gives the copy 2 random keywords. Bickering Wyrmlings (Epic) is the same without the keyword. Late, eating a Funkadelic Noxious Drake makes the death summon a plain Funkadelic that dies into 3 more Dragons, but you give up the original Funkadelic's slot on the board."
+  },
+  {
+   "id": "mystic-charmer-funkadelic",
+   "name": "Mystic Encore",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Mystic Drake Charmer",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Funkadelic Noxious Drake",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Mystic Drake Charmer: 'Avenge(2): Transform into an exact copy of a Dragon ally with a Death ability.' Golden: Avenge(1).",
+    "Funkadelic's summons die fast, so the Charmer sees 2 allies die early and becomes an exact copy of a Dragon ally with a Death ability. If it copies Funkadelic, that is a second 3-Dragon death later in the fight."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Charmer in the back (2/7 body) so it lives until Avenge(2). Keep slots free for the second chain.",
+   "payoff": "Up to a second Funkadelic chain each fight (3 more Death Dragons).",
+   "counters": [
+    "Which Death ally it copies is not stated (may copy a weak Death unit)",
+    "Funkadelic must still be alive to be copied"
+   ],
+   "notes": "Mystic shares the Drake Charmer slot (SK_12_10) with Master Drake Charmer and Snack-Time, so it replaces them."
+  },
+  {
+   "id": "xavrok-barrier-wall",
+   "name": "Scale Mail",
+   "category": "hero",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Xavrok",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Snarling Basilisk",
+     "role": "protection"
+    },
+    {
+     "type": "unit",
+     "name": "Grand Subjugator",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Xavrok (passive): 'Your units with Barrier have +3/+3 for each unit with Barrier on the board.'",
+    "Gulfang's printed Barrier units: Snarling Basilisk ('Taunt. Barrier.'), Grand Subjugator ('Barrier.'), Shielded Wyrmlings ('Barrier.', but it returns to hand each Start Turn, so replay it). In Clan War prep runs / Gauntlet, the Safeguard dealer spell (December week 1: 'Give Barrier to a random ally') adds one more."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Grand Subjugator at Tier 5",
+    "stage": "Group Stage"
+   },
+   "positioning": "Snarling Basilisk in front as the Taunt.",
+   "payoff": "3 Barrier units = +9/+9 on each of them.",
+   "counters": [
+    "Barrier breaks on the first damage, but the text checks units 'with Barrier', so the bonus may end when the Barrier pops (unconfirmed)"
+   ],
+   "notes": "Community planner rates Xavrok tier A in general, but Gulfang has few Barrier units. Take it only as hero slot 5 filler. Snarling and Broodmaster share a slot."
+  },
+  {
+   "id": "ancient-subjugator-free-ru",
+   "name": "Tyrant's Tithe",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Ancient Subjugator",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Ru the Vengeful",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Hatchling Doubler",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Ancient Subjugator: 'Ongoing: After you devour (5) units, get Ru the Vengeful.' A free Tier 5 card (worth a 3-coin buy) once you reach 5 devours while it is on the board.",
+    "Ru the Vengeful: 'Play: Devour an ally. Ongoing: When an enemy kills me in combat, summon an exact copy of the last different ally I devoured and give it Cursed.' Its Play is one more devour, which feeds the Subjugator counter again."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Subjugator anywhere; it only needs to be on the board.",
+   "payoff": "A free T5 Dragon card per 5 devours (if the counter repeats; the card shows no use limit). Golden gives the Ru a random keyword.",
+   "counters": [
+    "Takes the Subjugator slot from Tyrannical/Pyrotechnics"
+   ],
+   "notes": "Card-advantage pick for devour-heavy lists. Whether it fires more than once isn't stated."
+  }
+ ],
+ "economy": {
+  "summary": "Official economy: 3 starting coins +1 per turn, units cost 3 and sell for 1, a refresh costs 1, and the upgrade cost drops by 1 each turn you don't upgrade. Gulfang makes 'max profit' mostly through card advantage, not raw coins. Many devourers hand you a replacement Dragon (Offensive/Breakbeat Disco Beast, Rong the Creator, Tyrannical Subjugator, Tragic/Snack-Time Drake Charmer), and Posing Little Horn refills its own slot. Coins come from the Hatchling family (Coin Spells, coins, upgrade discounts), Greedy Noxious Drake's sell, the December relic Drakeheart Ruby (+max coins) and, in Clan War prep runs / Gauntlet only (not standard runs), the December week-1 dealer spells (Unyielding Helmet, Hodler's Fallacy, Frost Purse, Yule Express).",
+  "loop": [
+   "Turns 1-2 (Tier 1): buy Metalhead Emberclaw / Basilisk Broodmaster / Posing Little Horn. Freeze pairs you want to triple. Huffing Emberclaw starts banking DMG for later meals.",
+   "Turn 2-3: upgrade to Tier 2 and take Drakeheart Ruby. Hatchling Doubler eats a Tier 1 Dragon for 2 Coin Spells (net ~1 coin). Offensive Disco Beast eats Posing Little Horn: one buy gives you 2 Dragons.",
+   "Turns 4-6 (Tier 3): Guardian Subjugator or High-Pitch Sore Loser goes down first, then every devour/summon pays. Use Draconis Goldclaw's -4 upgrade on a spare body to reach Tier 4 a turn early.",
+   "Turns 7-8 (Tier 4): Righteous Rong / Wyrm Archon. Take Emberclaws. Start keeping the 'devoured this game' count high for Ru/Extremely Sore Loser.",
+   "Turns 8+ (Tier 5): Overcharged Voltara or Funkadelic Noxious Drake. Plan one feast turn per Voltara: row devourer + Hatchling + Rong + Slythor, then sell Greedy Noxious Drake last for up to 8 coins."
+  ],
+  "bestCoinCards": [
+   "Hatchling Doubler",
+   "Deft Hatchling",
+   "Hungry Hatchling",
+   "Hatchling",
+   "Greedy Noxious Drake",
+   "Offensive Disco Beast",
+   "Disco Beast",
+   "Rong the Creator",
+   "Tyrannical Subjugator"
+  ],
+  "refreshTips": [
+   "Disco Beast: 'Play: Devour an ally to reduce the cost of the next Shop Refresh by 1' (golden: next 2). Common and cheap to fit in early.",
+   "Don't refresh for fodder when Disco/Rong the Creator/Tyrannical Subjugator are handing you free Dragons. Refresh only for payoffs (Voltara, Guardian Subjugator, Funkadelic).",
+   "Slythor's End Turn devours 'a random unit in the shop'. Leave the shop full of high-stat units at End Turn (freeze or don't buy them) so the meal is bigger.",
+   "Keep 1 hand slot open: Coin Spells and Disco/Rong cards burn when the hand (6) is full.",
+   "Clan War prep runs / Gauntlet only: the December week-1 dealer spells Unyielding Helmet ('Start Turn: Gain Coins equal to your Shop Tier.'), Hodler's Fallacy ('Get (1) Coin. This increases each turn, up to a max of 5.') and Frost Purse ('Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.') add coins when you draw them. Standard runs never offer dealer spells, so don't build a standard-run economy around them."
+  ],
+  "upgradeTiming": "Gulfang's payoffs sit at Tier 3 (Guardian Subjugator, High-Pitch, Bonzo) and Tier 5 (Overcharged Voltara, Funkadelic, Ancestral), so speed matters. Tier 2 on turn 2-3, Tier 3 by turn 5, then use Hatchling (-1/-2 upgrade), Draconis Goldclaw (-4) and Boss Grolak (-1 after a loss) to reach Tier 5 around turn 8. Stay on Tier 4 an extra turn only if you are assembling a golden Guardian Subjugator or Metalhead."
+ },
+ "goldenPriorities": [
+  {
+   "name": "Overcharged Voltara",
+   "why": "Golden: 'Give your units +22/+22 for each unit devoured this turn.' Doubles the strongest shop payoff."
+  },
+  {
+   "name": "Funkadelic Noxious Drake",
+   "why": "Golden: 'Summon 3 different Golden Dragons with a Death ability. They attack immediately.' Golden summons carry golden Death effects."
+  },
+  {
+   "name": "Metalhead Emberclaw",
+   "why": "Golden: 'Summon 2 Dragons and Devour them.' Two summons and two devours every combat from a Tier 1 card."
+  },
+  {
+   "name": "Guardian Subjugator",
+   "why": "Golden: 'When an ally is devoured, give your Dragons +14/+14.'"
+  },
+  {
+   "name": "High-Pitch Sore Loser",
+   "why": "Golden: 'Give your allies +8/+8 for each Dragon summoned last combat.'"
+  },
+  {
+   "name": "Ancestral Noxious Drake",
+   "why": "Golden: 'Death: Summon a Dragon and give it my DMG.' The heir gets the full DMG, not half."
+  },
+  {
+   "name": "Bonzo Guardian",
+   "why": "Golden: 'give it +20 DMG. Dragon Jam(1): Improve this by +10 DMG until next turn.'"
+  },
+  {
+   "name": "Wyrm Archon",
+   "why": "Golden: 'Give your units +10/+10 for each Dragon you control.' (+60/+60 with 6 Dragons)."
+  },
+  {
+   "name": "Engulfing Menace",
+   "why": "Golden: 'Devour allies in my row and gain double their stats. Death: Get a Golden Surprise Egg.'"
+  },
+  {
+   "name": "Bountiful Sore Loser",
+   "why": "Golden: '+12/+12 permanently each time a Dragon ally kills an enemy.'"
+  },
+  {
+   "name": "Hatchling Doubler",
+   "why": "Golden: 'get 4 Coin Spells' per Dragon devoured."
+  }
+ ],
+ "gamePlans": [
+  {
+   "name": "Shop Feast (Overcharged Voltara)",
+   "opener": "Huffing Emberclaw, Posing Little Horn, Snarling Basilisk at Tier 1. Tier 2: Hatchling Doubler eats Dragons for Coin Spells, Offensive Disco Beast eats the Horn. Pick Drakeheart Ruby.",
+   "midgame": "Tier 3: Guardian Subjugator first, then Snack-Time Drake Charmer / Salty Sore Loser. Every devour gives your Dragons +7/+7. Tier 4: Righteous Rong with fodder on its left and Wyrm Archon with a full Dragon board. Take Emberclaws.",
+   "endgame": "Tier 5: Overcharged Voltara in slot 6 (Slythor's mouth). Plan feast turns: Salty (2), Hatchling (1), Rong (1), Slythor (1) = +55/+55 to every unit. Ru the Tyrant + Moonshroud (or the Rebounding Trinket dealer spell in Clan War prep runs / Gauntlet) for 2 Dragons +5/+5 per devour of the game. Inferno Menace in slot 5 next to Voltara is a 2-devour card. Drakeheart (December T5 relic, Relic_SK_12_2) for the Final Stage.",
+   "keyPieces": [
+    "Overcharged Voltara",
+    "Guardian Subjugator",
+    "Salty Sore Loser",
+    "Righteous Rong",
+    "Posing Little Horn",
+    "Hatchling Doubler",
+    "Wyrm Archon",
+    "Ru the Tyrant"
+   ],
+   "heroes": [
+    "Slythor the Feastmaster",
+    "Drankariff",
+    "Draconis Goldclaw",
+    "Moonshroud",
+    "Varnak Ashbeard"
+   ],
+   "relics": [
+    "Drakeheart Ruby",
+    "Terrifying Orb",
+    "Emberclaws"
+   ],
+   "loadout": [
+    {
+     "card": "Huffing Emberclaw",
+     "budget": "Emberclaw",
+     "why": "Banks +Tier DMG every turn; perfect late meal"
+    },
+    {
+     "card": "Snarling Basilisk",
+     "budget": "Rolling Basilisk",
+     "why": "Taunt + Barrier tank in front"
+    },
+    {
+     "card": "Posing Little Horn",
+     "budget": "Puckish Little Horn",
+     "why": "Fodder that summons its replacement"
+    },
+    {
+     "card": "Ramping Lonewing",
+     "budget": "Selfless Lonewing",
+     "why": "Play: different Dragons +6/+6, improves when eaten"
+    },
+    {
+     "card": "Hatchling Doubler",
+     "budget": "Deft Hatchling",
+     "why": "Devour + 2 Coin Spells"
+    },
+    {
+     "card": "Sunbloom Skyterror",
+     "budget": "Composed Skyterror",
+     "why": "Kickstart/Death +6/+6 to units"
+    },
+    {
+     "card": "Offensive Disco Beast",
+     "budget": "Downhill Disco Beast",
+     "why": "Card-neutral devour"
+    },
+    {
+     "card": "Guardian Subjugator",
+     "budget": "Prowling Guardian",
+     "why": "+7/+7 to Dragons per devour"
+    },
+    {
+     "card": "Shielded Wyrmlings",
+     "budget": "Wyrmlings",
+     "why": "Returns to hand each Start Turn: free repeat devour"
+    },
+    {
+     "card": "Snack-Time Drake Charmer",
+     "budget": "Tragic Drake Charmer",
+     "why": "+4/+4 everywhere, a Dragon card, self-devour"
+    },
+    {
+     "card": "Salty Sore Loser",
+     "budget": "Spiteful Sore Loser",
+     "why": "Row devour = 2 devours per play"
+    },
+    {
+     "card": "Cascading Chaos",
+     "budget": "Chaos Embodiment",
+     "why": "Cleave front + scaling Death buff"
+    },
+    {
+     "card": "Engulfing Menace",
+     "budget": "Flaming Menace",
+     "why": "Second row devourer, Surprise Egg on death"
+    },
+    {
+     "card": "Wyrm Archon",
+     "budget": "Roost-Rally Wyrm",
+     "why": "+5/+5 to units per Dragon"
+    },
+    {
+     "card": "Righteous Rong",
+     "budget": "Rong",
+     "why": "End Turn devour + growing ally buff"
+    },
+    {
+     "card": "Tyrannical Subjugator",
+     "budget": "Subjugator",
+     "why": "Free Egg fodder + Dragon card every turn"
+    },
+    {
+     "card": "Ancestral Noxious Drake",
+     "budget": "Noxious Drake",
+     "why": "Play devour, heir on death"
+    },
+    {
+     "card": "Overcharged Voltara",
+     "budget": "Striking Voltara",
+     "why": "+11/+11 to units per devour this turn"
+    },
+    {
+     "card": "Ru the Tyrant",
+     "budget": "Rage-fueled Ru",
+     "why": "2 Dragons +5/+5 per devour this game"
+    },
+    {
+     "card": "Maw Incubator",
+     "budget": "Roosted Maw",
+     "why": "Death: Dragons +5/+5 per devour this game"
+    }
+   ]
+  },
+  {
+   "name": "Death Disco (combat summons)",
+   "opener": "Metalhead Emberclaw + Basilisk Broodmaster: 2 combat summons from turn 1. Add Menacing Little Horn and Lonewing Huffer for Death value.",
+   "midgame": "Tier 3: High-Pitch Sore Loser turns every combat summon into +4/+4 permanent to allies. Bonzo Guardian makes each summon +10 DMG. Tier 4: Wyrm Reanimator, Slashy Rong, Rampant Chaos.",
+   "endgame": "Tier 5: Funkadelic Noxious Drake with 2 free slots, Thunderstrucked Voltara, Double-Trouble Bjorn if Jingle Jack offers it. Isla Dreadmore gives Funkadelic Revive for a second chain. The December T5 relic Drakeheart (Relic_SK_12_2, doubles your last unit) is the only T5 offer; it is weak on a wide board, so treat the T5 pick as a bonus.",
+   "keyPieces": [
+    "Metalhead Emberclaw",
+    "Basilisk Broodmaster",
+    "High-Pitch Sore Loser",
+    "Bonzo Guardian",
+    "Funkadelic Noxious Drake",
+    "Thunderstrucked Voltara",
+    "Wyrm Reanimator",
+    "Slashy Rong"
+   ],
+   "heroes": [
+    "Drankariff",
+    "Varnak Ashbeard",
+    "Isla Dreadmore",
+    "Kaelus Fyreheart",
+    "Augustus Sunstone"
+   ],
+   "relics": [
+    "Drakeheart Ruby",
+    "Terrifying Orb",
+    "Emberclaws"
+   ],
+   "loadout": [
+    {
+     "card": "Metalhead Emberclaw",
+     "budget": "Concertgoer Emberclaw",
+     "why": "Summon + devour every fight"
+    },
+    {
+     "card": "Basilisk Broodmaster",
+     "budget": "Basilisk Lurker",
+     "why": "Kickstart Taunt summon"
+    },
+    {
+     "card": "Menacing Little Horn",
+     "budget": "Puckish Little Horn",
+     "why": "Revive: 2 Death triggers"
+    },
+    {
+     "card": "Lonewing Huffer",
+     "budget": "Lonewing",
+     "why": "Death summon that scales by Tier"
+    },
+    {
+     "card": "Starchild Hatchling",
+     "budget": "Hungry Hatchling",
+     "why": "Death: Dragon ally Revive"
+    },
+    {
+     "card": "Sunbloom Skyterror",
+     "budget": "Composed Skyterror",
+     "why": "Kickstart/Death +6/+6"
+    },
+    {
+     "card": "Roadie Disco Beast",
+     "budget": "Offensive Disco Beast",
+     "why": "Death: summon AND get a Dragon"
+    },
+    {
+     "card": "Bonzo Guardian",
+     "budget": "Tempo Guardian",
+     "why": "+10 DMG per summon, Jam grows it"
+    },
+    {
+     "card": "Wily Wyrmlings",
+     "budget": "Wyrmlings",
+     "why": "Death: summon a Dragon"
+    },
+    {
+     "card": "Master Drake Charmer",
+     "budget": "Copycat Drake Charmer",
+     "why": "Kickstart Death trigger"
+    },
+    {
+     "card": "High-Pitch Sore Loser",
+     "why": "Permanent stats from summons"
+    },
+    {
+     "card": "Rampant Chaos",
+     "budget": "Chaos Embodiment",
+     "why": "Cleave + extra attacks"
+    },
+    {
+     "card": "Flame Show Menace",
+     "budget": "Menace",
+     "why": "Taunt + combat devour"
+    },
+    {
+     "card": "Wyrm Reanimator",
+     "budget": "Wyrm",
+     "why": "Kickstart summon + Attack Death trigger"
+    },
+    {
+     "card": "Slashy Rong",
+     "budget": "Rong",
+     "why": "Jam(1): Dragons +5/+5 and growing"
+    },
+    {
+     "card": "Pyrotechnics Subjugator",
+     "budget": "Subjugator",
+     "why": "Attack devour + re-summon"
+    },
+    {
+     "card": "Funkadelic Noxious Drake",
+     "budget": "Jamming Noxious Drake",
+     "why": "3 attacking Death Dragons"
+    },
+    {
+     "card": "Thunderstrucked Voltara",
+     "budget": "Electrifying Voltara",
+     "why": "Half DMG to each summon"
+    },
+    {
+     "card": "Ru the Vengeful",
+     "budget": "Ru",
+     "why": "Play devour; avoid Smasher/Shredder (they eat summons)"
+    },
+    {
+     "card": "Roosted Maw",
+     "budget": "Maw",
+     "why": "Taunt + capture-kill"
+    }
+   ]
+  },
+  {
+   "name": "The Lone Wyrm (lean board)",
+   "opener": "Huffing Emberclaw, Snarling Basilisk, Menacing Little Horn. Tier 2: Lonewing Alpha (+3/+3 per empty slot).",
+   "midgame": "Keep 3-4 units. Extremely Sore Loser as the Flying carry (+7/+7 per Dragon devoured). Inferno Menace/Engulfing devours.",
+   "endgame": "Voltara the Cyclone (exact copy each fight), Ru the Tyrant, Drakeheart (December T5 relic, Relic_SK_12_2) for the last unit.",
+   "keyPieces": [
+    "Lonewing Alpha",
+    "Extremely Sore Loser",
+    "Voltara the Cyclone",
+    "Ru the Tyrant",
+    "Inferno Menace",
+    "Shielded Wyrmlings"
+   ],
+   "heroes": [
+    "Slythor the Feastmaster",
+    "Draconis Goldclaw",
+    "Moonshroud",
+    "Isla Dreadmore",
+    "Varnak Ashbeard"
+   ],
+   "relics": [
+    "Drakeheart Ruby",
+    "Terrifying Orb",
+    "Emberclaws"
+   ],
+   "loadout": [
+    {
+     "card": "Huffing Emberclaw",
+     "budget": "Pouncing Emberclaw",
+     "why": "DMG bank to feed the carry"
+    },
+    {
+     "card": "Snarling Basilisk",
+     "budget": "Rolling Basilisk",
+     "why": "Taunt + Barrier"
+    },
+    {
+     "card": "Menacing Little Horn",
+     "budget": "Little Horn Puffer",
+     "why": "Revive + DMG handoff"
+    },
+    {
+     "card": "Lonewing Alpha",
+     "why": "+3/+3 per empty slot every turn"
+    },
+    {
+     "card": "Starchild Hatchling",
+     "budget": "Hungry Hatchling",
+     "why": "Revive for the carry"
+    },
+    {
+     "card": "Shielding Skyterror",
+     "budget": "Skyterror",
+     "why": "Death: Barrier to an ally"
+    },
+    {
+     "card": "Breakbeat Disco Beast",
+     "budget": "Downhill Disco Beast",
+     "why": "Devour without losing cards"
+    },
+    {
+     "card": "Prowling Guardian",
+     "budget": "Watchful Guardian",
+     "why": "+5/+5 to Dragons per devour"
+    },
+    {
+     "card": "Shielded Wyrmlings",
+     "budget": "Wyrmlings",
+     "why": "Repeat devour"
+    },
+    {
+     "card": "Tragic Drake Charmer",
+     "budget": "Drake Charmer",
+     "why": "Dragon card + self-devour"
+    },
+    {
+     "card": "Extremely Sore Loser",
+     "budget": "Very Sore Loser",
+     "why": "+7/+7 per Dragon devoured, Flying"
+    },
+    {
+     "card": "Cascading Chaos",
+     "budget": "Pinpoint Chaos",
+     "why": "Cleave"
+    },
+    {
+     "card": "Inferno Menace",
+     "budget": "Menace",
+     "why": "+14/+14 on play, Egg"
+    },
+    {
+     "card": "Wyrm Donor",
+     "budget": "Wyrm",
+     "why": "Stats transfer"
+    },
+    {
+     "card": "Broodbane Rong",
+     "budget": "Rong",
+     "why": "End Turn devour"
+    },
+    {
+     "card": "Ancient Subjugator",
+     "budget": "Subjugator",
+     "why": "Ru the Vengeful after 5 devours"
+    },
+    {
+     "card": "Ancestral Noxious Drake",
+     "budget": "Noxious Drake",
+     "why": "Heir on death"
+    },
+    {
+     "card": "Voltara the Cyclone",
+     "budget": "Striking Voltara",
+     "why": "Self +22/+22 per devour, exact copy"
+    },
+    {
+     "card": "Ru the Tyrant",
+     "budget": "Rage-fueled Ru",
+     "why": "Devour count payoff"
+    },
+    {
+     "card": "Gluttonous Maw",
+     "budget": "Maw",
+     "why": "Taunt, gain captured stats if it survives"
+    }
+   ]
+  }
+ ]
+}

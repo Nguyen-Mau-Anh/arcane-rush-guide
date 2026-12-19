@@ -1,0 +1,786 @@
+{
+  "dealer": "jingle_jack",
+  "vs": [
+    {
+      "opponent": "thunk",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "A neutral-heavy board's main defence is exactly what stalls Thunk's burst. Thunk's burst lines count attacks: Uruk Captain gives its row Multistrike and Rage, Two-Time Kaz has \"Multistrike. Attack: Double my DMG.\", and Tyrranical Tul'Rag pays \"When an Orc attacks, give all allies +12/+4\". Shay the Warden (\"Taunt. Kickstart: Give Barrier to your units with Taunt.\") puts a Barrier on every Taunt body. Taunt pulls the swings into the wall first, and Barrier ignores the first damage however big it is, so the doubled swings land on Barriers. Rage only protects an Orc while it attacks, not when Jack hits back. Deadly Joke (\"Death: Destroy the enemy that killed me.\") removes Two-Time Kaz from the fight if Kaz kills it. Getova Here (\"Kickstart: Enemy units swap rows.\") moves the back-row Tul'Rag (7/9) into the front row where Jack can reach it. The edge is small for two reasons. The Whetstone Armsbearer permanent line does not need attacks. Thunk also has Overwhelm (Axers, Breathstealer's strongest Orc) and Farshot Volley (\"Attack: Deal 6 DMG to units in the back row\"), which strip Barriers and reach Bjorn and Shakka.",
+      "howToWin": [
+        "Build the wall early: Honest Fellow (Taunt, Barrier, +2/+2 per faction at Kickstart) and Charging Unity from the first turns, then Shay the Warden at Tier 5 so every Taunt unit starts the fight with Barrier.",
+        "Give Deadly Joke Taunt with Proactive Battle Caster so an Orc carry, not a Clubber, is the unit that kills it and gets destroyed.",
+        "Once Tyrranical or Taskmaster Tul'Rag shows in their back row, swap Getova the Mighty for Getova Here (same unit slot). Vengeful Shakka also steals Uruk Captain's and Redfang Rager's Taunt so your attackers reach the payoffs.",
+        "Spike Sovereign Shakka and Thrashing Death Metal on turns 9+. Whetstone stacks keep growing +3/+3 per play, so you cannot afford to stay without per-turn scaling."
+      ],
+      "positioning": "Put Taunt + Barrier units in slots 1-3 so the second Multistrike swing also lands on a Taunt. Bjorn and Sovereign Shakka go in slots 4-6 behind the toughest front unit of the same column. Farshot Volley hits the whole back row anyway, so Reversing Squire on Double-Trouble Bjorn (12/4 becomes 9/17) earns its slot here.",
+      "threats": [
+        "Two-Time Kaz",
+        "Uruk Captain",
+        "Tyrranical Tul'Rag",
+        "Whetstone Armsbearer",
+        "Farshot Volley",
+        "Breathstealer"
+      ],
+      "tech": [
+        "Shay the Warden",
+        "Honest Fellow",
+        "Deadly Joke",
+        "Proactive Battle Caster",
+        "Getova Here",
+        "Vengeful Shakka",
+        "Reversing Squire"
+      ]
+    },
+    {
+      "opponent": "roni",
+      "score": -1,
+      "verdict": "Unfavored",
+      "why": "Roni's main engines grow PERMANENT stats in the Recruit Phase on every Combo. Faelan Twinspell gets +7/+5 per Combo, Recurring Archivist gives allies +6/+4 per Combo triggered this turn, and Unifying Swordmaster gives +3/+3 per Combo triggered. Sovereign Shakka's +4/+4 per faction is a fixed per-turn rate, so a long Final Stage favours Roni. In combat Roni stacks Barrier (18 Barrier units in its pool) and Ranged back-row carries. A neutral-heavy board has almost no Cleave or Overwhelm to strip those Barriers (only Swanky Couple's random roll). Quickshot Archer (\"Ranged. Ongoing: When an enemy unit is summoned, I attack it immediately. (5 left!)\") punishes Jack's summons: Dogsitter and K-9 Doggos, Plagiarized Joke copies, Trojan Shapeshifter releases and, in Clan War prep runs / Gauntlet, the summon boosted by the dealer spell Jingle-Go-Round. Jack has three outs. Roni is slow before Tier 4 outside Windstrike Grandmaster. Getova Here moves the Ranged back row into the front row (Ranged stops return damage, not being targeted). Deadly Joke destroys a carry that kills it.",
+      "howToWin": [
+        "Take Group Stage points before Unifying Swordmaster and the Tier 5 Archivists come online. Use Unity Unleashed and the Ruh-Roh Dogsitter coin loop to upgrade on curve and fight with real bodies.",
+        "When Quickshot Archer is on their board, skip summon-based value (Dogsitter, K-9 Dogsitter, Trojan Shapeshifter, and the Clan War/Gauntlet dealer spell Jingle-Go-Round). Use End Turn stats instead: Sovereign Shakka, and Favored Son on Getova the Mighty.",
+        "Play Getova Here in the Final Stage so Faelan Twinspell and Aeris Stormsplitter come to the front, then let Vengeful Shakka remove the Tactician Taunts.",
+        "Close the game early. Every extra turn adds another round of per-Combo permanent stats to Roni's board."
+      ],
+      "positioning": "Windstrike Grandmaster gives its row Multistrike, so put a Taunt + Barrier unit in front of each lane to absorb both swings. Keep Deadly Joke in front with Taunt. Fill the board before combat: empty slots only feed your own summons to Quickshot Archer.",
+      "threats": [
+        "Quickshot Archer",
+        "Windstrike Grandmaster",
+        "Unifying Swordmaster",
+        "Faelan Twinspell",
+        "Recurring Archivist",
+        "Aeris Stormsplitter"
+      ],
+      "tech": [
+        "Getova Here",
+        "Deadly Joke",
+        "Vengeful Shakka",
+        "Sovereign Shakka",
+        "Unity Unleashed",
+        "Favored Son"
+      ]
+    },
+    {
+      "opponent": "barmund",
+      "score": -1,
+      "verdict": "Unfavored",
+      "why": "Both are slow scalers, but Barmund's ceiling has no cap. Cheerer's Union gives your units +5/+5 per Cheers (+10/+10 golden), Toastmaster Thorim plays each hand Brew twice, and Grand Vaultkeeper and Gunnar Copperhammer rain Brews at End Turn. All of it happens in the Recruit Phase, so Jack's combat tricks (Deadly Joke, Vengeful Shakka, Getova Here) win single fights but do not slow the stat race. Barmund also has Overwhelm on AWOL Warcrier and Dromlim Smash. Overwhelm spill strips Barriers from a neutral wall and can land on a back-row Bjorn. Barmund has its own Taunt/Barrier wall too (Vaultkeepers, Rock Bouncers, Skab's Shield). Jack keeps it close with earlier coins (Unity Unleashed). Vengeful Shakka (\"Kickstart: Steal Taunt from all enemy units.\") also strips every Vaultkeeper's Taunt, so Jack's attackers can hit Cheerer's Union (4/6) and Smash.",
+      "howToWin": [
+        "Win Group Stage rounds while Barmund is still on Tier 3 economy (its board is weak on turns 1-5): Honest Fellow, Soldout Recruit, Castigating Noble Goldens.",
+        "Race to Tier 5 with Unity Unleashed (plus the dealer spell Unyielding Helmet in Clan War prep runs / Gauntlet), and get Sovereign Shakka plus the Thrashing Death Metal Warhorse loop running before golden Union or Toastmaster land.",
+        "In the Final Stage run Vengeful Shakka. With their Taunt gone, random targeting can reach the back row once the front column falls. Use Getova Here when the Union and Smash sit behind Vaultkeepers.",
+        "Keep Deadly Joke in front with Taunt so AWOL Warcrier or Dromlim Smash kills it and is destroyed."
+      ],
+      "positioning": "Overwhelm spill hits a random enemy, so column shielding does not save the back row. Give Double-Trouble Bjorn extra HP with Reversing Squire, and spread Barriers so one spill doesn't strip your only protected unit.",
+      "threats": [
+        "Cheerer's Union",
+        "Toastmaster Thorim",
+        "AWOL Warcrier",
+        "Dromlim Smash",
+        "Grand Vaultkeeper",
+        "Skab's Shield"
+      ],
+      "tech": [
+        "Vengeful Shakka",
+        "Deadly Joke",
+        "Getova Here",
+        "Unity Unleashed",
+        "Unyielding Helmet (dealer spell: Clan War prep runs / Gauntlet only)",
+        "Reversing Squire"
+      ]
+    },
+    {
+      "opponent": "gorm",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Gorm's Survive engine makes huge per-unit DMG. Volley Yeti Huckster triggers every Survive at Kickstart and on Attack, and Rhino Ravager gives +6 DMG permanently per Survive ally. A Barrier answers that well: \"The first time this unit takes damage, ignore it\", whatever the size, so Shay the Warden's wall soaks Gorm's biggest early swings. Gorm's Frostbite cuts the other way. Eager Mountaineer and Hailwing Zenith (\"Frostbite 3 random enemy units and myself\") stop Jack's attackers from dealing damage until they attack or are damaged. If the Frostbite lands before Getova the Mighty's Kickstart, its \"Allies gain my DMG\" pulse gives nothing; the Kickstart order is not confirmed. Gorm's payoffs are fragile back-row bodies (Volley 8/4, Glacial Gains: Warcry 4/6). Getova Here swaps them into the front row, and Vengeful Shakka steals Cold as Ice Queen's Taunt. Rampaging Yeti on the Rocks gains Cleave on Survive, and Cleave pops Barriers on both neighbours of its target.",
+      "howToWin": [
+        "Get the Taunt + Barrier wall up before Gorm's Tier 4 Survive turn (turns 6-8): Honest Fellow, Charging Unity, then Shay the Warden.",
+        "Against the Survive line, play Getova Here so Volley Yeti Huckster and Rhino Ravager stand in the front row, where they die before many Attack-triggered Survive rounds.",
+        "Against the Freeze line, don't lean on Getova the Mighty alone. Spread stats over many attackers with Sovereign Shakka and Warhorses, so a few Frostbitten units don't zero your damage.",
+        "Use Vengeful Shakka to strip Cold as Ice Queen's Taunt so its Survive chain isn't fed by your attacks into it."
+      ],
+      "positioning": "Keep Rampaging Yeti's Cleave in mind: don't line up three Barrier pieces in one row with the fragile Bjorn or Shay in the middle. Bjorn goes in the back row behind a high-HP Taunt.",
+      "threats": [
+        "Volley Yeti Huckster",
+        "Rhino Ravager",
+        "Cold as Ice Queen",
+        "Hailwing Zenith",
+        "Glacial Gains: Warcry",
+        "Rampaging Yeti on the Rocks"
+      ],
+      "tech": [
+        "Shay the Warden",
+        "Getova Here",
+        "Vengeful Shakka",
+        "Sovereign Shakka",
+        "Charging Unity",
+        "Deadly Joke"
+      ]
+    },
+    {
+      "opponent": "saya",
+      "score": -1,
+      "verdict": "Unfavored",
+      "why": "Saya's summon storm grows PERMANENT stats even in fights it loses. Shuriken Savant: \"When a Ninja is summoned in combat, give allies +6/+6 permanently\". Nightclaw Posse: End Turn +8/+8 per Ninja summoned last combat. So Jack's tech units winning a single fight doesn't stop the snowball. Straw Hat Ronin (\"Ambush and Death: Deal 2 DMG to all enemies\") pops every Barrier on a neutral wall at once. It also kills 1-HP Doggos and units revived at 1 HP (Charging Unity, or the Clan War/Gauntlet dealer spell Cursed Heartstone). Rin Shadowstrike gives the back-right carry Stealth, so Jack's attackers cannot target it while a non-Stealth Ninja stands. Jack's tools still matter. Vengeful Shakka steals the printed Taunt of Kabukingpin and Nightclaw Posse at Kickstart. Taunt that Tempest Oni-chan gives to later summons arrives after the steal. Getova Here brings the back-row payoffs (Shuriken Savant 8/4, Iron-Grip Ambushido 5/4) forward. Saya is weak before Tier 4, which gives Jack a Group Stage window.",
+      "howToWin": [
+        "Take Group Stage wins on turns 1-6, before Shuriken Savant and Whirling Raijin, using economy-funded tempo (Unity Unleashed, Castigating Noble Goldens).",
+        "Don't build around one Barrier wall. Barriers die to Ronin's ping, so stack HP instead: Sovereign Shakka's End Turn +4/+4 per faction and Warhorse buffs.",
+        "Play Getova Here and Vengeful Shakka together (the Total Exposure pair) so your attackers hit Savant and Iron-Grip instead of Taunt chumps.",
+        "Win before turn 10. Every Ninja summon adds permanent stats to their board."
+      ],
+      "positioning": "Saya's summon damage and Ronin pings are random and board-wide, so spread value across slots. Keep Double-Trouble Bjorn's HP high (Reversing Squire). Don't rely on 1-HP Revive bodies as blockers.",
+      "threats": [
+        "Shuriken Savant",
+        "Straw Hat Ronin",
+        "Nightclaw Posse",
+        "Iron-Grip Ambushido",
+        "Rin Shadowstrike",
+        "Kunoichi Twinblade"
+      ],
+      "tech": [
+        "Vengeful Shakka",
+        "Getova Here",
+        "Sovereign Shakka",
+        "Reversing Squire",
+        "Deadly Joke",
+        "Unity Unleashed"
+      ]
+    },
+    {
+      "opponent": "tuck",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Both decks are late scalers. Tuck's Admiral Booty Bill gives \"+3/+3 permanently\" to all units per Plunder trigger in the Recruit Phase, which outscales neutral buffs late. But its engine sits on low-HP back-row units (Bill 4/7, Sun-Kissed Seraphine 7/9, Tsunami Titan 9/3), and Getova Here swaps them into the front row. Tuck's Bounty axis chews through a wide neutral wall. Bloodhound Bounty Hunter sets a Bounty \"the first time any enemy takes damage\", Cursed Bounty Board's Death sets 2 more, and Zahara Niceshot then deals its DMG \"to all enemies with a Bounty\". Seismic Titan splits its DMG across \"enemy units in the back row\", so Bjorn and Sovereign Shakka in slots 4-6 are not safe behind the column. Jack is a little faster on coins (Unity Unleashed from Tier 4, Ruh-Roh Dogsitter loops). Vengeful Shakka steals Cursed Bounty Board's Taunt.",
+      "howToWin": [
+        "Use the T1-T3 window, when Tuck's board is weak, to bank Group Stage points with Honest Fellow, Castigating Noble and Getova the Mighty.",
+        "Play Getova Here when Admiral Booty Bill and Sun-Kissed Seraphine sit in their back row: in the front row they die before many in-combat Treasures open.",
+        "Spread stats over many bodies (Sovereign Shakka, Warhorses) rather than one carry, because Zahara's area hit punishes a board where every unit carries a Bounty.",
+        "Keep Deadly Joke in front with Taunt for the Zahara or Titan attacker."
+      ],
+      "positioning": "Seismic Titan and Maelstrom Titan target the back row directly. Give Bjorn HP (Reversing Squire) or keep only sturdy units (Sovereign Shakka 10/7) in slots 4-6, and put the 2-HP Shay pieces in front where Taunt makes them die on purpose.",
+      "threats": [
+        "Admiral Booty Bill",
+        "Sun-Kissed Seraphine",
+        "Zahara Niceshot",
+        "Bloodhound Bounty Hunter",
+        "Seismic Titan",
+        "Cursed Bounty Board"
+      ],
+      "tech": [
+        "Getova Here",
+        "Vengeful Shakka",
+        "Deadly Joke",
+        "Sovereign Shakka",
+        "Reversing Squire",
+        "Unity Unleashed"
+      ]
+    },
+    {
+      "opponent": "brimlet",
+      "score": -1,
+      "verdict": "Unfavored",
+      "why": "Brimlet has the highest permanent ceiling in the game. Mild Gorgon Zola (\"When a unit is discarded, give your units +6/+6\") with Balrock the Fallen's End-Turn discards reaches +20/+20 to +50/+50 per turn late, beyond Sovereign Shakka's fixed rate. Its Lucifair slot answers Jack's single key pieces at Kickstart. Terrorizer Lucifair destroys a random enemy whatever its HP. Calculated Lucifair transforms an enemy into a Sturdy Mimic \"with the same stats and keywords\", so a transformed Double-Trouble Bjorn or Getova the Mighty becomes a Sturdy Mimic and its text is gone. Cleaving Cerberus's Cleave strips Barriers from adjacent wall pieces. Jack has several outs. Brimlet is slow before turns 7-8. Its combat-discard burst (Ankle-Breaker Bullish summons itself) needs free board slots. Deadly Joke punishes MVP Lucifair or Fangirl Gorgon Zola. Vengeful Shakka steals Maestro Soulflame's Taunt, so Maestro is not forced to die first and its Death discard comes later in the fight.",
+      "howToWin": [
+        "Bank Group Stage wins on turns 1-7 while Brimlet's T1-T4 board is fodder: Castigating Noble Goldens, Getova the Mighty, Honest Fellow.",
+        "Spread your value across several engines (Sovereign Shakka + Warhorses + Death doubling). A Lucifair destroy or transform hits one random unit, so one-carry boards lose the most.",
+        "Hold Deadly Joke in front with Taunt for MVP Lucifair or Fangirl Gorgon Zola, and use Vengeful Shakka to take Maestro Soulflame's Taunt.",
+        "Do not plan a long Final Stage: Gorgon Zola's per-discard rate outgrows yours every turn."
+      ],
+      "positioning": "Cleaving Cerberus hits a target's row neighbours, so separate Barrier pieces across rows. Brimlet's random destroy ignores position, so place by HP rather than hiding a single carry.",
+      "threats": [
+        "Mild Gorgon Zola",
+        "Terrorizer Lucifair",
+        "Calculated Lucifair",
+        "MVP Lucifair",
+        "Ankle-Breaker Bullish",
+        "Cleaving Cerberus"
+      ],
+      "tech": [
+        "Deadly Joke",
+        "Vengeful Shakka",
+        "Sovereign Shakka",
+        "Castigating Noble",
+        "Getova the Mighty",
+        "Unity Unleashed"
+      ]
+    },
+    {
+      "opponent": "mimi",
+      "score": -1,
+      "verdict": "Unfavored",
+      "why": "Mimi's payoffs scale permanently across the whole board: Wrenching Outmaneuver (+2/+2 to Gnomes per Module given), Watts the Freak (+3/+3 per Linked death) and Ho-Ho-Bro 9000 (Kickstart +10/+10 per MegaMod gained this game). Mimi's weaknesses are Cleave, Overwhelm and ability damage on 1-HP Linked tokens, Flying reach and Capture. A neutral-heavy board has none of those, apart from Swanky Couple's random roll. Link splits damage taken across Barrier/Revive tanks (Aegis Wall-o-matic: \"Link. Barrier. Revive.\"), so Jack's big single hits get soaked. Jack has two outs. Getova Here exposes the back-row ongoing payoffs (Wrenching Outmaneuver 6/5, Watts the Freak 6/2). Mimi puts little pressure on turns 1-4, so Jack's economy can bank Group Stage wins.",
+      "howToWin": [
+        "Use Mimi's slow turns 1-4 to win Group Stage rounds with economy-backed tempo, and reach Tier 5 first.",
+        "Play Getova Here so Wrenching Outmaneuver and Watts the Freak move into the front row. Killing them in combat stops that fight's Linked-death payouts.",
+        "Stack raw stats over keyword tricks: Sovereign Shakka every End Turn and Warhorse buffs, since Mimi's Bro Over 9000 Kickstart burst is combat-only and swingy.",
+        "Keep Deadly Joke for a Bro Over 9000 or Ho-Ho-Bro 9000 that kills it."
+      ],
+      "positioning": "Mimi's damage is mostly normal attacks plus Scuttler Death pings, so the standard layout holds: Taunt + Barrier front, Bjorn and Shakka behind sturdy columns.",
+      "threats": [
+        "Ho-Ho-Bro 9000",
+        "Wrenching Outmaneuver",
+        "Watts the Freak",
+        "Bro Over 9000",
+        "Aegis Wall-o-matic",
+        "Timely Deliverer"
+      ],
+      "tech": [
+        "Getova Here",
+        "Deadly Joke",
+        "Sovereign Shakka",
+        "Unity Unleashed",
+        "Shay the Warden",
+        "Castigating Noble"
+      ]
+    },
+    {
+      "opponent": "xochi",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Xochi scales late through sacrifice counters. Crimson Tonalli: \"Taunt. Kickstart: Give your units +10/+10 for each unit you sacrificed this game\". Its early bodies are only 2/3 to 4/3. Jack's tech covers several of its weak spots. Vengeful Shakka steals Crimson Tonalli's Taunt. Deadly Joke destroys a single Starbound Ruler carry. Getova Here exposes the back-row Floating Ghost Stepper (2/3) and Playday Oracle. Xochi's Blood Bond side line is weak into Taunt walls and Barrier. But by turns 8-10 Tonalli's Kickstart and the 15/15 to 25/25 Guardian/Paragon bodies outsize neutral stats. Even.",
+      "howToWin": [
+        "Punish Xochi's 2/3-4/3 early bodies: fight for Group Stage points from turn 2 with Honest Fellow, Getova the Mighty and Castigating Noble Goldens.",
+        "Count their sacrifices. Once Crimson Tonalli is printing +50/+50 or more at Kickstart, switch to answers: Vengeful Shakka for its Taunt, and Deadly Joke for Starbound Ruler.",
+        "Play Getova Here when Floating Ghost Stepper and Playday Oracle hide in the back row; their death in combat ends that fight's Ritual stat flow.",
+        "Keep your own per-turn growth (Sovereign Shakka, Thrashing Warhorses) running so the Final Stage is a race, not a wall test."
+      ],
+      "positioning": "Xochi's damage is mostly plain big bodies, so the column rule protects your back row well: put the highest-HP Taunt in front of Bjorn. Blood Bond spreads damage only on Xochi's side, so a wide neutral board loses little to it.",
+      "threats": [
+        "Crimson Tonalli",
+        "Starbound Ruler",
+        "Floating Ghost Stepper",
+        "Sunspear Guardian",
+        "Playday Oracle"
+      ],
+      "tech": [
+        "Vengeful Shakka",
+        "Deadly Joke",
+        "Getova Here",
+        "Sovereign Shakka",
+        "Shay the Warden",
+        "Castigating Noble"
+      ]
+    },
+    {
+      "opponent": "gulfang",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Gulfang's lean board puts everything on one or two giant carries (Lonewing Alpha: \"Dragon allies gain +3/+3 for each empty slot\"; Voltara the Cyclone), and Jack's Jokes punish that. Deadly Joke destroys the unit that killed it, and Plagiarized Joke summons an exact copy of its killer. Its combat-summon line wants \"They attack immediately\" swings to land, and a Taunt wall soaks them. On the other side, Gulfang brings the most splash in this matchup. Six Chaos versions with Cleave hit the target's row neighbours and strip a whole row of Barriers. Flying Menaces aim at the back row once Jack's Taunt units are gone. Maw versions Capture the enemy opposite at Kickstart (Roosted Maw: \"Hurt: Deal 50 DMG to the captured unit\"). Overcharged Voltara feast turns (+11/+11 per unit devoured this turn) outscale late. Even.",
+      "howToWin": [
+        "Against the lean-board line, keep Deadly Joke in front with Taunt (Proactive Battle Caster): the giant carry has to kill it and is destroyed for the fight.",
+        "Against the summon line, keep 2-3 Taunt units so the 'attack immediately' Dragons hit your wall, not Bjorn.",
+        "Place a sturdy, low-value unit opposite the enemy Maw so the Capture takes a body you don't need.",
+        "Get your Tier 5 spike before Overcharged Voltara feast turns start (turn 8+), using Unity Unleashed coins."
+      ],
+      "positioning": "Cleave hits row neighbours, so don't put three Barrier units in one row. Maw captures 'the enemy opposite', so put filler in the slot facing their Maw. Keep Bjorn behind a Taunt so the Flying Menaces must clear the Taunt first.",
+      "threats": [
+        "Overcharged Voltara",
+        "Funkadelic Noxious Drake",
+        "Rampant Chaos",
+        "Roosted Maw",
+        "Engulfing Menace",
+        "Lonewing Alpha"
+      ],
+      "tech": [
+        "Deadly Joke",
+        "Plagiarized Joke",
+        "Proactive Battle Caster",
+        "Shay the Warden",
+        "Vengeful Shakka",
+        "Unity Unleashed"
+      ]
+    },
+    {
+      "opponent": "mortimer",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "Mortimer attacks with 1-HP Cursed units that die right after attacking, and its own notes list enemy Barriers as a waste of those swings. With Shay the Warden every Taunt unit has a Barrier, so each Cursed attacker that hits it deals nothing and dies. Its Death still fires, but its damage is gone. Jack's tech hits Mortimer's other listed weak points. Getova Here swaps the rows of its back-row banks (Zombie Shelob Syphi pays \"units in my row\"). Vengeful Shakka steals the Taunt that is on the board at Kickstart (Masquerading Spiders, Hatchling-Phobia, Undead given Taunt by Review-Bombed Summoner), so Jack's attackers reach those banks. Units summoned later in the fight and given Taunt by Deathly Invoker are not affected. Deadly Joke answers a single big Doyenne Ghoulish or Shelob carry. Mortimer keeps it close with Ungoliant-Phobia (\"Cursed. Attack and Death: Deal 1 DMG to all units\"), which strips every Barrier for 1 DMG, and with Death recursion that doesn't depend on winning.",
+      "howToWin": [
+        "Build the Barrier wall (Honest Fellow, Charging Unity, Shay the Warden). Each Barrier absorbs a Cursed swing, so Mortimer's attacks trade 1-for-0.",
+        "When Ungoliant-Phobia is on their board, back the wall with HP (Sovereign Shakka End Turn stats, Warhorses), because its ping removes the Barriers before the real attacks.",
+        "Use Getova Here when Zombie Shelob Syphi or Doyenne Ghoulish sits in the back row, and Vengeful Shakka at Kickstart to strip their printed and Review-Bombed Taunt.",
+        "Keep Deadly Joke for the big carry, and spend Plagiarized Joke on copying their best attacker."
+      ],
+      "positioning": "Taunt + Barrier units in all three front slots, so every Cursed swing hits a Barrier first. Bjorn and Shakka go behind them. Mortimer has few back-row reach tools besides its pings.",
+      "threats": [
+        "Zombie Shelob Syphi",
+        "Ungoliant-Phobia",
+        "Madame Ghoulish",
+        "Doyenne Ghoulish",
+        "Deathly Invoker",
+        "Review-Bombed Summoner"
+      ],
+      "tech": [
+        "Shay the Warden",
+        "Honest Fellow",
+        "Getova Here",
+        "Vengeful Shakka",
+        "Deadly Joke",
+        "Charging Unity"
+      ]
+    },
+    {
+      "opponent": "fiddle",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "Fiddle's best engine, the Heckle storm, needs its Heckle units alive when enemies swing (Heckle: \"Before an enemy attacks X times, do something\"). Its own notes list row swaps and Barrier-heavy boards as counters, and a neutral-heavy board brings both. Getova Here swaps the back-row Heckle payoffs (Delirious Duo 3/8, Overhead Outrider) into the front row. Shay the Warden's Barriers ignore the first ping from each Trap and Dangler. The Poison Siphon side plan (Glowcap Cherisher gives an ally half the stats of a random enemy that received Poisoned) steals little when Sovereign Shakka spreads stats over every ally. Vengeful Shakka steals the printed Taunt of Fiddle's Shroomers and Sappers at Kickstart. Traps summoned later with Taunt keep it. Fiddle still scales through losses (Rampant-Ref Dodo: \"+8/+4 permanently\" per Heckle trigger), and Jack has no Cleave to clear Traps fast.",
+      "howToWin": [
+        "Don't let the game go long without your scaling: Fiddle grows from your own attacks, so get Sovereign Shakka and the Warhorse loop running by turn 9.",
+        "Play Getova Here in the Final Stage so Delirious Duo and Rampant-Ref Dodo sit in the front row and die early, ending that fight's Heckle payouts.",
+        "Spread stats evenly (Sovereign Shakka, Warhorses, Misadventurous Couple) so Glowcap Cherisher's Poison Siphon has no single fat target.",
+        "Use Vengeful Shakka to strip the Taunt Shroomers and Sappers so your attacks go to the Heckle payoffs."
+      ],
+      "positioning": "Put Barrier units in front to blank the Trap and Dangler pings. Keep Bjorn's HP high, because Frothing Guzzler's 2 DMG + Poisoned targets 'the strongest enemy', which can easily be the 12/4 Bjorn.",
+      "threats": [
+        "Delirious Duo",
+        "Rampant-Ref Dodo",
+        "Overhead Outrider",
+        "Glowcap Cherisher",
+        "Frothing Guzzler",
+        "Prize-Winning Shroomer"
+      ],
+      "tech": [
+        "Getova Here",
+        "Shay the Warden",
+        "Vengeful Shakka",
+        "Sovereign Shakka",
+        "Reversing Squire",
+        "Honest Fellow"
+      ]
+    },
+    {
+      "opponent": "elyra",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Elyra turns Focus Spell casts into permanent team-wide stats in the Recruit Phase. Harmonic Astrolabe: \"End Turn: Give your units +10/+10. Repeat for each unique Focus Spell you cast this turn.\" Jack's fixed per-turn buffs don't keep up with that late. Its single-carry line (Starbound Zephyr's Focus recast 3 times by Recursive Fizzlewick) is what Deadly Joke and Plagiarized Joke punish. Its Taunts (Archmagus Fizzlewick, Monolithic Talos, Binder Ambrose) can be stolen by Vengeful Shakka. Elyra's Piercing attackers (Moonlit Strix, Titanic Talos) deal damage \"to enemies in its target's column\", so a hit on a front-row Taunt also hits the Bjorn or Shakka behind it. Column shielding does not protect Jack's back row here. Elyra is weak before Tier 4, which is Jack's window. Even.",
+      "howToWin": [
+        "Win Group Stage rounds before Harmonic Astrolabe (Tier 4, turns 6-7) with economy-backed tempo.",
+        "Against the Zephyr/Fizzlewick single carry, keep Deadly Joke in front with Taunt: the carry has to kill it to get through and is destroyed.",
+        "Use Vengeful Shakka on their Taunt Talos/Fizzlewick, and Getova Here to bring Spellweaver Beatrix (4/4) and other low-HP back-row payoffs forward.",
+        "Elyra's 'until next turn' buffs are combat-only. Your Sovereign Shakka and Warhorse stats are permanent, so keep them stacking."
+      ],
+      "positioning": "Against Piercing, don't put Bjorn or Shakka directly behind a Taunt unit, because Taunt draws the Piercer's hit into that column. Put them behind non-Taunt filler.",
+      "threats": [
+        "Harmonic Astrolabe",
+        "Starbound Zephyr",
+        "Recursive Fizzlewick",
+        "Spellweaver Beatrix",
+        "Moonlit Strix",
+        "Titanic Talos"
+      ],
+      "tech": [
+        "Deadly Joke",
+        "Plagiarized Joke",
+        "Vengeful Shakka",
+        "Getova Here",
+        "Sovereign Shakka",
+        "Unity Unleashed"
+      ]
+    }
+  ],
+  "pairings": [
+    {
+      "partner": "mortimer",
+      "rating": "S",
+      "why": "Mortimer's whole engine is Death triggers (Cursed units die right after attacking), and Jack owns the Death multipliers: Double-Trouble Bjorn doubles every one of your Death abilities in combat, whatever the faction. Mortimer also brings the Death-paying hero Viktor Soul and the Dec Tier 4 relic Voidbound Blade, which fires a Death at Kickstart.",
+      "crossCombos": [
+        {
+          "name": "Ghoulish Double Funeral",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Double-Trouble Bjorn"
+            },
+            {
+              "type": "unit",
+              "name": "Madame Ghoulish"
+            },
+            {
+              "type": "unit",
+              "name": "Infesting Spider Mama"
+            },
+            {
+              "type": "hero",
+              "name": "Viktor Soul"
+            }
+          ],
+          "howItWorks": [
+            "Double-Trouble Bjorn: \"Ongoing: Your Death abilities trigger twice in combat. (5 left!)\" This covers Mortimer units, not just Neutrals.",
+            "Madame Ghoulish is Cursed, so it dies right after its own attack. \"Death: Give your Undead +10/+10 everywhere, then summon an exact copy of me without this Death ability\" fires twice: +20/+20 to your Undead everywhere, plus two copy summons if there is space. The buff is Undead-only, so Bjorn and other Neutrals get nothing from it.",
+            "Infesting Spider Mama: \"Death: Summon 8 Cursed Spiders\" fires twice, but only free slots get filled, so start the fight with empty slots.",
+            "Viktor Soul (Mortimer hero): \"After an ally's Death ability triggers, give your units +1 DMG permanently. (6 left!)\" Each doubled trigger is a Death ability triggering, so this guide expects 2 charges per doubled Death (not confirmed on a card). 'Your units' includes the Neutrals."
+          ]
+        },
+        {
+          "name": "Voidbound Payday",
+          "pieces": [
+            {
+              "type": "relic",
+              "name": "Voidbound Blade",
+              "id": "Relic_S8_5"
+            },
+            {
+              "type": "unit",
+              "name": "Death Metal Pays"
+            },
+            {
+              "type": "unit",
+              "name": "Double-Trouble Bjorn"
+            },
+            {
+              "type": "unit",
+              "name": "Warhorse"
+            }
+          ],
+          "howItWorks": [
+            "Voidbound Blade (Mortimer Tier 4 relic, Dec rotation at its Epic level 5, Relic_S8_5_lvl5): \"Kickstart: Trigger the Death ability of a random ally.\"",
+            "Kickstart is in combat, so Double-Trouble Bjorn doubles it. With Death Metal Pays as the only Death unit, \"Death: Get a Warhorse that sells for 4 coins\" fires twice before anyone dies, and again when Pays really dies, while Bjorn's 5 charges last.",
+            "Next turn play each Warhorse (\"Give an ally of each faction and a different Neutral unit +4/+4\"), then sell it for 4 Coins. The hand holds 6 cards, so start combat with free hand space.",
+            "Mortimer's Cursed Undead also have Death abilities and make the random pick less reliable. Run this with few Death units on the board."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "gulfang",
+      "rating": "A",
+      "why": "Gulfang's combat-summon line is built from Death summoners (Funkadelic Noxious Drake, Lonewing Huffer), so Double-Trouble Bjorn doubles them, and High-Pitch Sore Loser turns every extra Dragon summon into permanent stats for ALL allies. Jack's free tokens are also devour fodder for the shop-devour line. Avoid the Gulfang hero Thickskin Milos in this pairing: \"Kickstart: Transform ally Neutrals to units of the same Tier from your most common faction\" deletes your Jack pieces each fight.",
+      "crossCombos": [
+        {
+          "name": "Funkadelic Encore",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Double-Trouble Bjorn"
+            },
+            {
+              "type": "unit",
+              "name": "Funkadelic Noxious Drake"
+            },
+            {
+              "type": "unit",
+              "name": "High-Pitch Sore Loser"
+            },
+            {
+              "type": "unit",
+              "name": "Bonzo Guardian"
+            }
+          ],
+          "howItWorks": [
+            "Funkadelic Noxious Drake: \"Death: Summon 3 different Dragons with a Death ability. They attack immediately.\" With Double-Trouble Bjorn it fires twice: up to 6 Dragons, limited by free slots.",
+            "The summoned Dragons have Death abilities too, so their deaths are doubled while Bjorn's \"(5 left!)\" charges last.",
+            "Bonzo Guardian: \"When a Dragon ally is summoned in combat, give it +10 DMG\" applies to every summon.",
+            "High-Pitch Sore Loser: \"End Turn: Give your allies +4/+4 for each Dragon summoned last combat.\" That is a Recruit-phase End Turn, so the stats are permanent and land on your Neutral allies too."
+          ]
+        },
+        {
+          "name": "Doggo Feast",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Questing Dogsitter"
+            },
+            {
+              "type": "unit",
+              "name": "Hatchling Doubler"
+            },
+            {
+              "type": "unit",
+              "name": "Guardian Subjugator"
+            },
+            {
+              "type": "unit",
+              "name": "Overcharged Voltara"
+            },
+            {
+              "type": "keyword",
+              "name": "Devour"
+            }
+          ],
+          "howItWorks": [
+            "Questing Dogsitter: \"Play: Get a Triggered Doggo.\" One Tier 1 buy gives two bodies.",
+            "Play the Doggo, then Hatchling Doubler: \"Play: Devour an ally. If it was a Dragon, get 2 Coin Spells.\" The Doggo is not a Dragon (no Coin Spells), but it is an ally devoured.",
+            "Guardian Subjugator: \"Ongoing: When an ally is devoured, give your Dragons +7/+7.\" Overcharged Voltara: \"End Turn: Give your units +11/+11 for each unit devoured this turn.\" One Doggo = +7/+7 to Dragons and +11/+11 to all units at End Turn.",
+            "Counters that say 'Dragon devoured' (for example Hatchling's Coin Spells) do not count Doggos. Only 'ally' and 'unit' counters do."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "mimi",
+      "rating": "A",
+      "why": "Mimi's link/death swarm pays on Gnome deaths (Timely Deliverer, Botsitter Legion), which Double-Trouble Bjorn doubles. Mimi's hero Matriarch Xipetzin turns every Neutral you sell into stats for your main faction everywhere, which suits Jack's Warhorse and Doggo sell loops. Caveat: Mimi's payoffs are Gnome-only, so keep the Neutral count low (Bjorn plus 1-2 support pieces).",
+      "crossCombos": [
+        {
+          "name": "Deliverer Double",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Double-Trouble Bjorn"
+            },
+            {
+              "type": "unit",
+              "name": "Timely Deliverer"
+            },
+            {
+              "type": "unit",
+              "name": "Botsitter Legion"
+            },
+            {
+              "type": "unit",
+              "name": "Buddy Bot"
+            }
+          ],
+          "howItWorks": [
+            "Timely Deliverer: \"Death: Give your Gnomes +2/+2 permanently. Repeat for each Gnome ally on the board.\" Bjorn makes it fire twice. Bjorn is a Neutral and does not count as a Gnome ally for the repeat.",
+            "Botsitter Legion: \"Death: Give your Gnomes +5 DMG and summon 3 Buddy Bots when you have space\" fires twice: +10 DMG to Gnomes, and up to 6 Buddy Bots if there is space.",
+            "Buddy Bot: \"Link. Death: Give your units +2 DMG.\" 'Your units' includes the Neutrals, and its Death is doubled too while Bjorn's 5 charges last.",
+            "Put Timely Deliverer and Botsitter Legion in early-dying slots so they use Bjorn's charges before cheap tokens do."
+          ]
+        },
+        {
+          "name": "Matriarch Stampede",
+          "pieces": [
+            {
+              "type": "hero",
+              "name": "Matriarch Xipetzin"
+            },
+            {
+              "type": "unit",
+              "name": "Thrashing Death Metal"
+            },
+            {
+              "type": "unit",
+              "name": "Warhorse"
+            },
+            {
+              "type": "unit",
+              "name": "Ruh-Roh Dogsitter"
+            }
+          ],
+          "howItWorks": [
+            "Matriarch Xipetzin (Mimi hero): \"When you sell a Neutral, give units of your most common faction stats equal to its Tier everywhere.\"",
+            "Selling Thrashing Death Metal (Tier 5 Neutral) gives +5/+5 to your Gnomes everywhere, and gets a Warhorse per faction on board.",
+            "Play each Warhorse (Tier 3 Neutral) for its +4/+4 to an ally of each faction and a different Neutral, then sell it for another +3/+3 to Gnomes everywhere.",
+            "Ruh-Roh Dogsitter's Triggered Doggo (Tier 1 Neutral) adds +1/+1 per sale early. Gnome must stay your most common faction, or the buff goes to the wrong units."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "tuck",
+      "rating": "A",
+      "why": "Tuck has payoffs for having a Golden unit on the board (the hero Frostgild, Venture Penny, Lavish Turncoat). Jack's Castigating Noble makes a permanent Golden at Tier 3, and Not-Yet-Adventurous Couple makes another. Jack's Charging Unity also gives Tuck's fragile back-row engine (Admiral Booty Bill 4/7) a second life.",
+      "crossCombos": [
+        {
+          "name": "Golden Treasury",
+          "pieces": [
+            {
+              "type": "hero",
+              "name": "Frostgild"
+            },
+            {
+              "type": "unit",
+              "name": "Castigating Noble"
+            },
+            {
+              "type": "unit",
+              "name": "Venture Penny"
+            },
+            {
+              "type": "unit",
+              "name": "Lavish Turncoat"
+            },
+            {
+              "type": "unit",
+              "name": "Not-Yet-Adventurous Couple"
+            }
+          ],
+          "howItWorks": [
+            "Castigating Noble: \"Play: Make a random Tier 1-3 ally Golden.\" Permanent, unlike Jabbing Noble. Leave only the Tier 1-3 unit you want upgraded on the board (Venture Penny is Tier 2).",
+            "Frostgild (Tuck hero): \"End Turn: Give your ally units +6/+6 if you have a Golden unit on the board.\" That is every ally of every faction, every turn, from about turn 5.",
+            "Venture Penny: \"End Turn: Give me and an ally +2/+2. Repeat for every Golden unit on the board.\" Lavish Turncoat: \"Start Turn and Play: Open a Treasure. Repeat for each Golden ally.\" Each extra Golden adds a repeat.",
+            "Not-Yet-Adventurous Couple: \"Capture a different unit. After (3) turns, remove myself to summon a Golden copy of it\". A second Golden for the repeat counters."
+          ]
+        },
+        {
+          "name": "Bill's Second Life",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Charging Unity"
+            },
+            {
+              "type": "unit",
+              "name": "Admiral Booty Bill"
+            },
+            {
+              "type": "keyword",
+              "name": "Revive"
+            }
+          ],
+          "howItWorks": [
+            "Charging Unity: \"Taunt. Kickstart: Give the ally to my left Revive.\" Put Admiral Booty Bill directly to its left.",
+            "Admiral Booty Bill: \"Ongoing: When an ally's Plunder ability is triggered, give your units +3/+3 permanently.\" It only pays while it is on the board, so a 4/7 body dying early stops in-combat Plunder payouts (the Baewatch axis).",
+            "Revive: \"Resurrects with 1 HP the first time it dies.\" Bill comes back and keeps paying for the rest of the fight. Charging Unity's Taunt also draws attacks away from it."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "barmund",
+      "rating": "A",
+      "why": "Barmund has the two best heroes for Jack's sell engine (Guy Dunyen fires a Sell ability every Start Turn) and a Dec relic, Goldstem, that turns every sale into Brews for Cheers payoffs. Its Taunt tanks also take Shay the Warden's Barrier.",
+      "crossCombos": [
+        {
+          "name": "Guy's Daily Stampede",
+          "pieces": [
+            {
+              "type": "hero",
+              "name": "Guy Dunyen"
+            },
+            {
+              "type": "unit",
+              "name": "Thrashing Death Metal"
+            },
+            {
+              "type": "unit",
+              "name": "Warhorse"
+            },
+            {
+              "type": "unit",
+              "name": "Soldout Recruit"
+            }
+          ],
+          "howItWorks": [
+            "Guy Dunyen (Barmund hero): \"Start Turn: Trigger a Sell ability. If there's none, get a Coin spell.\"",
+            "Keep Thrashing Death Metal on the board as your only unit with a Sell ability. Its \"Sell: Get a Warhorse for each different faction on your board\" fires every Start Turn without selling it.",
+            "Play each Warhorse (+4/+4 to an ally of each faction and a different Neutral), then sell it. Soldout Recruit: \"Ongoing: When you sell a unit, give allies +1/+1.\"",
+            "Which Sell ability Guy picks when several are on the board is not stated, so keep Shoplifting Gold Digger and other Sell units in hand or sold."
+          ]
+        },
+        {
+          "name": "Goldstem Horse Sale",
+          "pieces": [
+            {
+              "type": "relic",
+              "name": "Goldstem",
+              "id": "Relic_33"
+            },
+            {
+              "type": "unit",
+              "name": "Thrashing Death Metal"
+            },
+            {
+              "type": "unit",
+              "name": "Warhorse"
+            },
+            {
+              "type": "unit",
+              "name": "Dromlim Smash"
+            },
+            {
+              "type": "unit",
+              "name": "Cheerer's Union"
+            },
+            {
+              "type": "keyword",
+              "name": "Brew"
+            }
+          ],
+          "howItWorks": [
+            "Goldstem (Barmund Tier 3 relic, Dec rotation at level 5): \"When you sell a unit, get 3 Brews. (5 left!)\"",
+            "Sell Thrashing Death Metal and then its Warhorses (after playing them): each sale is 3 Brews, so one cycle with 3 factions is 4 sales = 12 Brews out of the 5 uses.",
+            "Play each Brew (\"Give a unit +1/+1\") on Dromlim Smash. Its \"Cheers: Give allies +3/+3\" fires, and Cheerer's Union (\"When you trigger a Cheers ability, give your units +5/+5\") adds +5/+5 to the board per Brew.",
+            "The hand holds 6 cards and overflow is destroyed. Alternate: sell one unit, play its 3 Brews, then sell the next."
+          ]
+        },
+        {
+          "name": "Barriered Vault",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Shay the Warden"
+            },
+            {
+              "type": "unit",
+              "name": "Grand Vaultkeeper"
+            },
+            {
+              "type": "unit",
+              "name": "Guarded Rock Bouncer"
+            },
+            {
+              "type": "keyword",
+              "name": "Barrier"
+            }
+          ],
+          "howItWorks": [
+            "Shay the Warden: \"Taunt. Kickstart: Give Barrier to your units with Taunt.\" Grand Vaultkeeper (\"Taunt. End Turn: Give a Brew to your units.\") gets a Barrier every fight.",
+            "Guarded Rock Bouncer: \"Barrier. Ongoing: When a Barrier breaks, gain +1/+1 permanently.\" The text does not limit it to its own Barrier, so each Warden Barrier that breaks should also grow it.",
+            "The result is a Taunt wall that absorbs one free hit per Taunt unit while Barmund's Recruit-phase Brew engine keeps running."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "fiddle",
+      "rating": "A",
+      "why": "Fiddle's trap wall and Requiem lines are Goblin Death summons and Death damage, which Double-Trouble Bjorn doubles. Fiddle's Dec Tier 5 relic Naughty Spanker destroys and re-summons your front-left unit at Kickstart, which fires a Jack Death payoff before the fight starts.",
+      "crossCombos": [
+        {
+          "name": "Trap Factory x2",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Double-Trouble Bjorn"
+            },
+            {
+              "type": "unit",
+              "name": "Scheming Scavenger"
+            },
+            {
+              "type": "unit",
+              "name": "Prize-Winning Shroomer"
+            },
+            {
+              "type": "unit",
+              "name": "Tumbler Trap"
+            }
+          ],
+          "howItWorks": [
+            "Scheming Scavenger: \"Death: Summon 2 Tumbler Traps and give them +3 DMG.\" With Bjorn it fires twice: 4 Traps if there is space.",
+            "Tumbler Trap: \"Death: Deal 2 DMG to an enemy and improve this by 2 DMG everywhere.\" Its Death is doubled as well, so each Trap pings twice and improves twice.",
+            "Prize-Winning Shroomer: \"Taunt. Death: Summon a Toxic Trap, then give it Taunt and half my DMG\" makes 2 Taunt Toxic Traps.",
+            "Bjorn only doubles 5 triggers (\"(5 left!)\"), and early Trap deaths use them up. Golden Bjorn makes it three times."
+          ]
+        },
+        {
+          "name": "Spanked Everlight",
+          "pieces": [
+            {
+              "type": "relic",
+              "name": "Naughty Spanker",
+              "id": "Relic_SK_4_4"
+            },
+            {
+              "type": "unit",
+              "name": "Shay Everlight"
+            },
+            {
+              "type": "unit",
+              "name": "Double-Trouble Bjorn"
+            }
+          ],
+          "howItWorks": [
+            "Naughty Spanker (Fiddle Tier 5 relic, Dec rotation): \"Kickstart: Destroy your front left unit and summon a copy of it when you have space.\"",
+            "Put Shay Everlight in slot 1. It is destroyed at Kickstart, and \"Death: Give allies a random keyword\" fires twice with Bjorn because Kickstart is in combat.",
+            "The copy comes back with Taunt and the same Death ability, so it can die again later in the fight (Bjorn charges permitting).",
+            "Keep a slot free, because the copy needs space."
+          ]
+        }
+      ]
+    }
+  ]
+}

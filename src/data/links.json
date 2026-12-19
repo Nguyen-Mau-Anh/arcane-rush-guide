@@ -1,0 +1,106 @@
+{
+ "game": {
+  "name": "ARCANE RUSH: Auto Battler",
+  "aliases": [
+   "Arcane Rush: Battlegrounds",
+   "Arcane Rush"
+  ],
+  "developer": "Gear Games",
+  "steamAppId": 3039040,
+  "iosAppId": "id6448436365",
+  "androidPackage": "com.alleylabs.battlegrounds"
+ },
+ "official": [
+  {
+   "name": "Official Wiki",
+   "url": "https://wiki.arcanerush.geargames.com"
+  },
+  {
+   "name": "Club Shop",
+   "url": "https://shop.arcanerush.geargames.com/",
+   "icon": "/img/icons/Club_coin_icon.webp"
+  },
+  {
+   "name": "Support email",
+   "url": "mailto:support@geargames.com"
+  },
+  {
+   "name": "Contact form (wiki)",
+   "url": "https://wiki.arcanerush.geargames.com/about/contact-us"
+  },
+  {
+   "name": "Code of Conduct (wiki)",
+   "url": "https://wiki.arcanerush.geargames.com/about/code-of-conduct"
+  },
+  {
+   "name": "Terms of Service",
+   "url": "https://geargames.com/termsofservice"
+  }
+ ],
+ "stores": [
+  {
+   "platform": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.alleylabs.battlegrounds&hl=en",
+   "badge": "/img/button/btn_Google.webp"
+  },
+  {
+   "platform": "App Store",
+   "url": "https://apps.apple.com/vn/app/arcane-rush-battlegrounds/id6448436365?l=en",
+   "badge": "/img/button/btn_Apple.webp"
+  },
+  {
+   "platform": "Steam",
+   "url": "https://store.steampowered.com/app/3039040/Arcane_Rush/",
+   "badge": "/img/button/btn_Steam.webp"
+  }
+ ],
+ "social": [
+  {
+   "name": "X",
+   "url": "https://x.com/ArcaneRushh",
+   "icon": "/img/icons/icon_X.webp"
+  },
+  {
+   "name": "Discord",
+   "url": "https://discord.gg/sbDXPEhUE4",
+   "icon": "/img/icons/icon_disc.webp"
+  },
+  {
+   "name": "Facebook",
+   "url": "https://www.facebook.com/arcanerush.battlegrounds",
+   "icon": "/img/icons/icon_fb.webp"
+  },
+  {
+   "name": "Reddit",
+   "url": "https://www.reddit.com/r/ArcaneRushBG/",
+   "icon": "/img/icons/icon_reddit.webp"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://www.youtube.com/@ArcaneRushOfficial",
+   "icon": "/img/icons/icon_youtube.webp"
+  }
+ ],
+ "discord": {
+  "invite": "https://discord.gg/sbDXPEhUE4",
+  "alt": "https://discord.com/invite/sbDXPEhUE4"
+ },
+ "forms": [
+  {
+   "name": "Wiki 'APPLY NOW' form",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSerWBiaH4jszTLJwtyRrJRfoQFZfa_0OutRBAH0O2NxvlYnvg/viewform?usp=header",
+   "description": "Google Form linked from the official wiki home banner, captioned 'To better support you and your community!'. Its exact purpose is not stated on the wiki."
+  }
+ ],
+ "community": [
+  {
+   "name": "Arcane Rushed (community planner)",
+   "url": "https://arcanerushed.app",
+   "note": "Fan tool; source of card effect text and community tiers."
+  },
+  {
+   "name": "Arcane Rush Book (community)",
+   "url": "https://arcanerushbook.vercel.app"
+  }
+ ]
+}

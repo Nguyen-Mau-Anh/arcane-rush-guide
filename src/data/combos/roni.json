@@ -1,0 +1,4038 @@
+{
+ "dealer": "roni",
+ "faction": "Elf",
+ "asOfSeason": 9,
+ "summary": "Roni (Elf) wins in the Recruit Phase by playing many units in the right order. Combo units fire on every play of their Tier or higher, Unifying Swordmaster forces every Combo at once, and self-returning units (Willows, Weavers, Archmage Caedrel, Recaller Lyrielle, Echo Weaver's Recalls) give free replays each turn. Its three scaling axes are Combo counters (Triumphant/Recurring Archivist, Faelan Twinspell), Elves-played counters (Chaining Archivist, Resplendant Weaver) and 'this game' shop buffs (Flexing Archivist, Melody the Scion), with Windstrike Grandmaster's Multistrike row as the tempo plan.",
+ "triggers": [
+  {
+   "trigger": "Combo",
+   "enablers": [
+    "Unifying Swordmaster",
+    "Resonant Stag",
+    "Gladewood Tactician",
+    "Elusive Caedrel",
+    "Echo Weaver",
+    "Spell Weaver",
+    "Recaller Lyrielle",
+    "Wistful Willow",
+    "Archmage Caedrel",
+    "Triggered Squire",
+    "Spyglass",
+    "Overseer Shakka",
+    "Death Metal",
+    "Recalling Everglow"
+   ],
+   "payoffs": [
+    "Faelan Twinspell",
+    "Glorious Enchanter",
+    "Master Tactician",
+    "Selfless Tactician",
+    "Pensive Tactician",
+    "Parched Deer",
+    "Deerest",
+    "Deer Sir",
+    "Deer Friend",
+    "Lyrielle the Spark",
+    "Lyrielle Thunderbloom",
+    "Enchanter",
+    "Adept Enchanter",
+    "Master Enchanter",
+    "Refreshing Alchemist",
+    "Aerial Alchemist",
+    "Valiant Swordmaster",
+    "Swordmaster Vanguard",
+    "Flowing Everglow",
+    "Extended Everglow",
+    "Melody the Scion",
+    "Aeris Rainsplitter",
+    "Aeris Stormsplitter",
+    "Faelan the Versatile",
+    "Faelan Bramblebound",
+    "Faelan the Gilded",
+    "Elusive Caedrel",
+    "Flexing Archivist"
+   ],
+   "notes": "Combo = 'Something happens when you play a unit at least my Tier.' Any faction's unit counts (community-confirmed); spells do not (they are not units). Low-Tier Combo units fire on almost every play; Tier 5 Combo units (Faelan Twinspell, Resonant Stag, Elusive Caedrel, Flexing Archivist) only fire on Tier 5 plays - or when Unifying Swordmaster / Resonant Stag / Gladewood Tactician force them. Unifying's own Tier 4 play also fires Tier 1-4 Combos naturally. Dealer spells in this row (Spyglass) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Combo triggered (counters)",
+   "enablers": [
+    "Unifying Swordmaster",
+    "Resonant Stag",
+    "Gladewood Tactician",
+    "Parched Deer"
+   ],
+   "payoffs": [
+    "Triumphant Archivist",
+    "Recurring Archivist",
+    "Senior Archivist",
+    "Form-Check Archivist",
+    "Flexing Archivist",
+    "Lyrielle Stormbolt",
+    "Swordmaster Vanguard",
+    "Everglow Guardian",
+    "Arcane Plum"
+   ],
+   "notes": "'This game' counts every Combo of the run (Triumphant: +12/+12 per Combo at each Kickstart). 'This turn' counts only the current phase (official) - Recurring/Senior Archivist count the Recruit Phase they End in; Everglow Guardian's combat Death sees 0 unless the dealer spell Triggered Demise (Clan War prep runs / Gauntlet only) fires it in Recruit."
+  },
+  {
+   "trigger": "Play",
+   "enablers": [
+    "Triggered Squire",
+    "Forceful Replay",
+    "Recaller Lyrielle",
+    "Blissful Soulseeker",
+    "Recalling Everglow",
+    "Echo Weaver",
+    "Rebounding Trinket",
+    "Elara Gladewood",
+    "Lifesprig",
+    "Death Metal"
+   ],
+   "payoffs": [
+    "Unifying Swordmaster",
+    "Chaining Archivist",
+    "Spell Weaver",
+    "Melody the Scion",
+    "Master Enchanter",
+    "Everglow Sentry",
+    "Everglow Protector",
+    "Everglow Radiant",
+    "Greater Soulseeker",
+    "Primed Soulseeker",
+    "Parting Soulseeker",
+    "Soulseeker",
+    "Wistful Willow",
+    "Willow Sprout",
+    "Willow Bud",
+    "Willow",
+    "Forlorn Scout",
+    "Belated Scout",
+    "Sylvan Scout",
+    "Gladewood Tactician",
+    "Windstrike Boon",
+    "Jubilant Alchemist",
+    "Curious Alchemist",
+    "Charming Alchemist",
+    "Alchemist",
+    "Stag",
+    "Stag Guardian",
+    "Deer Leader Stag",
+    "Gain-Train Faelan",
+    "Faekin Ambassador"
+   ],
+   "notes": "Play fires when the card is played from hand - every replay of a returned unit fires it again, at 0 coins. Dealer spells in this row (Forceful Replay, Rebounding Trinket) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Start Turn (return to hand)",
+   "enablers": [
+    "Evergleam"
+   ],
+   "payoffs": [
+    "Wistful Willow",
+    "Willow",
+    "Willow Bud",
+    "Willow Sprout",
+    "Recaller Lyrielle",
+    "Spell Weaver",
+    "Fortifying Weaver",
+    "Resplendant Weaver",
+    "Echo Weaver",
+    "Archmage Caedrel",
+    "Apprentice Melody",
+    "Blooming Melody",
+    "Enchantress Melody",
+    "Extended Everglow",
+    "Verdant Hand",
+    "Lyra Fawnwood",
+    "Lena Mystwood",
+    "Alanara Whisperwind"
+   ],
+   "notes": "Roni's 'max profit' core: units that return to hand at Start Turn are free plays every turn (Play, Combo and 'Elves played' all fire again). Echo Weaver makes Recall spells instead. Keep hand space: 6 cards, overflow destroyed. Dealer spells in this row (Evergleam) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "End Turn",
+   "enablers": [
+    "Wistful Willow",
+    "Spell Weaver",
+    "Archmage Caedrel",
+    "Resplendant Weaver",
+    "Recaller Lyrielle",
+    "Unifying Swordmaster"
+   ],
+   "payoffs": [
+    "Resplendant Weaver",
+    "Fortifying Weaver",
+    "Archmage Caedrel",
+    "Caedrel the Wise",
+    "Archivist",
+    "Senior Archivist",
+    "Recurring Archivist",
+    "Stoic Aeris",
+    "Windstrike Pupil",
+    "Windstrike Adept",
+    "Windstrike Expert",
+    "Aerobic Soulseeker",
+    "Siestra",
+    "Elandor Mirkwood",
+    "Elyssa",
+    "Overseer Shakka"
+   ],
+   "notes": "End Turn payoffs count Elves/units played or Combos triggered this turn; Recruit-phase gains are permanent."
+  },
+  {
+   "trigger": "Elf played (Ongoing)",
+   "enablers": [
+    "Wistful Willow",
+    "Spell Weaver",
+    "Archmage Caedrel",
+    "Recaller Lyrielle",
+    "Enchantress Melody",
+    "Everglow Radiant"
+   ],
+   "payoffs": [
+    "Lyrielle",
+    "Swordmaster",
+    "Aeris",
+    "Initiate Enchanter",
+    "Tactician",
+    "Caedrel",
+    "Chaining Archivist"
+   ],
+   "notes": "Only Elves count - Jingle Jack and partner-faction units do not. Caedrel 'When you Play an Elf, gain +3/+3'; Swordmaster 'give your Elves +2 DMG' per Elf played."
+  },
+  {
+   "trigger": "Units played (any faction)",
+   "enablers": [
+    "Ruh-Roh Dogsitter",
+    "Questing Dogsitter",
+    "Heavy Death Metal",
+    "Wistful Willow",
+    "Death Metal"
+   ],
+   "payoffs": [
+    "Archmage Caedrel",
+    "Caedrel the Wise",
+    "Gravemist Lana",
+    "Lifeforce Seeker",
+    "Moon Dew"
+   ],
+   "notes": "These count any unit, so Neutral token makers add to them."
+  },
+  {
+   "trigger": "Sell",
+   "enablers": [
+    "Frost Purse",
+    "Hustling Coinflipper",
+    "Vial of Wonders",
+    "The Blind Oracle"
+   ],
+   "payoffs": [
+    "Master Tactician",
+    "Selfless Tactician",
+    "Blissful Soulseeker",
+    "Primed Soulseeker",
+    "Parting Soulseeker",
+    "Everglow Protector",
+    "Recalling Everglow",
+    "Superman Caedrel",
+    "Muscle-Up Caedrel",
+    "Exuberant Willow",
+    "Tripling Weaver",
+    "Gilded Gifter"
+   ],
+   "notes": "Sell = +1 coin plus the effect. Tacticians dump their grown stats onto an Elf; Blissful Soulseeker and Recalling Everglow return a unit for a replay; Superman/Muscle-Up Caedrel are free 3-Elf refreshes. Dealer spells in this row (Frost Purse) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Shop buff (units in the Shop)",
+   "enablers": [
+    "Flexing Archivist",
+    "Form-Check Archivist",
+    "Melody the Scion",
+    "Master Enchanter",
+    "Flowing Everglow",
+    "Extended Everglow",
+    "Aerobic Soulseeker",
+    "Rancorous Swordmaster",
+    "Windstrike Boon",
+    "Parched Deer",
+    "Deerest",
+    "Deer Sir",
+    "Alanara Whisperwind",
+    "Earnest Squire",
+    "Emerald Saber"
+   ],
+   "payoffs": [
+    "Superman Caedrel",
+    "Muscle-Up Caedrel",
+    "Sylvan Scout",
+    "Emerald Charm",
+    "Aerial Alchemist",
+    "Calypso Fortuna"
+   ],
+   "notes": "'This game' buffs apply to every later shop unit; 'this turn' / 'until next turn' must be bought now (freeze). Most Roni shop buffs name Elves only - Aerial Alchemist turns a non-Elf into an Elf."
+  },
+  {
+   "trigger": "Kickstart",
+   "enablers": [
+    "Cool Boots",
+    "Temporal Catalyst"
+   ],
+   "payoffs": [
+    "Windstrike Grandmaster",
+    "Triumphant Archivist",
+    "Poised Stag",
+    "Enthusiastic Archer",
+    "Oakheart",
+    "Faelan the Apprentice",
+    "Faelan the Versatile",
+    "Faelan Bramblebound",
+    "Faelan the Gilded",
+    "Kaeltharion",
+    "Nayana Shadowtree",
+    "Valendra Silverleaf",
+    "Winged Blade"
+   ],
+   "notes": "Kickstart = start of combat; its gains are combat-only (official) unless the text says permanently. Triumphant Archivist recalculates every combat from the 'this game' Combo count. Dealer spells in this row (Cool Boots, Temporal Catalyst) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Attack",
+   "enablers": [
+    "Windstrike Grandmaster",
+    "Poised Stag",
+    "Oaken Edge",
+    "Blade of Fury"
+   ],
+   "payoffs": [
+    "Oakheart Warden",
+    "Oakheart Sentry",
+    "Bombshell Aeris"
+   ],
+   "notes": "Attack fires 'the moment before this unit attacks' - Multistrike doubles it. Dealer spells in this row (Oaken Edge, Blade of Fury) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Ally attacks / damage dealt (Ongoing)",
+   "enablers": [
+    "Windstrike Grandmaster",
+    "Poised Stag",
+    "Oaken Edge",
+    "Kaeltharion"
+   ],
+   "payoffs": [
+    "Peak Caedrel",
+    "Sharpshooter Aeris",
+    "Backseat Archer",
+    "Rapid-Fire Archer",
+    "Verdant Scout"
+   ],
+   "notes": "Sharpshooter Aeris reacts to enemies damaged by a different Elf (3 uses); Peak Caedrel takes half of each Elf attack's DMG; Rapid-Fire Archer needs 5 attacks by different allies. Dealer spells in this row (Oaken Edge) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Barrier (breaks)",
+   "enablers": [
+    "Oakheart",
+    "Oakheart Sentry",
+    "Oakheart Warden",
+    "Glorious Enchanter",
+    "Master Tactician",
+    "Jubilant Alchemist",
+    "Deer Leader Stag",
+    "Faelan Twinspell",
+    "Sylvia",
+    "Zelia Shadowmancer",
+    "Safeguard",
+    "Sylvan Kettlebell"
+   ],
+   "payoffs": [
+    "Oakheart Defender",
+    "Oakheart Stalwart"
+   ],
+   "notes": "Barrier ignores the first damage of any kind, including Cleave splash, Overwhelm spill and ability damage (community rule). Dealer spells in this row (Safeguard) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Stats gained (Ongoing)",
+   "enablers": [
+    "Greater Soulseeker",
+    "Primed Soulseeker",
+    "Everglow Sentry",
+    "Spell Weaver",
+    "Unifying Swordmaster",
+    "Recurring Archivist",
+    "Sothren",
+    "Overseer Shakka",
+    "Gravemist Lana"
+   ],
+   "payoffs": [
+    "Symbiotic Caedrel"
+   ],
+   "notes": "'When a different ally gains stats, give me +3/+3' - group buffs trigger it once per ally."
+  },
+  {
+   "trigger": "Death",
+   "enablers": [
+    "Triggered Demise",
+    "Rancorous Swordmaster"
+   ],
+   "payoffs": [
+    "Rancorous Swordmaster",
+    "Windstrike Boon",
+    "Everglow Guardian",
+    "Melody's Final Song"
+   ],
+   "notes": "Only 4 Elf cards have Death; Taunt units (Rancorous Swordmaster, Melody's Final Song) die first, which is how they fire. Dealer spells in this row (Triggered Demise) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Summon",
+   "enablers": [
+    "Sunlit Archer",
+    "Blooming Melody"
+   ],
+   "payoffs": [
+    "Quickshot Archer",
+    "Jingle-Go-Round"
+   ],
+   "notes": "Quickshot Archer attacks each enemy summon immediately (5 uses) - a counter to Dogsitter/Undead summon boards. Sunlit Archer summons itself from hand when space opens. Dealer spells in this row (Jingle-Go-Round) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Added to hand (Get / Discover / Recall)",
+   "enablers": [
+    "Echo Weaver",
+    "Recalling Everglow",
+    "Exuberant Willow",
+    "Jubilant Alchemist",
+    "Curious Alchemist",
+    "Charming Alchemist",
+    "Deer Leader Stag",
+    "Stag Guardian",
+    "Gain-Train Faelan",
+    "Melody's Final Song",
+    "Everglow Radiant",
+    "Spyglass",
+    "Arcane Contract",
+    "Recaller Lyrielle"
+   ],
+   "payoffs": [
+    "Verdant Hand",
+    "Sierra Seastar",
+    "Aranel Whisperwood",
+    "Sunlit Archer"
+   ],
+   "notes": "Verdant Hand (Dec) gives +2/+2 to each unit added to your hand; Recall = 'Return an Elf to your hand.' Dealer spells in this row (Spyglass, Arcane Contract) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Refresh",
+   "enablers": [
+    "Forlorn Scout",
+    "Sylvan Scout",
+    "Superman Caedrel",
+    "Muscle-Up Caedrel",
+    "Refreshing Alchemist",
+    "Emissary Highpride",
+    "Sera Verdantcrown"
+   ],
+   "payoffs": [
+    "Commander Lucius",
+    "Emerald Charm",
+    "Archbishop Mathurin"
+   ],
+   "notes": "Free refreshes advance Commander Lucius's 5-refresh counter; Emerald Charm's 2 uses fire on your next refreshes."
+  },
+  {
+   "trigger": "Golden",
+   "enablers": [
+    "Tripling Weaver",
+    "Faelan the Gilded",
+    "Castigating Noble",
+    "Sylvan Binding",
+    "Dryar Orion"
+   ],
+   "payoffs": [
+    "Unifying Swordmaster",
+    "Windstrike Grandmaster",
+    "Resonant Stag",
+    "Glorious Enchanter",
+    "Faelan Twinspell"
+   ],
+   "notes": "3 copies merge into a golden; deploying it gives a Discover of shop tier +1 (official)."
+  },
+  {
+   "trigger": "Avenge",
+   "enablers": [],
+   "payoffs": [
+    "Zelia Shadowmancer"
+   ],
+   "notes": "No Elf unit has Avenge; only the hero Zelia Shadowmancer ('Avenge(2): Give Barrier to an ally')."
+  },
+  {
+   "trigger": "Combat won",
+   "enablers": [
+    "Windstrike Grandmaster",
+    "Sharpshooter Aeris",
+    "Poised Stag"
+   ],
+   "payoffs": [
+    "Conquest Hammer"
+   ],
+   "notes": "Conquest Hammer (Dec w1) counts combats won this game - Roni's Tier 2 Multistrike tempo plan feeds it. Draws do not count as wins by the wording. Dealer spells in this row (Conquest Hammer) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  }
+ ],
+ "combos": [
+  {
+   "id": "recall-chain-unifying",
+   "name": "Recall Chain",
+   "category": "engine",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Unifying Swordmaster",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Echo Weaver",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Recaller Lyrielle",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Faelan Twinspell",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Glorious Enchanter",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Triumphant Archivist",
+     "role": "carry"
+    },
+    {
+     "type": "keyword",
+     "name": "Combo",
+     "role": "trigger"
+    }
+   ],
+   "howItWorks": [
+    "Unifying Swordmaster: 'Play: Trigger your units' Combo abilities and give your units +3/+3 for each Combo triggered.' Its Play forces every Combo on the board, including Tier 5 Combos (Faelan Twinspell) that a Tier 4 play would not reach on its own.",
+    "Unifying Swordmaster is also a Tier 4 unit being played, so by the Combo keyword ('when you play a unit at least my Tier') the Tier 1-4 Combo units (Glorious Enchanter) fire a second time from the same play.",
+    "Put Unifying Swordmaster directly to the left of Recaller Lyrielle: 'Start Turn: Give the unit to my left +3/+3. If it is an Elf, return it to your hand.' Unifying comes back to hand every turn with +3/+3 and you replay it for 0 coins.",
+    "Echo Weaver: 'Start Turn: Get 2 Recall spells.' Recall = 'Return an Elf to your hand.' After replaying Unifying, Recall it and replay it again (second chain); Recall Echo Weaver itself (a Tier 5 Elf) and replay it: a Tier 5 play fires every Combo on the board, Faelan Twinspell included.",
+    "Every Combo fired adds to Triumphant Archivist: 'Kickstart: Gain +12/+12 for each Combo triggered this game.' Glorious Enchanter turns each of its Combos into 'stats equal to its Tier permanently' on a Tier 5 carry (+5/+5)."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "online at Tier 4 (Unifying), peaks at Tier 5",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Front: Unifying Swordmaster (5/7, grows +3/+3 per Combo) in the left slot with Recaller Lyrielle directly to its right, and Glorious Enchanter. Back: Triumphant Archivist, Faelan Twinspell and Echo Weaver, each shielded by the front unit in its column (rules.json: slot 1 covers 4, 2 covers 5, 3 covers 6).",
+   "payoff": "Endgame board (Unifying, Recaller Lyrielle, Glorious Enchanter, Faelan Twinspell, Triumphant Archivist, Echo Weaver) has 2 Combo units. Each Unifying play = Glorious + Faelan forced + Glorious natural = 3 Combos and at least +6/+6 to every unit; two Unifying plays + the Echo replay = 8 Combos per turn before any buys. Per turn: Faelan +21/+15 permanent, the Glorious target +25/+25, every unit +12/+12, and Triumphant Archivist +96/+96 more at every later Kickstart.",
+   "counters": [
+    "Early tempo boards that win the Group Stage before Tier 4",
+    "Cleave / Overwhelm / ability damage that pops Barrier and reaches the back row",
+    "Hand clog: Recall spells and returned units need free hand slots (6-card hand, overflow destroyed)"
+   ],
+   "notes": "Golden Unifying Swordmaster doubles the per-Combo buff to +6/+6. Golden Echo Weaver gives Golden Recall spells (effect not in the data; test). Budget: Spell Weaver (Rare) replaces Echo Weaver - it returns itself every Start Turn, so it is still a free Tier 5 play each turn plus 'Give your Elves +3/+3'. Senior Archivist (Epic) is the budget Archivist: '+9/+6 for each Combo triggered this turn' on itself."
+  },
+  {
+   "id": "elves-played-replay-loop",
+   "name": "Evergreen Replay Loop",
+   "category": "engine",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Wistful Willow",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Recaller Lyrielle",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Resplendant Weaver",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Archmage Caedrel",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Chaining Archivist",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Stoic Aeris",
+     "role": "payoff"
+    },
+    {
+     "type": "keyword",
+     "name": "Start Turn",
+     "role": "trigger"
+    }
+   ],
+   "howItWorks": [
+    "Wistful Willow, Resplendant Weaver and Archmage Caedrel all say 'Start Turn: Return me to your hand.' Replaying a card from hand costs no coins, so each is a free Elf play every turn.",
+    "Recaller Lyrielle returns the Elf on its left at Start Turn with +3/+3: put Chaining Archivist there so it comes back every turn.",
+    "Play order each turn: Willow ('Play: Give 2 Elves +4/+1 until next turn') and any bought Elves first, then Resplendant Weaver and Archmage Caedrel, and Chaining Archivist LAST: 'Play: Give units in my row +8/+8. Repeat for each Elf you played this turn.'",
+    "End Turn payoffs count the plays: Resplendant Weaver 'Give your Elves +3/+2 for each Elf you played this turn', Archmage Caedrel 'Gain +4/+4 for each unit you played this turn', Stoic Aeris 'Give your units +2/+1 for each Elf you played this turn'.",
+    "Recruit-phase gains are permanent (official Game Terminology), so all of this stacks turn after turn."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "starts at Tier 2 with Willow + Lyrielle, full at Tier 5",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Chaining Archivist directly left of Recaller Lyrielle in the row you want to pump (its +8/+8 hits 'units in my row', so put your biggest bodies in that row). Weaver and Caedrel in the other row. Keep Ranged/fragile units in the back.",
+   "payoff": "With 5 Elves played before it (Willow, Weaver, Caedrel, 2 buys): Chaining Archivist gives its row +8/+8 x6 = +48/+48; Counting Chaining as the 6th Elf played, End Turn adds +18/+12 to every Elf (Resplendant), +24/+24 to Archmage Caedrel (6 units played) and +12/+6 to all units (Stoic Aeris). All permanent.",
+   "counters": [
+    "Fast boards in the first 3-4 rounds (the loop needs Tier 5 for Weaver/Caedrel/Archivist)",
+    "Hand overflow: 4-5 returns per turn + spells can exceed 6 cards",
+    "Board slots: self-returning units leave the board empty if you forget to replay them before combat"
+   ],
+   "notes": "Budget: Fortifying Weaver (Epic, '+3/+3 for each Elf you played' on itself) for Resplendant; Caedrel the Wise (Epic, '+3/+3 for each unit you played') for Archmage; Archivist (Rare, 'Give allies +2/+2 for each Elf played') for Chaining. Golden Chaining Archivist doubles to +16/+16 per repeat."
+  },
+  {
+   "id": "perma-shop-buff",
+   "name": "Evergreen Market",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Flexing Archivist",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Melody the Scion",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Master Enchanter",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Flowing Everglow",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Aerobic Soulseeker",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Unifying Swordmaster",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Superman Caedrel",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Flexing Archivist: 'Ongoing: When you trigger a Combo ability, give Elves in the Shop +6/+4 this game.' 'This game' shop buffs keep applying to every Elf the shop shows afterwards.",
+    "Stack more 'this game' shop buffs: Melody the Scion 'Play and Combo: Give Elves in the Shop +4/+4 this game', Master Enchanter 'Play and Combo: Units in the Shop have +3 DMG this game', Aerobic Soulseeker 'End Turn: Give me and units in the Shop +2/+1 this game'.",
+    "Unifying Swordmaster fires all of those Combos at once (and each fired Combo is another Flexing trigger).",
+    "Flowing Everglow: 'Combo: Give Elves in the Shop +4/+2 this turn and improve this by +4/+2 everywhere. (3 left!)' The shop buff lasts only 'this turn', so buy the buffed Elves the same turn (freezing keeps the units, not a 'this turn' buff); the 'improve this' part makes each later use bigger.",
+    "Cash in: buy the pre-buffed Elves, or sell a grown Superman Caedrel - 'Sell: Refresh the Shop with 3 Elves, then give them Ranged and half my stats' - for 3 shop Elves that carry every buff plus Ranged."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Tier 3 (Master Enchanter) onward, peak Tier 5",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Shop buffs ignore board position. In combat: pre-buffed Ranged Elves from Superman Caedrel in the back row, Master Tactician / Oakheart Warden in front.",
+   "payoff": "One Unifying play with Flexing + Scion + Master Enchanter on board = 3 forced + 2 natural (Scion, Master Enchanter are Tier 3-4) = 5 Combos: shop Elves +30/+20 from Flexing, +8/+8 from Scion, +6 DMG from Master Enchanter, permanently for the rest of the game.",
+   "counters": [
+    "Only Elves benefit from the Flexing/Scion/Flowing buffs: a shop full of the other two factions wastes them (Aerial Alchemist fixes one per Combo)",
+    "Slow first 3 turns",
+    "You must still pay 3 coins per buff carrier"
+   ],
+   "notes": "Budget: Form-Check Archivist (Epic, +3/+3 per Combo) for Flexing; Extended Everglow (Epic) for Flowing. Arcanerushed lists this as Roni's 'Shop Buff' line. Freeze when a buffed Elf you cannot afford yet is in the shop."
+  },
+  {
+   "id": "ranged-multistrike-battery",
+   "name": "Volley Row",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Windstrike Grandmaster",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Sharpshooter Aeris",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Peak Caedrel",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Backseat Archer",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Oakheart Warden",
+     "role": "protection"
+    },
+    {
+     "type": "keyword",
+     "name": "Multistrike",
+     "role": "keyword"
+    }
+   ],
+   "howItWorks": [
+    "Windstrike Grandmaster: 'Kickstart: Give the allies in my row +4/+4 and Multistrike.' Put it in the back row with your Elf attackers.",
+    "Sharpshooter Aeris (Ranged): 'When an enemy takes damage from a different ally Elf, I attack it immediately. (3 left!)' Multistrike Elves create twice as many damage events, so all 3 uses fire early.",
+    "Peak Caedrel (Barrier): 'When an Elf ally attacks, give me half of its DMG.' Every Multistrike swing feeds it twice.",
+    "Backseat Archer: 'When an ally attacks gain +2 DMG.'",
+    "Oakheart Warden in front: 'Barrier. Attack: Give 2 different allies Barrier.' re-shields the back row."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "Grandmaster at Tier 2, full at Tier 4-5",
+    "stage": "Group Stage"
+   },
+   "positioning": "Back row (slots 4-6): Windstrike Grandmaster + Sharpshooter Aeris + Peak Caedrel - Grandmaster gives 'the allies in my row' +4/+4 and Multistrike, so its two row-mates get it, not Grandmaster itself. Before Peak Caedrel (Tier 5) arrives, Backseat Archer (Ranged, Tier 3) fills that third back slot. Front row: Oakheart Warden, a Taunt unit (Selfless Tactician / Melody's Final Song) and one more body. Six slots only: Backseat Archer and Peak Caedrel compete for the same back slot.",
+   "payoff": "Grandmaster gives each of its two row-mates +4/+4 and a second attack every combat (combat-only gains). Peak Caedrel gains half the DMG of every Elf attack (each Multistrike swing counts as an attack); Sharpshooter Aeris's 3 bonus attacks fire off the first 3 enemies damaged by a different ally Elf.",
+   "counters": [
+    "Flying and Taunt-ignoring back-row hitters",
+    "Cleave/Overwhelm splash that pops Barrier",
+    "Kickstart gains are combat-only (official), so this does not scale between turns"
+   ],
+   "notes": "Strongest Group-Stage plan in the dealer; transition into a Combo engine for the Final Stage. Golden Grandmaster: '+8/+8 and Multistrike'. Budget: Windstrike Expert does not give Multistrike - Grandmaster has no real budget substitute."
+  },
+  {
+   "id": "symbiotic-stat-gain",
+   "name": "Symbiotic Bloom",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Symbiotic Caedrel",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Greater Soulseeker",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Everglow Sentry",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Spell Weaver",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Unifying Swordmaster",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Recurring Archivist",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Symbiotic Caedrel: 'Ongoing: When a different ally gains stats, give me +3/+3.' It counts each ally that gains stats, so group buffs trigger it once per ally.",
+    "Greater Soulseeker 'Play: Give allies +2/+2', Everglow Sentry 'Play: Give your Elves +2/+2', Spell Weaver 'Play: Give your Elves +3/+3' (and Spell Weaver returns itself every Start Turn, so it re-fires every turn).",
+    "Unifying Swordmaster gives 'your units +3/+3 for each Combo triggered' and Recurring Archivist 'End Turn: Give allies +6/+4 for each Combo' - each is one stat gain per ally per application."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5",
+    "stage": "Final Stage"
+   },
+   "positioning": "Symbiotic Caedrel (10/8) in the back row behind a Taunt/Barrier front. Group buffers anywhere.",
+   "payoff": "A 5-ally board: each group buff = +15/+15 on Caedrel on top of its own share. Spell Weaver replay every turn alone = +15/+15 for Caedrel and +3/+3 for each Elf.",
+   "counters": [
+    "Small boards (fewer allies = fewer triggers)",
+    "Removal / Destroy effects that delete the one carry"
+   ],
+   "notes": "Exact trigger count for multi-repeat effects (Unifying gives once per Combo) depends on the game treating each application as a separate gain; the per-ally reading follows the wording 'a different ally gains stats'."
+  },
+  {
+   "id": "combo-loop-gladewood-elusive",
+   "name": "Tangled Loop",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Gladewood Tactician",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Elusive Caedrel",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Resonant Stag",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Faelan Twinspell",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Triumphant Archivist",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Gladewood Tactician: 'Combo: Return me to hand. (1 left!) Play: Trigger a different Combo ability.' Play it to fire Faelan Twinspell's Combo; the next Tier 3+ play returns it once for a second use.",
+    "Elusive Caedrel: 'Barrier. Combo: Gain +4/+4 and return me to hand. (3 left!)' Any Tier 5 play returns it, and replaying it is another Tier 5 play that fires every Combo on the board.",
+    "Resonant Stag: 'Combo: Trigger a different ally's Combo ability.' Every Tier 5 play (Elusive replay included) also fires Faelan Twinspell an extra time.",
+    "All of these count as Combos triggered for Triumphant Archivist."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5",
+    "stage": "Final Stage"
+   },
+   "positioning": "Combo order is play order, not board order. In combat Elusive Caedrel (Barrier) and Resonant Stag (8/8) go in front; Faelan and Triumphant behind them.",
+   "payoff": "Each Elusive Caedrel replay is a Tier 5 play: Faelan Twinspell +7/+5 from its own Combo and +7/+5 again via Resonant Stag (3 Combos for Triumphant). Elusive gains +4/+4 and returns on the next Tier 5 play - up to 3 times, all for 0 coins.",
+   "counters": [
+    "The '(N left!)' counters cap the loop - plan which turn you spend them",
+    "Hand space"
+   ],
+   "notes": "Golden Resonant Stag triggers 'twice'; golden Gladewood gets '(2 left!)'."
+  },
+  {
+   "id": "unifying-resonant-stag",
+   "name": "Stag Echo",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Unifying Swordmaster",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Resonant Stag",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Faelan Twinspell",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Resonant Stag is a Tier 5 Combo, so a Tier 4 play would not fire it - but Unifying Swordmaster's Play triggers 'your units' Combo abilities' regardless of tier.",
+    "Resonant Stag's Combo then fires 'a different ally's Combo ability' - aim it at Faelan Twinspell for a second +7/+5."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5",
+    "stage": "Final Stage"
+   },
+   "positioning": "Any slots; Resonant Stag (8/8) is a solid front-row body.",
+   "payoff": "Each Unifying play: Faelan Twinspell +14/+10 instead of +7/+5.",
+   "counters": [
+    "Low Combo-unit count on board"
+   ],
+   "notes": "Golden Resonant Stag fires the chosen Combo twice."
+  },
+  {
+   "id": "blissful-rebuy-unifying",
+   "name": "Blissful Bounce",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Blissful Soulseeker",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Unifying Swordmaster",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Blissful Soulseeker: 'Sell: Give an ally +4/+4 and return it to your hand.' Sell it targeting Unifying Swordmaster.",
+    "Replay Unifying Swordmaster: all Combos fire again and units get +3/+3 per Combo."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Tier 4+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Unifying is replayed into any free slot.",
+   "payoff": "For 3 coins in, 1 back on the sell: Unifying +4/+4 and a full extra Combo chain.",
+   "counters": [
+    "Needs a free hand slot"
+   ],
+   "notes": "Also works on Chaining Archivist (replay = row +8/+8 per Elf played) or Melody the Scion (Play: shop Elves +4/+4 this game). Golden Blissful gives +8/+8."
+  },
+  {
+   "id": "recaller-lyrielle-unifying",
+   "name": "Recaller Relay",
+   "category": "pair",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Recaller Lyrielle",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Unifying Swordmaster",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Recaller Lyrielle: 'Start Turn: Give the unit to my left +3/+3. If it is an Elf, return it to your hand.'",
+    "With Unifying Swordmaster on its left, you get a free Unifying replay every turn: all Combos fire, +3/+3 per Combo to your units."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "from the turn Unifying lands",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Unifying Swordmaster directly to the left of Recaller Lyrielle; when you replay Unifying, put it back in that slot.",
+   "payoff": "Every turn: Unifying +3/+3 and a full Combo chain at 0 coins. Recaller Lyrielle is only Tier 2.",
+   "counters": [
+    "Lyrielle dying in combat does not matter (it is back next recruit), but selling or moving it breaks the relay"
+   ],
+   "notes": "Golden Recaller Lyrielle gives +6/+6. The same slot trick works for Chaining Archivist, Melody the Scion and Everglow Radiant."
+  },
+  {
+   "id": "glorious-enchanter-t5",
+   "name": "Tier Tithe",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Glorious Enchanter",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Faelan Twinspell",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Glorious Enchanter: 'Combo: Give an ally stats equal to its Tier permanently and Barrier until next turn.'",
+    "Target a Tier 5 carry for +5/+5 per Combo. Glorious is Tier 3, so every Tier 3-5 play fires it."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "Tier 3 onward",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Glorious in the front row (gives Barrier to the carry, not itself).",
+   "payoff": "Three Tier 3+ plays a turn = +15/+15 and Barrier on Faelan Twinspell every turn.",
+   "counters": [
+    "Spread-damage boards"
+   ],
+   "notes": "Golden: 'stats equal to double its Tier' = +10/+10 per Combo on a Tier 5. Budget: Adept Enchanter (same stats, no Barrier)."
+  },
+  {
+   "id": "master-tactician-feed",
+   "name": "Tactician's Gift",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Master Tactician",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Peak Caedrel",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Master Tactician: 'Combo: Give me +2/+2 permanently and Barrier until next turn.' It grows on every Tier 3+ play.",
+    "'Sell: Give my stats permanently and my keywords until next turn to an Elf ally.' Sell it once big to dump its whole stat line onto a carry."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "grow Tier 3-4, sell at Tier 5",
+    "stage": "Final Stage"
+   },
+   "positioning": "Front row while growing (Barrier each Combo turn).",
+   "payoff": "After 10 Combos it is 23/26; selling it gives that to the carry (+1 coin).",
+   "counters": [
+    "Selling too early wastes the grow"
+   ],
+   "notes": "Selfless Tactician is the budget version (+2/+2 per Combo, Taunt, same Sell)."
+  },
+  {
+   "id": "chaining-enchantress-row",
+   "name": "Row of Echoes",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Enchantress Melody",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Chaining Archivist",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Enchantress Melody: 'Start Turn: Return your ally Elves in my row to your hand.'",
+    "Put Chaining Archivist in Melody's row: it returns every turn; replay it last for 'Give units in my row +8/+8. Repeat for each Elf you played this turn.' Every returned row Elf you replay first adds a repeat."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5",
+    "stage": "Final Stage"
+   },
+   "positioning": "Melody + Chaining Archivist + one more Elf in the same row; the whole row is returned and replayed, and the +8/+8 repeats land on that row.",
+   "payoff": "3-Elf row (Melody + Chaining Archivist + one more Elf; Melody's 'your ally Elves' returns the other two). Replay the other row Elf and 2-3 bought Elves before Chaining = 3-4 Elves played, so Chaining's +8/+8 lands 4-5 times (+32/+32 to +40/+40) on each unit in its row, every turn - one more if the game counts Chaining itself as an Elf played.",
+   "counters": [
+    "Hand overflow when combined with Willow/Weaver self-returns"
+   ],
+   "notes": "Golden Enchantress Melody returns 'your ally Elves' (all rows). Recaller Lyrielle is the cheaper 1-unit version of this return."
+  },
+  {
+   "id": "grandmaster-sharpshooter",
+   "name": "Hawk and Wind",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Windstrike Grandmaster",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Sharpshooter Aeris",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Grandmaster gives its row +4/+4 and Multistrike at Kickstart.",
+    "Sharpshooter Aeris attacks every enemy damaged by a different ally Elf (3 uses) - Multistrike row-mates produce those hits faster, and Sharpshooter is Ranged, so its bonus attacks take no damage back."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Tier 4",
+    "stage": "Group Stage"
+   },
+   "positioning": "Same row, back row preferred (Aeris is 8/4).",
+   "payoff": "Sharpshooter's 3 bonus Ranged attacks at 12+ DMG each plus its own Multistrike attacks.",
+   "counters": [
+    "Taunt walls with high HP",
+    "Flying back-row attackers"
+   ],
+   "notes": "Golden Sharpshooter has 6 uses."
+  },
+  {
+   "id": "grandmaster-peak-caedrel",
+   "name": "Gathering Gale",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Windstrike Grandmaster",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Peak Caedrel",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Peak Caedrel: 'Barrier. Ongoing: When an Elf ally attacks, give me half of its DMG.'",
+    "Grandmaster gives the row Multistrike, doubling the Elf attacks Peak Caedrel feeds on; Peak itself also gets +4/+4 and Multistrike."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Back row: Grandmaster, Peak Caedrel and a high-DMG Elf (Aeris/Archer).",
+   "payoff": "With a 12-DMG row-mate attacking twice, Peak gains +12 DMG before its own swings.",
+   "counters": [
+    "Fast kills on the feeders"
+   ],
+   "notes": "Golden Peak Caedrel gains the full DMG instead of half."
+  },
+  {
+   "id": "stormsplitter-unifying",
+   "name": "Splitting Storm",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Aeris Stormsplitter",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Unifying Swordmaster",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Aeris Stormsplitter: 'Ranged. Combo: Gain +5 DMG permanently and Cleave until next turn.' It is Tier 4, so Unifying's own Tier 4 play fires it AND Unifying's Play triggers it again.",
+    "Cleave hits the target's row neighbours for full damage (rules.json) - it also strips enemy Barriers."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Tier 4+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Back row (8/4 Ranged).",
+   "payoff": "+10 DMG permanent per Unifying play, plus Cleave for the next combat.",
+   "counters": [
+    "Taunt + high HP fronts"
+   ],
+   "notes": "Golden Stormsplitter gives +10 DMG and permanent Cleave. Arcanerushed names it in both Roni lines."
+  },
+  {
+   "id": "rancorous-sunlit",
+   "name": "Last Stand Volley",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Rancorous Swordmaster",
+     "role": "protection"
+    },
+    {
+     "type": "unit",
+     "name": "Sunlit Archer",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Rancorous Swordmaster: 'Taunt. Death: Give Elves in the Shop +6/+6 this game.' It soaks hits and dies first.",
+    "Sunlit Archer: 'While in your hand at the start of combat, summon me when you have space and gain +5 DMG permanently.' Keep it in hand with a full board; Rancorous dying opens the space and Sunlit is summoned with +5 DMG permanently."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Tier 4",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Rancorous in front. Board otherwise full; Sunlit Archer stays in hand.",
+   "payoff": "Every combat Rancorous dies: shop Elves +6/+6 for the rest of the game. Sunlit: a Ranged 7-DMG archer (+5 DMG permanently) summoned mid-combat - it only repeats if Sunlit is back in your hand at the next combat (return it with Blooming/Apprentice Melody or a Recall; do not replay it).",
+   "counters": [
+    "Enemies that never kill the Taunt"
+   ],
+   "notes": "Rancorous and Unifying share the Swordmaster slot - pick one per loadout. The data does not say whether a summoned Sunlit stays on your board after combat; if it does, a Start Turn returner (Blooming Melody) puts it back in hand every turn."
+  },
+  {
+   "id": "recurring-archivist-chain",
+   "name": "Recurring Tide",
+   "category": "pair",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Recurring Archivist",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Unifying Swordmaster",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Recurring Archivist: 'End Turn: Give allies +6/+4 for each Combo triggered this turn.'",
+    "Unifying's one play produces several Combos; Recaller Lyrielle or Blissful Soulseeker repeat it."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5",
+    "stage": "Final Stage"
+   },
+   "positioning": "Recurring in the back.",
+   "payoff": "6 Combos in a turn = +36/+24 to every ally, permanently, every turn.",
+   "counters": [
+    "Turns with few plays"
+   ],
+   "notes": "Same slot as Triumphant/Chaining/Flexing. Recurring scales the whole board, Triumphant one body. Budget: Archivist (Rare) '+2/+2 for each Elf played'."
+  },
+  {
+   "id": "deer-triumphant-early",
+   "name": "Fawn Ledger",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Parched Deer",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Triumphant Archivist",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Parched Deer is a Tier 1 Combo: 'Barrier. Combo: Give me and Elves in the Shop +1/+2 until next turn. (3 left!)' - every unit you play fires it.",
+    "Triumphant Archivist counts 'each Combo triggered this game', so cheap early Deer Combos are banked for later."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "turn 1-3",
+    "stage": "Group Stage"
+   },
+   "positioning": "Deer in front (Barrier).",
+   "payoff": "3 Deer Combos = +36/+36 at every Triumphant Kickstart later.",
+   "counters": [
+    "None directly"
+   ],
+   "notes": "Deerest (Epic) and Deer Sir (Rare) also count. Sell the Deer once its 3 uses are spent."
+  },
+  {
+   "id": "symbiotic-soulseeker",
+   "name": "Kindred Growth",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Symbiotic Caedrel",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Primed Soulseeker",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Primed Soulseeker: 'Play and Sell: Give allies +2/+2.' Play it, then sell it: two group buffs.",
+    "Symbiotic Caedrel gets +3/+3 for each different ally that gains stats."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5",
+    "stage": "Final Stage"
+   },
+   "positioning": "Any.",
+   "payoff": "Board: Symbiotic Caedrel + Primed Soulseeker + 3 more allies. Play: the 3 others gain +2/+2 = 3 triggers (+9/+9 on Caedrel, plus its own +2/+2). Sell: the same 3 gain again = +9/+9 more. Total about +18/+18 + +4/+4 on Caedrel and +4/+4 on the others, for 3 coins (1 back).",
+   "counters": [
+    "Small boards"
+   ],
+   "notes": "Greater Soulseeker (Epic) does it on Play only."
+  },
+  {
+   "id": "superman-caedrel-sell",
+   "name": "Heir of Caedrel",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Superman Caedrel",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Glorious Enchanter",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Grow Superman Caedrel (10/8) with Glorious Enchanter ('stats equal to its Tier permanently' = +5/+5 per Combo).",
+    "Superman Caedrel: 'Sell: Refresh the Shop with 3 Elves, then give them Ranged and half my stats.' Buy those Elves."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5",
+    "stage": "Final Stage"
+   },
+   "positioning": "Caedrel in the back while growing.",
+   "payoff": "A 40/38 Caedrel sold = 3 shop Elves with +20/+19 and Ranged, plus a free refresh and 1 coin.",
+   "counters": [
+    "Coins: you still pay 3 per Elf"
+   ],
+   "notes": "Golden gives the full stats. Muscle-Up Caedrel (Epic) does the same without Ranged."
+  },
+  {
+   "id": "aerial-alchemist-flexing",
+   "name": "Elfshaper",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Aerial Alchemist",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Flexing Archivist",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Aerial Alchemist: 'Combo: Transform a non-Elf unit in your Shop into an Elf of its tier and give it half my damage. (1 left!)'",
+    "Flexing Archivist, Melody the Scion and Flowing Everglow only buff Elves in the shop; the transformed unit now qualifies."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "Tier 3-5",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Shop effect; no board requirement.",
+   "payoff": "Turns one off-faction shop unit into a buff carrier.",
+   "counters": [
+    "Only 1 use (2 golden)"
+   ],
+   "notes": "Aerial Alchemist is Tier 3, so any Tier 3+ play fires it. Golden: '(2 left!)' and gives the transformed unit its full damage. Same slot as Jubilant/Curious Alchemist."
+  },
+  {
+   "id": "radiant-ambassador-deer",
+   "name": "Embassy",
+   "category": "pair",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Everglow Radiant",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Faekin Ambassador",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Parched Deer",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Everglow Radiant: 'Play: Give your Elves +2/+2 and get a Faekin Ambassador.'",
+    "Faekin Ambassador (Tier 1): 'Play: Give allies +2/+2.' It is one more unit and Elf played - fires the Deer Combo and Elf-played counters."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Tier 4",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Ambassador can be sold right after.",
+   "payoff": "+4/+4 to your Elves across two plays and one extra Elf play.",
+   "counters": [
+    "Low"
+   ],
+   "notes": "Golden Radiant gets 2 Ambassadors."
+  },
+  {
+   "id": "oakheart-warden-multistrike",
+   "name": "Barkshield Rotation",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Oakheart Warden",
+     "role": "protection"
+    },
+    {
+     "type": "unit",
+     "name": "Windstrike Grandmaster",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Oakheart Warden: 'Barrier. Attack: Give 2 different allies Barrier.'",
+    "In Grandmaster's row it gets Multistrike: two attacks = 4 Barriers per combat."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "Tier 2",
+    "stage": "Group Stage"
+   },
+   "positioning": "Same row as Grandmaster.",
+   "payoff": "Up to 4 ignored hits per combat.",
+   "counters": [
+    "Cleave/Overwhelm splash pops Barrier"
+   ],
+   "notes": "Golden Warden: '4 different allies' per attack."
+  },
+  {
+   "id": "stoic-aeris-willow",
+   "name": "Whisper Count",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Stoic Aeris",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Wistful Willow",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Stoic Aeris: 'End Turn: Give your units +2/+1 for each Elf you played this turn.'",
+    "Wistful Willow returns itself every Start Turn, so it is at least one free Elf play per turn."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Tier 4",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Any.",
+   "payoff": "4 Elves played = +8/+4 to every unit each turn.",
+   "counters": [
+    "Few Elf plays"
+   ],
+   "notes": "Windstrike Expert ('+3 DMG for each Elf you played') is the Tier 2 version on one body."
+  },
+  {
+   "id": "everglow-guardian-demise",
+   "name": "Guardian's Requiem",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Everglow Guardian",
+     "role": "payoff"
+    },
+    {
+     "type": "spell",
+     "name": "Triggered Demise",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Everglow Guardian: 'Death: Give +5 DMG and Ranged to an ally Elf for every Combo triggered this turn, it attacks immediately.'",
+    "Official Game Terminology: 'this turn' counts only the current phase - so in combat the counter is normally 0. Triggered Demise ('Trigger an ally's Death ability', Dec w1) fires it in the Recruit Phase after your Combos, where the gain is permanent."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "after a big Combo turn",
+    "stage": "Final Stage"
+   },
+   "positioning": "Recruit-phase effect.",
+   "payoff": "After 6 Combos: +30 DMG and Ranged on an Elf.",
+   "counters": [
+    "Needs the dealer spell Triggered Demise: Clan War prep runs / Gauntlet only, and it rotates weekly"
+   ],
+   "notes": "Without Triggered Demise, Everglow Guardian is filler, so in standard runs (no dealer spells) skip it."
+  },
+  {
+   "id": "bombshell-row",
+   "name": "Bombshell Row",
+   "category": "pair",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Bombshell Aeris",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Windstrike Grandmaster",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Bombshell Aeris: 'Ranged. Attack: Give half my DMG to Elf allies in my row.'",
+    "With Grandmaster's Multistrike it attacks twice, so the row gets half its DMG twice."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Tier 4",
+    "stage": "Group Stage"
+   },
+   "positioning": "Bombshell first in its row so the others attack after the buff.",
+   "payoff": "12-DMG Bombshell: +6 then +6 to each row Elf for that combat.",
+   "counters": [
+    "Combat-only gains"
+   ],
+   "notes": "Golden gives full DMG."
+  },
+  {
+   "id": "hero-aemon-mysticheart",
+   "name": "Fast Canopy",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Aemon Mysticheart",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Unifying Swordmaster",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Aemon Mysticheart: 'Shop upgrades cost 1 less. Start Turn: Upgrade the Shop instantly if its upgrade cost is less than your unit count.'",
+    "Combo only fires on plays of at least the Combo unit's Tier: Tier 4-5 sooner means Unifying, Faelan and the Archivists sooner."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "whole game",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "No board requirement.",
+   "payoff": "Saves 1 coin per upgrade plus free upgrades when you go wide.",
+   "counters": [
+    "None"
+   ],
+   "notes": "RECOMMENDED 5 HERO SLOTS (Combo/Replay plans): 1 Aemon Mysticheart, 2 Elara Gladewood, 3 Lord Astral de Eion, 4 Gravemist Lana, 5 Commander Lucius. Shop Buff swaps Gravemist Lana for Alanara Whisperwind; Volley Row swaps Elara/Lana for Kaeltharion/Zelia Shadowmancer. Community tier A."
+  },
+  {
+   "id": "hero-elara-gladewood",
+   "name": "Ascent Replay",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Elara Gladewood",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Faelan Twinspell",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Chaining Archivist",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Elara Gladewood (1 coin): 'Return your highest Tier unit to your hand and give it a random keyword.'",
+    "Your highest Tier unit is a Tier 5 Elf: replaying it fires every Combo on the board and its own Play (Chaining Archivist: row +8/+8 per Elf played)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5",
+    "stage": "Final Stage"
+   },
+   "positioning": "Return the unit, then replay into the same slot.",
+   "payoff": "1 coin = a full Combo chain + 1 keyword.",
+   "counters": [
+    "Random keyword",
+    "With several Tier 5 units you may not control which one returns - any Tier 5 replay still fires every Combo"
+   ],
+   "notes": "Recommended hero slot 2 of 5. Arcanerushed names it in the Combo line; community tier D, but its text is a 1-coin Tier 5 replay."
+  },
+  {
+   "id": "hero-gravemist-lana",
+   "name": "Dominion Discount",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Gravemist Lana",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Wistful Willow",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Archmage Caedrel",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Gravemist Lana (8 coins): 'Give your units +4/+4. After you play a unit, your next hero ability costs 2 less.'",
+    "Free replays (Willow, Weavers, Archmage Caedrel) are plays: 4 plays take 8 off the cost (if the reductions stack)."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Tier 4-5",
+    "stage": "Final Stage"
+   },
+   "positioning": "No board requirement.",
+   "payoff": "+4/+4 to all units most turns for 0-2 coins; with Symbiotic Caedrel it is +3/+3 per ally on top.",
+   "counters": [
+    "Low-play turns"
+   ],
+   "notes": "Recommended hero slot 4 of 5 (core in the Replay plan). Arcanerushed names it in the Combo line."
+  },
+  {
+   "id": "hero-lord-astral",
+   "name": "Untouchable Carry",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Lord Astral de Eion",
+     "role": "protection"
+    },
+    {
+     "type": "unit",
+     "name": "Triumphant Archivist",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Lord Astral de Eion (0 coins): 'Give Ranged to a unit until next turn.'",
+    "Ranged = no damage taken back when attacking: put it on Triumphant Archivist / Chaining Archivist row carries."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "every turn",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "On a back-row carry.",
+   "payoff": "One free Ranged per turn.",
+   "counters": [
+    "Ranged doesn't stop being targeted"
+   ],
+   "notes": "Recommended hero slot 3 of 5; community pick for Roni."
+  },
+  {
+   "id": "hero-commander-lucius",
+   "name": "Logistics Line",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Commander Lucius",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Forlorn Scout",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Commander Lucius: 'After Refreshing the Shop (5) times, units in your current Shop cost 2 less.'",
+    "Forlorn Scout or Sylvan Scout (one per loadout - same Scout slot) refreshes on Play, and Superman Caedrel refreshes on Sell; these count toward the 5."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "roll turns",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "No board requirement.",
+   "payoff": "3 units at 1 coin each on a roll turn.",
+   "counters": [
+    "Low-coin turns"
+   ],
+   "notes": "Recommended hero slot 5 of 5; community pick for Roni."
+  },
+  {
+   "id": "hero-sothren-symbiotic",
+   "name": "Initiation Rite",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Sothren",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Symbiotic Caedrel",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Sothren: 'After you buy a unit, give +1/+1 to your units.'",
+    "Each ally gaining stats triggers Symbiotic Caedrel (+3/+3)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5",
+    "stage": "Final Stage"
+   },
+   "positioning": "Any.",
+   "payoff": "With 5 allies each buy: +15/+15 on Caedrel.",
+   "counters": [
+    "None"
+   ],
+   "notes": "Bench hero (swap in for Commander Lucius in the Symbiotic Caedrel build)."
+  },
+  {
+   "id": "hero-sierra-seastar",
+   "name": "Twin Discovery",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Sierra Seastar",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Deer Leader Stag",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Sierra Seastar: 'After you discover a card, get an extra copy of it. (3 left!)'",
+    "Deer Leader Stag ('Discover an Elf, then get an Elf and give them Barrier') and golden Discovers feed it."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 4-5",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "No board requirement.",
+   "payoff": "3 free Elves.",
+   "counters": [
+    "Hand space"
+   ],
+   "notes": "Bench hero (6th-8th choice)."
+  },
+  {
+   "id": "hero-alanara-shopbuff",
+   "name": "Melodic Market",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Alanara Whisperwind",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Flexing Archivist",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Alanara Whisperwind: 'Start Turn: Give units in your current Shop +3/+3.'",
+    "Stacks with Flexing Archivist on frozen shops."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "every turn",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "No board requirement.",
+   "payoff": "+3/+3 to every shop unit each turn.",
+   "counters": [
+    "None"
+   ],
+   "notes": "Hero slot in the Shop Buff plan."
+  },
+  {
+   "id": "hero-kaeltharion-front",
+   "name": "Frontline Weave",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Kaeltharion",
+     "role": "protection"
+    },
+    {
+     "type": "unit",
+     "name": "Oakheart Warden",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Kaeltharion: 'Kickstart: Give each one of your front row units one of the following keywords: Taunt, Multistrike, Revive, or Barrier.'",
+    "Front-row Oakheart Warden with Multistrike from Kaeltharion fires its 'Attack: Give 2 different allies Barrier' twice."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "every combat",
+    "stage": "Group Stage"
+   },
+   "positioning": "Front row.",
+   "payoff": "3 front units each get a keyword.",
+   "counters": [
+    "The text does not say how the keyword is chosen - assume you do not control it"
+   ],
+   "notes": "Bench hero (6th-8th choice)."
+  },
+  {
+   "id": "hero-emissary-sera",
+   "name": "Free Rerolls",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Sera Verdantcrown",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Refreshing Alchemist",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Sera Verdantcrown: 'Your first 3 Refreshes each turn costs 0.' That is 3 coins of rolling every turn.",
+    "Refreshing Alchemist ('Combo: Your next Refresh costs 1 less. (4 left!)') only matters after the 3 free ones - with Sera, its discounts stack onto the 4th+ refresh of big roll turns.",
+    "You play ONE hero per run: Emissary Highpride ('Your first Refresh each turn costs 0', community B) is the weaker alternative from the same hero list, not a partner."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "every turn",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "None.",
+   "payoff": "3 coins of rolling per turn.",
+   "counters": [
+    "None"
+   ],
+   "notes": "Hero choice, not a hero pair: pick Sera Verdantcrown or Emissary Highpride. Community rates Sera D and Emissary B; by text Sera gives strictly more free refreshes. Bench pick in place of Commander Lucius if you prefer flat rerolls."
+  },
+  {
+   "id": "relic-verdant-hand-replay",
+   "name": "Verdant Hand Loop",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Verdant Hand",
+     "role": "payoff",
+     "id": "Relic_SK_2_3"
+    },
+    {
+     "type": "unit",
+     "name": "Wistful Willow",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Recaller Lyrielle",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Archmage Caedrel",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Echo Weaver",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Verdant Hand (CURRENT Dec rotation, the Relic_SK_2_3 version, Shop Tier 2): 'When a unit is added to your hand, give it +2/+2.'",
+    "The replay engines add units to your hand every turn: Wistful Willow / Archmage Caedrel / Resplendant Weaver 'Start Turn: Return me to your hand', Recaller Lyrielle returns the Elf on its left, Echo Weaver's Recall spells return an Elf.",
+    "Units you 'get' are also added: Alchemists, Stags, Exuberant Willow, Melody's Final Song, Everglow Radiant's Faekin Ambassador, and, in Clan War prep runs / Gauntlet only, the dealer spells Spyglass / Arcane Contract."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "pick it on the Tier 2 upgrade",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "No board requirement; it buffs the card in hand, so it follows the unit to whatever slot you replay it into.",
+   "payoff": "4 returns per turn (Willow, Archmage, Lyrielle's target, one Recall) = +8/+8 spread across your replay units every turn, permanently; by turn 10 Willow alone has +16/+16 more than printed.",
+   "counters": [
+    "Nothing interacts with it directly; the cost is passing on other Tier 2 relics"
+   ],
+   "notes": "Whether 'return to hand' counts as 'added to your hand' is not stated in the data - the wording suggests yes; test it once. 'Get' and Discover effects certainly count. Watch out: relics.json has a second 'Verdant Hand' (Relic_S5_3, June rotation: 'At the start of your turn give units in the Shop +2/+2') that is a Shop Buff relic instead. Arcanerushed names Verdant Hand as the Combo-line relic. Rated A rather than S because the return-to-hand reading is untested; the 'get'/Discover part alone is still good."
+  },
+  {
+   "id": "relic-sylvan-binding",
+   "name": "Sylvan Twin",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Sylvan Binding",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Unifying Swordmaster",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Glorious Enchanter",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Sylvan Binding (CURRENT Dec rotation at its EPIC level, Shop Tier 3): 'Get an extra copy of the next unit you buy. (1 use left!)'",
+    "It applies to the next unit you buy, not the next Tier 3: hold your buys until a key piece shows up (Glorious Enchanter / Master Tactician at Tier 3, or wait a turn for Unifying Swordmaster at Tier 4).",
+    "Two copies = two thirds of a golden (3 copies merge into a golden; deploying a golden gives a Discover of shop tier +1)."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "Tier 3 pick; spend it on the first key buy",
+    "stage": "Group Stage"
+   },
+   "positioning": "None.",
+   "payoff": "A free 3-coin unit, and the fastest route to Golden Unifying Swordmaster ('+6/+6 for each Combo triggered') or Golden Glorious Enchanter (double-Tier stats per Combo).",
+   "counters": [
+    "Pool luck (6 copies of each unit in the shop pool, official)"
+   ],
+   "notes": "In the Dec rotation. The LEGENDARY/ANCIENT levels restrict the copy to 'a unit of your Shop Tier'; the EPIC level in rotation has no tier restriction."
+  },
+  {
+   "id": "relic-emerald-charm",
+   "name": "Emerald Call",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Emerald Charm",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Faelan Twinspell",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Triumphant Archivist",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Flexing Archivist",
+     "role": "payoff",
+     "alternative": true
+    }
+   ],
+   "howItWorks": [
+    "Emerald Charm (CURRENT Dec rotation at EPIC, Shop Tier 4): 'Your next Shop refresh includes 2 Tier 5 Elves. (2 uses left!)'",
+    "Roni's whole payoff layer is Tier 5 (Faelan, Archivist, Caedrel, Weaver, Stag); this shows you 4 of them across two refreshes while you are still on Tier 4.",
+    "In the Shop Buff plan those Tier 5 Elves also arrive carrying every 'Elves in the Shop ... this game' buff you have stacked.",
+    "The Archivist slot holds ONE version: Triumphant Archivist ('Kickstart: Gain +12/+12 for each Combo triggered this game') or, in the Shop Buff plan, Flexing Archivist ('Ongoing: When you trigger a Combo ability, give Elves in the Shop +6/+4 this game')."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Tier 4 pick; use both refreshes before upgrading to 5",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "None.",
+   "payoff": "4 Tier 5 Elves offered before Tier 5; usually lands Faelan Twinspell or the Archivist a full upgrade early.",
+   "counters": [
+    "Still 3 coins per buy - keep 6 coins for the refresh turns"
+   ],
+   "notes": "In the Dec rotation. Arcanerushed names it as the Shop Buff relic."
+  },
+  {
+   "id": "relic-sylvan-kettlebell",
+   "name": "Kettlebell Guard",
+   "category": "relic",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Sylvan Kettlebell",
+     "role": "protection"
+    },
+    {
+     "type": "unit",
+     "name": "Faelan Twinspell",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Peak Caedrel",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Sylvan Kettlebell (CURRENT Dec rotation, Shop Tier 5): 'After (2) turns, get a spell: Give an ally Barrier and +5 DMG. (2 uses left!)'",
+    "Put both spells on the carry that must survive the first hit (Peak Caedrel / Faelan Twinspell)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5 pick, pays 2 turns later",
+    "stage": "Final Stage"
+   },
+   "positioning": "The carry in the back row.",
+   "payoff": "+10 DMG permanent (Recruit-phase gain) and 2 Barriers over the run.",
+   "counters": [
+    "Slow; weaker than most Tier 5 relics from your other two factions"
+   ],
+   "notes": "In the Dec rotation. Take it only if your other dealers' Tier 5 relics are worse."
+  },
+  {
+   "id": "relic-lifesprig-mass-replay",
+   "name": "Lifesprig Recall",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Lifesprig",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Unifying Swordmaster",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Chaining Archivist",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Lifesprig (EPIC): 'Get spell: Give your units +7/+7 and return them to your hand.'",
+    "Your whole board returns to hand with +7/+7; replay it in Combo order (Tier 1-3 Combo units first, Unifying, then Tier 5s, Chaining Archivist last) and every Play and Combo fires again."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5",
+    "stage": "Final Stage"
+   },
+   "positioning": "Replay into the same slots.",
+   "payoff": "+7/+7 on 6 units, plus a full extra replay turn (6 Elves played for Chaining/Weaver/Archmage counters).",
+   "counters": [
+    "Hand overflow: a full hand destroys extra cards - cast it with the hand empty"
+   ],
+   "notes": "NOT in the Dec rotation (rotations [] in relics.json); listed for when it returns."
+  },
+  {
+   "id": "relic-winged-blade",
+   "name": "Winged Volley",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Winged Blade",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Windstrike Grandmaster",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Peak Caedrel",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Winged Blade (EPIC): 'Kickstart: Give a random ally Ranged.'",
+    "On a Grandmaster Multistrike row, one more Ranged attacker swings twice without taking damage back."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Tier 4",
+    "stage": "Group Stage"
+   },
+   "positioning": "Ranged matters most on front-row attackers, which take return hits.",
+   "payoff": "One free Ranged per combat.",
+   "counters": [
+    "Random target"
+   ],
+   "notes": "Rotated in May, July, Aug, Sep and Nov 2026 - not Dec."
+  },
+  {
+   "id": "relic-lifeforce-seeker",
+   "name": "Lifeforce Coins",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Lifeforce Seeker",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Archmage Caedrel",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Wistful Willow",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Lifeforce Seeker (EPIC): 'After you play (3) units, get 7 Coins at the start of your next turn. (1 use left!)'",
+    "Free replays count as plays, so the 3 plays happen the turn you take it."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Tier 4",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "None.",
+   "payoff": "+7 coins next turn = 2 units + 1 refresh.",
+   "counters": [
+    "One use"
+   ],
+   "notes": "June rotation only, not Dec."
+  },
+  {
+   "id": "relic-moon-dew",
+   "name": "Dewfall Upgrade",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Moon Dew",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Wistful Willow",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Spell Weaver",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Moon Dew (EPIC): 'When you play a unit, reduce the cost of upgrading the Shop by 2 Coins. (4 uses left!)'",
+    "Willow/Weaver replays are free plays, so the 4 uses cost nothing."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "Tier 3 to 4",
+    "stage": "Group Stage"
+   },
+   "positioning": "None.",
+   "payoff": "-8 coins off upgrades.",
+   "counters": [
+    "None"
+   ],
+   "notes": "Not in a 2026 rotation per relics.json."
+  },
+  {
+   "id": "spell-rebounding-trinket",
+   "name": "Trinket Replay",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Rebounding Trinket",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Unifying Swordmaster",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Rebounding Trinket (Dec w1 rotation): 'Return an ally to your hand.'",
+    "Return Unifying Swordmaster (all Combos again, +3/+3 per Combo) or Chaining Archivist (row +8/+8 per Elf played)."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Tier 4+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Replay into the same slot.",
+   "payoff": "One extra full Combo chain.",
+   "counters": [
+    "Rotates weekly; spells don't trigger Combo themselves (Combo needs a unit play)"
+   ],
+   "notes": "Same job as Recall (Echo Weaver / Recalling Everglow), but works on any ally. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
+  },
+  {
+   "id": "spell-spyglass-t5",
+   "name": "Spyglass Spark",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Spyglass",
+     "role": "enabler"
+    },
+    {
+     "type": "spell",
+     "name": "Arcane Contract",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Faelan Twinspell",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Spyglass (Dec w1): 'Get a unit of your shop tier.' At Tier 5 that is a free Tier 5 unit - playing it fires every Combo on the board, Faelan Twinspell included.",
+    "Arcane Contract (Dec w1): 'Get a unit of your most common faction.' A free Elf - one more Elf played for Weaver/Archivist counters."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5",
+    "stage": "Final Stage"
+   },
+   "positioning": "None.",
+   "payoff": "Free unit worth 3 coins plus a Combo chain.",
+   "counters": [
+    "Rotates weekly"
+   ],
+   "notes": "Both in Dec w1. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
+  },
+  {
+   "id": "spell-jingle-sunlit",
+   "name": "Sunlit Ambush",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Jingle-Go-Round",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Sunlit Archer",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Jingle-Go-Round (Dec w1): 'The first (1) unit you summon each combat gains DMG equal to your strongest unit.'",
+    "Sunlit Archer is summoned from hand in combat ('summon me when you have space'), so it is that first summon."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "Tier 3+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Sunlit Archer in hand; Taunt in front so the space opens early.",
+   "payoff": "A Ranged 7+ DMG archer arrives with your strongest unit's DMG added (e.g. +40 from a grown Faelan Twinspell) for that combat, and keeps its own +5 DMG permanently.",
+   "counters": [
+    "No space opens (no ally dies); summon-blockers"
+   ],
+   "notes": "Dec w1. Only the first summon each combat gets it - Sunlit is usually the only summon Roni makes. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
+  },
+  {
+   "id": "spell-unyielding-helmet",
+   "name": "Helmet Income",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Unyielding Helmet",
+     "role": "economy"
+    },
+    {
+     "type": "spell",
+     "name": "Hodler's Fallacy",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Unyielding Helmet (Dec w1): 'Start Turn: Gain Coins equal to your Shop Tier.' The text has no use counter, so it reads as a lasting Start Turn income that grows as you upgrade (test that it persists after the first turn).",
+    "Hodler's Fallacy (Dec w1): 'Get (1) Coin. This increases each turn, up to a max of 5.' Hold it until it reads 5, then cash it on the Tier 4 or Tier 5 upgrade turn.",
+    "Roni turns coins into buys of NEW pieces (replays are already free), so extra coins go straight into Tier 5 Elves and Emerald Charm refreshes."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "cast Helmet as early as possible",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "None.",
+   "payoff": "Helmet: +3 coins per turn at Tier 3, +5 at Tier 5 (one extra unit every turn); Hodler's: up to 5 coins once.",
+   "counters": [
+    "Rotates weekly; Hodler's Fallacy takes a hand slot while it grows"
+   ],
+   "notes": "Both in Dec w1. Ranked above most Tier 5 relics for 'max profit'. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
+  },
+  {
+   "id": "spell-triggered-demise-rancorous",
+   "name": "Rancorous Echo",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Triggered Demise",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Rancorous Swordmaster",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Triggered Demise (Dec w1): 'Trigger an ally's Death ability.' The ally does not die, so it can fire again in combat.",
+    "Rancorous Swordmaster: 'Taunt. Death: Give Elves in the Shop +6/+6 this game.' Triggered in Recruit it buffs every later shop Elf, and it still dies first in combat (Taunt) for a second +6/+6.",
+    "Alternative target: Windstrike Boon ('Play and Death: Give an ally and units in the Shop +3 HP this game')."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Tier 4",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Rancorous in the front row so it dies early in combat.",
+   "payoff": "+12/+12 total to all later shop Elves (Recruit trigger + combat death).",
+   "counters": [
+    "Rotates weekly"
+   ],
+   "notes": "Dec w1. Shop Buff plan only: Rancorous shares the Swordmaster slot with Unifying. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
+  },
+  {
+   "id": "spell-cool-boots-triumphant",
+   "name": "Cool Boots",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Cool Boots",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Triumphant Archivist",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Cool Boots: 'Give an ally: Ongoing: I trigger my Kickstart ability 1 more time.' Triumphant Archivist's Kickstart (+12/+12 per Combo this game) fires twice.",
+    "On Windstrike Grandmaster its Kickstart fires twice: the row gets +4/+4 twice (+8/+8) for that combat; the second Multistrike adds nothing."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5",
+    "stage": "Final Stage"
+   },
+   "positioning": "On the Archivist.",
+   "payoff": "Doubles Triumphant's per-combat gain.",
+   "counters": [
+    "NOT in Dec w1 (last seen Nov w1-w2)"
+   ],
+   "notes": "Watch for it in later December weeks. Rated A, not S, because it is out of rotation in Dec w1 and only doubles one Kickstart. Kickstart gains are combat-only, so the doubled gain is re-earned every combat, never banked. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
+  },
+  {
+   "id": "spell-frost-purse-sells",
+   "name": "Frost Purse Harvest",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Frost Purse",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Master Tactician",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Blissful Soulseeker",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Superman Caedrel",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Frost Purse (Dec w1): 'Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.'",
+    "Roni has many Sell payoffs you want to sell anyway: Master/Selfless Tactician (stat dump), Blissful Soulseeker (returns an ally), Superman/Muscle-Up Caedrel (refresh with 3 Elves), Exuberant Willow, Primed/Parting Soulseeker.",
+    "Cast it last, after the sells, on the turn you cash out several Sell units."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "a planned cash-out turn",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "None.",
+   "payoff": "Doubles the sell income: each sale = 1 coin (normal) + 1 coin (Frost Purse).",
+   "counters": [
+    "Rotates weekly; counts this turn only"
+   ],
+   "notes": "Dec w1. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
+  },
+  {
+   "id": "spell-oaken-edge-safeguard",
+   "name": "Random Blessings",
+   "category": "spell",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Oaken Edge",
+     "role": "enabler"
+    },
+    {
+     "type": "spell",
+     "name": "Safeguard",
+     "role": "protection"
+    },
+    {
+     "type": "spell",
+     "name": "Cursed Heartstone",
+     "role": "protection"
+    },
+    {
+     "type": "unit",
+     "name": "Faelan Twinspell",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Oaken Edge (Dec w1): 'Give Multistrike to a random ally.' Safeguard: 'Give Barrier to a random ally.' Cursed Heartstone: 'Give Revive to a random ally.'",
+    "All random: cast them when your board is just the carry plus 1-2 units, or before you play the rest of the board, so the carry is the likely target."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "any",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "None.",
+   "payoff": "A permanent keyword on (ideally) the carry.",
+   "counters": [
+    "Random target"
+   ],
+   "notes": "Dec w1. Multistrike on a Ranged Faelan Twinspell is the best hit. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
+  },
+  {
+   "id": "spell-evergleam-echo",
+   "name": "Evergleam Recall",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Evergleam",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Echo Weaver",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Unifying Swordmaster",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Evergleam: 'Give an ally: Ongoing: My Start Turn and Ritual abilities trigger an extra time the first time they're used each turn.'",
+    "On Echo Weaver: 'Start Turn: Get 2 Recall spells' fires twice = 4 Recall spells per turn. Do NOT put it on Recaller Lyrielle: the first trigger already returned the Elf on its left, so the second trigger has no Elf there to return."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5",
+    "stage": "Final Stage"
+   },
+   "positioning": "On Echo Weaver.",
+   "payoff": "2 extra Recalls each turn = 2 extra replays (Unifying, Chaining, a Tier 5 Elf) - if you have hand space.",
+   "counters": [
+    "Not in Dec w1 (rotations [] in spells.json); hand space"
+   ],
+   "notes": "List it for when it appears. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
+  },
+  {
+   "id": "spell-forceful-replay",
+   "name": "Forced Encore",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Forceful Replay",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Unifying Swordmaster",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Chaining Archivist",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Forceful Replay: 'Trigger an ally's Play ability.' On Unifying Swordmaster it fires all Combos again; on Chaining Archivist it gives the row +8/+8 per Elf played this turn again."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Tier 4+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "None.",
+   "payoff": "One extra Play payoff without using hand space.",
+   "counters": [
+    "Not in Dec w1 (seen Apr, May, Aug w1)"
+   ],
+   "notes": "Because the unit is not played, it does not count as an Elf played or fire Combo-on-play. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
+  },
+  {
+   "id": "econ-recaller-scout",
+   "name": "Scout Relay",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Recaller Lyrielle",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Forlorn Scout",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Belated Scout",
+     "role": "economy",
+     "alternative": true
+    }
+   ],
+   "howItWorks": [
+    "The Scout slot holds ONE version: Forlorn Scout ('Play: Refresh the shop. The next unit you buy costs 1 less.') or Belated Scout ('Play: The next unit you buy costs 1 less.').",
+    "Recaller Lyrielle: 'Start Turn: Give the unit to my left +3/+3. If it is an Elf, return it to your hand.' With the Scout on its left, you replay the Scout every turn for free."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 2-6 (Tier 2-3)",
+    "stage": "Group Stage"
+   },
+   "positioning": "Scout directly to the left of Recaller Lyrielle; the Scout also grows +3/+3 per turn, so it is not a dead body.",
+   "payoff": "Forlorn: a free refresh (1 coin) + 1 coin off a buy = 2 coins of value per turn; golden Forlorn is 2 off. Also a free Tier 1 play every turn for the Deer Combo.",
+   "counters": [
+    "Nothing direct; the cost is the Lyrielle slot you later want for Unifying Swordmaster"
+   ],
+   "notes": "Forlorn Scout and Belated Scout are versions of the same Scout slot - equip one. Move Lyrielle's target from the Scout to Unifying Swordmaster once you reach Tier 4."
+  },
+  {
+   "id": "econ-zero-coin-plays",
+   "name": "Free Plays",
+   "category": "economy",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Wistful Willow",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Spell Weaver",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Archmage Caedrel",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Wistful Willow, Spell Weaver, Fortifying/Resplendant Weaver and Archmage Caedrel all say 'Start Turn: Return me to your hand.'",
+    "Buying costs 3 coins; replaying from hand costs 0. Each of these is a free play every turn: a Play trigger, a Combo trigger, and +1 to 'Elves played' / 'units played' counters.",
+    "Spell Weaver (Rare, Tier 5) is the best value: a free Tier 5 play every turn fires every Combo on the board and gives 'your Elves +3/+3'."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "from turn 1 (Willow), Tier 5 (Weaver/Archmage)",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "None; replay them into the same slots.",
+   "payoff": "2-3 free plays per turn, worth 6-9 coins of buys in counter terms.",
+   "counters": [
+    "A 6-card hand; overflow is destroyed"
+   ],
+   "notes": "This is why Roni's 'max profit' is plays, not coins."
+  },
+  {
+   "id": "econ-exuberant-willow",
+   "name": "Willow Ladder",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Exuberant Willow",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Exuberant Willow: 'Sell: Get a different Tier (1) Elf next turn (increases each turn).'",
+    "Buy it early and keep it; the Tier in brackets goes up every turn. Sell it when it reaches the Tier you need (e.g. Tier 4 for a Unifying Swordmaster roll)."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "buy turn 1-2, sell turn 4-6",
+    "stage": "Group Stage"
+   },
+   "positioning": "Any slot while you hold it (2/2 body).",
+   "payoff": "3 coins in, 1 back, plus a free Elf of a higher Tier: a Tier 4 Elf for a net 2 coins.",
+   "counters": [
+    "Holding a weak 2/2 for several turns"
+   ],
+   "notes": "Golden: '2 different Tier (1) Elves'. Pairs with Verdant Hand (+2/+2 on the Elf you get) and, in Clan War prep runs / Gauntlet only, the dealer spell Frost Purse (+1 coin)."
+  },
+  {
+   "id": "econ-verdant-scout",
+   "name": "Verdant Coins",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Verdant Scout",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Windstrike Grandmaster",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Verdant Scout: 'Ongoing: After your unit attacks, gain 1 Coin next turn. (2 left!)'",
+    "Any of your units attacking counts, so 2 coins arrive every combat in which two of your units attack."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "turns 1-5",
+    "stage": "Group Stage"
+   },
+   "positioning": "Anywhere; Verdant Scout itself need not attack.",
+   "payoff": "+2 coins next turn (golden: +4) - almost a free unit every 1.5 turns early.",
+   "counters": [
+    "Board wipes before your units attack"
+   ],
+   "notes": "Use count may reset per combat or be a one-time 2; the data does not say. Sell it once Tier 5 slots are tighter."
+  },
+  {
+   "id": "econ-superman-refresh",
+   "name": "Elven Restock",
+   "category": "economy",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Superman Caedrel",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Sylvan Scout",
+     "role": "economy"
+    },
+    {
+     "type": "hero",
+     "name": "Commander Lucius",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Superman Caedrel: 'Sell: Refresh the Shop with 3 Elves, then give them Ranged and half my stats.' Sylvan Scout: 'Play: Refresh your shop and add 2 random Elves to it.'",
+    "Both are free refreshes that also count toward Commander Lucius ('After Refreshing the Shop (5) times, units in your current Shop cost 2 less')."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5 cash-out",
+    "stage": "Final Stage"
+   },
+   "positioning": "None.",
+   "payoff": "A free 3-Elf refresh (+1 coin for the sale); with Lucius active those 3 Elves cost 1 coin each.",
+   "counters": [
+    "Pool luck"
+   ],
+   "notes": "Golden Sylvan Scout: 'Refresh your shop with Elves'."
+  },
+  {
+   "id": "econ-refreshing-alchemist",
+   "name": "Cheap Rolls",
+   "category": "economy",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Refreshing Alchemist",
+     "role": "economy"
+    },
+    {
+     "type": "hero",
+     "name": "Commander Lucius",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Refreshing Alchemist (Tier 3): 'Combo: Your next Refresh costs 1 less. (4 left!)' Every Tier 3+ play (any faction) fires it; a refresh costs 1, so each discount is a free refresh.",
+    "Commander Lucius: 'After Refreshing the Shop (5) times, units in your current Shop cost 2 less.' The free refreshes count toward the 5."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "Tier 3-4",
+    "stage": "Group Stage"
+   },
+   "positioning": "Anywhere.",
+   "payoff": "Up to 4 free refreshes over its life (golden: 'Your next 2 Refreshes cost 1 less' per Combo); with Lucius they push you toward 1-coin buys.",
+   "counters": [
+    "It is a 3/3 body - sell it once the 4 uses are spent"
+   ],
+   "notes": "Weaker than Jubilant Alchemist in most plans; take it when you play with Commander Lucius."
+  },
+  {
+   "id": "econ-upgrade-timing",
+   "name": "Canopy Climb",
+   "category": "economy",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Aemon Mysticheart",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Wistful Willow",
+     "role": "enabler"
+    },
+    {
+     "type": "relic",
+     "name": "Moon Dew",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Roni's engines key off Tier: a Combo unit only fires on plays of at least its Tier, and Unifying (Tier 4) and every scaling payoff (Tier 5) come late.",
+    "Aemon Mysticheart ('Shop upgrades cost 1 less. Start Turn: Upgrade the Shop instantly if its upgrade cost is less than your unit count') and Moon Dew ('When you play a unit, reduce the cost of upgrading the Shop by 2 Coins') turn free replays into cheaper upgrades.",
+    "Spend turns 1-3 on Tier 1-2 tempo (Windstrike Grandmaster, Deer, Willow), then push upgrades whenever the board can draw the round."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 3-7",
+    "stage": "Group Stage"
+   },
+   "positioning": "None.",
+   "payoff": "Tier 4 one or two turns sooner = Unifying's chain online before the Final Stage.",
+   "counters": [
+    "Losing Group Stage rounds while you upgrade - only 3 points per win, 1 per draw"
+   ],
+   "notes": "Group Stage losses cost only points; Final Stage losses cost Hearts. Greed early, stabilise before round 6."
+  },
+  {
+   "id": "golden-grandmaster",
+   "name": "Golden Gale",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Windstrike Grandmaster",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Castigating Noble",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Golden Windstrike Grandmaster: 'Kickstart: Give the allies in my row +8/+8 and Multistrike.'",
+    "It is Tier 2, so its 3 copies come early; Castigating Noble ('Play: Make a random Tier 1-3 ally Golden') can golden it outright."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 3-6",
+    "stage": "Group Stage"
+   },
+   "positioning": "Back row with your two best attackers.",
+   "payoff": "+8/+8 and Multistrike on each row-mate every combat. A golden made by merging 3 copies gives a Discover of shop tier +1 when deployed; a unit turned golden on the board by Castigating Noble is not 'deployed', so do not count on that Discover.",
+   "counters": [
+    "Combat-only gains"
+   ],
+   "notes": "Best early golden target."
+  },
+  {
+   "id": "golden-unifying",
+   "name": "Golden Unity",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Unifying Swordmaster",
+     "role": "carry"
+    },
+    {
+     "type": "relic",
+     "name": "Sylvan Binding",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Golden Unifying Swordmaster: 'Play: Trigger your units' Combo abilities and give your units +6/+6 for each Combo triggered.'",
+    "Sylvan Binding (Tier 3 pick) copies 'the next unit you buy' - to use it on Unifying you must buy nothing between taking it and seeing Unifying at Tier 4. Usually it is better spent on Glorious Enchanter / Master Tactician, and Unifying is gold'ed by plain pool luck."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Tier 4-5",
+    "stage": "Final Stage"
+   },
+   "positioning": "Left of Recaller Lyrielle.",
+   "payoff": "Doubles the chain buff: 4 Combos = +24/+24 to every unit per play.",
+   "counters": [
+    "Only 6 copies of each unit in the shop pool (official); whether other players in the lobby draw from the same pool is unconfirmed"
+   ],
+   "notes": "The highest-impact golden for Roni."
+  },
+  {
+   "id": "golden-tripling-weaver",
+   "name": "Any-Elf Triple",
+   "category": "golden",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Tripling Weaver",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Faelan Twinspell",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Tripling Weaver: 'I can triple with any Elf.' 2 copies of Faelan Twinspell + Tripling Weaver = Golden Faelan Twinspell ('Combo: Give me +14/+10 permanently and Ranged or Barrier until next turn').",
+    "Golden Tripling Weaver's text is different: 'Sell: Get a random Golden Elf.'"
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5",
+    "stage": "Final Stage"
+   },
+   "positioning": "None.",
+   "payoff": "A golden carry from only 2 real copies, plus a Discover of shop tier +1.",
+   "counters": [
+    "Takes the Weaver slot - you lose Echo/Resplendant/Spell Weaver"
+   ],
+   "notes": "Golden stats are the 2 strongest merged units, so merge after the Faelan has grown."
+  },
+  {
+   "id": "golden-resonant-stag",
+   "name": "Twin Echo",
+   "category": "golden",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Resonant Stag",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Faelan Twinspell",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Golden Resonant Stag: 'Combo: Trigger a different ally's Combo ability (twice).'"
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5",
+    "stage": "Final Stage"
+   },
+   "positioning": "Front row body.",
+   "payoff": "Each Tier 5 play: Faelan fires 3 times (own + twice) = +21/+15.",
+   "counters": [
+    "Low"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "golden-faelan-gilded",
+   "name": "Gilded Kickstart",
+   "category": "golden",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Faelan the Gilded",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Windstrike Grandmaster",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Faelan the Gilded: 'Combo and Kickstart: Make a random ally Golden until next turn.'",
+    "At Kickstart a random ally fights as golden (golden stats and golden effect) - on Windstrike Grandmaster that means +8/+8 to its row."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5",
+    "stage": "Final Stage"
+   },
+   "positioning": "Kickstarts resolve in slot order 1-6 (official): Faelan the Gilded must sit in an EARLIER slot than Windstrike Grandmaster, or Grandmaster has already fired its normal Kickstart before it turns golden. Small boards raise the odds of a good target.",
+   "payoff": "A temporary golden every combat and every Tier 5 play.",
+   "counters": [
+    "Random"
+   ],
+   "notes": "Golden Faelan the Gilded: '2 random allies'. Outclassed by Faelan Twinspell for the slot."
+  },
+  {
+   "id": "neutral-triggered-squire",
+   "name": "Squire's Command",
+   "category": "neutral",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Triggered Squire",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Unifying Swordmaster",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Triggered Squire (Jingle Jack, Tier 3): 'Play: Choose a different ally to trigger its Play ability. (1 left!)' Choose Unifying Swordmaster: all Combos fire again.",
+    "Triggered Squire is also a Tier 3 unit play, so it fires your Tier 1-3 Combos by itself."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Tier 4+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "None.",
+   "payoff": "One extra Unifying chain (golden Squire: twice).",
+   "counters": [
+    "1 use"
+   ],
+   "notes": "Faction powered: Elf (Roni). Also works on Chaining Archivist. Triggered Squire and Earnest Squire are versions of the same Neutral slot (SK_3_10) - equip one."
+  },
+  {
+   "id": "neutral-ruhroh-dogsitter",
+   "name": "Doggo Plays",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Ruh-Roh Dogsitter",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Archmage Caedrel",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Parched Deer",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Ruh-Roh Dogsitter (Jingle Jack, Tier 1): 'Play: Get a Triggered Doggo that sells for 2 Coins.'",
+    "Two unit plays (Dogsitter + Doggo) for Archmage Caedrel / Caedrel the Wise ('for each unit you played'), the Deer Tier 1 Combo, Moon Dew and Lifeforce Seeker. Then sell both: 2 + 1 = 3 coins back."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "any",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Neither needs to stay.",
+   "payoff": "2 unit plays for 0 net coins.",
+   "counters": [
+    "They are Neutral, not Elves - they do not count for 'Elves played'"
+   ],
+   "notes": "Faction powered: Elf (Roni) 'units played' payoffs only."
+  },
+  {
+   "id": "neutral-overseer-shakka",
+   "name": "Overseer Bloom",
+   "category": "neutral",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Overseer Shakka",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Symbiotic Caedrel",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Overseer Shakka (Jingle Jack, Tier 5): 'End Turn: Give allies +3/+3, repeat if you have 2 or more different factions.' Elf + Neutral already makes 2 factions, so it is +6/+6 a turn.",
+    "Each ally gaining stats triggers Symbiotic Caedrel (+3/+3 per ally per application)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5",
+    "stage": "Final Stage"
+   },
+   "positioning": "Any.",
+   "payoff": "+6/+6 to all allies every turn; with 4 other allies (besides Shakka and Caedrel) Symbiotic Caedrel gets 8 triggers = +24/+24 a turn from Shakka alone.",
+   "counters": [
+    "Single-faction boards (Shakka's own faction counts)"
+   ],
+   "notes": "Faction powered: Elf (Roni). Playing Shakka is also a Tier 5 play that fires every Combo."
+  },
+  {
+   "id": "neutral-prodigal-son",
+   "name": "Prodigal Promotion",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Prodigal Son",
+     "role": "enabler"
+    },
+    {
+     "type": "relic",
+     "name": "Verdant Hand",
+     "role": "payoff",
+     "id": "Relic_SK_2_3"
+    },
+    {
+     "type": "unit",
+     "name": "Glorious Enchanter",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Prodigal Son (Jingle Jack, Tier 2): 'Play: Transform a unit into another of the same faction from 1 Tier higher and return it to your hand.'",
+    "Turn a spent Deer into a Tier 2 Elf, or a Tier 4 Elf into a Tier 5 one; it lands in hand (Verdant Hand +2/+2) and the replay is a higher-Tier Combo trigger."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "Tier 2-4",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "None.",
+   "payoff": "A free +1 Tier upgrade on a card plus one extra play.",
+   "counters": [
+    "Random result within the faction"
+   ],
+   "notes": "Faction powered: Elf (Roni)."
+  },
+  {
+   "id": "neutral-earnest-squire",
+   "name": "Squire's Market",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Earnest Squire",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Flexing Archivist",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Earnest Squire (Jingle Jack, Tier 3): 'Play: Units in the Shop gain +2/+2 this game.' It buffs all shop units, not only Elves.",
+    "It is also a Tier 3 play, so it fires your Tier 1-3 Combos (Deer, Glorious Enchanter, Master Enchanter) - and each of those Combos is a Flexing Archivist trigger (+6/+4 to shop Elves this game)."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "Tier 3",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "None.",
+   "payoff": "+2/+2 to every unit the shop offers for the rest of the game.",
+   "counters": [
+    "None"
+   ],
+   "notes": "Faction powered: Elf (Roni) Shop Buff line. Same Neutral slot as Triggered Squire - equip one."
+  },
+  {
+   "id": "neutral-castigating-noble",
+   "name": "Noble Gilding",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Castigating Noble",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Glorious Enchanter",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Windstrike Grandmaster",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Castigating Noble (Jingle Jack, Tier 3): 'Play: Make a random Tier 1-3 ally Golden.'",
+    "Keep only the Tier 1-3 ally you want gold on the board when you play it (Windstrike Grandmaster, Glorious Enchanter, Master Tactician)."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "Tier 3",
+    "stage": "Group Stage"
+   },
+   "positioning": "None.",
+   "payoff": "A free golden (and its Discover of shop tier +1).",
+   "counters": [
+    "Random among Tier 1-3 allies"
+   ],
+   "notes": "Faction powered: Elf (Roni)."
+  },
+  {
+   "id": "neutral-unity-income",
+   "name": "Unity Dividend",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Unity Unleashed",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Unity Unleashed (Jingle Jack, Tier 4): 'Start Turn: Gain 3 Coins.' (golden: 4).",
+    "It is the Tier 4 Neutral unit slot (SK_3_14); Keeper of Unity ('Start Turn: Gain 1 Coin') is the cheaper version of the SAME slot - you equip one, never both.",
+    "Being a Tier 4 play it also fires your Tier 1-4 Combos the turn you buy it."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Tier 4",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Front row 6/6 body.",
+   "payoff": "+3 coins every turn = a free unit per turn.",
+   "counters": [
+    "Takes a board slot"
+   ],
+   "notes": "Faction powered: Elf (Roni) economy. Sell it on the last Group Stage turns when the board slot is worth more than 3 coins a turn."
+  },
+  {
+   "id": "recalling-everglow-unifying",
+   "name": "Double Recall",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Recalling Everglow",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Unifying Swordmaster",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Recalling Everglow (Tier 4): 'Sell: Get a Recall spell and return an ally Elf to your hand.' One sale = one return now plus a Recall spell ('Return an Elf to your hand.') for later.",
+    "Return Unifying Swordmaster and replay it (all Combos fire, +3/+3 per Combo), then cast the Recall on it and replay it again: two extra Unifying chains from one sale.",
+    "Each Unifying replay is also a Tier 4 play, so Tier 1-4 Combos fire naturally on top of the forced ones."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Tier 4-5, on a turn Unifying is already on the board",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Recalling Everglow can sit anywhere until it is sold; replay Unifying back into the slot left of Recaller Lyrielle so the Start Turn return still works.",
+   "payoff": "2 extra Unifying chains for 3 coins (1 back on the sale). With Glorious Enchanter + Faelan Twinspell on board each chain is 3 Combos: Faelan +7/+5, the Glorious target +10/+10 (two Glorious fires on a Tier 5), every unit +6/+6.",
+   "counters": [
+    "Needs 2 free hand slots at once (the returned Elf and the Recall)",
+    "One-shot: the unit is gone after the sale"
+   ],
+   "notes": "Golden Recalling Everglow gives a 'Golden Recall spell' (its effect is not in our data). Recalling Everglow shares the Everglow slot with Everglow Radiant / Flowing Everglow - equip one."
+  },
+  {
+   "id": "blooming-melody-sunlit",
+   "name": "Sunrise Volley",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Blooming Melody",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Sunlit Archer",
+     "role": "carry"
+    },
+    {
+     "type": "relic",
+     "name": "Verdant Hand",
+     "id": "Relic_SK_2_3",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Blooming Melody (Tier 4): 'Start Turn: Return an ally Elf to your hand and give it +6/+6.'",
+    "Sunlit Archer (Tier 3): 'While in your hand at the start of combat, summon me when you have space and gain +5 DMG permanently.' Leave it in hand after Melody returns it - do not replay it.",
+    "With a full board the Archer arrives when the first ally dies and keeps +5 DMG permanently; Verdant Hand (Dec) adds +2/+2 each time it is added to your hand (if return counts as 'added')."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Tier 4 onward",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Full 6-unit board with a Taunt or Barrier unit in front so a slot opens; the summoned Archer takes over the dead unit's slot in the attack order (rules.json community).",
+   "payoff": "Per cycle: Sunlit +6/+6 (Melody) and +5 DMG permanent (+2/+2 more with Verdant Hand) and a surprise Ranged attacker mid-combat.",
+   "counters": [
+    "Boards that never kill one of your units early - no space, no summon",
+    "Hand space"
+   ],
+   "notes": "Only works if the summoned Sunlit is on your board at the next Start Turn - the data does not say; test once. Blooming Melody returns 'an ally Elf' - which one is chosen is not stated, so keep Sunlit the obvious target (e.g. few other Elves). Golden Blooming Melody returns 2 Elves with +12/+12."
+  },
+  {
+   "id": "poised-stag-twinspell",
+   "name": "Twin Antlers",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Poised Stag",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Faelan Twinspell",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Poised Stag (Tier 5, 8 DMG): 'Kickstart: Give 2 allies Multistrike and my DMG.'",
+    "Faelan Twinspell grows '+7/+5 permanently' per Combo and takes 'Ranged or Barrier until next turn' - a Ranged Multistrike Faelan attacks twice without return damage.",
+    "Poised Stag's gift is Kickstart = combat-only; it is re-applied every combat."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5",
+    "stage": "Final Stage"
+   },
+   "positioning": "Poised Stag front (8/8 body); Faelan in the back. With only Faelan plus a few allies the '2 allies' are more likely to include it.",
+   "payoff": "Each combat: 2 allies +8 DMG and a second attack; on a grown Faelan that doubles your biggest hitter.",
+   "counters": [
+    "The text does not say how the 2 allies are chosen",
+    "Taunt walls absorb both swings"
+   ],
+   "notes": "Golden: '4 allies' and double base DMG. Poised Stag shares the Stag slot with Resonant Stag - Combo builds want Resonant, tempo builds Poised."
+  },
+  {
+   "id": "spell-yule-express",
+   "name": "Yule Coin Haul",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Yule Express",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Wistful Willow",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Yule Express (Dec w1): 'Fill your hand with a random assortment of your most common faction's Spells (Brews, Treasures, Focus Spells, or Augments), or Coin Spells.' Elves have none of the four listed spell families, so for a Roni board the wording leaves Coin Spells.",
+    "Roni's hand is busy with Start Turn returns: replay Willow / Weavers / Archmage Caedrel first, THEN cast Yule Express so the empty hand fills with coin."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "a turn you want to spike (Tier 4 or Tier 5 upgrade)",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "None.",
+   "payoff": "Up to 5-6 Coin Spells (hand is 6 cards) - the exact Coin Spell text is not in our data; test the value.",
+   "counters": [
+    "Rotates weekly",
+    "Unused Coin Spells block the hand slots your replays need next Start Turn"
+   ],
+   "notes": "Dec w1. If your most common faction is a partner dealer that has Brews/Treasures/Focus Spells/Augments, you get those instead. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
+  },
+  {
+   "id": "spell-conquest-hammer-volley",
+   "name": "Victor's Hammer",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Conquest Hammer",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Windstrike Grandmaster",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Symbiotic Caedrel",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Conquest Hammer (Dec w1): 'Give your units +2/+2 for each combat you won this game.' Cast in Recruit, so the gain is permanent.",
+    "Windstrike Grandmaster's Tier 2 Multistrike row is Roni's best way to win early rounds - every win adds +2/+2 to the Hammer.",
+    "Symbiotic Caedrel ('When a different ally gains stats, give me +3/+3') turns the group buff into +3/+3 per other ally on top."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "hold it until the late Group Stage or Final Stage",
+    "stage": "Final Stage"
+   },
+   "positioning": "Cast with a full board so all 6 units get it.",
+   "payoff": "5 wins = +10/+10 on every unit; with Symbiotic Caedrel and 5 other allies, Caedrel also gets +15/+15.",
+   "counters": [
+    "Rotates weekly",
+    "Lost early rounds shrink it"
+   ],
+   "notes": "Dec w1. Holding it costs a hand slot - Roni's tightest resource. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
+  },
+  {
+   "id": "neutral-death-metal-warhorse",
+   "name": "Warhorse Encore",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Death Metal",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Faelan Twinspell",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Glorious Enchanter",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Death Metal (Jingle Jack, Tier 5): 'Play: Get a Warhorse.' Playing it is a Tier 5 unit play, so every Combo on your board fires - Faelan Twinspell (+7/+5 permanently) included.",
+    "Warhorse (Tier 3): 'Play: Give an ally of each faction and a different Neutral unit +4/+4.' Playing it is a second unit play: Tier 1-3 Combos (Glorious Enchanter, Master Tactician, Deer) fire again, and an Elf ally plus Death Metal get +4/+4.",
+    "Two unit plays for one buy also feed Archmage Caedrel / Caedrel the Wise ('for each unit you played'); they are Neutral, so they do NOT count as Elves played."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5",
+    "stage": "Final Stage"
+   },
+   "positioning": "Death Metal (8/5) is a filler body; sell it later.",
+   "payoff": "One buy = a full Tier 5 Combo chain + a Tier 3 Combo chain + +4/+4 on an Elf and on Death Metal.",
+   "counters": [
+    "Neutral bodies do not count for 'Elves played' payoffs"
+   ],
+   "notes": "Faction powered: Elf (Roni) Combo line. Heavy Death Metal ('Play and Death: Get a Warhorse') is the same slot (SK_3_20) and adds a second Warhorse when it dies."
+  },
+  {
+   "id": "neutral-gilded-gifter",
+   "name": "Gifted Restock",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Gilded Gifter",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Flexing Archivist",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Gilded Gifter (Jingle Jack, Tier 4): 'Sell: Refresh the Shop with units of your most common faction and steal one.' On a Roni board the most common faction is Elf: a free all-Elf refresh plus one Elf for free.",
+    "Every Elf it shows carries your 'Elves in the Shop ... this game' buffs (Flexing Archivist, Melody the Scion, Rancorous Swordmaster)."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Tier 4-5 cash-out turn",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Bench body until sold.",
+   "payoff": "Sell: 1 coin + a free refresh + a stolen pre-buffed Elf (3 coins of value) = net profit on the 3-coin buy.",
+   "counters": [
+    "If a partner faction outnumbers your Elves, the refresh shows that faction instead"
+   ],
+   "notes": "Faction powered: Elf (Roni) Shop Buff line. Golden steals 2. Same Neutral slot (SK_3_12) as Gilded Aspirant / Vindicator / Crusader."
+  }
+ ],
+ "economy": {
+  "summary": "Roni earns most of its value from FREE PLAYS rather than coins: units that return to hand every Start Turn (Willows, Spell/Resplendant/Fortifying Weaver, Archmage Caedrel) and returners (Recaller Lyrielle, Echo Weaver Recalls, Blissful Soulseeker) replay for 0 coins, and each replay is a Play, a Combo trigger and an 'Elf played'. Spend coins on new pieces and upgrades; spend replays on payoffs.",
+  "loop": [
+   "Turn 1-2 (Tier 1): buy a Deer (Combo starter) and Wistful Willow or a Scout; Exuberant Willow if you want a later free Elf.",
+   "Turn 2-4 (Tier 2): Windstrike Grandmaster for tempo; Recaller Lyrielle with a Scout on its left = free refresh/discount every turn; take Verdant Hand at the Tier 2 upgrade.",
+   "Turn 4-6 (Tier 3): Glorious Enchanter / Master Tactician grow on every Tier 3+ play; take Sylvan Binding and spend it on the next key buy.",
+   "Tier 4: Unifying Swordmaster, then move it to the left of Recaller Lyrielle; take Emerald Charm and spend both refreshes on finding Tier 5 Elves.",
+   "Tier 5: free Tier 5 plays every turn (Spell/Echo Weaver, Archmage Caedrel); sell Tacticians / Superman Caedrel on cash-out turns (in Clan War prep runs / Gauntlet, the dealer spell Frost Purse doubles those coins)."
+  ],
+  "bestCoinCards": [
+   "Forlorn Scout",
+   "Belated Scout",
+   "Verdant Scout",
+   "Sylvan Scout",
+   "Exuberant Willow",
+   "Refreshing Alchemist",
+   "Superman Caedrel",
+   "Spell Weaver",
+   "Wistful Willow",
+   "Ruh-Roh Dogsitter",
+   "Unity Unleashed",
+   "Gilded Gifter"
+  ],
+  "refreshTips": [
+   "Refresh = 1 coin; Forlorn Scout and Sylvan Scout refresh for free on Play, Superman/Muscle-Up Caedrel on Sell - put the Scout to the left of Recaller Lyrielle to get it every turn.",
+   "Freeze after a big shop-buff turn (Flowing Everglow, Flexing Archivist): 'this turn' / 'until next turn' buffs are lost if the units leave.",
+   "With Commander Lucius, count free refreshes toward the 5 before you spend coins on rolls.",
+   "Emerald Charm's 2 uses fire on your next refreshes - keep coins to buy the Tier 5 Elves it shows.",
+   "In Clan War prep runs / Gauntlet only (dealer spells are not drawn in standard runs), the Dec week-1 coin spells Unyielding Helmet ('Start Turn: Gain Coins equal to your Shop Tier'), Hodler's Fallacy ('Get (1) Coin. This increases each turn, up to a max of 5'), Frost Purse (+1 Coin per unit sold, +2 per unit sacrificed, up to 12) and Yule Express (fills your hand with Coin Spells on an Elf board) add income."
+  ],
+  "upgradeTiming": "Stay on Tier 2 only as long as Windstrike Grandmaster carries the board (about turns 2-4), then upgrade steadily: Tier 4 (Unifying) is when the engine starts and Tier 5 (free Tier 5 plays, Archivists, Faelan) is when it scales. Upgrade on turns your board can still draw; Group Stage losses cost only points, Final Stage losses cost Hearts. Aemon Mysticheart and Moon Dew make free replays pay for upgrades."
+ },
+ "goldenPriorities": [
+  {
+   "name": "Unifying Swordmaster",
+   "why": "Golden: 'Play: Trigger your units' Combo abilities and give your units +6/+6 for each Combo triggered.' - doubles the whole-board buff of every chain."
+  },
+  {
+   "name": "Windstrike Grandmaster",
+   "why": "Golden: 'Kickstart: Give the allies in my row +8/+8 and Multistrike.' Tier 2 copies come early - the best Group Stage golden."
+  },
+  {
+   "name": "Faelan Twinspell",
+   "why": "Golden: 'Combo: Give me +14/+10 permanently and Ranged or Barrier until next turn.' Twice the permanent growth per Combo; Tripling Weaver can complete it."
+  },
+  {
+   "name": "Glorious Enchanter",
+   "why": "Golden: 'Give an ally stats equal to double its Tier permanently' - +10/+10 per Combo on a Tier 5 carry."
+  },
+  {
+   "name": "Triumphant Archivist",
+   "why": "Golden: 'Kickstart: Gain +24/+24 for each Combo triggered this game.'"
+  },
+  {
+   "name": "Resonant Stag",
+   "why": "Golden: 'Trigger a different ally's Combo ability (twice).'"
+  },
+  {
+   "name": "Chaining Archivist",
+   "why": "Golden: 'Give units in my row +16/+16. Repeat for each Elf you played this turn.'"
+  },
+  {
+   "name": "Enchantress Melody",
+   "why": "Golden: 'Start Turn: Return your ally Elves to your hand.' - removes the row limit, so the whole board replays."
+  },
+  {
+   "name": "Recaller Lyrielle",
+   "why": "Golden: 'Give the unit to my left +6/+6. If it is an Elf, return it to your hand.'"
+  }
+ ],
+ "gamePlans": [
+  {
+   "name": "Recall Chain (Combo / Triumphant)",
+   "opener": "Tier 1-2: Parched Deer (every play fires its Combo, banked by Triumphant later), Wistful Willow, Forlorn Scout to the left of Recaller Lyrielle for a free refresh every turn; Windstrike Grandmaster for tempo. Take Verdant Hand at Tier 2.",
+   "midgame": "Tier 3: Glorious Enchanter + Master Tactician (they grow on every Tier 3+ play); Sylvan Binding on the first of them. Tier 4: Unifying Swordmaster goes to the left of Recaller Lyrielle (replayed every turn); Emerald Charm to find Faelan Twinspell / Triumphant Archivist / Echo Weaver.",
+   "endgame": "Board: Unifying Swordmaster, Recaller Lyrielle, Glorious Enchanter (front); Faelan Twinspell, Triumphant Archivist, Echo Weaver (back). Each turn: replay Unifying (all Combos), Recall Echo Weaver and replay it (Tier 5 play, all Combos again), then buys. Lord Astral gives Triumphant Ranged. Sell Master Tactician into Faelan when you need the slot.",
+   "keyPieces": [
+    "Unifying Swordmaster",
+    "Recaller Lyrielle",
+    "Echo Weaver",
+    "Faelan Twinspell",
+    "Triumphant Archivist",
+    "Glorious Enchanter",
+    "Master Tactician"
+   ],
+   "heroes": [
+    "Aemon Mysticheart",
+    "Elara Gladewood",
+    "Lord Astral de Eion",
+    "Commander Lucius",
+    "Gravemist Lana"
+   ],
+   "relics": [
+    "Verdant Hand#Relic_SK_2_3",
+    "Sylvan Binding",
+    "Emerald Charm",
+    "Sylvan Kettlebell"
+   ],
+   "loadout": [
+    {
+     "card": "Forlorn Scout",
+     "budget": "Belated Scout",
+     "why": "Free refresh + discount, replayed by Recaller Lyrielle early"
+    },
+    {
+     "card": "Parched Deer",
+     "budget": "Deerest",
+     "why": "Tier 1 Combo that fires on every play; Barrier front"
+    },
+    {
+     "card": "Wistful Willow",
+     "budget": "Willow Sprout",
+     "why": "Free Elf play each turn; 2 Elves +4/+1 for combat"
+    },
+    {
+     "card": "Recaller Lyrielle",
+     "budget": "Lyrielle Stormbolt",
+     "why": "Returns Unifying every turn (Stormbolt only grows itself)"
+    },
+    {
+     "card": "Blissful Soulseeker",
+     "budget": "Greater Soulseeker",
+     "why": "Sell to return Unifying for an extra chain"
+    },
+    {
+     "card": "Oakheart Stalwart",
+     "budget": "Oakheart Defender",
+     "why": "Barrier insurance for the carries"
+    },
+    {
+     "card": "Windstrike Grandmaster",
+     "budget": "Windstrike Expert",
+     "why": "Early tempo; back-row Multistrike later"
+    },
+    {
+     "card": "Sunlit Archer",
+     "budget": "Backseat Archer",
+     "why": "Hand-held attacker for a full board"
+    },
+    {
+     "card": "Master Tactician",
+     "budget": "Selfless Tactician",
+     "why": "+2/+2 per Combo, sells into the carry"
+    },
+    {
+     "card": "Glorious Enchanter",
+     "budget": "Adept Enchanter",
+     "why": "+5/+5 per Combo on a Tier 5 carry"
+    },
+    {
+     "card": "Jubilant Alchemist",
+     "budget": "Charming Alchemist",
+     "why": "Free Tier 3+ Elf with Barrier"
+    },
+    {
+     "card": "Unifying Swordmaster",
+     "budget": "Valiant Swordmaster",
+     "why": "The engine: fires every Combo"
+    },
+    {
+     "card": "Recalling Everglow",
+     "budget": "Everglow Protector",
+     "why": "Sell: a Recall + a return = 2 replays"
+    },
+    {
+     "card": "Blooming Melody",
+     "budget": "Apprentice Melody",
+     "why": "Start Turn return with +6/+6"
+    },
+    {
+     "card": "Aeris Stormsplitter",
+     "budget": "Aeris Rainsplitter",
+     "why": "+5 DMG per Combo, Cleave"
+    },
+    {
+     "card": "Resonant Stag",
+     "budget": "Stag Guardian",
+     "why": "Doubles Faelan's Combo"
+    },
+    {
+     "card": "Faelan Twinspell",
+     "budget": "Faelan the Versatile",
+     "why": "Main permanent carry"
+    },
+    {
+     "card": "Elusive Caedrel",
+     "budget": "Caedrel the Wise",
+     "why": "Self-returning Tier 5 Combo replay"
+    },
+    {
+     "card": "Echo Weaver",
+     "budget": "Spell Weaver",
+     "why": "2 Recalls per turn; Spell Weaver is the F2P version"
+    },
+    {
+     "card": "Triumphant Archivist",
+     "budget": "Senior Archivist",
+     "why": "+12/+12 per Combo this game at Kickstart"
+    }
+   ]
+  },
+  {
+   "name": "Evergreen Replay (Elves played)",
+   "opener": "Wistful Willow + Parched Deer turn 1; Recaller Lyrielle with Willow or a Scout on its left; Windstrike Grandmaster. Verdant Hand at Tier 2 - every return is +2/+2.",
+   "midgame": "Tier 3-4: Glorious Enchanter, Stoic Aeris (+2/+1 to units per Elf played), Everglow Radiant (Faekin Ambassador = extra Elf play). Count Elf plays every turn: replays first, buys next.",
+   "endgame": "Board: Chaining Archivist left of Recaller Lyrielle + one big body in that row; Resplendant Weaver, Archmage Caedrel, Stoic Aeris in the other row. Each turn: replay Willow, Weaver, Caedrel and buys, Chaining Archivist LAST. Gravemist Lana's ability becomes nearly free from the replays.",
+   "keyPieces": [
+    "Chaining Archivist",
+    "Recaller Lyrielle",
+    "Resplendant Weaver",
+    "Archmage Caedrel",
+    "Wistful Willow",
+    "Stoic Aeris"
+   ],
+   "heroes": [
+    "Gravemist Lana",
+    "Aemon Mysticheart",
+    "Elara Gladewood",
+    "Lyra Fawnwood",
+    "Lord Astral de Eion"
+   ],
+   "relics": [
+    "Verdant Hand#Relic_SK_2_3",
+    "Sylvan Binding",
+    "Emerald Charm",
+    "Sylvan Kettlebell"
+   ],
+   "loadout": [
+    {
+     "card": "Sylvan Scout",
+     "budget": "Forlorn Scout",
+     "why": "Free refresh + 2 Elves"
+    },
+    {
+     "card": "Parched Deer",
+     "budget": "Deerest",
+     "why": "Early Combo trigger"
+    },
+    {
+     "card": "Wistful Willow",
+     "budget": "Willow Sprout",
+     "why": "Free Elf play every turn"
+    },
+    {
+     "card": "Recaller Lyrielle",
+     "budget": "Lyrielle",
+     "why": "Returns Chaining Archivist every turn"
+    },
+    {
+     "card": "Primed Soulseeker",
+     "budget": "Greater Soulseeker",
+     "why": "Allies +2/+2 on Play and Sell"
+    },
+    {
+     "card": "Oakheart Stalwart",
+     "budget": "Oakheart",
+     "why": "Barrier for the row"
+    },
+    {
+     "card": "Windstrike Grandmaster",
+     "budget": "Windstrike Expert",
+     "why": "Tempo + Multistrike row"
+    },
+    {
+     "card": "Sunlit Archer",
+     "budget": "Archer",
+     "why": "Hand-held Ranged attacker"
+    },
+    {
+     "card": "Master Tactician",
+     "budget": "Tactician",
+     "why": "Grows and sells into the carry"
+    },
+    {
+     "card": "Glorious Enchanter",
+     "budget": "Initiate Enchanter",
+     "why": "Permanent growth per Combo"
+    },
+    {
+     "card": "Curious Alchemist",
+     "budget": "Charming Alchemist",
+     "why": "Free Elf = free Elf play"
+    },
+    {
+     "card": "Swordmaster",
+     "why": "'When you play an Elf give your Elves +2 DMG' - scales with replays"
+    },
+    {
+     "card": "Everglow Radiant",
+     "budget": "Everglow Sentry",
+     "why": "Elves +2/+2 and a Faekin Ambassador play"
+    },
+    {
+     "card": "Enchantress Melody",
+     "budget": "Apprentice Melody",
+     "why": "Returns its row's Elves"
+    },
+    {
+     "card": "Stoic Aeris",
+     "budget": "Aeris",
+     "why": "Units +2/+1 per Elf played"
+    },
+    {
+     "card": "Deer Leader Stag",
+     "budget": "Stag",
+     "why": "Discover + get = 2 Elves"
+    },
+    {
+     "card": "Faelan Twinspell",
+     "budget": "Faelan the Versatile",
+     "why": "Tier 5 Combo carry"
+    },
+    {
+     "card": "Archmage Caedrel",
+     "budget": "Caedrel the Wise",
+     "why": "+4/+4 per unit played, self-returns"
+    },
+    {
+     "card": "Resplendant Weaver",
+     "budget": "Fortifying Weaver",
+     "why": "Elves +3/+2 per Elf played"
+    },
+    {
+     "card": "Chaining Archivist",
+     "budget": "Archivist",
+     "why": "Row +8/+8 per Elf played"
+    }
+   ]
+  },
+  {
+   "name": "Evergreen Market (Shop Buff)",
+   "opener": "Parched Deer and Sylvan Scout; Aerobic Soulseeker ('End Turn: Give me and units in the Shop +2/+1 this game') from Tier 2; Exuberant Willow for a later free Elf.",
+   "midgame": "Master Enchanter (Tier 3) and Melody the Scion / Flowing Everglow (Tier 4): fire their Combos, freeze, buy the buffed Elves next turn. Unifying Swordmaster to the left of Recaller Lyrielle fires every shop-buff Combo at once.",
+   "endgame": "Flexing Archivist (+6/+4 to shop Elves per Combo, this game) and Superman Caedrel: grow Caedrel, sell it for 3 Ranged shop Elves carrying all buffs plus half its stats, and buy them. Emerald Charm finds the Tier 5 Elves.",
+   "keyPieces": [
+    "Flexing Archivist",
+    "Melody the Scion",
+    "Master Enchanter",
+    "Flowing Everglow",
+    "Aerobic Soulseeker",
+    "Unifying Swordmaster",
+    "Superman Caedrel"
+   ],
+   "heroes": [
+    "Alanara Whisperwind",
+    "Commander Lucius",
+    "Aemon Mysticheart",
+    "Lord Astral de Eion",
+    "Sylvia"
+   ],
+   "relics": [
+    "Verdant Hand#Relic_SK_2_3",
+    "Sylvan Binding",
+    "Emerald Charm",
+    "Sylvan Kettlebell"
+   ],
+   "loadout": [
+    {
+     "card": "Sylvan Scout",
+     "budget": "Forlorn Scout",
+     "why": "Refresh + 2 Elves to carry shop buffs"
+    },
+    {
+     "card": "Parched Deer",
+     "budget": "Deerest",
+     "why": "Shop Elves +1/+2 per Combo"
+    },
+    {
+     "card": "Exuberant Willow",
+     "budget": "Willow Sprout",
+     "why": "Free Elf later"
+    },
+    {
+     "card": "Recaller Lyrielle",
+     "budget": "Lyrielle Stormbolt",
+     "why": "Returns Unifying"
+    },
+    {
+     "card": "Aerobic Soulseeker",
+     "budget": "Greater Soulseeker",
+     "why": "Shop +2/+1 this game every End Turn"
+    },
+    {
+     "card": "Oakheart Warden",
+     "budget": "Oakheart Sentry",
+     "why": "Barrier front"
+    },
+    {
+     "card": "Windstrike Grandmaster",
+     "budget": "Windstrike Expert",
+     "why": "Combat tempo"
+    },
+    {
+     "card": "Quickshot Archer",
+     "budget": "Backseat Archer",
+     "why": "Counter to summon boards"
+    },
+    {
+     "card": "Master Tactician",
+     "budget": "Pensive Tactician",
+     "why": "Grows per Combo"
+    },
+    {
+     "card": "Master Enchanter",
+     "budget": "Enchanter",
+     "why": "Shop +3 DMG this game on Play and Combo"
+    },
+    {
+     "card": "Aerial Alchemist",
+     "budget": "Charming Alchemist",
+     "why": "Turns a non-Elf shop unit into an Elf"
+    },
+    {
+     "card": "Unifying Swordmaster",
+     "budget": "Valiant Swordmaster",
+     "why": "Fires all shop-buff Combos"
+    },
+    {
+     "card": "Flowing Everglow",
+     "budget": "Extended Everglow",
+     "why": "Big this-turn shop spike"
+    },
+    {
+     "card": "Melody the Scion",
+     "budget": "Blooming Melody",
+     "why": "Shop Elves +4/+4 this game"
+    },
+    {
+     "card": "Sharpshooter Aeris",
+     "budget": "Aeris Rainsplitter",
+     "why": "Combat damage"
+    },
+    {
+     "card": "Resonant Stag",
+     "budget": "Stag Guardian",
+     "why": "Extra Combo"
+    },
+    {
+     "card": "Faelan Twinspell",
+     "budget": "Faelan the Versatile",
+     "why": "Carry"
+    },
+    {
+     "card": "Superman Caedrel",
+     "budget": "Muscle-Up Caedrel",
+     "why": "Sell: 3 buffed Ranged Elves"
+    },
+    {
+     "card": "Spell Weaver",
+     "why": "Free Tier 5 play each turn"
+    },
+    {
+     "card": "Flexing Archivist",
+     "budget": "Form-Check Archivist",
+     "why": "Shop Elves +6/+4 per Combo this game"
+    }
+   ]
+  },
+  {
+   "name": "Volley Row (Ranged Multistrike tempo)",
+   "opener": "Verdant Scout (coins per attack), Deer Friend, Wistful Willow; Windstrike Grandmaster and Oakheart Warden at Tier 2. Win the Group Stage rounds outright.",
+   "midgame": "Glorious Enchanter, Selfless Tactician (Taunt front); Sharpshooter Aeris in Grandmaster's back row; Unifying Swordmaster as the Combo bridge.",
+   "endgame": "Back row: Windstrike Grandmaster + Sharpshooter Aeris + Peak Caedrel (Grandmaster gives its two row-mates +4/+4 and Multistrike; it does not give itself Multistrike). Front: Oakheart Warden, Selfless Tactician (Taunt), Poised Stag ('Kickstart: Give 2 allies Multistrike and my DMG'). Transition into Recurring Archivist for Final Stage scaling. In Clan War prep runs / Gauntlet only, cast the dealer spell Conquest Hammer late if it is drawn - this plan wins the most rounds.",
+   "keyPieces": [
+    "Windstrike Grandmaster",
+    "Sharpshooter Aeris",
+    "Peak Caedrel",
+    "Oakheart Warden",
+    "Poised Stag",
+    "Selfless Tactician"
+   ],
+   "heroes": [
+    "Lord Astral de Eion",
+    "Kaeltharion",
+    "Zelia Shadowmancer",
+    "Aemon Mysticheart",
+    "Elyssa"
+   ],
+   "relics": [
+    "Verdant Hand#Relic_SK_2_3",
+    "Sylvan Binding",
+    "Emerald Charm",
+    "Sylvan Kettlebell"
+   ],
+   "loadout": [
+    {
+     "card": "Verdant Scout",
+     "budget": "Belated Scout",
+     "why": "Coins from attacks"
+    },
+    {
+     "card": "Deer Friend",
+     "budget": "Deer",
+     "why": "Barrier + Combo +3/+3"
+    },
+    {
+     "card": "Wistful Willow",
+     "budget": "Willow Bud",
+     "why": "+4/+1 to 2 Elves each turn"
+    },
+    {
+     "card": "Lyrielle Thunderbloom",
+     "budget": "Lyrielle the Spark",
+     "why": "2 allies +2/+2 per Combo"
+    },
+    {
+     "card": "Greater Soulseeker",
+     "budget": "Soulseeker",
+     "why": "Allies +2/+2"
+    },
+    {
+     "card": "Oakheart Warden",
+     "budget": "Oakheart Sentry",
+     "why": "2 Barriers per attack"
+    },
+    {
+     "card": "Windstrike Grandmaster",
+     "budget": "Windstrike Expert",
+     "why": "Row Multistrike"
+    },
+    {
+     "card": "Backseat Archer",
+     "why": "+2 DMG per ally attack"
+    },
+    {
+     "card": "Selfless Tactician",
+     "budget": "Pensive Tactician",
+     "why": "Taunt front, sells into the carry"
+    },
+    {
+     "card": "Glorious Enchanter",
+     "budget": "Enchanter",
+     "why": "Growth + Barrier"
+    },
+    {
+     "card": "Jubilant Alchemist",
+     "budget": "Charming Alchemist",
+     "why": "Free Tier 3+ Elf"
+    },
+    {
+     "card": "Unifying Swordmaster",
+     "budget": "Valiant Swordmaster",
+     "why": "Combo bridge"
+    },
+    {
+     "card": "Everglow Radiant",
+     "budget": "Everglow Sentry",
+     "why": "Elves +2/+2"
+    },
+    {
+     "card": "Melody's Final Song",
+     "budget": "Apprentice Melody",
+     "why": "Taunt; Death gets an Elf"
+    },
+    {
+     "card": "Sharpshooter Aeris",
+     "budget": "Aeris",
+     "why": "Bonus Ranged attacks"
+    },
+    {
+     "card": "Poised Stag",
+     "budget": "Stag",
+     "why": "2 allies Multistrike + DMG"
+    },
+    {
+     "card": "Faelan Bramblebound",
+     "budget": "Faelan the Apprentice",
+     "why": "Ranged + DMG to the Elf on its left"
+    },
+    {
+     "card": "Peak Caedrel",
+     "budget": "Caedrel",
+     "why": "Grows from Elf attacks"
+    },
+    {
+     "card": "Spell Weaver",
+     "why": "Free Tier 5 play; Elves +3/+3"
+    },
+    {
+     "card": "Recurring Archivist",
+     "budget": "Archivist",
+     "why": "Allies +6/+4 per Combo"
+    }
+   ]
+  }
+ ]
+}

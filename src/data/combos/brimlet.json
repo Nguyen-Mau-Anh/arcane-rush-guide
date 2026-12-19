@@ -1,0 +1,3691 @@
+{
+ "dealer": "brimlet",
+ "faction": "Demon",
+ "asOfSeason": 9,
+ "summary": "Brimlet wins by discarding: Demons that return an exact copy of themselves when discarded are infinite fodder, and every discard pays out on Mild Gorgon Zola (+6/+6 to your units), the 'discarded this game' scalers (Cleaving Cerberus, Fragrant Gorgon Zola) and the hand-growers. The three axes are shop-phase discards for permanent stats (Mild Gorgon Zola + Balrock the Fallen), combat discards that fire Ankle-Breaker Bullish's +10/+10 repeatedly (MVP Lucifair, Tourney Host, Maestro Soulflame), and hand buffing a single Demon for Fangirl Gorgon Zola to summon.",
+ "triggers": [
+  {
+   "trigger": "Discarded (shop phase)",
+   "enablers": [
+    "Expressive Imp Poster",
+    "Greedy Imp Poster",
+    "Stingy Imp Poster",
+    "Hungry Imp Poster",
+    "Balrock the Fallen",
+    "Soulstealer Balrock",
+    "Balrock",
+    "Soulkeeper Balrock",
+    "Midfield Destroyer Balrock",
+    "Bargain-Hunter Balrock",
+    "Late-Registered Demonologist",
+    "Dropout Demonologist",
+    "Demonologist",
+    "Demonologist Cheerleader",
+    "Graduated Demonologist",
+    "Generous Invoker",
+    "Exalted Invoker",
+    "Eternal Invoker",
+    "Hellspawn Vanguard",
+    "Hellspawn Bounder",
+    "Hellspawn Crusher",
+    "Unbothered Soulflame",
+    "Sharp Gorgon Zola",
+    "Graham",
+    "Paladin Ulrich"
+   ],
+   "payoffs": [
+    "Mild Gorgon Zola",
+    "Putrid Gorgon Zola",
+    "Gorgon Zola",
+    "Hardented Wrath",
+    "Unchained Wrath",
+    "Wrath",
+    "Eternal Wrath",
+    "Hadouken's Wrath",
+    "Boundless Hellspawn",
+    "Bird-Scarer Hellspawn",
+    "Generative Hellspawn",
+    "Hellspawn",
+    "Rejuvenated Hellspawn",
+    "Blight hellspawn",
+    "Trivela Chainbreaker",
+    "Maleficent Chainbreaker",
+    "Altruistic Chainbreaker",
+    "Loyal Chainbreaker",
+    "Chainbreaker",
+    "Doubling Chainbreaker",
+    "Bullish Phenom",
+    "Bullish Goat",
+    "Bullish Shifter",
+    "Bullish",
+    "Bullish Behind",
+    "Mimic",
+    "Sweeper Hellspawn",
+    "Chain Reaction Hellspawn",
+    "Master Doomsayer",
+    "Ritual Doomsayer",
+    "Soulflame Orchestrator",
+    "Compounding Devilkin",
+    "Undecided Devilkin"
+   ],
+   "notes": "The core axis. 'Discarded:' fires when the card leaves your HAND by a discard (keyword definition), so payoffs must sit in hand while an enabler discards them. Enablers that say 'Discard a unit' need a unit in hand (a full 6-card hand destroys anything new). Cards that 'get an exact copy of me' (Hardented Wrath, Trivela Chainbreaker, Bullish Phenom, Bird-Scarer Hellspawn, Compounding Devilkin, Maleficent/Doubling Chainbreaker, Wrath, Hadouken's/Benchwarmer/Starboy Wrath, Ankle-Breaker Bullish) are infinite fodder; one-shot payoffs (Boundless Hellspawn, Eternal Wrath, Bullish Goat/Shifter/Behind, Undecided Devilkin) should be discarded only when the stats matter. Stats given in the shop phase are permanent."
+  },
+  {
+   "trigger": "Discarded (in combat)",
+   "enablers": [
+    "MVP Lucifair",
+    "Tourney Host Hell Bloom",
+    "Mascot Hell Bloom",
+    "Web-Hands Doomsayer",
+    "Maestro Soulflame",
+    "Diving Header Soulflame",
+    "Super Sub Hollowed",
+    "Tormin Icegaze"
+   ],
+   "payoffs": [
+    "Ankle-Breaker Bullish",
+    "Starboy Wrath",
+    "Benchwarmer Wrath",
+    "Mild Gorgon Zola",
+    "Hardented Wrath",
+    "Unchained Wrath",
+    "Chain Reaction Hellspawn",
+    "Sweeper Hellspawn",
+    "Box-to-Box Hellspawn",
+    "Cleaving Cerberus",
+    "Hellguard Cerberus",
+    "Joyride Cerberus",
+    "Triple-Threat Cerberus",
+    "Audacious Gargoyle",
+    "Gargoyle Reanimator",
+    "Finicky Gargoyle"
+   ],
+   "notes": "Ankle-Breaker Bullish, Starboy Wrath and Benchwarmer Wrath only do their big part 'if it was in combat' / 'if I was discarded in combat'. Each returns an exact copy to hand, so a SECOND combat discard in the same fight (next Tourney Host attack, Maestro's Death, Web-Hands' Avenge) fires them again. Combat stat gains are temporary unless the text says 'permanently' (Hardented/Unchained Wrath, Auric Mimic, Triple-Threat Cerberus). Summons need a free slot."
+  },
+  {
+   "trigger": "Fading (free End Turn discard)",
+   "enablers": [
+    "Compounding Devilkin",
+    "Crawler",
+    "Midnight Crawler",
+    "Jumpscare Crawler",
+    "Bulwark Crawler",
+    "Airborne Crawler",
+    "Blight hellspawn",
+    "Doubling Chainbreaker",
+    "Bullish Behind"
+   ],
+   "payoffs": [
+    "Mild Gorgon Zola",
+    "Master Doomsayer",
+    "Mimic",
+    "Cleaving Cerberus",
+    "Hellguard Cerberus",
+    "Fragrant Gorgon Zola",
+    "Sweeper Hellspawn",
+    "Ritual Doomsayer",
+    "Soulflame Orchestrator"
+   ],
+   "notes": "Fading = automatically discarded if still in hand at end of turn, so these discard themselves with no enabler. Compounding Devilkin, Jumpscare Crawler, Blight hellspawn and Doubling Chainbreaker also return a copy, so they discard every single turn forever: a guaranteed +1 to every 'discarded this game' counter per turn each."
+  },
+  {
+   "trigger": "Discard count (this game / this turn / last combat)",
+   "enablers": [
+    "Balrock the Fallen",
+    "MVP Lucifair",
+    "Soulkeeper Balrock",
+    "Hellspawn Bounder",
+    "Compounding Devilkin",
+    "Jumpscare Crawler"
+   ],
+   "payoffs": [
+    "Cleaving Cerberus",
+    "Hellguard Cerberus",
+    "Joyride Cerberus",
+    "Triple-Threat Cerberus",
+    "Cerberus",
+    "Fragrant Gorgon Zola",
+    "Box-to-Box Hellspawn",
+    "Picky Gargoyle",
+    "Gargoyle",
+    "Abyssal Edge",
+    "Necronomicon",
+    "Voidcaller’s Sigil"
+   ],
+   "notes": "Cleaving/Hellguard Cerberus and Fragrant Gorgon Zola count units discarded THIS GAME (never resets); Joyride and Triple-Threat Cerberus count only DEMONS discarded this game; Cerberus (Rare) counts Demons discarded THIS TURN; Box-to-Box counts units discarded LAST COMBAT only. Multi-discard enablers (Balrock the Fallen = 3 per turn, MVP Lucifair = whole hand) pump these fastest."
+  },
+  {
+   "trigger": "Add a Demon to hand",
+   "enablers": [
+    "Hollowed Graham-Master",
+    "Playful Hollowed",
+    "Hollowed",
+    "Versatile Hollowed",
+    "Tag Team Hollowed",
+    "Hungry Imp Poster",
+    "Eternal Invoker",
+    "Corrupting Invoker",
+    "Invoker",
+    "Exalted Invoker",
+    "Dropout Demonologist",
+    "Late-Registered Demonologist",
+    "Master Doomsayer",
+    "Progressive Doomsayer",
+    "Balrock the Fallen",
+    "Soulstealer Balrock",
+    "Airborne Crawler",
+    "Bullish Goat",
+    "Bullish Shifter",
+    "Minion Spawner",
+    "Arcane Contract",
+    "Hardented Wrath",
+    "Trivela Chainbreaker",
+    "Balrock",
+    "Ritual Doomsayer",
+    "Doomsayer",
+    "Super Sub Hollowed",
+    "Bullish Behind",
+    "Demonologist Cheerleader",
+    "Graduated Demonologist",
+    "Bargain-Hunter Balrock",
+    "Soulflame Manipulator",
+    "Abyssal Edge"
+   ],
+   "payoffs": [
+    "Auric Mimic",
+    "Comrade Mimic",
+    "Sturdy Mimic",
+    "Networking Doomsayer",
+    "Unholy Blade",
+    "Infernal Codex"
+   ],
+   "notes": "Auric Mimic gains +2/+2 PERMANENTLY and Barrier until next turn per Demon added; exact copies of Demons returning to hand are Demons being added, so every discard of a self-copying Demon also grows the Mimic. Networking Doomsayer counts Demons 'from other sources' (2 left). Comrade/Sturdy Mimic say 'add a Demon to your hand'; Auric Mimic just says 'add a Demon'. Airborne Crawler only adds to hand when the board is full (otherwise it summons). Super Sub Hollowed's Demon arrives next turn. Dealer spells here (Arcane Contract) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Play",
+   "enablers": [
+    "Echoing Hell Bloom",
+    "Ripple Hell Bloom",
+    "Domino Hell Bloom",
+    "Flourishing Hell Bloom",
+    "Hell Bloom",
+    "Unbothered Soulflame",
+    "Soulflame Orchestrator",
+    "Soulflame",
+    "Soulflame Resurgence",
+    "Eternal Invoker",
+    "Boundless Hellspawn",
+    "Midnight Crawler",
+    "Bulwark Crawler",
+    "Dame Fortuna",
+    "Brutus the Restless",
+    "Triggered Squire",
+    "Rebounding Trinket",
+    "Forceful Replay",
+    "Mystic Horns"
+   ],
+   "payoffs": [
+    "Late-Registered Demonologist",
+    "Dropout Demonologist",
+    "Midfield Destroyer Balrock",
+    "Soulkeeper Balrock",
+    "Hellspawn Bounder",
+    "Hellspawn Vanguard",
+    "Hellspawn Crusher",
+    "Imp Poster",
+    "Exalted Invoker",
+    "Generous Invoker",
+    "Playful Hollowed",
+    "Graham",
+    "Trivela Chainbreaker",
+    "Domino Hell Bloom",
+    "Doomsayer",
+    "Baron Thraal",
+    "Human-Bat-Demon",
+    "Book of Doom",
+    "Mystical Vial",
+    "Chaos Attunement",
+    "Corrupting Invoker",
+    "Versatile Hollowed",
+    "Demonologist Cheerleader",
+    "Hellspawn",
+    "Soulflame"
+   ],
+   "notes": "Hell Bloom versions re-trigger Play abilities of Demon allies (Echoing: a different Demon ally; Domino: any ally after 2 Demon plays). Soulflame/Resurgence/Eternal Invoker/Boundless Hellspawn return units to hand so their Play can be cast again. Every play also counts for Baron Thraal (3 plays), Human-Bat-Demon (2 plays), Book of Doom/Mystical Vial uses, and Trivela Chainbreaker (+4/+4 in hand per Demon played). Off-rotation tools in this row: Forceful Replay (spell, not December week 1); Mystic Horns and Chaos Attunement (relics with no 2026 monthly rotation so far). Ripple Hell Bloom ('The next different Play ability you trigger triggers twice') doubles one Late-Registered/Soulkeeper/Bounder Play. Dealer spells here (Rebounding Trinket, Forceful Replay) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "End Turn",
+   "enablers": [
+    "Korth Bludeye"
+   ],
+   "payoffs": [
+    "Balrock the Fallen",
+    "Soulstealer Balrock",
+    "Balrock",
+    "Expressive Imp Poster",
+    "Greedy Imp Poster",
+    "Stingy Imp Poster",
+    "Hungry Imp Poster",
+    "Hollowed Graham-Master",
+    "Progressive Doomsayer",
+    "Unbothered Soulflame",
+    "Box-to-Box Hellspawn",
+    "Sharp Gorgon Zola",
+    "Swole Mimic",
+    "Admiral Riptide",
+    "Mugbit",
+    "Selene Mystbane"
+   ],
+   "notes": "Brimlet's repeatable discard engines live here. Korth Bludeye's 'Start Turn: Trigger an End Turn ability' doubles one of them (it does not say which, so the more End Turn units you run the less control you have). Fading discards also happen at end of turn. (Minion Spawner is NOT an End Turn card this month: its December rotation level (Epic) reads 'Start Turn: Get a Tier 2-3 unit from your most common faction'; only its other levels say End Turn.)"
+  },
+  {
+   "trigger": "Start Turn",
+   "enablers": [],
+   "payoffs": [
+    "Morning Devilkin",
+    "Eternal Invoker",
+    "Boundless Hellspawn",
+    "Soulflame Resurgence",
+    "Soulflame Manipulator",
+    "Maelara",
+    "Man-Spider",
+    "The Crimson Shadow",
+    "Grace Ironwill",
+    "Doctor Zain",
+    "Korth Bludeye",
+    "Unyielding Helmet",
+    "Minion Spawner"
+   ],
+   "notes": "Eternal Invoker and Boundless Hellspawn return themselves to hand; Soulflame Resurgence returns the back-right Demon (slot 6); Soulflame Manipulator removes the Demon to its right for a plain copy. These are the 'replay a Play ability every turn' tools. Morning Devilkin is the recurring income (plus the Unyielding Helmet dealer spell in Clan War prep runs / Gauntlet). Minion Spawner (December rotation, Epic level): 'Start Turn: Get a Tier 2-3 unit from your most common faction. (3 uses left!)' - with Demons as your most common faction that is 3 free Demons (Auric Mimic triggers, discard fodder). Dealer spells here (Unyielding Helmet) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Sell",
+   "enablers": [
+    "Gunhild The Seer",
+    "Graduated Demonologist"
+   ],
+   "payoffs": [
+    "Devilkin",
+    "Hollowed",
+    "Invoker",
+    "Hell Bloom",
+    "Compounding Devilkin",
+    "Graduated Demonologist",
+    "Frost Purse"
+   ],
+   "notes": "Every unit sells for 1 Coin (official). Devilkin adds +1, Compounding Devilkin sells for up to 6 (12 golden), Hollowed sells into a Graham, Invoker into a Demon, Hell Bloom into a Play re-trigger. Graduated Demonologist turns sells into discards (2 left). Gunhild The Seer hands a plain copy back the first time you sell a unit (once per turn). Dealer spells here (Frost Purse) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Death",
+   "enablers": [
+    "Double-Trouble Bjorn",
+    "Booker Bjorn",
+    "Triggered Demise",
+    "Cursed Heartstone",
+    "Felicia Evergreen",
+    "Dreadlord Azrath",
+    "Charging Unity",
+    "Lucifair Eveningstar",
+    "Terrorizer Lucifair"
+   ],
+   "payoffs": [
+    "Maestro Soulflame",
+    "Diving Header Soulflame",
+    "Super Sub Hollowed",
+    "Tag Team Hollowed",
+    "Sacrificed Devilkin",
+    "Worldwide Imp Poster",
+    "Finicky Gargoyle",
+    "Audacious Gargoyle",
+    "Cleaving Cerberus",
+    "Joyride Cerberus"
+   ],
+   "notes": "Maestro Soulflame (Taunt) and Diving Header Soulflame turn their death into a whole-hand combat discard. Revive (Felicia Evergreen, Dreadlord Azrath, Cursed Heartstone, Charging Unity) or Double-Trouble/Booker Bjorn make that happen twice; the second discard hits the exact copies that came back from the first. Caveat on Felicia Evergreen: 'Avenge(4): Give Revive to all allies' only reaches allies still alive after the 4th death - a Taunt Maestro usually dies before that, so Felicia revives back-row Death units (Diving Header Soulflame, Super Sub Hollowed) far more reliably. Charging Unity (ally to its left) and Dreadlord Azrath (front row, both sides) give Revive at Kickstart, before anything dies. Dealer spells here (Triggered Demise, Cursed Heartstone) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Kickstart",
+   "enablers": [
+    "Lucira the Enchanter",
+    "Cool Boots",
+    "Temporal Catalyst"
+   ],
+   "payoffs": [
+    "MVP Lucifair",
+    "Fragrant Gorgon Zola",
+    "Cerberus",
+    "Gargoyle",
+    "Picky Gargoyle",
+    "Lucifair",
+    "Lucifair Eveningstar",
+    "Terrorizer Lucifair",
+    "Calculated Lucifair",
+    "Doppelganger Lucifair",
+    "Tormin Icegaze",
+    "Dreadlord Azrath"
+   ],
+   "notes": "MVP Lucifair is the opening combat discard (whole hand). The order in which several Kickstarts resolve is not documented in the data (community rules only fix the ATTACK order, slots 1-6), so do not rely on MVP's discards being counted by Fragrant Gorgon Zola/Cerberus in the same combat - they are certainly counted from the next combat on ('this game'). Lucifair versions are tech: Terrorizer/Eveningstar trade an ally for a random enemy, Calculated transforms an enemy into a Sturdy Mimic that keeps its stats and keywords (it loses its own abilities), Doppelganger copies the opposite enemy's stats. Cool Boots and Temporal Catalyst are OFF-ROTATION dealer spells (not in December week 1). Dealer spells here (Cool Boots, Temporal Catalyst) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Attack",
+   "enablers": [
+    "Oaken Edge",
+    "Blade of Fury",
+    "All-Seer's Codex"
+   ],
+   "payoffs": [
+    "Fangirl Gorgon Zola",
+    "Tourney Host Hell Bloom",
+    "Mascot Hell Bloom"
+   ],
+   "notes": "Attack fires the moment before this unit attacks, i.e. once per attack. Tourney Host discards 2 per attack, Mascot 1, Fangirl summons the highest-DMG Demon from hand. Multistrike (Oaken Edge, random ally) or Blade of Fury (+1 trigger) multiply them. Blade of Fury is off-rotation (not December week 1); Oaken Edge IS in December week 1 but targets a random ally. All-Seer's Codex (Brimlet Tier 5 relic, last rotated in August; 'Kickstart: Your front-left unit attacks immediately. If it's a Demon, give it Flying.') gives slot-1 Fangirl/Tourney Host an extra Attack trigger when it rotates back. Dealer spells here (Oaken Edge, Blade of Fury) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Avenge",
+   "enablers": [
+    "Maestro Soulflame",
+    "Jumpscare Crawler",
+    "Sacrificed Devilkin",
+    "Tag Team Hollowed"
+   ],
+   "payoffs": [
+    "Web-Hands Doomsayer",
+    "Gargoyle Reanimator",
+    "One-Eyed Dolgr",
+    "Felicia Evergreen"
+   ],
+   "notes": "Avenge(X) counts allies this unit sees die in combat. Cheap bodies that die early (Jumpscare Crawler's summon, Sacrificed Devilkin, Taunt Maestro) speed up Web-Hands Doomsayer's Avenge(3) hand-discard (3 left) and Gargoyle Reanimator's Avenge(2) summons."
+  },
+  {
+   "trigger": "Damage taken / Survive",
+   "enablers": [
+    "Maestro Soulflame",
+    "Auric Mimic"
+   ],
+   "payoffs": [
+    "Triple-Threat Cerberus",
+    "Berzed Hellguard"
+   ],
+   "notes": "Triple-Threat Cerberus: whenever a Demon takes damage it gains +2 DMG permanently per Demon discarded this game. Barrier means 'The first time this unit takes damage, ignore it' - whether an ignored hit still counts as 'takes damage' is not stated, so do not count on Barriered Demons (Auric Mimic, Fangirl Gorgon Zola, Hardented/Unchained Wrath targets) for the first hit. Berzed Hellguard: 'When a unit survives DMG, give it +1 DMG. (4 left!)'."
+  },
+  {
+   "trigger": "Summon (in combat)",
+   "enablers": [
+    "Fangirl Gorgon Zola",
+    "Ankle-Breaker Bullish",
+    "Jumpscare Crawler",
+    "Tourney Host Hell Bloom",
+    "Audacious Gargoyle",
+    "Gargoyle Reanimator",
+    "Tag Team Hollowed"
+   ],
+   "payoffs": [
+    "Jingle-Go-Round"
+   ],
+   "notes": "Jingle-Go-Round buffs only the FIRST unit you summon each combat; Jumpscare Crawler's 'summon me next combat' or an MVP-Lucifair-driven Ankle-Breaker summon can take that slot before Fangirl's summon. Dealer spells here (Jingle-Go-Round) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Buy / Refresh / Upgrade",
+   "enablers": [
+    "Generous Invoker",
+    "Echoing Hell Bloom",
+    "Mistress Erzsebet",
+    "Human-Bat-Demon",
+    "Baron Thraal",
+    "Batibat the Butcher",
+    "Korth Bludeye"
+   ],
+   "payoffs": [
+    "Bargain-Hunter Balrock",
+    "Rejuvenated Hellspawn",
+    "Bad Omen"
+   ],
+   "notes": "Economy levers: Generous Invoker makes the next unit cost 0, Echoing Hell Bloom and Mistress Erzsebet/Human-Bat-Demon make refreshes cheap or free, Baron Thraal/Batibat cut upgrade cost. Bargain-Hunter Balrock turns every 2 refreshes into a discard-for-Demon (2 left)."
+  },
+  {
+   "trigger": "Ongoing",
+   "enablers": [],
+   "payoffs": [
+    "Mild Gorgon Zola",
+    "Putrid Gorgon Zola",
+    "Gorgon Zola",
+    "Auric Mimic",
+    "Comrade Mimic",
+    "Sturdy Mimic",
+    "Mimic",
+    "Chain Reaction Hellspawn",
+    "Sweeper Hellspawn",
+    "Triple-Threat Cerberus",
+    "Master Doomsayer",
+    "Networking Doomsayer",
+    "Ritual Doomsayer",
+    "Doomsayer",
+    "Graduated Demonologist",
+    "Domino Hell Bloom",
+    "Soulflame Orchestrator",
+    "Bargain-Hunter Balrock"
+   ],
+   "notes": "Ongoing = 'Something happens while this unit is on the board.' Every Ongoing listener above must be ON THE BOARD (not in hand) when the discard/add/play/sell/refresh happens. Most have a '(N left!)' cap (Doomsayers, Graduated Demonologist, Domino Hell Bloom, Soulflame Orchestrator, Bargain-Hunter Balrock); the Gorgon Zolas, Mimics, Chain Reaction, Sweeper, Triple-Threat and Master Doomsayer are uncapped. Selling or replaying them (e.g. via Soulflame Resurgence) turns them off until they are back on the board."
+  }
+ ],
+ "combos": [
+  {
+   "id": "mild-zola-shop-discard-engine",
+   "name": "Mild Cheese Factory",
+   "category": "engine",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Mild Gorgon Zola",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Balrock the Fallen",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Expressive Imp Poster",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Hardented Wrath",
+     "role": "fodder"
+    },
+    {
+     "type": "unit",
+     "name": "Trivela Chainbreaker",
+     "role": "fodder"
+    },
+    {
+     "type": "unit",
+     "name": "Compounding Devilkin",
+     "role": "fodder"
+    }
+   ],
+   "howItWorks": [
+    "Mild Gorgon Zola: 'Ongoing: When a unit is discarded, give your units +6/+6.' Every discard anywhere in the shop phase is +6/+6 permanent on every board unit.",
+    "Balrock the Fallen: 'End Turn: Discard 3 units to get a Tier 4-5 Demon.' = 3 discards per turn (+18/+18 board-wide with Mild) and a fresh T4-5 Demon back.",
+    "Expressive Imp Poster: 'End Turn: Discard a unit to give your units +2/+2.' = one more discard (+6/+6 Mild) plus its own +2/+2.",
+    "Feed them cards that come back: Hardented Wrath ('give 2 Demons +6/+6 permanently ... then get an exact copy of me'), Trivela Chainbreaker ('Discarded: Get an exact copy of this'), Compounding Devilkin (Fading, returns an exact copy). The hand never runs dry, so the engine repeats every turn.",
+    "Balrock's new T4-5 Demon becomes next turn's fodder or a board upgrade."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+ (Mild + Balrock online), seeded from turn 2 with fodder",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Mild Gorgon Zola and Balrock the Fallen in the back row (slots 4-6) behind durable front units (Auric Mimic, Maestro Soulflame); the back row is only exposed when the unit in front of it in the same column dies.",
+   "payoff": "Per End Turn: 4 discards (3 Balrock + 1 Expressive) = +24/+24 (Mild) + +2/+2 (Expressive) = +26/+26 to every unit, plus 2 Demons +6/+6 per Hardented Wrath discard and a T4-5 Demon. Golden Mild doubles to +12/+12 per discard (+50/+50 per turn).",
+   "counters": [
+    "Hand clog: a full 6-card hand destroys Balrock's Demon and the returned copies",
+    "Destroy/Capture effects that remove the stacked unit (Jingle Jack Deadly Joke)",
+    "Fast aggro before T5 — the engine is slow to come online"
+   ],
+   "notes": "Mild Gorgon Zola buffs 'your units' (all factions) so it is fine in mixed runs. Budget: Putrid Gorgon Zola (+2/+2 to Demons per discard) and Soulstealer Balrock (End Turn: discard 2 to get a random Demon). End Turn discards resolve before combat so all stats are permanent."
+  },
+  {
+   "id": "combat-discard-chain",
+   "name": "Ankle-Breaker Avalanche",
+   "category": "engine",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "MVP Lucifair",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Ankle-Breaker Bullish",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Tourney Host Hell Bloom",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Maestro Soulflame",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Web-Hands Doomsayer",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Starboy Wrath",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Hold Ankle-Breaker Bullish and Starboy Wrath in hand going into combat.",
+    "Kickstart: MVP Lucifair 'Discard all units in your hand to gain their stats.' Ankle-Breaker: 'If it was in combat, give your units +10/+10 and summon me, then get an exact copy of this.' Starboy: 'If I was discarded in combat, give my stats to a random Demon ally' and returns an exact copy.",
+    "The copies are back in hand, so every later combat discard re-fires them: Tourney Host Hell Bloom 'Attack: Discard 2 units...' on each of its attacks; Maestro Soulflame 'Death: Give all units in your hand +4/+4 ... then discard them'; Web-Hands Doomsayer 'Avenge(3): Give your Demon everywhere +5/+5, then discard your hand' (3 uses).",
+    "Each wave = another +10/+10 to every unit from Ankle-Breaker, another Starboy stat transfer, and another Ankle-Breaker summoned if a slot is free."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+ (Ankle-Breaker from Tier 3, MVP Lucifair/Maestro Soulflame/Starboy Wrath are Tier 5)",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "MVP Lucifair front row: Kickstart fires at combat start from any slot, but after absorbing the hand it is your biggest body and should tank. Tourney Host Hell Bloom front row (slot 1 or 2) so it attacks early in the 1-6 order; Maestro Soulflame front row (Taunt pulls attacks so it dies early and fires its Death). Leave 1 slot open or rely on deaths so Ankle-Breaker's summon has space (a summon takes over the dead unit's slot and its place in the attack order).",
+   "payoff": "3 discard waves in one fight (Kickstart, first Tourney Host attack, Maestro death) = +30/+30 to every unit from Ankle-Breaker alone (each wave needs the returned copy in hand), Maestro's +4/+4 on each hand card before it is discarded, up to 3 extra Ankle-Breaker bodies (if slots free up) and Starboy's stats moved onto a random Demon ally each wave.",
+   "counters": [
+    "Combat stats are temporary: a board that survives the first waves can outlast it",
+    "Full board = Ankle-Breaker summons fail",
+    "Enemy Taunt/Barrier walls absorb the first big swings",
+    "Calculated-style transforms or Capture on MVP Lucifair"
+   ],
+   "notes": "Golden Ankle-Breaker: +20/+20 per wave. The shop-phase copy clause still keeps your hand stocked. Budget: Mascot Hell Bloom (Attack: discard 1), Diving Header Soulflame (Death: hand +2/+2 then discard), Benchwarmer Wrath (gives only DMG)."
+  },
+  {
+   "id": "fangirl-hand-buff",
+   "name": "Bench Press Fangirl",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Fangirl Gorgon Zola",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Trivela Chainbreaker",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Sweeper Hellspawn",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Boundless Hellspawn",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Comrade Mimic",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Grow Demons that sit in HAND: Trivela Chainbreaker 'Gain +4/+4 if a Demon is Played or Discarded while I'm in your hand'; Sweeper Hellspawn 'When you discard a unit, give +2/+2 to units in your hand'; Boundless Hellspawn 'Discarded: Give Demons everywhere +4/+4'; Comrade Mimic 'When you add a Demon to your hand, give it and myself +1/+1'.",
+    "Fangirl Gorgon Zola: 'Barrier. Attack: Summon a different Demon with the highest DMG from your hand to attack first.' The giant hand Demon drops onto the board and swings before Fangirl.",
+    "Because Trivela returns an exact copy when discarded, you can also discard it for the shop triggers and keep the growth."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Fangirl Gorgon Zola in slot 1 so it is your first attacker (Barrier soaks the first hit it takes); the summoned Demon 'attacks first', i.e. before Fangirl's own swing. Keep a slot free (or expect a front unit to die) for the summon.",
+   "payoff": "Trivela gains +4/+4 per Demon played/discarded while held: 8 such events = a 38/37 Tier 4 body; Box-to-Box adds +3/+3 per unit discarded last combat to every hand Demon. Golden Fangirl summons 2 Demons.",
+   "counters": [
+    "Effects that empty your hand before combat (do not pair with MVP Lucifair Kickstart, which discards the hand first)",
+    "Enemy Taunt still has to be attacked first by the summoned Demon",
+    "Full board blocks the summon"
+   ],
+   "notes": "Keep MVP Lucifair and Maestro Soulflame out of this plan or they eat the hand Fangirl needs. Fangirl shares the Gorgon Zola slot with Mild/Fragrant/Sharp, so this plan has no Mild. Sweeper Hellspawn and Box-to-Box Hellspawn share a slot: Sweeper here, because Box-to-Box only counts units discarded LAST COMBAT and this plan discards in the shop."
+  },
+  {
+   "id": "fading-perpetual-loop",
+   "name": "Fading Perpetual Motion",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Compounding Devilkin",
+     "role": "fodder"
+    },
+    {
+     "type": "unit",
+     "name": "Jumpscare Crawler",
+     "role": "fodder"
+    },
+    {
+     "type": "unit",
+     "name": "Blight hellspawn",
+     "role": "fodder"
+    },
+    {
+     "type": "unit",
+     "name": "Doubling Chainbreaker",
+     "role": "fodder"
+    },
+    {
+     "type": "unit",
+     "name": "Master Doomsayer",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Cleaving Cerberus",
+     "role": "payoff"
+    },
+    {
+     "type": "keyword",
+     "name": "Fading",
+     "role": "trigger"
+    }
+   ],
+   "howItWorks": [
+    "Fading: 'automatically discarded if it is in your hand at the end of your turn.' No enabler needed.",
+    "Each of these returns itself: Compounding Devilkin '... get an exact copy of me', Jumpscare Crawler 'Summon me next combat then get a copy of me', Blight hellspawn 'Give an ally my DMG and get a copy of me', Doubling Chainbreaker '... get an exact copy of me and improve this by +1/+1'.",
+    "So each one is a guaranteed discard EVERY turn for the rest of the game while costing only a hand slot.",
+    "Master Doomsayer turns the first discard each turn into a Demon with a Discarded ability; Cleaving Cerberus 'Has +2/+2 for each unit you discarded this game' grows by +2/+2 per Fading card per turn."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "seed Compounding Devilkin/Jumpscare Crawler turns 1-3 (Tier 1), Blight hellspawn at Tier 2; Doubling Chainbreaker, Master Doomsayer and Cleaving Cerberus are Tier 4",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "The Fading cards live in hand. Cleaving Cerberus front row middle (slot 2) so its Cleave hits slots 1-3 of the enemy row; Master Doomsayer back row.",
+   "payoff": "With 3 Fading loopers: 3 discards/turn with zero gold = +6/+6 per turn on Cleaving Cerberus, +3 DMG permanent from Blight hellspawn each turn, +1/+1 (growing, until next turn) to your units everywhere from Doubling Chainbreaker, a 3/2 Jumpscare body every combat, +1 Coin of sell value per turn on Compounding Devilkin; with Mild Gorgon Zola later each is +6/+6 to the board.",
+   "counters": [
+    "Takes 3-4 of your 6 hand slots",
+    "Slow damage early; you trade board stats for inevitability"
+   ],
+   "notes": "Blight hellspawn shares the T2 Hellspawn slot with Boundless/Bird-Scarer, and Doubling shares the Chainbreaker slot with Trivela — choose per plan. Fading also means Gargoyles see these as 'discarded this game'."
+  },
+  {
+   "id": "play-retrigger-engine",
+   "name": "Encore Demonologist",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Late-Registered Demonologist",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Echoing Hell Bloom",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Unbothered Soulflame",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Eternal Invoker",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Auric Mimic",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Late-Registered Demonologist: 'Play: Discard a unit to get a Demon and give allies +3/+3.' Its Play is the best re-trigger target: discard + new Demon + board buff.",
+    "Echoing Hell Bloom: 'Play: Trigger the Play ability of a different Demon ally and reduce the cost of the next Refresh by 1.'",
+    "Unbothered Soulflame: 'End Turn: Discard a Demon to trigger the Play ability of the Demon to my left.' → a second Late-Registered trigger every End Turn.",
+    "Eternal Invoker: 'Play: Discard a unit to get a Demon. Start Turn: Return me to your hand.' replays itself every turn for another discard + Demon.",
+    "Every Demon gained feeds Auric Mimic (+2/+2 permanently and Barrier)."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5-8",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Unbothered Soulflame directly to the right of Late-Registered Demonologist in the same row (e.g. Demonologist slot 4, Soulflame slot 5) so 'the Demon to my left' is the Demonologist; both in the back row.",
+   "payoff": "Per turn: Eternal Invoker (1 discard, 1 Demon) + Unbothered (1 discard + Demonologist trigger: 1 discard, 1 Demon, allies +3/+3) = 3 discards, 2-3 Demons, +3/+3 to all allies, +4/+4 to +6/+6 on Auric Mimic; Echoing on the turn it's played adds another +3/+3.",
+   "counters": [
+    "Needs discard fodder in hand each time",
+    "Positional — if the left neighbour dies or moves, Unbothered fizzles"
+   ],
+   "notes": "Golden Unbothered: 'trigger the Play ability of the Demon in my row' (both neighbours). Budget for Late-Registered: Dropout Demonologist (discard → Demon, no buff)."
+  },
+  {
+   "id": "discard-counter-scaling",
+   "name": "Running Tally",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Fragrant Gorgon Zola",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Cleaving Cerberus",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Balrock the Fallen",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "MVP Lucifair",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Compounding Devilkin",
+     "role": "fodder"
+    }
+   ],
+   "howItWorks": [
+    "Fragrant Gorgon Zola: 'Kickstart: Give your Demons +4/+4 for each unit you discarded this game.' Cleaving Cerberus: 'Cleave. Has +2/+2 for each unit you discarded this game.'",
+    "'This game' never resets, so every Fading loop, Balrock the Fallen (3/turn) and MVP Lucifair's whole-hand Kickstart discard compounds for the rest of the run.",
+    "Kickstart resolution order between MVP Lucifair and Fragrant is not documented; MVP's discards are guaranteed to count from the NEXT combat on (the counter is 'this game'), so treat same-combat counting as a bonus."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+; counter seeded from turn 1",
+    "stage": "Final Stage"
+   },
+   "positioning": "MVP Lucifair front row (it becomes a big body after absorbing the hand); Fragrant Gorgon Zola back row (slot 4-6, protected by the unit in front of it in its column); Cleaving Cerberus slot 2 (Cleave hits the target's row neighbours).",
+   "payoff": "At 20 discards this game: Fragrant gives every Demon +80/+80 at combat start; Cleaving Cerberus is 44/44 with Cleave. Golden Fragrant: +8/+8 per discard.",
+   "counters": [
+    "Non-Demon allies get nothing from Fragrant",
+    "Removal of Cleaving Cerberus"
+   ],
+   "notes": "Fragrant and Mild Gorgon Zola are the same slot: Fragrant is better late (huge single number, Demons only), Mild better when you discard many units every turn and have non-Demons."
+  },
+  {
+   "id": "graham-factory",
+   "name": "Graham Cracker Factory",
+   "category": "engine",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Hollowed Graham-Master",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Graham",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Auric Mimic",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Mild Gorgon Zola",
+     "role": "payoff"
+    },
+    {
+     "type": "hero",
+     "name": "Human-Bat-Demon",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Hollowed Graham-Master: 'End Turn: Get a Graham.' Graham (token Demon): 'Play: Discard a unit to gain +2/+2' (base version).",
+    "Each Graham is a free Demon added to hand (Auric Mimic +2/+2 permanently), a free play (Human-Bat-Demon, Baron Thraal, Domino Hell Bloom counts) and a free discard (Mild +6/+6).",
+    "After its Play, sell the Graham for 1 Coin (every unit sells for 1)."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 3-5 onward",
+    "stage": "Group Stage"
+   },
+   "positioning": "Graham-Master back row; play Grahams into any empty slot, then sell them before combat (or keep one as an Avenge/Taunt-soak body).",
+   "payoff": "Per turn: +1 Coin, +1 discard, +2/+2 Auric Mimic, one free play toward Human-Bat-Demon's free refresh. Golden Graham-Master: 2 Grahams per turn.",
+   "counters": [
+    "Needs an empty board slot to play the Graham",
+    "Needs a unit in hand for the Graham to discard"
+   ],
+   "notes": "Budget: Playful Hollowed (Play: get a Graham — once per play) or Hollowed (Sell: get a Graham). The Graham token version received is not stated in the data; the base Common Graham gives +2/+2."
+  },
+  {
+   "id": "maestro-ankle-breaker",
+   "name": "Last Rites Encore",
+   "category": "pair",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Maestro Soulflame",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Ankle-Breaker Bullish",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Maestro Soulflame: 'Taunt. Death: Give all units in your hand +4/+4 and improve this by +2/+1 then discard them.'",
+    "Its Taunt draws enemy attacks so it dies early; the discard happens in combat, so Ankle-Breaker Bullish fires: 'give your units +10/+10 and summon me, then get an exact copy of this' — and the summoned Ankle-Breaker carries Maestro's +4/+4."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Maestro Soulflame front row (slot 1-3): Taunt draws attacks regardless of rows. Its death frees a slot, which is exactly where Ankle-Breaker can be summoned.",
+   "payoff": "+10/+10 to every unit mid-combat, an 8/8+ Ankle-Breaker summoned into the freed slot, and Maestro's own Death improvement (+2/+1 each time).",
+   "counters": [
+    "Enemies that kill Maestro last (it has Taunt, so this is rare)",
+    "Silence/transform effects on Maestro"
+   ],
+   "notes": "Golden Maestro: '...discard them (twice)'. Revive on Maestro (Felicia Evergreen, Charging Unity, or Cursed Heartstone in Clan War prep runs / Gauntlet) repeats the whole thing. Budget: Diving Header Soulflame (no Taunt, +2/+2)."
+  },
+  {
+   "id": "tourney-host-starboy",
+   "name": "Captain's Armband",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Tourney Host Hell Bloom",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Starboy Wrath",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Tourney Host Hell Bloom: 'Attack: Discard 2 units to gain the strongest one's stats, then summon a Demon.'",
+    "Starboy Wrath: 'Discarded: Get an exact copy of me. If I was discarded in combat, give my stats to a random Demon ally.' If Starboy is the stronger of the two discarded units, Tourney Host also gains its stats ('gain the strongest one's stats').",
+    "Starboy comes straight back to hand, so Tourney Host's next attack can discard it again."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+ (Starboy Wrath is Tier 5; Tourney Host is Tier 3)",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Tourney Host front row (slot 1 or 2) so it attacks early and often; Demons that should receive Starboy stats nearby are irrelevant (random Demon ally).",
+   "payoff": "Per Tourney Host attack: Tourney Host gains the strongest discarded unit's stats, a 5/5+ stat package lands on a random Demon, and a Demon is summoned.",
+   "counters": [
+    "Tourney Host dies before attacking (low 3 HP base)",
+    "Empty hand"
+   ],
+   "notes": "Golden Tourney Host: 'Discard 4 units'. Starboy is Tier 5 — before then use Mascot Hell Bloom + Bullish Phenom style fodder."
+  },
+  {
+   "id": "web-hands-ankle-breaker",
+   "name": "Spider-Web Rebound",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Web-Hands Doomsayer",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Ankle-Breaker Bullish",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Web-Hands Doomsayer: 'Avenge(3): Give your Demon everywhere +5/+5, then discard your hand. (3 left!)'",
+    "The +5/+5 hits Ankle-Breaker in hand BEFORE the discard, so the copy that gets summoned is bigger; the discard is in combat so Ankle-Breaker gives +10/+10 to your units and returns an exact copy for the next Avenge."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6-9",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Web-Hands Doomsayer (2/4) in the back row so it survives to see 3 ally deaths; cheap front-row bodies die first and count.",
+   "payoff": "Every 3 ally deaths: Demons everywhere +5/+5, Ankle-Breaker +10/+10 board-wide and a summon; the card shows '(3 left!)', so at most 3 such triggers.",
+   "counters": [
+    "Boards that kill Web-Hands before 3 allies die",
+    "Losing too few units (needs deaths)"
+   ],
+   "notes": "Golden Web-Hands discards your hand twice per trigger."
+  },
+  {
+   "id": "mvp-box-to-box",
+   "name": "Full-Time Whistle",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "MVP Lucifair",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Box-to-Box Hellspawn",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "MVP Lucifair: 'Kickstart: Discard all units in your hand to gain their stats.' That is 3-6 discards in combat.",
+    "Box-to-Box Hellspawn: 'End Turn: Give Demons in your hand +3/+3 for every unit you discarded last combat.' The self-copying cards that came back are in hand and get the buff."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "MVP Lucifair front row (it becomes the biggest unit after absorbing the hand); Box-to-Box back row.",
+   "payoff": "5 discards last combat → +15/+15 on every Demon in hand at End Turn; those Demons come back next combat via MVP (gaining their stats) — the two grow each other every round.",
+   "counters": [
+    "Hand cards that don't return (one-shots) shrink the loop"
+   ],
+   "notes": "Golden Box-to-Box: +6/+6 per discard. Golden MVP: gains double their stats."
+  },
+  {
+   "id": "auric-mimic-copy-returners",
+   "name": "Shapeshifting Ledger",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Auric Mimic",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Hardented Wrath",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Auric Mimic: 'Ongoing: When you add a Demon, gain +2/+2 permanently and Barrier until next turn.'",
+    "Hardented Wrath discard: '... then get an exact copy of me' — the copy is a Demon added to hand, so every discard of a self-copying Demon also grows Auric Mimic permanently (and Hardented gives 2 Demons +6/+6 permanently — target the Mimic)."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "turns 1-3 (Mimic), full value at T5",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Auric Mimic front row: Barrier 'until next turn' carries into combat and it grows permanently into a wall.",
+   "payoff": "+2/+2 permanent per Demon added (Grahams, Balrock/Doomsayer/Invoker Demons, every exact copy) plus +6/+6 from each Hardented Wrath hit; Barrier every combat after any Demon add.",
+   "counters": [
+    "Single-target removal on the Mimic"
+   ],
+   "notes": "Golden Auric: +4/+4 per Demon. Budget: Comrade Mimic (+1/+1 to it and the added Demon, hand only)."
+  },
+  {
+   "id": "hungry-imp-mild",
+   "name": "Self-Feeding Imp",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Hungry Imp Poster",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Mild Gorgon Zola",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Hungry Imp Poster: 'End Turn: Get a Demon then discard it to gain stats equals to its Tier.' — it brings its own fodder, so the discard never fails on an empty hand.",
+    "Mild Gorgon Zola gives your units +6/+6 for that discard; if the random Demon has a Discarded ability it fires too."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Both back row; Imp Poster is a 4/3 that only needs to survive to the next End Turn (it acts in the shop, not combat).",
+   "payoff": "+6/+6 to all units per turn guaranteed, +Tier stats on the Imp, and a Demon add (Auric Mimic +2/+2) without spending a hand card.",
+   "counters": [
+    "Needs one free hand slot for the momentary Demon"
+   ],
+   "notes": "Golden: double Tier stats. Hungry is the best Imp Poster when fodder is thin; Expressive is better when you have exact-copy fodder (extra +2/+2 to all)."
+  },
+  {
+   "id": "unbothered-midfield-balrock",
+   "name": "Left-Back Overlap",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Unbothered Soulflame",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Midfield Destroyer Balrock",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Unbothered Soulflame: 'End Turn: Discard a Demon to trigger the Play ability of the Demon to my left.'",
+    "Midfield Destroyer Balrock: 'Play: Discard 2 units. Give your Demons in hand and on the board +4/+4.' Retriggered every End Turn = 3 discards + a hand-and-board buff."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Midfield Destroyer Balrock directly left of Unbothered Soulflame in the same row (slots 4→5 or 5→6).",
+   "payoff": "Per End Turn: 3 discards (+18/+18 with Mild Gorgon Zola), +4/+4 to every Demon in hand and on board.",
+   "counters": [
+    "Needs 3 discardable cards in hand per turn — run exact-copy fodder",
+    "Positional"
+   ],
+   "notes": "Midfield Destroyer occupies the Balrock slot, so this replaces Balrock the Fallen. Use Late-Registered Demonologist on the left if you keep Balrock the Fallen."
+  },
+  {
+   "id": "resurgence-soulkeeper",
+   "name": "Back-Right Boomerang",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Soulflame Resurgence",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Soulkeeper Balrock",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Soulflame Resurgence: 'Start Turn: Return your back-right Demon to your hand.'",
+    "Soulkeeper Balrock in slot 6: 'Play: Discard your hand. Give your Demons in hand and on the board +2/+2 for each unit discarded.' It returns every Start Turn, so you replay it every turn for free."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Soulkeeper Balrock must be the back-right Demon (slot 6). Resurgence anywhere else.",
+   "payoff": "Per turn with 4 cards in hand: 4 discards → Demons in hand and on board +8/+8, plus 4 Mild triggers (+24/+24) if Mild is out; exact-copy cards return and keep the hand stocked.",
+   "counters": [
+    "If Soulkeeper Balrock dies in combat it is not on the board at Start Turn to be returned",
+    "An empty hand makes the replay discard nothing"
+   ],
+   "notes": "Golden Resurgence: 'Return Demon allies in my row to your hand' — put it in the back row with two Play Demons. Each replay also counts as a play for Baron Thraal / Book of Doom."
+  },
+  {
+   "id": "gargoyle-trivela",
+   "name": "Resurrected Superstar",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Audacious Gargoyle",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Trivela Chainbreaker",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Trivela Chainbreaker grows +4/+4 in hand per Demon played or discarded and returns an exact copy when discarded.",
+    "Audacious Gargoyle: 'Death: Summon a different unit with the highest DMG that you discarded this game. It attacks immediately.' — the highest-DMG discard is the pumped Trivela."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6+ (Trivela Chainbreaker is Tier 4)",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Gargoyle (6/2) front row: it dies fast, which is the point; the summon takes its slot and attacks immediately.",
+   "payoff": "A copy of your highest-DMG discarded unit (ideally a pumped Trivela) enters and attacks on Gargoyle's death. The data does not say whether the summon keeps the stats it had when discarded - expect at least the card's DMG ranking to pick it.",
+   "counters": [
+    "Enemies that ignore Gargoyle (it is not Taunt)",
+    "Gargoyle dying last"
+   ],
+   "notes": "Golden: summons 2 different units. Gargoyle Reanimator (Avenge(2), Demons only, 2 uses) is the repeatable alternative. Bullish Phenom (+3/+3 and exact copy per discard) is the other grower target."
+  },
+  {
+   "id": "chain-reaction-phenom",
+   "name": "Pass the Torch",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Chain Reaction Hellspawn",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Bullish Phenom",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Bullish Phenom: 'Discarded: Gain +3/+3, then get an exact copy of this.' It grows every time.",
+    "Chain Reaction Hellspawn: 'When a Demon is discarded, transfer half its DMG to a Demon ally and give me +3/+3.' — half of an ever-growing Phenom's DMG moves to the board each discard."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Chain Reaction Hellspawn back row (it is itself a growing body).",
+   "payoff": "Each Phenom discard: Phenom +3/+3, a Demon ally +half Phenom's DMG, Chain Reaction +3/+3. Phenom at 19 DMG → +9 DMG per discard.",
+   "counters": [
+    "Discards that are not Demons do nothing for Chain Reaction"
+   ],
+   "notes": "Golden Chain Reaction transfers ALL the DMG and +6/+6."
+  },
+  {
+   "id": "master-doomsayer-fading",
+   "name": "Daily Prophecy",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Master Doomsayer",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Compounding Devilkin",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Master Doomsayer: 'The first time you discard a unit each turn, get a Demon with a Discarded ability.'",
+    "Compounding Devilkin is discarded by Fading every End Turn and returns, so Master Doomsayer pays every turn even without an enabler, and the Demon it gives is more Discarded fodder."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Master Doomsayer back row (2/4, fragile).",
+   "payoff": "+1 Demon with a Discarded ability per turn (2 golden), +1 Coin of sell value on Devilkin per turn.",
+   "counters": [
+    "Full hand destroys the gift"
+   ],
+   "notes": "Fading's automatic discard should count as your discard (the keyword says the unit is discarded); if an earlier discard already happened that turn (e.g. a Play enabler), the Fading discard isn't the first. Golden: first 2 discards each turn."
+  },
+  {
+   "id": "triple-threat-taunt",
+   "name": "Pain Tolerance",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Triple-Threat Cerberus",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Maestro Soulflame",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Triple-Threat Cerberus: 'When a Demon takes damage, give it +2 DMG permanently for each Demon you have discarded this game.'",
+    "Maestro Soulflame (11/6, Taunt) absorbs many hits; each one grows it permanently. With 10 Demons discarded this game, each hit = +20 DMG permanently."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+ (Maestro Soulflame is Tier 5; at Tier 4 use Auric Mimic or Hellguard as the hit-taker)",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Maestro (or any high-HP Demon) front row with Taunt; Triple-Threat back row.",
+   "payoff": "+2 DMG per Demon discarded per hit taken, permanent — snowballs between rounds.",
+   "counters": [
+    "Barrier: 'the first time this unit takes damage, ignore it' - whether that hit still counts for Triple-Threat is not stated",
+    "One-shot kills"
+   ],
+   "notes": "Counts only Demons discarded. Golden: +4 DMG per."
+  },
+  {
+   "id": "eternal-invoker-auric",
+   "name": "Revolving Door Invoker",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Eternal Invoker",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Auric Mimic",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Eternal Invoker: 'Play: Discard a unit to get a Demon. Start Turn: Return me to your hand.' — a free discard + Demon every turn, forever.",
+    "Each replay: Auric Mimic +2/+2 permanently, a Play for Baron Thraal / Human-Bat-Demon, and a discard for Mild/Cerberus."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 3+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Invoker fights in any slot, returns at Start Turn.",
+   "payoff": "1 discard + 1 Demon + 1 play per turn for 0 gold.",
+   "counters": [
+    "Wastes a Book of Doom use (Tier 2 play)"
+   ],
+   "notes": "Golden: 2 Demons. Same slot as Generous Invoker (economy) — choose."
+  },
+  {
+   "id": "terrorizer-sacrificed",
+   "name": "Willing Sacrifice",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Terrorizer Lucifair",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Sacrificed Devilkin",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Terrorizer Lucifair: 'Kickstart: Destroy your weakest ally to destroy a random enemy.'",
+    "Make the weakest ally Sacrificed Devilkin (3/2): 'Death: Gain 1 Coin next turn.' You trade a Tier 1 body for a random enemy kill and a Coin, and free a slot for combat summons (Ankle-Breaker, Fangirl)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Anywhere; ensure the Devilkin is clearly your weakest unit.",
+   "payoff": "1-for-1 kill on a random enemy + 1 Coin + an empty slot for summons.",
+   "counters": [
+    "Random target may be a token"
+   ],
+   "notes": "Tag Team Hollowed (Death: summon and get a Graham) is an alternate weakest-ally target that refills the slot."
+  },
+  {
+   "id": "hellguard-fading",
+   "name": "Counting Sheep",
+   "category": "pair",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Hellguard Cerberus",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Jumpscare Crawler",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Hellguard Cerberus: 'Has +1/+1 for each unit you discarded this game.'",
+    "Jumpscare Crawler discards itself every turn via Fading and returns ('Summon me next combat then get a copy of me'), adding a body each combat."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6+",
+    "stage": "Group Stage"
+   },
+   "positioning": "Hellguard front row as a growing tank.",
+   "payoff": "+1/+1 per discard forever plus a free 3/2 summon each combat.",
+   "counters": [
+    "Low ceiling compared with Cleaving Cerberus"
+   ],
+   "notes": "Budget version of Cleaving Cerberus (Epic vs Legendary)."
+  },
+  {
+   "id": "bird-scarer-expressive",
+   "name": "Group Hug",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Bird-Scarer Hellspawn",
+     "role": "fodder"
+    },
+    {
+     "type": "unit",
+     "name": "Expressive Imp Poster",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Expressive Imp Poster discards a unit every End Turn to give your units +2/+2.",
+    "Bird-Scarer Hellspawn: 'Discarded: Give 2 allies +2/+2 until next turn and improve this by +2/+2 then get an exact copy of me.' A perfect permanent target — the temporary buff lasts through the next combat and grows +2/+2 every turn."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 3-6",
+    "stage": "Group Stage"
+   },
+   "positioning": "No constraints.",
+   "payoff": "Turn N: +2/+2 to all (Expressive) and +2N/+2N to 2 allies through the next combat.",
+   "counters": [
+    "Low impact late"
+   ],
+   "notes": "Golden Expressive does it twice per End Turn."
+  },
+  {
+   "id": "chainbreaker-maleficent-hand",
+   "name": "Chains Everywhere",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Maleficent Chainbreaker",
+     "role": "fodder"
+    },
+    {
+     "type": "unit",
+     "name": "Fangirl Gorgon Zola",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Maleficent Chainbreaker: 'Discarded: Give Demons everywhere +2/+2 and get an exact copy of me.' — 'everywhere' includes Demons in your hand.",
+    "Every discard pumps the hand Demon that Fangirl Gorgon Zola will summon."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Fangirl slot 1.",
+   "payoff": "+2/+2 to every Demon in hand and on board per discard, repeatable.",
+   "counters": [
+    "Non-Demons get nothing"
+   ],
+   "notes": "Same slot as Trivela Chainbreaker — Trivela is better if you only need ONE big hand Demon."
+  },
+  {
+   "id": "super-sub-ankle",
+   "name": "Super Sub",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Super Sub Hollowed",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Ankle-Breaker Bullish",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Super Sub Hollowed: 'Death: Discard a unit and get a Demon next turn.' — a single in-combat discard on a Tier 2 body.",
+    "With Ankle-Breaker as the only/likely discard target: +10/+10 to your units and a summon the moment Super Sub dies."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5-7",
+    "stage": "Group Stage"
+   },
+   "positioning": "Super Sub front row (dies early); leave the freed slot for Ankle-Breaker's summon.",
+   "payoff": "Early-game access to the combat-discard payoff before MVP Lucifair/Maestro (Tier 5).",
+   "counters": [
+    "Random discard if hand has several units"
+   ],
+   "notes": "Golden: twice. Best on turns 5-7 before Tier 5 enablers exist."
+  },
+  {
+   "id": "greedy-imp-full-hand",
+   "name": "Hoarder's Feast",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Greedy Imp Poster",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Bird-Scarer Hellspawn",
+     "role": "fodder"
+    },
+    {
+     "type": "unit",
+     "name": "Trivela Chainbreaker",
+     "role": "fodder"
+    }
+   ],
+   "howItWorks": [
+    "Greedy Imp Poster: 'End Turn: Discard a unit to gain +2/+2 for each unit or spell in your hand.'",
+    "Discard a card that comes back so the hand stays full: Bird-Scarer Hellspawn (Tier 2, 'improve this by +2/+2 then get an exact copy of me') from turn 3, Trivela Chainbreaker (Tier 4, exact copy, grows in hand) later.",
+    "Whether the count is taken before or after the discarded card leaves/returns is not stated; assume the smaller number."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 3+ (Bird-Scarer fodder), Trivela from Tier 4",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Greedy Imp Poster front row as a growing tank.",
+   "payoff": "With 5 cards in hand: +10/+10 per turn on the Imp (golden: +4/+4 each = +20/+20), plus Bird-Scarer's growing +2N/+2N to 2 allies through the next combat.",
+   "counters": [
+    "Only buffs itself"
+   ],
+   "notes": "Spells count too (Coin Spells in any run; the Yule Express dealer spell in Clan War prep runs / Gauntlet)."
+  },
+  {
+   "id": "hero-erzsebet-dig",
+   "name": "Countess's Free Look",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Mistress Erzsebet",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Mild Gorgon Zola",
+     "role": "target"
+    },
+    {
+     "type": "unit",
+     "name": "Balrock the Fallen",
+     "role": "target"
+    }
+   ],
+   "howItWorks": [
+    "Mistress Erzsebet: 'Your first Refresh each turn is free and only includes units of your current Shop Tier.'",
+    "At Tier 5 that free refresh shows only Tier 5 units (from all active dealers + Jingle Jack) - for Brimlet that means Mild/Fangirl/Fragrant Gorgon Zola, Balrock the Fallen, the Wraths, Maestro Soulflame and MVP Lucifair are the only Brimlet cards you can see."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "every turn",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "1 Coin saved per turn and a filtered look at your current tier (no low-tier dilution).",
+   "counters": [
+    "Offered only when Brimlet is one of the 3 active dealers"
+   ],
+   "notes": "Hero slot 1 of 5 — always equip."
+  },
+  {
+   "id": "hero-thraal-tempo",
+   "name": "Baron's Fast Track",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Baron Thraal",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Eternal Invoker",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Hollowed Graham-Master",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Baron Thraal: 'After you play 3 units, your next Shop upgrade costs 3 less.'",
+    "Brimlet generates free plays: Eternal Invoker returns every Start Turn, Graham-Master hands a Graham every End Turn, Midnight/Bulwark Crawler 'Play me' when discarded."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 3-8",
+    "stage": "Group Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "-3 Coins on almost every upgrade, reaching Tier 5 (Mild, Balrock the Fallen) 1-2 turns earlier.",
+   "counters": [
+    "Turns where you buy nothing"
+   ],
+   "notes": "Hero slot 2 of 5. Batibat the Butcher (-1 upgrade cost always) is the budget alternative."
+  },
+  {
+   "id": "hero-gunhild-sell-loop",
+   "name": "Seer's Refund",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Gunhild The Seer",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Hollowed",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Compounding Devilkin",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Gunhild The Seer: 'When you sell a unit for the first time ever, get a plain non-golden copy of it. (Once per turn)'",
+    "Sell a Hollowed ('Sell: Get a Graham') → 1 Coin + a Graham + a plain Hollowed back. Or sell a Compounding Devilkin at 6 value → 6 Coins and a fresh copy that starts compounding again (if the plain copy counts as a new unit for 'first time ever')."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "every turn",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "One free unit per turn (worth 3 Coins) plus the sold unit's Sell ability; copies also advance triples toward goldens.",
+   "counters": [
+    "Wording 'first time ever' may exclude re-selling the same card"
+   ],
+   "notes": "Hero slot 3 of 5."
+  },
+  {
+   "id": "hero-riptide-hand",
+   "name": "Admiral's Reserve Bench",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Admiral Riptide",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Trivela Chainbreaker",
+     "role": "fodder"
+    },
+    {
+     "type": "unit",
+     "name": "Hardented Wrath",
+     "role": "fodder"
+    }
+   ],
+   "howItWorks": [
+    "Admiral Riptide: 'End Turn: Give your units +1/+1 for each unit in your hand.'",
+    "Brimlet's exact-copy fodder keeps 4-6 UNITS in hand at all times."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "every turn",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "+4/+4 to +6/+6 to every board unit per turn, permanent.",
+   "counters": [
+    "Resolving after your End Turn discards lowers the count by a card or two"
+   ],
+   "notes": "Spells in hand don't count (units only). Hero slot 4 in Shop-discard/Hand-buff plans."
+  },
+  {
+   "id": "hero-tormin-combat-discard",
+   "name": "Icegaze Kick-off",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Tormin Icegaze",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Ankle-Breaker Bullish",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Starboy Wrath",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Tormin Icegaze: 'Kickstart: Discard a random unit in your hand to get a different unit of the same faction next turn.'",
+    "A free combat discard every fight, no unit needed: hold only Ankle-Breaker (and maybe Starboy) and the random pick is guaranteed good; it also nets a Demon next turn."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "+10/+10 to your units at Kickstart (Ankle-Breaker) plus a summon, every combat, from turn 5.",
+   "counters": [
+    "Random target if your hand is mixed"
+   ],
+   "notes": "Hero slot 4 in the Combat-discard plan."
+  },
+  {
+   "id": "hero-felicia-diving-header",
+   "name": "Second Wind Header",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Felicia Evergreen",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Diving Header Soulflame",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Ankle-Breaker Bullish",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Felicia Evergreen: 'Avenge(4): Give Revive to all allies. (1 left!)' - only allies still ALIVE when the 4th ally dies get Revive.",
+    "A Taunt Maestro Soulflame normally dies before that, so put the Death-discarder in the back row instead: Diving Header Soulflame (11/6, no Taunt) 'Death: Give all units in your hand +2/+2, then discard them'.",
+    "Revive = 'Resurrects with 1 HP the first time it dies', so Diving Header dies twice and discards the hand twice; the second discard hits the exact copies (Ankle-Breaker Bullish: +10/+10 to your units and a summon each in-combat discard)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "one decisive fight (Felicia has 1 use per game)",
+    "stage": "Final Stage"
+   },
+   "positioning": "Diving Header Soulflame in the back row (slots 4-6) so it outlives 4 allies; cheap front-row bodies (Sacrificed Devilkin, Jumpscare Crawler's summon) supply the deaths.",
+   "payoff": "Once per game: a full-board Revive plus a second Diving Header hand-discard wave (+10/+10 board-wide from Ankle-Breaker per wave).",
+   "counters": [
+    "Only once per game (1 left)",
+    "Enemies that kill the back-row Soulflame before 4 allies die",
+    "Diving Header and Maestro Soulflame share a slot - you cannot run both"
+   ],
+   "notes": "Hero slot 5 in the Combat plan only if offered; Dreadlord Azrath (Kickstart: Revive to non-Neutral front-row units on both sides, every combat) is the reliable way to revive a front-row Taunt Maestro."
+  },
+  {
+   "id": "hero-korth-balrock",
+   "name": "Double Shift",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Korth Bludeye",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Balrock the Fallen",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Korth Bludeye: 'Start Turn: Trigger an End Turn ability. If there's none, reduce the Shop upgrade cost by 1.'",
+    "If the triggered ability is Balrock the Fallen's, you get 3 more discards and another Tier 4-5 Demon at Start Turn; before Balrock exists it trims upgrade cost."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Keep Balrock the Fallen as your only (or main) End Turn unit to make the pick reliable — the text does not say which End Turn ability it chooses.",
+   "payoff": "Up to +3 discards (+18/+18 with Mild) and +1 T4-5 Demon per turn.",
+   "counters": [
+    "Ambiguous target when several End Turn units are on board"
+   ],
+   "notes": "Community grade C, but strong in this specific build."
+  },
+  {
+   "id": "hero-dame-fortuna-replay",
+   "name": "Fortune's Encore",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Dame Fortuna",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Late-Registered Demonologist",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Dame Fortuna (active, 1 gold): 'Choose an ally to trigger its Play ability.'",
+    "Choose Late-Registered Demonologist (discard → Demon + allies +3/+3), Midfield Destroyer Balrock (discard 2, Demons hand+board +4/+4) or Soulkeeper Balrock."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "For 1 Coin: +3/+3 board-wide, a discard (+6/+6 with Mild) and a Demon.",
+   "counters": [
+    "Costs gold each use"
+   ],
+   "notes": "Community D overall, but in a Brimlet Play-retrigger shell it's a 1-coin Late-Registered."
+  },
+  {
+   "id": "hero-lucira-fangirl",
+   "name": "Golden Opening Act",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Lucira the Enchanter",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Fangirl Gorgon Zola",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Lucira the Enchanter (1 gold): 'Kickstart: Make your front-left unit Golden until next turn.'",
+    "Fangirl in the front-left slot becomes golden: 'Summon 2 different Demons with the highest DMG from your hand to attack first.' Alternatively a front-left Maestro Soulflame discards twice."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Fangirl Gorgon Zola (or Maestro Soulflame) in slot 1 (front-left).",
+   "payoff": "A second summoned hand Demon per Fangirl attack, every combat.",
+   "counters": [
+    "Costs 1 gold each turn"
+   ],
+   "notes": "Leslie Thorn (permanent Golden once per game) is the one-shot version."
+  },
+  {
+   "id": "hero-leslie-golden-mild",
+   "name": "Gilded Cheese",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Leslie Thorn",
+     "role": "golden"
+    },
+    {
+     "type": "unit",
+     "name": "Mild Gorgon Zola",
+     "role": "target"
+    }
+   ],
+   "howItWorks": [
+    "Leslie Thorn (active, once per game): 'Make a friendly unit Golden.'",
+    "Golden Mild Gorgon Zola: 'When a unit is discarded, give your units +12/+12.' - doubles your whole engine. (The data does not say Leslie's upgrade grants the golden Discover; that reward is tied to deploying a merged golden.)"
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "the turn Mild lands",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "+6/+6 extra per discard for the rest of the game.",
+   "counters": [
+    "Once per game"
+   ],
+   "notes": "Alternatives: golden Ankle-Breaker (+20/+20) or golden Master Doomsayer."
+  },
+  {
+   "id": "hero-human-bat-refresh",
+   "name": "Bat Signal Refresh",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Human-Bat-Demon",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Graham",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Eternal Invoker",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Human-Bat-Demon: 'The first time you play (2) units in a turn, your next Refresh costs 0.'",
+    "A Graham + an Eternal Invoker replay are two free plays every turn."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "every turn",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "1 Coin saved per turn without buying anything.",
+   "counters": [
+    "Overlaps with Mistress Erzsebet (both give one free refresh)"
+   ],
+   "notes": "Pick Erzsebet first; Human-Bat-Demon stacks on top for two free refreshes."
+  },
+  {
+   "id": "hero-doctor-zain-fodder",
+   "name": "House Call Fodder",
+   "category": "hero",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Doctor Zain",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Expressive Imp Poster",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Doctor Zain: 'Start Turn: Get a 1/1 unit with Play ability.'",
+    "A free card every turn = discard fodder for Expressive/Balrock, or a free play that sells for 1 Coin."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "every turn",
+    "stage": "Group Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "+1 card per turn (worth 1 Coin or 1 discard).",
+   "counters": [
+    "Takes a hand slot"
+   ],
+   "notes": "Paladin Ulrich (0-gold active: discard a random unit, get one of the same Tier) is the on-demand discard alternative."
+  },
+  {
+   "id": "relic-book-of-doom-t5",
+   "name": "Doom Ledger",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Book of Doom",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Balrock the Fallen",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Fangirl Gorgon Zola",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Book of Doom (Tier 4, Epic level in the rotation): 'When you play a unit, give units of same faction to it everywhere stats equal to its Tier. (3 uses left!)'",
+    "Uses are spent by ANY play, so after picking it at the Tier 4 upgrade make your next 3 plays Tier 4 Demons (Master Doomsayer, Cleaving Cerberus, Chainbreakers = +4/+4 to every Demon everywhere each); at Tier 5 Balrock the Fallen's End Turn Tier 4-5 Demon keeps the plays high-tier - including Demons in hand for Fangirl."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "the turn you upgrade to Tier 4 and the 2-3 turns after",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "+12/+12 (three Tier 4 plays) to +15/+15 (three Tier 5 plays) to every Demon on board and in hand.",
+   "counters": [
+    "Burning uses on Graham/Eternal Invoker (Tier 1-2) plays",
+    "Mixed boards — only the played unit's faction gets it"
+   ],
+   "notes": "In the CURRENT December 2026 relic rotation (Relic_Seasonal_Dec) for Brimlet. Rotations: June, December."
+  },
+  {
+   "id": "relic-devils-gauntlet-triple",
+   "name": "Gauntlet Photocopier",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Devil's Gauntlet",
+     "role": "copier",
+     "id": "Relic_S6_53"
+    },
+    {
+     "type": "unit",
+     "name": "Mild Gorgon Zola",
+     "role": "target"
+    },
+    {
+     "type": "unit",
+     "name": "Ankle-Breaker Bullish",
+     "role": "target"
+    }
+   ],
+   "howItWorks": [
+    "Devil's Gauntlet (Relic_S6_53, Tier 5, Epic): 'After (2) turns. When you have a card in your hand, get an extra plain copy of it. (2 uses left!)'",
+    "Hold a second Mild Gorgon Zola (or Ankle-Breaker) as the only card you care about in hand when it fires: the plain copy is a third copy toward a golden, or a second combat-discard payoff."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "2 turns after reaching Tier 5",
+    "stage": "Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "Up to 2 free Tier 5 copies (a golden Mild = +12/+12 per discard).",
+   "counters": [
+    "Text does not say which card is copied when several are in hand — keep the hand thin",
+    "Full hand destroys the copy"
+   ],
+   "notes": "In the CURRENT December 2026 relic rotation (Relic_Seasonal_Dec) for Brimlet. NAME CLASH: Brimlet's signature relic Relic_SK_5_2 is also called Devil's Gauntlet ('Start Turn: Discard the strongest unit in your hand to give its stats to a random ally', 2 uses; October rotation) — a free shop discard of a pumped hand Demon."
+  },
+  {
+   "id": "relic-minion-spawner-fodder",
+   "name": "Spawn Camp",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Minion Spawner",
+     "role": "fodder"
+    },
+    {
+     "type": "unit",
+     "name": "Auric Mimic",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Expressive Imp Poster",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Minion Spawner (Tier 3, Epic): 'Start Turn: Get a Tier 2-3 unit from your most common faction. (3 uses left!)'",
+    "With Demons as your most common faction: 3 free Demons → 3 Auric Mimic triggers (+2/+2 permanently each) and 3 discard fodder for Expressive/Balrock."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5-8",
+    "stage": "Group Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "3 free Tier 2-3 Demons (~9 Coins of units) over 3 turns.",
+   "counters": [
+    "If another faction is most common, the units won't be Demons"
+   ],
+   "notes": "In the CURRENT December 2026 relic rotation (Relic_Seasonal_Dec) for Brimlet. Rotations: Season 1, September, December."
+  },
+  {
+   "id": "relic-bad-omen-tempo",
+   "name": "Ill Omen Tempo",
+   "category": "relic",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Bad Omen",
+     "role": "tempo"
+    },
+    {
+     "type": "unit",
+     "name": "Auric Mimic",
+     "role": "target"
+    }
+   ],
+   "howItWorks": [
+    "Bad Omen (Tier 2, Epic): 'Give an ally and the next unit you buy +4/+4.'",
+    "Put it on Auric Mimic (front-row wall) and the next buy."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turn 2-3",
+    "stage": "Group Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "+8/+8 total early stats.",
+   "counters": [
+    "Falls off late"
+   ],
+   "notes": "In the CURRENT December 2026 relic rotation (Relic_Seasonal_Dec) for Brimlet. The only Dec Tier 2 option for Brimlet; take it for tempo."
+  },
+  {
+   "id": "relic-fiendish-soulstone",
+   "name": "Soul Photocopy",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Fiendish Soulstone",
+     "role": "copier"
+    },
+    {
+     "type": "unit",
+     "name": "Boundless Hellspawn",
+     "role": "target"
+    },
+    {
+     "type": "unit",
+     "name": "Eternal Wrath",
+     "role": "target"
+    }
+   ],
+   "howItWorks": [
+    "Fiendish Soulstone (Tier 4, Epic): 'Get a spell: \"Get 2 Coins and a copy of the last unit that you discarded.\"'",
+    "Boundless Hellspawn and Eternal Wrath are one-shot discards that 'improve this ... everywhere'; Soulstone returns one for a second (bigger) discard, plus 2 Coins."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6-8",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "2 Coins + a second Boundless (Demons everywhere +6/+6 after one improvement) or Eternal Wrath (Cleave and +8/+8).",
+   "counters": [
+    "Casting order matters: the last discarded unit must be the one you want"
+   ],
+   "notes": "NOT in December 2026 rotation (seen May, July, October) — plan for it when it returns."
+  },
+  {
+   "id": "relic-voidcaller-sigil-econ",
+   "name": "Void Payday",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Voidcaller’s Sigil",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Expressive Imp Poster",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Compounding Devilkin",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Jumpscare Crawler",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Voidcaller’s Sigil (Tier 4, Epic): 'After you discard (4) units, get 6 Coins at the start of your next turn. (1 use left!)'",
+    "You pick it at the Tier 4 upgrade, before Balrock the Fallen (Tier 5) exists: Expressive Imp Poster's End Turn discard + 2-3 Fading loopers (Compounding Devilkin, Jumpscare Crawler, Blight hellspawn) reach 4 discards in one End Turn."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "the Tier 4 upgrade turn; pays at the next Start Turn",
+    "stage": "Group Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "+6 Coins next turn.",
+   "counters": [
+    "One use"
+   ],
+   "notes": "Has not appeared in any 2026 monthly rotation (rotations list empty) — only relevant if it is ever rotated in."
+  },
+  {
+   "id": "relic-abyssal-edge",
+   "name": "Edge of the Count",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Abyssal Edge",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Compounding Devilkin",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Abyssal Edge (Tier 5, Epic): 'Get a spell: \"Get 3 random Demons. Give them +2/+2 for each unit you discarded this game.\"'",
+    "By Tier 5 a Fading/Balrock deck has 15-25 discards this game."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn of Tier 5 upgrade",
+    "stage": "Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "At 20 discards: 3 Demons each +40/+40.",
+   "counters": [
+    "Hand space (3 units at once)"
+   ],
+   "notes": "NOT in December rotation (September only so far)."
+  },
+  {
+   "id": "relic-mystical-vial",
+   "name": "Vial of Kinship",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Mystical Vial",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Eternal Invoker",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Mystical Vial (Tier 2, Epic): 'After you play (1) unit give units of the same faction +2/+2 everywhere. (3 uses left!)'",
+    "Three Demon plays (Eternal Invoker replays are free) = +6/+6 to every Demon everywhere."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 2-4",
+    "stage": "Group Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "+6/+6 to all Demons in hand and on board.",
+   "counters": [
+    "Non-Demon plays waste uses"
+   ],
+   "notes": "NOT in December rotation (Season 1, August, November)."
+  },
+  {
+   "id": "spell-triggered-demise-maestro",
+   "name": "Shop-Floor Requiem",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Triggered Demise",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Maestro Soulflame",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Mild Gorgon Zola",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Triggered Demise: 'Trigger an ally's Death ability.' Cast in the shop phase on Maestro Soulflame: 'Give all units in your hand +4/+4 and improve this by +2/+1 then discard them.'",
+    "That is a whole-hand discard in the SHOP phase, so Mild Gorgon Zola's +6/+6 per card is permanent, and the exact copies come back already +4/+4."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "after Mild + Maestro",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "n/a",
+   "payoff": "With 5 cards in hand: +30/+30 to every unit permanently (Mild), +4/+4 on every returning card, Maestro +2/+1.",
+   "counters": [
+    "Ankle-Breaker's +10/+10 doesn't fire (not in combat)"
+   ],
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. December week-1 dealer spell (spells rotate weekly; dealer spells are used in Clan War and Gauntlet)."
+  },
+  {
+   "id": "spell-cursed-heartstone-maestro",
+   "name": "Heart of the Encore",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Cursed Heartstone",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Maestro Soulflame",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Cursed Heartstone: 'Give Revive to a random ally.' On Maestro Soulflame, the Death fires twice (second time on the returned exact copies).",
+    "Random target — cast it when Maestro is your only unit without Revive or with a thin board."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "Maestro front row.",
+   "payoff": "A second combat-wide hand discard (+10/+10 Ankle-Breaker wave).",
+   "counters": [
+    "Random target"
+   ],
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. December week-1 spell. Safeguard (Barrier to a random ally) is the defensive alternative."
+  },
+  {
+   "id": "spell-jingle-go-round-fangirl",
+   "name": "Carousel Striker",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Jingle-Go-Round",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Fangirl Gorgon Zola",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Jingle-Go-Round: 'The first (1) unit you summon each combat gains DMG equal to your strongest unit.'",
+    "Fangirl's Attack summon is a summon — if it is your first of the combat, the hand Demon arrives with DMG equal to your strongest unit added before it 'attacks first'."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "Fangirl slot 1 so its summon is the first one.",
+   "payoff": "Roughly doubles the DMG of the first summoned Demon each combat, every combat.",
+   "counters": [
+    "Jumpscare Crawler or an MVP-driven Ankle-Breaker summon would claim 'first' instead"
+   ],
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. December week-1 Legendary spell."
+  },
+  {
+   "id": "spell-rebounding-trinket-soulkeeper",
+   "name": "Boomerang Charm",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Rebounding Trinket",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Soulkeeper Balrock",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Rebounding Trinket: 'Return an ally to your hand.' Replay Soulkeeper Balrock (or Late-Registered Demonologist/Hellspawn Bounder) for a second Play in the same turn."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "n/a",
+   "payoff": "A second Soulkeeper: discard hand, Demons in hand + board +2/+2 per discard.",
+   "counters": [
+    "Need cards in hand again for the second discard"
+   ],
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. December week-1 spell; Forceful Replay ('Trigger an ally's Play ability', off-rotation) does the same without the replay."
+  },
+  {
+   "id": "spell-oaken-edge-tourney",
+   "name": "Double Header",
+   "category": "spell",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Oaken Edge",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Tourney Host Hell Bloom",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Oaken Edge: 'Give Multistrike to a random ally.' Multistrike = attacks twice → Tourney Host's 'Attack: Discard 2 units...' fires twice per round."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "any",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "n/a",
+   "payoff": "Doubles Tourney Host/Fangirl/Mascot Attack triggers — if it lands on them.",
+   "counters": [
+    "Random target"
+   ],
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. December week-1 spell. Blade of Fury ('My Attack ability triggers 1 more time', chosen ally) is the reliable version when rotated in."
+  },
+  {
+   "id": "spell-yule-express-greedy",
+   "name": "Stocking Stuffer",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Yule Express",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Greedy Imp Poster",
+     "role": "payoff"
+    },
+    {
+     "type": "hero",
+     "name": "Admiral Riptide",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Yule Express: 'Fill your hand with a random assortment of your most common faction's Spells (Brews, Treasures, Focus Spells, or Augments), or Coin Spells.' Demons have none of those faction spell types, so expect Coin Spells.",
+    "A full hand makes Greedy Imp Poster ('+2/+2 for each unit or spell in your hand') maximal; cash the Coin Spells after End Turn."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "any turn with free hand slots",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "n/a",
+   "payoff": "Several Coin Spells (economy) + a +10/+10-ish Greedy Imp turn.",
+   "counters": [
+    "Spells clog hand slots needed for unit fodder",
+    "Admiral Riptide counts units only"
+   ],
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. December week-1 spell."
+  },
+  {
+   "id": "spell-staff-frost-purse",
+   "name": "Cold Offering",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Staff of Devotion",
+     "role": "enabler"
+    },
+    {
+     "type": "spell",
+     "name": "Frost Purse",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Graham",
+     "role": "fodder"
+    }
+   ],
+   "howItWorks": [
+    "Staff of Devotion: 'Sacrifice a unit, then give its stats to a random ally.' Frost Purse: 'Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.'",
+    "On a turn where you sell Grahams/Hollowed/Devilkins, add one sacrifice and cast Frost Purse last."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "mid-game sell turns",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "n/a",
+   "payoff": "Up to 12 Coins in one turn; the sacrificed unit's stats are kept on an ally.",
+   "counters": [
+    "Two spell slots"
+   ],
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Both December week-1 spells."
+  },
+  {
+   "id": "spell-unyielding-helmet",
+   "name": "Iron Allowance",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Unyielding Helmet",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Morning Devilkin",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Unyielding Helmet: 'Start Turn: Gain Coins equal to your Shop Tier.' Morning Devilkin: 'Start Turn: Get 1 Coin.'",
+    "Cast early; the income grows with each upgrade."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "as early as possible",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "n/a",
+   "payoff": "+1 to +5 Coins every turn (+1 more from Devilkin).",
+   "counters": [
+    "None — pure value"
+   ],
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. December week-1 Legendary spell."
+  },
+  {
+   "id": "spell-cool-boots-mvp",
+   "name": "Overtime Kickoff",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Cool Boots",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "MVP Lucifair",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Cool Boots: 'Give an ally: \"Ongoing: I trigger my Kickstart ability 1 more time.\"' On MVP Lucifair the second Kickstart discards the exact copies that came back from the first."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "n/a",
+   "payoff": "Two Kickstart discard waves (two Ankle-Breaker +10/+10s) before the first attack.",
+   "counters": [
+    "Not in current rotation"
+   ],
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Off-rotation (not in December week 1). Temporal Catalyst ('Trigger an ally's Kickstart abilities', also off-rotation) cast in the shop phase would fire MVP's absorb outside combat - stats gained in the shop are normally permanent, but the data does not confirm it for this case."
+  },
+  {
+   "id": "econ-compounding-bank",
+   "name": "Compound Interest",
+   "category": "economy",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Compounding Devilkin",
+     "role": "economy"
+    },
+    {
+     "type": "keyword",
+     "name": "Fading",
+     "role": "trigger"
+    },
+    {
+     "type": "hero",
+     "name": "Gunhild The Seer",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Compounding Devilkin: 'Fading. Discarded: I sell for 1 more Coin (up to 6) and get an exact copy of me.' Bought on turn 1-2 it discards itself every End Turn and comes back worth +1.",
+    "After 5 End Turns it sells for 6 Coins; sell it when you need the spike (e.g. the Tier 4 or 5 upgrade turn).",
+    "Meanwhile each End Turn is a free discard for Master Doomsayer/Cerberus/Mild."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "buy turns 1-2, cash turns 6-8",
+    "stage": "Group Stage"
+   },
+   "positioning": "Lives in hand; play it onto the board only on the turn you sell it.",
+   "payoff": "+3 net Coins (6 sell − 3 buy) and 5+ free discards; golden: up to 12 Coins (+2 per discard).",
+   "counters": [
+    "Hand slot for the whole game"
+   ],
+   "notes": "Morning Devilkin (Start Turn: +1 Coin on board) is the steadier alternative in the same slot."
+  },
+  {
+   "id": "econ-graham-sell-stream",
+   "name": "Graham Paycheck",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Hollowed Graham-Master",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Graham",
+     "role": "economy"
+    },
+    {
+     "type": "hero",
+     "name": "Human-Bat-Demon",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Graham-Master gives a Graham every End Turn; play it (discard trigger, Human-Bat-Demon play count), then sell it for 1 Coin."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 3+",
+    "stage": "Group Stage"
+   },
+   "positioning": "Needs one open board slot to play the Graham.",
+   "payoff": "+1 Coin per turn and a free refresh every turn you also replay Eternal Invoker.",
+   "counters": [
+    "Board full"
+   ],
+   "notes": "Golden: 2 Grahams per turn."
+  },
+  {
+   "id": "econ-generous-invoker",
+   "name": "Free Lunch Invoker",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Generous Invoker",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Compounding Devilkin",
+     "role": "fodder"
+    }
+   ],
+   "howItWorks": [
+    "Generous Invoker: 'Play: Discard a unit to make the next unit you buy cost 0.' Discard a self-returning card (Compounding Devilkin raises its own value too)."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 3-5",
+    "stage": "Group Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "Saves 3 Coins (a full unit) and triggers a discard.",
+   "counters": [
+    "One-shot per copy"
+   ],
+   "notes": "Golden: next 2 units (the golden text in the data is cut off after 'cost'). Same slot as Eternal Invoker."
+  },
+  {
+   "id": "econ-refresh-chain",
+   "name": "Free Rerolls",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Mistress Erzsebet",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Echoing Hell Bloom",
+     "role": "economy"
+    },
+    {
+     "type": "hero",
+     "name": "Human-Bat-Demon",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Erzsebet: first refresh free (current tier only). Human-Bat-Demon: next refresh 0 after 2 plays. Echoing Hell Bloom: next refresh -1 and a Play re-trigger."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "every turn",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "Up to 3 Coins of refreshes per turn for free while hunting Tier 5 payoffs / triples.",
+   "counters": [
+    "Hero offers are random"
+   ],
+   "notes": "Golden Echoing: next 2 refreshes -1."
+  },
+  {
+   "id": "econ-sacrificed-devilkin",
+   "name": "Martyr's Wages",
+   "category": "economy",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Sacrificed Devilkin",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Double-Trouble Bjorn",
+     "role": "support"
+    }
+   ],
+   "howItWorks": [
+    "Sacrificed Devilkin: 'Death: Gain 1 Coin next turn.' A 3/2 front-liner dies most combats → +1 Coin per round."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "turns 1-5",
+    "stage": "Group Stage"
+   },
+   "positioning": "Front row so it actually dies.",
+   "payoff": "+1 Coin per combat it dies in (Death triggers twice with Double-Trouble Bjorn = 2 Coins).",
+   "counters": [
+    "Survives = no coin"
+   ],
+   "notes": "Double-Trouble Bjorn (Jingle Jack Tier 5: 'Your Death abilities trigger twice in combat') doubles the payout only late; early the Devilkin pays 1 Coin per death on its own. Golden Sacrificed Devilkin: 2 Coins next turn."
+  },
+  {
+   "id": "golden-mild",
+   "name": "Aged Gouda",
+   "category": "golden",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Mild Gorgon Zola",
+     "role": "payoff"
+    },
+    {
+     "type": "keyword",
+     "name": "Discarded",
+     "role": "trigger"
+    }
+   ],
+   "howItWorks": [
+    "Golden Mild Gorgon Zola: 'Ongoing: When a unit is discarded, give your units +12/+12.'",
+    "Every engine above doubles; deploying it also gives a Discover of shop tier +1."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Back row.",
+   "payoff": "+12/+12 per discard (≈ +50/+50 per turn with Balrock + Expressive).",
+   "counters": [
+    "Needs 3 copies — use Devil's Gauntlet, Maliza Venomtail or Leslie Thorn"
+   ],
+   "notes": "Top golden priority."
+  },
+  {
+   "id": "golden-ankle-breaker",
+   "name": "Golden Boot",
+   "category": "golden",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Ankle-Breaker Bullish",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Golden Ankle-Breaker Bullish: 'If it was in combat, give your units +20/+20 and summon me, then get an exact copy of this.' The exact copy is the golden one, so it stays golden forever."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 6+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Summoned into freed slots.",
+   "payoff": "+20/+20 per combat discard wave.",
+   "counters": [
+    "Temporary combat stats"
+   ],
+   "notes": "Tier 3 means triples are realistic mid-game; golden Discover gives a Tier 4 unit at shop tier 3."
+  },
+  {
+   "id": "golden-master-doomsayer",
+   "name": "Twin Prophecy",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Master Doomsayer",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Golden: 'The first 2 times you discard a unit each turn, get a Demon with a Discarded ability.'"
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 7+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Back row.",
+   "payoff": "2 free Discarded Demons per turn.",
+   "counters": [
+    "Hand clog"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "golden-expressive-imp",
+   "name": "Double Poster",
+   "category": "golden",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Expressive Imp Poster",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Golden: 'End Turn: Discard a unit to give your units +2/+2 (twice).' Two discards per End Turn = two Mild triggers."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 4+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Any.",
+   "payoff": "+4/+4 to all and +12/+12 (Mild) per End Turn.",
+   "counters": [
+    "Needs 2 fodder"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "golden-maestro",
+   "name": "Double Encore",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Maestro Soulflame",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Ankle-Breaker Bullish",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Golden: 'Taunt. Death: Give all units in your hand +4/+4 and improve this by +3/+1 then discard them (twice).'"
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Front row Taunt.",
+   "payoff": "Two Ankle-Breaker waves from one death.",
+   "counters": [
+    "Removal before death"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "neutral-double-trouble-maestro",
+   "name": "Double Trouble Requiem",
+   "category": "neutral",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Double-Trouble Bjorn",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Maestro Soulflame",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Super Sub Hollowed",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Double-Trouble Bjorn: 'Ongoing: Your Death abilities trigger twice in combat. (5 left!)'",
+    "Maestro Soulflame's Death fires twice (second pass discards the returned copies), Super Sub Hollowed discards twice, Sacrificed Devilkin pays twice."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Bjorn (12/4) back row.",
+   "payoff": "Every Death-based combat discard doubled (the '(5 left!)' counter caps how many Death triggers it doubles; the data does not say whether it resets each combat).",
+   "counters": [
+    "Takes a Tier 5 slot from a Demon"
+   ],
+   "notes": "Jingle Jack neutral — powers Brimlet's Combat-discard engine; also Mortimer/Undead Death decks."
+  },
+  {
+   "id": "neutral-booker-maestro",
+   "name": "Booking the Encore",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Booker Bjorn",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Maestro Soulflame",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Booker Bjorn: 'Ongoing: The ally in front of me triggers its Death abilities twice in combat.'"
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Maestro in a front slot, Booker directly behind it in the same column (slot 1→4, 2→5, 3→6) — also shielded by it.",
+   "payoff": "Maestro's whole-hand discard twice.",
+   "counters": [
+    "Positional"
+   ],
+   "notes": "Neutral glue for Brimlet; Golden: whole front row."
+  },
+  {
+   "id": "neutral-triggered-squire",
+   "name": "Squire's Encore",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Triggered Squire",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Late-Registered Demonologist",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Triggered Squire: 'Play: Choose a different ally to trigger its Play ability. (1 left!)'",
+    "Target Late-Registered Demonologist or Soulkeeper Balrock."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "One extra Play: discard + Demon + allies +3/+3.",
+   "counters": [
+    "1 use"
+   ],
+   "notes": "Neutral glue for Brimlet's Play axis."
+  },
+  {
+   "id": "neutral-charging-unity-revive",
+   "name": "Unity Revival",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Charging Unity",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Maestro Soulflame",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Charging Unity: 'Taunt. Kickstart: Give the ally to my left Revive.' Revive on Maestro → its Death fires twice."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+ (Charging Unity is Tier 4, Maestro Soulflame Tier 5)",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Maestro immediately left of Charging Unity in the front row (slot 1 + slot 2).",
+   "payoff": "Second hand-discard wave every combat (not once per game).",
+   "counters": [
+    "Two Taunt units split attacks"
+   ],
+   "notes": "Neutral glue; golden gives the whole row Revive."
+  },
+  {
+   "id": "neutral-sovereign-shakka",
+   "name": "Sovereign Payroll",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Sovereign Shakka",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Versatile Hollowed",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Sovereign Shakka: 'End Turn: Give different allies +4/+4 for each different faction on the board.' Versatile Hollowed: 'Play: Get a Graham for each different faction on your board.'",
+    "A 3-faction + Neutral run makes both count 3-4."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "+12/+12 to +16/+16 per turn to different allies; 3-4 Grahams (discard fodder + coins).",
+   "counters": [
+    "Mono-Demon boards"
+   ],
+   "notes": "Neutral glue for mixed Brimlet runs."
+  },
+  {
+   "id": "neutral-unstable-shapeshifter",
+   "name": "Demon Recruiter",
+   "category": "neutral",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Unstable Shapeshifter",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Auric Mimic",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Unstable Shapeshifter: 'Sell: Get a Tier 3-5 unit of your most common faction.' Sell it for a Demon (Auric Mimic +2/+2) and 1 Coin."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "A free Tier 3-5 Demon + 1 Coin.",
+   "counters": [
+    "One-shot"
+   ],
+   "notes": "Neutral glue; Questing Dogsitter (Play: get a Triggered Doggo) is a Tier 1 fodder source."
+  },
+  {
+   "id": "sharp-zola-trivela",
+   "name": "Half-Time Transfer",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Sharp Gorgon Zola",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Trivela Chainbreaker",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Sharp Gorgon Zola: 'End Turn: Discard the strongest Demon in your hand and give half its stats to allies until next turn.'",
+    "Keep Trivela Chainbreaker in hand ('Gain +4/+4 if a Demon is Played or Discarded while I'm in your hand') - it becomes your strongest hand Demon, Sharp discards it, and 'Discarded: Get an exact copy of this' brings it straight back.",
+    "'Until next turn' covers the coming combat, so every fight your whole board fights with +half of Trivela's stats, and Trivela keeps growing."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Sharp Gorgon Zola back row (it acts at End Turn, not in combat). Trivela never touches the board.",
+   "payoff": "A 30/29 Trivela (6/5 + six +4/+4 events) = +15/+14-ish to every ally each combat (golden Sharp: the full 30/29), plus one discard per turn for Master Doomsayer/Cerberus counters.",
+   "counters": [
+    "Buff is temporary (until next turn)",
+    "Hand clog or a bigger Demon in hand steals the 'strongest' pick"
+   ],
+   "notes": "Sharp shares the Gorgon Zola slot with Mild/Fragrant/Fangirl - this is the hand-buff alternative to Fangirl. Bullish Phenom (+3/+3 and exact copy per discard) is a Tier 3 stand-in for Trivela."
+  },
+  {
+   "id": "resurgence-bounder",
+   "name": "Back-Post Bounder",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Soulflame Resurgence",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Hellspawn Bounder",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Hellspawn Bounder: 'Play: Discard your hand to give your units +3/+3 for each Demon on the board.'",
+    "Soulflame Resurgence: 'Start Turn: Return your back-right Demon to your hand.' Put Bounder in slot 6 and it comes back every Start Turn to be replayed for free.",
+    "Exact-copy cards (Hardented Wrath, Trivela Chainbreaker, Bullish Phenom) refill the hand after each discard."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+ (Bounder Tier 4, Resurgence Tier 5)",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Hellspawn Bounder must be the back-right Demon (slot 6); Soulflame Resurgence anywhere else (if it sits in slot 6 it returns itself). Golden Resurgence returns all Demon allies in its row - put it in the back row with Bounder and Soulkeeper/Midfield Balrock.",
+   "payoff": "With 6 Demons on the board after the replay: +18/+18 to your units every turn, permanently (shop phase), plus one discard per hand card (+6/+6 each with Mild Gorgon Zola).",
+   "counters": [
+    "Bounder dying in combat means it is not on the board at Start Turn",
+    "Mixed boards: only Demons are counted"
+   ],
+   "notes": "Bounder shares a slot with Sweeper/Box-to-Box/Chain Reaction Hellspawn/Hellspawn Vanguard (Vanguard = +2/+2 per Demon, the budget version). Golden Bounder: +6/+6 per Demon."
+  },
+  {
+   "id": "ripple-late-registered",
+   "name": "Ripple Effect",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Ripple Hell Bloom",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Late-Registered Demonologist",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Ripple Hell Bloom: 'Play: The next different Play ability you trigger triggers twice.'",
+    "Play Ripple, then Late-Registered Demonologist: 'Discard a unit to get a Demon and give allies +3/+3' resolves twice = 2 discards, 2 Demons, allies +6/+6."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5-7",
+    "stage": "Group Stage"
+   },
+   "positioning": "Both are Play units - no slot requirement.",
+   "payoff": "+6/+6 to all allies, 2 Demons (Auric Mimic +4/+4) and 2 discards from one turn's plays; golden Ripple: three times.",
+   "counters": [
+    "One-shot per Ripple play",
+    "Needs 2 discardable cards in hand"
+   ],
+   "notes": "Ripple shares the Hell Bloom slot with Echoing/Domino/Tourney Host - pick Echoing for repeatable refresh discounts, Ripple for a one-turn spike. At Tier 5 aim it at Soulkeeper Balrock or Hellspawn Bounder."
+  },
+  {
+   "id": "graduated-sell-discard",
+   "name": "Graduation Ceremony",
+   "category": "pair",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Graduated Demonologist",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Hollowed",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Graduated Demonologist: 'Ongoing: After you sell a unit, discard a unit to get a Demon. (2 left!)'",
+    "Sell Hollowed ('Sell: Get a Graham'): 1 Coin + a Graham + a discard that turns a hand card into a Demon."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5-7",
+    "stage": "Group Stage"
+   },
+   "positioning": "Graduated must be on the board (Ongoing).",
+   "payoff": "Per sell (2 uses): 1 Coin, a Demon, a discard (+6/+6 with Mild); golden has 4 uses.",
+   "counters": [
+    "Only 2 uses",
+    "Takes the Demonologist slot from Late-Registered"
+   ],
+   "notes": "Weaker than Late-Registered in most lists - included because it is the only Brimlet card that turns sells into discards."
+  },
+  {
+   "id": "hero-ulrich-mild",
+   "name": "Banish to the Cheese",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Paladin Ulrich",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Mild Gorgon Zola",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Paladin Ulrich (active, 0 gold): 'Discard a random unit to get a random unit of the same Tier.'",
+    "A free on-demand discard: with Mild Gorgon Zola on board it is +6/+6 to your units; with only exact-copy fodder in hand the 'random' pick returns itself anyway."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "every turn once Mild lands (earlier: fuels Cerberus/Fragrant counters)",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "+1 discard per activation at no gold cost (the data does not state a per-turn limit).",
+   "counters": [
+    "Random pick - keep the hand to fodder you are happy to lose"
+   ],
+   "notes": "Hero slot 5 alternative to Korth Bludeye in the Shop-discard plan; community grade B."
+  }
+ ],
+ "economy": {
+  "summary": "Brimlet makes money by turning its discard fodder into coins: Compounding Devilkin banks +1 sell value per End Turn (up to 6), Graham tokens from Hollowed are free plays that sell for 1, Generous Invoker makes a buy free, and Mistress Erzsebet/Human-Bat-Demon/Echoing Hell Bloom make refreshes free. Spend the savings on early upgrades because every real payoff (Mild/Fangirl Gorgon Zola, Balrock the Fallen, Maestro Soulflame, MVP Lucifair, Wraths) is Tier 5.",
+  "loop": [
+   "Turn 1-2: buy Compounding Devilkin (or Morning Devilkin) + Auric Mimic; keep Devilkin in hand so Fading discards it every End Turn.",
+   "Turn 2-4: add Hollowed Graham-Master or Eternal Invoker so every turn has free plays (Baron Thraal / Human-Bat-Demon) and a Graham to sell.",
+   "Use the free first refresh (Mistress Erzsebet) every turn; only pay for refreshes when hunting a triple or a Tier 5 payoff.",
+   "Sell Compounding Devilkin at 5-6 value on a big upgrade turn; with Gunhild The Seer you get a plain copy back.",
+   "From Tier 5, Balrock the Fallen converts 3 junk cards into a Tier 4-5 Demon every End Turn — you stop buying fodder and buy only payoffs."
+  ],
+  "bestCoinCards": [
+   "Compounding Devilkin",
+   "Morning Devilkin",
+   "Sacrificed Devilkin",
+   "Devilkin",
+   "Undecided Devilkin",
+   "Generous Invoker",
+   "Hollowed Graham-Master",
+   "Hollowed",
+   "Echoing Hell Bloom"
+  ],
+  "refreshTips": [
+   "Mistress Erzsebet's free refresh only shows your current Shop Tier — upgrade first, then use it.",
+   "Human-Bat-Demon: play a Graham and an Eternal Invoker before refreshing so the refresh is free.",
+   "Echoing Hell Bloom reduces the next refresh by 1 (2 golden) — play it before rerolling.",
+   "Bargain-Hunter Balrock turns every 2 refreshes into a discard-for-Demon (2 uses, 4 golden) for refresh-heavy turns.",
+   "Clan War prep runs / Gauntlet only: the December week-1 dealer spells Unyielding Helmet ('Start Turn: Gain Coins equal to your Shop Tier.'), Frost Purse ('Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.'), Hodler's Fallacy ('Get (1) Coin. This increases each turn, up to a max of 5.') and Yule Express add coins when you draw them. Standard runs never offer dealer spells, so don't build a standard-run economy around them."
+  ],
+  "upgradeTiming": "Curve-upgrade aggressively: upgrade cost drops by 1 every turn you don't upgrade (official), and Baron Thraal (-3 after 3 plays) / Batibat the Butcher (-1) make Brimlet one of the fastest climbers. Target Tier 3 by turns 4-5 (Ankle-Breaker, Late-Registered Demonologist, Tourney Host), Tier 4 by 6-7 (pick Book of Doom, then make the next 3 plays high-tier), Tier 5 by 8-9 (Mild Gorgon Zola + Balrock the Fallen). Keep a Fading looper seeded from turn 1 so discard counters are already high when Tier 5 arrives."
+ },
+ "goldenPriorities": [
+  {
+   "name": "Mild Gorgon Zola",
+   "why": "'When a unit is discarded, give your units +12/+12.' Doubles the whole shop-discard engine."
+  },
+  {
+   "name": "Ankle-Breaker Bullish",
+   "why": "'If it was in combat, give your units +20/+20 and summon me, then get an exact copy of this.' Tier 3, so triples are realistic; copies stay golden."
+  },
+  {
+   "name": "Fangirl Gorgon Zola",
+   "why": "'Summon 2 different Demons with the highest DMG from your hand to attack first.'"
+  },
+  {
+   "name": "Master Doomsayer",
+   "why": "'The first 2 times you discard a unit each turn, get a Demon with a Discarded ability.'"
+  },
+  {
+   "name": "Maestro Soulflame",
+   "why": "'...improve this by +3/+1 then discard them (twice).' Two combat discard waves per death."
+  },
+  {
+   "name": "Hardented Wrath",
+   "why": "'Give 2 Demons +12/+12 permanently and Barrier until next turn, then get an exact copy of me.'"
+  },
+  {
+   "name": "Balrock the Fallen",
+   "why": "'Discard 3 units to get a Demon of your Shop tier.' At shop Tier 5 this guarantees a Tier 5 Demon (base: Tier 4-5)."
+  },
+  {
+   "name": "Expressive Imp Poster",
+   "why": "'Discard a unit to give your units +2/+2 (twice).' Two discards per End Turn."
+  },
+  {
+   "name": "Compounding Devilkin",
+   "why": "'I sell for 2 more Coins (up to 12)'. Doubles the bank."
+  },
+  {
+   "name": "Box-to-Box Hellspawn",
+   "why": "'Give Demons in your hand +6/+6 for every unit you discarded last combat.'"
+  }
+ ],
+ "gamePlans": [
+  {
+   "name": "Mild Cheese Factory (Shop Discard)",
+   "opener": "T1: Compounding Devilkin + Auric Mimic; Jumpscare Crawler if seen. T2: Expressive Imp Poster or Eternal Invoker + Hollowed Graham-Master. Take Bad Omen at Tier 2 on Auric Mimic.",
+   "midgame": "T3: Late-Registered Demonologist + Echoing Hell Bloom; Minion Spawner at Tier 3 for Demon fodder; Bird-Scarer/Trivela as returning fodder. T4: Master Doomsayer, Cleaving Cerberus, Trivela Chainbreaker; pick Book of Doom and spend its 3 uses on Tier 4-5 Demons.",
+   "endgame": "T5: Mild Gorgon Zola + Balrock the Fallen + Hardented Wrath; Unbothered Soulflame right of Late-Registered. Every End Turn = 4-6 discards = +24/+24 to +36/+36 board-wide permanently. Devil's Gauntlet toward golden Mild. Alternative Gorgon Zola pick when you have a huge Trivela in hand: Sharp Gorgon Zola (End Turn: discard the strongest hand Demon, half its stats to allies until next turn).",
+   "keyPieces": [
+    "Mild Gorgon Zola",
+    "Balrock the Fallen",
+    "Expressive Imp Poster",
+    "Hardented Wrath",
+    "Trivela Chainbreaker",
+    "Compounding Devilkin",
+    "Auric Mimic",
+    "Late-Registered Demonologist"
+   ],
+   "heroes": [
+    "Mistress Erzsebet",
+    "Baron Thraal",
+    "Gunhild The Seer",
+    "Admiral Riptide",
+    "Korth Bludeye"
+   ],
+   "relics": [
+    "Bad Omen",
+    "Minion Spawner",
+    "Book of Doom",
+    "Devil's Gauntlet#Relic_S6_53"
+   ],
+   "loadout": [
+    {
+     "card": "Compounding Devilkin",
+     "budget": "Undecided Devilkin",
+     "why": "Fading bank: free discard every turn + up to 6 Coins"
+    },
+    {
+     "card": "Jumpscare Crawler",
+     "budget": "Crawler",
+     "why": "Fading looper: discard per turn + free body each combat"
+    },
+    {
+     "card": "Auric Mimic",
+     "budget": "Comrade Mimic",
+     "why": "+2/+2 permanent per Demon added; Barrier front-liner"
+    },
+    {
+     "card": "Hollowed Graham-Master",
+     "budget": "Playful Hollowed",
+     "why": "Graham every End Turn = discard + coin + play"
+    },
+    {
+     "card": "Expressive Imp Poster",
+     "budget": "Stingy Imp Poster",
+     "why": "End Turn discard + board +2/+2"
+    },
+    {
+     "card": "Eternal Invoker",
+     "budget": "Generous Invoker",
+     "why": "Replayable discard + Demon every turn"
+    },
+    {
+     "card": "Bird-Scarer Hellspawn",
+     "budget": "Rejuvenated Hellspawn",
+     "why": "Growing exact-copy fodder"
+    },
+    {
+     "card": "Late-Registered Demonologist",
+     "budget": "Dropout Demonologist",
+     "why": "Best Play re-trigger target"
+    },
+    {
+     "card": "Echoing Hell Bloom",
+     "budget": "Ripple Hell Bloom",
+     "why": "Re-triggers Late-Registered; cheaper refresh"
+    },
+    {
+     "card": "Audacious Gargoyle",
+     "budget": "Finicky Gargoyle",
+     "why": "Re-summons your biggest discarded unit"
+    },
+    {
+     "card": "Bullish Phenom",
+     "budget": "Bullish Goat",
+     "why": "Exact-copy fodder that grows +3/+3 per discard"
+    },
+    {
+     "card": "Chain Reaction Hellspawn",
+     "budget": "Sweeper Hellspawn",
+     "why": "Moves DMG from discarded Demons to the board"
+    },
+    {
+     "card": "Trivela Chainbreaker",
+     "budget": "Loyal Chainbreaker",
+     "why": "Exact-copy fodder that grows in hand"
+    },
+    {
+     "card": "Cleaving Cerberus",
+     "budget": "Hellguard Cerberus",
+     "why": "+2/+2 per discard this game, Cleave"
+    },
+    {
+     "card": "Master Doomsayer",
+     "budget": "Ritual Doomsayer",
+     "why": "First discard each turn = new Discarded Demon"
+    },
+    {
+     "card": "Balrock the Fallen",
+     "budget": "Soulstealer Balrock",
+     "why": "3 discards + Tier 4-5 Demon every End Turn"
+    },
+    {
+     "card": "Mild Gorgon Zola",
+     "budget": "Putrid Gorgon Zola",
+     "why": "+6/+6 to all units per discard"
+    },
+    {
+     "card": "Hardented Wrath",
+     "budget": "Unchained Wrath",
+     "why": "+6/+6 permanently to 2 Demons, exact copy"
+    },
+    {
+     "card": "Unbothered Soulflame",
+     "budget": "Soulflame",
+     "why": "End Turn discard + Late-Registered re-trigger"
+    },
+    {
+     "card": "MVP Lucifair",
+     "budget": "Lucifair",
+     "why": "Late cash-out: absorbs your pumped hand at Kickstart"
+    }
+   ]
+  },
+  {
+   "name": "Ankle-Breaker Avalanche (Combat Discard)",
+   "opener": "T1: Sacrificed Devilkin / Jumpscare Crawler / Auric Mimic. T2: Super Sub Hollowed + Hungry Imp Poster. Hold an early Ankle-Breaker as soon as Tier 3 opens.",
+   "midgame": "T3: Ankle-Breaker Bullish (keep in HAND), Tourney Host Hell Bloom front row, Super Sub Hollowed as the early combat discarder. T4: Web-Hands Doomsayer, Box-to-Box Hellspawn, Triple-Threat Cerberus.",
+   "endgame": "T5: MVP Lucifair (Kickstart whole-hand discard), Maestro Soulflame (Taunt, Death discard), Starboy Wrath in hand. Revive Maestro for a second wave with Dreadlord Azrath (front-row Revive at Kickstart) or Charging Unity (Kickstart: Revive to the ally on its left); Cursed Heartstone (dealer spell, Clan War prep runs / Gauntlet only) is random, and Felicia Evergreen's Avenge(4) Revive usually comes after a Taunt Maestro has already died. Keep 1 slot open for Ankle-Breaker summons.",
+   "keyPieces": [
+    "Ankle-Breaker Bullish",
+    "MVP Lucifair",
+    "Tourney Host Hell Bloom",
+    "Maestro Soulflame",
+    "Web-Hands Doomsayer",
+    "Starboy Wrath",
+    "Box-to-Box Hellspawn"
+   ],
+   "heroes": [
+    "Tormin Icegaze",
+    "Felicia Evergreen",
+    "Mistress Erzsebet",
+    "Baron Thraal",
+    "Dreadlord Azrath"
+   ],
+   "relics": [
+    "Bad Omen",
+    "Minion Spawner",
+    "Book of Doom",
+    "Devil's Gauntlet#Relic_S6_53"
+   ],
+   "loadout": [
+    {
+     "card": "Sacrificed Devilkin",
+     "budget": "Devilkin",
+     "why": "Front-row coin on death; feeds Avenge"
+    },
+    {
+     "card": "Jumpscare Crawler",
+     "budget": "Crawler",
+     "why": "Free body each combat (Avenge fuel)"
+    },
+    {
+     "card": "Auric Mimic",
+     "budget": "Comrade Mimic",
+     "why": "Permanent-growth Barrier tank"
+    },
+    {
+     "card": "Super Sub Hollowed",
+     "budget": "Tag Team Hollowed",
+     "why": "Early combat discard on Death"
+    },
+    {
+     "card": "Hungry Imp Poster",
+     "budget": "Imp Poster",
+     "why": "Self-fed End Turn discard, keeps hand intact"
+    },
+    {
+     "card": "Eternal Invoker",
+     "budget": "Generous Invoker",
+     "why": "Replayable discard + Demon"
+    },
+    {
+     "card": "Bird-Scarer Hellspawn",
+     "budget": "Rejuvenated Hellspawn",
+     "why": "Temporary +2/+2 to 2 allies lasts through combat"
+    },
+    {
+     "card": "Late-Registered Demonologist",
+     "budget": "Dropout Demonologist",
+     "why": "Discard + Demon + allies +3/+3"
+    },
+    {
+     "card": "Tourney Host Hell Bloom",
+     "budget": "Mascot Hell Bloom",
+     "why": "Attack: discard 2 in combat"
+    },
+    {
+     "card": "Gargoyle Reanimator",
+     "budget": "Finicky Gargoyle",
+     "why": "Avenge(2) re-summons your biggest discarded Demon"
+    },
+    {
+     "card": "Ankle-Breaker Bullish",
+     "budget": "Bullish Phenom",
+     "why": "+10/+10 board-wide per combat discard"
+    },
+    {
+     "card": "Box-to-Box Hellspawn",
+     "budget": "Sweeper Hellspawn",
+     "why": "Hand Demons +3/+3 per discard last combat"
+    },
+    {
+     "card": "Trivela Chainbreaker",
+     "budget": "Loyal Chainbreaker",
+     "why": "Grows in hand; exact-copy fodder"
+    },
+    {
+     "card": "Triple-Threat Cerberus",
+     "budget": "Hellguard Cerberus",
+     "why": "Permanent DMG per hit taken"
+    },
+    {
+     "card": "Web-Hands Doomsayer",
+     "budget": "Ritual Doomsayer",
+     "why": "Avenge(3): Demons +5/+5 then discard hand (3 uses)"
+    },
+    {
+     "card": "Balrock the Fallen",
+     "budget": "Soulstealer Balrock",
+     "why": "Late fodder-to-Demon converter"
+    },
+    {
+     "card": "Mild Gorgon Zola",
+     "budget": "Putrid Gorgon Zola",
+     "why": "+6/+6 per discard, also in combat"
+    },
+    {
+     "card": "Starboy Wrath",
+     "budget": "Benchwarmer Wrath",
+     "why": "Combat discard → its stats to a Demon, exact copy"
+    },
+    {
+     "card": "Maestro Soulflame",
+     "budget": "Diving Header Soulflame",
+     "why": "Taunt; Death = hand +4/+4 then discard"
+    },
+    {
+     "card": "MVP Lucifair",
+     "budget": "Lucifair",
+     "why": "Kickstart: discard whole hand, gain stats"
+    }
+   ]
+  },
+  {
+   "name": "Bench Press Fangirl (Hand Buff)",
+   "opener": "T1: Comrade Mimic + Compounding Devilkin. T2: Boundless Hellspawn (hold, discard later), Greedy Imp Poster, Eternal Invoker.",
+   "midgame": "T3: Bullish Phenom + Late-Registered Demonologist. T4: Trivela Chainbreaker in hand (never play it), Sweeper Hellspawn, Progressive Doomsayer, Cleaving Cerberus. Book of Doom on Tier 4-5 Demon plays pumps the hand too.",
+   "endgame": "T5: Fangirl Gorgon Zola in slot 1, Soulkeeper Balrock in slot 6 with Soulflame Resurgence to replay it every turn; Fangirl summons the pumped Trivela (6/5 base, +4/+4 per Demon played or discarded while it is in hand) to attack first. Terrorizer Lucifair frees a slot at Kickstart.",
+   "keyPieces": [
+    "Fangirl Gorgon Zola",
+    "Trivela Chainbreaker",
+    "Sweeper Hellspawn",
+    "Soulkeeper Balrock",
+    "Soulflame Resurgence",
+    "Boundless Hellspawn",
+    "Comrade Mimic"
+   ],
+   "heroes": [
+    "Admiral Riptide",
+    "Mistress Erzsebet",
+    "Baron Thraal",
+    "Lucira the Enchanter",
+    "Mugbit"
+   ],
+   "relics": [
+    "Bad Omen",
+    "Minion Spawner",
+    "Book of Doom",
+    "Devil's Gauntlet#Relic_S6_53"
+   ],
+   "loadout": [
+    {
+     "card": "Compounding Devilkin",
+     "budget": "Undecided Devilkin",
+     "why": "Free discard every turn (Sweeper/Trivela triggers)"
+    },
+    {
+     "card": "Jumpscare Crawler",
+     "budget": "Crawler",
+     "why": "Free discard + body"
+    },
+    {
+     "card": "Comrade Mimic",
+     "budget": "Sturdy Mimic",
+     "why": "Every added Demon +1/+1 (hand growth)"
+    },
+    {
+     "card": "Hollowed Graham-Master",
+     "budget": "Playful Hollowed",
+     "why": "Graham plays count as Demon plays for Trivela"
+    },
+    {
+     "card": "Greedy Imp Poster",
+     "budget": "Stingy Imp Poster",
+     "why": "Grows with full hand"
+    },
+    {
+     "card": "Eternal Invoker",
+     "budget": "Generous Invoker",
+     "why": "Replayable Demon play + Demon add"
+    },
+    {
+     "card": "Boundless Hellspawn",
+     "budget": "Generative Hellspawn",
+     "why": "Discarded: Demons everywhere +4/+4 (hand included)"
+    },
+    {
+     "card": "Late-Registered Demonologist",
+     "budget": "Dropout Demonologist",
+     "why": "Discard + Demon + allies +3/+3"
+    },
+    {
+     "card": "Domino Hell Bloom",
+     "budget": "Ripple Hell Bloom",
+     "why": "Every 2 Demon plays re-trigger a Play (2 uses)"
+    },
+    {
+     "card": "Audacious Gargoyle",
+     "budget": "Finicky Gargoyle",
+     "why": "Re-summons the biggest discarded hand Demon"
+    },
+    {
+     "card": "Bullish Phenom",
+     "budget": "Bullish Goat",
+     "why": "Grows +3/+3 per discard, exact copy"
+    },
+    {
+     "card": "Sweeper Hellspawn",
+     "why": "+2/+2 to hand units per discard"
+    },
+    {
+     "card": "Trivela Chainbreaker",
+     "budget": "Loyal Chainbreaker",
+     "why": "The hand carry: +4/+4 per Demon played/discarded"
+    },
+    {
+     "card": "Cleaving Cerberus",
+     "budget": "Hellguard Cerberus",
+     "why": "Cleave scaler for the board"
+    },
+    {
+     "card": "Progressive Doomsayer",
+     "budget": "Doomsayer",
+     "why": "End Turn: Demon + Demons +2/+2 everywhere"
+    },
+    {
+     "card": "Soulkeeper Balrock",
+     "budget": "Midfield Destroyer Balrock",
+     "why": "Discard hand, Demons hand+board +2/+2 per card"
+    },
+    {
+     "card": "Fangirl Gorgon Zola",
+     "why": "Summons the biggest hand Demon to attack first"
+    },
+    {
+     "card": "Hardented Wrath",
+     "budget": "Unchained Wrath",
+     "why": "Permanent +6/+6 to 2 Demons, exact copy"
+    },
+    {
+     "card": "Soulflame Resurgence",
+     "budget": "Soulflame",
+     "why": "Returns slot-6 Soulkeeper Balrock every turn"
+    },
+    {
+     "card": "Terrorizer Lucifair",
+     "budget": "Lucifair",
+     "why": "Frees a slot for Fangirl's summon and kills an enemy"
+    }
+   ]
+  }
+ ],
+ "notes": "Slot coverage (all 20): Devilkin, Crawler, Mimic, Hollowed, Imp Poster, Invoker, Hellspawn (T2), Demonologist, Hell Bloom, Gargoyle, Bullish, Hellspawn Vanguard (T4), Chainbreaker, Cerberus, Doomsayer, Balrock, Gorgon Zola, Wrath, Soulflame and Lucifair all appear in the loadouts. Filler versions: Crawler/Midnight/Bulwark Crawler (one-shot Fading plays), Mimic/Sturdy/Swole Mimic, Imp Poster/Stingy/Worldwide, Invoker/Exalted/Corrupting, Hellspawn/Rejuvenated/Generative (T2), Demonologist/Graduated/Cheerleader, Hell Bloom/Ripple/Flourishing, Gargoyle/Picky, Bullish/Goat/Shifter/Behind, Hellspawn (T4 Rare)/Vanguard/Bounder/Crusher, Chainbreaker/Altruistic, Cerberus/Joyride, Doomsayer/Networking/Ritual, Balrock/Bargain-Hunter, Gorgon Zola/Sharp, Wrath/Hadouken's/Eternal, Soulflame Manipulator/Orchestrator, Lucifair/Eveningstar/Calculated/Doppelganger are weaker or narrower than the picks above."
+}

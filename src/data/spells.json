@@ -1,0 +1,4258 @@
+[
+ {
+  "id": "Dealer_Spell_1",
+  "name": "Cool Boots",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Give an ally: \"Ongoing: I trigger my Kickstart ability 1 more time.\"",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_1.webp",
+  "rotations": [
+   "Spell_Seasonal_May",
+   "Spell_Seasonal_Aug_w3",
+   "Spell_Seasonal_Aug_w4",
+   "Spell_Seasonal_Nov_w1",
+   "Spell_Seasonal_Nov_w2"
+  ],
+  "months": [
+   "2026-05",
+   "2026-08",
+   "2026-11"
+  ],
+  "firstSeen": "2026-05-01T12:00:00Z",
+  "lastSeen": "2026-11-13T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_2",
+  "name": "Blade of Fury",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Give an ally: \"Ongoing: My Attack ability triggers 1 more time.\"",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_2.webp",
+  "rotations": [
+   "Spell_Seasonal_May",
+   "Spell_Seasonal_June_w2",
+   "Spell_Seasonal_June_w3",
+   "Spell_Seasonal_June_w4",
+   "Spell_Seasonal_Nov_w3",
+   "Spell_Seasonal_Nov_w4"
+  ],
+  "months": [
+   "2026-05",
+   "2026-06",
+   "2026-11"
+  ],
+  "firstSeen": "2026-05-01T12:00:00Z",
+  "lastSeen": "2026-12-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_3",
+  "name": "Staff of Devotion",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Sacrifice a unit, then give its stats to a random ally.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_3.webp",
+  "rotations": [
+   "Spell_Seasonal_May",
+   "Spell_Seasonal_June_w3",
+   "Spell_Seasonal_June_w4",
+   "Spell_Seasonal_Dec_w1"
+  ],
+  "months": [
+   "2026-05",
+   "2026-06",
+   "2026-12"
+  ],
+  "firstSeen": "2026-05-01T12:00:00Z",
+  "lastSeen": "2026-12-11T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_4",
+  "name": "Decayed Source",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "After (10) allies die in combat increase your max coins by 1 this game.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_4.webp",
+  "rotations": [
+   "Spell_Seasonal_June_w2",
+   "Spell_Seasonal_June_w3"
+  ],
+  "months": [
+   "2026-06"
+  ],
+  "firstSeen": "2026-06-12T00:00:00Z",
+  "lastSeen": "2026-06-26T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_5",
+  "name": "Nightmare Fuel",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Your units trigger their Death abilities an extra time in combat.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_5.webp",
+  "rotations": [
+   "Spell_Seasonal_June_w1"
+  ],
+  "months": [
+   "2026-06"
+  ],
+  "firstSeen": "2026-06-01T00:00:00Z",
+  "lastSeen": "2026-06-12T00:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_6",
+  "name": "Manager's Megaphone",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "After each Refresh, give a unit in the Shop a random keyword.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_6.webp",
+  "rotations": [
+   "Spell_Seasonal_July_w1",
+   "Spell_Seasonal_July_w2",
+   "Spell_Seasonal_Oct_w4"
+  ],
+  "months": [
+   "2026-07",
+   "2026-10"
+  ],
+  "firstSeen": "2026-07-01T09:00:00Z",
+  "lastSeen": "2026-11-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_7",
+  "name": "Epic Bracer",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Choose an ally to absorb the units in your current Shop.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_7.webp",
+  "rotations": [
+   "Spell_Seasonal_Aug_w1",
+   "Spell_Seasonal_Aug_w2",
+   "Spell_Seasonal_Aug_w3",
+   "Spell_Seasonal_Aug_w4",
+   "Spell_Seasonal_Sep_w2",
+   "Spell_Seasonal_Sep_w3",
+   "Spell_Seasonal_Sep_w4"
+  ],
+  "months": [
+   "2026-08",
+   "2026-09"
+  ],
+  "firstSeen": "2026-08-01T09:00:00Z",
+  "lastSeen": "2026-10-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_8",
+  "name": "Chaotic Keyboard",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Give an ally \"Death: Split my DMG randomly between your units.\"",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_8.webp",
+  "rotations": [
+   "Spell_Seasonal_Sep_w4"
+  ],
+  "months": [
+   "2026-09"
+  ],
+  "firstSeen": "2026-09-25T09:00:00Z",
+  "lastSeen": "2026-10-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_9",
+  "name": "Shredding Guitar",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Give Requiem to a random non-Neutral ally with a Death ability.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_9.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_10",
+  "name": "Wicked Mic",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Destroy an ally to discover a unit of its faction and Tier.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_10.webp",
+  "rotations": [
+   "Spell_Seasonal_Aug_w4"
+  ],
+  "months": [
+   "2026-08"
+  ],
+  "firstSeen": "2026-08-21T09:00:00Z",
+  "lastSeen": "2026-09-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_11",
+  "name": "Thrashy Jacket",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Give 2 random keywords to each of the units in your current shop.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_11.webp",
+  "rotations": [
+   "Spell_Seasonal_Aug_w2",
+   "Spell_Seasonal_Aug_w3",
+   "Spell_Seasonal_Aug_w4",
+   "Spell_Seasonal_Sep_w2",
+   "Spell_Seasonal_Sep_w3",
+   "Spell_Seasonal_Sep_w4"
+  ],
+  "months": [
+   "2026-08",
+   "2026-09"
+  ],
+  "firstSeen": "2026-08-07T09:00:00Z",
+  "lastSeen": "2026-10-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_12",
+  "name": "Bad Dream Drum",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Give a random ally with a Death ability: \"Ongoing: My Death abilities trigger an extra time in combat.\"",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_12.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_13",
+  "name": "Momentum Mallet",
+  "category": "dealer-spell",
+  "rarity": "RARE",
+  "text": "Give an ally +5/+5 for each unit you've played this game. (Played: 0)",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_13.webp",
+  "rotations": [
+   "Spell_Seasonal_Aug_w1",
+   "Spell_Seasonal_Aug_w2",
+   "Spell_Seasonal_Aug_w3",
+   "Spell_Seasonal_Aug_w4",
+   "Spell_Seasonal_Nov_w1"
+  ],
+  "months": [
+   "2026-08",
+   "2026-11"
+  ],
+  "firstSeen": "2026-08-01T09:00:00Z",
+  "lastSeen": "2026-11-06T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_14",
+  "name": "Captain's Boon",
+  "category": "dealer-spell",
+  "rarity": "RARE",
+  "text": "Reduce the cost of upgrading the Shop by 2 for each empty slot on your board.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_14.webp",
+  "rotations": [
+   "Spell_Seasonal_Aug_w1",
+   "Spell_Seasonal_Aug_w2",
+   "Spell_Seasonal_Aug_w3",
+   "Spell_Seasonal_Aug_w4",
+   "Spell_Seasonal_Sep_w1"
+  ],
+  "months": [
+   "2026-08",
+   "2026-09"
+  ],
+  "firstSeen": "2026-08-01T09:00:00Z",
+  "lastSeen": "2026-09-11T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_15",
+  "name": "Bad Dream Drum",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Give a random ally with a Death ability: \"Ongoing: After I die, summon a copy of me when you have space.\"",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_15.webp",
+  "rotations": [
+   "Spell_Seasonal_Aug_w2",
+   "Spell_Seasonal_Aug_w3",
+   "Spell_Seasonal_Aug_w4"
+  ],
+  "months": [
+   "2026-08"
+  ],
+  "firstSeen": "2026-08-07T09:00:00Z",
+  "lastSeen": "2026-09-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_17",
+  "name": "Sweaty Palm Squeezer",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Choose an ally. Refresh the Shop with 3 units of its faction.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_17.webp",
+  "rotations": [
+   "Spell_Seasonal_Sep_w1",
+   "Spell_Seasonal_Sep_w2",
+   "Spell_Seasonal_Sep_w3",
+   "Spell_Seasonal_Sep_w4"
+  ],
+  "months": [
+   "2026-09"
+  ],
+  "firstSeen": "2026-09-01T02:00:00Z",
+  "lastSeen": "2026-10-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_18",
+  "name": "Heavy Crown Kettles",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Get 3 units of your Shop Tier.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_18.webp",
+  "rotations": [
+   "Spell_Seasonal_Sep_w1",
+   "Spell_Seasonal_Sep_w2"
+  ],
+  "months": [
+   "2026-09"
+  ],
+  "firstSeen": "2026-09-01T02:00:00Z",
+  "lastSeen": "2026-09-18T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_19",
+  "name": "Apex Entertainer Bell",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Your next Shop refresh only includes Golden units.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_19.webp",
+  "rotations": [
+   "Spell_Seasonal_Sep_w2",
+   "Spell_Seasonal_Sep_w3",
+   "Spell_Seasonal_Sep_w4"
+  ],
+  "months": [
+   "2026-09"
+  ],
+  "firstSeen": "2026-09-11T09:00:00Z",
+  "lastSeen": "2026-10-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_20",
+  "name": "Swole Maker 3000",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Give Revive to the first (1) units you summon each combat.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_20.webp",
+  "rotations": [
+   "Spell_Seasonal_Sep_w1",
+   "Spell_Seasonal_Sep_w2",
+   "Spell_Seasonal_Sep_w3"
+  ],
+  "months": [
+   "2026-09"
+  ],
+  "firstSeen": "2026-09-01T02:00:00Z",
+  "lastSeen": "2026-09-25T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_21",
+  "name": "Variable-Length Rope",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Choose 2 allies. The first captures the second.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_21.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_22",
+  "name": "Sketchy Treats",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "The first (1) units you sell each turn give their DMG randomly split among allies.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_22.webp",
+  "rotations": [
+   "Spell_Seasonal_Oct_w1",
+   "Spell_Seasonal_Oct_w2"
+  ],
+  "months": [
+   "2026-10"
+  ],
+  "firstSeen": "2026-10-01T02:00:00Z",
+  "lastSeen": "2026-10-16T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_23",
+  "name": "Revitalize Hat",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "The next time you sell a unit, get an exact copy of it.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_23.webp",
+  "rotations": [
+   "Spell_Seasonal_Oct_w3"
+  ],
+  "months": [
+   "2026-10"
+  ],
+  "firstSeen": "2026-10-16T09:00:00Z",
+  "lastSeen": "2026-10-23T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_24",
+  "name": "Shady Soup",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Give a random keyword to the first (1) unit you summon each combat.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_24.webp",
+  "rotations": [
+   "Spell_Seasonal_Oct_w2",
+   "Spell_Seasonal_Oct_w3"
+  ],
+  "months": [
+   "2026-10"
+  ],
+  "firstSeen": "2026-10-09T09:00:00Z",
+  "lastSeen": "2026-10-23T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_25",
+  "name": "Scream Scheme",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Double the DMG and give Cursed to the first (2) units you summon each combat.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_25.webp",
+  "rotations": [
+   "Spell_Seasonal_Oct_w1",
+   "Spell_Seasonal_Oct_w2"
+  ],
+  "months": [
+   "2026-10"
+  ],
+  "firstSeen": "2026-10-01T02:00:00Z",
+  "lastSeen": "2026-10-16T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_26",
+  "name": "Spooky Surprise",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Double the stats of units in the shop of your most common faction until next turn.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_26.webp",
+  "rotations": [
+   "Spell_Seasonal_Oct_w2",
+   "Spell_Seasonal_Oct_w3"
+  ],
+  "months": [
+   "2026-10"
+  ],
+  "firstSeen": "2026-10-09T09:00:00Z",
+  "lastSeen": "2026-10-23T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_27",
+  "name": "Reanimated Jack",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Double the stats of the first unit you summon each combat.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_27.webp",
+  "rotations": [
+   "Spell_Seasonal_Oct_w3",
+   "Spell_Seasonal_Oct_w4"
+  ],
+  "months": [
+   "2026-10"
+  ],
+  "firstSeen": "2026-10-16T09:00:00Z",
+  "lastSeen": "2026-11-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_28",
+  "name": "Grimoire Inscription",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Discover a Tier (1) unit. Increases by 1 each time you cast a spell or play a unit until next turn.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_28.webp",
+  "rotations": [
+   "Spell_Seasonal_Nov_w1",
+   "Spell_Seasonal_Nov_w2",
+   "Spell_Seasonal_Nov_w3",
+   "Spell_Seasonal_Nov_w4"
+  ],
+  "months": [
+   "2026-11"
+  ],
+  "firstSeen": "2026-11-01T02:00:00Z",
+  "lastSeen": "2026-12-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_29",
+  "name": "Starlight Quill",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Gain 3 Coins for each combat you won this game. (Won: 0)",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_29.webp",
+  "rotations": [
+   "Spell_Seasonal_Nov_w2",
+   "Spell_Seasonal_Nov_w3",
+   "Spell_Seasonal_Nov_w4"
+  ],
+  "months": [
+   "2026-11"
+  ],
+  "firstSeen": "2026-11-06T09:00:00Z",
+  "lastSeen": "2026-12-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_30",
+  "name": "LLP Magic Robe",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Fill your hand with random units of your Tier.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_30.webp",
+  "rotations": [
+   "Spell_Seasonal_Nov_w2",
+   "Spell_Seasonal_Nov_w3",
+   "Spell_Seasonal_Nov_w4"
+  ],
+  "months": [
+   "2026-11"
+  ],
+  "firstSeen": "2026-11-06T09:00:00Z",
+  "lastSeen": "2026-12-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_31",
+  "name": "Variable Sands",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Kickstart: Give a random ally a random keyword. Repeat for each card you added to your hand this turn.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_31.webp",
+  "rotations": [
+   "Spell_Seasonal_Nov_w3"
+  ],
+  "months": [
+   "2026-11"
+  ],
+  "firstSeen": "2026-11-13T09:00:00Z",
+  "lastSeen": "2026-11-20T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_32",
+  "name": "Toto's Reflection",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Give an ally Mend and double its HP.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_32.webp",
+  "rotations": [
+   "Spell_Seasonal_Nov_w1",
+   "Spell_Seasonal_Nov_w2",
+   "Spell_Seasonal_Nov_w3",
+   "Spell_Seasonal_Nov_w4"
+  ],
+  "months": [
+   "2026-11"
+  ],
+  "firstSeen": "2026-11-01T02:00:00Z",
+  "lastSeen": "2026-12-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_33",
+  "name": "Temporal Catalyst",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Trigger an ally's Kickstart abilities.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_33.webp",
+  "rotations": [
+   "Spell_Seasonal_Nov_w3",
+   "Spell_Seasonal_Nov_w4"
+  ],
+  "months": [
+   "2026-11"
+  ],
+  "firstSeen": "2026-11-13T09:00:00Z",
+  "lastSeen": "2026-12-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_34",
+  "name": "Yuletide Chime",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "The first (3) units you summon each combat gain +3/+3 everywhere.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_34.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_35",
+  "name": "Evergleam",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Give an ally: \"Ongoing: My Start Turn and Ritual abilities trigger an extra time the first time they're used each turn.\"",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_35.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_36",
+  "name": "Winter Trove",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Your first refresh each round has at least (1) unit of your most common faction in it.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_36.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_37",
+  "name": "Jingle-Go-Round",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "The first (1) unit you summon each combat gains DMG equal to your strongest unit.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_37.webp",
+  "rotations": [
+   "Spell_Seasonal_Dec_w1"
+  ],
+  "months": [
+   "2026-12"
+  ],
+  "firstSeen": "2026-12-01T02:00:00Z",
+  "lastSeen": "2026-12-11T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_38",
+  "name": "Frost Purse",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins. (Currently: 0 Coins).",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_38.webp",
+  "rotations": [
+   "Spell_Seasonal_Dec_w1"
+  ],
+  "months": [
+   "2026-12"
+  ],
+  "firstSeen": "2026-12-01T02:00:00Z",
+  "lastSeen": "2026-12-11T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_39",
+  "name": "Yule Express",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Fill your hand with a random assortment of your most common faction's Spells (Brews, Treasures, Focus Spells, or Augments), or Coin Spells.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_39.webp",
+  "rotations": [
+   "Spell_Seasonal_Dec_w1"
+  ],
+  "months": [
+   "2026-12"
+  ],
+  "firstSeen": "2026-12-01T02:00:00Z",
+  "lastSeen": "2026-12-11T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_1",
+  "name": "Safeguard",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Give Barrier to a random ally.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_1.webp",
+  "rotations": [
+   "Spell_Seasonal_June_w1",
+   "Spell_Seasonal_June_w2",
+   "Spell_Seasonal_June_w3",
+   "Spell_Seasonal_Oct_w3",
+   "Spell_Seasonal_Oct_w4",
+   "Spell_Seasonal_Nov_w1",
+   "Spell_Seasonal_Nov_w2",
+   "Spell_Seasonal_Dec_w1"
+  ],
+  "months": [
+   "2026-06",
+   "2026-10",
+   "2026-11",
+   "2026-12"
+  ],
+  "firstSeen": "2026-06-01T00:00:00Z",
+  "lastSeen": "2026-12-11T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_2",
+  "name": "Cursed Heartstone",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Give Revive to a random ally.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_2.webp",
+  "rotations": [
+   "Spell_Seasonal_1",
+   "Spell_Seasonal_June_w1",
+   "Spell_Seasonal_June_w2",
+   "Spell_Seasonal_July_w1",
+   "Spell_Seasonal_July_w2",
+   "Spell_Seasonal_July_w3",
+   "Spell_Seasonal_Dec_w1"
+  ],
+  "months": [
+   "2026-04",
+   "2026-06",
+   "2026-07",
+   "2026-12"
+  ],
+  "firstSeen": "2026-03-28T00:00:00Z",
+  "lastSeen": "2026-12-11T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_3",
+  "name": "Oaken Edge",
+  "category": "dealer-spell",
+  "rarity": "RARE",
+  "text": "Give Multistrike to a random ally.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_3.webp",
+  "rotations": [
+   "Spell_Seasonal_May",
+   "Spell_Seasonal_July_w1",
+   "Spell_Seasonal_July_w2",
+   "Spell_Seasonal_July_w3",
+   "Spell_Seasonal_Sep_w1",
+   "Spell_Seasonal_Sep_w2",
+   "Spell_Seasonal_Sep_w3",
+   "Spell_Seasonal_Sep_w4",
+   "Spell_Seasonal_Nov_w1",
+   "Spell_Seasonal_Nov_w2",
+   "Spell_Seasonal_Nov_w3",
+   "Spell_Seasonal_Nov_w4",
+   "Spell_Seasonal_Dec_w1"
+  ],
+  "months": [
+   "2026-05",
+   "2026-07",
+   "2026-09",
+   "2026-11",
+   "2026-12"
+  ],
+  "firstSeen": "2026-05-01T12:00:00Z",
+  "lastSeen": "2026-12-11T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_4",
+  "name": "Ward",
+  "category": "dealer-spell",
+  "rarity": "COMMON",
+  "text": "Give +2 HP and Taunt to a random ally.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_4.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S4_5",
+  "name": "Smuggler's Hourglass",
+  "category": "dealer-spell",
+  "rarity": "COMMON",
+  "text": "Your next 2 Shop Refreshes cost 0.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_5.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S4_6",
+  "name": "Booty Bag",
+  "category": "dealer-spell",
+  "rarity": "COMMON",
+  "text": "Gain 2 Coins.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_6.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S4_7",
+  "name": "Dealer's Pendant",
+  "category": "dealer-spell",
+  "rarity": "RARE",
+  "text": "The next unit you buy costs 0.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_7.webp",
+  "rotations": [
+   "Spell_Seasonal_May",
+   "Spell_Seasonal_Aug_w1",
+   "Spell_Seasonal_Aug_w2",
+   "Spell_Seasonal_Aug_w3",
+   "Spell_Seasonal_Aug_w4",
+   "Spell_Seasonal_Nov_w1",
+   "Spell_Seasonal_Nov_w2",
+   "Spell_Seasonal_Nov_w3",
+   "Spell_Seasonal_Nov_w4"
+  ],
+  "months": [
+   "2026-05",
+   "2026-08",
+   "2026-11"
+  ],
+  "firstSeen": "2026-05-01T12:00:00Z",
+  "lastSeen": "2026-12-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_8",
+  "name": "Triggered Demise",
+  "category": "dealer-spell",
+  "rarity": "RARE",
+  "text": "Trigger an ally's Death ability.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_8.webp",
+  "rotations": [
+   "Spell_Seasonal_July_w1",
+   "Spell_Seasonal_July_w2",
+   "Spell_Seasonal_July_w3",
+   "Spell_Seasonal_July_w4",
+   "Spell_Seasonal_Aug_w1",
+   "Spell_Seasonal_Aug_w2",
+   "Spell_Seasonal_Aug_w3",
+   "Spell_Seasonal_Oct_w1",
+   "Spell_Seasonal_Oct_w2",
+   "Spell_Seasonal_Oct_w3",
+   "Spell_Seasonal_Oct_w4",
+   "Spell_Seasonal_Dec_w1"
+  ],
+  "months": [
+   "2026-07",
+   "2026-08",
+   "2026-10",
+   "2026-12"
+  ],
+  "firstSeen": "2026-07-01T09:00:00Z",
+  "lastSeen": "2026-12-11T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_9",
+  "name": "Arcane Carver",
+  "category": "dealer-spell",
+  "rarity": "RARE",
+  "text": "Give units in the shop +5/+5 this turn.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_9.webp",
+  "rotations": [
+   "Spell_Seasonal_June_w1",
+   "Spell_Seasonal_June_w2",
+   "Spell_Seasonal_June_w3",
+   "Spell_Seasonal_June_w4"
+  ],
+  "months": [
+   "2026-06"
+  ],
+  "firstSeen": "2026-06-01T00:00:00Z",
+  "lastSeen": "2026-07-01T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_10",
+  "name": "Wick of Fate",
+  "category": "dealer-spell",
+  "rarity": "RARE",
+  "text": "Get a unit.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_10.webp",
+  "rotations": [
+   "Spell_Seasonal_June_w1",
+   "Spell_Seasonal_June_w2",
+   "Spell_Seasonal_June_w3",
+   "Spell_Seasonal_June_w4",
+   "Spell_Seasonal_Oct_w1",
+   "Spell_Seasonal_Oct_w2",
+   "Spell_Seasonal_Oct_w3",
+   "Spell_Seasonal_Oct_w4"
+  ],
+  "months": [
+   "2026-06",
+   "2026-10"
+  ],
+  "firstSeen": "2026-06-01T00:00:00Z",
+  "lastSeen": "2026-11-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_11",
+  "name": "Cogturn Key",
+  "category": "dealer-spell",
+  "rarity": "COMMON",
+  "text": "Reduce the cost of upgrading the shop by 2.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_11.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S4_12",
+  "name": "Spare Change",
+  "category": "dealer-spell",
+  "rarity": "BASIC",
+  "text": "Get 1 Coin Spell.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_12.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S4_13",
+  "name": "Momentum Mallet",
+  "category": "dealer-spell",
+  "rarity": "RARE",
+  "text": "Give an ally +5/+5 for each unit you've played this turn. (Played: 0)",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_13.webp",
+  "rotations": [
+   "Spell_Seasonal_May",
+   "Spell_Seasonal_Oct_w1",
+   "Spell_Seasonal_Oct_w2",
+   "Spell_Seasonal_Oct_w3",
+   "Spell_Seasonal_Oct_w4"
+  ],
+  "months": [
+   "2026-05",
+   "2026-10"
+  ],
+  "firstSeen": "2026-05-01T12:00:00Z",
+  "lastSeen": "2026-11-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_14",
+  "name": "Runefang",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Give an ally +1 DMG for each Coin you spent this game. (Coins: 0)",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_14.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S4_15",
+  "name": "Bargain Bin",
+  "category": "dealer-spell",
+  "rarity": "COMMON",
+  "text": "Gain 1 extra Coin for each of the next (3) units you sell.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_15.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S4_16",
+  "name": "Hodler's Fallacy",
+  "category": "dealer-spell",
+  "rarity": "RARE",
+  "text": "Get (1) Coin. This increases each turn, up to a max of 5.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_16.webp",
+  "rotations": [
+   "Spell_Seasonal_1",
+   "Spell_Seasonal_June_w1",
+   "Spell_Seasonal_June_w2",
+   "Spell_Seasonal_June_w3",
+   "Spell_Seasonal_June_w4",
+   "Spell_Seasonal_July_w1",
+   "Spell_Seasonal_July_w2",
+   "Spell_Seasonal_July_w3",
+   "Spell_Seasonal_July_w4",
+   "Spell_Seasonal_Sep_w1",
+   "Spell_Seasonal_Sep_w2",
+   "Spell_Seasonal_Sep_w3",
+   "Spell_Seasonal_Sep_w4",
+   "Spell_Seasonal_Nov_w1",
+   "Spell_Seasonal_Nov_w2",
+   "Spell_Seasonal_Nov_w3",
+   "Spell_Seasonal_Dec_w1"
+  ],
+  "months": [
+   "2026-04",
+   "2026-06",
+   "2026-07",
+   "2026-09",
+   "2026-11",
+   "2026-12"
+  ],
+  "firstSeen": "2026-03-28T00:00:00Z",
+  "lastSeen": "2026-12-11T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_17",
+  "name": "Equitable Earnings",
+  "category": "dealer-spell",
+  "rarity": "COMMON",
+  "text": "Get a Coin for each different faction on your board.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_17.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S4_18",
+  "name": "Headhunting",
+  "category": "dealer-spell",
+  "rarity": "COMMON",
+  "text": "Refresh the shop, including a unit from 1 shop tier higher.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_18.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S4_19",
+  "name": "Captain's Boon",
+  "category": "dealer-spell",
+  "rarity": "RARE",
+  "text": "Reduce the cost of upgrading the shop by 1 for each empty slot on your board.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_19.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S4_20",
+  "name": "Genie's Sleight",
+  "category": "dealer-spell",
+  "rarity": "RARE",
+  "text": "Steal 2 random units in the shop.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_20.webp",
+  "rotations": [
+   "Spell_Seasonal_June_w1",
+   "Spell_Seasonal_June_w2",
+   "Spell_Seasonal_June_w3",
+   "Spell_Seasonal_June_w4",
+   "Spell_Seasonal_July_w1",
+   "Spell_Seasonal_July_w2",
+   "Spell_Seasonal_July_w3",
+   "Spell_Seasonal_July_w4",
+   "Spell_Seasonal_Sep_w1",
+   "Spell_Seasonal_Sep_w2"
+  ],
+  "months": [
+   "2026-06",
+   "2026-07",
+   "2026-09"
+  ],
+  "firstSeen": "2026-06-01T00:00:00Z",
+  "lastSeen": "2026-09-18T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_21",
+  "name": "Fiddle's Price",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Destroy an ally to give its stats to a random ally.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_21.webp",
+  "rotations": [
+   "Spell_Seasonal_1",
+   "Spell_Seasonal_Sep_w1",
+   "Spell_Seasonal_Sep_w2",
+   "Spell_Seasonal_Sep_w3"
+  ],
+  "months": [
+   "2026-04",
+   "2026-09"
+  ],
+  "firstSeen": "2026-03-28T00:00:00Z",
+  "lastSeen": "2026-09-25T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_22",
+  "name": "Shank",
+  "category": "dealer-spell",
+  "rarity": "BASIC",
+  "text": "Give a random ally +4 DMG.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_22.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S4_23",
+  "name": "Mystic's Veil",
+  "category": "dealer-spell",
+  "rarity": "BASIC",
+  "text": "Give a random ally +3 HP.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_23.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S4_24",
+  "name": "Journeyman's Boots",
+  "category": "dealer-spell",
+  "rarity": "COMMON",
+  "text": "Give 3 random allies +1/+1.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_24.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S4_25",
+  "name": "Conquest Hammer",
+  "category": "dealer-spell",
+  "rarity": "RARE",
+  "text": "Give your units +2/+2 for each combat you won this game. (Won: 0)",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_25.webp",
+  "rotations": [
+   "Spell_Seasonal_May",
+   "Spell_Seasonal_Sep_w1",
+   "Spell_Seasonal_Dec_w1"
+  ],
+  "months": [
+   "2026-05",
+   "2026-09",
+   "2026-12"
+  ],
+  "firstSeen": "2026-05-01T12:00:00Z",
+  "lastSeen": "2026-12-11T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_26",
+  "name": "Earthshaker's Rune",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Give Overwhelm to units in the current shop.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_26.webp",
+  "rotations": [
+   "Spell_Seasonal_1",
+   "Spell_Seasonal_Sep_w1"
+  ],
+  "months": [
+   "2026-04",
+   "2026-09"
+  ],
+  "firstSeen": "2026-03-28T00:00:00Z",
+  "lastSeen": "2026-09-11T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_27",
+  "name": "Sundering Claw",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Give Cleave to a random ally.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_27.webp",
+  "rotations": [
+   "Spell_Seasonal_June_w2",
+   "Spell_Seasonal_June_w3",
+   "Spell_Seasonal_June_w4",
+   "Spell_Seasonal_Oct_w4",
+   "Spell_Seasonal_Nov_w1",
+   "Spell_Seasonal_Nov_w2",
+   "Spell_Seasonal_Nov_w3"
+  ],
+  "months": [
+   "2026-06",
+   "2026-10",
+   "2026-11"
+  ],
+  "firstSeen": "2026-06-12T00:00:00Z",
+  "lastSeen": "2026-11-20T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_28",
+  "name": "Trueshot",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Give Ranged to units in the current shop.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_28.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S4_29",
+  "name": "Arcane Meldpot",
+  "category": "dealer-spell",
+  "rarity": "RARE",
+  "text": "Get a unit from a faction that's not on your board.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_29.webp",
+  "rotations": [
+   "Spell_Seasonal_June_w1",
+   "Spell_Seasonal_June_w2",
+   "Spell_Seasonal_June_w3",
+   "Spell_Seasonal_June_w4",
+   "Spell_Seasonal_Oct_w1",
+   "Spell_Seasonal_Oct_w2",
+   "Spell_Seasonal_Oct_w3",
+   "Spell_Seasonal_Oct_w4"
+  ],
+  "months": [
+   "2026-06",
+   "2026-10"
+  ],
+  "firstSeen": "2026-06-01T00:00:00Z",
+  "lastSeen": "2026-11-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_30",
+  "name": "Transmuter's Cane",
+  "category": "dealer-spell",
+  "rarity": "COMMON",
+  "text": "Transform an ally into a different unit of the same tier.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_30.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S4_31",
+  "name": "Inkbound Pact",
+  "category": "dealer-spell",
+  "rarity": "RARE",
+  "text": "Get a unit that is from a lower tier than your current shop.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_31.webp",
+  "rotations": [
+   "Spell_Seasonal_June_w1",
+   "Spell_Seasonal_June_w2",
+   "Spell_Seasonal_June_w3",
+   "Spell_Seasonal_June_w4"
+  ],
+  "months": [
+   "2026-06"
+  ],
+  "firstSeen": "2026-06-01T00:00:00Z",
+  "lastSeen": "2026-07-01T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_32",
+  "name": "Oracle's Lantern",
+  "category": "dealer-spell",
+  "rarity": "COMMON",
+  "text": "Discover a Common Spell.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_32.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S4_33",
+  "name": "Spellbound Whirl",
+  "category": "dealer-spell",
+  "rarity": "RARE",
+  "text": "Get a unit from the next Shop Tier.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_33.webp",
+  "rotations": [
+   "Spell_Seasonal_Sep_w1",
+   "Spell_Seasonal_Sep_w2",
+   "Spell_Seasonal_Sep_w3",
+   "Spell_Seasonal_Sep_w4",
+   "Spell_Seasonal_Nov_w1",
+   "Spell_Seasonal_Nov_w2",
+   "Spell_Seasonal_Nov_w3",
+   "Spell_Seasonal_Nov_w4"
+  ],
+  "months": [
+   "2026-09",
+   "2026-11"
+  ],
+  "firstSeen": "2026-09-01T02:00:00Z",
+  "lastSeen": "2026-12-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_34",
+  "name": "Drums of Duplication",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Get a copy of a random ally.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_34.webp",
+  "rotations": [
+   "Spell_Seasonal_Aug_w1",
+   "Spell_Seasonal_Aug_w2",
+   "Spell_Seasonal_Aug_w3",
+   "Spell_Seasonal_Oct_w1"
+  ],
+  "months": [
+   "2026-08",
+   "2026-10"
+  ],
+  "firstSeen": "2026-08-01T09:00:00Z",
+  "lastSeen": "2026-10-09T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_35",
+  "name": "Spyglass",
+  "category": "dealer-spell",
+  "rarity": "RARE",
+  "text": "Get a unit of your shop tier.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_35.webp",
+  "rotations": [
+   "Spell_Seasonal_May",
+   "Spell_Seasonal_Aug_w1",
+   "Spell_Seasonal_Aug_w2",
+   "Spell_Seasonal_Aug_w3",
+   "Spell_Seasonal_Aug_w4",
+   "Spell_Seasonal_Oct_w1",
+   "Spell_Seasonal_Oct_w2",
+   "Spell_Seasonal_Oct_w3",
+   "Spell_Seasonal_Oct_w4",
+   "Spell_Seasonal_Dec_w1"
+  ],
+  "months": [
+   "2026-05",
+   "2026-08",
+   "2026-10",
+   "2026-12"
+  ],
+  "firstSeen": "2026-05-01T12:00:00Z",
+  "lastSeen": "2026-12-11T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_36",
+  "name": "Arcane Contract",
+  "category": "dealer-spell",
+  "rarity": "RARE",
+  "text": "Get a unit of your most common faction.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_36.webp",
+  "rotations": [
+   "Spell_Seasonal_1",
+   "Spell_Seasonal_May",
+   "Spell_Seasonal_July_w1",
+   "Spell_Seasonal_July_w2",
+   "Spell_Seasonal_July_w3",
+   "Spell_Seasonal_July_w4",
+   "Spell_Seasonal_Sep_w1",
+   "Spell_Seasonal_Sep_w2",
+   "Spell_Seasonal_Sep_w3",
+   "Spell_Seasonal_Sep_w4",
+   "Spell_Seasonal_Dec_w1"
+  ],
+  "months": [
+   "2026-04",
+   "2026-05",
+   "2026-07",
+   "2026-09",
+   "2026-12"
+  ],
+  "firstSeen": "2026-03-28T00:00:00Z",
+  "lastSeen": "2026-12-11T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_37",
+  "name": "Dealer's Discovery",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Discover a unit.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_37.webp",
+  "rotations": [
+   "Spell_Seasonal_May"
+  ],
+  "months": [
+   "2026-05"
+  ],
+  "firstSeen": "2026-05-01T12:00:00Z",
+  "lastSeen": "2026-06-01T00:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_38",
+  "name": "Spellweaver's Brush",
+  "category": "dealer-spell",
+  "rarity": "BASIC",
+  "text": "Get a copy of a different Basic Spell.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_38.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S4_39",
+  "name": "Beginner's Luck",
+  "category": "dealer-spell",
+  "rarity": "RARE",
+  "text": "Make a Tier 1-2 ally Golden.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_39.webp",
+  "rotations": [
+   "Spell_Seasonal_1",
+   "Spell_Seasonal_July_w1",
+   "Spell_Seasonal_July_w2",
+   "Spell_Seasonal_July_w3",
+   "Spell_Seasonal_July_w4",
+   "Spell_Seasonal_Oct_w1",
+   "Spell_Seasonal_Oct_w2",
+   "Spell_Seasonal_Oct_w3",
+   "Spell_Seasonal_Oct_w4",
+   "Spell_Seasonal_Nov_w1",
+   "Spell_Seasonal_Nov_w2",
+   "Spell_Seasonal_Nov_w3",
+   "Spell_Seasonal_Nov_w4"
+  ],
+  "months": [
+   "2026-04",
+   "2026-07",
+   "2026-10",
+   "2026-11"
+  ],
+  "firstSeen": "2026-03-28T00:00:00Z",
+  "lastSeen": "2026-12-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_40",
+  "name": "Tripler's Treasure",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Get a Triple Reward.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_40.webp",
+  "rotations": [
+   "Spell_Seasonal_1",
+   "Spell_Seasonal_June_w1",
+   "Spell_Seasonal_July_w1",
+   "Spell_Seasonal_July_w2",
+   "Spell_Seasonal_July_w3",
+   "Spell_Seasonal_July_w4"
+  ],
+  "months": [
+   "2026-04",
+   "2026-06",
+   "2026-07"
+  ],
+  "firstSeen": "2026-03-28T00:00:00Z",
+  "lastSeen": "2026-08-01T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_41",
+  "name": "Playful Reroll",
+  "category": "dealer-spell",
+  "rarity": "BASIC",
+  "text": "Refresh the shop, including only units with Play abilities.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_41.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S4_42",
+  "name": "Fatal Refresh",
+  "category": "dealer-spell",
+  "rarity": "BASIC",
+  "text": "Refresh the shop, including only units with Death abilities.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_42.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S4_43",
+  "name": "Rebounding Trinket",
+  "category": "dealer-spell",
+  "rarity": "RARE",
+  "text": "Return an ally to your hand.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_43.webp",
+  "rotations": [
+   "Spell_Seasonal_1",
+   "Spell_Seasonal_June_w1",
+   "Spell_Seasonal_June_w2",
+   "Spell_Seasonal_June_w3",
+   "Spell_Seasonal_June_w4",
+   "Spell_Seasonal_July_w1",
+   "Spell_Seasonal_July_w2",
+   "Spell_Seasonal_July_w3",
+   "Spell_Seasonal_July_w4",
+   "Spell_Seasonal_Aug_w1",
+   "Spell_Seasonal_Aug_w2",
+   "Spell_Seasonal_Aug_w3",
+   "Spell_Seasonal_Aug_w4",
+   "Spell_Seasonal_Oct_w1",
+   "Spell_Seasonal_Oct_w2",
+   "Spell_Seasonal_Oct_w3",
+   "Spell_Seasonal_Oct_w4",
+   "Spell_Seasonal_Nov_w1",
+   "Spell_Seasonal_Dec_w1"
+  ],
+  "months": [
+   "2026-04",
+   "2026-06",
+   "2026-07",
+   "2026-08",
+   "2026-10",
+   "2026-11",
+   "2026-12"
+  ],
+  "firstSeen": "2026-03-28T00:00:00Z",
+  "lastSeen": "2026-12-11T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_44",
+  "name": "Apprentice's Tome",
+  "category": "dealer-spell",
+  "rarity": "COMMON",
+  "text": "Get 2 random Basic Spells.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_44.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S4_45",
+  "name": "Weaver's Scroll",
+  "category": "dealer-spell",
+  "rarity": "RARE",
+  "text": "Discover a Rare Spell.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_45.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S4_46",
+  "name": "Blast from the Past",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Get a copy of a spell you've already used this game.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_46.webp",
+  "rotations": [
+   "Spell_Seasonal_June_w4",
+   "Spell_Seasonal_July_w4",
+   "Spell_Seasonal_Sep_w4"
+  ],
+  "months": [
+   "2026-06",
+   "2026-07",
+   "2026-09"
+  ],
+  "firstSeen": "2026-06-26T09:00:00Z",
+  "lastSeen": "2026-10-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_47",
+  "name": "Forceful Replay",
+  "category": "dealer-spell",
+  "rarity": "RARE",
+  "text": "Trigger an ally's Play ability.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_47.webp",
+  "rotations": [
+   "Spell_Seasonal_1",
+   "Spell_Seasonal_May",
+   "Spell_Seasonal_Aug_w1"
+  ],
+  "months": [
+   "2026-04",
+   "2026-05",
+   "2026-08"
+  ],
+  "firstSeen": "2026-03-28T00:00:00Z",
+  "lastSeen": "2026-08-08T09:30:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_48",
+  "name": "Apprentice's Sweeper",
+  "category": "dealer-spell",
+  "rarity": "RARE",
+  "text": "Get 2 copies of the different lowest rarity spell in your deck.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_48.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S4_49",
+  "name": "Fiddle's Fortune",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Fill your hand with Coin Spells.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_49.webp",
+  "rotations": [
+   "Spell_Seasonal_June_w1",
+   "Spell_Seasonal_June_w2",
+   "Spell_Seasonal_June_w3",
+   "Spell_Seasonal_June_w4",
+   "Spell_Seasonal_Aug_w1",
+   "Spell_Seasonal_Aug_w2",
+   "Spell_Seasonal_Aug_w3",
+   "Spell_Seasonal_Aug_w4",
+   "Spell_Seasonal_Oct_w1",
+   "Spell_Seasonal_Oct_w2",
+   "Spell_Seasonal_Oct_w3",
+   "Spell_Seasonal_Nov_w4"
+  ],
+  "months": [
+   "2026-06",
+   "2026-08",
+   "2026-10",
+   "2026-11"
+  ],
+  "firstSeen": "2026-06-01T00:00:00Z",
+  "lastSeen": "2026-12-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_50",
+  "name": "Gilded Grog",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Make a random unit in your hand Golden.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_50.webp",
+  "rotations": [
+   "Spell_Seasonal_July_w3",
+   "Spell_Seasonal_July_w4"
+  ],
+  "months": [
+   "2026-07"
+  ],
+  "firstSeen": "2026-07-17T09:00:00Z",
+  "lastSeen": "2026-08-01T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_51",
+  "name": "Assassin's Call",
+  "category": "dealer-spell",
+  "rarity": "RARE",
+  "text": "Transform an ally into \"Deadpan Joke\".",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_51.webp",
+  "rotations": [
+   "Spell_Seasonal_1"
+  ],
+  "months": [
+   "2026-04"
+  ],
+  "firstSeen": "2026-03-28T00:00:00Z",
+  "lastSeen": "2026-05-01T12:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_52",
+  "name": "Scrying Scope",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Fill your hand with random Common Spells.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_52.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S4_53",
+  "name": "Tuck's Last Shot",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "The next time you would lose a heart, prevent it and get 3 Coins.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_53.webp",
+  "rotations": [
+   "Spell_Seasonal_1",
+   "Spell_Seasonal_Aug_w1",
+   "Spell_Seasonal_Aug_w2",
+   "Spell_Seasonal_Aug_w3",
+   "Spell_Seasonal_Aug_w4",
+   "Spell_Seasonal_Oct_w1",
+   "Spell_Seasonal_Oct_w2",
+   "Spell_Seasonal_Oct_w3",
+   "Spell_Seasonal_Oct_w4",
+   "Spell_Seasonal_Dec_w1"
+  ],
+  "months": [
+   "2026-04",
+   "2026-08",
+   "2026-10",
+   "2026-12"
+  ],
+  "firstSeen": "2026-03-28T00:00:00Z",
+  "lastSeen": "2026-12-11T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_54",
+  "name": "Golden Wayfinder",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Make a random ally Golden.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_54.webp",
+  "rotations": [
+   "Spell_Seasonal_May",
+   "Spell_Seasonal_July_w1",
+   "Spell_Seasonal_July_w2",
+   "Spell_Seasonal_July_w3",
+   "Spell_Seasonal_July_w4",
+   "Spell_Seasonal_Sep_w1",
+   "Spell_Seasonal_Sep_w2"
+  ],
+  "months": [
+   "2026-05",
+   "2026-07",
+   "2026-09"
+  ],
+  "firstSeen": "2026-05-01T12:00:00Z",
+  "lastSeen": "2026-09-18T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_55",
+  "name": "Heroic Call",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "The Shop only offers units of your Tier for your next (8) Shop refreshes.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_55.webp",
+  "rotations": [
+   "Spell_Seasonal_June_w1",
+   "Spell_Seasonal_June_w2",
+   "Spell_Seasonal_June_w3",
+   "Spell_Seasonal_June_w4",
+   "Spell_Seasonal_Sep_w3",
+   "Spell_Seasonal_Sep_w4"
+  ],
+  "months": [
+   "2026-06",
+   "2026-09"
+  ],
+  "firstSeen": "2026-06-01T00:00:00Z",
+  "lastSeen": "2026-10-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_56",
+  "name": "Oathbound Crest",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Get 2 units from the next Shop Tier.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_56.webp",
+  "rotations": [
+   "Spell_Seasonal_June_w1",
+   "Spell_Seasonal_June_w2",
+   "Spell_Seasonal_June_w3",
+   "Spell_Seasonal_June_w4",
+   "Spell_Seasonal_Oct_w1",
+   "Spell_Seasonal_Oct_w2",
+   "Spell_Seasonal_Oct_w3"
+  ],
+  "months": [
+   "2026-06",
+   "2026-10"
+  ],
+  "firstSeen": "2026-06-01T00:00:00Z",
+  "lastSeen": "2026-10-23T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_57",
+  "name": "Vanguard's Shiv",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Give each ally in the front row a random keyword.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_57.webp",
+  "rotations": [
+   "Spell_Seasonal_Aug_w1",
+   "Spell_Seasonal_Oct_w2",
+   "Spell_Seasonal_Oct_w3",
+   "Spell_Seasonal_Oct_w4",
+   "Spell_Seasonal_Nov_w1",
+   "Spell_Seasonal_Nov_w2"
+  ],
+  "months": [
+   "2026-08",
+   "2026-10",
+   "2026-11"
+  ],
+  "firstSeen": "2026-08-01T09:00:00Z",
+  "lastSeen": "2026-11-13T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_58",
+  "name": "Cogwork Toolkit",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Discover a Golden unit.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_58.webp",
+  "rotations": [
+   "Spell_Seasonal_1"
+  ],
+  "months": [
+   "2026-04"
+  ],
+  "firstSeen": "2026-03-28T00:00:00Z",
+  "lastSeen": "2026-05-01T12:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_59",
+  "name": "Inventor's Insight",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Discover a Rare Spell and get 2 copies of it.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_59.webp",
+  "rotations": [
+   "Spell_Seasonal_May"
+  ],
+  "months": [
+   "2026-05"
+  ],
+  "firstSeen": "2026-05-01T12:00:00Z",
+  "lastSeen": "2026-06-01T00:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_60",
+  "name": "Refresh Regulator",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Your next 7 Refreshes cost 0.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_60.webp",
+  "rotations": [
+   "Spell_Seasonal_May",
+   "Spell_Seasonal_Nov_w1",
+   "Spell_Seasonal_Nov_w2",
+   "Spell_Seasonal_Nov_w3"
+  ],
+  "months": [
+   "2026-05",
+   "2026-11"
+  ],
+  "firstSeen": "2026-05-01T12:00:00Z",
+  "lastSeen": "2026-11-20T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_61",
+  "name": "Munch Mates",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Choose a unit. It devours all its allies.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_61.webp",
+  "rotations": [
+   "Spell_Seasonal_Oct_w4"
+  ],
+  "months": [
+   "2026-10"
+  ],
+  "firstSeen": "2026-10-23T09:00:00Z",
+  "lastSeen": "2026-11-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_62",
+  "name": "Loaded Luck",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Get a Tier 4 unit.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_62.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S4_63",
+  "name": "Tuck's Fortune",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Discover a Legendary Spell.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_63.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S4_64",
+  "name": "Twinned Tricorn",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Give an ally \"Kickstart: Summon a copy of me and give it my stats.\"",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_64.webp",
+  "rotations": [
+   "Spell_Seasonal_June_w3",
+   "Spell_Seasonal_June_w4",
+   "Spell_Seasonal_Aug_w4"
+  ],
+  "months": [
+   "2026-06",
+   "2026-08"
+  ],
+  "firstSeen": "2026-06-19T09:00:00Z",
+  "lastSeen": "2026-09-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_65",
+  "name": "Ancestral Heirloom",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Upgrade your Shop.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_65.webp",
+  "rotations": [
+   "Spell_Seasonal_1",
+   "Spell_Seasonal_July_w1",
+   "Spell_Seasonal_Oct_w1",
+   "Spell_Seasonal_Oct_w4"
+  ],
+  "months": [
+   "2026-04",
+   "2026-07",
+   "2026-10"
+  ],
+  "firstSeen": "2026-03-28T00:00:00Z",
+  "lastSeen": "2026-11-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S4_66",
+  "name": "Mystery Meat",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Every 2 turns, get a random Rare Spell.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_66.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S4_67",
+  "name": "Cost-Cutter's Clamps",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "The cost of upgrading your Shop reduces by 2 each turn.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_67.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S4_68",
+  "name": "Jankomatic MK-2",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Give a different random keyword to each of your units.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S4_68.webp",
+  "rotations": [
+   "Spell_Seasonal_Sep_w1",
+   "Spell_Seasonal_Sep_w2"
+  ],
+  "months": [
+   "2026-09"
+  ],
+  "firstSeen": "2026-09-01T02:00:00Z",
+  "lastSeen": "2026-09-18T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S5_1",
+  "name": "Necronomicon",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Get 2 random Epic Spells.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S5_1.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S5_2",
+  "name": "Binding Chest",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Get 4 random units of your most common faction.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S5_2.webp",
+  "rotations": [
+   "Spell_Seasonal_Aug_w4",
+   "Spell_Seasonal_Sep_w4"
+  ],
+  "months": [
+   "2026-08",
+   "2026-09"
+  ],
+  "firstSeen": "2026-08-21T09:00:00Z",
+  "lastSeen": "2026-10-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S5_3",
+  "name": "Sweet Elixir",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "The next time you would lose a heart, prevent it and get a unit of your current Tier.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S5_3.webp",
+  "rotations": [
+   "Spell_Seasonal_June_w1",
+   "Spell_Seasonal_June_w2",
+   "Spell_Seasonal_June_w3",
+   "Spell_Seasonal_June_w4",
+   "Spell_Seasonal_Sep_w1",
+   "Spell_Seasonal_Sep_w2",
+   "Spell_Seasonal_Sep_w3",
+   "Spell_Seasonal_Sep_w4",
+   "Spell_Seasonal_Nov_w1",
+   "Spell_Seasonal_Nov_w2",
+   "Spell_Seasonal_Nov_w3",
+   "Spell_Seasonal_Nov_w4"
+  ],
+  "months": [
+   "2026-06",
+   "2026-09",
+   "2026-11"
+  ],
+  "firstSeen": "2026-06-01T00:00:00Z",
+  "lastSeen": "2026-12-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S5_4",
+  "name": "Lasting Coin",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "End Turn: Get 1 Coin Spell.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S5_4.webp",
+  "rotations": [
+   "Spell_Seasonal_1",
+   "Spell_Seasonal_Sep_w1",
+   "Spell_Seasonal_Sep_w2",
+   "Spell_Seasonal_Sep_w3",
+   "Spell_Seasonal_Sep_w4"
+  ],
+  "months": [
+   "2026-04",
+   "2026-09"
+  ],
+  "firstSeen": "2026-03-28T00:00:00Z",
+  "lastSeen": "2026-10-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S5_5",
+  "name": "Spectral Runes",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Give your units +6/+6.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S5_5.webp",
+  "rotations": [
+   "Spell_Seasonal_Aug_w1",
+   "Spell_Seasonal_Aug_w2",
+   "Spell_Seasonal_Oct_w1",
+   "Spell_Seasonal_Nov_w1",
+   "Spell_Seasonal_Nov_w2",
+   "Spell_Seasonal_Nov_w3",
+   "Spell_Seasonal_Nov_w4"
+  ],
+  "months": [
+   "2026-08",
+   "2026-10",
+   "2026-11"
+  ],
+  "firstSeen": "2026-08-01T09:00:00Z",
+  "lastSeen": "2026-12-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S6_1",
+  "name": "Jack-o'-lantern",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Get 5 Coins.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S6_1.webp",
+  "rotations": [
+   "Spell_Seasonal_1",
+   "Spell_Seasonal_July_w1",
+   "Spell_Seasonal_July_w2",
+   "Spell_Seasonal_July_w3",
+   "Spell_Seasonal_July_w4",
+   "Spell_Seasonal_Oct_w2",
+   "Spell_Seasonal_Oct_w3",
+   "Spell_Seasonal_Oct_w4"
+  ],
+  "months": [
+   "2026-04",
+   "2026-07",
+   "2026-10"
+  ],
+  "firstSeen": "2026-03-28T00:00:00Z",
+  "lastSeen": "2026-11-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S6_2",
+  "name": "Oil Lamp",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "The next 3 units you buy cost 1.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S6_2.webp",
+  "rotations": [
+   "Spell_Seasonal_May",
+   "Spell_Seasonal_Sep_w1",
+   "Spell_Seasonal_Sep_w2",
+   "Spell_Seasonal_Sep_w3"
+  ],
+  "months": [
+   "2026-05",
+   "2026-09"
+  ],
+  "firstSeen": "2026-05-01T12:00:00Z",
+  "lastSeen": "2026-09-25T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S6_3",
+  "name": "Djinn's Kettle",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Choose a unit. Discover a unit of its faction.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S6_3.webp",
+  "rotations": [
+   "Spell_Seasonal_1",
+   "Spell_Seasonal_July_w1",
+   "Spell_Seasonal_July_w2",
+   "Spell_Seasonal_July_w3",
+   "Spell_Seasonal_July_w4",
+   "Spell_Seasonal_Oct_w1",
+   "Spell_Seasonal_Oct_w2"
+  ],
+  "months": [
+   "2026-04",
+   "2026-07",
+   "2026-10"
+  ],
+  "firstSeen": "2026-03-28T00:00:00Z",
+  "lastSeen": "2026-10-16T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S6_4",
+  "name": "Best Bells",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Give Barrier to 2 random allies.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S6_4.webp",
+  "rotations": [
+   "Spell_Seasonal_Aug_w1",
+   "Spell_Seasonal_Aug_w2",
+   "Spell_Seasonal_Nov_w1",
+   "Spell_Seasonal_Nov_w2",
+   "Spell_Seasonal_Nov_w3",
+   "Spell_Seasonal_Nov_w4"
+  ],
+  "months": [
+   "2026-08",
+   "2026-11"
+  ],
+  "firstSeen": "2026-08-01T09:00:00Z",
+  "lastSeen": "2026-12-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S6_5",
+  "name": "Fireball",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Give an ally Overwhelm.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S6_5.webp",
+  "rotations": [
+   "Spell_Seasonal_Nov_w1",
+   "Spell_Seasonal_Nov_w2",
+   "Spell_Seasonal_Nov_w3",
+   "Spell_Seasonal_Nov_w4"
+  ],
+  "months": [
+   "2026-11"
+  ],
+  "firstSeen": "2026-11-01T02:00:00Z",
+  "lastSeen": "2026-12-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S6_6",
+  "name": "Cleaving Mask",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Give an ally Cleave.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S6_6.webp",
+  "rotations": [
+   "Spell_Seasonal_May"
+  ],
+  "months": [
+   "2026-05"
+  ],
+  "firstSeen": "2026-05-01T12:00:00Z",
+  "lastSeen": "2026-06-01T00:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S6_7",
+  "name": "Inheritance's Crown",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Choose a unit. Give its keywords to a random ally.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S6_7.webp",
+  "rotations": [
+   "Spell_Seasonal_Sep_w3",
+   "Spell_Seasonal_Sep_w4"
+  ],
+  "months": [
+   "2026-09"
+  ],
+  "firstSeen": "2026-09-18T09:00:00Z",
+  "lastSeen": "2026-10-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S6_8",
+  "name": "Voodoo Doll",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Get a Tier 4 unit.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S6_8.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S6_9",
+  "name": "Golden Scarab",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Choose a unit. Double its stats.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S6_9.webp",
+  "rotations": [
+   "Spell_Seasonal_May",
+   "Spell_Seasonal_June_w4",
+   "Spell_Seasonal_Aug_w1",
+   "Spell_Seasonal_Aug_w2",
+   "Spell_Seasonal_Aug_w3",
+   "Spell_Seasonal_Sep_w4",
+   "Spell_Seasonal_Nov_w4"
+  ],
+  "months": [
+   "2026-05",
+   "2026-06",
+   "2026-08",
+   "2026-09",
+   "2026-11"
+  ],
+  "firstSeen": "2026-05-01T12:00:00Z",
+  "lastSeen": "2026-12-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S6_10",
+  "name": "Wolf Totem",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Choose an ally. Get a plain copy of it.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S6_10.webp",
+  "rotations": [
+   "Spell_Seasonal_1",
+   "Spell_Seasonal_Sep_w3",
+   "Spell_Seasonal_Sep_w4"
+  ],
+  "months": [
+   "2026-04",
+   "2026-09"
+  ],
+  "firstSeen": "2026-03-28T00:00:00Z",
+  "lastSeen": "2026-10-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S6_11",
+  "name": "First Round Keg",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Start Turn: Get 2 Coins.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S6_11.webp",
+  "rotations": [
+   "Spell_Seasonal_Oct_w1"
+  ],
+  "months": [
+   "2026-10"
+  ],
+  "firstSeen": "2026-10-01T02:00:00Z",
+  "lastSeen": "2026-10-09T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S6_12",
+  "name": "Cursed Hook",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Give 2 random keywords to your front row units.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S6_12.webp",
+  "rotations": [
+   "Spell_Seasonal_Aug_w3",
+   "Spell_Seasonal_Aug_w4"
+  ],
+  "months": [
+   "2026-08"
+  ],
+  "firstSeen": "2026-08-14T09:00:00Z",
+  "lastSeen": "2026-09-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S6_13",
+  "name": "Horn of Plenty",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Make 2 units in your current Shop Golden.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S6_13.webp",
+  "rotations": [
+   "Spell_Seasonal_Aug_w1",
+   "Spell_Seasonal_Aug_w2",
+   "Spell_Seasonal_Aug_w3",
+   "Spell_Seasonal_Aug_w4"
+  ],
+  "months": [
+   "2026-08"
+  ],
+  "firstSeen": "2026-08-01T09:00:00Z",
+  "lastSeen": "2026-09-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S6_14",
+  "name": "Submersible Visor",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Get a random Epic, Rare, Common, and Basic spell.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S6_14.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S6_15",
+  "name": "Free Drink",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "The next 3 units you buy cost 0.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S6_15.webp",
+  "rotations": [
+   "Spell_Seasonal_July_w2",
+   "Spell_Seasonal_July_w3",
+   "Spell_Seasonal_July_w4"
+  ],
+  "months": [
+   "2026-07"
+  ],
+  "firstSeen": "2026-07-10T09:00:00Z",
+  "lastSeen": "2026-08-01T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S6_16",
+  "name": "Kitsune's Trickery",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Get 3 random Rare Spells.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S6_16.webp",
+  "rotations": [
+   "Spell_Seasonal_1"
+  ],
+  "months": [
+   "2026-04"
+  ],
+  "firstSeen": "2026-03-28T00:00:00Z",
+  "lastSeen": "2026-05-01T12:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S6_17",
+  "name": "Spiked Bludgeon",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Steal the units in the Shop.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S6_17.webp",
+  "rotations": [
+   "Spell_Seasonal_Aug_w3",
+   "Spell_Seasonal_Aug_w4"
+  ],
+  "months": [
+   "2026-08"
+  ],
+  "firstSeen": "2026-08-14T09:00:00Z",
+  "lastSeen": "2026-09-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S6_18",
+  "name": "Golden Fan",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Make the highest Tier unit in your hand Golden.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S6_18.webp",
+  "rotations": [
+   "Spell_Seasonal_Oct_w4"
+  ],
+  "months": [
+   "2026-10"
+  ],
+  "firstSeen": "2026-10-23T09:00:00Z",
+  "lastSeen": "2026-11-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S6_19",
+  "name": "Shrine Offerings",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "End Turn: Get 1 Coin Spell.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S6_19.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S6_20",
+  "name": "Solid Shuriken",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Give each of your units DMG equal to its HP.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S6_20.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S6_21",
+  "name": "Dual Kunai",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Give an ally First Strike and double its DMG.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S6_21.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S6_22",
+  "name": "Gilded Ingot",
+  "category": "dealer-spell",
+  "rarity": "BASIC",
+  "text": "Get 1 Coin.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S6_22.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S6_23",
+  "name": "Soldier's Grindstone",
+  "category": "dealer-spell",
+  "rarity": "BASIC",
+  "text": "Give 3 random allies +1 DMG.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S6_23.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S6_24",
+  "name": "Reckoner's Chime",
+  "category": "dealer-spell",
+  "rarity": "BASIC",
+  "text": "Give 3 random allies +1 HP.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S6_24.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S6_25",
+  "name": "Fate's Folly",
+  "category": "dealer-spell",
+  "rarity": "BASIC",
+  "text": "Transform an ally into a different unit from 1 Tier lower.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S6_25.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S6_26",
+  "name": "Piggy Banked",
+  "category": "dealer-spell",
+  "rarity": "BASIC",
+  "text": "Destroy an ally to get 2 Coins.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S6_26.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S6_27",
+  "name": "Honest Bargain",
+  "category": "dealer-spell",
+  "rarity": "BASIC",
+  "text": "Give units in the shop +1/+1 this turn.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S6_27.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S6_28",
+  "name": "Apprentice's Gambit",
+  "category": "dealer-spell",
+  "rarity": "BASIC",
+  "text": "Transform a random unit in the shop into a different unit of the same Tier.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S6_28.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S6_29",
+  "name": "Thief's Toolkit",
+  "category": "dealer-spell",
+  "rarity": "BASIC",
+  "text": "Refresh the Shop.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S6_29.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S6_30",
+  "name": "Quillspill",
+  "category": "dealer-spell",
+  "rarity": "BASIC",
+  "text": "Reduce the cost of upgrading the Shop by 1 Coin.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S6_30.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S6_31",
+  "name": "Heartlink Charm",
+  "category": "dealer-spell",
+  "rarity": "BASIC",
+  "text": "Give 2 random allies +1/+1.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S6_31.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S6_32",
+  "name": "Forgebound Loop",
+  "category": "dealer-spell",
+  "rarity": "COMMON",
+  "text": "Give your units +1 DMG.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S6_32.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S6_33",
+  "name": "Ocarina",
+  "category": "dealer-spell",
+  "rarity": "COMMON",
+  "text": "Give your units +1 HP.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S6_33.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S6_34",
+  "name": "Training Dummy",
+  "category": "dealer-spell",
+  "rarity": "COMMON",
+  "text": "Give a random ally +3/+3.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S6_34.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S6_35",
+  "name": "Overgrown Shroom",
+  "category": "dealer-spell",
+  "rarity": "COMMON",
+  "text": "Give an ally +4 HP.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S6_35.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S6_36",
+  "name": "Many-faced Bauble",
+  "category": "dealer-spell",
+  "rarity": "COMMON",
+  "text": "Transform a unit in the shop into a different unit from 1 Tier higher.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S6_36.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S7_1",
+  "name": "Skullcrusher's Axe",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Give an ally Attack: Double my DMG.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S7_1.webp",
+  "rotations": [
+   "Spell_Seasonal_July_w1",
+   "Spell_Seasonal_July_w2"
+  ],
+  "months": [
+   "2026-07"
+  ],
+  "firstSeen": "2026-07-01T09:00:00Z",
+  "lastSeen": "2026-07-17T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S7_2",
+  "name": "Raider's Chest",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "When you sell a unit get 1 extra Coin. (max 5 per turn!)",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S7_2.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S7_3",
+  "name": "Tribal Rack",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "For the next 3 units you sell, get a unit of the same faction of a higher Tier.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S7_3.webp",
+  "rotations": [
+   "Spell_Seasonal_June_w1"
+  ],
+  "months": [
+   "2026-06"
+  ],
+  "firstSeen": "2026-06-01T00:00:00Z",
+  "lastSeen": "2026-06-12T00:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S7_4",
+  "name": "Shieldbasher's Tactics",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Give your front row units First Strike.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S7_4.webp",
+  "rotations": [
+   "Spell_Seasonal_July_w3",
+   "Spell_Seasonal_July_w4",
+   "Spell_Seasonal_Dec_w1"
+  ],
+  "months": [
+   "2026-07",
+   "2026-12"
+  ],
+  "firstSeen": "2026-07-17T09:00:00Z",
+  "lastSeen": "2026-12-11T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S7_5",
+  "name": "Chieftain's Seat",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Give Rage to units in the current Shop.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S7_5.webp",
+  "rotations": [
+   "Spell_Seasonal_May",
+   "Spell_Seasonal_July_w1",
+   "Spell_Seasonal_Oct_w3",
+   "Spell_Seasonal_Oct_w4",
+   "Spell_Seasonal_Dec_w1"
+  ],
+  "months": [
+   "2026-05",
+   "2026-07",
+   "2026-10",
+   "2026-12"
+  ],
+  "firstSeen": "2026-05-01T12:00:00Z",
+  "lastSeen": "2026-12-11T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S7_6",
+  "name": "Shaman's Tent",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Discover a Tier 3 unit.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S7_6.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S7_7",
+  "name": "Explorer's Backpack",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "The next time you discover a unit, get an extra plain copy of it.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S7_7.webp",
+  "rotations": [
+   "Spell_Seasonal_June_w1",
+   "Spell_Seasonal_June_w2"
+  ],
+  "months": [
+   "2026-06"
+  ],
+  "firstSeen": "2026-06-01T00:00:00Z",
+  "lastSeen": "2026-06-19T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S7_8",
+  "name": "Leo's Spear",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "The next time you discover a spell, get an extra copy of it",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S7_8.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S8_1",
+  "name": "Jaguar's Aegis",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Get (2) Coins, this increases each turn by 2, up to 10.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S8_1.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S8_2",
+  "name": "Predator Visage",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Discover a Tier (2) unit of your most commmon faction. (increases Tier every turn)",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S8_2.webp",
+  "rotations": [
+   "Spell_Seasonal_Sep_w1",
+   "Spell_Seasonal_Sep_w2",
+   "Spell_Seasonal_Sep_w3"
+  ],
+  "months": [
+   "2026-09"
+  ],
+  "firstSeen": "2026-09-01T02:00:00Z",
+  "lastSeen": "2026-09-25T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S8_3",
+  "name": "Mictlan's Edge",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Give an ally \"Kickstart: Give Blood Bond to 2 random enemies.\"",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S8_3.webp",
+  "rotations": [
+   "Spell_Seasonal_Nov_w4"
+  ],
+  "months": [
+   "2026-11"
+  ],
+  "firstSeen": "2026-11-20T09:00:00Z",
+  "lastSeen": "2026-12-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S8_4",
+  "name": "Feathered Statuette",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Get 2 Blessing Spells",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S8_4.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S8_5",
+  "name": "Fury Beat",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Get a Blessing Spell",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S8_5.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_S8_6",
+  "name": "Plague Pot",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Get a unit of your most common faction of your shop Tier.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S8_6.webp",
+  "rotations": [
+   "Spell_Seasonal_July_w1",
+   "Spell_Seasonal_July_w2",
+   "Spell_Seasonal_July_w3",
+   "Spell_Seasonal_July_w4",
+   "Spell_Seasonal_Oct_w1",
+   "Spell_Seasonal_Oct_w2"
+  ],
+  "months": [
+   "2026-07",
+   "2026-10"
+  ],
+  "firstSeen": "2026-07-01T09:00:00Z",
+  "lastSeen": "2026-10-16T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S9_1",
+  "name": "Anvil of Fates",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "The next time you would lose a heart, prevent it and make a random ally Golden next turn.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S9_1.webp",
+  "rotations": [
+   "Spell_Seasonal_July_w1",
+   "Spell_Seasonal_July_w2",
+   "Spell_Seasonal_July_w3",
+   "Spell_Seasonal_Dec_w1"
+  ],
+  "months": [
+   "2026-07",
+   "2026-12"
+  ],
+  "firstSeen": "2026-07-01T09:00:00Z",
+  "lastSeen": "2026-12-11T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S9_2",
+  "name": "Unyielding Helmet",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Start Turn: Gain Coins equal to your Shop Tier.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S9_2.webp",
+  "rotations": [
+   "Spell_Seasonal_Dec_w1"
+  ],
+  "months": [
+   "2026-12"
+  ],
+  "firstSeen": "2026-12-01T02:00:00Z",
+  "lastSeen": "2026-12-11T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S9_3",
+  "name": "Crown of Jarl",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Discover a Golden unit of your most common faction.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S9_3.webp",
+  "rotations": [
+   "Spell_Seasonal_June_w1",
+   "Spell_Seasonal_June_w2",
+   "Spell_Seasonal_June_w3",
+   "Spell_Seasonal_June_w4",
+   "Spell_Seasonal_Aug_w1",
+   "Spell_Seasonal_Aug_w2",
+   "Spell_Seasonal_Aug_w3",
+   "Spell_Seasonal_Aug_w4"
+  ],
+  "months": [
+   "2026-06",
+   "2026-08"
+  ],
+  "firstSeen": "2026-06-01T00:00:00Z",
+  "lastSeen": "2026-09-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S9_4",
+  "name": "Granite Aegis",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Give an ally \"Kickstart: Gain Barrier and attack immediately\".",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S9_4.webp",
+  "rotations": [
+   "Spell_Seasonal_July_w4"
+  ],
+  "months": [
+   "2026-07"
+  ],
+  "firstSeen": "2026-07-24T09:00:00Z",
+  "lastSeen": "2026-08-01T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S9_5",
+  "name": "Blasted Barrel",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Equalize DMG and HP of your units to the higher value.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S9_5.webp",
+  "rotations": [
+   "Spell_Seasonal_July_w4",
+   "Spell_Seasonal_Aug_w1",
+   "Spell_Seasonal_Aug_w2",
+   "Spell_Seasonal_Nov_w4"
+  ],
+  "months": [
+   "2026-07",
+   "2026-08",
+   "2026-11"
+  ],
+  "firstSeen": "2026-07-24T09:00:00Z",
+  "lastSeen": "2026-12-01T02:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_S9_6",
+  "name": "Glyph Greataxe",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "End Turn: If you have 2 copies of a unit on the board, give them +4/+4 and a random keyword.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_S9_6.webp",
+  "rotations": [
+   "Spell_Seasonal_July_w2",
+   "Spell_Seasonal_July_w3",
+   "Spell_Seasonal_July_w4",
+   "Spell_Seasonal_Sep_w3",
+   "Spell_Seasonal_Sep_w4"
+  ],
+  "months": [
+   "2026-07",
+   "2026-09"
+  ],
+  "firstSeen": "2026-07-10T09:00:00Z",
+  "lastSeen": "2026-10-01T02:00:00Z"
+ },
+ {
+  "id": "Card_Blessing_Spell",
+  "name": "Blessing Spell",
+  "category": "generated-spell",
+  "rarity": null,
+  "text": null,
+  "textSource": null,
+  "image": null,
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "race": "Aztec",
+  "labels": [
+   "BlessingSpell"
+  ]
+ },
+ {
+  "id": "SA_1",
+  "name": "Augment Spell",
+  "category": "generated-spell",
+  "rarity": null,
+  "text": "Discover a Module to attach to a Gnome.",
+  "textSource": "official-keyword:Augment",
+  "image": null,
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Augment",
+  "race": "Neutral",
+  "labels": [
+   "Spell",
+   "Augment"
+  ]
+ },
+ {
+  "id": "SK_17_2_1_FS",
+  "name": "Erudite Scribe's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": "Give a unit \"Death: Summon a Triggered Doggo and give it +2/+2.\" until next turn.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_2_1_FS.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_2_1",
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_2_1_FS_Gold.webp",
+  "goldenText": "Give a unit \"Death: Summon 2 Triggered Doggos and give them +2/+2.\" until next turn."
+ },
+ {
+  "id": "SK_17_2_2_FS",
+  "name": "Draconic Scribe's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": "Give a unit stats equal to your Shop Tier.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_2_2_FS.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_2_2",
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_2_2_FS_Gold.webp",
+  "goldenText": "Give a unit stats equal to double your Shop Tier."
+ },
+ {
+  "id": "SK_17_2_3_FS",
+  "name": "Archival Scribe's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": "Give a unit \"Death: Summon a Triggered Doggo and give it +1/+1.\" until next turn.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_2_3_FS.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_2_3",
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_2_3_FS_Gold.webp",
+  "goldenText": "Give a unit \"Death: Summon 2 Triggered Doggos and give them +1/+1.\" until next turn."
+ },
+ {
+  "id": "SK_17_2_4_FS",
+  "name": "Bookish Scribe's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": "Give a unit \"Death: Summon a Triggered Doggo.\" until next turn.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_2_4_FS.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_2_4",
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_2_4_FS_Gold.webp",
+  "goldenText": "Give a unit \"Death: Summon 2 Triggered Doggos.\" until next turn."
+ },
+ {
+  "id": "SK_17_2_5_FS",
+  "name": "Scribe's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": "Give a random unit \"Death: Summon a Triggered Doggo.\" until next turn.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_2_5_FS.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_2_5",
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_2_5_FS_Gold.webp",
+  "goldenText": "Give a random unit \"Death: Summon 2 Triggered Doggos.\" until next turn."
+ },
+ {
+  "id": "SK_17_4_1_FS",
+  "name": "Lotus-Cutting Herbalist's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": "Give your units +2 DMG.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_4_1_FS.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_4_1",
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_4_1_FS_Gold.webp",
+  "goldenText": "Give your units +4 DMG."
+ },
+ {
+  "id": "SK_17_4_2_FS",
+  "name": "Everblooming Herbalist's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": "Give your units +3/+3 until next turn.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_4_2_FS.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_4_2",
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_4_2_FS_Gold.webp",
+  "goldenText": "Give your units +6/+6 until next turn."
+ },
+ {
+  "id": "SK_17_4_3_FS",
+  "name": "Vine-Weaving Herbalist's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": "Give 3 random units +3/+3 until next turn.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_4_3_FS.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_4_3",
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_4_3_FS_Gold.webp",
+  "goldenText": "Give 3 random units +6/+6 until next turn."
+ },
+ {
+  "id": "SK_17_4_4_FS",
+  "name": "Sylvan Herbalist's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": "Give 3 random units +2/+2 until next turn.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_4_4_FS.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_4_4",
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_4_4_FS_Gold.webp",
+  "goldenText": "Give 3 random units +4/+4 until next turn."
+ },
+ {
+  "id": "SK_17_4_5_FS",
+  "name": "Herbalist's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": "Give 2 random units +2/+2 until next turn.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_4_5_FS.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_4_5",
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_4_5_FS_Gold.webp",
+  "goldenText": "Give 2 random units +4/+4 until next turn."
+ },
+ {
+  "id": "SK_17_7_1_FS",
+  "name": "Synchronized Magister's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": "Give a unit +3/+3.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_7_1_FS.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_7_1",
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_7_1_FS_Gold.webp",
+  "goldenText": "Give a unit +6/+6."
+ },
+ {
+  "id": "SK_17_7_2_FS",
+  "name": "Arcane Surge",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": "Give a unit +2/+2 until next turn and improve this by +4/+4 everywhere.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_7_2_FS.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_7_2",
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_7_2_FS_Gold.webp",
+  "goldenText": "Give a unit +4/+4 until next turn and improve this by +8/+8 everywhere."
+ },
+ {
+  "id": "SK_17_7_3_FS",
+  "name": "Glyph-Scribe Magister's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": "Give a unit +2/+2.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_7_3_FS.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_7_3",
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_7_3_FS_Gold.webp",
+  "goldenText": "Give a unit +4/+4."
+ },
+ {
+  "id": "SK_17_7_4_FS",
+  "name": "Mentoring Magister's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": "Give a random unit +2/+2.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_7_4_FS.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_7_4",
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_7_4_FS_Gold.webp",
+  "goldenText": "Give a random unit +4/+4."
+ },
+ {
+  "id": "SK_17_7_5_FS",
+  "name": "Magister's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": "Give a random unit +1/+1.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_7_5_FS.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_7_5",
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_7_5_FS_Gold.webp",
+  "goldenText": "Give a random unit +2/+2."
+ },
+ {
+  "id": "SK_17_11_1_FS",
+  "name": "Illuminated Conjurer's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": "Get a different Arcanist unit.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_11_1_FS.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_11_1",
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_11_1_FS_Gold.webp",
+  "goldenText": "Get 2 different Arcanist units."
+ },
+ {
+  "id": "SK_17_11_2_FS",
+  "name": "Squeezing Conjurer's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": "Choose a unit. Refresh the Shop, including 2 units of its faction.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_11_2_FS.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_11_2",
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_11_2_FS_Gold.webp",
+  "goldenText": "Choose a unit. Refresh the Shop, including 3 units of its faction."
+ },
+ {
+  "id": "SK_17_11_3_FS",
+  "name": "Whirling Conjurer's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": "Get a different Focus Spell.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_11_3_FS.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_11_3",
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_11_3_FS_Gold.webp",
+  "goldenText": "Get 2 different Focus Spells."
+ },
+ {
+  "id": "SK_17_11_4_FS",
+  "name": "Grimoire Conjurer's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": "Get a Tier 1-3 Arcanist unit.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_11_4_FS.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_11_4",
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_11_4_FS_Gold.webp",
+  "goldenText": "Get 2 Tier 1-3 Arcanist units."
+ },
+ {
+  "id": "SK_17_11_5_FS",
+  "name": "Conjurer's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": "Get a Tier 1-3 unit.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_11_5_FS.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_11_5",
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_11_5_FS_Gold.webp",
+  "goldenText": "Get 2 Tier 1-3 units."
+ },
+ {
+  "id": "SK_17_14_1_FS",
+  "name": "Relentless Spellwhip's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": "Give your units +5/+5 until next turn. If they survive combat, give it to them permanently.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_14_1_FS.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_14_1",
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_14_1_FS_Gold.webp",
+  "goldenText": "Give your units +10/+10 until next turn. If they survive combat, give it to them permanently."
+ },
+ {
+  "id": "SK_17_14_2_FS",
+  "name": "Ascending Spellwhip's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": "Choose an Arcanist. It absorbs the strongest unit in the Shop.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_14_2_FS.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_14_2",
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_14_2_FS_Gold.webp",
+  "goldenText": "Choose an Arcanist. It absorbs the 2 strongest units in the Shop."
+ },
+ {
+  "id": "SK_17_14_3_FS",
+  "name": "Spellwhip Charmer's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": "Give your units +5/+5 until next turn.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_14_3_FS.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_14_3",
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_14_3_FS_Gold.webp",
+  "goldenText": "Give your units +10/+10 until next turn."
+ },
+ {
+  "id": "SK_17_14_4_FS",
+  "name": "Braided Spellwhip's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": "Give 3 random units +5/+5 until next turn.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_14_4_FS.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_14_4",
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_14_4_FS_Gold.webp",
+  "goldenText": "Give 3 random units +10/+10 until next turn."
+ },
+ {
+  "id": "SK_17_14_5_FS",
+  "name": "Spellwhip's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": "Give a random unit +5/+5 until next turn.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_14_5_FS.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_14_5",
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_14_5_FS_Gold.webp",
+  "goldenText": "Give a random unit +10/+10 until next turn."
+ },
+ {
+  "id": "SK_17_15_2_FS",
+  "name": "Talos's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": "Give a unit Piercing until next turn.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_15_2_FS.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_15_2",
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_15_2_FS_Gold.webp",
+  "goldenText": "Give a unit Piercing until next turn."
+ },
+ {
+  "id": "SK_17_15_3_FS",
+  "name": "Ominous Talos's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": "Give a unit Piercing and +10 DMG until next turn.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_15_3_FS.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_15_3",
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_15_3_FS_Gold.webp",
+  "goldenText": "Give a unit Piercing and +20 DMG until next turn."
+ },
+ {
+  "id": "SK_17_15_4_FS",
+  "name": "Monolithic Talos's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": "Give a unit +20 HP and Mend until next turn.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_15_4_FS.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_15_4",
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_15_4_FS_Gold.webp",
+  "goldenText": "Give a unit +40 HP and Mend until next turn."
+ },
+ {
+  "id": "SK_17_15_5_FS",
+  "name": "Attack-Mode Talos's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": "Give a unit Multistrike until next turn.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_15_5_FS.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_15_5",
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_15_5_FS_Gold.webp",
+  "goldenText": "Give a unit Multistrike until next turn."
+ },
+ {
+  "id": "SK_17_15_6_FS",
+  "name": "Titanic Talos's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": "Give a unit Piercing and \"Kickstart: Double my DMG\" until next turn.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_15_6_FS.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_15_6",
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_15_6_FS_Gold.webp",
+  "goldenText": "Give a unit Piercing and \"Kickstart: Triple my DMG\" until next turn."
+ },
+ {
+  "id": "SK_17_20_1_FS",
+  "name": "Zephyr's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": "Give your units \"Kickstart: Gain +2/+2\" until next turn.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_20_1_FS.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_20_1",
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_20_1_FS_Gold.webp",
+  "goldenText": "Give your units \"Kickstart: Gain +4/+4\" until next turn."
+ },
+ {
+  "id": "SK_17_20_2_FS",
+  "name": "Zephyr Handler's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": "Give your units \"Kickstart: Gain +2/+2\" until next turn.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_20_2_FS.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_20_2",
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_20_2_FS_Gold.webp",
+  "goldenText": "Give your units \"Kickstart: Gain +4/+4\" until next turn."
+ },
+ {
+  "id": "SK_17_20_3_FS",
+  "name": "Feather-Storm Zephyr's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": "Give your units \"Kickstart: Gain +2/+2\" until next turn.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_20_3_FS.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_20_3",
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_20_3_FS_Gold.webp",
+  "goldenText": "Give your units \"Kickstart: Gain +4/+4\" until next turn."
+ },
+ {
+  "id": "SK_17_20_4_FS",
+  "name": "Starbound Zephyr's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": "Give a unit +12/+12. Repeat for each Focus Spell you cast this turn. (Cast: 0)",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_20_4_FS.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_20_4",
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_20_4_FS_Gold.webp",
+  "goldenText": "Give a unit +24/+24. Repeat for each Focus Spell you cast this turn. (Cast: 0)"
+ },
+ {
+  "id": "SK_17_20_5_FS",
+  "name": "Astral Zephyr's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": "Give an Arcanist +10/+10 and \"Kickstart: Summon an exact copy of me\" until next turn.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_20_5_FS.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_20_5",
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_20_5_FS_Gold.webp",
+  "goldenText": "Give an Arcanist +20/+20 and \"Kickstart: Summon 2 exact copies of me\" until next turn."
+ },
+ {
+  "id": "Spell_Augment",
+  "name": "Augment Spell",
+  "category": "generated-spell",
+  "rarity": null,
+  "text": "Discover a Module to attach to a Gnome.",
+  "textSource": "official-keyword:Augment",
+  "image": "/img/items/Spell_Augment.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Augment",
+  "imageGold": "/img/items/Spell_Augment_Gold.webp"
+ },
+ {
+  "id": "Spell_Brew",
+  "name": "Brew",
+  "category": "generated-spell",
+  "rarity": null,
+  "text": "Give a unit +1/+1.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Spell_Brew.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Cheers",
+  "race": "Neutral"
+ },
+ {
+  "id": "Spell_Brew_Splash",
+  "name": "Splash-Brew",
+  "category": "generated-spell",
+  "rarity": null,
+  "text": "Give an ally a Brew that splashes twice.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Spell_Brew_Splash.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Cheers",
+  "race": "Neutral"
+ },
+ {
+  "id": "Spell_MegaModAugment",
+  "name": "Mega-Augment Spell",
+  "category": "generated-spell",
+  "rarity": null,
+  "text": "Discover a MegaMod to attach to a Gnome.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Spell_MegaModAugment.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "MegaMods",
+  "imageGold": "/img/items/Spell_MegaModAugment_Gold.webp"
+ },
+ {
+  "id": "Spell_Offering",
+  "name": "Offering Spell",
+  "category": "generated-spell",
+  "rarity": null,
+  "text": "Reduce a unit's Ritual by 1.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Spell_Offering.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Sacrifice",
+  "race": "Aztec"
+ },
+ {
+  "id": "Spell_Recall",
+  "name": "Recall",
+  "category": "generated-spell",
+  "rarity": null,
+  "text": "Return an Elf to your hand.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Spell_Recall.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "race": "Neutral",
+  "imageGold": "/img/items/Spell_Recall_Gold.webp"
+ },
+ {
+  "id": "Spell_Relic_SK_1_2",
+  "name": "Breathstealer Spell",
+  "category": "relic-spell",
+  "rarity": null,
+  "text": "Give Overwhelm to your strongest unit.",
+  "textSource": "official relic text (Relic_SK_1_2)",
+  "image": null,
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedRelic": "Relic_SK_1_2",
+  "tier": 4,
+  "race": "Neutral"
+ },
+ {
+  "id": "Spell_Relic_SK_2_4",
+  "name": "Leaf Striders Spell",
+  "category": "relic-spell",
+  "rarity": null,
+  "text": "Give the stats of your weakest unit to 2 random units.",
+  "textSource": "official relic text (Relic_SK_2_4)",
+  "image": null,
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedRelic": "Relic_SK_2_4"
+ },
+ {
+  "id": "Spell_Relic_SK_4_8",
+  "name": "Makeshift Spork Spell",
+  "category": "relic-spell",
+  "rarity": null,
+  "text": "Reduce the cost to upgrade the Shop by 1 for each ally that died last combat. (Died: 0)",
+  "textSource": "official relic text (Relic_SK_4_8)",
+  "image": null,
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedRelic": "Relic_SK_4_8",
+  "tier": 2,
+  "race": "Neutral"
+ },
+ {
+  "id": "Spell_Relic_SK_9_4",
+  "name": "Plunderer's Lens Spell",
+  "category": "relic-spell",
+  "rarity": null,
+  "text": "Give an ally Taunt, Rage and +3/+3.",
+  "textSource": "official relic text (Relic_SK_9_4)",
+  "image": null,
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedRelic": "Relic_SK_9_4",
+  "tier": 3,
+  "race": "Neutral"
+ },
+ {
+  "id": "Spell_Toggle_Link",
+  "name": "Link Spell",
+  "category": "generated-spell",
+  "rarity": null,
+  "text": "Choose a unit and give it Link. If it already has Link, remove it.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Spell_Toggle_Link.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Link",
+  "race": "Neutral",
+  "labels": [
+   "KeyWordSpell"
+  ]
+ },
+ {
+  "id": "Comsumable_Gold_Coin",
+  "name": "Coin Spell",
+  "category": "generated-spell",
+  "rarity": null,
+  "text": null,
+  "textSource": null,
+  "image": null,
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "alsoInItems": true
+ },
+ {
+  "id": "Comsumable_Discover",
+  "name": "Triple Reward",
+  "category": "generated-spell",
+  "rarity": null,
+  "text": "Discover a unit of your current Shop Tier +1.",
+  "textSource": "official Beginner Guide (Merging Units): deploying a golden unit creates a Discover spell of your current shop tier +1; hero Rorik Goldvein's text calls that reward a Triple Reward",
+  "image": null,
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "alsoInItems": true,
+  "variants": [
+   "Comsumable_Discover_Tier_4",
+   "Comsumable_Golden_Discover"
+  ],
+  "textSourceUrl": "https://wiki.arcanerush.geargames.com/guide/beginner"
+ },
+ {
+  "id": "Give_Keyword_Barrier",
+  "name": "Barrier Spell",
+  "category": "keyword-spell",
+  "rarity": null,
+  "text": null,
+  "textSource": null,
+  "image": null,
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "alsoInItems": true,
+  "relatedKeyword": "Barrier",
+  "keywordText": "The first time this unit takes damage, ignore it.",
+  "race": "Neutral",
+  "labels": [
+   "KeyWordSpell"
+  ]
+ },
+ {
+  "id": "Give_Keyword_Cleave",
+  "name": "Cleave Spell",
+  "category": "keyword-spell",
+  "rarity": null,
+  "text": null,
+  "textSource": null,
+  "image": null,
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "alsoInItems": true,
+  "relatedKeyword": "Cleave",
+  "keywordText": "This unit also deals damage to enemies adjacent to the target.",
+  "race": "Neutral",
+  "labels": [
+   "KeyWordSpell"
+  ]
+ },
+ {
+  "id": "Give_Keyword_Flying",
+  "name": "Flying Spell",
+  "category": "keyword-spell",
+  "rarity": null,
+  "text": null,
+  "textSource": null,
+  "image": null,
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "alsoInItems": true,
+  "relatedKeyword": "Flying",
+  "keywordText": "This unit targets enemies in the back row (if possible).",
+  "race": "Neutral",
+  "labels": [
+   "KeyWordSpell"
+  ]
+ },
+ {
+  "id": "Give_Keyword_Multistrike",
+  "name": "Multistrike Spell",
+  "category": "keyword-spell",
+  "rarity": null,
+  "text": null,
+  "textSource": null,
+  "image": null,
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "alsoInItems": true,
+  "relatedKeyword": "Multistrike",
+  "keywordText": "This unit attacks twice.",
+  "race": "Neutral",
+  "labels": [
+   "KeyWordSpell"
+  ]
+ },
+ {
+  "id": "Give_Keyword_Overwhelm",
+  "name": "Overwhelm Spell",
+  "category": "keyword-spell",
+  "rarity": null,
+  "text": null,
+  "textSource": null,
+  "image": null,
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "alsoInItems": true,
+  "relatedKeyword": "Overwhelm",
+  "keywordText": "This unit deals excess damage to a random enemy.",
+  "race": "Neutral",
+  "labels": [
+   "KeyWordSpell"
+  ]
+ },
+ {
+  "id": "Give_Keyword_Revive",
+  "name": "Revive Spell",
+  "category": "keyword-spell",
+  "rarity": null,
+  "text": null,
+  "textSource": null,
+  "image": null,
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "alsoInItems": true,
+  "relatedKeyword": "Revive",
+  "keywordText": "Resurrects with 1 HP the first time it dies.",
+  "race": "Neutral",
+  "labels": [
+   "KeyWordSpell"
+  ]
+ },
+ {
+  "id": "Give_Keyword_Stealth",
+  "name": "Stealth Spell",
+  "category": "keyword-spell",
+  "rarity": null,
+  "text": null,
+  "textSource": null,
+  "image": null,
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "alsoInItems": true,
+  "relatedKeyword": "Stealth",
+  "keywordText": "I cannot be targeted until after I attack.",
+  "race": "Neutral",
+  "labels": [
+   "KeyWordSpell"
+  ]
+ },
+ {
+  "id": "Give_Keyword_Taunt",
+  "name": "Taunt Spell",
+  "category": "keyword-spell",
+  "rarity": null,
+  "text": "Give a unit Taunt. If it already has Taunt, remove it.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Give_Keyword_Taunt.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "alsoInItems": true,
+  "relatedKeyword": "Taunt",
+  "keywordText": "This unit provokes enemies into attacking it first.",
+  "race": "Neutral",
+  "labels": [
+   "KeyWordSpell"
+  ]
+ }
+]

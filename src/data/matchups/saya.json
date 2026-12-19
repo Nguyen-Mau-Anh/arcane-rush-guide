@@ -1,0 +1,425 @@
+{
+  "dealer": "saya",
+  "asOfSeason": "Season 9 (December 2026, Relic_Seasonal_Dec / Spell_Seasonal_Dec_w1)",
+  "notes": "Scores are from Saya's side (+ = Saya favored) at equal skill and similar tempo, judged against each opponent's main engines. Saya's core assumed here: Summon Storm (Waylayer Lotus, Straw Hat Outcast, Purr-fect Phantom into Shuriken Savant, Saya's Fist, Nightclaw Posse, Iron-Grip Ambushido) and the Twinblade hand carry (Kunoichi Twinblade in hand, copied by Scarlet Ruse and Kabukingpin). Several 'tech' cards are alternative versions of the same unit slot (Straw Hat Ronin shares the Straw Hat slot with Straw Hat Outcast; Tekko Master shares the Tekko slot with Tekko Reaper and Drop-Set Tekko; Tempest Oni-chan shares the Oni-chan slot with Sensei/Mentor Oni-chan). You equip one version per slot before the run, so treat those as loadout choices, not mid-run swaps. In-combat gains are temporary unless the card says 'permanently'.",
+  "vs": [
+    {
+      "opponent": "thunk",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Thunk scales on attack count. Uruk Captain gives the Orcs in its row Multistrike and Rage, Tyrranical Tul'Rag gives all allies +12/+4 per Orc attack (combat only), Taskmaster Tul'Rag pays +7/+4 to Orcs per attack at End Turn, and Whetstone Armsbearer stacks permanent Orc stats from Tier 2. Saya scales on summon count, and Thunk has nothing that stops a summon: no Capture of enemy units, no Flying, no row swap. Its reach is Overwhelm spill (the Axers, Overwhelming Kaz) and Farshot pings on the lowest-HP enemy. Those pings and the Multistrike swings mostly kill 1-HP Waylayer Lotus and Straw Hat Outcast bodies, whose Death abilities summon Ambush Ninjas, and every summon pays Shuriken Savant (+6/+6 to allies permanently). Thunk is ahead in Group rounds 1-3 (Armsbearer at T2, Captain at T3) before Saya's Tier 4 spike. Late, both bank permanent stats (Armsbearer and Taskmaster against Savant, Posse and Iron-Grip), so it is even at similar tempo.",
+      "howToWin": [
+        "Limit the early bleed: She-nobi Elite (Play and Ambush: your units +3/+3) and Waylayer Lotus on turns 2-3, plus Tiger Claw for the Tier 3 and 4 upgrades, so Armsbearer's early lead costs as few Group points as possible.",
+        "Make Shuriken Savant your first Tier 4 buy and fight with 4+ summons (Lotus's Kickstart and Death, Straw Hat Outcast, Purr-fect Phantom from hand). Each summon gives +6/+6 permanently to your allies. That outgrows Tyrranical Tul'Rag's +12/+4, which lasts only for that combat.",
+        "Let Farshot's 'enemy with the lowest HP' pings hit your 1-HP Death summoners. They die into a summon, which is better than losing a payoff.",
+        "For the Final Stage add Nightclaw Posse (End Turn: +8/+8 to your units per Ninja summoned last combat) to keep pace with Taskmaster Tul'Rag and Armsbearer rebuys."
+      ],
+      "positioning": "Kabukingpin (Taunt) in the front row soaks Two-Time Kaz and the Captain row's Multistrike swings, and its Death summons a copy from hand. Put Shuriken Savant and Iron-Grip in back slots that are NOT in the Taunt unit's column. Overwhelm spill lands on a random enemy anyway, so position for the normal swings. Keep one slot free at combat start for Waylayer Lotus's Kickstart summon and Purr-fect Phantom.",
+      "threats": ["Two-Time Kaz", "Tyrranical Tul'Rag", "Uruk Captain", "Whetstone Armsbearer", "Taskmaster Tul'Rag", "Overwhelming Kaz", "Raging Axer", "Double-Nocked Farshot", "Mad Monk Morgaz"],
+      "tech": ["Shuriken Savant", "Kabukingpin", "Nightclaw Posse", "Iron-Grip Ambushido", "She-nobi Elite", "Yaguchi Oota", "Tiger Claw"]
+    },
+    {
+      "opponent": "roni",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Roni scales in the Recruit Phase (Unifying Swordmaster triggers every Combo, Faelan Twinspell gets +7/+5 permanently per Combo, Recurring Archivist gives allies +6/+4 per Combo at End Turn). Saya scales in combat. Neither engine can stop the other directly. Roni has one card aimed at Saya: Quickshot Archer (Ranged 7/2: 'When an enemy unit is summoned, I attack it immediately. (5 left!)'). It shoots Ambush entries before they swing, which costs Iron-Grip its 'when a Ninja attacks' triggers. Shuriken Savant and Nightclaw Posse still count the summon. Aeris Stormsplitter (Combo: Cleave until next turn) and Sharpshooter Aeris's chase attacks reach Stealth units, because Stealth does not stop Cleave splash. In return, Roni's Barriers (Oakheart Warden, Peak Caedrel, Faelan's Barrier) fall to Saya's ability damage, and the 2-HP Archers die to small pings. Both decks are slow before Tier 4; Windstrike Grandmaster is Roni's only real early pressure.",
+      "howToWin": [
+        "Open each fight with cheap summons (Waylayer Lotus, Straw Hat Outcast) so Quickshot Archer spends its 5 charges before Tekko Master or the Twinblade copies enter.",
+        "If you equipped Straw Hat Ronin in the Straw Hat slot, it answers Archer cleanly: 'Ambush and Death: Deal 2 DMG to all enemies'. If Archer shoots Ronin, Ronin's Death still deals 2 to Archer (2 HP before Roni's buffs), and it pops every Roni Barrier at once.",
+        "Prioritize the payoffs that count summons, not swings: Shuriken Savant and Nightclaw Posse still pay when Archer kills the summoned Ninja.",
+        "Roni peaks late from permanent Combo stats, so don't fall behind on permanent gains in the Final Stage. Posse's End Turn buff is permanent, while Leaping or Mentor Oni-chan buffs only last that combat."
+      ],
+      "positioning": "Aeris Stormsplitter's Cleave hits the target's row neighbours, so don't line up Savant, Iron-Grip and Saya's Fist side by side in one row; put a Death summoner between them. Archer is Ranged, so it takes no return damage when it shoots your summons. Kill it with ability damage or by attacking it directly. Rin Shadowstrike's carry goes in slot 6.",
+      "threats": ["Quickshot Archer", "Aeris Stormsplitter", "Sharpshooter Aeris", "Faelan Twinspell", "Unifying Swordmaster", "Recurring Archivist", "Windstrike Grandmaster", "Oakheart Warden"],
+      "tech": ["Straw Hat Ronin", "Tekko Master", "Shuriken Savant", "Nightclaw Posse", "Kenshin Oniblade", "Waylayer Lotus"]
+    },
+    {
+      "opponent": "jingle_jack",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "A neutral-heavy board carries the cleanest anti-Saya tools in the neutral pool. Getova Here ('Kickstart: Enemy units swap rows') pushes Shuriken Savant, Iron-Grip and Saya's Fist into the front row. Vengeful Shakka ('Kickstart: Steal Taunt from all enemy units') takes the printed Taunt of Kabukingpin and Nightclaw Posse. Deadly Joke destroys whatever kills it. But the neutral payoffs are fragile Tier 5s (Double-Trouble Bjorn 12/4, Shay Everlight and Shay the Warden 9/2). Neutral Barrier walls (Honest Fellow, Shay the Warden's Barrier on Taunt units) fall to one ability ping each. Saya's summon payoffs bank permanent stats even in lost fights, so one tech-heavy win does not stop the snowball. Both steal effects are Kickstart-only: anything that gains Taunt or enters later is untouched.",
+      "howToWin": [
+        "Vengeful Shakka steals Taunt only at Kickstart. Taunt given later still works: Lady Snowshade ('When you summon a unit in combat, give it +3/+1 and Taunt') and Tempest Oni-chan give Taunt to each Ninja summoned during the fight.",
+        "Expect Getova Here from Tier 3. Taunt ignores back-row shielding, so any Taunt unit you have still draws the attacks after the rows swap, as long as its Taunt wasn't stolen.",
+        "Pop the Barrier walls with ability damage: Straw Hat Ronin's 2 DMG to all enemies if equipped, or Tekko Master's split DMG. The 9/2 Shays die to the next hit.",
+        "Keep the carry in hand (Twinblade line). Deadly Joke can only destroy a unit that kills it, and the original Kunoichi Twinblade never leaves your hand when Scarlet Ruse or Kabukingpin copy it."
+      ],
+      "positioning": "Think in columns, not rows: with Getova Here in the lobby, pair each back-row payoff with a sturdy unit in its column (Nightclaw Posse 5/8, Sensei Oni-chan 3/8) so a row swap still leaves a body covering it. Leave a slot open for Purr-fect Phantom and Waylayer Lotus's Kickstart summon.",
+      "threats": ["Getova Here", "Vengeful Shakka", "Deadly Joke", "Well-Balanced Joke", "Double-Trouble Bjorn", "Sovereign Shakka", "Shay the Warden"],
+      "tech": ["Lady Snowshade", "Tempest Oni-chan", "Straw Hat Ronin", "Tekko Master", "Kunoichi Twinblade", "Scarlet Ruse", "Nightclaw Posse"]
+    },
+    {
+      "opponent": "barmund",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "Barmund's engine runs almost entirely in the Recruit Phase: Brews into Cheers, Cheerer's Union (+5/+5 to your units per Cheers), Toastmaster Thorim playing Brews twice, and Grand Vaultkeeper and Gunnar Copperhammer handing out End Turn Brews. In combat its only disruption is Overwhelm spill from AWOL Warcrier and Dromlim Smash. It has no Capture, Flying, Cleave or row swap to reach Saya's back-row payoffs, so Shuriken Savant, Iron-Grip and Saya's Fist bank their permanent stats every fight. Barmund defends with Taunt and Barrier walls (Grand Vaultkeeper's Taunt, Ruffled Rock Bouncer's Barrier, Skab's Shield). Barrier blocks only the first damage, and Saya's self-replacing summons keep swinging into the Taunts. Saya's payoffs come online at Tier 4 (turns 6-7), the same window as Barmund's Unions, and Barmund still needs Tier 5 Toastmaster and Brew-Mammy Boima to peak. A golden Cheerer's Union can still out-scale Saya in a long Final Stage.",
+      "howToWin": [
+        "Use the Tier 4 window. Savant plus Iron-Grip win turns 6-8 while Barmund is still assembling Brew fuel and Toastmaster.",
+        "Build only permanent payoffs (Savant, Nightclaw Posse, Iron-Grip 'give allies +4/+4 permanently'). Barmund's scaling has no cap, so combat-only buffs fall behind by the Final Stage.",
+        "Iron-Grip pays on every Ninja attack, even when the swing bounces off a Barrier or a Taunt wall, so swinging into Vaultkeeper walls still grows your board.",
+        "If you equipped Straw Hat Ronin, its Ambush and Death (2 DMG to all enemies) strip every Barrier on a Rock Bouncer or Skab wall at once.",
+        "Overwhelm spill ignores Stealth, so protect the carry with HP (Shinobro Alliance gives your units in hand and on board +2/+2 permanently) rather than with Stealth alone."
+      ],
+      "positioning": "Overwhelm spill hits a random enemy, so position for the normal swings: Kabukingpin or Nightclaw Posse (Taunt) in front, Savant and Iron-Grip in the back row, and one slot free for the Kickstart summons.",
+      "threats": ["Cheerer's Union", "Toastmaster Thorim", "AWOL Warcrier", "Dromlim Smash", "Grand Vaultkeeper", "Brew-Mammy Boima", "Ruffled Rock Bouncer"],
+      "tech": ["Shuriken Savant", "Iron-Grip Ambushido", "Nightclaw Posse", "Straw Hat Ronin", "Shinobro Alliance", "Tiger Claw"]
+    },
+    {
+      "opponent": "gorm",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Gorm's Kickstart Frostbite wave (Battle-scarred and Eager Mountaineer, Tucked Yeti Chonker, Hailwing Zenith, Giant Jurgen) can only hit units already on the board. Saya's Death-summoned Ninjas (Straw Hat Outcast, Waylayer Lotus's Death half, Kabukingpin's copy) enter later and dodge it. Gorm has no Flying. Its reach is Cleave (Cael Splitshot, Rampaging Yeti on the Rocks after a Survive) and Frostbite-linked ability damage (Surging Yeti Huckster, Hailwing Stormer), which ignores Stealth. Gorm's edge is its Survive engine: Survive fires 'when you survive an attack (either you attack an enemy or an enemy attacks you)'. Cold as Ice Queen (Barrier, Taunt, triggers another ally's Survive) and the Barrier Rhinos are built to absorb exactly the small swings Saya produces (3/1 Ambushers, 2/1 Purr-fect Phantom). Each swing they survive pays Rhino Ravager, Riderless Rhino or Peerless Protector. Gorm's payoff units are fragile back-row bodies too (Volley Yeti Huckster 8/4, Glacial Gains: Warcry 4/6). Both are mid-to-late snowballs.",
+      "howToWin": [
+        "Count on the post-Kickstart summons: Straw Hat Outcast, Waylayer Lotus's Death and Kabukingpin's copy can't be Kickstart Frostbite targets.",
+        "Let a 1-HP decoy take Giant Jurgen's Frostbite ('Kickstart: Apply Frostbite to the lowest HP enemy'). A Straw Hat or Waylayer on the board soaks it instead of Shuriken Savant.",
+        "Don't expect small Ninja swings to kill Barrier/Taunt Yetis, since each survived swing feeds Survive. Win on banked stats instead: Savant and Nightclaw Posse pay per summon, and Iron-Grip pays per attack even when it bounces.",
+        "Ability damage is not an attack, so by the keyword's wording it doesn't trigger Survive. Straw Hat Ronin (2 DMG to all enemies, if equipped) pops Cold as Ice Queen's and the Rhinos' Barriers, and Tekko Master's split DMG can finish Volley Yeti Huckster (8/4) before its Attack half fires."
+      ],
+      "positioning": "Cleave hits the target's row neighbours, so don't put Savant, Iron-Grip and Saya's Fist side by side in one row against Cael Splitshot or Rampaging Yeti. Put 1-HP decoys in the front to absorb lowest-HP Frostbite. Rin Shadowstrike's Stealth in slot 6 doesn't stop Cleave splash or Surging Yeti Huckster pings, so give the carry HP.",
+      "threats": ["Volley Yeti Huckster", "Rhino Ravager", "Cold as Ice Queen", "Glacial Gains: Warcry", "Hailwing Zenith", "Tucked Yeti Chonker", "Cael Splitshot", "Rampaging Yeti on the Rocks", "Surging Yeti Huckster", "Giant Jurgen"],
+      "tech": ["Straw Hat Outcast", "Kabukingpin", "Waylayer Lotus", "Tekko Master", "Straw Hat Ronin", "Nightclaw Posse", "Shuriken Savant"]
+    },
+    {
+      "opponent": "tuck",
+      "score": -1,
+      "verdict": "Unfavored",
+      "why": "Saya's swarm of small, constantly dying Ninjas is exactly what Tuck's Bounty line feeds on. Bounty means 'this unit drops a Treasure upon death'. Ruthless Bounty Hunter (Taunt: 'Before I am attacked, set a Bounty on my attacker') marks every Ninja that is forced into it, and Cursed Bounty Board, Seeker Lockbeak and Cthul-Boo Leviathan add more marks. Zahara Deadshot deals its DMG to all Bountied enemies on Attack and on Death. Tubular Turncoat turns each Treasure gained in combat into an opened Baewatch Treasure, and Sun-Kissed Seraphine gives +4/+4 permanently per Treasure opened in combat. Ability damage ignores Stealth, and Seismic Titan splits its DMG across the enemy back row, where Savant (8/4) and Iron-Grip (5/4) sit. Saya's edges: Tuck peaks at Tier 5, one tier after Saya's Tier 4 spike, and its engine units have low HP (Admiral Booty Bill 4/7, Tubular Turncoat 6/4, Titans 9/3).",
+      "howToWin": [
+        "Win the timing race: She-nobi Elite and Waylayer Lotus take Group points early (Tuck is weak at Tiers 1-3 too), then Savant and Iron-Grip at Tier 4 before Tuck's Tier 5 Plunder or Baewatch core is online.",
+        "Against a Bounty board, lean on the Twinblade hand carry: a few huge copies (Scarlet Ruse and Kabukingpin copy Kunoichi Twinblade from hand) give Ruthless Bounty Hunter and Zahara fewer bodies to mark and convert.",
+        "Kill the low-HP engine with ability damage if you run it: Tekko Master's split DMG or Straw Hat Ronin's 2 DMG to all enemies can finish Tubular Turncoat (6/4) and Titans (9/3) after any chip damage.",
+        "Nightclaw Posse's End Turn stats are banked in the Recruit Phase, so Zahara Deadshot clearing your swarm in combat doesn't take them back."
+      ],
+      "positioning": "The back row isn't safe from Seismic Titan's back-row split, so give the back-row payoffs HP (Shinobro Alliance, Posse) rather than relying on Stealth. Kickstart Bounties can only land on units on the board at combat start, so keep cheap Death summoners there and the carry in hand.",
+      "threats": ["Ruthless Bounty Hunter", "Zahara Deadshot", "Tubular Turncoat", "Sun-Kissed Seraphine", "Seismic Titan", "Cursed Bounty Board", "Seeker Lockbeak", "Admiral Booty Bill"],
+      "tech": ["Shuriken Savant", "Iron-Grip Ambushido", "Kunoichi Twinblade", "Scarlet Ruse", "Tekko Master", "She-nobi Elite", "Nightclaw Posse"]
+    },
+    {
+      "opponent": "brimlet",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Brimlet's permanent engine (Mild Gorgon Zola: +6/+6 to your units per discard, plus Balrock the Fallen's End Turn discards) runs in the Recruit Phase, and its real payoffs are all Tier 5 (turns 7-8+), so Saya's Tier 4 spike arrives first. But Brimlet has the Kickstart removal Saya fears most: Terrorizer Lucifair ('Destroy your weakest ally to destroy a random enemy') and Calculated Lucifair ('Transform an enemy into a Sturdy Mimic with the same stats and keywords'). Either can delete a Savant or Saya's Fist that is on the board at combat start. Cleaving Cerberus and Eternal Wrath give Cleave, and Cleave splash ignores Stealth. Brimlet's combat-discard burst (Ankle-Breaker Bullish summoning itself, MVP Lucifair) is temporary and needs free slots of its own. Even.",
+      "howToWin": [
+        "Keep the engine's value in hand where Kickstart removal can't reach it. In the Twinblade line, the original Kunoichi Twinblade stays in hand while Scarlet Ruse and Kabukingpin put copies on the board.",
+        "Run redundant summon payoffs (Shuriken Savant plus Saya's Fist plus Nightclaw Posse), so one Lucifair hit on Savant doesn't stop the fight's scaling.",
+        "Get ahead before Tier 5: She-nobi Elite and Waylayer Lotus early, Savant at Tier 4. Brimlet's Gorgon Zola and Lucifair payoffs are all Tier 5.",
+        "Maestro Soulflame is Brimlet's Taunt front. Let cheap summons trade into it, and keep Iron-Grip paying on each of those swings."
+      ],
+      "positioning": "Lucifair picks a random enemy, so more cheap Death summoners on the board at combat start means a lower chance the destroy lands on a payoff. Against Cleaving Cerberus, don't line up Savant, Iron-Grip and Fist next to each other in one row. Leave a free slot for Purr-fect Phantom and Lotus.",
+      "threats": ["Terrorizer Lucifair", "Calculated Lucifair", "Cleaving Cerberus", "Eternal Wrath", "Mild Gorgon Zola", "MVP Lucifair", "Ankle-Breaker Bullish", "Maestro Soulflame"],
+      "tech": ["Kunoichi Twinblade", "Scarlet Ruse", "Kabukingpin", "Nightclaw Posse", "Saya's Fist", "Shuriken Savant", "Tiger Claw"]
+    },
+    {
+      "opponent": "mimi",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "Mimi has almost no reach into Saya's back row. Its pool has no Flying, Cleave or Overwhelm, and its damage is Scuttler Death shots (Scuttler: Assault Mode: 'Death: Deal my DMG to an enemy') and Wham-Bam MegaMod. Its big combat buffs (Bro Over 9000: +4/+4 per Module on each unit; Ho-Ho-Bro 9000) are Kickstart spikes that last only that combat. Its permanent payoffs (Wrenching Outmaneuver 6/5, Watts the Freak 6/2, Junkyard Assembly) are Ongoing units that must stay alive on the board. Both decks are slow until Tier 4, but Saya's summon payoffs bank permanent stats even in lost fights. One caution: Mimi's Linked swarm pays Watts the Freak +3/+3 permanently per Linked death, so Saya damage that only kills tokens feeds it.",
+      "howToWin": [
+        "Bank permanent stats (Savant, Posse, Iron-Grip) so your board outgrows Bro Over 9000's one-combat Kickstart spike over the Final Stage.",
+        "Kill the payoffs, not the tokens: Tekko Master's split DMG can finish Watts the Freak (6/2). Don't build around Straw Hat Ronin's AoE here, because every Linked token it kills gives Mimi's Gnomes +3/+3 permanently through Watts.",
+        "Mimi's Death swarm (Timely Deliverer: +2/+2 per Gnome ally, repeated, on death) scales with its own board width, and your board can't block its summons. Just win the stat race with Savant and Posse."
+      ],
+      "positioning": "Standard Saya layout is safe: Taunt front (Kabukingpin or Nightclaw Posse), Savant and Iron-Grip back, one slot open for the Kickstart summons. Mimi's Death shots pick random enemies, so cheap Death summoners on the board soak them.",
+      "threats": ["Bro Over 9000", "Ho-Ho-Bro 9000", "Watts the Freak", "Wrenching Outmaneuver", "Timely Deliverer", "Scuttler: Assault Mode", "Aegis Wall-o-matic"],
+      "tech": ["Shuriken Savant", "Nightclaw Posse", "Iron-Grip Ambushido", "Tekko Master", "Saya's Fist"]
+    },
+    {
+      "opponent": "xochi",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "Xochi's early bodies are small (2/3 to 4/3) and its finishers grow over turns. Crimson Tonalli gives +10/+10 per unit sacrificed this game and is weak before about 5 sacrifices, while Playday Oracle and the Paragons are Tier 5. So Saya's Tier 4 summon spike lands first. Its engine units sit in the back row (Floating Ghost Stepper 2/3, Sacrificial Chalchi, Playday Oracle), where Saya's ability damage can reach. Xochi's one tool against a wide board is Blood Bond. Huitzilopochtli Paragon Blood-Bonds an enemy at Kickstart and on each Attack, and on Death deals its DMG to every Blood-Bonded enemy. Damage to a Bonded unit is also dealt to another Bonded ally. This hurts Saya's wide board late, and the 25/25 Paragons and Metztli Paragon (Taunt, Mend) are hard walls. But Saya's permanent per-summon stats keep growing even in lost fights.",
+      "howToWin": [
+        "Take Group points early with She-nobi Elite and Waylayer Lotus, then buy Savant at Tier 4 while Xochi's sacrifice counters are still low.",
+        "Huitzilopochtli Paragon Blood-Bonds an enemy at Kickstart and on each of its attacks, so keep the real carry in hand (Kunoichi Twinblade copied by Scarlet Ruse and Kabukingpin) and let cheap Death summoners take the Bonds.",
+        "Iron-Grip still pays +4/+4 permanently per Ninja attack when swings hit a Metztli Paragon Taunt wall, so keep swinging into it rather than trying to race it down.",
+        "Use Tekko Master's split DMG (if equipped) on the 2/3 Floating Ghost Stepper and other low-HP back-row Ritual payoffs."
+      ],
+      "positioning": "Taunt front (Kabukingpin, Nightclaw Posse), payoffs back, one open slot. Xochi chooses the Blood Bond targets, so you can't dodge them by slot. Just keep the carry off the board at combat start.",
+      "threats": ["Huitzilopochtli Paragon", "Crimson Tonalli", "Metztli Paragon", "Playday Oracle", "Sacrificial Chalchi", "Starbound Ruler", "Binder Lady Tonalli"],
+      "tech": ["Shuriken Savant", "She-nobi Elite", "Waylayer Lotus", "Iron-Grip Ambushido", "Kunoichi Twinblade", "Tekko Master", "Nightclaw Posse"]
+    },
+    {
+      "opponent": "gulfang",
+      "score": -1,
+      "verdict": "Unfavored",
+      "why": "Gulfang has the most reach into Saya's back row of any dealer. Its Flying Menaces (Engulfing Menace, Inferno Menace) and Extremely Sore Loser (Flying, +7/+7 per Dragon devoured this game) aim at the back row where Savant, Iron-Grip and Saya's Fist sit. Surging Chaos (Cleave) 'always targets the middle unit (ignoring keywords)', so neither Taunt nor Stealth redirects it, and its Cleave hits both neighbours. The Maws (Taunt; 'Kickstart: Capture the enemy opposite to me') remove a Saya front unit before it can die for its Death summon. Gulfang's shop-devour engine (Overcharged Voltara: +11/+11 to your units per unit devoured this turn; Guardian Subjugator) runs in the Recruit Phase, and Saya can't touch it. Saya's edges: Flying must still deal with enemy Taunt units first, and Gulfang's lean-board line runs only one or two giant carries, which Saya's self-replacing summons can chump for a long time.",
+      "howToWin": [
+        "Give every summon Taunt: Lady Snowshade ('When you summon a unit in combat, give it +3/+1 and Taunt') or Tempest Oni-chan ('When a Ninja is summoned in combat, give it Taunt and half of my DMG'). Flying attackers must hit enemy Taunt units first, so this screens the back row.",
+        "Race the feast turns: Savant at Tier 4 plus Iron-Grip should win turns 6-8, before Overcharged Voltara's feast turns (+11/+11 to all Gulfang's units per devour that turn) take over.",
+        "Put a cheap Death summoner opposite a Maw, so the Kickstart capture takes something you don't need.",
+        "Keep the carry in hand (Twinblade line), where neither Maw capture nor Flying can reach it."
+      ],
+      "positioning": "Slot 2 (front-middle) gets Surging Chaos's keyword-ignoring Cleave together with slots 1 and 3, so put an expendable Death summoner there, not a payoff. Taunt summons from Snowshade or Tempest screen Flying. The slot opposite an enemy Maw holds a decoy. Don't line up all payoffs in one back row.",
+      "threats": ["Surging Chaos", "Engulfing Menace", "Inferno Menace", "Extremely Sore Loser", "Gluttonous Maw", "Meatshield Maw", "Overcharged Voltara", "Funkadelic Noxious Drake"],
+      "tech": ["Lady Snowshade", "Tempest Oni-chan", "Kabukingpin", "Nightclaw Posse", "Kunoichi Twinblade", "Scarlet Ruse", "Yaguchi Oota"]
+    },
+    {
+      "opponent": "mortimer",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "Mortimer's damage is mostly small pings (Ungoliant-Phobia: 'Attack and Death: Deal 1 DMG to all units'; Zombie Frightful Baggins and Zombie Summoner ping their own side) plus random Death bursts (Baron Von Blast, Soul Nuke Nufu). The Undead pool has no Flying, Cleave or Overwhelm, so Saya's back-row Savant and Fist bank safely. The pings kill 1-HP Waylayer Lotus and Straw Hat Outcast bodies, whose Death abilities summon Ambush Ninjas, which pays Savant and Posse. Cursed attackers die right after attacking, so they trade one for one into Saya's self-replacing Taunt front (Kabukingpin's Death summons a copy from hand). Mortimer's big scaling (Zombie Shelob Syphi's row buff, Madame Ghoulish +10/+10 to Undead per death) is late, and Shelob Syphi sits in the back row where Saya's ability damage can reach it. Watch Bloodiest Mary ('Before this is attacked, give the attacking enemy Cursed'), which kills whichever Ninja swings at it.",
+      "howToWin": [
+        "Expect 1-DMG pings on all your 1-HP units and plan for them: Waylayer Lotus and Straw Hat Outcast dying early is value (summons), but Purr-fect Phantom (2/1) and Shade bodies die for nothing.",
+        "Bloodiest Mary curses the Ninja that attacks it, so a carry that hits Mary dies after the swing. Kunoichi Twinblade's Revive and Kabukingpin's copies survive this better than a single board carry.",
+        "Use Tekko Master's split DMG (if equipped) on Zombie Shelob Syphi (9/6) before its row buff stacks.",
+        "Mortimer fields many Taunt bodies (Review-Bombed Summoner's Cursed Taunt, Spiders). Iron-Grip pays on each Ninja swing into them, so the wall still grows your board."
+      ],
+      "positioning": "The standard layout is safe: Mortimer reaches the back row only through random ability damage. Keep Savant and Iron-Grip back, Kabukingpin front. Its pings and Cursed trades free your slots, so 'when you have space' summons rarely fizzle here.",
+      "threats": ["Ungoliant-Phobia", "Bloodiest Mary", "Madame Ghoulish", "Zombie Shelob Syphi", "Soul Nuke Nufu", "Baron Von Blast", "Infesting Spider Mama"],
+      "tech": ["Waylayer Lotus", "Straw Hat Outcast", "Shuriken Savant", "Nightclaw Posse", "Kunoichi Twinblade", "Tekko Master"]
+    },
+    {
+      "opponent": "fiddle",
+      "score": -1,
+      "verdict": "Unfavored",
+      "why": "Fiddle's Heckle Storm is fed by enemy attacks. Heckle means 'Before an enemy attacks X times, do something'. Delirious Duo (Heckle(1): your units +6/+3 permanently), After-You Straggler, Nasty Heckler and Rampant-Ref Dodo (re-triggers the other Heckles) all fire before each enemy swing, and Overhead Outrider pays +9/+1 per Heckle at End Turn. Saya produces more attacks than any other dealer: summons every fight, 'attacks immediately' Ninjas, Saya's Chosen's Multistrike. So the Summon Storm feeds Fiddle's growth. Booby Trap (Ambush: Confused on a random enemy, which attacks it immediately) forces extra Saya swings, and Confused makes that unit hit its own ally first. The Poison siphon (Frothing Guzzler: 2 DMG to the strongest enemy and Poisoned at Kickstart, then Glowcap Cherisher steals half its stats next Start Turn) targets Saya's biggest board unit. Saya's edge: the Heckle units must be alive when it swings, and its ability damage can reach them.",
+      "howToWin": [
+        "Prefer the Twinblade hand carry over a wide Summon Storm here: a few huge Kunoichi Twinblade copies (Scarlet Ruse, Kabukingpin) end fights in fewer swings, which means fewer Heckles.",
+        "Lean on payoffs that don't need attacks: Shuriken Savant pays per summon and Nightclaw Posse at End Turn. Iron-Grip pays per attack, but each of those attacks also fires every Heckle.",
+        "Kill Heckle units first with ability damage if you run it: Tekko Master's split DMG at Ambush can finish Delirious Duo (3/8) or Rampant-Ref Dodo (10/5) after chip damage.",
+        "Keep the carry in hand at combat start, so Frothing Guzzler's 'strongest enemy' Poison and Glowcap Cherisher's stat steal land on a board unit you don't care about."
+      ],
+      "positioning": "Fiddle's Heckle payoffs (Delirious Duo 3/8) usually sit in the back row behind Goblin and Trap bodies, and each Tumbler Trap death deals 2 DMG to one of your units, so don't leave 2-HP payoffs exposed. Keep a slot open for the Kickstart summons. Confused hits a random ally, so you can't position around it. Just avoid making a single board carry your only threat.",
+      "threats": ["Delirious Duo", "Rampant-Ref Dodo", "Overhead Outrider", "After-You Straggler", "Absolute Stinker", "Booby Trap", "Frothing Guzzler", "Glowcap Cherisher", "Smug Rigger"],
+      "tech": ["Kunoichi Twinblade", "Scarlet Ruse", "Kabukingpin", "Nightclaw Posse", "Shuriken Savant", "Tekko Master"]
+    },
+    {
+      "opponent": "elyra",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Elyra scales in the Recruit Phase through Focus-spell casts (Harmonic Astrolabe: End Turn +10/+10 to your units, repeated per unique Focus Spell; Spellweaver Beatrix; Recursive Fizzlewick with Starbound Zephyr growing one carry by hundreds). Saya can't interfere with that, and Elyra can't interfere with Saya's summons. Elyra's combat threat to Saya is Piercing: 'When attacking, this unit deals its damage to enemies in its target's column'. Lightweaver Ambrose (Multistrike, Piercing, doubles its DMG on Attack), Moonlit Strix and Titanic Talos's Focus hit the unit behind the one they attack, so a back-row payoff behind its Taunt column takes every hit. Elyra has Taunt walls too (Archmagus Fizzlewick, Monolithic Talos, whose Focus gives a unit +20 HP and Mend). Both spike at Tier 4 (Astrolabe vs Savant). Saya's early board is better than Elyra's pre-Tier 4 board, and Elyra's single-carry ceiling is higher late. Even.",
+      "howToWin": [
+        "Use the early edge: She-nobi Elite and Waylayer Lotus win turns 2-5 while Elyra is still collecting Focus units.",
+        "Against one giant Fizzlewick or Ambrose carry, go wide: every summon is another body it has to kill, and Lady Snowshade gives each summon Taunt so the carry wastes swings while Savant and Posse grow your whole board.",
+        "Elyra's low-HP back-row casters (Spellweaver Beatrix 4/4) die to Tekko Master's split DMG (if equipped) before their Attack half fires again.",
+        "Watch the hand: both decks clog at 6 cards. Cast your spells immediately so Ninja units have room."
+      ],
+      "positioning": "Against Piercing, never put a payoff in the same column as your Taunt unit: attacks go to the Taunt first and Pierce into the slot behind it. Put a cheap Death summoner (Straw Hat Outcast) behind Kabukingpin, and Savant and Iron-Grip behind non-Taunt bodies in other columns.",
+      "threats": ["Lightweaver Ambrose", "Moonlit Strix", "Titanic Talos", "Harmonic Astrolabe", "Spellweaver Beatrix", "Recursive Fizzlewick", "Archmagus Fizzlewick", "Overseer Strix"],
+      "tech": ["Lady Snowshade", "She-nobi Elite", "Waylayer Lotus", "Tekko Master", "Shuriken Savant", "Nightclaw Posse", "Straw Hat Outcast"]
+    }
+  ],
+  "pairings": [
+    {
+      "partner": "mortimer",
+      "rating": "S",
+      "why": "Both factions turn deaths and summons into value, and several of their cards count each other's units. Saya's Avenge payoffs count every ally death, whatever its faction, so Mortimer's Cursed units (which die right after attacking) fire them every swing. Mortimer's 'you summon a unit' and 'an ally's Death ability' payoffs also count Saya's Ninja summons and Death summoners. Mortimer has Taunt bodies to screen Saya's back row, and Saya's permanent Savant and Posse stats buff the Undead too, since they say 'allies' or 'your units'.",
+      "crossCombos": [
+        {
+          "name": "Cursed Funeral Pounce",
+          "pieces": [
+            {"type": "unit", "name": "Pouncing Nightclaw"},
+            {"type": "unit", "name": "Masquerading Spiders"},
+            {"type": "unit", "name": "Hatchling-Phobia"},
+            {"type": "unit", "name": "Infesting Spider Mama"},
+            {"type": "keyword", "name": "Avenge (X)"},
+            {"type": "keyword", "name": "Cursed"}
+          ],
+          "howItWorks": [
+            "Pouncing Nightclaw: 'Kickstart and Avenge(1): Give an ally Ninja First Strike until next turn and give your units +5/+5 permanently.' Avenge(X) counts allies of any faction that die in combat.",
+            "Cursed: 'This unit dies immediately after it attacks.' Masquerading Spiders (Tier 1, 1/1 Cursed) has 'Death: Summon 2 Cursed Spiders with Taunt'. One copy that attacks, plus its 2 Spiders that attack, makes 3 ally deaths = +15/+15 permanently to all your units.",
+            "Hatchling-Phobia (Death: summon 3 Cursed Spiders with Taunt) and Infesting Spider Mama (Cursed; Death: summon 8 Cursed Spiders) scale the same loop. The Spiders need empty slots, and Saya's own Death summoners also need space, so don't run both at full width.",
+            "Pouncing must stay alive to 'see' the deaths, so keep it in the back row behind the Spiders' Taunt bodies."
+          ]
+        },
+        {
+          "name": "Doyenne Feeds the Ambushers",
+          "pieces": [
+            {"type": "unit", "name": "Doyenne Ghoulish"},
+            {"type": "unit", "name": "Waylayer Lotus"},
+            {"type": "unit", "name": "Purr-fect Phantom"},
+            {"type": "unit", "name": "Shuriken Savant"}
+          ],
+          "howItWorks": [
+            "Doyenne Ghoulish: 'Ongoing: When you summon a unit in combat, give it +8/+8. If there is no space gain +8/+8 permanently instead.' It counts any unit, including Ninjas.",
+            "Waylayer Lotus (Kickstart and Death: summon a Ninja with Ambush and First Strike) and Purr-fect Phantom (summons itself from hand at the start of combat) make every fight's summons enter as +8/+8 bigger bodies for that combat.",
+            "Shuriken Savant gives allies +6/+6 permanently per Ninja summoned in combat, so each Ninja summon is both a bigger body now (Doyenne) and permanent board stats (Savant).",
+            "When the board is full, a summon gives Doyenne +8/+8 permanently instead. It is never wasted."
+          ]
+        },
+        {
+          "name": "Viktor Soul Counts Ninja Deaths",
+          "pieces": [
+            {"type": "hero", "name": "Viktor Soul"},
+            {"type": "unit", "name": "Waylayer Lotus"},
+            {"type": "unit", "name": "Straw Hat Outcast"},
+            {"type": "unit", "name": "Kabukingpin"},
+            {"type": "unit", "name": "Double-Trouble Bjorn"}
+          ],
+          "howItWorks": [
+            "Viktor Soul (Mortimer hero): 'After an ally's Death ability triggers, give your units +1 DMG permanently. (6 left!)' Any ally counts, Ninjas included.",
+            "Waylayer Lotus, Straw Hat Outcast and Kabukingpin all have Death abilities that summon Ninjas, so each death is +1 DMG permanently for every unit and a summon that pays Shuriken Savant.",
+            "Double-Trouble Bjorn (neutral, always in the pool): 'Your Death abilities trigger twice in combat. (5 left!)' Each Ninja death then summons twice and triggers Viktor Soul twice, until its 6 charges run out."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "gulfang",
+      "rating": "A",
+      "why": "Gulfang's Death-trigger tools and its summon hero work on any ally, so they fire Saya's Death summoners, which pay Shuriken Savant. In the other direction, Saya's hand pullers summon any unit, so a Dragon pulled from hand counts for Gulfang's 'Dragon summoned in combat' payoffs. Gulfang also brings Taunt Maws and Flying to cover Saya's thin board.",
+      "crossCombos": [
+        {
+          "name": "Charmer Re-fires Lotus",
+          "pieces": [
+            {"type": "unit", "name": "Master Drake Charmer"},
+            {"type": "unit", "name": "Wyrm Reanimator"},
+            {"type": "unit", "name": "Waylayer Lotus"},
+            {"type": "unit", "name": "Shuriken Savant"}
+          ],
+          "howItWorks": [
+            "Master Drake Charmer: 'Kickstart: Trigger a random ally's Death ability. (1 left!)'. Wyrm Reanimator: 'Attack: Trigger an ally's Death ability.' Neither is limited to Dragons.",
+            "Landing on Waylayer Lotus ('Death: Summon a Ninja with Ambush and give it First Strike') summons an extra Ambush Ninja without Lotus dying. That fires the Ambush, and Shuriken Savant gives allies +6/+6 permanently.",
+            "Kabukingpin and Straw Hat Outcast are good targets too. The more of your Death-ability allies are Ninja summoners, the more often the random pick pays. Summons need a free slot."
+          ]
+        },
+        {
+          "name": "Drankariff Summon DMG",
+          "pieces": [
+            {"type": "hero", "name": "Drankariff"},
+            {"type": "unit", "name": "Purr-fect Phantom"},
+            {"type": "unit", "name": "Waylayer Lotus"},
+            {"type": "unit", "name": "Straw Hat Outcast"}
+          ],
+          "howItWorks": [
+            "Drankariff (Gulfang hero): 'When you summon a unit, give it +3 DMG everywhere.' It counts any unit, not only Dragons.",
+            "Saya summons 4+ units a fight: Purr-fect Phantom from hand, Waylayer Lotus at Kickstart and on Death, Straw Hat Outcast on Death. Each one enters with +3 DMG.",
+            "Purr-fect Phantom is summoned every combat while it stays in hand, so it gets the bonus every fight. Whether 'everywhere' makes the DMG stay after combat is unconfirmed (see the glossary), so count on it for that fight only."
+          ]
+        },
+        {
+          "name": "Ninja Pullers Summon Dragons",
+          "pieces": [
+            {"type": "unit", "name": "Phantom Invoker"},
+            {"type": "unit", "name": "Tekko Reaper"},
+            {"type": "unit", "name": "Bonzo Guardian"},
+            {"type": "unit", "name": "High-Pitch Sore Loser"}
+          ],
+          "howItWorks": [
+            "Phantom Invoker ('Kickstart and Death: Give a unit in your hand +3/+1, then summon it') and Tekko Reaper ('Kickstart and Death: When you have space, summon a unit from your hand') pull any unit, so keep a Dragon in hand.",
+            "A Dragon summoned in combat this way triggers Bonzo Guardian ('When a Dragon ally is summoned in combat, give it +10 DMG').",
+            "High-Pitch Sore Loser: 'End Turn: Give your allies +4/+4 for each Dragon summoned last combat.' Each pulled Dragon is +4/+4 to all allies at End Turn, and that includes your Ninjas.",
+            "The data doesn't say whether a pulled unit is back in hand next turn. Plan on re-buying or Discovering Dragons for the hand."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "thunk",
+      "rating": "B",
+      "why": "Most Orc payoffs are Orc-only (Uruk Captain's row grant, Whetstone Armsbearer, Grimsnout Revenger), so the overlap is narrow. What does cross over: Thunk's attack counters and its Multistrike hero count Ninja swings, and Saya produces a lot of attacks. Thunk's Taunt Orcs (Uruk Captain, Redfang Rager) also cover Saya's back-row payoffs.",
+      "crossCombos": [
+        {
+          "name": "Vroshak Double Grip",
+          "pieces": [
+            {"type": "hero", "name": "Vroshak"},
+            {"type": "unit", "name": "Iron-Grip Ambushido"},
+            {"type": "unit", "name": "Whirling Raijin"},
+            {"type": "keyword", "name": "Multistrike"}
+          ],
+          "howItWorks": [
+            "Vroshak (Thunk hero, active): 'Give a unit Multistrike.' Multistrike: 'This unit attacks twice.'",
+            "Iron-Grip Ambushido: 'When a Ninja attacks, give allies +4/+4 permanently. Repeat for each time you triggered Ambush this combat.' A Multistrike Ninja is two attack events, so it pays twice.",
+            "Whirling Raijin ('Ambush and Attack: Give allies +4/+4 permanently for each unit with Ambush in your hand and on the board') is the best Multistrike target: its Attack half fires on both swings."
+          ]
+        },
+        {
+          "name": "Taskmaster Counts Ninja Swings",
+          "pieces": [
+            {"type": "unit", "name": "Taskmaster Tul'Rag"},
+            {"type": "unit", "name": "Phantom Strike"},
+            {"type": "unit", "name": "Saya's Chosen"},
+            {"type": "unit", "name": "Waylayer Lotus"}
+          ],
+          "howItWorks": [
+            "Taskmaster Tul'Rag: 'End Turn: Give your Orcs +7/+4 for each attack your units made last combat.' Attacks by any of your units count, including Ninjas.",
+            "Saya adds attacks Thunk can't: Phantom Strike ('Kickstart: Summon a Ninja of your Tier, it attacks immediately'), Saya's Chosen (Multistrike) and Waylayer Lotus's Ambush Ninjas, which all swing.",
+            "Only Orcs receive the buff, so run Taskmaster with 2-3 Orc bodies (for example Uruk Captain as the Taunt front) next to the Ninja engine."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "roni",
+      "rating": "B",
+      "why": "Combo fires when you play any unit of at least the Combo unit's Tier, whatever its faction, so Saya's Tier 4-5 plays fuel Roni's Combo units. Saya's return-to-hand tools (Undercover Mastermind, Black Lotus Yumi) give Roni's Play units extra replays. Roni's self-summoning Sunlit Archer triggers Saya's 'when you summon a unit in combat' Ongoings.",
+      "crossCombos": [
+        {
+          "name": "Mastermind Replays Swordmaster",
+          "pieces": [
+            {"type": "unit", "name": "Undercover Mastermind"},
+            {"type": "unit", "name": "Unifying Swordmaster"},
+            {"type": "unit", "name": "Faelan Twinspell"},
+            {"type": "hero", "name": "Black Lotus Yumi"},
+            {"type": "keyword", "name": "Combo"}
+          ],
+          "howItWorks": [
+            "Unifying Swordmaster: 'Play: Trigger your units' Combo abilities and give your units +3/+3 for each Combo triggered.' Faelan Twinspell: 'Combo: Give me +7/+5 permanently and Ranged or Barrier until next turn.'",
+            "Undercover Mastermind: 'Play: Give different allies in my row Stealth and return them to your hand. (1 left!)' Put Swordmaster in Mastermind's row, play Mastermind, and Swordmaster comes back for a second Play.",
+            "Black Lotus Yumi (Saya hero, active): 'Choose a unit to return to your hand. Increase the cost by 1 every time you use it.' It repeats the Swordmaster replay every turn.",
+            "Each Saya Tier 5 you play (Nightclaw Posse, Saya's Fist, Drop-Set Tekko) is also a Combo trigger for Faelan Twinspell, since Combo counts any faction's unit of at least its Tier."
+          ]
+        },
+        {
+          "name": "Sunlit Archer Joins the Storm",
+          "pieces": [
+            {"type": "unit", "name": "Sunlit Archer"},
+            {"type": "unit", "name": "Leaping Oni-chan"},
+            {"type": "unit", "name": "Shanubros"},
+            {"type": "hero", "name": "Master Owlbert"}
+          ],
+          "howItWorks": [
+            "Sunlit Archer: 'Ranged. While in your hand at the start of combat, summon me when you have space and gain +5 DMG permanently.' Like Purr-fect Phantom, it deploys itself from hand every fight.",
+            "That summon counts for Saya's 'you summon a unit in combat' payoffs: Leaping Oni-chan (+4/+2 to your Ninjas in hand and on the board), Shanubros (+3 DMG to Ninja everywhere) and Master Owlbert ('When you summon a unit in combat, give it +4 DMG').",
+            "Shuriken Savant and Saya's Fist do NOT count it: they need 'a Ninja' to be summoned."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "xochi",
+      "rating": "B",
+      "why": "Xochi's Cuicapicqui family captures one of your own units on Play, and Capture releases it as a summon when the captor dies. Point that at a Saya Ambush unit and the release is an in-combat Ninja summon: Ambush fires and Savant, Fist and Posse count it. Xochi's 25/25 Paragons and Guardians also give Saya the front-row bodies it lacks.",
+      "crossCombos": [
+        {
+          "name": "Cuicapicqui Ambush Release",
+          "pieces": [
+            {"type": "unit", "name": "Triumphant Cuicapicqui"},
+            {"type": "unit", "name": "Chief Cuicapicqui", "alternative": true},
+            {"type": "unit", "name": "Shinobro Alliance"},
+            {"type": "unit", "name": "Shuriken Savant"},
+            {"type": "keyword", "name": "Capture"},
+            {"type": "keyword", "name": "Ambush"}
+          ],
+          "howItWorks": [
+            "Triumphant Cuicapicqui: 'Play: Capture a different unit. Ritual(3): Give it and myself a random keyword and +4/+4.' Chief Cuicapicqui (Epic, same unit slot, so equip one or the other) reads the same without the keyword. Capture: 'Remove a unit. When I die, summon it.'",
+            "Capture Shinobro Alliance ('Play and Ambush: Give your units in hand and on board +2/+2 permanently and improve this by +2/+2 everywhere'). When the 7/3 Cuicapicqui dies in combat, Alliance is summoned: its Ambush fires, and Shuriken Savant gives allies +6/+6 permanently for the Ninja summon.",
+            "The Ritual(3) keeps growing the captured unit while it waits.",
+            "Untested: whether the capture is restored for the next fight after a release (Xochi's notes say only that captured units return when the Cuicapicqui dies). Saya's own Oni Spirit relic and Drop-Set Tekko re-capture every fight, so treat this as a bonus line."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "brimlet",
+      "rating": "C",
+      "why": "Brimlet clashes with Saya's hand plan: MVP Lucifair, Maestro Soulflame and Balrock discard your hand, which destroys Saya's hand carry. The one real overlap is a Demon that grows in hand, which makes good Twinblade fuel and puller ammo. Only take this pairing if Brimlet's discard units aren't in your build.",
+      "crossCombos": [
+        {
+          "name": "Trivela Fuels Twinblade",
+          "pieces": [
+            {"type": "unit", "name": "Trivela Chainbreaker"},
+            {"type": "unit", "name": "Kunoichi Twinblade"},
+            {"type": "unit", "name": "Scarlet Ruse"},
+            {"type": "unit", "name": "Phantom Invoker"}
+          ],
+          "howItWorks": [
+            "Trivela Chainbreaker: 'Gain +4/+4 if a Demon is Played or Discarded while I'm in your hand.' It grows only while it sits in hand, and only from Demons.",
+            "Kunoichi Twinblade: 'Revive. Ambush: Gain DMG equal to the total DMG of units in your hand.' Any faction counts, so a big Trivela in hand adds its DMG to every Twinblade copy that Scarlet Ruse ('Death: Summon an exact copy of a unit with Ambush from your hand') puts on the board.",
+            "Late in the fight Phantom Invoker ('Kickstart and Death: Give a unit in your hand +3/+1, then summon it') can pull Trivela itself as a big body. Pull it only after Twinblade has entered, or the copy loses Trivela's DMG from its count."
+          ]
+        }
+      ]
+    }
+  ]
+}

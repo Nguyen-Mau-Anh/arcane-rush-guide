@@ -1,0 +1,404 @@
+{
+ "official": [
+  {
+   "title": "Basic Game Run",
+   "topic": "Game run",
+   "points": [
+    "Players face off in a series of 1vs1 rounds with the goal of being the last man standing among 16 players.",
+    "The battles alternate between a Recruit Phase and a Combat Phase.",
+    "During a game run you will go through 2 Stages: Group Stage; Final Stage.",
+    "The last man standing wins."
+   ],
+   "image": "/img/guide/basic.webp",
+   "images": [
+    "/img/guide/basic.webp"
+   ],
+   "source": "official",
+   "sourceUrl": "https://wiki.arcanerush.geargames.com/guide/beginner"
+  },
+  {
+   "title": "Dealers and Factions for each run",
+   "topic": "Game run",
+   "points": [
+    "Players can equip 7 faction dealers and 1 neutral dealer to form their main lineup.",
+    "Each dealer is tied to a fixed faction and contains 20 units of varying rarities.",
+    "The neutral dealer does not include relics or heroes.",
+    "At the start of every run, 3 of the 7 equipped factions are randomly chosen. Only units from these selected factions, together with the neutral dealer units, will be available in the shop for that run.",
+    "Every faction dealer features exclusive cards and heroes unique to that dealer."
+   ],
+   "image": "/img/guide/dealers.webp",
+   "images": [
+    "/img/guide/dealers.webp"
+   ],
+   "source": "official",
+   "sourceUrl": "https://wiki.arcanerush.geargames.com/guide/beginner"
+  },
+  {
+   "title": "Run Stages",
+   "topic": "Game run",
+   "points": [
+    "The Group Stage requires you to compete against 7 other players during 5 rounds. During each round you score points based off of the following rules: Win = 3 points; Draw = 1 point; Lose = 0 points.",
+    "At the end of the 5 rounds, the top 4 players are promoted and qualify for the final Stage.",
+    "The players who fail to finish in the top 4 at the end of the 5 rounds are eliminated.",
+    "During the Final Stage all players start with 3 Hearts.",
+    "Players are matched against each other and the following rules apply: Win = No heart lost; Draw = No heart lost; Lose = 1 heart lost.",
+    "When a player has 0 hearts they are eliminated.",
+    "The last player standing wins."
+   ],
+   "image": "/img/guide/roundA.webp",
+   "images": [
+    "/img/guide/roundA.webp",
+    "/img/guide/final.webp"
+   ],
+   "source": "official",
+   "sourceUrl": "https://wiki.arcanerush.geargames.com/guide/beginner"
+  },
+  {
+   "title": "Run Phases",
+   "topic": "Game run",
+   "points": [
+    "The Recruit Phase is where you can buy and sell units to assemble your team.",
+    "There are 6 copies of every unit in the shop pool. After you purchase a unit, it is removed from the pool. After you sell a unit, it is added back to the pool.",
+    "You start with 3 coins and gain 1 extra gold per turn. Every unit costs 3 coins to buy and sell for 1 coin.",
+    "The shop starts at Tier 1 (only has Tier 1 units) and can be upgraded for an amount of coins. Every turn that you do not upgrade the shop, the cost to upgrade decreases by 1. When the shop is upgraded it contains units of its current tier and below.",
+    "It costs 1 coin to refresh the shop (replace the units available to purchase with 3 new units randomly selected from the pool). It's possible to freeze the shop, so the units in the shop stay until the next Recruit phase.",
+    "During the Combat Phase is where teams autobattle until all of a player's units have been killed. If both players have their last unit die at the same time it's a draw.",
+    "The player with the most units on the board attacks first, if both players have the same amount of units on the board the game selects randomly which player attacks first.",
+    "The units of a player attack following a specific order, from top left to bottom right, following the order shown here from 1 to 6.",
+    "This order of operations is used for multiple aspects of the game: Attack order; Kickstart trigger order; End Turn trigger order.",
+    "Units in the back row are protected by the units in front of them if there is one and can only be attacked if the unit in front of them dies first."
+   ],
+   "image": "/img/guide/recruit_phase.webp",
+   "images": [
+    "/img/guide/recruit_phase.webp",
+    "/img/guide/combat_1.webp",
+    "/img/guide/combat_2.webp"
+   ],
+   "source": "official",
+   "sourceUrl": "https://wiki.arcanerush.geargames.com/guide/beginner"
+  },
+  {
+   "title": "Unit Details",
+   "topic": "Game run",
+   "points": [],
+   "image": "/img/guide/unit_details.webp",
+   "images": [
+    "/img/guide/unit_details.webp"
+   ],
+   "source": "official",
+   "sourceUrl": "https://wiki.arcanerush.geargames.com/guide/beginner"
+  },
+  {
+   "title": "Hand Size",
+   "topic": "Game run",
+   "points": [
+    "You can keep up to 6 cards in hand (Spells and Units). These cards are kept throughout the run until played. If you are to receive another unit or spell while your hand is full this card is destroyed."
+   ],
+   "image": "/img/guide/hand_size.webp",
+   "images": [
+    "/img/guide/hand_size.webp"
+   ],
+   "source": "official",
+   "sourceUrl": "https://wiki.arcanerush.geargames.com/guide/beginner"
+  },
+  {
+   "title": "Merging Units",
+   "topic": "Game run",
+   "points": [
+    "Units automatically merge together when you own 3 of them. They transform into a golden unit combining the stats of the 2 strongest units merged and have a stronger ability.",
+    "When a golden unit is deployed on the board, it creates a Discover spell of your current shop tier +1 (if your shop tier is 2 and you deploy a golden unit, you will receive a discover spell allowing you to discover a tier 3 unit).",
+    "When using a discover spell you can select 1 out of 3 units to claim."
+   ],
+   "image": "/img/guide/merging_units.webp",
+   "images": [
+    "/img/guide/merging_units.webp"
+   ],
+   "source": "official",
+   "sourceUrl": "https://wiki.arcanerush.geargames.com/guide/beginner"
+  },
+  {
+   "title": "Relics",
+   "topic": "Game run",
+   "points": [
+    "Relics are unlocked when reaching Silver IV with Fiddle.",
+    "Relics of Tier 2 to Tier 5 can be equipped on each one of your factions.",
+    "Every time you upgrade your shop to a higher Tier, you can select a relic of that tier that you have equipped on your factions.",
+    "During a run, you can see what relics you have equipped by tapping on your hero icon."
+   ],
+   "image": "/img/guide/relics.webp",
+   "images": [
+    "/img/guide/relics.webp"
+   ],
+   "source": "official",
+   "sourceUrl": "https://wiki.arcanerush.geargames.com/guide/beginner"
+  },
+  {
+   "title": "Matchmaking",
+   "topic": "Game run",
+   "points": [
+    "Every team you face was created by real players, but instead of battling it out in real time, you encounter teams from other players' completed runs. Likewise, when you finish a run, your team's data is recorded on the game server, making it available for other players to fight against even while you're offline. Asynchronous matchmaking offers the flexibility to pause and resume matches at your convenience for a more adaptable gameplay experience. Rest assured, though—you're still up against real players!",
+    "Every time a balance patch is made, the teams recorded on the game server are removed within 30 minutes of the new balance patch going live."
+   ],
+   "image": null,
+   "images": [],
+   "source": "official",
+   "sourceUrl": "https://wiki.arcanerush.geargames.com/guide/beginner"
+  },
+  {
+   "title": "Game Terminology: DMG and HP gain during a Run",
+   "topic": "Game run",
+   "points": [
+    "When your units gain DMG or HP during the Recruit phase these stat gains are Permanent for the duration of the run.",
+    "When your units gain DMG or HP during the Combat phase these stat gains are Temporary and last only for the duration of the current combat. Any stats gained during combat is removed when the next Recruit Phase starts.",
+    "When a unit specifically calls out that DMG and HP gains are Permanent, the gains from this unit during Combat are also Permanent for the duration of the run."
+   ],
+   "image": null,
+   "images": [],
+   "source": "official",
+   "sourceUrl": "https://wiki.arcanerush.geargames.com/guide/beginner"
+  },
+  {
+   "title": "Game Terminology: Occurrences of a given action",
+   "topic": "Game run",
+   "points": [
+    "When a unit counts the amount of occurrences of an action This Game it will take into account all occurrences that happened for the entire run in all Combat and Recruit phases up to now.",
+    "When a unit counts the amount of occurrences of an action This Turn it will take into account the amount of occurrences that happened in the current Recruit Phase or Current Combat Phase only."
+   ],
+   "image": null,
+   "images": [],
+   "source": "official",
+   "sourceUrl": "https://wiki.arcanerush.geargames.com/guide/beginner"
+  },
+  {
+   "title": "Game Terminology: Copy terminology",
+   "topic": "Game run",
+   "points": [
+    "Plain copy: Means non-golden base version of the card even if you are copying a golden unit.",
+    "Plain golden copy: Means a golden base version of the card.",
+    "Copy: Means it gives a base version of the card and can be golden if the copied unit was golden.",
+    "Exact copy: Copies everything."
+   ],
+   "image": null,
+   "images": [],
+   "source": "official",
+   "sourceUrl": "https://wiki.arcanerush.geargames.com/guide/beginner"
+  },
+  {
+   "title": "Clan Wars",
+   "topic": "Clan War",
+   "points": [
+    "Clan War is a recurring competitive event where clans battle each other for glory, rewards, and ranking on the Clan War leaderboard.",
+    "Each war is a large-scale showdown where players use their saved teams from Gauntlet-style runs to defend their clan’s territory and attack enemy defenses.",
+    "Victory in Clan Wars earns your clan War Medals, which determine your position in the global rankings and the strength of your opponents in future wars."
+   ],
+   "image": "/img/guide/attacking_enemy_flow.webp",
+   "images": [
+    "/img/guide/attacking_enemy_flow.webp"
+   ],
+   "source": "official",
+   "sourceUrl": "https://wiki.arcanerush.geargames.com/guide/clan-war"
+  },
+  {
+   "title": "Registration",
+   "topic": "Clan War",
+   "points": [
+    "To be eligible for Clan Wars, a clan must have at least 15 active members registered for war.",
+    "Players can register for the upcoming war at any time before it begins, but not for a war that’s already in progress."
+   ],
+   "image": "/img/guide/hub_during_registration_phase.webp",
+   "images": [
+    "/img/guide/hub_during_registration_phase.webp"
+   ],
+   "source": "official",
+   "sourceUrl": "https://wiki.arcanerush.geargames.com/guide/clan-war"
+  },
+  {
+   "title": "War Schedule",
+   "topic": "Clan War",
+   "points": [
+    "Clan Wars take place twice a week, following a fixed schedule.",
+    "Each war occurs over the course of 3 days and is split into two main phases:",
+    "1. Preparation Phase (45 hours) is when players can do Prep Runs to save their War Teams for attack and defense.",
+    "2. War Day (23 hours) is when players attack the enemy clan’s defenses and earn War Score; the clan with the highest War Score wins the war."
+   ],
+   "image": null,
+   "images": [],
+   "source": "official",
+   "sourceUrl": "https://wiki.arcanerush.geargames.com/guide/clan-war"
+  },
+  {
+   "title": "Preparation",
+   "topic": "Clan War",
+   "points": [
+    "During Preparation, players do Prep Runs with selected dealers to save teams for War Day.",
+    "Key Rules: Each player can do up to 3 runs per war; Each dealer can only be used once per week (dealers go on cooldown after being used); Lobby difficulty for the Prep Runs of each dealer is based on the average rank of the enemy clan’s players with that dealer; You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total; After completing your Prep Runs, select your strongest team to be your Defense Team; All teams created during Prep Runs (including your Defense Team!) can be used for attacks during War Day.",
+    "After Preparation Phase ends: Defense teams are locked; Players who didn’t complete any Prep Runs are removed from the war; Any ongoing Prep Runs are automatically forfeited."
+   ],
+   "image": "/img/guide/hub_during_prep_phase.webp",
+   "images": [
+    "/img/guide/hub_during_prep_phase.webp"
+   ],
+   "source": "official",
+   "sourceUrl": "https://wiki.arcanerush.geargames.com/guide/clan-war"
+  },
+  {
+   "title": "War Day",
+   "topic": "Clan War",
+   "points": [
+    "The real battle begins! During War Day, players use their saved teams to attack enemy defenses and earn War Score for their clan.",
+    "At the end of War Day, the clan with the highest total War Score emerges victorious!",
+    "Attacking in war: Attacks cost 1 War Energy. Everyone gets a total of 6 War Energy (3 at the start and 3 more at halftime). Each saved team can be used to attack up to 3 times; Players can attack any available enemy defense that isn’t already defeated or under attack; Multiple players can attack the same defense team. Damage dealt to a defense persists until it is defeated!; Ability counters like “Once per Combat” for defense teams only reset when the team is eliminated; “Kickstart” abilities will only trigger the first time that a defense team is attacked (or after the team has been eliminated)."
+   ],
+   "image": "/img/guide/battlefield_during_war_day.webp",
+   "images": [
+    "/img/guide/battlefield_during_war_day.webp"
+   ],
+   "source": "official",
+   "sourceUrl": "https://wiki.arcanerush.geargames.com/guide/clan-war"
+  },
+  {
+   "title": "Team Resets and Halftime",
+   "topic": "Clan War",
+   "points": [
+    "Defense teams can be reset during the war, allowing the attacking clan to earn more War Score.",
+    "Defense team resets happen in two ways:",
+    "1. Automatically at halftime: All currently dead defense teams on both sides are revived to their original state.",
+    "2. Full wipe reset: If all of a clan’s defense teams are eliminated, that clan’s defenses are immediately reset.",
+    "When a team is reset: Only dead teams are revived; teams still alive remain unchanged; Their board state and buffs are wiped — they return to their start-of-war state; Kickstart abilities can trigger again and ability counters are reset."
+   ],
+   "image": null,
+   "images": [],
+   "source": "official",
+   "sourceUrl": "https://wiki.arcanerush.geargames.com/guide/clan-war"
+  },
+  {
+   "title": "Strategy",
+   "topic": "Clan War",
+   "points": [
+    "Coordinating with your clan to use War Energy efficiently is crucial to victory!",
+    "In practice, this means strong players should aim to eliminate the strongest enemy defenses. Weaker players can contribute by cleaning up leftovers and the weaker defense teams."
+   ],
+   "image": null,
+   "images": [],
+   "source": "official",
+   "sourceUrl": "https://wiki.arcanerush.geargames.com/guide/clan-war"
+  },
+  {
+   "title": "War Score",
+   "topic": "Clan War",
+   "points": [
+    "Every clan defense team contributes a portion of total War Score based on its team power relative to the rest of the clan’s defenses; stronger teams are worth more War Score when defeated!",
+    "There are 2 ways to earn War Score when attacking a defense team:",
+    "1. You earn Initial Unit Score for every enemy unit you kill that was on the original defense team. Summons don’t count!",
+    "2. You earn Victory Score for completely eliminating an enemy defense team.,"
+   ],
+   "image": "/img/guide/attacking enemy flow_1.webp",
+   "images": [
+    "/img/guide/attacking enemy flow_1.webp"
+   ],
+   "source": "official",
+   "sourceUrl": "https://wiki.arcanerush.geargames.com/guide/clan-war"
+  },
+  {
+   "title": "Matchmaking",
+   "topic": "Clan War",
+   "points": [
+    "Clan War matchmaking is primarily based on War Medals — the more your clan wins, the stronger your opponents will be.",
+    "When matchmaking begins: Clans are paired with another clan that has a similar number of War Medals; Matchmaking avoids repeating the same opponents for at least three consecutive wars.",
+    "When Clan Wars first releases, all clans will be assigned an initial number of War Medals based on their total power across all dealers. This ensures that top clans face each other right away."
+   ],
+   "image": "/img/guide/end_of_war flow_1.webp",
+   "images": [
+    "/img/guide/end_of_war flow_1.webp"
+   ],
+   "source": "official",
+   "sourceUrl": "https://wiki.arcanerush.geargames.com/guide/clan-war"
+  },
+  {
+   "title": "Rewards",
+   "topic": "Clan War",
+   "points": [
+    "Players will earn participation rewards for doing all their Prep Runs and using all their War Energy.",
+    "The winning clan will earn Victory Rewards.",
+    "At the end of each season, clans will earn rewards based on their placement in the Clan War Leaderboard."
+   ],
+   "image": "/img/guide/clan_war_leaderboard.webp",
+   "images": [
+    "/img/guide/clan_war_leaderboard.webp"
+   ],
+   "source": "official",
+   "sourceUrl": "https://wiki.arcanerush.geargames.com/guide/clan-war"
+  },
+  {
+   "title": "Spells",
+   "topic": "Game run",
+   "points": [
+    "Spells are used in both Clan War and Gauntlet. All players share a pool of 18 spells, which changes each season."
+   ],
+   "image": null,
+   "images": [],
+   "source": "official",
+   "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Spells"
+  }
+ ],
+ "community": [
+  {
+   "title": "Board layout and targeting",
+   "topic": "Combat",
+   "points": [
+    "The board has six slots in two rows of three: slots 1-3 in front, 4-6 behind.",
+    "Shielding works per column, not per row: slot 1 covers slot 4, slot 2 covers slot 5 and slot 3 covers slot 6. If slot 2 is empty or dead, slot 5 is exposed even while slots 1 and 3 stand.",
+    "The two sides alternate, one attack at a time, in slot order 1 to 6.",
+    "An attacker chooses uniformly at random among the targets it is allowed to hit.",
+    "A unit summoned into a dead unit's slot takes over that slot's place in the attack order."
+   ],
+   "source": "community",
+   "sourceUrl": "https://arcanerushed.app",
+   "note": "Community-tested behaviour reworded for this guide; not printed in the game."
+  },
+  {
+   "title": "Keyword interactions",
+   "topic": "Combat",
+   "points": [
+    "Taunt ignores back-row shielding: a Taunt unit in the back row is just as targetable as one in front.",
+    "Flying aims at the back row when it can, but must still deal with enemy Taunt units first.",
+    "Ranged does not reach the back row by itself; it only avoids return damage. Ranged together with Flying does reach the back row (Taunt still comes first).",
+    "A Stealth unit cannot be attacked directly while a non-Stealth ally stands, and loses Stealth when it attacks. It does not stop Cleave splash, Overwhelm spill or ability damage.",
+    "Cleave hits the target's neighbours in the same row for full damage (hitting slot 2 also hits slots 1 and 3).",
+    "Excess damage spills once onto one random enemy; it does not chain further.",
+    "First Strike only skips the return hit when the attack kills its target; it does nothing while defending.",
+    "Barrier is removed by the first damage of any kind: an attack, Cleave splash, Overwhelm spill or an ability.",
+    "Incoming damage is taken from DMG before it touches HP.",
+    "Rage keeps HP at 1 or more only during this unit's own attack, not when it is attacked.",
+    "The unit attacks twice and picks a new target for the second attack."
+   ],
+   "source": "community",
+   "sourceUrl": "https://arcanerushed.app",
+   "note": "Community-tested behaviour reworded for this guide; not printed in the game."
+  },
+  {
+   "title": "Faction mechanics in practice",
+   "topic": "Factions",
+   "points": [
+    "Combo (Elf): playing any card of equal or higher Tier than the Combo unit triggers it, whatever the card's faction.",
+    "Frostbite (Nord): the affected unit deals no damage until it attacks or is damaged.",
+    "Cursed (Undead): the unit dies right after attacking, which Undead decks use to fire Death payoffs.",
+    "The Neutral dealer is present in every run, so payoffs that count different factions on your board are dependable."
+   ],
+   "source": "community",
+   "sourceUrl": "https://arcanerushed.app",
+   "note": "Community-tested behaviour reworded for this guide; not printed in the game."
+  },
+  {
+   "title": "Dealer unit counts",
+   "topic": "Dealers",
+   "points": [
+    "Each dealer has 20 unit slots, and every unit comes in several card versions (rarities/variants) you choose between in your deck.",
+    "Tier spread per dealer can be checked on each dealer page (tierDistribution in dealers.json, computed from official data)."
+   ],
+   "source": "derived",
+   "sourceUrl": "https://arcanerushed.app",
+   "note": "Derived from official dealer card pools; see Overhaul FAQ for the 20-unit loadout."
+  }
+ ]
+}

@@ -1,0 +1,3623 @@
+{
+ "dealer": "xochi",
+ "faction": "Aztec",
+ "asOfSeason": 9,
+ "summary": "Xochi wins with countdowns. Sacrifice removes a unit AND lowers every Ritual you own by 1, so each sacrifice fires all your Ritual(1) units and feeds counters like Crimson Tonalli (+10/+10 to your units per unit sacrificed this game). There are three combo lines: the Ritual(1) Cascade/Offering Battery (Floating Ghost Stepper, Exorcist, Bloodblade), the Sacrifice-and-Paragon engine (Playday Oracle + Pa-Rum-Pum Drummer, Gloating Weaver + Altar of Quetzal for instant Guardians), and the Shop-pump engine (Exorcist/Flexing Cuicapicqui pump the Shop, Seeker/Starbound/Xolotl cash it in). In December 2026 all four rotation relics (Marching Beat, Imperial Urn, Ancient Crest, Fortune Blade) pay off sacrifice or Ritual play.",
+ "triggers": [
+  {
+   "trigger": "Ritual (reduced)",
+   "enablers": [
+    "Offering Spell",
+    "Primordial Vengeance",
+    "Zealous Spear Thrower",
+    "Spear Thrower's Selfie",
+    "Swung Drummer",
+    "Tribal Drummer",
+    "Bounding Drummer",
+    "Marching Beat",
+    "Ehecatl Paragon",
+    "Tide Oracle",
+    "Heroic Tide Caller",
+    "Mazatl Sprite",
+    "Playday Oracle"
+   ],
+   "payoffs": [
+    "Astral Ghost Stepper",
+    "Chalchi",
+    "Upbeat Chalchi",
+    "Ceremonial Chalchi",
+    "Lady Tonalli's Bond",
+    "Primordial Call",
+    "Primordial Ritualist",
+    "Primordial Shifter",
+    "Ehecatl Paragon",
+    "Primordial Exorcist"
+   ],
+   "notes": "Every Sacrifice lowers ALL your units' Rituals by 1 (keyword), so it counts once per Ritual ally. Tribal/Bounding Drummer texts are truncated in our data. Whether the natural Start Turn tick counts as 'reduced' is unconfirmed."
+  },
+  {
+   "trigger": "Ritual (triggered)",
+   "enablers": [
+    "Gloating Weaver",
+    "Slammin' Chalchi",
+    "Oracle",
+    "Surging Tide Oracle",
+    "Heroic Tide Caller",
+    "Evergleam"
+   ],
+   "payoffs": [
+    "Floating Ghost Stepper",
+    "Channeling Ghost Stepper",
+    "Dancing Ghost Stepper",
+    "Altar of Quetzal",
+    "Eclipse Manifest",
+    "Primordial Exorcist",
+    "Gift-Knitting Bloodblade",
+    "Flowing Ameyalli",
+    "Pa-Rum-Pum Drummer",
+    "Swinging Soldier",
+    "Fearless Soldier",
+    "Candy-Cane Soldier",
+    "Acolmiztli Warcry",
+    "Papalotl Coinbearer",
+    "Radiant Idol",
+    "Destroyer's Mace",
+    "Mirrored Lady Tonalli",
+    "Binder Lady Tonalli",
+    "Spiteful Lady Tonalli",
+    "Drummer Offering",
+    "Papalotl Skedaddler",
+    "Primordial Host",
+    "Acolmiztli Prowler"
+   ],
+   "notes": "Ritual(1) units (fire on every single reduction): Flowing Ameyalli, Papalotl Skedaddler, Acolmiztli Prowler/Vanguard/Warcry, Gift-Knitting Bloodblade, Spiteful/Binder/Mirrored Lady Tonalli, Drummer Offering, Pa-Rum-Pum Drummer, Primordial Host/Exorcist. Ritual(2)+ need accelerators. Radiant Idol (Relic_S9_56, never in a recorded rotation) and Destroyer's Mace pay per Ritual trigger but are not in the December rotation. Evergleam is in no recorded rotation. Dealer spells here (Evergleam) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Sacrifice",
+   "enablers": [
+    "Mazatl Novice",
+    "Mazatl Disciple",
+    "Mazatl Huntress",
+    "Mazatl Seeker",
+    "Mazatl Sprite",
+    "Wind Splitter",
+    "Blessed Wind Splitter",
+    "Lurking Wind Splitter",
+    "Duping Wind Splitter",
+    "Devoted Spear Thrower",
+    "Blood-Pledge Spear Thrower",
+    "Thumping Drummer",
+    "Drummer Offering",
+    "Gold-Sleigh Sunspear",
+    "Gift-Bearing Sunspear",
+    "Gloating Weaver",
+    "Redeemer Cuicapicqui",
+    "Primordial Unity",
+    "Playday Oracle",
+    "Kukulkan Guardian",
+    "Xipe Totec Paragon",
+    "Yacatecuhtli Paragon",
+    "Matlalcueitl Paragon",
+    "Staff of Devotion"
+   ],
+   "payoffs": [
+    "Crimson Tonalli",
+    "Sacrificial Chalchi",
+    "Beach Bod Chalchi",
+    "Ruler",
+    "Cosmic Ruler",
+    "Bloodthirsty Ruler",
+    "Supreme Ruler",
+    "Starbound Ruler",
+    "Snowball-Fight Ruler",
+    "Tezcatlipoca Guardian",
+    "Tonatiuh Paragon",
+    "Spirit of the Season Oracle",
+    "Star-Topper Oracle",
+    "Flexing Cuicapicqui",
+    "Festive Cuicapicqui",
+    "Sunspear Warden",
+    "Gravebound Wind Splitter",
+    "Kukulkan Guardian",
+    "Gift-Knitting Bloodblade",
+    "Pa-Rum-Pum Drummer",
+    "Jolly Drummer",
+    "Snow-Shield Ruler",
+    "Unmasked Weaver",
+    "Imperial Urn",
+    "Fortune Blade",
+    "Ancient Crest",
+    "Frost Purse",
+    "Yacatecuhtli Paragon"
+   ],
+   "notes": "Payoffs worded 'ally' (Flexing, Tonatiuh, Snowball, Spirit of the Season) need YOUR units. Payoffs worded 'a unit' may also count Shop sacrifices (untested). Dealer spells here (Staff of Devotion, Frost Purse) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Shop sacrifice / Shop buff",
+   "enablers": [
+    "Sunspear",
+    "Plunging Sunspear",
+    "Ancestral Sunspear",
+    "Sunspear Rising",
+    "Tide Bender",
+    "Flexing Cuicapicqui",
+    "Festive Cuicapicqui",
+    "Primordial Exorcist",
+    "Primordial Host",
+    "Candy-Cane Soldier",
+    "Sled-Ride Soldier",
+    "Duping Wind Splitter",
+    "Papalotl Skedaddler",
+    "Earnest Squire",
+    "Ritual Dagger",
+    "Defender Okhla",
+    "The Artisan"
+   ],
+   "payoffs": [
+    "Mazatl Seeker",
+    "Duping Wind Splitter",
+    "Xolotl Guardian",
+    "Primordial Unity",
+    "Starbound Ruler",
+    "Frost Purse"
+   ],
+   "notes": "'This game' Shop buffs stay on every future Shop unit. Buy before you wipe. Dealer spells here (Frost Purse) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Play",
+   "enablers": [
+    "Rebounding Trinket",
+    "Triggered Squire",
+    "Forceful Replay"
+   ],
+   "payoffs": [
+    "Coyotl Fetcher",
+    "Papalotl Retriever",
+    "Papalotl Coinbearer",
+    "Spear Thrower",
+    "Lunging Spear Thrower",
+    "Soaring Soldier",
+    "Thumping Drummer",
+    "Altar of Divinity",
+    "Sun-blessed Altar",
+    "Sunspear Guardian",
+    "Gloating Weaver",
+    "Gold-Sleigh Sunspear",
+    "Cuicapicqui",
+    "Chief Cuicapicqui",
+    "Triumphant Cuicapicqui",
+    "Matryoshka Cuicapicqui",
+    "Redeemer Cuicapicqui",
+    "Blood-Pledge Spear Thrower",
+    "Kukulkan Guardian"
+   ],
+   "notes": "Forceful Replay is not in the December pool. Rebounding Trinket and Triggered Squire are available. Dealer spells here (Rebounding Trinket, Forceful Replay) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Play an Aztec (Ongoing counters)",
+   "enablers": [
+    "Mazatl Sprite",
+    "Mazatl Disciple",
+    "Soaring Soldier",
+    "Swinging Soldier",
+    "Arcane Contract"
+   ],
+   "payoffs": [
+    "Tailwhipped Coyotl",
+    "Pouncing Coyotl",
+    "Crouching Coyotl",
+    "Weaver",
+    "Momentous Weaver",
+    "Celestial Weaver",
+    "Sunspear Rising",
+    "Tide Oracle",
+    "Heroic Tide Caller"
+   ],
+   "notes": "Counts Aztecs only. Neutral or partner-faction plays don't advance these. Dealer spells here (Arcane Contract) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Sell",
+   "enablers": [
+    "Swung Drummer",
+    "Snacking Spear Thrower",
+    "Crouching Coyotl",
+    "Papalotl Coinbearer",
+    "Ruh-Roh Dogsitter",
+    "Double-Up Coinflipper",
+    "Shady Trader",
+    "Thrashing Death Metal"
+   ],
+   "payoffs": [
+    "Swung Drummer",
+    "Drummer",
+    "Tribal Drummer",
+    "Bounding Drummer",
+    "Snacking Spear Thrower",
+    "Crouching Coyotl",
+    "Papalotl Skedaddler",
+    "Papalotl Coinbearer",
+    "Imperial Urn",
+    "Fortune Blade",
+    "Frost Purse",
+    "Chimalma",
+    "Mountain Lioness",
+    "Malisa",
+    "The Hellscourge",
+    "Ritual Mask",
+    "Shapphire Necklace"
+   ],
+   "notes": "A sale returns 1 Coin (rules). Imperial Urn and Fortune Blade (Dec) treat sells like sacrifices. Ritual Mask and Shapphire Necklace are not in the December rotation. Dealer spells here (Frost Purse) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Start Turn",
+   "enablers": [
+    "Evergleam"
+   ],
+   "payoffs": [
+    "Primordial Vengeance",
+    "Zealous Spear Thrower",
+    "Spear Thrower's Selfie",
+    "Lunging Spear Thrower",
+    "Surging Tide Oracle",
+    "Tide Bender",
+    "Playday Oracle",
+    "Beach Bod Chalchi",
+    "Plunging Sunspear",
+    "Ancestral Sunspear",
+    "Marching Beat",
+    "Unyielding Helmet",
+    "Chica"
+   ],
+   "notes": "The natural Ritual tick also happens at Start Turn. Dealer spells here (Evergleam, Unyielding Helmet) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "End Turn",
+   "enablers": [],
+   "payoffs": [
+    "Lady Tonalli's Bond",
+    "Acolmiztli Bloodblade",
+    "Elder Tezozomoc",
+    "Nara Heartwhisper",
+    "The Artisan",
+    "Tribe Protector",
+    "The Hellscourge"
+   ],
+   "notes": "Lady Tonalli's Bond counts reductions made earlier the same turn, so do your sacrifices before ending the turn."
+  },
+  {
+   "trigger": "Kickstart",
+   "enablers": [
+    "Cool Boots",
+    "Temporal Catalyst"
+   ],
+   "payoffs": [
+    "Crimson Tonalli",
+    "Cosmic Ruler",
+    "Supreme Ruler",
+    "Tezcatlipoca Guardian",
+    "Ocelotl Guardian",
+    "Mirrored Lady Tonalli",
+    "Binder Lady Tonalli",
+    "Acolmiztli Bloodblade",
+    "Huitzilopochtli Paragon",
+    "Elder Tezozomoc",
+    "Aquamarine Devil",
+    "Arrogant Itzpapa",
+    "Skypiercer",
+    "Horned Helm",
+    "Sacred Mauler",
+    "Tizoc the Conqueror"
+   ],
+   "notes": "The sacrifice-count Kickstarts (Crimson Tonalli, Cosmic Ruler, Tezcatlipoca Guardian) are the finishers. Cool Boots and Temporal Catalyst (repeat/trigger a Kickstart) were in November rotations, not December. Sacred Mauler's plain copies and Tizoc's Neutral summon are not confirmed to re-fire Aztec Kickstarts. Dealer spells here (Cool Boots, Temporal Catalyst) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Death",
+   "enablers": [
+    "Triggered Demise",
+    "Double-Trouble Bjorn"
+   ],
+   "payoffs": [
+    "Coyotl Fetcher",
+    "Ameyalli",
+    "Tribal Etching",
+    "Acolmiztli Vanguard",
+    "Acolmiztli Warcry",
+    "Crimson Tonalli",
+    "Matryoshka Cuicapicqui",
+    "Kukulkan Guardian",
+    "Ocelotl Guardian",
+    "Huitzilopochtli Paragon",
+    "Metztli Paragon"
+   ],
+   "notes": "Sacrifice is worded 'Remove a unit' (keyword), not 'destroy' or 'die', so assume Death abilities do NOT fire on sacrifice (not confirmed in game). Death payoffs fire in combat, or in the shop phase via the Triggered Demise dealer spell (Dec w1, Clan War prep runs / Gauntlet only). Dealer spells here (Triggered Demise) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Attack",
+   "enablers": [
+    "Oaken Edge"
+   ],
+   "payoffs": [
+    "Gravebound Wind Splitter",
+    "Xolotl Guardian",
+    "Huitzilopochtli Paragon"
+   ],
+   "notes": "Multistrike doubles Attack triggers. Dealer spells here (Oaken Edge) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Hurt",
+   "enablers": [
+    "Paladin Galathil"
+   ],
+   "payoffs": [
+    "Lady Tonalli",
+    "Spiteful Lady Tonalli",
+    "Binder Lady Tonalli",
+    "Metztli Paragon"
+   ],
+   "notes": "Hurt fires even if the unit dies."
+  },
+  {
+   "trigger": "Offering Spell gained",
+   "enablers": [
+    "Coyotl",
+    "Tailwhipped Coyotl",
+    "Pouncing Coyotl",
+    "Coyotl Fetcher",
+    "Crouching Coyotl",
+    "Spear Thrower",
+    "Snacking Spear Thrower",
+    "Lunging Spear Thrower",
+    "Tribal Etching",
+    "Surging Tide Oracle",
+    "Tide Bender"
+   ],
+   "payoffs": [
+    "Ghost Stepper",
+    "Elder Tezozomoc"
+   ],
+   "notes": "Offerings take hand slots (6-card hand)."
+  },
+  {
+   "trigger": "Ongoing (delayed / turn counters)",
+   "enablers": [],
+   "payoffs": [
+    "Coyotl",
+    "Sunspear",
+    "Sunspear Warden",
+    "Nahuani",
+    "Veenah",
+    "Auric Dancer"
+   ],
+   "notes": "Ongoing units act only while on board. Coyotl and Sunspear fire 'After (2) turns'."
+  },
+  {
+   "trigger": "Capture / Summon in combat",
+   "enablers": [
+    "Cuicapicqui",
+    "Chief Cuicapicqui",
+    "Triumphant Cuicapicqui",
+    "Matryoshka Cuicapicqui",
+    "Gravebound Wind Splitter",
+    "Kukulkan Guardian",
+    "Tizoc the Conqueror"
+   ],
+   "payoffs": [
+    "Jingle-Go-Round"
+   ],
+   "notes": "Captured units return when the Cuicapicqui dies. Mimic Ameyalli (Ritual(10) transform) and Sunspear Guardian / Altar / Ancestral Altar / Sun-blessed Altar are Guardian/Aztec sources. Dealer spells here (Jingle-Go-Round) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Blood Bond",
+   "enablers": [
+    "Acolmiztli Vanguard",
+    "Acolmiztli Warcry",
+    "Acolmiztli Bloodblade",
+    "Lady Tonalli",
+    "Spiteful Lady Tonalli",
+    "Binder Lady Tonalli",
+    "Crimson Tonalli",
+    "Xolotl Guardian",
+    "Huitzilopochtli Paragon",
+    "Metztli Paragon",
+    "Aquamarine Devil",
+    "Cursed Tlalli",
+    "Skypiercer"
+   ],
+   "payoffs": [
+    "Huitzilopochtli Paragon",
+    "Xolotl Guardian"
+   ],
+   "notes": "Applied to ENEMIES: damage to one bonded enemy is copied to another bonded enemy."
+  },
+  {
+   "trigger": "Refresh",
+   "enablers": [
+    "Candy-Cane Soldier",
+    "Ancestral Sunspear",
+    "Hustling Coinflipper"
+   ],
+   "payoffs": [
+    "Candy-Cane Soldier",
+    "Sled-Ride Soldier",
+    "Gilded Crusader"
+   ],
+   "notes": "Candy-Cane/Sled-Ride Soldier: 'After you refresh the shop, sacrifice a non-Aztec unit and replace it with an Aztec' (2 uses; whether that Shop sacrifice counts for sacrifice payoffs is untested). Ancestral Sunspear and Candy-Cane's Ritual make refreshes cheaper or free."
+  }
+ ],
+ "combos": [
+  {
+   "id": "ritual-one-sacrifice-cascade",
+   "name": "Ritual(1) Cascade",
+   "category": "engine",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Mazatl Sprite",
+     "role": "enabler (card-neutral sacrifice)"
+    },
+    {
+     "type": "unit",
+     "name": "Flowing Ameyalli",
+     "role": "Ritual(1) payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Gift-Knitting Bloodblade",
+     "role": "Ritual(1) payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Primordial Exorcist",
+     "role": "Ritual(1) payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Floating Ghost Stepper",
+     "role": "Ritual-triggered payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Sacrificial Chalchi",
+     "role": "sacrifice payoff"
+    },
+    {
+     "type": "keyword",
+     "name": "Sacrifice",
+     "role": "rule"
+    },
+    {
+     "type": "keyword",
+     "name": "Ritual",
+     "role": "rule"
+    }
+   ],
+   "howItWorks": [
+    "Sacrifice (keyword): 'Remove a unit and reduce your units' Rituals by 1.' Ritual (keyword): 'Reduce X by 1 ... At 0, do something and reset.' A Ritual(1) unit therefore fires once on EVERY sacrifice, and once more on its normal Start Turn tick.",
+    "Fill the board with Ritual(1) bodies: Flowing Ameyalli 'Ritual(1): Give me +3/+3', Gift-Knitting Bloodblade 'Ritual(1): Gain +3/+3 everywhere', Primordial Exorcist 'Ritual(1): Give units in the Shop +2/+2 this game and your front row units +5/+5'.",
+    "Floating Ghost Stepper: 'When an ally's Ritual is triggered, give your units +2/+2.' Each Ritual(1) unit that fires adds +2/+2 to the whole board.",
+    "Sacrificial Chalchi: 'When a unit is sacrificed, give your units +6/+6.' This stacks on top of the Ritual fires.",
+    "Mazatl Sprite: 'Play: Sacrifice a unit to get an Aztec of its Tier.' It pays for the sacrifice: feed it a spare Tier 1 and you get a Tier 1 Aztec back."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "core from turn 3-5 (Ameyalli T1, Sprite/Bloodblade/Floating Ghost Stepper T2); Sacrificial Chalchi and Exorcist join at Tier 5",
+    "stage": "Group Stage onward; peaks in Final Stage"
+   },
+   "positioning": "Exorcist's +5/+5 goes to the front row only, so put your keepers in slots 1-3 and Exorcist/Ghost Stepper in the back row (slots 4-6), shielded per column. Mazatl Sprite needs a free slot to be played; it then removes the fodder, so keep one slot open on sacrifice turns.",
+   "payoff": "One sacrifice with Ameyalli, Bloodblade and Exorcist on board fires 3 Rituals. Floating Ghost Stepper gives +6/+6 to all your units (3 x +2/+2) and Sacrificial Chalchi another +6/+6, so +12/+12 to every unit. On top of that Ameyalli and Bloodblade each get +3/+3 and the front row gets +5/+5.",
+   "counters": [
+    "Early aggression before Tier 5 pieces arrive",
+    "Cleave and Flying, which reach back-row Ghost Stepper/Chalchi",
+    "Losing the Floating Ghost Stepper (2/3 base body) in combat if it isn't shielded"
+   ],
+   "notes": "Golden Flowing Ameyalli becomes Ritual(2) +8/+8, so it no longer fires on every sacrifice. Hold it as a non-golden if the cascade is your plan. Budget swaps: Channeling Ghost Stepper (its row only) for Floating, Acolmiztli Prowler (Ritual(1) +2 DMG) for Bloodblade, Primordial Host (+1/+1 Shop, +3/+3 front row) for Exorcist. Other Ritual(1) bodies that also fire on every sacrifice: Pa-Rum-Pum Drummer (+4/+4 self), Mirrored Lady Tonalli (+3/+3 self), Binder Lady Tonalli (+2/+3), Acolmiztli Warcry (allies +3 DMG), Papalotl Skedaddler (+1/+1), Primordial Host. Count reductions, not cards: the board has only 6 slots."
+  },
+  {
+   "id": "offering-into-ritual-one",
+   "name": "Offering Battery",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Lunging Spear Thrower",
+     "role": "Offering generator"
+    },
+    {
+     "type": "unit",
+     "name": "Coyotl Fetcher",
+     "role": "Offering generator"
+    },
+    {
+     "type": "unit",
+     "name": "Surging Tide Oracle",
+     "role": "Offering generator"
+    },
+    {
+     "type": "spell",
+     "name": "Offering Spell",
+     "role": "converter"
+    },
+    {
+     "type": "unit",
+     "name": "Primordial Exorcist",
+     "role": "Ritual(1) target"
+    },
+    {
+     "type": "unit",
+     "name": "Gift-Knitting Bloodblade",
+     "role": "Ritual(1) target"
+    },
+    {
+     "type": "unit",
+     "name": "Ghost Stepper",
+     "role": "Offering payoff"
+    }
+   ],
+   "howItWorks": [
+    "Offering Spell: 'Reduce a unit's Ritual by 1.' Cast it on a Ritual(1) unit and it fires immediately.",
+    "Lunging Spear Thrower: 'Play and Start Turn: Get an Offering Spell'. Coyotl Fetcher: 'Play and Death: Get an Offering Spell'. Surging Tide Oracle: 'Start Turn: Get 2 Offering Spells'. Together that is 3+ Offerings every turn.",
+    "Aim each Offering at Primordial Exorcist (Shop +2/+2 this game, front row +5/+5) or Gift-Knitting Bloodblade (+3/+3 everywhere). Each Offering is a free extra fire.",
+    "Ghost Stepper (Common): 'When you get an Offering Spell, give me +2/+2.' It grows from every Offering you receive."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turn 3 onward; Surging Tide Oracle at Tier 5",
+    "stage": "Group Stage"
+   },
+   "positioning": "Front row for the units that take Exorcist's +5/+5. Spear Thrower and Coyotl are 4/3 and 3/3, so put them in the back row or sell them once the engine runs.",
+   "payoff": "With Lunging Spear Thrower and Surging Tide Oracle, 3 Offerings per turn on Primordial Exorcist give Shop units +6/+6 this game and your front row +15/+15 every turn.",
+   "counters": [
+    "Hand clog (6-card hand; overflow is destroyed). Cast Offerings the turn you get them",
+    "Losing tempo early, because Offering generators are low-stat bodies"
+   ],
+   "notes": "The Ghost Stepper family is one slot. Common Ghost Stepper feeds on Offerings, Floating Ghost Stepper on Ritual triggers. Pick Floating once you have 3+ Ritual(1) units. Coyotl Fetcher's Death clause should fire only when it dies in combat; Sacrifice 'removes' a unit, so do not count on it from a sacrifice (untested). Spear Thrower (Common, 'Play: Get an Offering Spell') is the budget Lunging."
+  },
+  {
+   "id": "playday-paragon-factory",
+   "name": "Paragon Factory",
+   "category": "engine",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Playday Oracle",
+     "role": "engine"
+    },
+    {
+     "type": "unit",
+     "name": "Pa-Rum-Pum Drummer",
+     "role": "Paragon source (sacrificed each turn)"
+    },
+    {
+     "type": "unit",
+     "name": "Beach Bod Chalchi",
+     "role": "sacrifice-count payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Crimson Tonalli",
+     "role": "sacrifice-count finisher"
+    },
+    {
+     "type": "unit",
+     "name": "Tonatiuh Paragon",
+     "role": "bonus payoff if discovered"
+    }
+   ],
+   "howItWorks": [
+    "Playday Oracle: 'Start Turn: Sacrifice the unit to my right, then summon a plain copy of it.'",
+    "Put Pa-Rum-Pum Drummer to its right. 'Ongoing: When I am sacrificed, discover a Paragon.' Every Start Turn the Drummer is sacrificed (you discover a Paragon) and comes back as a plain copy, ready to repeat next turn.",
+    "Each loop is one sacrifice. It lowers all your Rituals by 1 and adds 1 to every 'sacrificed this game' counter: Beach Bod Chalchi 'Start Turn: Give allies +3/+3 for every unit sacrificed this game', Crimson Tonalli 'Kickstart: Give your units +10/+10 for each unit you sacrificed this game'.",
+    "If you discover Tonatiuh Paragon ('When you sacrifice an ally, give Aztecs everywhere +3/+3 and improve this by +3/+3'), every later loop also grows all your Aztecs, and the bonus increases each time."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+ (Playday Oracle is Tier 5)",
+    "stage": "late Group Stage / Final Stage"
+   },
+   "positioning": "'To my right' means adjacent in the same row. Oracle in slot 4 with the Drummer in slot 5, or slot 1 with slot 2. Check the in-game orientation on your first Start Turn. Keep both in the back row: the Drummer comes back as a plain 3/5 copy every turn, so it is not worth exposing.",
+   "payoff": "One Paragon (15/15 or 25/25 body) per turn, plus one sacrifice per turn for free. After 5 loops Crimson Tonalli's Kickstart alone is +50/+50 to each of your units.",
+   "counters": [
+    "Hand-size limit: Paragons are Discovered to hand, so leave space",
+    "Running out of turns. Start it by Tier 5 at the latest",
+    "Back-row reach (Flying) killing the Oracle"
+   ],
+   "notes": "Jolly Drummer (Epic, 'When I am sacrificed, get a Paragon') is the budget version: random Paragon instead of Discover. Snow-Shield Ruler to the right also works ('When I am sacrificed, discover a Paragon and give it half my stats'), but it is in the Ruler slot. Golden Playday Oracle does it '(Twice)'."
+  },
+  {
+   "id": "shop-pump-and-cash",
+   "name": "Pump the Shop, Eat the Shop",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Primordial Exorcist",
+     "role": "Shop pumper"
+    },
+    {
+     "type": "unit",
+     "name": "Flexing Cuicapicqui",
+     "role": "Shop pumper and wiper"
+    },
+    {
+     "type": "unit",
+     "name": "Mazatl Seeker",
+     "role": "cash-in (steal)"
+    },
+    {
+     "type": "unit",
+     "name": "Duping Wind Splitter",
+     "role": "cash-in (stats)"
+    },
+    {
+     "type": "unit",
+     "name": "Xolotl Guardian",
+     "role": "cash-in (absorb)"
+    },
+    {
+     "type": "unit",
+     "name": "Starbound Ruler",
+     "role": "cash-in (sacrifice stats)"
+    }
+   ],
+   "howItWorks": [
+    "Pump: Primordial Exorcist 'Ritual(1): Give units in the Shop +2/+2 this game'. Flexing Cuicapicqui 'When an ally is sacrificed give units in the Shop +4/+4 this game and sacrifice all units in the current Shop'. 'This game' buffs stay on everything the Shop offers later.",
+    "Flexing reacts only to an ALLY being sacrificed, so its own Shop wipe can't loop. Each ally sacrifice adds +4/+4 to future Shop units, and then a Refresh shows units that already carry the buff.",
+    "Cash in: Mazatl Seeker 'Play: Sacrifice a unit to steal a unit from the shop and give it +3/+3'. Duping Wind Splitter 'Sacrifice a random unit in the Shop to give its stats to an ally'. Xolotl Guardian 'Ritual(2): Absorb the units in the Shop, keep half of their stats and Refresh it'.",
+    "Starbound Ruler: 'When a unit is sacrificed, give me its stats.' If Shop units count as 'a unit', every Flexing wipe hands the Ruler the full stats of the pumped Shop."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 7-10",
+    "stage": "Group Stage (build) / Final Stage (cash)"
+   },
+   "positioning": "Exorcist's front-row bonus wants your carries in slots 1-3. Xolotl Guardian (25/25) is a front-row tank. Starbound Ruler goes in the front row once it is huge, or behind a Taunt.",
+   "payoff": "Each ally sacrifice with Flexing on board permanently adds +4/+4 to every future Shop unit. Exorcist adds +2/+2 per fire. After 5 sacrifices and 5 Exorcist fires, every Shop unit has +30/+30 before you buy it.",
+   "counters": [
+    "Not drawing a cash-in card (the community planner calls a pumper without a converter 'very little')",
+    "Coin starvation: buying pumped units still costs 3 each"
+   ],
+   "notes": "Caveat: the Sacrifice keyword ('Remove a unit and reduce your units' Rituals by 1') does not separate board and Shop units, and 'a unit is sacrificed' / 'units you sacrificed' are worded more broadly than 'ally'. Whether sacrificing units in the Shop counts for these payoffs has not been tested. Test it in one game before you build around it. Primordial Exorcist and Primordial Unity share the Primordial slot, so equip one. Festive Cuicapicqui (Epic) is the budget Flexing: +3/+3 and it only wipes non-Aztec Shop units."
+  },
+  {
+   "id": "reduction-tax",
+   "name": "Every Tick Pays",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Primordial Vengeance",
+     "role": "accelerator"
+    },
+    {
+     "type": "unit",
+     "name": "Zealous Spear Thrower",
+     "role": "accelerator"
+    },
+    {
+     "type": "relic",
+     "name": "Marching Beat",
+     "role": "accelerator"
+    },
+    {
+     "type": "unit",
+     "name": "Astral Ghost Stepper",
+     "role": "reduce payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Ceremonial Chalchi",
+     "role": "reduce payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Lady Tonalli's Bond",
+     "role": "reduce payoff"
+    }
+   ],
+   "howItWorks": [
+    "Accelerators: Primordial Vengeance 'Start Turn: Reduce your units' Rituals by 2'. Zealous Spear Thrower 'Start Turn: Reduce 2 allies' Ritual by 1'. Marching Beat 'Start Turn: Reduce a random ally's Ritual by 1'. Every Sacrifice also lowers all of them by 1.",
+    "Payoffs on each reduction: Astral Ghost Stepper '+3/+3 to me'. Ceremonial Chalchi 'give different allies +3/+3'. Lady Tonalli's Bond 'End Turn: Gain +3/+3 for each time an ally's Ritual was reduced this turn'.",
+    "Reduction payoffs count per Ritual ALLY that gets reduced. None of the three payoffs has a Ritual itself, so the Ritual bodies must be other units (Flowing Ameyalli, Gift-Knitting Bloodblade, Pa-Rum-Pum Drummer...). With 3 Ritual allies, one Sacrifice is 3 reductions, so Ceremonial Chalchi gives its different allies +9/+9."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Ceremonial Chalchi (6/10) and Astral Ghost Stepper (2/3) are the payoffs, so keep them in the back row. Lady Tonalli's Bond (6/5) can sit in the front row once it has grown.",
+   "payoff": "Realistic 6-slot board: Primordial Vengeance + Ceremonial Chalchi + Lady Tonalli's Bond + 3 Ritual allies. Vengeance's Start Turn = 3 reduction events, Marching Beat +1, each sacrifice +3 (if the fodder is not one of the Ritual allies). With 1 sacrifice per turn that is about 7 events: Ceremonial Chalchi gives its different allies about +21/+21 and Lady Tonalli's Bond gains about +21/+21 at End Turn. Astral Ghost Stepper (+3/+3 per event) is the alternative third payoff if you drop the Bond.",
+   "counters": [
+    "Too few Ritual units: payoffs scale with the number of Ritual allies",
+    "Back-row reach"
+   ],
+   "notes": "Board budget is the limit: 6 slots must hold the accelerator, the payoffs AND the Ritual bodies, so run 2 payoffs + 3-4 Ritual allies rather than all three payoffs. Not confirmed: whether a 'reduce by 2' counts as one reduction event or two, and whether the natural Start Turn tick counts as 'reduced'. The numbers above use the conservative count (one event per effect per ally). Primordial Vengeance shares the Primordial slot with Exorcist/Shifter/Unity. Ceremonial, Sacrificial, Slammin' and Beach Bod Chalchi are all one slot. Upbeat Chalchi (Epic, +2/+2) is the budget pick."
+  },
+  {
+   "id": "sacrifice-counter-kickstart",
+   "name": "Blood Price",
+   "category": "engine",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Crimson Tonalli",
+     "role": "finisher"
+    },
+    {
+     "type": "unit",
+     "name": "Beach Bod Chalchi",
+     "role": "permanent scaler"
+    },
+    {
+     "type": "unit",
+     "name": "Cosmic Ruler",
+     "role": "self scaler"
+    },
+    {
+     "type": "unit",
+     "name": "Devoted Spear Thrower",
+     "role": "cheap sacrifice"
+    },
+    {
+     "type": "unit",
+     "name": "Mazatl Sprite",
+     "role": "card-neutral sacrifice"
+    },
+    {
+     "type": "unit",
+     "name": "Lurking Wind Splitter",
+     "role": "sacrifice + team buff"
+    }
+   ],
+   "howItWorks": [
+    "Crimson Tonalli: 'Taunt. Kickstart: Give your units +10/+10 for each unit you sacrificed this game.' The counter covers the whole game.",
+    "Beach Bod Chalchi: 'Start Turn: Give allies +3/+3 for every unit sacrificed this game' gives permanent stats every turn that grow with the count. Cosmic Ruler: 'Kickstart: Give me +7/+7 for each unit you sacrificed this game'.",
+    "Feed the counter cheaply. Devoted Spear Thrower 'Play: Sacrifice me and gain 1 Coin' is a 2-coin net sacrifice. Mazatl Sprite replaces what it eats. Lurking Wind Splitter 'Sacrifice a unit to give your units +3/+3. If it was an ally, also get a Blessing Spell'."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "start counting from turn 3; Crimson at Tier 4",
+    "stage": "Group Stage build, Final Stage payoff"
+   },
+   "positioning": "Crimson Tonalli has Taunt, so enemies must attack it first wherever it stands (Taunt ignores back-row shielding). Its Kickstart fires at combat start before any attack, so it does not need to survive. Put it in front of your fragile payoffs' columns so its Taunt absorbs hits; its Death then gives an enemy Blood Bond.",
+   "payoff": "10 sacrifices = +100/+100 to every unit at combat start from Crimson Tonalli, plus +30/+30 per Start Turn from Beach Bod Chalchi.",
+   "counters": [
+    "Units that remove or transform a single carry",
+    "Losing early rounds while the counter is low"
+   ],
+   "notes": "Golden Crimson Tonalli gives '+20/+20 for each unit'. Crimson Tonalli and Lady Tonalli's Bond share a slot. Crimson is CT S and the best Tonalli in sacrifice lists. 'Kickstart: give' bonuses are presumably combat-only. Beach Bod's Start Turn buff is the permanent one."
+  },
+  {
+   "id": "blood-bond-web",
+   "name": "Blood Bond Web",
+   "category": "engine",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Acolmiztli Bloodblade",
+     "role": "Kickstart bond"
+    },
+    {
+     "type": "unit",
+     "name": "Binder Lady Tonalli",
+     "role": "Kickstart + Hurt bond"
+    },
+    {
+     "type": "unit",
+     "name": "Huitzilopochtli Paragon",
+     "role": "payoff"
+    },
+    {
+     "type": "hero",
+     "name": "Aquamarine Devil",
+     "role": "Kickstart bond"
+    },
+    {
+     "type": "relic",
+     "name": "Skypiercer",
+     "role": "Kickstart bond"
+    },
+    {
+     "type": "keyword",
+     "name": "Blood Bond",
+     "role": "rule"
+    }
+   ],
+   "howItWorks": [
+    "Blood Bond (keyword): 'Damage I take is also dealt to another ally with Blood Bond.' On enemies, every hit you land on a bonded enemy is copied onto another bonded enemy.",
+    "Kickstart sources: Acolmiztli Bloodblade (2 enemies), Binder Lady Tonalli (1, more on Hurt), Aquamarine Devil (2 random enemies), Skypiercer (2 random enemies).",
+    "Huitzilopochtli Paragon: 'Kickstart and Attack: Give an enemy Blood Bond. Death: Deal my DMG to enemies with Blood Bond.' Once most enemies are bonded, its death hits all of them for 25+."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6-10",
+    "stage": "Final Stage tie-breaker"
+   },
+   "positioning": "Huitzilopochtli goes in the front row so it attacks early and dies into a bonded board. Binder Lady Tonalli wants to be hit, so put it in the front row.",
+   "payoff": "5-6 bonded enemies at combat start. Every hit is effectively doubled, and Huitzilopochtli's Death deals 25 (golden: double DMG) to each bonded enemy.",
+   "counters": [
+    "Taunt walls, which make you hit one target",
+    "Barrier on enemy units, which absorbs the first copied hit"
+   ],
+   "notes": "Not a primary plan. It uses slots (Acolmiztli, Tonalli) that the Ritual(1) and Crimson lines want. Huitzilopochtli comes only from Paragon generators, so you can't count on it. Skypiercer is not in the December rotation (it was in November)."
+  },
+  {
+   "id": "gloating-quetzal",
+   "name": "Instant Guardians",
+   "category": "pair",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Gloating Weaver",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Altar of Quetzal",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Gloating Weaver: 'Play: Trigger an ally's Ritual ability 2 times, then Sacrifice it.'",
+    "Target Altar of Quetzal ('Ritual(7): Discover a Guardian. (2 left!)'). Both uses fire immediately and you Discover 2 Guardians (25/25) without waiting the 7-turn countdown.",
+    "The Altar is then sacrificed. That adds 1 to every sacrifice counter and lowers all your other Rituals by 1."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "the turn you have both (buy and play Altar of Quetzal, then play Gloating Weaver on it)",
+    "stage": "Group Stage round 4-5 or Final Stage"
+   },
+   "positioning": "Guardians are 25/25: put them in front-row slots 1-3. The Altar can sit anywhere for its one turn on board.",
+   "payoff": "2 Guardians (Kukulkan / Ocelotl / Xolotl / Tezcatlipoca, your choice each time) for 6 coins of cards, in one turn.",
+   "counters": [
+    "Hand space: Discovered Guardians go to hand",
+    "Transform or Capture effects on a lone Guardian"
+   ],
+   "notes": "Golden Gloating Weaver triggers 4 times, but the Altar has only 2 uses. Use the golden on Eclipse Manifest instead. Budget: Ancestral Altar (Ritual(5), 1 use) gives 1 Guardian."
+  },
+  {
+   "id": "gloating-manifest",
+   "name": "Double Eclipse",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Gloating Weaver",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Eclipse Manifest",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Gloating Weaver triggers an ally's Ritual 2 times, then sacrifices it.",
+    "Eclipse Manifest: 'Ritual(2): Give allies +5/+5.' Two triggers give +10/+10 to all allies, and those buffs stay after the Manifest is sacrificed.",
+    "The sacrifice adds 1 to the counters and lowers every other Ritual by 1. Ritual(1) units fire again."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turn 6-7",
+    "stage": "Group Stage tempo"
+   },
+   "positioning": "Any. The Manifest leaves the board the same turn.",
+   "payoff": "+10/+10 to every ally (golden Manifest: +20/+20; golden Weaver: 4 triggers = +20/+20) plus a sacrifice.",
+   "counters": [
+    "Low impact if your board is small"
+   ],
+   "notes": "Eclipse Sage (Epic, Ritual(2) +3/+3) is the budget target. In Clan War prep runs / Gauntlet, the Rebounding Trinket dealer spell lets you replay the Weaver for another round."
+  },
+  {
+   "id": "flexing-sacrificial-chalchi",
+   "name": "Shop Pyre",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Flexing Cuicapicqui",
+     "role": "multiplier"
+    },
+    {
+     "type": "unit",
+     "name": "Sacrificial Chalchi",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Flexing Cuicapicqui: 'When an ally is sacrificed ... sacrifice all units in the current Shop.' One ally sacrifice becomes 1 + (number of Shop units) sacrifices.",
+    "Sacrificial Chalchi: 'When a unit is sacrificed, give your units +6/+6.' It says 'a unit', not 'ally', so if the wording holds each Shop unit counts.",
+    "By the Sacrifice keyword, each of those sacrifices also lowers your Rituals by 1, so Ritual(1) units fire once per Shop unit as well."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Both stay in the back row (7/3 and 6/10 bodies whose value is passive).",
+   "payoff": "Per ally sacrifice with a 3-unit Shop: 4 x +6/+6 = +24/+24 to your units, and Shop units get +4/+4 this game.",
+   "counters": [
+    "Rules risk (see notes)",
+    "It wipes the Shop you wanted to buy from. Buy first, then sacrifice"
+   ],
+   "notes": "Caveat: the Sacrifice keyword ('Remove a unit and reduce your units' Rituals by 1') does not separate board and Shop units, and 'a unit is sacrificed' / 'units you sacrificed' are worded more broadly than 'ally'. Whether sacrificing units in the Shop counts for these payoffs has not been tested. Test it in one game before you build around it. Order matters: buy what you want from the Shop BEFORE the ally sacrifice, because Flexing deletes the current Shop."
+  },
+  {
+   "id": "starbound-flexing",
+   "name": "Star Eater",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Starbound Ruler",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Flexing Cuicapicqui",
+     "role": "feeder"
+    }
+   ],
+   "howItWorks": [
+    "Flexing gives Shop units +4/+4 this game each time an ally is sacrificed, then sacrifices the current Shop.",
+    "Starbound Ruler: 'When a unit is sacrificed, give me its stats.' It takes the full stats of every pumped Shop unit Flexing destroys, and of every ally you sacrifice.",
+    "Shop buffs are 'this game', so each wipe feeds the Ruler more than the last."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 9+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Starbound Ruler in front slot 1 or 2 once it is the biggest unit. Pair it with Arrogant Itzpapa or Taunt elsewhere so it doesn't die before attacking.",
+   "payoff": "With 3 wipes of a 3-unit Shop at +12/+12 average, the Ruler gains about +100/+100 on top of its own sacrifices.",
+   "counters": [
+    "Capture or transform",
+    "Shop-unit counting uncertainty"
+   ],
+   "notes": "Caveat: the Sacrifice keyword ('Remove a unit and reduce your units' Rituals by 1') does not separate board and Shop units, and 'a unit is sacrificed' / 'units you sacrificed' are worded more broadly than 'ally'. Whether sacrificing units in the Shop counts for these payoffs has not been tested. Test it in one game before you build around it. Golden Starbound Ruler gains 'double its stats'. Ruler (Rare, '+5/+5 per sacrifice') is the budget version and doesn't depend on unit size."
+  },
+  {
+   "id": "tide-exorcist",
+   "name": "Tidal Pump",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Surging Tide Oracle",
+     "role": "Offering source"
+    },
+    {
+     "type": "unit",
+     "name": "Primordial Exorcist",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Surging Tide Oracle: 'Start Turn: Get 2 Offering Spells.'",
+    "Cast both Offerings on Primordial Exorcist (Ritual(1)). With its own tick that is 3 fires per turn, each giving 'units in the Shop +2/+2 this game and your front row units +5/+5'.",
+    "Surging Tide Oracle's own Ritual(5) ('Trigger a different ally's Ritual') gives a 4th fire when it lands on Exorcist. The text doesn't say whether you choose the target, so keep few other Ritual units if you want it guaranteed."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Front row (slots 1-3) holds the units you want growing. Both pieces go in the back row.",
+   "payoff": "Per turn: Shop units +6/+6 this game, front row +15/+15, more when the Oracle's Ritual fires.",
+   "counters": [
+    "Board without front-row carries",
+    "Both pieces are Tier 5 and slow to assemble"
+   ],
+   "notes": "Both are Tier 5 Legendaries in different slots (Oracle, Primordial). Tide Bender (also 'Start Turn: Get 2 Offering Spells') is the alternative Oracle version if you also want Shop sacrifices."
+  },
+  {
+   "id": "swung-drummer-cascade",
+   "name": "Drumroll",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Swung Drummer",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Floating Ghost Stepper",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Swung Drummer: 'Sell: Give your units +4/+4 and reduce all Rituals by 1.'",
+    "Selling it fires every Ritual(1) unit on your board. Floating Ghost Stepper gives +2/+2 to your units per Ritual fired.",
+    "Buying for 3 and selling for 1 makes this a 2-coin team buff you can repeat whenever a copy shows up."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turn 5+",
+    "stage": "Group Stage"
+   },
+   "positioning": "Needs one free slot for the turn you play it; sell it the same turn. If the board is full, sell a fodder unit first (that sale also counts for Imperial Urn / Fortune Blade).",
+   "payoff": "+4/+4 to all, plus +2/+2 to all per Ritual(1) unit. With 3 Ritual(1) units that is +10/+10 to every unit per sale.",
+   "counters": [
+    "Needs copies in the Shop; 6 copies in the pool"
+   ],
+   "notes": "Golden Swung Drummer: '+8/+8 and reduce all Rituals by 1'. With Imperial Urn (Dec) each sale adds +2/+2 to your other units, and with Fortune Blade it gives a Coin. Budget: Bounding Drummer (+3/+3, reduces 2 allies' Rituals; card text truncated in our data)."
+  },
+  {
+   "id": "blood-pledge-weaver",
+   "name": "Pledge Parade",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Blood-Pledge Spear Thrower",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Celestial Weaver",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Blood-Pledge Spear Thrower: 'Play: Give an ally +2/+2 for each Aztec on the board, then Sacrifice me and gain 1 Coin.'",
+    "Celestial Weaver: 'When you play an Aztec, give your units +4/+4.' Playing the Spear Thrower triggers it.",
+    "The self-sacrifice gives back 1 Coin, lowers all Rituals by 1 and adds 1 to sacrifice counters."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turn 6+",
+    "stage": "Group Stage"
+   },
+   "positioning": "The Spear Thrower doesn't stay. Celestial Weaver (5/7) can tank in the front row.",
+   "payoff": "With 5 Aztecs: +10/+10 to one ally, +4/+4 to all, 1 Coin back, 1 sacrifice, for a net 2 coins.",
+   "counters": [
+    "Off-faction boards (it counts Aztecs only)"
+   ],
+   "notes": "Momentous Weaver (Epic) has the same Aztec-play buff without the Ritual and is the budget pick. Devoted Spear Thrower is the budget Blood-Pledge (no ally buff)."
+  },
+  {
+   "id": "unity-flexing",
+   "name": "Unity Feast",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Primordial Unity",
+     "role": "carry + auto-sacrifice"
+    },
+    {
+     "type": "unit",
+     "name": "Flexing Cuicapicqui",
+     "role": "Shop pumper"
+    }
+   ],
+   "howItWorks": [
+    "Primordial Unity: 'Ongoing: Sacrifice the first unit you play each turn and gain its stats and a random keyword.' That is one guaranteed ally sacrifice per turn.",
+    "That sacrifice triggers Flexing Cuicapicqui: Shop units +4/+4 this game, then the current Shop is wiped (Refresh to see the buffed offer).",
+    "Next turn, play a buffed Shop unit first. Unity absorbs its larger stats, and the sacrifice pumps the Shop again."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Unity is your front-row carry (slot 1 or 2). Flexing goes in the back row.",
+   "payoff": "+4/+4 compounding on every Shop unit per turn, and Unity grows by the full stats of the best Shop unit each turn plus a keyword.",
+   "counters": [
+    "Unity eats your first play every turn. Play fodder or pumped Shop units first, never a key piece"
+   ],
+   "notes": "Unity takes the Primordial slot, so no Exorcist or Vengeance. Buy before the sacrifice, because Flexing wipes the current Shop."
+  },
+  {
+   "id": "shifter-front-carry",
+   "name": "Shifting Weight",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Primordial Shifter",
+     "role": "grower"
+    },
+    {
+     "type": "unit",
+     "name": "Zealous Spear Thrower",
+     "role": "accelerator"
+    }
+   ],
+   "howItWorks": [
+    "Primordial Shifter: 'When an ally's Ritual is reduced, gain +5/+5. Ritual(4): Transfer my stats to the unit in front of me.'",
+    "Zealous Spear Thrower reduces 2 allies' Rituals at every Start Turn: +10/+10 to Shifter per turn before any sacrifice. Each sacrifice adds +5/+5 per Ritual ally.",
+    "When Shifter's own Ritual(4) fires, the whole pile moves to the unit in front of it. That turns one back-row grower into a front-row monster."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Shifter in the back row (slot 4/5/6), directly behind the carry in the same column (slot 1/2/3). 'In front of me' is the shielding column.",
+   "payoff": "About +20/+20 to +40/+40 per turn into Shifter, all moved to the front carry every 4 turns (faster with sacrifices, which also lower Shifter's own Ritual).",
+   "counters": [
+    "The front carry dying before the transfer"
+   ],
+   "notes": "Primordial Ritualist (Epic) is the budget version: +3/+3 per reduction, Ritual(10), transfers half. It is in the same slot as Vengeance and Exorcist."
+  },
+  {
+   "id": "lurking-jolly",
+   "name": "Offering at the Altar",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Lurking Wind Splitter",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Jolly Drummer",
+     "role": "fodder"
+    }
+   ],
+   "howItWorks": [
+    "Lurking Wind Splitter: 'Play: Sacrifice a unit to give your units +3/+3. If it was an ally, also get a Blessing Spell.'",
+    "Sacrifice Jolly Drummer ('When I am sacrificed, get a Paragon'). One play gives a team buff, a Blessing Spell and a 15/15-25/25 Paragon."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turn 5-7",
+    "stage": "Group Stage"
+   },
+   "positioning": "Jolly Drummer must be on your board when the Wind Splitter is played (the 'If it was an ally' clause needs an ally). Lurking Wind Splitter needs a free slot to be played.",
+   "payoff": "+3/+3 to all + a Blessing Spell + a random Paragon (15/15 or 25/25) from two Tier 3 cards.",
+   "counters": [
+    "Paragon is random (Jolly 'get', not discover)"
+   ],
+   "notes": "Pa-Rum-Pum Drummer (Legendary) discovers the Paragon instead, but it is the same slot. Blessing Spell effect text is not in our data."
+  },
+  {
+   "id": "snowball-sprite-exit",
+   "name": "Snowball Exit",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Snowball-Fight Ruler",
+     "role": "bank"
+    },
+    {
+     "type": "unit",
+     "name": "Mazatl Sprite",
+     "role": "exit"
+    }
+   ],
+   "howItWorks": [
+    "Snowball-Fight Ruler: 'When you sacrifice a different ally, I gain half its stats. When you sacrifice me, discover a Paragon and give it half my stats.'",
+    "Once it has absorbed several sacrifices, play Mazatl Sprite and sacrifice the Ruler: you get a Tier 5 Aztec ('an Aztec of its Tier') and discover a Paragon carrying half the Ruler's stats.",
+    "Two bodies for one slot, and the sacrifice counts for Crimson Tonalli and Beach Bod."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "late, when the board is full and you need more value per slot",
+    "stage": "Final Stage"
+   },
+   "positioning": "Snowball Ruler goes in the back row while it banks stats.",
+   "payoff": "A Discovered Paragon (15/15 or 25/25 base) carrying half the Ruler's grown stats, plus a fresh Tier 5 Aztec from Mazatl Sprite.",
+   "counters": [
+    "Losing the Ruler in combat before you cash it"
+   ],
+   "notes": "Golden Snowball-Fight Ruler gives the Paragon its FULL stats. Snow-Shield Ruler (Epic) is the budget version (no absorbing)."
+  },
+  {
+   "id": "slammin-quetzal",
+   "name": "Echoing Altar",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Slammin' Chalchi",
+     "role": "multiplier"
+    },
+    {
+     "type": "unit",
+     "name": "Altar of Quetzal",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Slammin' Chalchi: 'When a Ritual is triggered, trigger it again. (3 left!)'.",
+    "When Altar of Quetzal's Ritual(7) fires, it fires again: 2 Guardian Discovers from one countdown, which spends both of the Altar's uses.",
+    "Spend the other Slammin' uses on Eclipse Manifest (+5/+5 allies twice) or Swinging Soldier (an extra Aztec)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 9+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Both in the back row.",
+   "payoff": "2 Guardians for one 7-turn countdown (which accelerators shorten).",
+   "counters": [
+    "Uses get spent on the wrong Ritual: Slammin' copies the NEXT Ritual that fires, and Ritual(1) units fire on every sacrifice, so the 3 uses can vanish before the Altar fires",
+    "Altar of Quetzal's Ritual(7) is slow without accelerators"
+   ],
+   "notes": "Uses are limited (3, golden '(3 left!)' fires twice each). Slammin' takes the Chalchi slot that Sacrificial and Beach Bod also want. Gloating Weaver + Altar of Quetzal is faster and doesn't use the Chalchi slot."
+  },
+  {
+   "id": "tide-caller-quetzal",
+   "name": "Tide Caller's Call",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Heroic Tide Caller",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Altar of Quetzal",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Heroic Tide Caller: 'Ritual(7): Trigger a different ally's Ritual. Ongoing: Playing an Aztec reduces my Ritual by 1.'",
+    "Play 2 Aztecs per turn and the Caller's countdown drops by 3 per turn (tick + 2 plays), faster with sacrifices. When it fires, it fires Altar of Quetzal (Guardian discover).",
+    "Altar of Quetzal has only '(2 left!)' uses, so the Caller does not add Guardians beyond 2: it brings the Altar's 2 Discovers forward (each Caller fire is one Altar use without waiting for the 7-turn countdown)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 9+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Back row.",
+   "payoff": "Altar of Quetzal's 2 Guardians arrive several turns sooner; after the Altar's uses are spent, aim the Caller at Eclipse Manifest or Swinging Soldier.",
+   "counters": [
+    "Off-faction plays don't reduce it"
+   ],
+   "notes": "'A different ally's Ritual' doesn't say random or chosen. If it is random, keep Altar of Quetzal your only valuable Ritual target. Tide Oracle (Epic, Ritual(9)) is the budget version."
+  },
+  {
+   "id": "gold-sleigh-season",
+   "name": "Season's Paragons",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Gold-Sleigh Sunspear",
+     "role": "Paragon source"
+    },
+    {
+     "type": "unit",
+     "name": "Spirit of the Season Oracle",
+     "role": "Paragon buffer"
+    }
+   ],
+   "howItWorks": [
+    "Gold-Sleigh Sunspear: 'Play: Sacrifice me to discover a Paragon and give it half my stats.' It is a Tier 4 Paragon on the turn you buy it.",
+    "Spirit of the Season Oracle: 'Ritual(3): Give Paragons and Guardians everywhere +4/+4. Ongoing: When you sacrifice an ally, improve this everywhere by +4/+4.'",
+    "Every sacrifice (the Sunspear's own included) grows the Oracle's Ritual buff, and each fire hits every Paragon/Guardian, including ones in hand and Shop ('everywhere')."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Paragons/Guardians in front, the Oracle in the back row.",
+   "payoff": "After 5 sacrifices the Oracle gives +24/+24 to every Paragon and Guardian per fire (every 3 turns, faster with reductions).",
+   "counters": [
+    "Few Paragons/Guardians on board"
+   ],
+   "notes": "Spirit of the Season Oracle takes the Oracle slot, which Playday Oracle also wants. Star-Topper Oracle (Epic, +2/+2 / +2/+2) is the budget version. Gift-Bearing Sunspear (Epic) is the budget Gold-Sleigh (random 'get' instead of discover)."
+  },
+  {
+   "id": "matryoshka-capture-guardian",
+   "name": "Seventh Seat",
+   "category": "pair",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Matryoshka Cuicapicqui",
+     "role": "capturer"
+    },
+    {
+     "type": "unit",
+     "name": "Xolotl Guardian",
+     "role": "captured reserve"
+    },
+    {
+     "type": "keyword",
+     "name": "Capture",
+     "role": "rule"
+    }
+   ],
+   "howItWorks": [
+    "Capture (keyword): 'Remove a unit. When I die, summon it.' Matryoshka Cuicapicqui: 'Play: Capture a different unit. Death: Give it my stats until next turn.'",
+    "Capture a Guardian or grown carry. It leaves the board (that frees a slot for another unit) and comes back when the Cuicapicqui dies, with the Cuicapicqui's stats added.",
+    "That is a 7th body over a 6-slot board."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turn 7+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Cuicapicqui in the front row (7/3) so it dies early and releases the reserve into its slot (summoned units take that slot's place in the attack order).",
+   "payoff": "A 25/25+ unit arrives mid-combat. In Clan War prep runs / Gauntlet, the Jingle-Go-Round dealer spell gives the first summon each combat DMG equal to your strongest unit.",
+   "counters": [
+    "A captured unit's Ritual/Ongoing does nothing while captured"
+   ],
+   "notes": "It takes the Cuicapicqui slot that Flexing wants. Use it only in Guardian-heavy plans."
+  },
+  {
+   "id": "hero-tezozomoc-hand",
+   "name": "Elder's Full Hand",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Elder Tezozomoc",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Lunging Spear Thrower",
+     "role": "hand filler"
+    },
+    {
+     "type": "unit",
+     "name": "Surging Tide Oracle",
+     "role": "hand filler"
+    },
+    {
+     "type": "spell",
+     "name": "Offering Spell",
+     "role": "hand card"
+    }
+   ],
+   "howItWorks": [
+    "Elder Tezozomoc: 'End Turn: Get a Coin Spell. Kickstart: Your units gain stats equal to your Shop Tier for each unit or spell in your hand.'",
+    "Aztec Offering generators keep the hand full. Choose each turn: cast Offerings on Ritual(1) units in the shop phase, or keep them for the Kickstart bonus.",
+    "The hero itself adds a Coin Spell each End Turn, which is both economy and a hand card."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "all game",
+    "stage": "both; strongest at Tier 4-5"
+   },
+   "positioning": "No positioning needs.",
+   "payoff": "At Tier 5 with 6 cards in hand: +30/+30 to each unit at combat start (reading 'stats equal to your Shop Tier' as +N/+N per card).",
+   "counters": [
+    "Hand overflow is destroyed. Stop at 6"
+   ],
+   "notes": "Hero slot 1 of 5. The community rates it A and Vyper reportedly calls it the safest pick. It is the best hero for the Offering Battery."
+  },
+  {
+   "id": "hero-golden-sentinel",
+   "name": "Last Guardian Standing",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "The Golden Sentinel",
+     "role": "clutch"
+    },
+    {
+     "type": "unit",
+     "name": "Starbound Ruler",
+     "role": "last-unit candidate"
+    },
+    {
+     "type": "unit",
+     "name": "Xolotl Guardian",
+     "role": "last-unit candidate"
+    }
+   ],
+   "howItWorks": [
+    "The Golden Sentinel: 'When you have 1 unit left, make it Golden and give it 3 random keywords. (1 left!)'",
+    "Xochi boards often end combat with one huge unit (a Guardian or a grown Starbound Ruler). Turning that survivor Golden (golden base stats are double, e.g. Xolotl Guardian 25/25 -> 50/50) and adding 3 keywords can swing the fight.",
+    "Do NOT plan on Crimson Tonalli being the survivor: it has Taunt, so it is attacked first and rarely the last unit. Whether the Golden status stays after combat is not stated on the card."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "any (1 use)",
+    "stage": "Final Stage hearts"
+   },
+   "positioning": "Put your intended survivor in the back row behind Taunt so it is last alive.",
+   "payoff": "One free Golden upgrade of your best carry plus 3 keywords.",
+   "counters": [
+    "One use only"
+   ],
+   "notes": "Hero slot 2 of 5. Community tier S. One use per run, so it is a single clutch save, not an engine."
+  },
+  {
+   "id": "hero-nahuani-copies",
+   "name": "Nahuani's Echoes",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Nahuani",
+     "role": "copier"
+    },
+    {
+     "type": "unit",
+     "name": "Pa-Rum-Pum Drummer",
+     "role": "copy target"
+    },
+    {
+     "type": "unit",
+     "name": "Altar of Quetzal",
+     "role": "copy target"
+    }
+   ],
+   "howItWorks": [
+    "Nahuani: 'After (1) turn(s), get a plain copy of a random unit on the board. (increases the turns by 1 after each trigger)'.",
+    "On a board of Paragons, Guardians and Paragon generators, every copy is valuable: a plain Guardian is still 25/25 with its effect, and a plain Pa-Rum-Pum Drummer is another Paragon when sacrificed.",
+    "A plain copy of Altar of Quetzal restarts the 2-Guardian countdown."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "copies on turns 1, 3, 6, 10 after pick",
+    "stage": "Group Stage"
+   },
+   "positioning": "Not needed.",
+   "payoff": "3-4 extra units per run, often Tier 5.",
+   "counters": [
+    "Random target. Keep fodder off the board when a copy is due"
+   ],
+   "notes": "Hero slot 3 of 5 for Paragon/Guardian plans."
+  },
+  {
+   "id": "hero-nara-wide",
+   "name": "Nara's Endurance",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Nara Heartwhisper",
+     "role": "defense"
+    },
+    {
+     "type": "unit",
+     "name": "Beach Bod Chalchi",
+     "role": "wide-board scaler"
+    }
+   ],
+   "howItWorks": [
+    "Nara Heartwhisper: 'End Turn: Give your units +1 HP until next turn. Any that die next combat gain it permanently!'",
+    "Xochi already gives team-wide buffs every turn (Beach Bod Chalchi, Floating Ghost Stepper). Nara adds steady HP to the whole board, and early deaths still keep the HP."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "all game",
+    "stage": "Group Stage"
+   },
+   "positioning": "Not needed.",
+   "payoff": "+1 HP per unit per turn with no setup.",
+   "counters": [
+    "Low ceiling"
+   ],
+   "notes": "Community tier A. Hero slot 4 of 5 for safe early play."
+  },
+  {
+   "id": "hero-chimalma-sells",
+   "name": "Chimalma's Market",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Chimalma",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Swung Drummer",
+     "role": "sell target"
+    },
+    {
+     "type": "unit",
+     "name": "Papalotl Coinbearer",
+     "role": "sell target"
+    }
+   ],
+   "howItWorks": [
+    "Chimalma: 'After you sell a unit, gain 2 Coins next turn. (3 left!)'.",
+    "Swung Drummer and Papalotl Coinbearer already want to be sold. With Chimalma a Swung Drummer sale nets +1 now and +2 next turn, so the team buff pays for itself.",
+    "Imperial Urn and Fortune Blade (Dec) also trigger on sells."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 3-8",
+    "stage": "Group Stage"
+   },
+   "positioning": "Not needed.",
+   "payoff": "+6 coins over 3 sells.",
+   "counters": [
+    "Only 3 uses"
+   ],
+   "notes": "Hero slot 5 of 5 for economy plans. Alternatives: Mountain Lioness ('first unit you sell after each Shop upgrade sells for +1 Coin') or Malisa ('When you sell a unit, reduce the Shop upgrade cost by 1 until next turn')."
+  },
+  {
+   "id": "hero-galathil-taunt",
+   "name": "Galathil's Blessing",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Paladin Galathil",
+     "role": "keyword engine"
+    },
+    {
+     "type": "unit",
+     "name": "Crimson Tonalli",
+     "role": "Taunt target"
+    }
+   ],
+   "howItWorks": [
+    "Paladin Galathil (Active, 1 gold): 'Choose a unit. Give it \"Hurt: Give your units a random keyword.\" until next turn.'",
+    "Give it to Crimson Tonalli. Its Taunt draws hits, and each hit gives your whole board a random keyword."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "every turn from mid-game",
+    "stage": "Final Stage"
+   },
+   "positioning": "Crimson Tonalli's Taunt pulls attacks from any slot, so the column does not matter; what matters is that it has enough HP to be Hurt several times.",
+   "payoff": "3-5 random keywords per unit per combat.",
+   "counters": [
+    "Costs 1 gold every turn"
+   ],
+   "notes": "Community tier B. Good in the 5th hero slot instead of Chimalma once your economy is stable."
+  },
+  {
+   "id": "hero-tizoc-jingle",
+   "name": "Tizoc's Herald",
+   "category": "hero",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Tizoc the Conqueror",
+     "role": "summoner"
+    },
+    {
+     "type": "spell",
+     "name": "Jingle-Go-Round",
+     "role": "summon buff"
+    }
+   ],
+   "howItWorks": [
+    "Tizoc the Conqueror: 'Kickstart: When you have space, summon a random Neutral unit from your current Shop Tier and trigger its Play, Death or Kickstart ability.'",
+    "Jingle-Go-Round (Dec spell): 'The first (1) unit you summon each combat gains DMG equal to your strongest unit.' Tizoc's summon is the first summon of combat."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "late",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "Leave one slot empty. Tizoc needs space.",
+   "payoff": "An extra attacker each combat with your strongest unit's DMG.",
+   "counters": [
+    "An open slot costs you a real unit"
+   ],
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Works only if you can spare a board slot. Jingle-Go-Round rotates weekly."
+  },
+  {
+   "id": "hero-artisan-freeze",
+   "name": "Artisan's Lock",
+   "category": "hero",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "The Artisan",
+     "role": "Shop pumper"
+    },
+    {
+     "type": "unit",
+     "name": "Mazatl Seeker",
+     "role": "cash-in"
+    },
+    {
+     "type": "unit",
+     "name": "Xolotl Guardian",
+     "role": "cash-in"
+    }
+   ],
+   "howItWorks": [
+    "The Artisan: 'End Turn: Locked units in the Shop gain +3/+3.'",
+    "Freeze a Shop of good units and they grow every turn. Cash in with Mazatl Seeker (steal +3/+3) or Xolotl Guardian's Ritual(2) absorb."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "mid",
+    "stage": "Group Stage"
+   },
+   "positioning": "Not needed.",
+   "payoff": "+3/+3 per locked unit per turn.",
+   "counters": [
+    "A locked Shop means no new units"
+   ],
+   "notes": "Defender Okhla ('When you upgrade the Shop, give Shop units everywhere +2/+2') is the other Shop-pump hero."
+  },
+  {
+   "id": "hero-itzpapa-back-right",
+   "name": "Rearguard Ward",
+   "category": "hero",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Arrogant Itzpapa",
+     "role": "protection"
+    },
+    {
+     "type": "unit",
+     "name": "Starbound Ruler",
+     "role": "protected carry"
+    }
+   ],
+   "howItWorks": [
+    "Arrogant Itzpapa: 'Kickstart: Give your back-right ally Barrier and Taunt.'",
+    "Put a big carry (Starbound Ruler, Guardian) in slot 6. It soaks the first hit with Barrier and pulls attacks away from fragile front-row payoffs."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "all game",
+    "stage": "both"
+   },
+   "positioning": "Slot 6 (back-right). Taunt overrides column shielding, so it is targeted like a front-row unit.",
+   "payoff": "A free Barrier and Taunt every combat.",
+   "counters": [
+    "Enemy Taunt steal"
+   ],
+   "notes": "Skip it if Crimson Tonalli already provides your Taunt."
+  },
+  {
+   "id": "relic-marching-beat",
+   "name": "Marching Beat Metronome",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Marching Beat",
+     "role": "accelerator"
+    },
+    {
+     "type": "unit",
+     "name": "Flowing Ameyalli",
+     "role": "Ritual(1) target"
+    },
+    {
+     "type": "unit",
+     "name": "Astral Ghost Stepper",
+     "role": "reduce payoff"
+    }
+   ],
+   "howItWorks": [
+    "Marching Beat (Tier 2, DEC 2026 rotation): 'Start Turn: Reduce a random ally's Ritual by 1.'",
+    "On a Ritual(1) unit that is a second fire per turn. On anything else it shortens the countdown, and it counts as a reduction for Astral Ghost Stepper ('When an ally's Ritual is reduced, give me +3/+3')."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "pick on reaching Tier 2",
+    "stage": "whole run"
+   },
+   "positioning": "Not needed.",
+   "payoff": "One extra reduction per turn for the whole game: +1 Ritual fire or a turn off Altar of Quetzal.",
+   "counters": [
+    "Random target"
+   ],
+   "notes": "In rotation for December 2026 only. Best Tier 2 pick this month."
+  },
+  {
+   "id": "relic-imperial-urn",
+   "name": "Imperial Tribute",
+   "category": "relic",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Imperial Urn",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Playday Oracle",
+     "role": "sacrifice engine"
+    },
+    {
+     "type": "unit",
+     "name": "Swung Drummer",
+     "role": "sell enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Devoted Spear Thrower",
+     "role": "sacrifice enabler"
+    }
+   ],
+   "howItWorks": [
+    "Imperial Urn (Tier 3, DEC rotation): 'When you sacrifice or sell a unit, give other units +2/+2.'",
+    "Every Xochi action counts: Playday Oracle's Start Turn sacrifice, Swung Drummer's sale, Devoted Spear Thrower's self-sacrifice, Mazatl and Wind Splitter plays, and ordinary sells."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "pick on reaching Tier 3",
+    "stage": "whole run"
+   },
+   "positioning": "Not needed.",
+   "payoff": "Usually 2-4 triggers per turn = +4/+4 to +8/+8 to the whole board every turn, uncapped.",
+   "counters": [
+    "None structural"
+   ],
+   "notes": "December 2026 only. With Flexing Cuicapicqui, Shop wipes may also count. Caveat: the Sacrifice keyword ('Remove a unit and reduce your units' Rituals by 1') does not separate board and Shop units, and 'a unit is sacrificed' / 'units you sacrificed' are worded more broadly than 'ally'. Whether sacrificing units in the Shop counts for these payoffs has not been tested. Test it in one game before you build around it."
+  },
+  {
+   "id": "relic-ancient-crest",
+   "name": "Crest of Rebirth",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Ancient Crest",
+     "role": "copier"
+    },
+    {
+     "type": "unit",
+     "name": "Gold-Sleigh Sunspear",
+     "role": "Paragon loop"
+    },
+    {
+     "type": "unit",
+     "name": "Pa-Rum-Pum Drummer",
+     "role": "Paragon loop"
+    }
+   ],
+   "howItWorks": [
+    "Ancient Crest (Tier 4, DEC rotation; Epic level 5 text): 'Once per turn, when you sacrifice a unit get a plain copy of it. (2 uses left!)'",
+    "Sacrifice Gold-Sleigh Sunspear (Play: sacrifice me, discover a Paragon) and you get a plain copy. Replay it next turn for a second Paragon.",
+    "Same with Pa-Rum-Pum Drummer: each copy is another 'When I am sacrificed, discover a Paragon'."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "pick on reaching Tier 4",
+    "stage": "Group Stage"
+   },
+   "positioning": "Not needed.",
+   "payoff": "2 extra Paragons (the 2 uses) from generators you already own.",
+   "counters": [
+    "Plain copies lose buffs, so use it on generators, not on grown carries"
+   ],
+   "notes": "December 2026 (also Aug/Oct). Lower relic levels are worse (Basic: 'get a unit'; Rare: 1 use)."
+  },
+  {
+   "id": "relic-fortune-blade",
+   "name": "Fortune Blade Income",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Fortune Blade",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Playday Oracle",
+     "role": "free sacrifice"
+    },
+    {
+     "type": "unit",
+     "name": "Devoted Spear Thrower",
+     "role": "cheap sacrifice"
+    }
+   ],
+   "howItWorks": [
+    "Fortune Blade (Tier 5, DEC rotation): 'The first 2 times you sacrifice or sell a unit each turn, get a Coin.'",
+    "Playday Oracle's Start Turn sacrifice gives the first Coin automatically. One sell or Mazatl/Spear Thrower sacrifice gives the second."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "pick on reaching Tier 5",
+    "stage": "Final Stage"
+   },
+   "positioning": "Not needed.",
+   "payoff": "+2 Coins every turn, which is about one more Tier 5 unit every 1.5 turns.",
+   "counters": [
+    "Arrives late (Tier 5)"
+   ],
+   "notes": "December 2026 only. Take it over a late Tier 5 unit pick if your engine already runs."
+  },
+  {
+   "id": "relic-ritual-dagger-shop",
+   "name": "Dagger in the Shop",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Ritual Dagger",
+     "role": "Shop pumper",
+     "id": "Relic_SK_14_1"
+    },
+    {
+     "type": "unit",
+     "name": "Mazatl Seeker",
+     "role": "cash-in"
+    },
+    {
+     "type": "unit",
+     "name": "Duping Wind Splitter",
+     "role": "cash-in"
+    }
+   ],
+   "howItWorks": [
+    "Ritual Dagger (signature Relic_SK_14_1, Tier 2): 'Shop units gain +3/+3 this game.' Every unit you buy afterwards starts bigger.",
+    "Mazatl Seeker / Duping Wind Splitter turn those Shop stats into board stats without paying 3 coins."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "if offered",
+    "stage": "Group Stage"
+   },
+   "positioning": "Not needed.",
+   "payoff": "+3/+3 on every bought unit for the rest of the run.",
+   "counters": [
+    "Two relics share the name; Relic_S9_50 has level-based text"
+   ],
+   "notes": "NOT in the December 2026 rotation (last seen September)."
+  },
+  {
+   "id": "relic-destroyers-mace",
+   "name": "Mace of Blessings",
+   "category": "relic",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Destroyer's Mace",
+     "role": "card flow"
+    },
+    {
+     "type": "spell",
+     "name": "Blessing Spell",
+     "role": "output"
+    },
+    {
+     "type": "unit",
+     "name": "Pa-Rum-Pum Drummer",
+     "role": "Ritual trigger"
+    }
+   ],
+   "howItWorks": [
+    "Destroyer's Mace (Tier 5): 'When you trigger a Play or Ritual ability, get a Blessing Spell' (Rare+ levels, limited uses).",
+    "The Ritual(1) Cascade spends all uses in one sacrifice."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "if offered",
+    "stage": "Final Stage"
+   },
+   "positioning": "Not needed.",
+   "payoff": "Up to 3-7 Blessing Spells.",
+   "counters": [
+    "Blessing Spell effect text is unverified in our data"
+   ],
+   "notes": "NOT in the December 2026 rotation (last seen October)."
+  },
+  {
+   "id": "spell-staff-of-devotion",
+   "name": "Devoted Transfer",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Staff of Devotion",
+     "role": "sacrifice"
+    },
+    {
+     "type": "unit",
+     "name": "Snowball-Fight Ruler",
+     "role": "target"
+    },
+    {
+     "type": "unit",
+     "name": "Gift-Knitting Bloodblade",
+     "role": "target"
+    }
+   ],
+   "howItWorks": [
+    "Staff of Devotion (Dec w1 pool): 'Sacrifice a unit, then give its stats to a random ally.' It is a sacrifice that keeps the stats.",
+    "On Snowball-Fight Ruler you get a Paragon with half its stats AND its full stats go to a random ally. On Gift-Knitting Bloodblade ('When you sacrifice this unit, give half its stats to the strongest different ally') the stats move twice.",
+    "Like any sacrifice, it lowers all your Rituals by 1 (Ritual(1) Cascade) and adds 1 to the counters."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "whenever drafted",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "Not needed.",
+   "payoff": "Stats move to another unit (half more with Bloodblade), plus a full sacrifice trigger.",
+   "counters": [
+    "The receiving ally is random"
+   ],
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Dealer spells rotate weekly. Staff of Devotion is in Spell_Seasonal_Dec_w1 (to 2026-12-11)."
+  },
+  {
+   "id": "spell-frost-purse",
+   "name": "Frost Purse Payday",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Frost Purse",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Flexing Cuicapicqui",
+     "role": "sacrifice multiplier"
+    },
+    {
+     "type": "unit",
+     "name": "Mazatl Sprite",
+     "role": "sacrifice"
+    }
+   ],
+   "howItWorks": [
+    "Frost Purse (Dec w1): 'Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.'",
+    "Cast it after a sacrifice-heavy turn: Mazatl Sprite + Playday Oracle + Devoted Spear Thrower = 3 sacrifices = 6 Coins. If Flexing's Shop wipes count, one ally sacrifice with a full 3-unit Shop is 4 sacrifices = 8 Coins; refresh and sacrifice a second ally to reach the 12-Coin cap."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "a turn with 3+ sacrifices",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "Not needed.",
+   "payoff": "6-12 Coins.",
+   "counters": [
+    "Wasted on a quiet turn. Hold it"
+   ],
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Rotates weekly (Dec w1). Caveat: the Sacrifice keyword ('Remove a unit and reduce your units' Rituals by 1') does not separate board and Shop units, and 'a unit is sacrificed' / 'units you sacrificed' are worded more broadly than 'ally'. Whether sacrificing units in the Shop counts for these payoffs has not been tested. Test it in one game before you build around it."
+  },
+  {
+   "id": "spell-rebounding-altar",
+   "name": "Rebound Discovery",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Rebounding Trinket",
+     "role": "replay"
+    },
+    {
+     "type": "unit",
+     "name": "Altar of Divinity",
+     "role": "Play payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Gloating Weaver",
+     "role": "Play payoff"
+    }
+   ],
+   "howItWorks": [
+    "Rebounding Trinket (Dec w1): 'Return an ally to your hand.'",
+    "Replay Altar of Divinity ('Play: Discover a Guardian') for a second Guardian, or Gloating Weaver to double-trigger and sacrifice another Ritual ally.",
+    "The replay also counts as playing an Aztec (Celestial/Momentous Weaver, Coyotl and Sunspear Rising counters)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "late",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "Not needed.",
+   "payoff": "+1 Guardian (25/25) for one spell.",
+   "counters": [
+    "Costs a board tempo play"
+   ],
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Rotates weekly (Dec w1). Altar of Divinity and Altar of Quetzal share the Altar slot."
+  },
+  {
+   "id": "spell-triggered-demise-etching",
+   "name": "Demise Dividend",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Triggered Demise",
+     "role": "Death trigger"
+    },
+    {
+     "type": "unit",
+     "name": "Tribal Etching",
+     "role": "Death payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Kukulkan Guardian",
+     "role": "Death payoff"
+    }
+   ],
+   "howItWorks": [
+    "Triggered Demise (Dec w1): 'Trigger an ally's Death ability.'",
+    "Tribal Etching: 'Taunt. Death: Get 2 Offering Spells' gives 2 Offerings in the shop phase (golden: 4), which fire 2 Ritual(1) units.",
+    "Kukulkan Guardian: 'Death: Summon an exact copy of different strongest Aztec you sacrificed this game and give it Cursed', which brings back your biggest sacrificed Aztec as a body."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "mid",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "The Kukulkan copy is Cursed (dies after attacking). Put it in the front row so it attacks into the enemy early.",
+   "payoff": "2-4 Offerings, or an exact copy of a grown sacrificed Aztec.",
+   "counters": [
+    "Death text on Crimson Tonalli / Acolmiztli only bonds enemies, which does nothing outside combat"
+   ],
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Rotates weekly (Dec w1). Tribal Etching takes the Drummer slot."
+  },
+  {
+   "id": "spell-jingle-go-round-summons",
+   "name": "Summoned Champion",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Jingle-Go-Round",
+     "role": "summon buff"
+    },
+    {
+     "type": "unit",
+     "name": "Gravebound Wind Splitter",
+     "role": "summoner"
+    },
+    {
+     "type": "unit",
+     "name": "Matryoshka Cuicapicqui",
+     "role": "summoner"
+    }
+   ],
+   "howItWorks": [
+    "Jingle-Go-Round (Dec w1): 'The first (1) unit you summon each combat gains DMG equal to your strongest unit.'",
+    "Gravebound Wind Splitter: 'Attack: Summon a copy of a different non-Guardian Aztec or Neutral you sacrificed this game and give it my DMG.' The first such summon also gets your strongest unit's DMG.",
+    "Captured units released by a Cuicapicqui are also summons."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "mid-late",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "Gravebound in front slot 1 so it attacks first (attack order 1 to 6) and summons early.",
+   "payoff": "A summon with your top DMG every combat.",
+   "counters": [
+    "No summons = no value"
+   ],
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Rotates weekly (Dec w1)."
+  },
+  {
+   "id": "spell-yule-tezozomoc",
+   "name": "Yule Hand",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Yule Express",
+     "role": "hand filler"
+    },
+    {
+     "type": "hero",
+     "name": "Elder Tezozomoc",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Yule Express (Dec w1): 'Fill your hand with a random assortment of your most common faction's Spells (Brews, Treasures, Focus Spells, or Augments), or Coin Spells.'",
+    "Aztec Offering/Blessing spells are not among the listed types, so for Xochi expect mostly Coin Spells. Either way the hand ends up full: 6 cards for Elder Tezozomoc's Kickstart (+Shop Tier stats per card)."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "late",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "Not needed.",
+   "payoff": "A full hand: +24/+24 (Tier 4) to +30/+30 (Tier 5) per unit with Tezozomoc, plus coins.",
+   "counters": [
+    "Overflow destroyed"
+   ],
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Rotates weekly (Dec w1)."
+  },
+  {
+   "id": "spell-guardian-front-tools",
+   "name": "Front-Line Rites",
+   "category": "spell",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Shieldbasher's Tactics",
+     "role": "front row"
+    },
+    {
+     "type": "spell",
+     "name": "Oaken Edge",
+     "role": "Multistrike"
+    },
+    {
+     "type": "unit",
+     "name": "Xolotl Guardian",
+     "role": "front carry"
+    }
+   ],
+   "howItWorks": [
+    "Shieldbasher's Tactics (Dec w1): 'Give your front row units First Strike.' First Strike skips the return hit only when the attack kills its target (rules.json community), so 25/25+ Guardians in front take no return damage from the units they kill.",
+    "Oaken Edge: 'Give Multistrike to a random ally.' On Xolotl Guardian ('Attack: Give an enemy Blood Bond, then deal half my DMG to it') that is two Attack triggers."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "late",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "Guardians in slots 1-3.",
+   "payoff": "Cleaner trades for 25/25 bodies.",
+   "counters": [
+    "Oaken Edge picks a random ally"
+   ],
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Both rotate weekly (Dec w1)."
+  },
+  {
+   "id": "spell-evergleam-vengeance",
+   "name": "Evergleam Clock",
+   "category": "spell",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Evergleam",
+     "role": "doubler"
+    },
+    {
+     "type": "unit",
+     "name": "Primordial Vengeance",
+     "role": "accelerator"
+    }
+   ],
+   "howItWorks": [
+    "Evergleam: 'Give an ally: \"Ongoing: My Start Turn and Ritual abilities trigger an extra time the first time they're used each turn.\"'",
+    "On Primordial Vengeance: 'Start Turn: Reduce your units' Rituals by 2' fires twice, so 4 per turn."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "if offered",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "Not needed.",
+   "payoff": "Every Ritual on board goes 2 steps further each turn.",
+   "counters": [
+    "Not in rotation"
+   ],
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. NOT in any recorded rotation (0 rotations in spells.json), so it is not available in December 2026. Listed only for when it appears."
+  },
+  {
+   "id": "eco-coinbearer",
+   "name": "Butterfly Bank",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Papalotl Coinbearer",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Devoted Spear Thrower",
+     "role": "Ritual accelerator"
+    }
+   ],
+   "howItWorks": [
+    "Papalotl Coinbearer: 'Play, Ritual(2) and Sell: Get a Coin next turn. (3 left!)' Play gives a Coin, the Ritual pays again, and the Sell pays the last use.",
+    "Sacrifices lower its Ritual(2), so with 1 sacrifice per turn it fires every turn until the 3 uses are spent, then you sell it.",
+    "Devoted Spear Thrower ('Play: Sacrifice me and gain 1 Coin') is a cheap sacrifice that speeds the Ritual."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "turns 1-4",
+    "stage": "early Group Stage"
+   },
+   "positioning": "Back row. It is a 3/2 body.",
+   "payoff": "About 3 Coins (uses) back on a 3-coin buy, plus the sell coin. Net positive by turn 3-4.",
+   "counters": [
+    "Uses cap at 3"
+   ],
+   "notes": "Golden Coinbearer loses the Play clause ('Ritual(2) and Sell: Get 2 Coins'). Budget: Trusty Papalotl (Ritual(2), 3 uses)."
+  },
+  {
+   "id": "eco-yacatecuhtli-payday",
+   "name": "Merchant God's Payday",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Yacatecuhtli Paragon",
+     "role": "payout"
+    },
+    {
+     "type": "unit",
+     "name": "Mazatl Sprite",
+     "role": "sacrifice"
+    },
+    {
+     "type": "unit",
+     "name": "Flexing Cuicapicqui",
+     "role": "sacrifice multiplier"
+    }
+   ],
+   "howItWorks": [
+    "Yacatecuhtli Paragon: 'Ritual(6): Sacrifice me. Ongoing: When you sacrifice me, gain 1 Coin for each unit sacrificed this turn, up to 10.'",
+    "Do every other sacrifice first (Playday Oracle at Start Turn, Mazatl, Spear Thrower, Flexing wipes), then sacrifice Yacatecuhtli last (Mazatl Sprite: you also get a Tier 2 Aztec back).",
+    "Optional, Clan War prep runs / Gauntlet only: the Frost Purse dealer spell the same turn pays 2 Coins per sacrifice as well."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "the turn you plan your biggest sacrifice burst",
+    "stage": "Group Stage round 4-5 or Final Stage"
+   },
+   "positioning": "Not needed.",
+   "payoff": "1 Coin per unit sacrificed that turn (max 10) from the Paragon. A realistic turn (Playday Oracle + Devoted Spear Thrower + Mazatl Sprite eating Yacatecuhtli) is about 3-4 Coins; Flexing wipes (if Shop units count) push it higher. In Clan War prep runs / Gauntlet, Frost Purse the same turn adds 2 Coins per sacrifice (max 12).",
+   "counters": [
+    "Random Paragon: Yacatecuhtli comes only from Paragon generators"
+   ],
+   "notes": "Its Ritual(6) is lowered by every sacrifice. Watch the count so it doesn't self-sacrifice on a quiet turn."
+  },
+  {
+   "id": "eco-free-refreshes",
+   "name": "Shop Turnover",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Candy-Cane Soldier",
+     "role": "free refresh"
+    },
+    {
+     "type": "unit",
+     "name": "Ancestral Sunspear",
+     "role": "refresh discount + Shop sacrifice"
+    }
+   ],
+   "howItWorks": [
+    "Candy-Cane Soldier: 'Ritual(2): Your next shop refresh is free. Ongoing: After you refresh the shop, sacrifice a non-Aztec unit and replace it with an Aztec. (2 left!)'",
+    "Ancestral Sunspear: 'Start Turn: Sacrifice a unit in the shop. Your next refresh costs 1 less.'",
+    "Ancestral Sunspear makes one refresh per turn free (refreshes cost 1), and Candy-Cane Soldier adds another free refresh each time its Ritual(2) fires (every 2 turns, sooner with sacrifices). Its Aztec replacement has only '(2 left!)' uses."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turn 6+",
+    "stage": "Group Stage"
+   },
+   "positioning": "Not needed.",
+   "payoff": "About 1-1.5 free refreshes per turn and 2 non-Aztec Shop units swapped for Aztecs.",
+   "counters": [
+    "Shop sacrifices may not count for sacrifice payoffs"
+   ],
+   "notes": "Sled-Ride Soldier (Epic) is the budget Candy-Cane (Aztec replacement only). Plunging Sunspear is the budget Ancestral Sunspear."
+  },
+  {
+   "id": "eco-net-two-sacrifice",
+   "name": "Two-Coin Sacrifice",
+   "category": "economy",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Devoted Spear Thrower",
+     "role": "cheap sacrifice"
+    },
+    {
+     "type": "relic",
+     "name": "Fortune Blade",
+     "role": "coin"
+    },
+    {
+     "type": "relic",
+     "name": "Imperial Urn",
+     "role": "buff"
+    }
+   ],
+   "howItWorks": [
+    "Devoted Spear Thrower: 'Play: Sacrifice me and gain 1 Coin.' A 3-coin buy that refunds 1 and counts as a sacrifice (all Rituals -1, counters +1).",
+    "With Fortune Blade it refunds 2 (net 1 Coin per sacrifice), and Imperial Urn adds +2/+2 to your other units."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "any turn with spare coins",
+    "stage": "both"
+   },
+   "positioning": "Needs one free slot for the moment it is played; it sacrifices itself immediately, so the slot is free again.",
+   "payoff": "Sacrifice counter +1 for 1-2 Coins net, plus the full Ritual(1) Cascade.",
+   "counters": [
+    "Copies limited to 6 in pool"
+   ],
+   "notes": "Blood-Pledge Spear Thrower (Legendary) is the upgrade: same coin, plus '+2/+2 for each Aztec on the board' to an ally."
+  },
+  {
+   "id": "eco-upgrade-timing",
+   "name": "Relic-Paced Upgrades",
+   "category": "economy",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Marching Beat",
+     "role": "Tier 2 relic"
+    },
+    {
+     "type": "relic",
+     "name": "Imperial Urn",
+     "role": "Tier 3 relic"
+    },
+    {
+     "type": "relic",
+     "name": "Ancient Crest",
+     "role": "Tier 4 relic"
+    },
+    {
+     "type": "relic",
+     "name": "Fortune Blade",
+     "role": "Tier 5 relic"
+    }
+   ],
+   "howItWorks": [
+    "Reaching Tier N gives a relic of that tier. In December all four Xochi relics feed the engine, so each upgrade is worth more than the units it unlocks.",
+    "Tier 2 early (Marching Beat starts accelerating at once). Tier 3 when Swung Drummer/Lurking Wind Splitter are affordable (Imperial Urn pays per sacrifice/sell). Tier 4 for Gloating Weaver/Crimson Tonalli/Ancient Crest. Tier 5 for Altar of Quetzal/Playday Oracle/Fortune Blade."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "Tier 2 ~turn 3, Tier 3 ~turn 5, Tier 4 ~turn 7, Tier 5 ~turn 9",
+    "stage": "Group Stage"
+   },
+   "positioning": "Not needed.",
+   "payoff": "All four December relics online by about turn 9.",
+   "counters": [
+    "Falling behind on board in Group rounds 1-2 against fast lobbies"
+   ],
+   "notes": "Turn numbers are estimates. The upgrade cost drops by 1 for each turn you don't upgrade."
+  },
+  {
+   "id": "golden-playday",
+   "name": "Twin Factory",
+   "category": "golden",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Playday Oracle",
+     "role": "golden engine"
+    },
+    {
+     "type": "unit",
+     "name": "Jolly Drummer",
+     "role": "fodder"
+    }
+   ],
+   "howItWorks": [
+    "Golden Playday Oracle: 'Start Turn: Sacrifice the unit to my right, then summon a plain copy of it (Twice).'",
+    "With Jolly Drummer (or Pa-Rum-Pum Drummer) to its right that is 2 sacrifices and 2 Paragons every Start Turn."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "after tripling Playday Oracle",
+    "stage": "Final Stage"
+   },
+   "positioning": "Same as the Paragon Factory: Drummer directly to its right.",
+   "payoff": "2 Paragons + 2 sacrifices per turn (+20/+20 per turn to Crimson Tonalli's Kickstart).",
+   "counters": [
+    "Hand space for Paragons"
+   ],
+   "notes": "Deploying the golden also gives a Discover of Shop Tier +1."
+  },
+  {
+   "id": "golden-crimson",
+   "name": "Crimson Crown",
+   "category": "golden",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Crimson Tonalli",
+     "role": "golden finisher"
+    }
+   ],
+   "howItWorks": [
+    "Golden Crimson Tonalli: 'Kickstart: Give your units +20/+20 for each unit you sacrificed this game.' That doubles the finisher.",
+    "Also 'Death: Give 2 enemies Blood Bond'."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "mid-late",
+    "stage": "Final Stage"
+   },
+   "positioning": "Anywhere: Taunt pulls attacks to it from any slot, and its Kickstart fires before it can be hit.",
+   "payoff": "10 sacrifices = +200/+200 to every unit at combat start.",
+   "counters": [
+    "Single-target removal"
+   ],
+   "notes": "The best golden target for sacrifice plans. Do not count on The Golden Sentinel to make it golden: Crimson's Taunt makes it unlikely to be your last unit."
+  },
+  {
+   "id": "golden-sacrificial-chalchi",
+   "name": "Golden Pyre",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Sacrificial Chalchi",
+     "role": "golden payoff"
+    }
+   ],
+   "howItWorks": [
+    "Golden Sacrificial Chalchi: 'When a unit is sacrificed, give your units +12/+12.'"
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "late",
+    "stage": "Final Stage"
+   },
+   "positioning": "Back row.",
+   "payoff": "+12/+12 to all per sacrifice.",
+   "counters": [
+    "Back-row reach"
+   ],
+   "notes": "Combined with Flexing Shop wipes the numbers grow very fast, if Shop units count."
+  },
+  {
+   "id": "golden-swung-drummer",
+   "name": "Golden Drumroll",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Swung Drummer",
+     "role": "golden sell"
+    }
+   ],
+   "howItWorks": [
+    "Golden Swung Drummer: 'Sell: Give your units +8/+8 and reduce all Rituals by 1.' Play it (Discover of Tier +1), then sell it for a large team buff and a Ritual cascade."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "mid",
+    "stage": "Group Stage"
+   },
+   "positioning": "Needs one free slot to be played (that is when you get the Discover); sell it the same turn.",
+   "payoff": "Discover (Tier +1) + +8/+8 to all + every Ritual(1) fires.",
+   "counters": [
+    "None"
+   ],
+   "notes": "One of the few goldens worth selling straight away."
+  },
+  {
+   "id": "golden-gloating-manifest",
+   "name": "Quadruple Eclipse",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Gloating Weaver",
+     "role": "golden enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Eclipse Manifest",
+     "role": "target"
+    }
+   ],
+   "howItWorks": [
+    "Golden Gloating Weaver: 'Trigger an ally's Ritual ability 4 times, then Sacrifice it.' On Eclipse Manifest that is +20/+20 to allies (golden Manifest: +40/+40)."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "mid-late",
+    "stage": "Final Stage"
+   },
+   "positioning": "Not needed.",
+   "payoff": "+20/+20 to all allies in one play.",
+   "counters": [
+    "Wasted on Altar of Quetzal (only 2 uses)"
+   ],
+   "notes": "Other good targets: Primordial Exorcist (4 x Shop +2/+2 this game, front +5/+5) or Swinging Soldier."
+  },
+  {
+   "id": "golden-traps",
+   "name": "Golden Traps",
+   "category": "golden",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Acolmiztli Warcry",
+     "role": "trap"
+    },
+    {
+     "type": "unit",
+     "name": "Flowing Ameyalli",
+     "role": "trap"
+    },
+    {
+     "type": "unit",
+     "name": "Papalotl Coinbearer",
+     "role": "trap"
+    },
+    {
+     "type": "unit",
+     "name": "Celestial Weaver",
+     "role": "trap"
+    },
+    {
+     "type": "unit",
+     "name": "Acolmiztli Bloodblade",
+     "role": "trap (same Acolmiztli slot as Warcry: applies if you equip it instead)",
+     "alternative": true
+    }
+   ],
+   "howItWorks": [
+    "Some golden effects are worse for your plan. Acolmiztli Warcry goes from 'Ritual(1): Give allies +3 DMG' to golden 'Ritual(1): Gain +6 DMG' (self only).",
+    "Flowing Ameyalli goes from Ritual(1) +3/+3 to golden Ritual(2) +8/+8, so it stops firing on every sacrifice.",
+    "Papalotl Coinbearer's golden drops the Play coin. Celestial Weaver's golden Ritual becomes 'Ritual(3): Gain 2 random keywords' instead of giving an ally a keyword.",
+    "If you equip Acolmiztli Bloodblade in that slot instead of Warcry: 'End Turn: Gain +2/+2' becomes golden 'End Turn: Gain +4 HP' (no more DMG growth), though its Kickstart goes from 2 to 3 bonded enemies."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "whenever a third copy shows up",
+    "stage": "both"
+   },
+   "positioning": "Not needed.",
+   "payoff": "Avoids losing value. Triple these only for the Discover reward.",
+   "counters": [
+    "None"
+   ],
+   "notes": "Mazatl Sprite has no golden effect in our data ('None'). Check the golden card in game before tripling it."
+  },
+  {
+   "id": "neutral-triggered-squire",
+   "name": "Squire's Replay",
+   "category": "neutral",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Triggered Squire",
+     "role": "replay"
+    },
+    {
+     "type": "unit",
+     "name": "Altar of Divinity",
+     "role": "Play payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Gloating Weaver",
+     "role": "Play payoff"
+    }
+   ],
+   "howItWorks": [
+    "Triggered Squire (Jingle Jack): 'Play: Choose a different ally to trigger its Play ability. (1 left!)'",
+    "Target Altar of Divinity (another Guardian Discover) or Gloating Weaver (2 more Ritual triggers on a new target, then sacrifice it)."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "mid-late",
+    "stage": "Final Stage"
+   },
+   "positioning": "Squire is 5/5. Sell it after use or keep it as a front-row body.",
+   "payoff": "+1 Guardian or +1 Gloating activation.",
+   "counters": [
+    "1 use (golden: twice)"
+   ],
+   "notes": "Powers Xochi's Play engine (Aztec). The same idea works in any Play-heavy faction."
+  },
+  {
+   "id": "neutral-earnest-squire",
+   "name": "Squire's Market Day",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Earnest Squire",
+     "role": "Shop pumper"
+    },
+    {
+     "type": "unit",
+     "name": "Primordial Exorcist",
+     "role": "Shop pumper"
+    },
+    {
+     "type": "unit",
+     "name": "Mazatl Seeker",
+     "role": "cash-in"
+    }
+   ],
+   "howItWorks": [
+    "Earnest Squire (Jingle Jack): 'Play: Units in the Shop gain +2/+2 this game.' It stacks with Exorcist and Flexing in the Shop engine.",
+    "Cash in with Mazatl Seeker / Duping Wind Splitter / Xolotl Guardian."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "mid",
+    "stage": "Group Stage"
+   },
+   "positioning": "Not needed.",
+   "payoff": "+2/+2 on every future Shop unit (golden +4/+4).",
+   "counters": [
+    "Small alone"
+   ],
+   "notes": "Neutral glue for the Aztec Shop engine (Xochi): it stacks with Primordial Exorcist, Flexing Cuicapicqui and Papalotl Skedaddler. It helps any faction whose units are bought from a buffed Shop."
+  },
+  {
+   "id": "neutral-doggo-fodder",
+   "name": "Doggo Offerings",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Ruh-Roh Dogsitter",
+     "role": "fodder + economy"
+    },
+    {
+     "type": "unit",
+     "name": "Mazatl Sprite",
+     "role": "sacrifice"
+    },
+    {
+     "type": "unit",
+     "name": "Lurking Wind Splitter",
+     "role": "sacrifice + team buff"
+    }
+   ],
+   "howItWorks": [
+    "Ruh-Roh Dogsitter: 'Play: Get a Triggered Doggo that sells for 2 Coins.' Questing Dogsitter: 'Play: Get a Triggered Doggo.'",
+    "A Triggered Doggo is perfect sacrifice fodder: Mazatl Sprite turns it into a Tier 1 Aztec, Lurking Wind Splitter turns it into +3/+3 for your units + a Blessing Spell, and Playday Oracle can loop it. Or sell the Ruh-Roh Doggo for 2 Coins (triggers Imperial Urn and Fortune Blade)."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "turns 1-4",
+    "stage": "early Group Stage"
+   },
+   "positioning": "A Doggo must be played onto the board (one free slot) before Mazatl Sprite or Lurking Wind Splitter can sacrifice it as an ally; it leaves the same turn.",
+   "payoff": "Free sacrifice fodder or +2 Coins per Doggo.",
+   "counters": [
+    "Playing non-Aztecs doesn't advance Aztec-play counters (Coyotl, Weavers)"
+   ],
+   "notes": "Fodder for the Aztec sacrifice engine. Questing Dogsitter (Epic, same Dogsitter slot) is the alternative: you equip one version per slot. Xipe Totec Paragon would sacrifice played non-Aztecs into Aztecs automatically."
+  },
+  {
+   "id": "neutral-death-metal-sells",
+   "name": "Warhorse Tribute",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Thrashing Death Metal",
+     "role": "sell payoff"
+    },
+    {
+     "type": "relic",
+     "name": "Imperial Urn",
+     "role": "sell payoff"
+    },
+    {
+     "type": "relic",
+     "name": "Fortune Blade",
+     "role": "sell payoff"
+    }
+   ],
+   "howItWorks": [
+    "Thrashing Death Metal: 'Sell: Get a Warhorse for each different faction on your board.' Each Warhorse: 'Play: Give an ally of each faction and a different Neutral unit +4/+4.'",
+    "The sale triggers Imperial Urn (+2/+2 others) and Fortune Blade (Coin). Each Warhorse can later be sacrificed as fodder or sold again."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "late",
+    "stage": "Final Stage"
+   },
+   "positioning": "Not needed.",
+   "payoff": "2-3 Warhorses (+4/+4 spread) + Urn/Blade triggers per sale.",
+   "counters": [
+    "Mono-Aztec boards get only 1 Warhorse"
+   ],
+   "notes": "Best with a 2-faction board (Aztec + Neutral or a partner faction). It powers any faction's sell line, Xochi's through Imperial Urn and Fortune Blade."
+  },
+  {
+   "id": "neutral-double-trouble-bjorn",
+   "name": "Double Demise",
+   "category": "neutral",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Double-Trouble Bjorn",
+     "role": "Death doubler"
+    },
+    {
+     "type": "unit",
+     "name": "Tribal Etching",
+     "role": "Death payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Huitzilopochtli Paragon",
+     "role": "Death payoff"
+    }
+   ],
+   "howItWorks": [
+    "Double-Trouble Bjorn: 'Ongoing: Your Death abilities trigger twice in combat. (5 left!)'",
+    "Huitzilopochtli Paragon's 'Death: Deal my DMG to enemies with Blood Bond' fires twice. Tribal Etching's 'Death: Get 2 Offering Spells' gives 4 for next turn."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "late",
+    "stage": "Final Stage"
+   },
+   "positioning": "Bjorn is 12/4. Put it in the back row.",
+   "payoff": "2x Huitzilopochtli Death burst against Blood Bonded boards.",
+   "counters": [
+    "Few Xochi units die for value"
+   ],
+   "notes": "Niche. Also an Undead (Mortimer) staple."
+  },
+  {
+   "id": "neutral-trader-fodder",
+   "name": "Trader's Tithe",
+   "category": "neutral",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Double-Up Coinflipper",
+     "role": "sell → fodder"
+    },
+    {
+     "type": "unit",
+     "name": "Shady Trader",
+     "role": "sell → Aztec fodder"
+    }
+   ],
+   "howItWorks": [
+    "Double-Up Coinflipper: 'Sell: Get a Tier 1 unit and give it +2/+2.' Shady Trader: 'Sell: Get a Tier 1 unit of your most common faction and improve the Tier by 1 everywhere.'",
+    "Each sale triggers Imperial Urn/Fortune Blade, and the unit you get is a free sacrifice target (Shady Trader gives an Aztec on a mostly-Aztec board, which also counts for Aztec-play payoffs)."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "early-mid",
+    "stage": "Group Stage"
+   },
+   "positioning": "Not needed.",
+   "payoff": "1 sell trigger + 1 free fodder unit per card.",
+   "counters": [
+    "Low stats"
+   ],
+   "notes": "Sell glue for the Aztec sacrifice engine."
+  },
+  {
+   "id": "relic-crest-quetzal-recycle",
+   "name": "Recycled Altar",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Ancient Crest",
+     "role": "copier"
+    },
+    {
+     "type": "unit",
+     "name": "Gloating Weaver",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Altar of Quetzal",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Gloating Weaver: 'Play: Trigger an ally's Ritual ability 2 times, then Sacrifice it.' On Altar of Quetzal ('Ritual(7): Discover a Guardian. (2 left!)') that is 2 Guardian Discovers at once.",
+    "The Weaver then Sacrifices the Altar. Ancient Crest (Tier 4, DEC rotation, Epic text): 'Once per turn, when you sacrifice a unit get a plain copy of it. (2 uses left!)' gives you a plain Altar of Quetzal back in hand.",
+    "Replay the copy: its Ritual(7) counts down again, and every sacrifice lowers it by 1 (Sacrifice keyword), so a sacrifice-heavy board fires it again within a few turns."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 9+ (Crest picked at Tier 4, Altar at Tier 5)",
+    "stage": "Final Stage"
+   },
+   "positioning": "Guardians in front slots 1-3. The Altar copy can sit in the back row while it counts down.",
+   "payoff": "2 Guardians immediately plus a second Altar that keeps producing Guardians, from one Crest use.",
+   "counters": [
+    "Slow second half: the copy still needs its countdown",
+    "Hand space: Guardians and the copy go to hand (6-card limit)"
+   ],
+   "notes": "December 2026 rotation (Ancient Crest also appeared in Aug/Oct). That a plain copy restarts the '(2 left!)' counter is an assumption from 'plain' (base card); check in game."
+  },
+  {
+   "id": "warden-sacrifice-guardian",
+   "name": "Warden's Toll",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Sunspear Warden",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Devoted Spear Thrower",
+     "role": "cheap sacrifice"
+    }
+   ],
+   "howItWorks": [
+    "Sunspear Warden (Tier 4): 'Ongoing: When an ally is sacrificed, get a Guardian. (1 left!)' Golden: '(2 left!)'.",
+    "Devoted Spear Thrower: 'Play: Sacrifice me and gain 1 Coin.' It is an ally when it sacrifices itself, so one Spear Thrower play turns the Warden's use into a 25/25 Guardian on the turn you buy the Warden.",
+    "Any ally sacrifice works (Mazatl Sprite, Lurking Wind Splitter, Gloating Weaver, Playday Oracle)."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turn 7-8, the turn you reach Tier 4",
+    "stage": "Group Stage rounds 4-5"
+   },
+   "positioning": "The Warden is a 4/6 body; once its use is spent it is fodder for the next sacrifice. Put the Guardian in front.",
+   "payoff": "A 25/25 Guardian at Tier 4 for 3 Coins of fodder (net 2 after the Spear Thrower's Coin); golden Warden gives 2.",
+   "counters": [
+    "Only 1 use (golden 2)",
+    "Shares the Sunspear slot with Gold-Sleigh Sunspear and Sunspear Guardian"
+   ],
+   "notes": "Sunspear Guardian ('Play: Get a Guardian') is the same-slot alternative that needs no sacrifice; Warden is better only if you sell or sacrifice it after the Guardian to feed counters."
+  },
+  {
+   "id": "sunspear-guardian-sprite",
+   "name": "Guardian and Change",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Sunspear Guardian",
+     "role": "Guardian source"
+    },
+    {
+     "type": "unit",
+     "name": "Mazatl Sprite",
+     "role": "recycler"
+    }
+   ],
+   "howItWorks": [
+    "Sunspear Guardian (Tier 4): 'Play: Get a Guardian.' (golden: '...and give it a random keyword').",
+    "After the Play, its 4/6 body has done its job. Mazatl Sprite: 'Play: Sacrifice a unit to get an Aztec of its Tier' turns it into a fresh Tier 4 Aztec, and the sacrifice lowers all your Rituals by 1 and adds 1 to the counters."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turn 7+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Guardian in front. Keep a slot free for Sprite.",
+   "payoff": "A random 25/25 Guardian + a Tier 4 Aztec + 1 sacrifice from 2 cards.",
+   "counters": [
+    "Guardian is random ('get', not Discover)"
+   ],
+   "notes": "Triggered Squire (Neutral), or the Rebounding Trinket dealer spell in Clan War prep runs / Gauntlet, can re-use the Play for a second Guardian. Sunspear Guardian and Sunspear Warden are one slot."
+  },
+  {
+   "id": "warcry-cascade",
+   "name": "War Drums",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Acolmiztli Warcry",
+     "role": "Ritual(1) payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Swung Drummer",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Acolmiztli Warcry: 'Ritual(1): Give allies +3 DMG.' As a Ritual(1) unit it fires on its Start Turn tick and on every Sacrifice or other reduction.",
+    "Swung Drummer: 'Sell: Give your units +4/+4 and reduce all Rituals by 1' fires it again; so do Offering Spells and every sacrifice.",
+    "Its Death ('Give 2 enemies Blood Bond') also seeds a Blood Bond board."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turn 5+ (Warcry T2, Swung Drummer T3)",
+    "stage": "Group Stage"
+   },
+   "positioning": "Warcry is a 2/4 body; keep it in the back row. Allies' DMG gains go to the whole board.",
+   "payoff": "+3 DMG to every ally per fire: a tick + a Swung Drummer sale + 1 sacrifice = +9 DMG to each ally per turn.",
+   "counters": [
+    "DMG only, no HP: weak against Blood Bond splash and Cleave"
+   ],
+   "notes": "Do NOT triple it: golden Warcry is 'Ritual(1): Gain +6 DMG' (self only). It shares the Acolmiztli slot with Gift-Knitting Bloodblade; pick Warcry for aggressive boards, Bloodblade for the cascade."
+  },
+  {
+   "id": "bloodthirsty-ruler-quadratic",
+   "name": "Growing Appetite",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Bloodthirsty Ruler",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Playday Oracle",
+     "role": "free sacrifice each turn"
+    }
+   ],
+   "howItWorks": [
+    "Bloodthirsty Ruler: 'Ongoing: When a unit is sacrificed, give me +3/+3 for every unit you sacrificed this game.' Each sacrifice pays more than the last.",
+    "Playday Oracle: 'Start Turn: Sacrifice the unit to my right, then summon a plain copy of it.' One free sacrifice per turn, forever.",
+    "Counted from data: the n-th sacrifice of the game gives +3n/+3n, so sacrifices 6-10 alone add 3x(6+7+8+9+10) = +120/+120."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 9+; earlier sacrifices still count toward the total",
+    "stage": "Final Stage"
+   },
+   "positioning": "Front row (slot 1-2) once it is the biggest unit; behind Crimson Tonalli's Taunt if you run it.",
+   "payoff": "With 10 sacrifices before you buy it, each new sacrifice gives +33/+33 and rising.",
+   "counters": [
+    "Capture/transform on the single carry",
+    "Sacrifices made before it is on board do not give it stats (only the counter)"
+   ],
+   "notes": "Same slot as Starbound Ruler, Cosmic Ruler and Supreme Ruler. Bloodthirsty is better when your sacrificed units are small fodder; Starbound is better when you sacrifice big units. Golden: +6/+6 per counted sacrifice."
+  },
+  {
+   "id": "momentous-aztec-chain",
+   "name": "Weaver's Parade",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Momentous Weaver",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Mazatl Sprite",
+     "role": "Aztec chain"
+    },
+    {
+     "type": "unit",
+     "name": "Soaring Soldier",
+     "role": "Aztec chain"
+    }
+   ],
+   "howItWorks": [
+    "Momentous Weaver: 'Ongoing: When you play an Aztec, give your units +4/+4.'",
+    "Soaring Soldier: 'Play: Get an Aztec.' Mazatl Sprite: 'Play: Sacrifice a unit to get an Aztec of its Tier.' Each of them is an Aztec play and hands you another Aztec to play.",
+    "So one bought card is 2 Aztec plays = +8/+8 to your units (plus the sacrifice from Sprite)."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turn 7+",
+    "stage": "Group Stage"
+   },
+   "positioning": "Weaver (5/7) can stand in the front row. The chain needs free slots, so do it before filling the board.",
+   "payoff": "+4/+4 to all per Aztec played; 3-4 Aztec plays per turn = +12/+12 to +16/+16.",
+   "counters": [
+    "Neutral or partner-faction plays do not count",
+    "Coins: each play is a buy unless it was generated"
+   ],
+   "notes": "Celestial Weaver has the same Aztec-play buff plus a Ritual keyword grant; it is the same slot."
+  },
+  {
+   "id": "mirrored-tonalli-kickstart",
+   "name": "Mirror Rite",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Mirrored Lady Tonalli",
+     "role": "Ritual(1) grower"
+    },
+    {
+     "type": "unit",
+     "name": "Floating Ghost Stepper",
+     "role": "team payoff"
+    }
+   ],
+   "howItWorks": [
+    "Mirrored Lady Tonalli: 'Ritual(1): Gain +3/+3. Kickstart: Give my stats to an ally.' As Ritual(1) it grows on every tick and every sacrifice.",
+    "Floating Ghost Stepper: 'When an ally's Ritual is triggered, give your units +2/+2' — each Mirrored fire is +5/+5 to Mirrored itself and +2/+2 to the rest.",
+    "At combat start the Kickstart copies Mirrored's whole stat line onto an ally, doubling your strongest body for the fight."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turn 7+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Mirrored can stay in the back row; the ally that receives its stats does the fighting.",
+   "payoff": "With 3 fires per turn Mirrored gains +15/+15 per turn, and its full stats are added to an ally each combat.",
+   "counters": [
+    "Target of the Kickstart is not stated as chosen"
+   ],
+   "notes": "Same slot as Crimson Tonalli and Lady Tonalli's Bond: Crimson scales harder with many sacrifices. Golden: Ritual(1) +6/+6 and 'Give my stats to 2 allies'."
+  },
+  {
+   "id": "tezcatlipoca-harvest",
+   "name": "Smoking Mirror",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Altar of Divinity",
+     "role": "Guardian Discover"
+    },
+    {
+     "type": "unit",
+     "name": "Tezcatlipoca Guardian",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Snowball-Fight Ruler",
+     "role": "big sacrifice"
+    }
+   ],
+   "howItWorks": [
+    "Altar of Divinity: 'Play: Discover a Guardian.' Take Tezcatlipoca Guardian if offered.",
+    "Tezcatlipoca Guardian: 'Kickstart: Gain half the stats of all units you sacrificed this game.' Every sacrifice of the run counts, including ones before it arrived.",
+    "Sacrificing big units adds the most: Snowball-Fight Ruler banks half of each sacrificed ally and, when sacrificed, also gives you a Paragon."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 9+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Front row: it is a 25/25 body that only gets bigger at combat start.",
+   "payoff": "25/25 + half the stats of every unit sacrificed this game, every combat.",
+   "counters": [
+    "Discover may not offer Tezcatlipoca",
+    "Small fodder sacrifices add little"
+   ],
+   "notes": "Guardians are not equipped; they come from Altar, Sunspear Guardian, Sunspear Warden and Kukulkan-type effects. Whether 'Gain' at Kickstart is permanent is not stated."
+  }
+ ],
+ "economy": {
+  "summary": "Xochi's money comes from sacrifices and sells, not interest. Papalotl coins early, Devoted/Blood-Pledge Spear Thrower refunds, the December relics (Imperial Urn, Fortune Blade) that pay on every sacrifice or sell, and burst payouts from Yacatecuhtli Paragon (plus the Frost Purse dealer spell in Clan War prep runs / Gauntlet) on a big sacrifice turn. Refresh discounts (Candy-Cane Soldier, Ancestral Sunspear) let you keep turning the Shop over.",
+  "loop": [
+   "Turns 1-3: buy Papalotl Coinbearer (Play coin) and a Tier 1 Ritual body. Sell Tier 1 fodder rather than refreshing blind.",
+   "Upgrade to Tier 2 early and take Marching Beat. Devoted Spear Thrower = sacrifice for 2 coins net.",
+   "Tier 3: Imperial Urn. Buy and sell every Swung Drummer you see (team buff + Ritual cascade).",
+   "Tier 4: Ancient Crest on Gold-Sleigh Sunspear / Pa-Rum-Pum Drummer for free Paragons.",
+   "Tier 5: Fortune Blade + Playday Oracle = 1 free Coin each Start Turn. Save Yacatecuhtli (and Frost Purse in Clan War prep runs / Gauntlet) for the biggest sacrifice turn.",
+   "Buy what you want from the Shop BEFORE any ally sacrifice if Flexing Cuicapicqui is on board."
+  ],
+  "bestCoinCards": [
+   "Papalotl Coinbearer",
+   "Trusty Papalotl",
+   "Devoted Spear Thrower",
+   "Blood-Pledge Spear Thrower",
+   "Candy-Cane Soldier",
+   "Ancestral Sunspear",
+   "Ruh-Roh Dogsitter",
+   "Unity Unleashed",
+   "Keeper of Unity"
+  ],
+  "refreshTips": [
+   "Candy-Cane Soldier's Ritual(2) gives a free refresh. Sacrifices speed it up, so it can be every turn.",
+   "Ancestral Sunspear: refresh 1 cheaper each Start Turn and sacrifices a Shop unit.",
+   "When the Shop carries 'this game' buffs (Exorcist, Flexing, Earnest Squire, Ritual Dagger), refreshing is how you find a pumped unit worth buying. Freeze if you can't afford it.",
+   "Don't refresh for Altar of Quetzal after turn 10 unless you have Gloating Weaver: Ritual(7) won't fire in time without it.",
+   "Clan War prep runs / Gauntlet only: the December week-1 dealer spells Frost Purse ('Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.'), Hodler's Fallacy ('Get (1) Coin. This increases each turn, up to a max of 5.') and Unyielding Helmet ('Start Turn: Gain Coins equal to your Shop Tier.') add coins when you draw them. Standard runs never offer dealer spells, so don't build a standard-run economy around them."
+  ],
+  "upgradeTiming": "Upgrade on relic tiers. December's Xochi relics are all engine pieces: Tier 2 ~turn 3 (Marching Beat), Tier 3 ~turn 5 (Imperial Urn), Tier 4 ~turn 7 (Ancient Crest, Gloating Weaver, Crimson Tonalli), Tier 5 ~turn 9 (Fortune Blade, Altar of Quetzal, Playday Oracle). Delay one turn only to finish a triple. The upgrade cost drops by 1 for each turn you wait."
+ },
+ "goldenPriorities": [
+  {
+   "name": "Crimson Tonalli",
+   "why": "Golden: 'Kickstart: Give your units +20/+20 for each unit you sacrificed this game' doubles the main finisher."
+  },
+  {
+   "name": "Playday Oracle",
+   "why": "Golden: 'Sacrifice the unit to my right, then summon a plain copy of it (Twice)' gives 2 Paragons and 2 sacrifices per turn."
+  },
+  {
+   "name": "Sacrificial Chalchi",
+   "why": "Golden: 'When a unit is sacrificed, give your units +12/+12.'"
+  },
+  {
+   "name": "Eclipse Manifest",
+   "why": "Golden: 'Ritual(2): Give allies +10/+10.'"
+  },
+  {
+   "name": "Swung Drummer",
+   "why": "Golden: 'Sell: Give your units +8/+8 and reduce all Rituals by 1'. Play it for the Discover, then sell it."
+  },
+  {
+   "name": "Gloating Weaver",
+   "why": "Golden: 'Trigger an ally's Ritual ability 4 times, then Sacrifice it.'"
+  },
+  {
+   "name": "Floating Ghost Stepper",
+   "why": "Golden: 'When an ally's Ritual is triggered, give your units +4/+4.'"
+  },
+  {
+   "name": "Starbound Ruler",
+   "why": "Golden: 'When a unit is sacrificed, give me double its stats.'"
+  },
+  {
+   "name": "Primordial Exorcist",
+   "why": "Golden: 'Ritual(1): Give units in the Shop +4/+4 this game and your front row units +10/+10', and the Shop-wipe clause gets '(2 left!)'."
+  },
+  {
+   "name": "Primordial Vengeance",
+   "why": "Golden: 'Start Turn: Reduce your units' Rituals by 3.'"
+  },
+  {
+   "name": "Bloodthirsty Ruler",
+   "why": "Golden: 'When a unit is sacrificed, give me +6/+6 for every unit you sacrificed this game' doubles the quadratic growth."
+  },
+  {
+   "name": "Sunspear Warden",
+   "why": "Golden: 'When an ally is sacrificed, get a Guardian. (2 left!)' = 2 Guardians instead of 1."
+  }
+ ],
+ "gamePlans": [
+  {
+   "name": "Blood Price (Sacrifice + Paragon Factory)",
+   "opener": "Tier 1: Papalotl Coinbearer for coins, Flowing Ameyalli as the first Ritual(1) body, Coyotl Fetcher for an Offering. Upgrade to Tier 2 around turn 3 and take Marching Beat. Mazatl Sprite eats spare Tier 1s card-neutrally. Devoted/Blood-Pledge Spear Thrower start the sacrifice counter.",
+   "midgame": "Tier 3: Imperial Urn. Floating Ghost Stepper + Gift-Knitting Bloodblade make every sacrifice a team buff. Lurking Wind Splitter on fodder. Tier 4: Crimson Tonalli as soon as you see it, Gold-Sleigh Sunspear with Ancient Crest for 2 Paragons. Aim for 5+ sacrifices by turn 7.",
+   "endgame": "Tier 5: Playday Oracle with Pa-Rum-Pum Drummer to its right (a Paragon and a sacrifice every Start Turn), Sacrificial Chalchi, Starbound Ruler. Take Fortune Blade. Final 6: slots 1-2 your biggest bodies (Starbound Ruler, best Paragon/Guardian), slot 3 Crimson Tonalli (Taunt), back row Playday Oracle + Pa-Rum-Pum Drummer side by side and Sacrificial Chalchi. Sell or sacrifice the early Ritual(1) bodies to make room; the extra Paragons/Guardians replace them.",
+   "keyPieces": [
+    "Crimson Tonalli",
+    "Playday Oracle",
+    "Pa-Rum-Pum Drummer",
+    "Sacrificial Chalchi",
+    "Mazatl Sprite",
+    "Floating Ghost Stepper",
+    "Gift-Knitting Bloodblade",
+    "Gold-Sleigh Sunspear"
+   ],
+   "heroes": [
+    "The Golden Sentinel",
+    "Elder Tezozomoc",
+    "Nahuani",
+    "Nara Heartwhisper",
+    "Chimalma"
+   ],
+   "relics": [
+    "Marching Beat",
+    "Imperial Urn",
+    "Ancient Crest",
+    "Fortune Blade"
+   ],
+   "loadout": [
+    {
+     "card": "Coyotl Fetcher",
+     "budget": "Pouncing Coyotl",
+     "why": "Play: Offering for an early Ritual(1) fire."
+    },
+    {
+     "card": "Papalotl Coinbearer",
+     "budget": "Trusty Papalotl",
+     "why": "Coins on Play/Ritual/Sell; sacrifices speed its Ritual(2)."
+    },
+    {
+     "card": "Flowing Ameyalli",
+     "budget": "Ameyalli Devotee",
+     "why": "Ritual(1) +3/+3 fires on every sacrifice."
+    },
+    {
+     "card": "Mazatl Sprite",
+     "budget": "Mazatl Disciple",
+     "why": "Card-neutral sacrifice (same-tier Aztec back)."
+    },
+    {
+     "card": "Gift-Knitting Bloodblade",
+     "budget": "Acolmiztli Prowler",
+     "why": "Ritual(1) +3/+3 everywhere; passes half its stats when sacrificed."
+    },
+    {
+     "card": "Blood-Pledge Spear Thrower",
+     "budget": "Devoted Spear Thrower",
+     "why": "Self-sacrifice + coin + ally buff."
+    },
+    {
+     "card": "Floating Ghost Stepper",
+     "budget": "Channeling Ghost Stepper",
+     "why": "+2/+2 to your units per Ritual fired."
+    },
+    {
+     "card": "Eclipse Manifest",
+     "budget": "Eclipse Sage",
+     "why": "Ritual(2) allies +5/+5 every other turn or faster."
+    },
+    {
+     "card": "Lurking Wind Splitter",
+     "budget": "Blessed Wind Splitter",
+     "why": "Sacrifice → team +3/+3 + Blessing Spell."
+    },
+    {
+     "card": "Swinging Soldier",
+     "budget": "Fearless Soldier",
+     "why": "Ritual(2) free Aztecs = more fodder."
+    },
+    {
+     "card": "Pa-Rum-Pum Drummer",
+     "budget": "Jolly Drummer",
+     "why": "Discover a Paragon when sacrificed; Playday loop partner."
+    },
+    {
+     "card": "Crimson Tonalli",
+     "why": "+10/+10 per sacrifice at Kickstart: the finisher."
+    },
+    {
+     "card": "Flexing Cuicapicqui",
+     "budget": "Festive Cuicapicqui",
+     "why": "Each ally sacrifice: Shop +4/+4 this game and Shop wipe (more sacrifices if counted)."
+    },
+    {
+     "card": "Gold-Sleigh Sunspear",
+     "budget": "Gift-Bearing Sunspear",
+     "why": "Tier 4 Paragon discover; repeat with Ancient Crest."
+    },
+    {
+     "card": "Celestial Weaver",
+     "budget": "Momentous Weaver",
+     "why": "+4/+4 to your units per Aztec played."
+    },
+    {
+     "card": "Altar of Quetzal",
+     "budget": "Ancestral Altar",
+     "why": "2 Guardian Discovers; accelerated by every sacrifice."
+    },
+    {
+     "card": "Sacrificial Chalchi",
+     "budget": "Beach Bod Chalchi",
+     "why": "+6/+6 to your units per sacrifice."
+    },
+    {
+     "card": "Playday Oracle",
+     "why": "Start Turn sacrifice + plain copy: the Paragon Factory."
+    },
+    {
+     "card": "Primordial Exorcist",
+     "budget": "Primordial Host",
+     "why": "Ritual(1): Shop +2/+2 this game, front row +5/+5."
+    },
+    {
+     "card": "Starbound Ruler",
+     "budget": "Ruler",
+     "why": "Gains the stats of every sacrificed unit."
+    }
+   ]
+  },
+  {
+   "name": "Ritual Clock (Accelerate and Guardians)",
+   "opener": "Flowing Ameyalli + Papalotl Coinbearer + Coyotl Fetcher. Tier 2: Marching Beat, Zealous Spear Thrower (2 reductions per Start Turn) and Floating Ghost Stepper.",
+   "midgame": "Gift-Knitting Bloodblade, Eclipse Manifest, Swung Drummer sells. Imperial Urn at Tier 3. Lady Tonalli's Bond at Tier 4 (+3/+3 per reduction each End Turn). Gloating Weaver on Eclipse Manifest for +10/+10 to allies.",
+   "endgame": "Tier 5: Altar of Quetzal + Gloating Weaver = 2 Guardians at once. Primordial Vengeance (-2 to all Rituals each Start Turn) and Surging Tide Oracle (2 Offerings/turn). Final 6: 2-3 Guardians in front, back row Primordial Vengeance, Lady Tonalli's Bond (or Floating Ghost Stepper) and one Ritual(1) body; Slammin' Chalchi only if you still have a slot.",
+   "keyPieces": [
+    "Altar of Quetzal",
+    "Gloating Weaver",
+    "Primordial Vengeance",
+    "Floating Ghost Stepper",
+    "Zealous Spear Thrower",
+    "Lady Tonalli's Bond",
+    "Surging Tide Oracle",
+    "Eclipse Manifest"
+   ],
+   "heroes": [
+    "Elder Tezozomoc",
+    "The Golden Sentinel",
+    "Nahuani",
+    "Nara Heartwhisper",
+    "Paladin Galathil"
+   ],
+   "relics": [
+    "Marching Beat",
+    "Imperial Urn",
+    "Ancient Crest",
+    "Fortune Blade"
+   ],
+   "loadout": [
+    {
+     "card": "Coyotl Fetcher",
+     "budget": "Tailwhipped Coyotl",
+     "why": "Offerings to fire Ritual(1) units."
+    },
+    {
+     "card": "Papalotl Coinbearer",
+     "budget": "Trusty Papalotl",
+     "why": "Early coins."
+    },
+    {
+     "card": "Flowing Ameyalli",
+     "budget": "Ameyalli Devotee",
+     "why": "Ritual(1) grower."
+    },
+    {
+     "card": "Mazatl Sprite",
+     "budget": "Mazatl Disciple",
+     "why": "Card-neutral sacrifice: a reduction for every Ritual."
+    },
+    {
+     "card": "Gift-Knitting Bloodblade",
+     "budget": "Acolmiztli Prowler",
+     "why": "Ritual(1) +3/+3 everywhere."
+    },
+    {
+     "card": "Zealous Spear Thrower",
+     "budget": "Spear Thrower's Selfie",
+     "why": "Start Turn: reduce 2 allies' Rituals."
+    },
+    {
+     "card": "Floating Ghost Stepper",
+     "budget": "Dancing Ghost Stepper",
+     "why": "Team +2/+2 per Ritual fired."
+    },
+    {
+     "card": "Eclipse Manifest",
+     "budget": "Eclipse Sage",
+     "why": "Ritual(2) allies +5/+5; Gloating target."
+    },
+    {
+     "card": "Lurking Wind Splitter",
+     "budget": "Wind Splitter",
+     "why": "Sacrifice + team buff."
+    },
+    {
+     "card": "Swinging Soldier",
+     "budget": "Fearless Soldier",
+     "why": "Ritual(2) Aztec generator (2 uses)."
+    },
+    {
+     "card": "Swung Drummer",
+     "budget": "Bounding Drummer",
+     "why": "Sell: +4/+4 and all Rituals −1."
+    },
+    {
+     "card": "Lady Tonalli's Bond",
+     "budget": "Spiteful Lady Tonalli",
+     "why": "End Turn +3/+3 per reduction this turn."
+    },
+    {
+     "card": "Triumphant Cuicapicqui",
+     "budget": "Chief Cuicapicqui",
+     "why": "Ritual(3): captured unit and itself get a keyword and +4/+4."
+    },
+    {
+     "card": "Ancestral Sunspear",
+     "budget": "Plunging Sunspear",
+     "why": "Refresh discount + Shop sacrifice."
+    },
+    {
+     "card": "Gloating Weaver",
+     "why": "Double-trigger Altar of Quetzal / Eclipse Manifest."
+    },
+    {
+     "card": "Altar of Quetzal",
+     "budget": "Ancestral Altar",
+     "why": "Guardians."
+    },
+    {
+     "card": "Slammin' Chalchi",
+     "budget": "Upbeat Chalchi",
+     "why": "Ritual triggered → trigger again (3 uses)."
+    },
+    {
+     "card": "Surging Tide Oracle",
+     "budget": "Tide Oracle",
+     "why": "Start Turn: 2 Offerings; Ritual(5) triggers an ally's Ritual."
+    },
+    {
+     "card": "Primordial Vengeance",
+     "why": "Start Turn: your units' Rituals −2."
+    },
+    {
+     "card": "Snowball-Fight Ruler",
+     "budget": "Snow-Shield Ruler",
+     "why": "Banks half of sacrificed allies; Paragon when sacrificed."
+    }
+   ]
+  },
+  {
+   "name": "Shop Feast (Pump the Shop, then eat it)",
+   "opener": "Papalotl Skedaddler (Sell: gives its stats to a Shop unit), Flowing Ameyalli, Lunging Spear Thrower for Offerings. Look for Earnest Squire (neutral) at Tier 3.",
+   "midgame": "Gift-Knitting Bloodblade ('everywhere' also grows Shop copies), Duping Wind Splitter to convert Shop stats into an ally, Candy-Cane Soldier for free refreshes, Imperial Urn. Tier 4: Flexing Cuicapicqui + Mazatl Seeker. Buy before you sacrifice.",
+   "endgame": "Primordial Exorcist + Tide Bender (2 Offerings/turn into Exorcist, which pumps the Shop every turn). Starbound Ruler eats the Flexing wipes. Altar of Divinity discovers Xolotl Guardian, whose Ritual(2) absorbs half the pumped Shop. Sacrificial Chalchi for team stats.",
+   "keyPieces": [
+    "Primordial Exorcist",
+    "Flexing Cuicapicqui",
+    "Mazatl Seeker",
+    "Starbound Ruler",
+    "Duping Wind Splitter",
+    "Tide Bender",
+    "Altar of Divinity"
+   ],
+   "heroes": [
+    "Elder Tezozomoc",
+    "The Golden Sentinel",
+    "The Artisan",
+    "Nara Heartwhisper",
+    "Chimalma"
+   ],
+   "relics": [
+    "Marching Beat",
+    "Imperial Urn",
+    "Ancient Crest",
+    "Fortune Blade"
+   ],
+   "loadout": [
+    {
+     "card": "Crouching Coyotl",
+     "budget": "Pouncing Coyotl",
+     "why": "Offerings on Aztec plays and on Sell."
+    },
+    {
+     "card": "Papalotl Skedaddler",
+     "budget": "Papalotl Retriever",
+     "why": "Sell: gives its stats to a Shop unit; Ritual(1) +1/+1."
+    },
+    {
+     "card": "Flowing Ameyalli",
+     "budget": "Ameyalli Pupil",
+     "why": "Ritual(1) grower."
+    },
+    {
+     "card": "Mazatl Seeker",
+     "budget": "Mazatl Huntress",
+     "why": "Sacrifice → steal a pumped Shop unit +3/+3."
+    },
+    {
+     "card": "Gift-Knitting Bloodblade",
+     "budget": "Acolmiztli Prowler",
+     "why": "+3/+3 everywhere per fire."
+    },
+    {
+     "card": "Lunging Spear Thrower",
+     "budget": "Spear Thrower",
+     "why": "Offering on Play and every Start Turn."
+    },
+    {
+     "card": "Floating Ghost Stepper",
+     "budget": "Channeling Ghost Stepper",
+     "why": "Team +2/+2 per Ritual."
+    },
+    {
+     "card": "Eclipse Manifest",
+     "budget": "Eclipse Sage",
+     "why": "Team stats."
+    },
+    {
+     "card": "Duping Wind Splitter",
+     "why": "Sacrifice a Shop unit → its stats to an ally."
+    },
+    {
+     "card": "Candy-Cane Soldier",
+     "budget": "Sled-Ride Soldier",
+     "why": "Free refresh on Ritual(2); after a refresh it swaps a non-Aztec Shop unit for an Aztec (2 uses)."
+    },
+    {
+     "card": "Swung Drummer",
+     "budget": "Tribal Drummer",
+     "why": "Sell buff + Ritual cascade."
+    },
+    {
+     "card": "Crimson Tonalli",
+     "why": "Finisher scales with every sacrifice."
+    },
+    {
+     "card": "Flexing Cuicapicqui",
+     "budget": "Festive Cuicapicqui",
+     "why": "Shop +4/+4 this game per ally sacrifice, then wipe."
+    },
+    {
+     "card": "Ancestral Sunspear",
+     "budget": "Plunging Sunspear",
+     "why": "Shop sacrifice + cheaper refresh."
+    },
+    {
+     "card": "Momentous Weaver",
+     "why": "+4/+4 team per Aztec played."
+    },
+    {
+     "card": "Altar of Divinity",
+     "budget": "Ancestral Altar",
+     "why": "Play: Discover a Guardian (take Xolotl Guardian if offered)."
+    },
+    {
+     "card": "Sacrificial Chalchi",
+     "budget": "Upbeat Chalchi",
+     "why": "+6/+6 team per sacrifice."
+    },
+    {
+     "card": "Tide Bender",
+     "budget": "Tide Oracle",
+     "why": "2 Offerings each Start Turn; Ritual(3) Shop sacrifice."
+    },
+    {
+     "card": "Primordial Exorcist",
+     "budget": "Primordial Host",
+     "why": "The Shop pump."
+    },
+    {
+     "card": "Starbound Ruler",
+     "budget": "Ruler",
+     "why": "Takes the stats of every sacrificed unit."
+    }
+   ]
+  }
+ ],
+ "slotCoverage": {
+  "SK_14_1 Coyotl": "Offering generators (Coyotl Fetcher, Crouching/Pouncing/Tailwhipped Coyotl). Plain Coyotl ('After (2) turns') is the slowest.",
+  "SK_14_2 Papalotl": "Economy (Coinbearer/Trusty/Retriever) or Shop pump (Skedaddler).",
+  "SK_14_3 Ameyalli": "Flowing Ameyalli (Ritual(1)). Mimic Ameyalli's Ritual(10) is too slow. Plain Ameyalli is filler.",
+  "SK_14_4 Mazatl": "Sacrifice enablers. Sprite is card-neutral, Seeker is the Shop cash-in. Novice/Huntress are filler alternatives.",
+  "SK_14_5 Acolmiztli": "Gift-Knitting Bloodblade (Ritual(1) everywhere). Warcry (allies +3 DMG) for Blood Bond/aggro. Fighter/Prowler/Vanguard are budget.",
+  "SK_14_6 Spear Thrower": "Accelerator (Zealous), Offerings (Lunging), cheap sacrifice (Devoted/Blood-Pledge). Snacking (Sell: 2 Offerings) is an alternative.",
+  "SK_14_7 Ghost Stepper": "Floating (Ritual-triggered team buff) is the main pick. Astral for reduce stacking.",
+  "SK_14_8 Sage": "Eclipse Manifest. Final-Form Sage's temporary keywords are filler. Sage/Ritual-Ready Sage are slow Ritual(3).",
+  "SK_14_9 Wind Splitter": "Lurking (team buff + Blessing), Duping (Shop cash-in), Gravebound (combat summons).",
+  "SK_14_10 Soldier": "Swinging/Fearless (Aztec generation), Candy-Cane (economy). Soaring Soldier (Play: get an Aztec) is an instant alternative. Soldier/Reserve Soldier (Ritual(4)) are filler.",
+  "SK_14_11 Drummer": "Swung (sell buff), Pa-Rum-Pum/Jolly (Paragons), Tribal Etching (Offerings via Death). Thumping Drummer/Drummer Offering are self-sacrifice filler.",
+  "SK_14_12 Lady Tonalli": "Crimson Tonalli (finisher) or Lady Tonalli's Bond (reduction scaler). Binder for Blood Bond. Mirrored Lady Tonalli's Kickstart stat copy is a niche alternative.",
+  "SK_14_13 Cuicapicqui": "Flexing (Shop pump/wipe). Triumphant/Chief/Matryoshka for Capture. Redeemer Cuicapicqui is a stat-transfer sacrifice alternative.",
+  "SK_14_14 Sunspear": "Gold-Sleigh/Gift-Bearing (Paragons), Ancestral/Plunging (Shop sacrifice + refresh). Sunspear Warden/Sunspear Guardian are Guardian sources. Sunspear Rising is filler.",
+  "SK_14_15 Weaver": "Gloating (Ritual double-trigger + sacrifice) or Celestial/Momentous (Aztec-play team buff). Unmasked Weaver is a keyword niche.",
+  "SK_14_16 Altar": "Altar of Quetzal (2 Guardians) or Altar of Divinity (instant Guardian). Sun-blessed Altar (Aztec discovers) is the alternative. Altar/Ancestral Altar are budget.",
+  "SK_14_17 Chalchi": "Sacrificial (sacrifice), Beach Bod (permanent scaling), Slammin' (Ritual doubling), Ceremonial (reductions). Chalchi/Upbeat are budget.",
+  "SK_14_18 Oracle": "Playday (Paragon factory), Surging Tide/Tide Bender (Offerings), Heroic Tide Caller (Altar trigger), Spirit of the Season (Paragon buffs). Oracle/Tide Oracle/Star-Topper are budget.",
+  "SK_14_19 Primordial": "Exorcist (Shop pump, CT A), Vengeance (accelerator, CT A), Unity (auto-sacrifice carry), Shifter (reduce carry). Call/Ritualist/Host are budget.",
+  "SK_14_20 Ruler": "Starbound/Bloodthirsty/Ruler (sacrifice growth), Cosmic/Supreme (Kickstart), Snowball/Snow-Shield (Paragon exit)."
+ }
+}

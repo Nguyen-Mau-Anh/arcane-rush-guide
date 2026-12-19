@@ -1,0 +1,427 @@
+{
+  "dealer": "gulfang",
+  "vs": [
+    {
+      "opponent": "thunk",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Thunk gets going earlier. Whetstone Armsbearer grows from Tier 2 and Uruk Captain ('Kickstart: Give Orc allies in my row Multistrike and Rage') arrives at Tier 3, while Gulfang's devour payoffs start at Tier 3 (Guardian Subjugator) and peak at Tier 5 (Overcharged Voltara). So the early Group rounds lean Thunk. Gulfang has the tools against Thunk's combat payoffs. Tyrranical Tul'Rag ('When an Orc attacks, give all allies +12/+4') only pays while it is alive in the back row, and Flying (Extremely Sore Loser, Engulfing Menace) targets the back row once Thunk's Taunts (Captain, Redfang Rager) are dealt with. Roosted Maw is a Taunt 4/12 with 'Hurt: Deal 50 DMG to the captured unit'. Hurt fires on every hit, so each Multistrike swing into it deals 50 to the Orc it captured at Kickstart. Thunk's answers are aimed at single giants: Overwhelming Kaz ('Attack: Reduce my target's HP by half', 2 uses) and Two-Time Kaz ('Multistrike. Attack: Double my DMG'). A lean Lonewing Alpha board is the wrong plan here. Even.",
+      "howToWin": [
+        "Survive turns 2-6 on Tier 1-3 tempo: Metalhead Emberclaw and Basilisk Broodmaster Kickstarts, plus Snarling Basilisk (Taunt, Barrier). Take Guardian Subjugator as soon as Tier 3 opens, so every Hatchling or Disco Beast devour gives your Dragons +7/+7.",
+        "Front with Roosted Maw. Thunk's Multistrike Orcs have to hit the Taunt, and every hit fires 'Hurt: Deal 50 DMG to the captured unit'.",
+        "Spread your stats rather than building one giant. Overcharged Voltara ('Give your units +11/+11 for each unit devoured this turn') and Wyrm Archon ('Play and Death: Give your units +5/+5 for each Dragon you control') blunt Overwhelming Kaz's halving.",
+        "Use Flying (Extremely Sore Loser, Engulfing Menace) to kill Tyrranical Tul'Rag before its Orcs stack +12/+4 per attack."
+      ],
+      "positioning": "Put Roosted Maw in the front slot facing Thunk's strongest Orc, because Capture takes 'the enemy opposite'. Put Flying Dragons in slots 1-3 so they swing early in slot order. Farshot Volley's Attack deals 6 DMG to every back-row unit, so don't park 3/1 Little Horns or Bonzo Guardian (3/5) in the back without extra HP.",
+      "threats": ["Uruk Captain", "Tyrranical Tul'Rag", "Taskmaster Tul'Rag", "Whetstone Armsbearer", "Overwhelming Kaz", "Two-Time Kaz", "Farshot Volley"],
+      "tech": ["Roosted Maw", "Extremely Sore Loser", "Engulfing Menace", "Guardian Subjugator", "Overcharged Voltara", "Wyrm Archon", "Snarling Basilisk"]
+    },
+    {
+      "opponent": "roni",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Both engines grow in the Recruit Phase and peak at Tier 5, and Roni's only early pressure is Windstrike Grandmaster's row Multistrike. Roni's main answer to Gulfang is Quickshot Archer ('Ranged. When an enemy unit is summoned, I attack it immediately', 5 uses). It shoots Gulfang's combat summons: Basilisk Broodmaster's 1/3 Taunt, Funkadelic Noxious Drake's three Dragons, Lonewing Huffer's token. Barrier (Oakheart Warden, Peak Caedrel, Glorious Enchanter's Combo) absorbs the first hit of each 'attack immediately' swing. On the other side, Cleave strips Barrier from three units per swing, and Flying reaches Roni's back-row carries (Ranged only stops return damage, not being targeted). Roni has no Capture or destroy effect, so a big devour carry is safe. Even.",
+      "howToWin": [
+        "Skip the summon line in this matchup, because each summon becomes a free Quickshot Archer shot. Build devour stats instead: Guardian Subjugator, Overcharged Voltara, and Extremely Sore Loser (Flying, +7/+7 per Dragon devoured this game).",
+        "Bring Cleave. A Chaos unit hitting the middle front unit also hits both neighbours, which pops Oakheart Warden's Barriers on three units at once. Surging Chaos 'always target[s] the middle unit (Ignoring keywords)'.",
+        "Use Flying to reach Peak Caedrel and Faelan Twinspell in the back row.",
+        "Recurring Archivist's End Turn stats are permanent, so from turn 8 you need feast turns: 2-3 devours a turn with Overcharged Voltara on board."
+      ],
+      "positioning": "Put the Cleave unit in slot 2 so its splash covers slots 1 and 3. Quickshot Archer is a 7/2 Ranged unit: a Flying Dragon in slot 1 attacks early and can target it in the back row. If you run any summoner, keep it beside a Taunt so the Archer's shots aren't wasted on your carry.",
+      "threats": ["Quickshot Archer", "Windstrike Grandmaster", "Oakheart Warden", "Peak Caedrel", "Recurring Archivist", "Faelan Twinspell", "Unifying Swordmaster"],
+      "tech": ["Surging Chaos", "Rampant Chaos", "Extremely Sore Loser", "Overcharged Voltara", "Guardian Subjugator", "Roosted Maw"]
+    },
+    {
+      "opponent": "jingle_jack",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Judged as a neutral-heavy board. Jack's removal targets exactly what Gulfang's lean line builds. Deadly Joke ('Death: Destroy the enemy that killed me') and Plagiarized Joke (summons a Cursed copy of its killer) punish one giant carry. Vengeful Shakka ('Kickstart: Steal Taunt from all enemy units') strips Maw and Basilisk Taunt. Getova Here ('Kickstart: Enemy units swap rows') flips your back-row payoffs to the front. Jack's Tier 5 pieces are fragile, though: Double-Trouble Bjorn is 12/4 and Shay the Warden 9/2. Gulfang's Flying units (Extremely Sore Loser, Engulfing Menace, Pyrotechnics Subjugator) target the back row, and Cleave strips the Barrier that Shay the Warden puts on Taunt units. Both sides are weak early. Even.",
+      "howToWin": [
+        "Go wide with Overcharged Voltara and Guardian Subjugator stats, so a cheap Dragon (a Little Horn) can trade with Deadly Joke instead of your carry.",
+        "Use Flying for Double-Trouble Bjorn and Shay the Warden in the back row: Extremely Sore Loser, Engulfing Menace, Pyrotechnics Subjugator.",
+        "Expect Vengeful Shakka to remove your Taunt. Maw's Kickstart Capture still works without it, so don't count on Taunt alone to protect your back row.",
+        "Use Cleave against the Honest Fellow and Shay the Warden Taunt and Barrier wall: one splash removes the Barrier from both neighbours."
+      ],
+      "positioning": "Getova Here swaps your rows at Kickstart, so a back-row Bonzo Guardian or Overcharged Voltara can end up in front. Keep both rows sturdy (Maw 4/12, Voltara 8/8) and don't use 3/1 Little Horns as back-row filler. Put a low-value unit opposite Deadly Joke.",
+      "threats": ["Deadly Joke", "Plagiarized Joke", "Vengeful Shakka", "Getova Here", "Double-Trouble Bjorn", "Shay the Warden", "Sovereign Shakka"],
+      "tech": ["Extremely Sore Loser", "Pyrotechnics Subjugator", "Rampant Chaos", "Overcharged Voltara", "Guardian Subjugator", "Roosted Maw"]
+    },
+    {
+      "opponent": "barmund",
+      "score": -1,
+      "verdict": "Unfavored",
+      "why": "Barmund's growth happens in the Recruit Phase (Cheerer's Union '+5/+5 per Cheers', Toastmaster Thorim playing each Brew twice), so killing its units in combat doesn't slow it. It also has two answers to Gulfang's combat lines. First, Taunt walls (Grand Vaultkeeper, Adventurous Attendant) and Skab's Shield ('Kickstart: Give your allies Barrier') soak the swings of Funkadelic Noxious Drake's 'attack immediately' summons. Second, board-wide stats mean a lean Lonewing Alpha carry faces six big units. AWOL Warcrier and Dromlim Smash have Overwhelm, and the excess spills onto a random enemy, so on a 1-2 unit board it always hits the carry. Barmund's Tier 3 Grifter economy also tends to reach Tier 5 first. Gulfang's outs: Cleave splash removes Barrier ('removed by the first damage of any kind'), Surging Chaos ignores Taunt, and a Maw can capture the Overwhelm carry. Unfavored.",
+      "howToWin": [
+        "Pressure turns 3-6. Barmund's board is weakest before the Tier 4 Unions, so Guardian Subjugator plus Hatchling and Disco Beast devours should be taking rounds then.",
+        "Answer Skab's Shield with Cleave units (Rampant Chaos, Surging Chaos). Each swing hits up to three units, and the Kickstart Barrier falls to splash.",
+        "Put Gluttonous Maw or Roosted Maw opposite AWOL Warcrier or Dromlim Smash. Gluttonous Maw: 'If I survive Combat, gain its stats.'",
+        "Hit Tier 5 feast turns on time: Overcharged Voltara with 2+ devours a turn, Slythor the Feastmaster's free shop devour, and Drakeheart Ruby for coins."
+      ],
+      "positioning": "Play 4-5 units, not a lean board, so Overwhelm spill is spread. Put the Cleave unit in slot 2 to strip the front row's Barriers. Put the Maw opposite the Overwhelm unit.",
+      "threats": ["Cheerer's Union", "Toastmaster Thorim", "AWOL Warcrier", "Dromlim Smash", "Grand Vaultkeeper", "Skab's Shield", "Grand Heist Grifter"],
+      "tech": ["Surging Chaos", "Rampant Chaos", "Gluttonous Maw", "Overcharged Voltara", "Guardian Subjugator", "Slythor the Feastmaster"]
+    },
+    {
+      "opponent": "gorm",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Frostbite reduces a unit's DMG by its DMG until it attacks or takes damage, so it hits Gulfang's lean line hardest. Hailwing Zenith Frostbites 3 random enemies at Kickstart, Tucked Yeti Chonker 2, Battle-scarred Mountaineer 1. On a 1-3 unit board that wipes out the first swing of every carry. Each Frostbite also pays Rival Yaketi Yak ('+3/+3 permanently') and Glacial Gains: Warcry, and a 0-DMG attack lets Gorm's units Survive for Rhino Ravager and Riderless Rhino. Gulfang's combat summons enter after Kickstart and attack at full DMG, and Cleave strips Gorm's Barrier bodies (Cold as Ice Queen, Rhino Ravager, Riderless Rhino). Flying reaches Glacial Gains: Warcry (4/6), which only pays when a Nord attacks. Gulfang's late devour ceiling (Overcharged Voltara feast turns) is the higher one. Even.",
+      "howToWin": [
+        "Go wide, not lean: have more bodies than Gorm has Frostbites. Dragons summoned in combat (Funkadelic Noxious Drake, Lonewing Huffer, Basilisk Broodmaster) arrive after the Kickstart Frostbites.",
+        "Bonzo Guardian ('When a Dragon ally is summoned in combat, give it +10 DMG') makes those late summons your real damage.",
+        "Taking damage also ends Frostbite. Taunt bodies (Roosted Maw 4/12, Snarling Basilisk) get hit, thaw, and swing back at full DMG.",
+        "Use Flying to kill Glacial Gains: Warcry (4/6) early, because every Nord attack pays +3/+3 to Gorm per Frostbite applied this turn."
+      ],
+      "positioning": "Put high-HP Taunts in front so Frostbitten Taunts get hit and thaw. Keep Flying Dragons in slots 1-3 for the back row, where Glacial Gains: Warcry and Volley Yeti Huckster (8/4) sit. Gorm has many Taunts, so Surging Chaos (ignores keywords) is the reliable Cleave.",
+      "threats": ["Hailwing Zenith", "Tucked Yeti Chonker", "Glacial Gains: Warcry", "Volley Yeti Huckster", "Rhino Ravager", "Rival Yaketi Yak", "Cold as Ice Queen"],
+      "tech": ["Funkadelic Noxious Drake", "Bonzo Guardian", "Basilisk Broodmaster", "Extremely Sore Loser", "Surging Chaos", "Overcharged Voltara"]
+    },
+    {
+      "opponent": "saya",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "Saya's growth comes from combat-only Ongoing payoffs in the back row. Shuriken Savant (8/4): 'When a Ninja is summoned in combat, give allies +6/+6 permanently'. Iron-Grip Ambushido (5/4) and Saya's Fist pay the same way. Gulfang's Flying (Extremely Sore Loser, Engulfing Menace, Pyrotechnics Subjugator) and Cleave are exactly what reaches them, and Stealth doesn't stop Cleave splash. Surging Chaos targets the middle unit ignoring keywords. Saya's wide summon flood also feeds Bountiful Sore Loser ('Give your units +6/+6 permanently each time a Dragon ally kills an enemy') and Rampant Chaos's bonus attacks. Saya's threats are Ambush pings, which shred Gulfang's small summons (Straw Hat Ronin: 'Ambush and Death: Deal 2 DMG to all enemies'; Shuriken Rising: 'Ambush: Deal my DMG to 2 random enemies'), and Nightclaw Posse, which banks stats even in a loss. Favored.",
+      "howToWin": [
+        "Run Bountiful Sore Loser with a Chaos Cleave unit. Every Ninja token a Dragon kills gives your units +6/+6 permanently, and Rampant Chaos attacks again after an ally Dragon kill (2 uses).",
+        "Use Flying to kill Shuriken Savant and Iron-Grip Ambushido early. Once Savant is dead, the rest of Saya's summons that fight give nothing.",
+        "Don't build on 1-HP bodies: Straw Hat Ronin's 2 DMG to all enemies wipes Little Horns (3/1) and Broodmaster's 1/3 summon. Grow your bodies with Guardian Subjugator and Overcharged Voltara instead.",
+        "Saya also peaks at Tier 5 (Nightclaw Posse, Saya's Fist), so reach Overcharged Voltara feast turns by turn 8."
+      ],
+      "positioning": "Put the Cleave unit in slot 2 so its splash covers the whole front row, Stealth units included. Put Bountiful Sore Loser in the back behind a high-HP front unit (Roosted Maw) so it lives the whole fight. Put Flying Dragons in slots 1-3.",
+      "threats": ["Shuriken Savant", "Iron-Grip Ambushido", "Saya's Fist", "Nightclaw Posse", "Straw Hat Ronin", "Shuriken Rising", "Kunoichi Twinblade"],
+      "tech": ["Bountiful Sore Loser", "Rampant Chaos", "Surging Chaos", "Extremely Sore Loser", "Engulfing Menace", "Pyrotechnics Subjugator"]
+    },
+    {
+      "opponent": "tuck",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "Admiral Booty Bill's Plunder engine is mostly Recruit-Phase, but Tuck's Baewatch combat axis is made of fragile Ongoing bodies in the back row. Big Kahuna Titan (9/3) opens a Treasure per Pirate attack, Tsunami Titan (9/3) one per Pirate hit, and Sun-Kissed Seraphine (7/9) gives '+4/+4 permanently' per combat open. Gulfang's Flying Menaces and Extremely Sore Loser target the back row. A Chaos unit's 8 DMG Cleave splash kills a 9/3 Titan next to its target. Overcharged Voltara feast turns (+11/+11 to your units per devour) match Bill's ceiling. Tuck's answers are Taunt (Flying must deal with Taunt first, community rule), and Bounty on Gulfang's summons: Bountied enemies drop a Treasure when they die, and Zahara Niceshot hits every Bountied enemy. Favored.",
+      "howToWin": [
+        "Kill Big Kahuna Titan and Tsunami Titan early with Flying or Cleave splash, before they open more Treasures for Sun-Kissed Seraphine.",
+        "Don't run the summon flood here. Every Bountied Dragon that dies drops a Treasure for Tuck's Plunder. Put your stats on fewer, bigger units (Overcharged Voltara, Guardian Subjugator, Extremely Sore Loser).",
+        "Put a Maw (Taunt, 'Kickstart: Capture the enemy opposite to me') opposite Staycation Leviathan or a Zahara.",
+        "Both decks peak at Tier 5, so line up Overcharged Voltara with 2+ devours a turn from turn 8."
+      ],
+      "positioning": "Put Flying Dragons in slots 1-3 so they swing before the Titans' Ongoing triggers pile up. Put the Cleave unit opposite the column where Tuck's Taunt (Cursed Bounty Board, Ruthless Bounty Hunter) stands, so the splash reaches its neighbours. Put the Maw opposite Tuck's biggest attacker.",
+      "threats": ["Admiral Booty Bill", "Staycation Leviathan", "Sun-Kissed Seraphine", "Big Kahuna Titan", "Tsunami Titan", "Zahara Niceshot", "Ruthless Bounty Hunter"],
+      "tech": ["Extremely Sore Loser", "Engulfing Menace", "Rampant Chaos", "Roosted Maw", "Gluttonous Maw", "Overcharged Voltara"]
+    },
+    {
+      "opponent": "brimlet",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Brimlet's Lucifairs decide which Gulfang board works. Terrorizer Lucifair and Lucifair Eveningstar destroy a random enemy at Kickstart, Calculated Lucifair transforms an enemy into a Sturdy Mimic (it keeps its stats and keywords but loses its abilities), and Doppelganger Lucifair copies the stats of the enemy opposite. Against a 1-2 unit Lonewing Alpha or Voltara the Cyclone board, that hits the carry half the time or more. Against a wide board it takes a random body. Brimlet's combat-discard burst (Ankle-Breaker Bullish: '+10/+10 and summon me') lasts one combat, and Mild Gorgon Zola's shop-phase engine can't be stopped in combat. The late game is a race between two permanent shop-phase engines. Even.",
+      "howToWin": [
+        "Stay at 4-6 units so a random destroy or transform rarely lands on the carry. Use team-wide stats (Overcharged Voltara, Guardian Subjugator, Wyrm Archon) instead of the lean Lonewing Alpha line.",
+        "Put a Maw opposite their single carry (MVP Lucifair, Fangirl Gorgon Zola). Capture removes it while Maw lives, and Roosted Maw's Hurt deals 50 DMG to it on each hit Maw takes.",
+        "Use Cleave against the Maestro Soulflame Taunt and Fangirl Gorgon Zola Barrier front.",
+        "Reach Tier 5 feast turns on time. Mild Gorgon Zola's +6/+6 per discard is permanent, so you need 2+ devours a turn."
+      ],
+      "positioning": "Doppelganger Lucifair copies 'the enemy opposite of me', so don't put your biggest Dragon opposite it. Put the Maw opposite their carry and the Cleave unit in slot 2.",
+      "threats": ["Terrorizer Lucifair", "Calculated Lucifair", "Doppelganger Lucifair", "MVP Lucifair", "Ankle-Breaker Bullish", "Maestro Soulflame", "Mild Gorgon Zola"],
+      "tech": ["Overcharged Voltara", "Guardian Subjugator", "Wyrm Archon", "Roosted Maw", "Rampant Chaos", "Surging Chaos"]
+    },
+    {
+      "opponent": "mimi",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "Mimi's combat payoffs are Ongoing units in the back row with modest HP: Watts the Freak (6/2: 'When an ally with Link dies, give your Gnomes +3/+3 permanently') and Junkyard Assembly (5/5). Mimi has almost no Taunt, so Gulfang's Flying units reach them. Mimi's Link tokens (Buddy Bot 1/1) and Barrier bodies (Aegis Wall-o-matic) fall to Cleave splash. Every kill by a Dragon is '+6/+6 permanently' to all Gulfang units with Bountiful Sore Loser. The catch is that Linked deaths also pay Mimi (Watts, Botsitter Legion's 3 Buddy Bots, Timely Deliverer). Bro Over 9000 and Ho-Ho-Bro 9000 also make Mimi's board huge at Kickstart for one fight, which crushes a lean 1-2 unit board. Favored if you kill Watts first and stay wide.",
+      "howToWin": [
+        "Kill Watts the Freak first with Flying (Extremely Sore Loser, Engulfing Menace). While it lives, every Link token you kill gives Mimi's Gnomes +3/+3 permanently.",
+        "Then use Bountiful Sore Loser with a Chaos Cleave unit on the token wall. Each splash hits the target's row neighbours, and each Dragon kill is +6/+6 permanently to your units.",
+        "Go wide. Kickstart finishers (Bro Over 9000: '+4/+4 per Module' to each unit) make every Mimi unit huge for the fight, and a lean carry gets swarmed.",
+        "Mimi is slow on turns 1-4, so take early rounds with Tier 1-2 tempo (Metalhead Emberclaw, Ramping Lonewing)."
+      ],
+      "positioning": "Put Flying Dragons in slots 1-3 so they reach Watts the Freak before many tokens die. Put the Cleave unit in slot 2 and Bountiful Sore Loser in the back behind a Maw.",
+      "threats": ["Watts the Freak", "Bro Over 9000", "Ho-Ho-Bro 9000", "Junkyard Assembly", "Botsitter Legion", "Timely Deliverer", "Aegis Wall-o-matic"],
+      "tech": ["Extremely Sore Loser", "Engulfing Menace", "Bountiful Sore Loser", "Rampant Chaos", "Insatiable Maw", "Overcharged Voltara"]
+    },
+    {
+      "opponent": "xochi",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Xochi's scaling is sacrifice counters, mostly in the Recruit Phase (Sacrificial Chalchi '+6/+6 per sacrifice', Beach Bod Chalchi), plus Crimson Tonalli's Kickstart '+10/+10 per unit sacrificed this game'. That races Overcharged Voltara feast turns about evenly. Against Gulfang's summon line Xochi has an edge. Taunt walls (Crimson Tonalli, Metztli Paragon, 25/25 Guardians) soak Funkadelic Noxious Drake's 'attack immediately' swings. Blood Bond punishes wide boards: Huitzilopochtli Paragon's 'Death: Deal my DMG to enemies with Blood Bond' hits every Bonded Dragon. Gulfang's edge is the Maw slot against Xochi's tall carries (Cosmic Ruler, Bloodthirsty Ruler, the 25/25 Paragons): 'Kickstart: Capture the enemy opposite to me'. Surging Chaos's Cleave ignores Taunt. Even.",
+      "howToWin": [
+        "Put a Maw opposite their biggest body. Capture removes a 25/25 Paragon or a Ruler while Maw lives, and Gluttonous Maw gains its stats if Maw survives.",
+        "Use medium-size boards of big units, not a 1-HP summon flood, so Blood Bond has fewer links and Huitzilopochtli's death nuke kills less.",
+        "Take Group rounds on turns 3-6, when Xochi's bodies are 2/3 to 4/3.",
+        "Use Surging Chaos ('always target the middle unit (Ignoring keywords)') to hit past the Crimson Tonalli Taunt and splash its neighbours."
+      ],
+      "positioning": "Put the Maw opposite Xochi's Ruler or Paragon slot. Keep the back row for sturdy payoffs (Overcharged Voltara 8/8), and put Flying Dragons in slots 1-3 to reach Playday Oracle and Floating Ghost Stepper behind their Taunt.",
+      "threats": ["Huitzilopochtli Paragon", "Crimson Tonalli", "Cosmic Ruler", "Bloodthirsty Ruler", "Metztli Paragon", "Sacrificial Chalchi", "Acolmiztli Bloodblade"],
+      "tech": ["Gluttonous Maw", "Roosted Maw", "Surging Chaos", "Overcharged Voltara", "Extremely Sore Loser", "Guardian Subjugator"]
+    },
+    {
+      "opponent": "mortimer",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Mortimer has a direct answer to a lean carry. Bloodiest Mary: 'Before this is attacked, give the attacking enemy Cursed'. Cursed means the attacker dies right after its swing, and Review-Bombed Summoner can give an Undead Taunt so the carry has to hit it. Mortimer's Cursed swarm dies by itself, so Bountiful Sore Loser rarely gets credit ('each time a Dragon ally kills an enemy'). Its Taunt bodies (Masquerading Spiders' Taunt Spiders, Brutal Fishman) soak Funkadelic's 'attack immediately' swings. Gulfang still has tools. Zombie Shelob Syphi (9/6) banks '+5/+5 permanently' only while alive in the back row, so Flying reaches it. Ungoliant-Phobia's 'Deal 1 DMG to all units' hits your Roosted Maw too, and each ping fires its 'Hurt: Deal 50 DMG to the captured unit'. Surging Chaos ignores Taunt. Even.",
+      "howToWin": [
+        "Don't play one giant carry. Use a medium-wide board with team-wide stats (Overcharged Voltara, Wyrm Archon), so whatever Bloodiest Mary curses is replaceable.",
+        "Add Revive where you can: Starchild Hatchling ('Death: Give a Dragon ally Revive'), or in Clan War prep runs / Gauntlet the Cursed Heartstone dealer spell ('Give Revive to a random ally'). A Cursed unit with Revive that dies after attacking comes back at 1 HP.",
+        "Put Roosted Maw opposite Madame Ghoulish or Infesting Spider Mama. Capture takes it off the board while Maw lives, and Ungoliant-Phobia's pings each fire Maw's 50-DMG Hurt.",
+        "Use Flying to kill Zombie Shelob Syphi before the Zombie pings bank +5/+5 per Undead hurt."
+      ],
+      "positioning": "Mortimer fields a lot of Taunt, so use Surging Chaos (ignores keywords) as the Cleave unit. Keep Flying Dragons in slots 1-3 for the back-row banks. Keep 3/1 Little Horns out of the board: board-wide 1-DMG pings kill them.",
+      "threats": ["Bloodiest Mary", "Review-Bombed Summoner", "Hexed Spider Mama", "Zombie Shelob Syphi", "Madame Ghoulish", "Infesting Spider Mama", "Ungoliant-Phobia"],
+      "tech": ["Roosted Maw", "Surging Chaos", "Extremely Sore Loser", "Overcharged Voltara", "Wyrm Archon", "Cursed Heartstone (dealer spell: Clan War prep runs / Gauntlet only)", "Starchild Hatchling"]
+    },
+    {
+      "opponent": "fiddle",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Heckle means 'Before an enemy attacks X times, do something', so every extra Gulfang attack pays Fiddle. That includes Funkadelic Noxious Drake's three summons that 'attack immediately', Rampant Chaos's re-attacks and Ravenous Ru's copies. Delirious Duo ('+6/+3 permanently') and Overhead Outrider ('+9/+1 for every Heckle') turn them into stats. Fiddle's Poison siphon punishes the lean line: Wobbly Guzzler poisons the strongest enemy, and Glowcap Cherisher/Reverie take half of a Poisoned enemy's stats every Start Turn. Gulfang has the two tools Fiddle fears. Cleave clears 1-HP Traps, and each Dragon kill pays Bountiful Sore Loser +6/+6 permanently. Flying reaches the back-row Heckle units, which must be alive to fire. Even.",
+      "howToWin": [
+        "Skip the summon flood. Run the Cleave + Bountiful Sore Loser kill line and Flying, so each swing kills 2-3 Traps or a Heckle unit and is worth more than the one Heckle it fires.",
+        "Spread your stats over 4-6 units. The siphon takes half of one Poisoned enemy's stats, so a lean Lonewing Alpha carry would lose half its stats every turn.",
+        "Use Flying (Extremely Sore Loser, Engulfing Menace) on Delirious Duo and Rampant-Ref Dodo, which re-fires the other Heckles 3 times.",
+        "Put a Maw opposite Apex Dodo or Overhead Outrider."
+      ],
+      "positioning": "Fiddle's Traps carry Taunt, so use Surging Chaos (ignores keywords) to hit the middle unit and splash both Traps beside it. Put Flying Dragons in slots 1-3 for the back-row Heckle units.",
+      "threats": ["Delirious Duo", "Rampant-Ref Dodo", "Overhead Outrider", "Wobbly Guzzler", "Glowcap Cherisher", "Apex Dodo", "Toxic Trap"],
+      "tech": ["Bountiful Sore Loser", "Surging Chaos", "Rampant Chaos", "Extremely Sore Loser", "Engulfing Menace", "Overcharged Voltara"]
+    },
+    {
+      "opponent": "elyra",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "Both decks are slow until Tier 4. Harmonic Astrolabe's End Turn gains can't be stopped in combat, but Elyra's combat payout and carries are reachable. Spellweaver Beatrix is 4/4 with 'Kickstart and Attack: Give your units +6/+6 permanently for each Focus Spell cast this turn', and it pays on every swing only while alive in the back row. Gulfang's Flying and Cleave reach it. Elyra's single-carry lines (Starbound Zephyr casts recast on Recursive Fizzlewick) are open to Capture, and Elyra has no Capture or destroy of its own. Its Taunt (Archmagus Fizzlewick, Monolithic Talos) doesn't stop Surging Chaos, which ignores keywords. Elyra's threat is Piercing: Lightweaver Ambrose ('Multistrike. Piercing. Attack: Double my DMG') hits a whole column. Favored.",
+      "howToWin": [
+        "Kill Spellweaver Beatrix before it attacks, with Flying (Extremely Sore Loser, Engulfing Menace, Pyrotechnics Subjugator). Its Attack payout is permanent and repeats each swing.",
+        "Put a Maw opposite the stacked carry (Recursive Fizzlewick or Archmagus Fizzlewick). Capture removes it for as long as Maw lives.",
+        "Take the Group rounds Elyra gives up before Tier 4 with Tier 1-3 devour tempo (Guardian Subjugator by turn 5).",
+        "From Tier 5, match Harmonic Astrolabe with Overcharged Voltara feast turns."
+      ],
+      "positioning": "Piercing hits the target's column, and Taunt draws attacks. Put your Taunt Maw in a column with nothing valuable behind it, and keep Overcharged Voltara and Bountiful Sore Loser in a different column.",
+      "threats": ["Spellweaver Beatrix", "Harmonic Astrolabe", "Recursive Fizzlewick", "Starbound Zephyr", "Lightweaver Ambrose", "Titanic Talos", "Archmagus Fizzlewick"],
+      "tech": ["Extremely Sore Loser", "Engulfing Menace", "Pyrotechnics Subjugator", "Roosted Maw", "Surging Chaos", "Overcharged Voltara"]
+    }
+  ],
+  "pairings": [
+    {
+      "partner": "mortimer",
+      "rating": "S",
+      "why": "Mortimer's summon payoffs count ANY unit you summon, not just Undead. Doyenne Ghoulish: 'When you summon a unit in combat, give it +8/+8'. Ascended Syphi: '+5/+5 for each unit you summoned in combat this game'. Its December Tier 4 relic Voidbound Blade (Epic level in the December rotation) reads 'Kickstart: Trigger the Death ability of a random ally.' Gulfang's Kickstart and Death summoners feed all three. Mortimer's Undead-only payoffs (Madame Ghoulish 'your Undead', Deathly Invoker 'an Undead', Spider Queen Syphi) do NOT help Dragons, so leave them out.",
+      "crossCombos": [
+        {
+          "name": "Voidbound Disco",
+          "pieces": [
+            {"type": "relic", "name": "Voidbound Blade"},
+            {"type": "unit", "name": "Funkadelic Noxious Drake"},
+            {"type": "unit", "name": "Lonewing Huffer"},
+            {"type": "unit", "name": "Bonzo Guardian"},
+            {"type": "unit", "name": "High-Pitch Sore Loser"},
+            {"type": "keyword", "name": "Death"}
+          ],
+          "howItWorks": [
+            "Take Voidbound Blade as your Tier 4 relic (December rotation, Epic level): 'Kickstart: Trigger the Death ability of a random ally.'",
+            "When it picks Funkadelic Noxious Drake while it is still alive: 'Death: Summon 3 different Dragons with a Death ability. They attack immediately.' Funkadelic still dies later and fires its Death again.",
+            "Lonewing Huffer ('Death: Summon a Tier 1 Dragon (increases Tier every turn)') is another good pick. Run mostly Death units so the random pick lands on one.",
+            "Summons need empty slots, so keep the board at 3-4 units.",
+            "Bonzo Guardian gives each Dragon summoned in combat +10 DMG. High-Pitch Sore Loser: 'End Turn: Give your allies +4/+4 for each Dragon summoned last combat.' End Turn is in the Recruit Phase, so those stats are permanent."
+          ]
+        },
+        {
+          "name": "Doyenne's Buffet",
+          "pieces": [
+            {"type": "unit", "name": "Doyenne Ghoulish"},
+            {"type": "unit", "name": "Ascended Syphi"},
+            {"type": "unit", "name": "Metalhead Emberclaw"},
+            {"type": "unit", "name": "Basilisk Broodmaster"},
+            {"type": "unit", "name": "Guardian Subjugator"}
+          ],
+          "howItWorks": [
+            "Metalhead Emberclaw: 'Kickstart: Summon a Dragon and Devour it.' Basilisk Broodmaster: 'Kickstart: Summon a different Dragon, give it Taunt and set its stats to 1/3.' That is two summons in combat every fight from Tier 1 units.",
+            "Doyenne Ghoulish: 'When you summon a unit in combat, give it +8/+8. If there is no space gain +8/+8 permanently instead.' The summon doesn't have to be Undead. Devour is 'Destroy an ally and gain its stats', so if Doyenne's +8/+8 lands before Metalhead's devour, Metalhead eats it (the order isn't confirmed).",
+            "Ascended Syphi: 'Has +5/+5 for each unit you summoned in combat this game (wherever this is).' Each Kickstart summon adds +5/+5 to Syphi for the rest of the game.",
+            "Guardian Subjugator: Metalhead's devour is an ally devoured, so your Dragons get +7/+7 for that fight."
+          ]
+        },
+        {
+          "name": "Ravenous Reaping",
+          "pieces": [
+            {"type": "unit", "name": "Ravenous Ru"},
+            {"type": "unit", "name": "Doyenne Ghoulish"},
+            {"type": "unit", "name": "Riptide Reaver"},
+            {"type": "keyword", "name": "Cursed"}
+          ],
+          "howItWorks": [
+            "Ravenous Ru: 'Play: Capture a different ally. Attack: Summon a copy of it with the same stats and give it Cursed. It attacks immediately.' Capture your biggest spare body.",
+            "Doyenne Ghoulish gives the copy +8/+8 when it is summoned in combat.",
+            "The copy is Cursed, so it dies right after its swing. Riptide Reaver: 'Avenge(1): Gain +3/+3 permanently. Gain +6/+6 permanently instead if the ally that died is Cursed.'",
+            "Ravenous Ru makes one copy per attack, so Multistrike doubles it. Jill Sharpeye's 'Kickstart: Give your left-most unit Taunt, Multistrike, and Barrier' does that with Ru in slot 1. Keep a slot free for each copy."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "saya",
+      "rating": "A",
+      "why": "Saya pays for Ninjas summoned in combat (Shuriken Savant, Saya's Fist, Nightclaw Posse), and Gulfang has cards that summon copies of other units. Ravenous Ru summons a copy of the ally it captured, and Gluttonous Wyrmlings summons a plain copy of the last unit it devoured. A copied Saya Ninja is a Ninja summoned in combat, so its Ambush fires and the Saya payoffs count it. In the other direction, Saya's December Tier 5 relic Oni Spirit turns one of your Dragons into a mid-combat summon for Gulfang's 'Dragon summoned in combat' payoffs.",
+      "crossCombos": [
+        {
+          "name": "Hostage Shuriken",
+          "pieces": [
+            {"type": "unit", "name": "Ravenous Ru"},
+            {"type": "unit", "name": "Shuriken Rising", "alternative": true},
+            {"type": "unit", "name": "Shuriken Savant"},
+            {"type": "hero", "name": "Jill Sharpeye"},
+            {"type": "keyword", "name": "Ambush"}
+          ],
+          "howItWorks": [
+            "Play a Saya Ninja, then Ravenous Ru: 'Play: Capture a different ally.' Capture the Ninja. Shuriken Savant and Shuriken Rising are the same slot, so equip one: Savant is the payoff below, Rising is the alternative.",
+            "Each Ru Attack: 'Summon a copy of it with the same stats and give it Cursed. It attacks immediately.' The copy is summoned in combat. If you equipped Shuriken Rising ('Ambush: Deal my DMG to 2 random enemies') and Ru captured it, the copy's Ambush hits 2 random enemies for its DMG, then it attacks.",
+            "Shuriken Savant (on the board, not captured): 'When a Ninja is summoned in combat, give allies +6/+6 permanently.' The copy of a captured Ninja is a Ninja, so every Ru attack is +6/+6 permanently to your allies.",
+            "Jill Sharpeye: 'Kickstart: Give your left-most unit Taunt, Multistrike, and Barrier.' With Ru in slot 1 it attacks twice, so 2 copies. Keep a slot free for them."
+          ]
+        },
+        {
+          "name": "Oni Drop",
+          "pieces": [
+            {"type": "relic", "name": "Oni Spirit", "id": "Relic_SK_7_1"},
+            {"type": "unit", "name": "Snarling Basilisk"},
+            {"type": "unit", "name": "Bonzo Guardian"},
+            {"type": "unit", "name": "Thunderstrucked Voltara"},
+            {"type": "unit", "name": "High-Pitch Sore Loser"},
+            {"type": "keyword", "name": "Capture"}
+          ],
+          "howItWorks": [
+            "Oni Spirit (Tier 5 relic): 'Kickstart: Your front-left unit captures the ally to its right.' Put Snarling Basilisk (Taunt, Barrier) in slot 1 and a Dragon in slot 2.",
+            "Capture: 'Remove a unit. When I die, summon it.' When the Basilisk falls, the Dragon re-enters as a Dragon summoned in combat.",
+            "Bonzo Guardian gives it +10 DMG, Thunderstrucked Voltara ('When an ally Dragon is summoned in combat, give it half my DMG') adds half of Voltara's DMG, and both count it toward Dragon Jam.",
+            "High-Pitch Sore Loser counts it at End Turn: +4/+4 permanently to your allies."
+          ]
+        },
+        {
+          "name": "Wyrmling Ambush",
+          "pieces": [
+            {"type": "unit", "name": "Gluttonous Wyrmlings"},
+            {"type": "unit", "name": "Straw Hat Ronin"},
+            {"type": "unit", "name": "Saya's Fist"},
+            {"type": "unit", "name": "Guardian Subjugator"},
+            {"type": "keyword", "name": "Devour"}
+          ],
+          "howItWorks": [
+            "Gluttonous Wyrmlings: 'Play: Devour an ally. Death: Summon a plain copy of the last unit I devoured and give it a random keyword.' Feed it Straw Hat Ronin.",
+            "The devour itself pays Guardian Subjugator (+7/+7 to your Dragons) and counts toward Overcharged Voltara.",
+            "In combat, when Wyrmlings dies, the Ronin copy is summoned. Its 'Ambush and Death: Deal 2 DMG to all enemies' fires on entry and again when it dies.",
+            "Saya's Fist: 'When a Ninja is summoned in combat, give me +5/+5 permanently and a random keyword.' The copy counts."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "roni",
+      "rating": "A",
+      "why": "Combo fires when you play any unit of at least the Combo unit's Tier, whatever its faction (community-confirmed). Gulfang's Play-devour chain plays many units and keeps handing you more (Snack-Time Drake Charmer and Offensive Disco Beast each 'get a Dragon'). Windstrike Grandmaster's Kickstart goes to 'the allies in my row', so Dragons get its Multistrike too, which feeds Gulfang's kill payoffs. Roni's December Tier 2 relic Verdant Hand adds +2/+2 to every card those devourers hand you.",
+      "crossCombos": [
+        {
+          "name": "Windstrike Chaos",
+          "pieces": [
+            {"type": "unit", "name": "Windstrike Grandmaster"},
+            {"type": "unit", "name": "Rampant Chaos"},
+            {"type": "unit", "name": "Bountiful Sore Loser"},
+            {"type": "unit", "name": "Oakheart Warden"},
+            {"type": "keyword", "name": "Multistrike"},
+            {"type": "keyword", "name": "Cleave"}
+          ],
+          "howItWorks": [
+            "Windstrike Grandmaster: 'Kickstart: Give the allies in my row +4/+4 and Multistrike.' Put it in a row with Rampant Chaos (8/4 Cleave), so each Chaos swing happens twice and picks a new target each time.",
+            "Each splash kill is 'a Dragon ally kills an enemy'. Bountiful Sore Loser gives your units +6/+6 permanently per kill, and Rampant Chaos attacks again after an ally Dragon kill (2 uses).",
+            "Oakheart Warden ('Barrier. Attack: Give 2 different allies Barrier') shields the 4-HP Chaos bodies against return hits."
+          ]
+        },
+        {
+          "name": "Combo Buffet",
+          "pieces": [
+            {"type": "unit", "name": "Glorious Enchanter"},
+            {"type": "unit", "name": "Recurring Archivist"},
+            {"type": "unit", "name": "Snack-Time Drake Charmer"},
+            {"type": "unit", "name": "Offensive Disco Beast"},
+            {"type": "relic", "name": "Verdant Hand", "id": "Relic_SK_2_3"},
+            {"type": "keyword", "name": "Combo"}
+          ],
+          "howItWorks": [
+            "Glorious Enchanter (Tier 3): 'Combo: Give an ally stats equal to its Tier permanently and Barrier until next turn.' It fires for every Tier 3+ unit you play: Snack-Time Drake Charmer, Salty Sore Loser, the Menaces, Ru.",
+            "Snack-Time Drake Charmer: 'Play and Death: Give Dragons everywhere +4/+4 and get a different Dragon.' Offensive Disco Beast: 'Play: Devour an ally to get a Dragon.' Each play hands you another card to play, and so another Combo. Disco Beast is Tier 2, so it only triggers Tier 1-2 Combo units itself.",
+            "Verdant Hand: 'When a unit is added to your hand, give it +2/+2' for each Dragon these hand you.",
+            "Recurring Archivist: 'End Turn: Give allies +6/+4 for each Combo triggered this turn', permanent and for every ally, Dragons included."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "brimlet",
+      "rating": "B",
+      "why": "Gulfang's 'trigger an ally's Death ability' cards (Wyrm Reanimator's Attack, Master Drake Charmer's Kickstart) work on any ally. That lets them fire Maestro Soulflame's hand discard mid-combat, which sets off Ankle-Breaker Bullish's '+10/+10' to all your units, Dragons included. Brimlet's December Tier 3 relic Minion Spawner gives a unit 'from your most common faction', so on a Dragon-heavy board it hands you free devour fodder. Brimlet's Demon-only cards (Mild Gorgon Zola's discards, Trivela) don't interact.",
+      "crossCombos": [
+        {
+          "name": "Reanimated Encore",
+          "pieces": [
+            {"type": "unit", "name": "Wyrm Reanimator"},
+            {"type": "unit", "name": "Master Drake Charmer"},
+            {"type": "unit", "name": "Maestro Soulflame"},
+            {"type": "unit", "name": "Ankle-Breaker Bullish"},
+            {"type": "keyword", "name": "Discarded"}
+          ],
+          "howItWorks": [
+            "Keep Ankle-Breaker Bullish in hand. Its text: 'Discarded: If it was in combat, give your units +10/+10 and summon me, then get an exact copy of this.'",
+            "Master Drake Charmer ('Kickstart: Trigger a random ally's Death ability.') and Wyrm Reanimator ('Attack: Trigger an ally's Death ability.') can fire Maestro Soulflame's Death while it is alive: 'Give all units in your hand +4/+4 and improve this by +2/+1 then discard them.'",
+            "Bullish is discarded in combat: your whole board gets +10/+10, Bullish enters the board, and a fresh Bullish copy goes back to your hand for the next trigger. Maestro's real death later is a third discard.",
+            "Run few other Death units so the trigger lands on Maestro. Whether Reanimator's 'an ally' is random isn't confirmed. Leave a slot free for the Bullish summon."
+          ]
+        },
+        {
+          "name": "Spawner Feast",
+          "pieces": [
+            {"type": "relic", "name": "Minion Spawner"},
+            {"type": "unit", "name": "Hatchling Doubler"},
+            {"type": "unit", "name": "Guardian Subjugator"},
+            {"type": "unit", "name": "Overcharged Voltara"}
+          ],
+          "howItWorks": [
+            "Minion Spawner: 'End Turn: Get a unit of your Shop Tier from your most common faction. (4 uses left!)' On a Dragon-majority board, that is a free Dragon each turn.",
+            "Play it next turn and have Hatchling Doubler devour it: 'If it was a Dragon, get 2 Coin Spells.'",
+            "Guardian Subjugator gives your Dragons +7/+7 per ally devoured, and Overcharged Voltara gives your units +11/+11 at End Turn per unit devoured this turn. A free body becomes stats and coins."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "fiddle",
+      "rating": "B",
+      "why": "Fiddle's own relay (Requiem, Holy Diver Straggler) is Goblin-only, but two of its December relics aren't. Naughty Spanker destroys your front-left unit at Kickstart and summons a copy, which is a Death trigger plus a combat summon. Makeshift Spork makes your first refresh each turn show only Death-ability units, and that is most of Gulfang's summon line.",
+      "crossCombos": [
+        {
+          "name": "Spanked Funk",
+          "pieces": [
+            {"type": "relic", "name": "Naughty Spanker", "id": "Relic_SK_4_4"},
+            {"type": "unit", "name": "Funkadelic Noxious Drake"},
+            {"type": "unit", "name": "Bonzo Guardian"},
+            {"type": "unit", "name": "High-Pitch Sore Loser"}
+          ],
+          "howItWorks": [
+            "Put Funkadelic Noxious Drake in slot 1 (front left). Naughty Spanker: 'Kickstart: Destroy your front left unit and summon a copy of it when you have space.'",
+            "The destroy fires Funkadelic's Death: 'Summon 3 different Dragons with a Death ability. They attack immediately.' Then the Funkadelic copy enters when there is space, and its own Death fires again later.",
+            "Every one of those is a Dragon summoned in combat. Bonzo Guardian gives each +10 DMG, and High-Pitch Sore Loser pays +4/+4 permanently to your allies per Dragon at End Turn.",
+            "Keep 3 or more slots empty, or the summons fizzle."
+          ]
+        },
+        {
+          "name": "Death-Only Refresh",
+          "pieces": [
+            {"type": "relic", "name": "Makeshift Spork", "id": "Relic_SK_4_1"},
+            {"type": "unit", "name": "Sunbloom Skyterror"},
+            {"type": "unit", "name": "Master Drake Charmer"},
+            {"type": "unit", "name": "Lonewing Huffer"}
+          ],
+          "howItWorks": [
+            "Makeshift Spork (Tier 2): 'Your first Refresh each turn only contain units with Death abilities.' Gulfang's Death pieces show up more often: Sunbloom Skyterror, Lonewing Huffer, Salty Sore Loser and the Noxious Drakes. The other drawn factions' Death units can show up too.",
+            "Sunbloom Skyterror: 'Kickstart and Death: Give your units +6/+6.' Master Drake Charmer ('Kickstart: Trigger a random ally's Death ability.') can fire its Death at Kickstart on top of its own Kickstart, for +12/+12 to your units before the first attack.",
+            "Lonewing Huffer's 'Death: Summon a Tier 1 Dragon (increases Tier every turn)' is the other good Charmer target."
+          ]
+        }
+      ]
+    }
+  ]
+}

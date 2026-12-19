@@ -1,0 +1,1347 @@
+{
+ "note": "Gameplay videos curated on the official wiki (/tips&tricks/gameplayvideos). 'tag' is the wiki's 'Dealer | Race' label; stats are a snapshot from the wiki data.",
+ "sourceUrl": "https://wiki.arcanerush.geargames.com/tips&tricks/gameplayvideos",
+ "videos": [
+  {
+   "id": 67,
+   "ytId": "7VaT3qmDt0o",
+   "title": "Barmund Undead + Deadly Joke Combo Arcane Rush Gameplay",
+   "url": "https://www.youtube.com/watch?v=7VaT3qmDt0o",
+   "embedUrl": "https://www.youtube.com/embed/7VaT3qmDt0o",
+   "thumbnail": "https://img.youtube.com/vi/7VaT3qmDt0o/hqdefault.jpg",
+   "date": "2026-02-01T19:18:08Z",
+   "language": "EN",
+   "dealer": "barmund",
+   "races": [
+    "Undead"
+   ],
+   "tag": "Barmund  | Undead",
+   "stats": {
+    "views": 277,
+    "likes": 14,
+    "comments": 4
+   }
+  },
+  {
+   "id": 66,
+   "ytId": "Cgld7jjD6w4",
+   "title": "Barmund Pirates Gameplay Arcane Rush",
+   "url": "https://www.youtube.com/watch?v=Cgld7jjD6w4",
+   "embedUrl": "https://www.youtube.com/embed/Cgld7jjD6w4",
+   "thumbnail": "https://img.youtube.com/vi/Cgld7jjD6w4/hqdefault.jpg",
+   "date": "2026-01-25T20:54:44Z",
+   "language": "EN",
+   "dealer": "barmund",
+   "races": [
+    "Pirate"
+   ],
+   "tag": "Barmund  | Pirate",
+   "stats": {
+    "views": 266,
+    "likes": 12,
+    "comments": 4
+   }
+  },
+  {
+   "id": 65,
+   "ytId": "g7Vrp_vY6UQ",
+   "title": "Barmund Undead Gameplay Arcane Rush",
+   "url": "https://www.youtube.com/watch?v=g7Vrp_vY6UQ",
+   "embedUrl": "https://www.youtube.com/embed/g7Vrp_vY6UQ",
+   "thumbnail": "https://img.youtube.com/vi/g7Vrp_vY6UQ/hqdefault.jpg",
+   "date": "2026-01-23T20:34:55Z",
+   "language": "EN",
+   "dealer": "barmund",
+   "races": [
+    "Undead"
+   ],
+   "tag": "Barmund  | Undead",
+   "stats": {
+    "views": 280,
+    "likes": 13,
+    "comments": 4
+   }
+  },
+  {
+   "id": 62,
+   "ytId": "l_-HoQghBxg",
+   "title": "Crazy Stats My Best Yet Run With Barmund Dwarves Arcane rush",
+   "url": "https://www.youtube.com/watch?v=l_-HoQghBxg",
+   "embedUrl": "https://www.youtube.com/embed/l_-HoQghBxg",
+   "thumbnail": "https://img.youtube.com/vi/l_-HoQghBxg/hqdefault.jpg",
+   "date": "2026-01-21T19:57:52Z",
+   "language": "EN",
+   "dealer": "barmund",
+   "races": [
+    "Dwarf"
+   ],
+   "tag": "Barmund  | Dwarf",
+   "stats": {
+    "views": 488,
+    "likes": 15,
+    "comments": 9
+   }
+  },
+  {
+   "id": 61,
+   "ytId": "QQmMC6PUiqE",
+   "title": "Barmund Demons gameplay Arcane rush",
+   "url": "https://www.youtube.com/watch?v=QQmMC6PUiqE",
+   "embedUrl": "https://www.youtube.com/embed/QQmMC6PUiqE",
+   "thumbnail": "https://img.youtube.com/vi/QQmMC6PUiqE/hqdefault.jpg",
+   "date": "2026-01-18T01:32:20Z",
+   "language": "EN",
+   "dealer": "barmund",
+   "races": [
+    "Demon"
+   ],
+   "tag": "Barmund  | Demon",
+   "stats": {
+    "views": 392,
+    "likes": 18,
+    "comments": 5
+   }
+  },
+  {
+   "id": 63,
+   "ytId": "s3t8Zm2R6jU",
+   "title": "Barmund gnomes gameplay Arcane rush",
+   "url": "https://www.youtube.com/watch?v=s3t8Zm2R6jU",
+   "embedUrl": "https://www.youtube.com/embed/s3t8Zm2R6jU",
+   "thumbnail": "https://img.youtube.com/vi/s3t8Zm2R6jU/hqdefault.jpg",
+   "date": "2026-01-16T01:19:11Z",
+   "language": "EN",
+   "dealer": "barmund",
+   "races": [
+    "Gnome"
+   ],
+   "tag": "Barmund  | Gnome",
+   "stats": {
+    "views": 360,
+    "likes": 10,
+    "comments": 6
+   }
+  },
+  {
+   "id": 64,
+   "ytId": "0-Q18a_b9_g",
+   "title": "Barmund Dragons gameplay Arcane rush",
+   "url": "https://www.youtube.com/watch?v=0-Q18a_b9_g",
+   "embedUrl": "https://www.youtube.com/embed/0-Q18a_b9_g",
+   "thumbnail": "https://img.youtube.com/vi/0-Q18a_b9_g/hqdefault.jpg",
+   "date": "2026-01-13T16:58:12Z",
+   "language": "EN",
+   "dealer": "barmund",
+   "races": [
+    "Dragon"
+   ],
+   "tag": "Barmund  | Dragon",
+   "stats": {
+    "views": 494,
+    "likes": 14,
+    "comments": 10
+   }
+  },
+  {
+   "id": 60,
+   "ytId": "T04VjtDPiCc",
+   "title": "[ELF - THUNK] SNOWBALLING THE GAME WITH ELF | ARCANE RUSH SEASON 7",
+   "url": "https://www.youtube.com/watch?v=T04VjtDPiCc",
+   "embedUrl": "https://www.youtube.com/embed/T04VjtDPiCc",
+   "thumbnail": "https://img.youtube.com/vi/T04VjtDPiCc/hqdefault.jpg",
+   "date": "2025-09-18T01:17:34Z",
+   "language": "EN",
+   "dealer": "thunk",
+   "races": [
+    "Ninja"
+   ],
+   "tag": "Thunk  | Ninja",
+   "stats": {
+    "views": 996,
+    "likes": 21,
+    "comments": 1
+   }
+  },
+  {
+   "id": 59,
+   "ytId": "n1iKISlDrYM",
+   "title": "[NINJA - THUNK] UNSTOPPABLE NINJA BUILD – TOTAL DOMINATION! | ARCANE RUSH SEASON 7",
+   "url": "https://www.youtube.com/watch?v=n1iKISlDrYM",
+   "embedUrl": "https://www.youtube.com/embed/n1iKISlDrYM",
+   "thumbnail": "https://img.youtube.com/vi/n1iKISlDrYM/hqdefault.jpg",
+   "date": "2025-09-15T14:12:30Z",
+   "language": "EN",
+   "dealer": "thunk",
+   "races": [
+    "Elf"
+   ],
+   "tag": "Thunk  | Elf",
+   "stats": {
+    "views": 791,
+    "likes": 15,
+    "comments": 4
+   }
+  },
+  {
+   "id": 57,
+   "ytId": "oV03lIS_zTw",
+   "title": "[DEMON - THUNK] BEST DEMON BUILD THIS SEASON?! | VS 6K PIRATE IN ARENA | ARCANE RUSH SEASON 7",
+   "url": "https://www.youtube.com/watch?v=oV03lIS_zTw",
+   "embedUrl": "https://www.youtube.com/embed/oV03lIS_zTw",
+   "thumbnail": "https://img.youtube.com/vi/oV03lIS_zTw/hqdefault.jpg",
+   "date": "2025-09-09T06:00:43Z",
+   "language": "EN",
+   "dealer": "thunk",
+   "races": [
+    "Demon"
+   ],
+   "tag": "Thunk  | Demon",
+   "stats": {
+    "views": 1194,
+    "likes": 28,
+    "comments": 3
+   }
+  },
+  {
+   "id": 58,
+   "ytId": "w7R0f_FDHvs",
+   "title": "[PIRATE - THUNK] 23K PIRATE IN GAUNTLET | ARCANE RUSH SEASON 7",
+   "url": "https://www.youtube.com/watch?v=w7R0f_FDHvs",
+   "embedUrl": "https://www.youtube.com/embed/w7R0f_FDHvs",
+   "thumbnail": "https://img.youtube.com/vi/w7R0f_FDHvs/hqdefault.jpg",
+   "date": "2025-09-09T05:05:34Z",
+   "language": "EN",
+   "dealer": "thunk",
+   "races": [
+    "Pirate"
+   ],
+   "tag": "Thunk  | Pirate",
+   "stats": {
+    "views": 943,
+    "likes": 14,
+    "comments": 5
+   }
+  },
+  {
+   "id": 56,
+   "ytId": "emi4JMCbLno",
+   "title": "[ORC - THUNK] GOLD RUSH (TIER 1) CARRY | ARCANE RUSH SEAONSON 7",
+   "url": "https://www.youtube.com/watch?v=emi4JMCbLno",
+   "embedUrl": "https://www.youtube.com/embed/emi4JMCbLno",
+   "thumbnail": "https://img.youtube.com/vi/emi4JMCbLno/hqdefault.jpg",
+   "date": "2025-09-08T13:04:48Z",
+   "language": "EN",
+   "dealer": "thunk",
+   "races": [
+    "Orc"
+   ],
+   "tag": "Thunk  | Orc",
+   "stats": {
+    "views": 737,
+    "likes": 13,
+    "comments": 7
+   }
+  },
+  {
+   "id": 53,
+   "ytId": "wHXbxvCtLhM",
+   "title": "Can Dwarves Be Revived Now? | ARCANE RUSH SEASON 6 | SAYA - DWARF",
+   "url": "https://www.youtube.com/watch?v=wHXbxvCtLhM",
+   "embedUrl": "https://www.youtube.com/embed/wHXbxvCtLhM",
+   "thumbnail": "https://img.youtube.com/vi/wHXbxvCtLhM/hqdefault.jpg",
+   "date": "2025-07-23T13:22:51Z",
+   "language": "EN",
+   "dealer": "saya",
+   "races": [
+    "Dwarf"
+   ],
+   "tag": "Saya | Dwarf",
+   "stats": {
+    "views": 581,
+    "likes": 13,
+    "comments": 0
+   }
+  },
+  {
+   "id": 54,
+   "ytId": "L99joKlJIn8",
+   "title": "How To Dominate With 12K Stats: Nord Carry Strategy | ARCANE RUSH Season 6 | SAYA - NORD",
+   "url": "https://www.youtube.com/watch?v=L99joKlJIn8",
+   "embedUrl": "https://www.youtube.com/embed/L99joKlJIn8",
+   "thumbnail": "https://img.youtube.com/vi/L99joKlJIn8/hqdefault.jpg",
+   "date": "2025-07-21T13:35:05Z",
+   "language": "EN",
+   "dealer": "saya",
+   "races": [
+    "Nord"
+   ],
+   "tag": "Saya | Nord",
+   "stats": {
+    "views": 1584,
+    "likes": 22,
+    "comments": 7
+   }
+  },
+  {
+   "id": 55,
+   "ytId": "hpa5YEPbkas",
+   "title": "Can A Tier 3 Gnome Carry The Game?! | ARCANE RUSH SEASON 6 | SAYA-GNOME",
+   "url": "https://www.youtube.com/watch?v=hpa5YEPbkas",
+   "embedUrl": "https://www.youtube.com/embed/hpa5YEPbkas",
+   "thumbnail": "https://img.youtube.com/vi/hpa5YEPbkas/hqdefault.jpg",
+   "date": "2025-07-18T14:27:35Z",
+   "language": "EN",
+   "dealer": "saya",
+   "races": [
+    "Gnome"
+   ],
+   "tag": "Saya | Gnome",
+   "stats": {
+    "views": 652,
+    "likes": 15,
+    "comments": 8
+   }
+  },
+  {
+   "id": 50,
+   "ytId": "ew-InjEwM-0",
+   "title": "LES NINJA ARRIVENT SUR ARCANE RUSH, DEJA MA TRIBU PREFEREE",
+   "url": "https://www.youtube.com/watch?v=ew-InjEwM-0",
+   "embedUrl": "https://www.youtube.com/embed/ew-InjEwM-0",
+   "thumbnail": "https://img.youtube.com/vi/ew-InjEwM-0/hqdefault.jpg",
+   "date": "2025-07-16T16:01:12Z",
+   "language": "FR",
+   "dealer": "saya",
+   "races": [
+    "Ninja"
+   ],
+   "tag": "Saya | Ninja",
+   "stats": {
+    "views": 1071,
+    "likes": 27,
+    "comments": 5
+   }
+  },
+  {
+   "id": 52,
+   "ytId": "007aEWEjB1o",
+   "title": "DOUBLE GOLDEN ONI-CHAN + 4K SAYA'S DISCIPLE ATK | ARCANE RUSH SEASON 6 | SAYA - NINJA",
+   "url": "https://www.youtube.com/watch?v=007aEWEjB1o",
+   "embedUrl": "https://www.youtube.com/embed/007aEWEjB1o",
+   "thumbnail": "https://img.youtube.com/vi/007aEWEjB1o/hqdefault.jpg",
+   "date": "2025-07-16T14:00:54Z",
+   "language": "EN",
+   "dealer": "saya",
+   "races": [
+    "Ninja"
+   ],
+   "tag": "Saya | Ninja",
+   "stats": {
+    "views": 1162,
+    "likes": 19,
+    "comments": 8
+   }
+  },
+  {
+   "id": 51,
+   "ytId": "Y7rwyzBN9k4",
+   "title": "Insane Demon Gameplay: Unbelievable Strategies! | ARCANE RUSH SEASON 6 | SAYA - DEMON",
+   "url": "https://www.youtube.com/watch?v=Y7rwyzBN9k4",
+   "embedUrl": "https://www.youtube.com/embed/Y7rwyzBN9k4",
+   "thumbnail": "https://img.youtube.com/vi/Y7rwyzBN9k4/hqdefault.jpg",
+   "date": "2025-07-08T14:42:30Z",
+   "language": "EN",
+   "dealer": "saya",
+   "races": [
+    "Demon"
+   ],
+   "tag": "Saya | Demon",
+   "stats": {
+    "views": 769,
+    "likes": 22,
+    "comments": 4
+   }
+  },
+  {
+   "id": 48,
+   "ytId": "SDyjOMqCBP4",
+   "title": "Amazing Nord Scaling! | ARCANE RUSH: Battlegrounds",
+   "url": "https://www.youtube.com/watch?v=SDyjOMqCBP4",
+   "embedUrl": "https://www.youtube.com/embed/SDyjOMqCBP4",
+   "thumbnail": "https://img.youtube.com/vi/SDyjOMqCBP4/hqdefault.jpg",
+   "date": "2025-07-07T14:00:46Z",
+   "language": "EN",
+   "dealer": "saya",
+   "races": [
+    "Nord"
+   ],
+   "tag": "Saya | Nord",
+   "stats": {
+    "views": 5450,
+    "likes": 94,
+    "comments": 18
+   }
+  },
+  {
+   "id": 49,
+   "ytId": "6_eQHlEPH1w",
+   "title": "Crazy Dragon Scaling!! | ARCANE RUSH: Battlegrounds",
+   "url": "https://www.youtube.com/watch?v=6_eQHlEPH1w",
+   "embedUrl": "https://www.youtube.com/embed/6_eQHlEPH1w",
+   "thumbnail": "https://img.youtube.com/vi/6_eQHlEPH1w/hqdefault.jpg",
+   "date": "2025-07-06T14:00:18Z",
+   "language": "EN",
+   "dealer": "saya",
+   "races": [
+    "Dragon"
+   ],
+   "tag": "Saya | Dragon",
+   "stats": {
+    "views": 5011,
+    "likes": 91,
+    "comments": 18
+   }
+  },
+  {
+   "id": 47,
+   "ytId": "PBUz7WmtBoQ",
+   "title": "A Great Ninja Strategy! | ARCANE RUSH: Battlegrounds",
+   "url": "https://www.youtube.com/watch?v=PBUz7WmtBoQ",
+   "embedUrl": "https://www.youtube.com/embed/PBUz7WmtBoQ",
+   "thumbnail": "https://img.youtube.com/vi/PBUz7WmtBoQ/hqdefault.jpg",
+   "date": "2025-07-05T14:00:30Z",
+   "language": "EN",
+   "dealer": "saya",
+   "races": [
+    "Ninja"
+   ],
+   "tag": "Saya | Ninja",
+   "stats": {
+    "views": 5450,
+    "likes": 74,
+    "comments": 21
+   }
+  },
+  {
+   "id": 46,
+   "ytId": "irUATDXkyXo",
+   "title": "This Dragon Strategy is BROKEN | ARCANE RUSH: Battlegrounds",
+   "url": "https://www.youtube.com/watch?v=irUATDXkyXo",
+   "embedUrl": "https://www.youtube.com/embed/irUATDXkyXo",
+   "thumbnail": "https://img.youtube.com/vi/irUATDXkyXo/hqdefault.jpg",
+   "date": "2025-07-04T14:01:15Z",
+   "language": "EN",
+   "dealer": "mimi",
+   "races": [
+    "Dragon"
+   ],
+   "tag": "Mimi | Dragon",
+   "stats": {
+    "views": 5385,
+    "likes": 86,
+    "comments": 20
+   }
+  },
+  {
+   "id": 45,
+   "ytId": "DlhTcg4GWKs",
+   "title": "This Gnome Strategy is CRAZY | ARCANE RUSH: Battlegrounds",
+   "url": "https://www.youtube.com/watch?v=DlhTcg4GWKs",
+   "embedUrl": "https://www.youtube.com/embed/DlhTcg4GWKs",
+   "thumbnail": "https://img.youtube.com/vi/DlhTcg4GWKs/hqdefault.jpg",
+   "date": "2025-07-03T14:00:29Z",
+   "language": "EN",
+   "dealer": "mimi",
+   "races": [
+    "Gnome"
+   ],
+   "tag": "Mimi | Gnome",
+   "stats": {
+    "views": 5740,
+    "likes": 105,
+    "comments": 12
+   }
+  },
+  {
+   "id": 43,
+   "ytId": "t97g5MxCRGY",
+   "title": "NEW Season, Ninjas are Here! | ARCANE RUSH: Battlegrounds",
+   "url": "https://www.youtube.com/watch?v=t97g5MxCRGY",
+   "embedUrl": "https://www.youtube.com/embed/t97g5MxCRGY",
+   "thumbnail": "https://img.youtube.com/vi/t97g5MxCRGY/hqdefault.jpg",
+   "date": "2025-07-02T14:01:36Z",
+   "language": "EN",
+   "dealer": "saya",
+   "races": [
+    "Ninja"
+   ],
+   "tag": "Saya | Ninja",
+   "stats": {
+    "views": 8350,
+    "likes": 167,
+    "comments": 18
+   }
+  },
+  {
+   "id": 44,
+   "ytId": "N4a_ZqNMvUQ",
+   "title": "New Dealer Saya & 36K Dragon Stats Unleashed! | ARCANE RUSH SEASON 6",
+   "url": "https://www.youtube.com/watch?v=N4a_ZqNMvUQ",
+   "embedUrl": "https://www.youtube.com/embed/N4a_ZqNMvUQ",
+   "thumbnail": "https://img.youtube.com/vi/N4a_ZqNMvUQ/hqdefault.jpg",
+   "date": "2025-07-02T03:57:20Z",
+   "language": "EN",
+   "dealer": "saya",
+   "races": [
+    "Dragon"
+   ],
+   "tag": "Saya | Dragon",
+   "stats": {
+    "views": 847,
+    "likes": 15,
+    "comments": 2
+   }
+  },
+  {
+   "id": 42,
+   "ytId": "D_4TUk6d8JA",
+   "title": "DUEL EPIQUE CONTRE LE #1 WORLD SUR ARCANE RUSH | Gauntlet",
+   "url": "https://www.youtube.com/watch?v=D_4TUk6d8JA",
+   "embedUrl": "https://www.youtube.com/embed/D_4TUk6d8JA",
+   "thumbnail": "https://img.youtube.com/vi/D_4TUk6d8JA/hqdefault.jpg",
+   "date": "2025-06-18T16:00:32Z",
+   "language": "FR",
+   "dealer": "mortimer",
+   "races": [
+    "Orc"
+   ],
+   "tag": "Mortimer | Orc",
+   "stats": {
+    "views": 1038,
+    "likes": 25,
+    "comments": 4
+   }
+  },
+  {
+   "id": 40,
+   "ytId": "8fb39v-Ir4Y",
+   "title": "COMMENT AVOIR DES 450/450+ DANS LE SHOP | Arcane Rush Rang Master",
+   "url": "https://www.youtube.com/watch?v=8fb39v-Ir4Y",
+   "embedUrl": "https://www.youtube.com/embed/8fb39v-Ir4Y",
+   "thumbnail": "https://img.youtube.com/vi/8fb39v-Ir4Y/hqdefault.jpg",
+   "date": "2025-06-15T16:00:11Z",
+   "language": "FR",
+   "dealer": "mortimer",
+   "races": [
+    "Nord"
+   ],
+   "tag": "Mortimer | Nord",
+   "stats": {
+    "views": 648,
+    "likes": 18,
+    "comments": 0
+   }
+  },
+  {
+   "id": 41,
+   "ytId": "euXVvcAkzT4",
+   "title": "LA COMPO QUE LES NOSTALGIQUES VONT ADORER | Arcane Rush Rang Master",
+   "url": "https://www.youtube.com/watch?v=euXVvcAkzT4",
+   "embedUrl": "https://www.youtube.com/embed/euXVvcAkzT4",
+   "thumbnail": "https://img.youtube.com/vi/euXVvcAkzT4/hqdefault.jpg",
+   "date": "2025-06-08T16:01:02Z",
+   "language": "FR",
+   "dealer": "mortimer",
+   "races": [
+    "Undead"
+   ],
+   "tag": "Mortimer | Undead",
+   "stats": {
+    "views": 1215,
+    "likes": 42,
+    "comments": 3
+   }
+  },
+  {
+   "id": 36,
+   "ytId": "tTOaTopm-GI",
+   "title": "ARCANE RUSH SEASON 5 - THE PIRATE POWER",
+   "url": "https://www.youtube.com/watch?v=tTOaTopm-GI",
+   "embedUrl": "https://www.youtube.com/embed/tTOaTopm-GI",
+   "thumbnail": "https://img.youtube.com/vi/tTOaTopm-GI/hqdefault.jpg",
+   "date": "2025-06-04T13:54:59Z",
+   "language": "EN",
+   "dealer": "mortimer",
+   "races": [
+    "Pirate"
+   ],
+   "tag": "Mortimer | Pirate",
+   "stats": {
+    "views": 259,
+    "likes": 3,
+    "comments": 0
+   }
+  },
+  {
+   "id": 37,
+   "ytId": "T52dMQQTW88",
+   "title": "ARCANE RUSH - HOW TO PLAY ORC SEASON 5 - THE KICKSTART COMBO KING",
+   "url": "https://www.youtube.com/watch?v=T52dMQQTW88",
+   "embedUrl": "https://www.youtube.com/embed/T52dMQQTW88",
+   "thumbnail": "https://img.youtube.com/vi/T52dMQQTW88/hqdefault.jpg",
+   "date": "2025-06-04T11:53:49Z",
+   "language": "EN",
+   "dealer": "mortimer",
+   "races": [
+    "Orc"
+   ],
+   "tag": "Mortimer | Orc",
+   "stats": {
+    "views": 222,
+    "likes": 5,
+    "comments": 0
+   }
+  },
+  {
+   "id": 34,
+   "ytId": "cDb7z-fkqj4",
+   "title": "ARCANE RUSH - THE DWARF BUILD SEASON 5",
+   "url": "https://www.youtube.com/watch?v=cDb7z-fkqj4",
+   "embedUrl": "https://www.youtube.com/embed/cDb7z-fkqj4",
+   "thumbnail": "https://img.youtube.com/vi/cDb7z-fkqj4/hqdefault.jpg",
+   "date": "2025-06-04T11:46:12Z",
+   "language": "EN",
+   "dealer": "mortimer",
+   "races": [
+    "Dwarf"
+   ],
+   "tag": "Mortimer | Dwarf",
+   "stats": {
+    "views": 147,
+    "likes": 1,
+    "comments": 0
+   }
+  },
+  {
+   "id": 35,
+   "ytId": "JzyS9aGIKxI",
+   "title": "ARCANE RUSH - HOW TO PLAY ELF SEASON 5 | THE COMBO CARDS",
+   "url": "https://www.youtube.com/watch?v=JzyS9aGIKxI",
+   "embedUrl": "https://www.youtube.com/embed/JzyS9aGIKxI",
+   "thumbnail": "https://img.youtube.com/vi/JzyS9aGIKxI/hqdefault.jpg",
+   "date": "2025-06-03T22:00:19Z",
+   "language": "EN",
+   "dealer": "mortimer",
+   "races": [
+    "Elf"
+   ],
+   "tag": "Mortimer | Elf",
+   "stats": {
+    "views": 475,
+    "likes": 3,
+    "comments": 0
+   }
+  },
+  {
+   "id": 38,
+   "ytId": "fEPVg9ctknE",
+   "title": "ARCANE RUSH - THE BEST DWARF BUILD -  SEASON 2 (CAPTAIN TUCK)",
+   "url": "https://www.youtube.com/watch?v=fEPVg9ctknE",
+   "embedUrl": "https://www.youtube.com/embed/fEPVg9ctknE",
+   "thumbnail": "https://img.youtube.com/vi/fEPVg9ctknE/hqdefault.jpg",
+   "date": "2025-06-03T14:36:51Z",
+   "language": "EN",
+   "dealer": "tuck",
+   "races": [
+    "Dwarf"
+   ],
+   "tag": "Tuck | Dwarf",
+   "stats": {
+    "views": 263,
+    "likes": 2,
+    "comments": 0
+   }
+  },
+  {
+   "id": 39,
+   "ytId": "V-S9rBXpQos",
+   "title": "LA COMPO QUI MONTE A 6000 D'ATTAQUE | Arcane Rush Rang Master",
+   "url": "https://www.youtube.com/watch?v=V-S9rBXpQos",
+   "embedUrl": "https://www.youtube.com/embed/V-S9rBXpQos",
+   "thumbnail": "https://img.youtube.com/vi/V-S9rBXpQos/hqdefault.jpg",
+   "date": "2025-06-01T08:00:36Z",
+   "language": "FR",
+   "dealer": "mortimer",
+   "races": [
+    "Orc"
+   ],
+   "tag": "Mortimer | Orc",
+   "stats": {
+    "views": 1865,
+    "likes": 67,
+    "comments": 0
+   }
+  },
+  {
+   "id": 32,
+   "ytId": "1ZDImAzvUsg",
+   "title": "ARCANE RUSH - HOW TO PLAY UNDEAD SEASON 5 - THE BEST UNDEAD COMBO",
+   "url": "https://www.youtube.com/watch?v=1ZDImAzvUsg",
+   "embedUrl": "https://www.youtube.com/embed/1ZDImAzvUsg",
+   "thumbnail": "https://img.youtube.com/vi/1ZDImAzvUsg/hqdefault.jpg",
+   "date": "2025-05-30T13:40:25Z",
+   "language": "EN",
+   "dealer": "mortimer",
+   "races": [
+    "Dwarf"
+   ],
+   "tag": "Mortimer | Dwarf",
+   "stats": {
+    "views": 564,
+    "likes": 8,
+    "comments": 6
+   }
+  },
+  {
+   "id": 33,
+   "ytId": "jII0HgtR7sg",
+   "title": "ARCANE RUSH - HOW TO PLAY NORD SEASON 5 - 20K YETI CARRY",
+   "url": "https://www.youtube.com/watch?v=jII0HgtR7sg",
+   "embedUrl": "https://www.youtube.com/embed/jII0HgtR7sg",
+   "thumbnail": "https://img.youtube.com/vi/jII0HgtR7sg/hqdefault.jpg",
+   "date": "2025-05-29T11:51:44Z",
+   "language": "EN",
+   "dealer": "mortimer",
+   "races": [
+    "Nord"
+   ],
+   "tag": "Mortimer | Nord",
+   "stats": {
+    "views": 911,
+    "likes": 22,
+    "comments": 7
+   }
+  },
+  {
+   "id": 31,
+   "ytId": "aykMUWcGROY",
+   "title": "IL NUOVO DEALER mi ha fatto ROMPERE IL MIO RECORD su ARCANE RUSH!",
+   "url": "https://www.youtube.com/watch?v=aykMUWcGROY",
+   "embedUrl": "https://www.youtube.com/embed/aykMUWcGROY",
+   "thumbnail": "https://img.youtube.com/vi/aykMUWcGROY/hqdefault.jpg",
+   "date": "2025-05-22T10:00:08Z",
+   "language": "IT",
+   "dealer": "mortimer",
+   "races": [
+    "Dwarf"
+   ],
+   "tag": "Mortimer | Dwarf",
+   "stats": {
+    "views": 2523,
+    "likes": 71,
+    "comments": 6
+   }
+  },
+  {
+   "id": 30,
+   "ytId": "CkX0S7zFPwM",
+   "title": "This New Card Game is Extremely Addicting",
+   "url": "https://www.youtube.com/watch?v=CkX0S7zFPwM",
+   "embedUrl": "https://www.youtube.com/embed/CkX0S7zFPwM",
+   "thumbnail": "https://img.youtube.com/vi/CkX0S7zFPwM/hqdefault.jpg",
+   "date": "2025-05-21T03:26:07Z",
+   "language": "EN",
+   "dealer": "fiddle",
+   "races": [
+    "Demon"
+   ],
+   "tag": "Fiddle | Demon",
+   "stats": {
+    "views": 11363,
+    "likes": 226,
+    "comments": 46
+   }
+  },
+  {
+   "id": 24,
+   "ytId": "QUv9XmRLRrU",
+   "title": "ARCANE RUSH GNOME NEW SEASON",
+   "url": "https://www.youtube.com/watch?v=QUv9XmRLRrU",
+   "embedUrl": "https://www.youtube.com/embed/QUv9XmRLRrU",
+   "thumbnail": "https://img.youtube.com/vi/QUv9XmRLRrU/hqdefault.jpg",
+   "date": "2025-05-04T07:23:19Z",
+   "language": "EN",
+   "dealer": "mortimer",
+   "races": [
+    "Gnome"
+   ],
+   "tag": "Mortimer | Gnome",
+   "stats": {
+    "views": 80,
+    "likes": 1,
+    "comments": 2
+   }
+  },
+  {
+   "id": 28,
+   "ytId": "3y9r5MgZDLU",
+   "title": "Arcane Rush Top 1 Mimi's Season 28/04 | Lobby Cup| Arcane Rush",
+   "url": "https://www.youtube.com/watch?v=3y9r5MgZDLU",
+   "embedUrl": "https://www.youtube.com/embed/3y9r5MgZDLU",
+   "thumbnail": "https://img.youtube.com/vi/3y9r5MgZDLU/hqdefault.jpg",
+   "date": "2025-04-29T00:50:50Z",
+   "language": "EN",
+   "dealer": "mimi",
+   "races": [
+    "Demon"
+   ],
+   "tag": "Mimi | Demon",
+   "stats": {
+    "views": 159,
+    "likes": 2,
+    "comments": 2
+   }
+  },
+  {
+   "id": 23,
+   "ytId": "pkO9saPkl0E",
+   "title": "ARCANE RUSH - Orc Counter Everything - Season 4",
+   "url": "https://www.youtube.com/watch?v=pkO9saPkl0E",
+   "embedUrl": "https://www.youtube.com/embed/pkO9saPkl0E",
+   "thumbnail": "https://img.youtube.com/vi/pkO9saPkl0E/hqdefault.jpg",
+   "date": "2025-04-28T03:11:15Z",
+   "language": "EN",
+   "dealer": "mimi",
+   "races": [
+    "Orc"
+   ],
+   "tag": "Mimi | Orc",
+   "stats": {
+    "views": 110,
+    "likes": 4,
+    "comments": 12
+   }
+  },
+  {
+   "id": 27,
+   "ytId": "l058tkWIs90",
+   "title": "Arcane Rush - top 1 avec les Pirates de Mimi",
+   "url": "https://www.youtube.com/watch?v=l058tkWIs90",
+   "embedUrl": "https://www.youtube.com/embed/l058tkWIs90",
+   "thumbnail": "https://img.youtube.com/vi/l058tkWIs90/hqdefault.jpg",
+   "date": "2025-04-10T00:14:49Z",
+   "language": "EN",
+   "dealer": "mimi",
+   "races": [
+    "Pirate"
+   ],
+   "tag": "Mimi | Pirate",
+   "stats": {
+    "views": 142,
+    "likes": 4,
+    "comments": 1
+   }
+  },
+  {
+   "id": 25,
+   "ytId": "jphyoN3cStU",
+   "title": "Elf Snowballs Shop Tier 3 strategy - Arcane Rush: Battlegrounds",
+   "url": "https://www.youtube.com/watch?v=jphyoN3cStU",
+   "embedUrl": "https://www.youtube.com/embed/jphyoN3cStU",
+   "thumbnail": "https://img.youtube.com/vi/jphyoN3cStU/hqdefault.jpg",
+   "date": "2025-04-05T13:17:36Z",
+   "language": "EN",
+   "dealer": "mimi",
+   "races": [
+    "Elf",
+    "Nord"
+   ],
+   "tag": "Mimi | Elf | Nord",
+   "stats": {
+    "views": 101,
+    "likes": 3,
+    "comments": 0
+   }
+  },
+  {
+   "id": 22,
+   "ytId": "0nF9Mz10ic4",
+   "title": "Play Elf and get lucky?  Top 10 Arena with Elf?| Arcane Rush",
+   "url": "https://www.youtube.com/watch?v=0nF9Mz10ic4",
+   "embedUrl": "https://www.youtube.com/embed/0nF9Mz10ic4",
+   "thumbnail": "https://img.youtube.com/vi/0nF9Mz10ic4/hqdefault.jpg",
+   "date": "2025-04-05T12:48:26Z",
+   "language": "EN",
+   "dealer": "mimi",
+   "races": [
+    "Elf"
+   ],
+   "tag": "Mimi | Elf",
+   "stats": {
+    "views": 177,
+    "likes": 4,
+    "comments": 1
+   }
+  },
+  {
+   "id": 21,
+   "ytId": "vu-XYiUf4oI&t=3s",
+   "title": "On Découvre Arcane Rush ! Une Pépite d'Auto Battler !",
+   "url": "https://www.youtube.com/watch?v=vu-XYiUf4oI&t=3s",
+   "embedUrl": "https://www.youtube.com/embed/vu-XYiUf4oI&t=3s",
+   "thumbnail": "https://i.ytimg.com/vi/vu-XYiUf4oI/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDbKHX3WQUUx-gxupI3wunufc_JtQ",
+   "date": "2025-03-26T12:43:13Z",
+   "language": "FR",
+   "dealer": "mimi",
+   "races": [
+    "Elf"
+   ],
+   "tag": "Mimi | Elf",
+   "stats": {
+    "views": 712,
+    "likes": 20,
+    "comments": 6
+   }
+  },
+  {
+   "id": 29,
+   "ytId": "kWSZlQb5OrI",
+   "title": "🏹 Les Elfes de Mimi Sprocket : Avis et présentation !🌿 - Arcane Rush : Battlegrounds",
+   "url": "https://www.youtube.com/watch?v=kWSZlQb5OrI",
+   "embedUrl": "https://www.youtube.com/embed/kWSZlQb5OrI",
+   "thumbnail": "https://img.youtube.com/vi/kWSZlQb5OrI/hqdefault.jpg",
+   "date": "2025-03-23T20:04:17Z",
+   "language": "FR",
+   "dealer": "mimi",
+   "races": [
+    "Elf"
+   ],
+   "tag": "Mimi | Elf",
+   "stats": {
+    "views": 211,
+    "likes": 10,
+    "comments": 3
+   }
+  },
+  {
+   "id": 26,
+   "ytId": "dzbgj0-jMzc",
+   "title": "Gnome win Top 3 ladder - Arcane Rush: Battlegrounds",
+   "url": "https://www.youtube.com/watch?v=dzbgj0-jMzc",
+   "embedUrl": "https://www.youtube.com/embed/dzbgj0-jMzc",
+   "thumbnail": "https://img.youtube.com/vi/dzbgj0-jMzc/hqdefault.jpg",
+   "date": "2025-03-17T12:46:46Z",
+   "language": "EN",
+   "dealer": "mimi",
+   "races": [
+    "Gnome"
+   ],
+   "tag": "Mimi | Gnome",
+   "stats": {
+    "views": 69,
+    "likes": 1,
+    "comments": 0
+   }
+  },
+  {
+   "id": 18,
+   "ytId": "rvifR2qoLGM",
+   "title": "COMMENT JE SUIS MONTE GRANDMASTER SUR ARCANE RUSH",
+   "url": "https://www.youtube.com/watch?v=rvifR2qoLGM",
+   "embedUrl": "https://www.youtube.com/embed/rvifR2qoLGM",
+   "thumbnail": "https://img.youtube.com/vi/rvifR2qoLGM/hqdefault.jpg",
+   "date": "2025-03-16T09:01:04Z",
+   "language": "FR",
+   "dealer": "mimi",
+   "races": [
+    "Demon"
+   ],
+   "tag": "Mimi | Demon",
+   "stats": {
+    "views": 2507,
+    "likes": 70,
+    "comments": 23
+   }
+  },
+  {
+   "id": 19,
+   "ytId": "UfCjcqjCMrg",
+   "title": "Nouvelle Saison sur ARCANE RUSH (j'adore le jeu) #collaborationcommericale",
+   "url": "https://www.youtube.com/watch?v=UfCjcqjCMrg",
+   "embedUrl": "https://www.youtube.com/embed/UfCjcqjCMrg",
+   "thumbnail": "https://img.youtube.com/vi/UfCjcqjCMrg/hqdefault.jpg",
+   "date": "2025-03-04T11:00:42Z",
+   "language": "FR",
+   "dealer": "mimi",
+   "races": [
+    "Gnome"
+   ],
+   "tag": "Mimi | Gnome",
+   "stats": {
+    "views": 816,
+    "likes": 23,
+    "comments": 0
+   }
+  },
+  {
+   "id": 14,
+   "ytId": "kw9bhb_4xLU",
+   "title": "IL NORD è STREPITOSO in questo AUTOBATTLER SUPER FAST! - Arcane Rush: Battlegrounds Gameplay",
+   "url": "https://www.youtube.com/watch?v=kw9bhb_4xLU",
+   "embedUrl": "https://www.youtube.com/embed/kw9bhb_4xLU",
+   "thumbnail": "https://img.youtube.com/vi/kw9bhb_4xLU/hqdefault.jpg",
+   "date": "2025-02-26T20:00:24Z",
+   "language": "IT",
+   "dealer": "gorm",
+   "races": [
+    "Elf"
+   ],
+   "tag": "Gorm | Elf",
+   "stats": {
+    "views": 2220,
+    "likes": 76,
+    "comments": 10
+   }
+  },
+  {
+   "id": 15,
+   "ytId": "FefaJguxyRQ",
+   "title": "The NEW Nord Cards are INCREDIBLE in Arcane Rush!",
+   "url": "https://www.youtube.com/watch?v=FefaJguxyRQ",
+   "embedUrl": "https://www.youtube.com/embed/FefaJguxyRQ",
+   "thumbnail": "https://img.youtube.com/vi/FefaJguxyRQ/hqdefault.jpg",
+   "date": "2025-02-26T17:00:30Z",
+   "language": "EN",
+   "dealer": "gorm",
+   "races": [
+    "Nord"
+   ],
+   "tag": "Gorm | Nord",
+   "stats": {
+    "views": 8491,
+    "likes": 161,
+    "comments": 28
+   }
+  },
+  {
+   "id": 13,
+   "ytId": "jmWHtunn2k8",
+   "title": "Beginner's Guide to Arcane Rush! How to Play For NEW Players!",
+   "url": "https://www.youtube.com/watch?v=jmWHtunn2k8",
+   "embedUrl": "https://www.youtube.com/embed/jmWHtunn2k8",
+   "thumbnail": "https://img.youtube.com/vi/jmWHtunn2k8/hqdefault.jpg",
+   "date": "2025-02-25T16:00:52Z",
+   "language": "EN",
+   "dealer": "gorm",
+   "races": [
+    "Demon"
+   ],
+   "tag": "Gorm | Demon",
+   "stats": {
+    "views": 9753,
+    "likes": 202,
+    "comments": 37
+   }
+  },
+  {
+   "id": 16,
+   "ytId": "ctTTub9HFEw",
+   "title": "Je Test la Nouvelle Tribu sur Arcane Rush !",
+   "url": "https://www.youtube.com/watch?v=ctTTub9HFEw",
+   "embedUrl": "https://www.youtube.com/embed/ctTTub9HFEw",
+   "thumbnail": "https://img.youtube.com/vi/ctTTub9HFEw/hqdefault.jpg",
+   "date": "2025-02-24T17:00:58Z",
+   "language": "FR",
+   "dealer": "gorm",
+   "races": [
+    "Nord"
+   ],
+   "tag": "Gorm | Nord",
+   "stats": {
+    "views": 1526,
+    "likes": 48,
+    "comments": 8
+   }
+  },
+  {
+   "id": 12,
+   "ytId": "RQdZrQZPF94",
+   "title": "First Look at ARCANE RUSH - A Fun New Auto-Battler NOW ON STEAM!",
+   "url": "https://www.youtube.com/watch?v=RQdZrQZPF94",
+   "embedUrl": "https://www.youtube.com/embed/RQdZrQZPF94",
+   "thumbnail": "https://img.youtube.com/vi/RQdZrQZPF94/hqdefault.jpg",
+   "date": "2025-02-22T20:46:02Z",
+   "language": "EN",
+   "dealer": "gorm",
+   "races": [
+    "Dragon"
+   ],
+   "tag": "Gorm | Dragon",
+   "stats": {
+    "views": 3635,
+    "likes": 78,
+    "comments": 9
+   }
+  },
+  {
+   "id": 20,
+   "ytId": "q29YGrhQuBg",
+   "title": "Arcane Rush is my FAVORITE Drafting Game! Let me show you why!",
+   "url": "https://www.youtube.com/watch?v=q29YGrhQuBg",
+   "embedUrl": "https://www.youtube.com/embed/q29YGrhQuBg",
+   "thumbnail": "https://img.youtube.com/vi/q29YGrhQuBg/hqdefault.jpg",
+   "date": "2025-02-22T16:07:32Z",
+   "language": "EN",
+   "dealer": "gorm",
+   "races": [
+    "Demon"
+   ],
+   "tag": "Gorm | Demons",
+   "stats": {
+    "views": 3432,
+    "likes": 122,
+    "comments": 18
+   }
+  },
+  {
+   "id": 17,
+   "ytId": "L0YaK-MttHI",
+   "title": "UNE GAME TROP COOL SUR ARCANE RUSH",
+   "url": "https://www.youtube.com/watch?v=L0YaK-MttHI",
+   "embedUrl": "https://www.youtube.com/embed/L0YaK-MttHI",
+   "thumbnail": "https://img.youtube.com/vi/L0YaK-MttHI/hqdefault.jpg",
+   "date": "2025-02-21T18:38:20Z",
+   "language": "FR",
+   "dealer": "gorm",
+   "races": [
+    "Dwarf"
+   ],
+   "tag": "Gorm | Dwarf",
+   "stats": {
+    "views": 2731,
+    "likes": 60,
+    "comments": 22
+   }
+  },
+  {
+   "id": 11,
+   "ytId": "V0ufXXmsioM",
+   "title": "ARCANE RUSH ON STEAM!! New cards, new heroes, new way to play!",
+   "url": "https://www.youtube.com/watch?v=V0ufXXmsioM",
+   "embedUrl": "https://www.youtube.com/embed/V0ufXXmsioM",
+   "thumbnail": "https://img.youtube.com/vi/V0ufXXmsioM/hqdefault.jpg",
+   "date": "2025-02-21T14:59:48Z",
+   "language": "EN",
+   "dealer": "gorm",
+   "races": [
+    "Neutral"
+   ],
+   "tag": "Gorm | Neutral",
+   "stats": {
+    "views": 6312,
+    "likes": 227,
+    "comments": 33
+   }
+  },
+  {
+   "id": 10,
+   "ytId": "HAXhP4rQlO0",
+   "title": "ARCANE RUSH IS NOW ON PC/STEAM!",
+   "url": "https://www.youtube.com/watch?v=HAXhP4rQlO0",
+   "embedUrl": "https://www.youtube.com/embed/HAXhP4rQlO0",
+   "thumbnail": "https://img.youtube.com/vi/HAXhP4rQlO0/hqdefault.jpg",
+   "date": "2025-02-18T22:00:13Z",
+   "language": "EN",
+   "dealer": "gorm",
+   "races": [
+    "Demon"
+   ],
+   "tag": "Gorm | Demon",
+   "stats": {
+    "views": 11488,
+    "likes": 134,
+    "comments": 31
+   }
+  },
+  {
+   "id": 9,
+   "ytId": "6YUKnc6V3h4",
+   "title": "THIS UNDEAD DECK IS BROKEN in ARCANE RUSH! Pirate Dealer Gameplay & First Look",
+   "url": "https://www.youtube.com/watch?v=6YUKnc6V3h4",
+   "embedUrl": "https://www.youtube.com/embed/6YUKnc6V3h4",
+   "thumbnail": "https://img.youtube.com/vi/6YUKnc6V3h4/hqdefault.jpg",
+   "date": "2025-02-11T08:10:43Z",
+   "language": "EN",
+   "dealer": "tuck",
+   "races": [
+    "Undead"
+   ],
+   "tag": "Tuck | Undead",
+   "stats": {
+    "views": 5596,
+    "likes": 90,
+    "comments": 7
+   }
+  },
+  {
+   "id": 2,
+   "ytId": "ei6MOELce_w",
+   "title": "This New Orc Strategy is INSANE! | ARCANE RUSH: Battlegrounds",
+   "url": "https://www.youtube.com/watch?v=ei6MOELce_w",
+   "embedUrl": "https://www.youtube.com/embed/ei6MOELce_w",
+   "thumbnail": "https://img.youtube.com/vi/ei6MOELce_w/hqdefault.jpg",
+   "date": "2024-12-02T16:00:38Z",
+   "language": "EN",
+   "dealer": "tuck",
+   "races": [
+    "Orc"
+   ],
+   "tag": "Tuck | Orc",
+   "stats": {
+    "views": 16906,
+    "likes": 121,
+    "comments": 17
+   }
+  },
+  {
+   "id": 4,
+   "ytId": "iBGaI8uojQk",
+   "title": "I've been LOVING Arcane Rush Drafting - Demon Discard Run",
+   "url": "https://www.youtube.com/watch?v=iBGaI8uojQk",
+   "embedUrl": "https://www.youtube.com/embed/iBGaI8uojQk",
+   "thumbnail": "https://img.youtube.com/vi/iBGaI8uojQk/hqdefault.jpg",
+   "date": "2024-11-28T15:00:50Z",
+   "language": "EN",
+   "dealer": "fiddle",
+   "races": [
+    "Demon"
+   ],
+   "tag": "Fiddle | Demon",
+   "stats": {
+    "views": 6486,
+    "likes": 189,
+    "comments": 19
+   }
+  },
+  {
+   "id": 7,
+   "ytId": "0Tnly2F42zw",
+   "title": "Crazy new cards in ARCANE RUSH: Battlegrounds!! Pirates, new heroes, and more!",
+   "url": "https://www.youtube.com/watch?v=0Tnly2F42zw",
+   "embedUrl": "https://www.youtube.com/embed/0Tnly2F42zw",
+   "thumbnail": "https://img.youtube.com/vi/0Tnly2F42zw/hqdefault.jpg",
+   "date": "2024-11-28T14:44:45Z",
+   "language": "EN",
+   "dealer": "tuck",
+   "races": [
+    "Pirate"
+   ],
+   "tag": "Tuck | Pirate",
+   "stats": {
+    "views": 19441,
+    "likes": 212,
+    "comments": 25
+   }
+  },
+  {
+   "id": 5,
+   "ytId": "TcBK_UxlXts",
+   "title": "Trying the New Battlegrounds Game Arcane Rush!",
+   "url": "https://www.youtube.com/watch?v=TcBK_UxlXts",
+   "embedUrl": "https://www.youtube.com/embed/TcBK_UxlXts",
+   "thumbnail": "https://img.youtube.com/vi/TcBK_UxlXts/hqdefault.jpg",
+   "date": "2024-11-25T16:56:48Z",
+   "language": "EN",
+   "dealer": "fiddle",
+   "races": [
+    "Demon"
+   ],
+   "tag": "Fiddle | Demon",
+   "stats": {
+    "views": 693,
+    "likes": 30,
+    "comments": 14
+   }
+  },
+  {
+   "id": 6,
+   "ytId": "n4vXfaV3v7I",
+   "title": "NUEVO BATTLEGROUNDS ! // ARCANE RUSH // 2024",
+   "url": "https://www.youtube.com/watch?v=n4vXfaV3v7I",
+   "embedUrl": "https://www.youtube.com/embed/n4vXfaV3v7I",
+   "thumbnail": "https://img.youtube.com/vi/n4vXfaV3v7I/hqdefault.jpg",
+   "date": "2024-11-18T20:15:01Z",
+   "language": "EN",
+   "dealer": "fiddle",
+   "races": [
+    "Dragon"
+   ],
+   "tag": "Fiddle | Dragon",
+   "stats": {
+    "views": 5443,
+    "likes": 579,
+    "comments": 193
+   }
+  },
+  {
+   "id": 8,
+   "ytId": "H1ro12-uzDU",
+   "title": "NEW Season and Pirates?! | ARCANE RUSH: Battlegrounds",
+   "url": "https://www.youtube.com/watch?v=H1ro12-uzDU",
+   "embedUrl": "https://www.youtube.com/embed/H1ro12-uzDU",
+   "thumbnail": "https://img.youtube.com/vi/H1ro12-uzDU/hqdefault.jpg",
+   "date": "2024-11-16T15:00:16Z",
+   "language": "EN",
+   "dealer": "tuck",
+   "races": [
+    "Pirate"
+   ],
+   "tag": "Tuck | Pirate",
+   "stats": {
+    "views": 8231,
+    "likes": 101,
+    "comments": 17
+   }
+  },
+  {
+   "id": 1,
+   "ytId": "nSfxnOeHZwg",
+   "title": "This Dwarf is BROKEN! | ARCANE RUSH: Battlegrounds",
+   "url": "https://www.youtube.com/watch?v=nSfxnOeHZwg",
+   "embedUrl": "https://www.youtube.com/embed/nSfxnOeHZwg",
+   "thumbnail": "https://img.youtube.com/vi/nSfxnOeHZwg/hqdefault.jpg",
+   "date": "2024-10-22T14:00:47Z",
+   "language": "EN",
+   "dealer": "fiddle",
+   "races": [
+    "Dwarf"
+   ],
+   "tag": "Fiddle | Dwarf",
+   "stats": {
+    "views": 23007,
+    "likes": 207,
+    "comments": 41
+   }
+  },
+  {
+   "id": 3,
+   "ytId": "i43_hXMF1qA",
+   "title": "Arcane Rush: Battlegrounds is a refreshing change of pace! New Card Drafting Auto-Battler",
+   "url": "https://www.youtube.com/watch?v=i43_hXMF1qA",
+   "embedUrl": "https://www.youtube.com/embed/i43_hXMF1qA",
+   "thumbnail": "https://img.youtube.com/vi/i43_hXMF1qA/hqdefault.jpg",
+   "date": "2024-10-13T17:56:53Z",
+   "language": "EN",
+   "dealer": "fiddle",
+   "races": [
+    "Elf"
+   ],
+   "tag": "Fiddle | Elf",
+   "stats": {
+    "views": 16890,
+    "likes": 197,
+    "comments": 29
+   }
+  }
+ ]
+}

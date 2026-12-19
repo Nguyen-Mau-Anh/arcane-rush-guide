@@ -1,0 +1,686 @@
+{
+  "dealer": "tuck",
+  "vs": [
+    {
+      "opponent": "thunk",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Both decks ramp to Tier 5, but they scale on different axes. Thunk scales on attack count: Uruk Captain's Kickstart gives its row Multistrike and Rage, Tyrranical Tul'Rag gives all allies +12/+4 every time an Orc attacks, and Two-Time Kaz doubles its DMG on each swing. Each extra Orc swing into Ruthless or Intimidating Bounty Hunter sets a Bounty on the attacker first ('Before I am attacked, set a Bounty on my attacker'). That feeds Zahara Trueshot (+2/+2 permanently to your units per Bounty), Ezra Dead-Eye (+4/+1 permanently) and Booty Hunter. No Orc prints Barrier, so Scalawag Buccaneer's +4 bonus damage and Zahara's area hits land in full. Against that, Farshot Volley ('Attack: Deal 6 DMG to units in the back row') and Overwhelm spill from the Axers and Overwhelming Kaz reach your fragile back-row engines (Big Kahuna/Tsunami Titan 9/3, Admiral Booty Bill 4/7). Whetstone Armsbearer also gives Thunk the earlier Group Stage pressure. Net: even.",
+      "howToWin": [
+        "Group rounds 1-3: Whetstone Armsbearer boards come early. Play Hoarding Scavenger's 2 Treasures into Muscular Sinbad, hold the front with Cursed Bounty Board (Taunt) and upgrade on time to take Treasure Map at Tier 2.",
+        "Make Ruthless Bounty Hunter (Taunt, 2/6) your front Taunt. Multistrike Orcs must hit Taunt first, and each swing at it marks the attacker, so their extra attacks turn into Trueshot and Ezra Dead-Eye permanent stats.",
+        "Choose permanent stats over temporary ones. Tyrranical's +12/+4 per Orc attack is a combat-only burst, so you win the long Final Stage series by banking Admiral Booty Bill (+3/+3 to all per Plunder trigger) and Sun-Kissed Seraphine (+4/+4 per combat open) every turn.",
+        "Spike at Tier 5 with Bill plus Bodacious Booty and Lunging Leviathan buy-play-sell turns. Thunk's Tul'Rag also peaks at Tier 5, so do not skip the upgrade for one more Tier 4 roll."
+      ],
+      "positioning": "Do not leave a 9/3 Titan alone in the back row, because Farshot Volley's 6 back-row DMG kills it. Keep Bill in a column behind a high-HP blocker (Ruthless Bounty Hunter 2/6 or a Wrangler 4/5). Taunt pulls the Multistrike swings, so the Taunt unit needs the HP.",
+      "threats": [
+        "Farshot Volley",
+        "Tyrranical Tul'Rag",
+        "Uruk Captain",
+        "Two-Time Kaz",
+        "Overwhelming Kaz",
+        "Whetstone Armsbearer",
+        "Taskmaster Tul'Rag"
+      ],
+      "tech": [
+        "Ruthless Bounty Hunter",
+        "Zahara Trueshot",
+        "Ezra Dead-Eye",
+        "Scalawag Buccaneer",
+        "Seismic Titan",
+        "Getova Here (neutral: swaps their rows; Thunk's own notes say this disrupts Captain's row-only grant)"
+      ]
+    },
+    {
+      "opponent": "roni",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Both decks scale permanently in the Recruit Phase. Roni has Faelan Twinspell (+7/+5 per Combo), Recurring Archivist (+6/+4 to allies per Combo) and Unifying Swordmaster. Tuck has Admiral Booty Bill (+3/+3 to all per Plunder trigger), so neither deck outruns the other on raw ceiling. Roni's Barrier density (the Deer line, Oakheart Warden giving 2 allies Barrier on Attack, Faelan Bramblebound) soaks the first hit on many Elves, which blunts Scalawag's bonus damage and Zahara Niceshot/Deadshot hits. Barrier does nothing against Tuck's Kickstart engine, though. Staycation Leviathan opens 4 Baewatch Treasures and Sun-Kissed Seraphine banks +4/+4 permanently per open whatever the enemy has. Roni's only real early pressure is Windstrike Grandmaster. Its Ranged carries do not reach the back row on their own (Ranged only skips return damage), so Bill in the back row is fairly safe.",
+      "howToWin": [
+        "Roni is slow in its first 3-4 rounds outside the Grandmaster row, so take Group points early. Use the Hoarding Scavenger + Sinbad tempo and a Cursed Bounty Board front.",
+        "Build the Baewatch Kickstart line (Staycation Leviathan + Sun-Kissed Seraphine + Bodacious Booty). It does not care about Barrier.",
+        "Set Bounties at Kickstart (Seeker Lockbeak, Marooned Bounty Board). Zahara Trueshot pays +2/+2 per Bounty placed whether or not the Elf has Barrier. Trueshot shares a slot with Deadshot, so choose by what your run offers.",
+        "Use ability damage to pop Barriers. Zahara Deadshot hits every Bountied enemy on Attack and again on Death, and Sunken Tidal can hand a Pirate Cleave for the turn."
+      ],
+      "positioning": "Keep your Taunt (Ruthless Bounty Hunter or Cursed Bounty Board) in front so Windstrike's Multistrike row hits it first. Bill and Sun-Kissed can sit in slots 5/6, since Roni's Ranged units only reach the back row with Flying.",
+      "threats": [
+        "Windstrike Grandmaster",
+        "Sharpshooter Aeris",
+        "Oakheart Warden",
+        "Unifying Swordmaster",
+        "Recurring Archivist",
+        "Faelan Twinspell",
+        "Triumphant Archivist"
+      ],
+      "tech": [
+        "Staycation Leviathan",
+        "Sun-Kissed Seraphine",
+        "Seeker Lockbeak",
+        "Zahara Deadshot",
+        "Sunken Tidal",
+        "Astute Dynamax"
+      ]
+    },
+    {
+      "opponent": "jingle_jack",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "A neutral-heavy board has no faction engine. Its scaling is Sovereign Shakka's End Turn +4/+4 per faction and Warhorses, on fragile Tier-5 bodies (Double-Trouble Bjorn 12/4, Shay the Warden 9/2, Shay Everlight 9/2). Tuck's Bill and Sun-Kissed board-wide permanent growth outscales it from Tier 5. Its real tools are removal and disruption. Deadly Joke destroys the enemy that killed it. Vengeful Shakka steals Taunt from all enemy units at Kickstart, which strips Cursed Bounty Board and Ruthless Bounty Hunter. Getova Here swaps your rows. Tuck spreads stats to every unit (Bill, Marauding Pilot, golden Astute Dynamax), so losing one body to Deadly Joke costs less than it would a single-carry deck.",
+      "howToWin": [
+        "Spread stats instead of stacking one carry. Bill (+3/+3 to all per Plunder trigger) and Marauding Pilot (+3/+3 permanently to your units) make a Deadly Joke trade a 1-for-1 that does not lose the fight.",
+        "Neutral boards are weak early, so match them with Treasure economy (Maxed-Out Carp Diem, Headhunter's Medal) and get to Tier 5 first.",
+        "Kill the fragile Tier 5 neutrals from the back row. Seismic Titan splits its DMG across back-row enemies, and Zahara Deadshot hits every Bountied enemy.",
+        "If Vengeful Shakka shows up, do not rely on Taunt alone. Keep high-HP bodies in front of Bill's column."
+      ],
+      "positioning": "Getova Here swaps your rows at Kickstart, so put sturdy bodies in both rows of Bill's column. Taunt ignores back-row shielding, so a Taunt unit still protects the board after a swap unless Vengeful Shakka has stolen it.",
+      "threats": [
+        "Deadly Joke",
+        "Vengeful Shakka",
+        "Getova Here",
+        "Sovereign Shakka",
+        "Double-Trouble Bjorn",
+        "Shay Everlight",
+        "Thrashing Death Metal"
+      ],
+      "tech": [
+        "Admiral Booty Bill",
+        "Marauding Pilot",
+        "Seismic Titan",
+        "Zahara Deadshot",
+        "Astute Dynamax",
+        "Cursed Heartstone (dealer spell, Clan War prep runs and Gauntlet only: Revive on a random ally)"
+      ]
+    },
+    {
+      "opponent": "barmund",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Both decks are slow, greedy Recruit Phase scalers. Barmund's Cheerer's Union (+5/+5 to all per Cheers) with Toastmaster Thorim (hand Brews played twice) is level with or above Tuck's Bill line in ceiling. Barmund's engine starts with the Tier 4 Unions (turns 6-7), while Tuck's starts at Tier 5. Barmund walls with Taunt (Grand Vaultkeeper) and Barrier (Rock Bouncers, Skabs), and AWOL Warcrier and Dromlim Smash spill Overwhelm damage onto random Tuck units, back row included. Barmund has almost no other combat disruption, so Tuck's Kickstart Treasure opens and Kickstart Bounties resolve freely. Barmund is weak on turns 1-2.",
+      "howToWin": [
+        "Take Group points on turns 1-4 while Barmund's board is weak. Hoarding Scavenger + Muscular Sinbad, then Cursed Bounty Board.",
+        "Keep pace in the T4 window with Astute Dynamax (a golden one gives your units +6/+6 per Plunder(1)) and Marauding Pilot (Plunder(2): +3/+3 permanently to your units), instead of waiting for Tier 5.",
+        "Ruthless Bounty Hunter (Taunt) marks AWOL Warcrier or Dromlim Smash before they swing, so their Overwhelm swings pay your Bounty payoffs.",
+        "Pop Barrier walls with ability damage: Zahara Deadshot hits all Bountied enemies on Attack and Death."
+      ],
+      "positioning": "Overwhelm spill hits a random enemy, so you cannot fully hide Bill. Make him durable instead. In Clan War prep runs and Gauntlet, the dealer spells Cursed Heartstone (Revive) and Safeguard (Barrier) can land on him, though both pick a random ally. Put your Taunt in front, because Grand Vaultkeeper's Taunt soaks your swings regardless.",
+      "threats": [
+        "Cheerer's Union",
+        "Toastmaster Thorim",
+        "AWOL Warcrier",
+        "Dromlim Smash",
+        "Grand Vaultkeeper",
+        "Gunnar Copperhammer",
+        "Brew-Mammy Boima"
+      ],
+      "tech": [
+        "Astute Dynamax",
+        "Marauding Pilot",
+        "Ruthless Bounty Hunter",
+        "Zahara Deadshot",
+        "Cursed Heartstone (dealer spell, Clan War prep runs and Gauntlet only)",
+        "Safeguard (dealer spell, Clan War prep runs and Gauntlet only)"
+      ]
+    },
+    {
+      "opponent": "gorm",
+      "score": -1,
+      "verdict": "Unfavored",
+      "why": "Gorm's Survive engine comes online at Tier 4 (turns 6-8), one tier before Tuck's Bill and Staycation. Volley Yeti Huckster triggers every Survive at Kickstart, so Rhino Ravager puts +6 DMG per Survive ally on all Gorm units before the first swing. Frostbite (Battle-scarred Mountaineer, Hailwing Zenith on 3 random enemies, Cael Splitshot) cuts a unit's DMG until it attacks or takes damage, which hurts attack-reliant Pirates such as Zahara Niceshot and the Titans. Cold as Ice Queen gives Gorm Barrier and Taunt. In Tuck's favour, Kickstart Treasure opens and Sun-Kissed's permanent +4/+4 need no attack, so Frostbite cannot stop them, and Gorm's payoffs are fragile back-row bodies (Volley 8/4, Glacial Gains: Warcry 4/6).",
+      "howToWin": [
+        "Lean on Kickstart value that Frostbite cannot touch: Staycation Leviathan, Chortling Buccaneer, Ferocious Leviathan's Kickstart opens, cashed by Sun-Kissed Seraphine.",
+        "Set Bounties at Kickstart (Seeker Lockbeak, Marooned Bounty Board) for Trueshot stats that do not depend on hitting.",
+        "Multistrike answers Frostbite. Frostbite lasts until the unit attacks, so Foundering Tidal's second swing (or one from the dealer spell Oaken Edge in Clan War prep runs and Gauntlet) hits at full DMG.",
+        "Getova Here (neutral) swaps their rows at Kickstart and drags Volley Yeti Huckster and Warcry into the front row, where normal attacks reach them.",
+        "Take Group points before turn 6. After that, play for Final Stage permanent stats."
+      ],
+      "positioning": "Frostbite targets are random, so spread your attackers instead of relying on one slot-1 carry. Bill and Sun-Kissed stay in the back. Gorm's Cleave comes only from Cael Splitshot, so keep adjacent front units sturdy.",
+      "threats": [
+        "Volley Yeti Huckster",
+        "Rhino Ravager",
+        "Cold as Ice Queen",
+        "Hailwing Zenith",
+        "Glacial Gains: Warcry",
+        "Battle-scarred Mountaineer",
+        "Cael Splitshot"
+      ],
+      "tech": [
+        "Staycation Leviathan",
+        "Sun-Kissed Seraphine",
+        "Seeker Lockbeak",
+        "Foundering Tidal",
+        "Getova Here",
+        "Seismic Titan"
+      ]
+    },
+    {
+      "opponent": "saya",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "Saya's Summon Storm floods small Ninjas into combat (Waylayer Lotus 3/1, Straw Hat Outcast 1/2, Purr-fect Phantom). That gives Tuck's Bounty line a lot of targets. A Bounty makes the unit drop a Treasure on death. In combat, Tubular Turncoat turns each Treasure you get into an opened Baewatch Treasure, and Sun-Kissed Seraphine gives +4/+4 permanently per open. Zahara Deadshot and Niceshot deal ability damage to every Bountied enemy. Ability damage ignores Stealth (community rule), and it reaches Saya's back-row payoffs (Shuriken Savant 8/4, Iron-Grip Ambushido 5/4). Saya still snowballs permanently from each summon, and the Kunoichi Twinblade hand carry can burst, so this is favoured, not a lock.",
+      "howToWin": [
+        "Build Bounty plus Sun-Kissed. Ruthless or Intimidating Bounty Hunter marks every Ambush unit that attacks it, Bloodhound Bounty Hunter marks enemies as they take damage, and Zahara Trueshot gives +2/+2 to your units per Bounty.",
+        "Pick your Zahara for the slot (Trueshot and Deadshot are versions of the same unit slot). Deadshot is the better pick here: its Attack and Death hits go to every Bountied Ninja at once, so swarms die together and drop Treasures together.",
+        "Kill Shuriken Savant and Iron-Grip Ambushido first, using Seismic Titan's back-row damage. They turn every summon into permanent stats.",
+        "Lookout Dynamax (+3/+3 permanently to an ally that kills a Bountied enemy) works well into a board of small summons."
+      ],
+      "positioning": "Put Ruthless Bounty Hunter (Taunt) in front so Ninjas that 'attack immediately' hit it and get marked first. Bill sits in the back. Saya's reach is Stealth carries, not Flying.",
+      "threats": [
+        "Shuriken Savant",
+        "Iron-Grip Ambushido",
+        "Nightclaw Posse",
+        "Kunoichi Twinblade",
+        "Scarlet Ruse",
+        "Waylayer Lotus",
+        "Saya's Fist"
+      ],
+      "tech": [
+        "Ruthless Bounty Hunter",
+        "Bloodhound Bounty Hunter",
+        "Zahara Deadshot",
+        "Tubular Turncoat",
+        "Sun-Kissed Seraphine",
+        "Lookout Dynamax",
+        "Seismic Titan"
+      ]
+    },
+    {
+      "opponent": "brimlet",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Both are slow decks that win the Final Stage. Brimlet has the higher permanent ceiling (Mild Gorgon Zola +6/+6 to its units per discard, Balrock 3 discards per End Turn). It also has destroy tech: Terrorizer Lucifair destroys its weakest ally to destroy a random enemy, which can hit Admiral Booty Bill. The combat-discard burst (MVP Lucifair, Ankle-Breaker Bullish +10/+10 to its units) is temporary and needs free board slots. Tuck's board-wide stats survive a random destroy better than a single-carry deck would. Both are weak before turn 7, so Group tempo decides who gets to the Final Stage healthier.",
+      "howToWin": [
+        "Win the slow early game. Tuck's Tier 1-2 Treasure tempo (Hoarding Scavenger, Sinbad, Treasure Map) beats Brimlet's fodder boards before Tier 5.",
+        "Spread stats with Bill and Marauding Pilot so a random Lucifair destroy does not decide the fight. In Clan War prep runs and Gauntlet, the dealer spell Cursed Heartstone (Revive on a random ally) can also save Bill.",
+        "Kill Mild Gorgon Zola or Fangirl Gorgon Zola. Brimlet depends on that one carry, so Deadly Joke (neutral: 'Destroy the enemy that killed me') and Zahara Deadshot are your tools.",
+        "Get to Lunging Leviathan buy-play-sell turns quickly. Each one is 6 Treasures, and with four Plunder(1) units and Bill that is about +72/+72 board-wide."
+      ],
+      "positioning": "Terrorizer's destroy is random, so position does not protect Bill. Keep a Taunt in front to absorb Maestro Soulflame and the Bullish summons, and keep Bill out of the front row.",
+      "threats": [
+        "Mild Gorgon Zola",
+        "MVP Lucifair",
+        "Ankle-Breaker Bullish",
+        "Terrorizer Lucifair",
+        "Maestro Soulflame",
+        "Fangirl Gorgon Zola",
+        "Cleaving Cerberus"
+      ],
+      "tech": [
+        "Deadly Joke",
+        "Zahara Deadshot",
+        "Admiral Booty Bill",
+        "Marauding Pilot",
+        "Cursed Heartstone (dealer spell, Clan War prep runs and Gauntlet only)",
+        "Lunging Leviathan"
+      ]
+    },
+    {
+      "opponent": "mimi",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Mimi goes wide with Linked tokens, Barrier and Revive tanks (Aegis Wall-o-matic) and big Kickstart spikes (Bro Over 9000: each unit gets +4/+4 per Module it has). A wide board gives Tuck's Bounty line many targets that drop Treasures, but every Linked death also pays Mimi: Watts the Freak gives +3/+3 permanently per Linked death, and Timely Deliverer pays out on Death. Mimi's ongoing payoffs (Watts the Freak 6/2, Wrenching Outmaneuver 6/5) sit in the back row, where Seismic Titan's split damage and Zahara Deadshot's Bounty hits reach them. Both decks are slow before Tier 4. Even.",
+      "howToWin": [
+        "Kill the ongoing payoffs first. Seismic Titan splits its DMG across the back row, and Zahara Deadshot hits every Bountied Gnome. Watts the Freak at 6/2 dies to almost anything.",
+        "Bounty-farm the tokens. Every Bountied token that dies drops a Treasure, and Tubular Turncoat plus Sun-Kissed Seraphine turn in-combat Treasures into +4/+4 permanently.",
+        "Mimi has low pressure on turns 1-4, so bank Group points with Hoarding Scavenger and Cursed Bounty Board.",
+        "Bro Over 9000's Kickstart spike only lasts that combat. Out-bank it with Bill's permanent growth for the Final Stage."
+      ],
+      "positioning": "Mimi has almost no back-row reach. Keep Bill and Sun-Kissed in the back behind Taunt, and use the Taunt front to soak the swarm.",
+      "threats": [
+        "Watts the Freak",
+        "Wrenching Outmaneuver",
+        "Bro Over 9000",
+        "Ho-Ho-Bro 9000",
+        "Botsitter Legion",
+        "Timely Deliverer",
+        "Aegis Wall-o-matic"
+      ],
+      "tech": [
+        "Seismic Titan",
+        "Zahara Deadshot",
+        "Bloodhound Bounty Hunter",
+        "Tubular Turncoat",
+        "Sun-Kissed Seraphine",
+        "Admiral Booty Bill"
+      ]
+    },
+    {
+      "opponent": "xochi",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Xochi ends with a few huge bodies: Guardians and Paragons, plus Crimson Tonalli (Taunt, Kickstart +10/+10 to its units per sacrifice this game) and Beach Bod Chalchi. Few big bodies give the Bounty swarm-harvest less to work with. Xochi's Ritual payoffs are fragile back-row pieces (Floating Ghost Stepper 2/3, Playday Oracle), and its early bodies (2/3 to 4/3) are as weak as Tuck's. Starbound Ruler is a single-carry line that removal answers. Both decks scale permanently and peak late. Even.",
+      "howToWin": [
+        "Snipe the Ritual engine. Seismic Titan or Maelstrom Titan back-row damage kills Floating Ghost Stepper (2/3) before Xochi's sacrifice count snowballs.",
+        "Crimson Tonalli's Taunt draws your swings. Mark it with Ruthless or Intimidating Bounty Hunter or Scalawag Buccaneer so your Pirates deal +4 to it.",
+        "Bank permanent board-wide stats (Bill, Sun-Kissed). Crimson's Kickstart +10/+10 per sacrifice is huge late, so try to close Group rounds before Xochi reaches about 5 sacrifices.",
+        "Use Deadly Joke (neutral) against a Starbound Ruler carry."
+      ],
+      "positioning": "Xochi has little back-row reach (Blood Bond punishes wide boards, not specific slots). Keep Bill behind Taunt and do not over-widen into Blood Bond sources (Binder Lady Tonalli, Crimson Tonalli's Death).",
+      "threats": [
+        "Crimson Tonalli",
+        "Playday Oracle",
+        "Beach Bod Chalchi",
+        "Floating Ghost Stepper",
+        "Gloating Weaver",
+        "Starbound Ruler",
+        "Binder Lady Tonalli"
+      ],
+      "tech": [
+        "Seismic Titan",
+        "Maelstrom Titan",
+        "Scalawag Buccaneer",
+        "Ruthless Bounty Hunter",
+        "Deadly Joke",
+        "Admiral Booty Bill"
+      ]
+    },
+    {
+      "opponent": "gulfang",
+      "score": -1,
+      "verdict": "Unfavored",
+      "why": "Gulfang's tools hit Tuck's soft spots. Flying Menaces (Flaming, Engulfing, Inferno and Echoing Menace) target the back row, where Bill (4/7), Sun-Kissed (7/9) and the Titans (9/3) live. Maws (Gluttonous, Meatshield) Capture the enemy opposite them at Kickstart. The Chaos units Cleave. Overcharged Voltara feast turns give +11/+11 permanently per devour, which matches Bill's ceiling. Tuck's answer is Taunt: Flying must deal with enemy Taunt units first (community rule). Gulfang's Death summons (Funkadelic Noxious Drake) are also Bounty targets. Unfavoured.",
+      "howToWin": [
+        "Field two Taunt units (Cursed Bounty Board, Ruthless Bounty Hunter). Flying Menaces must attack Taunt before reaching Bill's back row.",
+        "Against a lean board (Lonewing Alpha, Voltara the Cyclone, one giant carry), Deadly Joke (neutral) or Zahara Deadshot's repeated Bounty hits are your outs.",
+        "Get value before the carries die: Staycation Leviathan's Kickstart opens with Sun-Kissed bank +4/+4 permanently even if Bill falls mid-fight.",
+        "Gulfang is weak on Group turns 3-6 unless it finds Tier 1-3 summoners or Guardian Subjugator, so press then with Treasure tempo."
+      ],
+      "positioning": "Taunt in front is mandatory. Check which of your units faces their Maw, and do not put Staycation Leviathan or Bill opposite it. Cleave hits a target's row neighbours, so do not line three key units up in one row.",
+      "threats": [
+        "Flaming Menace",
+        "Engulfing Menace",
+        "Gluttonous Maw",
+        "Meatshield Maw",
+        "Overcharged Voltara",
+        "Funkadelic Noxious Drake",
+        "Rampant Chaos"
+      ],
+      "tech": [
+        "Ruthless Bounty Hunter",
+        "Cursed Bounty Board",
+        "Deadly Joke",
+        "Zahara Deadshot",
+        "Cursed Heartstone (dealer spell, Clan War prep runs and Gauntlet only)",
+        "Staycation Leviathan"
+      ]
+    },
+    {
+      "opponent": "mortimer",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "Mortimer's Hurt ladder damages units, its own included. Zombie Frightful Baggins deals 1 DMG to its own units, Zombie Summoner pings its units when a Zombie attacks, and Ungoliant-Phobia's Attack and Death deal 1 DMG to ALL units, Tuck's too. Every ping on Underhanded Bounty Hunter fires its Hurt ('Get a Treasure and give me +3 DMG permanently'). In combat, Tubular Turncoat opens that Treasure as a Baewatch, and Sun-Kissed Seraphine gives +4/+4 permanently per open. Cursed units die right after they attack. So a Cursed attacker that Ruthless or Intimidating Bounty Hunter marked ('Before I am attacked, set a Bounty on my attacker') dies with its Bounty and drops a Treasure. Mortimer's back-row banks (Zombie Shelob Syphi, Riptide Bulwark) and Madame Ghoulish still grow large, so this is favoured, not a hard counter.",
+      "howToWin": [
+        "Build the Bounty Hunter slot early (Tier 3). Ruthless Bounty Hunter (Taunt) is the target Mortimer's Cursed attackers must hit, and each one is marked before it attacks and then dies.",
+        "Add Underhanded Bounty Hunter (same slot as Ruthless, so pick one per run) when Ungoliant-Phobia shows up. Mortimer's own all-unit pings give you Treasures and +3 DMG permanently per hit.",
+        "Cash in-combat Treasures with Tubular Turncoat plus Sun-Kissed Seraphine, and with Bodacious Booty, which also gains Treasure effects given to other allies.",
+        "Kill the back-row bank (Zombie Shelob Syphi) with Seismic Titan. Mortimer's ongoing banks must survive to keep paying."
+      ],
+      "positioning": "Board-wide pings hurt your 9/3 Titans most, so keep them to one. Put Taunt in front, because Mortimer's Review-Bombed Taunt bodies also absorb your swings. Bill in the back is safe from Cursed swings but not from all-unit pings, so give him HP through permanent stats.",
+      "threats": [
+        "Zombie Shelob Syphi",
+        "Madame Ghoulish",
+        "Review-Bombed Summoner",
+        "Infesting Spider Mama",
+        "Riptide Bulwark",
+        "Doyenne Ghoulish",
+        "Ungoliant-Phobia"
+      ],
+      "tech": [
+        "Ruthless Bounty Hunter",
+        "Underhanded Bounty Hunter",
+        "Tubular Turncoat",
+        "Sun-Kissed Seraphine",
+        "Zahara Deadshot",
+        "Seismic Titan"
+      ]
+    },
+    {
+      "opponent": "fiddle",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Fiddle's Heckle Storm grows from enemy attacks. Delirious Duo gives +6/+3 permanently to its units before each enemy attack, and Rampant-Ref Dodo re-fires the other Heckles. Every extra Pirate swing feeds it (Casual Ezra, Big Kahuna, Multistrike grants). Tuck's main value comes at Kickstart and in the shop (Bill, Staycation, Sun-Kissed), not from attacks, so Tuck can starve Heckle better than attack-count decks. Poison Siphon (Frothing Guzzler, then Glowcap Cherisher stealing half of the poisoned unit's stats) wants one big carry, and Bill spreads stats evenly. Fiddle's 1-HP Traps make easy Bounty and Cleave fodder, and its Heckle units must be alive when enemies swing. Even.",
+      "howToWin": [
+        "Do not build the Multistrike or attack-trigger lines (Foundering Tidal, Big Kahuna Titan, Casual Ezra) into Fiddle, because every swing pays its Heckles. Bank Bill and Sun-Kissed stats instead.",
+        "Kill Heckle units before they pay out. Zahara Quickshot's Kickstart damage (2 per Treasure opened this game, to a random enemy) lands before any attack. Seismic Titan hits the back row.",
+        "Spread stats so Frothing Guzzler's 'strongest enemy' Poison and the Glowcap siphon steal little.",
+        "Sunken Tidal's Cleave or Zahara Deadshot's Bounty sweeps clear Tumbler and Toxic Traps."
+      ],
+      "positioning": "Fiddle has little back-row reach, so Bill stays in the back. Put a high-HP Taunt in front so Fiddle's Taunt Traps and Revive bodies stall into it rather than into your carries. Keep Admiral Booty Bill out of the 'strongest enemy' slot for Frothing Guzzler by spreading stats.",
+      "threats": [
+        "Delirious Duo",
+        "Rampant-Ref Dodo",
+        "Overhead Outrider",
+        "After-You Straggler",
+        "Apex Dodo",
+        "Frothing Guzzler",
+        "Glowcap Cherisher"
+      ],
+      "tech": [
+        "Zahara Quickshot",
+        "Seismic Titan",
+        "Sunken Tidal",
+        "Staycation Leviathan",
+        "Admiral Booty Bill",
+        "Zahara Deadshot"
+      ]
+    },
+    {
+      "opponent": "elyra",
+      "score": -1,
+      "verdict": "Unfavored",
+      "why": "Both decks peak late, but Elyra spikes a tier earlier. Harmonic Astrolabe (Tier 4) gives End Turn +10/+10 to its units, repeated per unique Focus Spell, before Tuck's Tier 5 core lands. Elyra's Piercing attackers (Moonlit Strix, Titanic and Ominous Talos, Lightweaver Ambrose with Multistrike and DMG doubling) hit the whole target column. Bill and Sun-Kissed in the back row get hit whenever the unit in front of them is targeted. In Tuck's favour, Elyra's payoffs are low-HP back-row pieces (Spellweaver Beatrix 4/4), and its single-carry lines (Recursive Fizzlewick, Starbound Zephyr) fall to removal. Unfavoured.",
+      "howToWin": [
+        "Elyra is weak before Tier 4, so take Group points on turns 1-5.",
+        "Get golden Astute Dynamax (your units +6/+6 per Plunder(1)) and Marauding Pilot online in the Tier 4 window to keep pace with Astrolabe.",
+        "Kill Spellweaver Beatrix (4/4) with Seismic Titan back-row damage.",
+        "Answer the Recursive Fizzlewick or Starbound carry with Deadly Joke (neutral) or by focusing it with Bounty damage (Scalawag Buccaneer, Zahara Deadshot)."
+      ],
+      "positioning": "Piercing punishes columns. Do not put Bill directly behind your Taunt unit, because Taunt pulls the Piercing swing and the column hit then reaches Bill. Put Bill behind a non-Taunt front unit so the column takes fewer hits.",
+      "threats": [
+        "Harmonic Astrolabe",
+        "Spellweaver Beatrix",
+        "Lightweaver Ambrose",
+        "Moonlit Strix",
+        "Titanic Talos",
+        "Starbound Zephyr",
+        "Recursive Fizzlewick"
+      ],
+      "tech": [
+        "Astute Dynamax",
+        "Marauding Pilot",
+        "Seismic Titan",
+        "Deadly Joke",
+        "Zahara Deadshot",
+        "Cursed Heartstone (dealer spell, Clan War prep runs and Gauntlet only)"
+      ]
+    }
+  ],
+  "pairings": [
+    {
+      "partner": "mortimer",
+      "rating": "A",
+      "why": "Mortimer damages its own units, and Tuck has Hurt and Death units that turn damage and deaths into Treasures. Zombie Frightful Baggins and Ungoliant-Phobia ping 'your units' and 'all units', Pirates included. Underhanded Bounty Hunter's Hurt turns each ping into a Treasure, which Tubular Turncoat and Sun-Kissed Seraphine convert into permanent board-wide stats. Mortimer's Death tools (Viktor Soul, Double-Trouble Bjorn from neutral) also fire Tuck's Death-open Leviathans.",
+      "crossCombos": [
+        {
+          "name": "Self-Ping Treasure Tap",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Zombie Frightful Baggins"
+            },
+            {
+              "type": "unit",
+              "name": "Ungoliant-Phobia"
+            },
+            {
+              "type": "unit",
+              "name": "Underhanded Bounty Hunter"
+            },
+            {
+              "type": "unit",
+              "name": "Tubular Turncoat"
+            },
+            {
+              "type": "unit",
+              "name": "Sun-Kissed Seraphine"
+            },
+            {
+              "type": "keyword",
+              "name": "Hurt"
+            }
+          ],
+          "howItWorks": [
+            "Zombie Frightful Baggins: 'Kickstart and Death: Deal 1 DMG to your units, then give them +2 DMG.' 'Your units' includes your Pirates, so Underhanded Bounty Hunter takes damage at Kickstart and again when Baggins dies.",
+            "Underhanded Bounty Hunter: 'Hurt: Get a Treasure and give me +3 DMG permanently.' Hurt fires every time it takes damage, with no use limit.",
+            "Ungoliant-Phobia (Cursed): 'Attack and Death: Deal 1 DMG to all units.' It attacks, dies right after (Cursed), and pings twice more.",
+            "Tubular Turncoat: 'When you get a Treasure in combat, replace it with a Baewatch Treasure and open it.' Sun-Kissed Seraphine: 'When you open a Treasure in combat give your units +4/+4 permanently.'",
+            "Result: at least 4 pings (Baggins Kickstart and Death, Ungoliant Attack and Death) give 4 opened Treasures, which is +16/+16 permanently to every unit plus +12 permanent DMG on Underhanded, each combat. The pings also hit the enemy board."
+          ]
+        },
+        {
+          "name": "Death-Doubled Leviathan Opens",
+          "pieces": [
+            {
+              "type": "hero",
+              "name": "Viktor Soul"
+            },
+            {
+              "type": "unit",
+              "name": "Ferocious Leviathan"
+            },
+            {
+              "type": "unit",
+              "name": "Double-Trouble Bjorn"
+            },
+            {
+              "type": "unit",
+              "name": "Sun-Kissed Seraphine"
+            }
+          ],
+          "howItWorks": [
+            "Ferocious Leviathan: 'Kickstart and Death: Open 2 Treasures.' With Sun-Kissed on board that is +8/+8 permanently to your units at Kickstart.",
+            "Double-Trouble Bjorn (neutral): 'Your Death abilities trigger twice in combat. (5 left!)'. When Ferocious dies it opens 2 + 2 Treasures, another +16/+16 permanently through Sun-Kissed.",
+            "Viktor Soul (Mortimer hero): 'After an ally's Death ability triggers, give your units +1 DMG permanently. (6 left!)'. Each Ferocious, Cursed Bounty Board or Peeping Dynamax Death trigger adds board-wide DMG, and Bjorn's double triggers count for each."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "roni",
+      "rating": "A",
+      "why": "Combo fires when you play a unit of at least the Combo unit's Tier, whatever its faction (community rule). Tuck's best Play units are Tier 5 (Lunging Leviathan) and Tier 4 (Lavish Turncoat), and Tuck replays them for Treasures anyway, so every Pirate play also fires Roni's top Combos. Roni's End Turn and Golden payoffs then pay Tuck's Golden-count cards.",
+      "crossCombos": [
+        {
+          "name": "Leviathan Lunge Combo",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Lunging Leviathan"
+            },
+            {
+              "type": "unit",
+              "name": "Faelan Twinspell"
+            },
+            {
+              "type": "unit",
+              "name": "Recurring Archivist"
+            },
+            {
+              "type": "unit",
+              "name": "Admiral Booty Bill"
+            },
+            {
+              "type": "keyword",
+              "name": "Combo"
+            }
+          ],
+          "howItWorks": [
+            "Play Lunging Leviathan (Tier 5). 'Play: Get 3 Treasures' feeds Plunder and Admiral Booty Bill (+3/+3 to your units per ally Plunder trigger).",
+            "Lunging is Tier 5, so the play fires Faelan Twinspell's Combo ('Give me +7/+5 permanently and Ranged or Barrier until next turn').",
+            "Recurring Archivist: 'End Turn: Give allies +6/+4 for each Combo triggered this turn.' The Pirate play counts as a Combo for that tally, and 'allies' includes your Pirates.",
+            "Sell Lunging for 3 more Treasures ('Sell: Get 3 Treasures'). In Clan War prep runs and Gauntlet only, if you draw the dealer spell Rebounding Trinket (Dec week 1: 'Return an ally to your hand'), return Lunging and replay it for another Combo and 3 more Treasures."
+          ]
+        },
+        {
+          "name": "Gilded Pirate Payday",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Faelan the Gilded"
+            },
+            {
+              "type": "unit",
+              "name": "Lunging Leviathan"
+            },
+            {
+              "type": "unit",
+              "name": "Venture Penny"
+            },
+            {
+              "type": "hero",
+              "name": "Frostgild"
+            }
+          ],
+          "howItWorks": [
+            "Faelan the Gilded (same unit slot as Faelan Twinspell, so equip one): 'Combo and Kickstart: Make a random ally Golden until next turn.' Playing Lunging Leviathan (Tier 5) fires it.",
+            "Venture Penny: 'End Turn: Give me and an ally +2/+2. Repeat for every Golden unit on the board.' The temporary Golden counts at that End Turn.",
+            "Frostgild (Tuck hero): 'End Turn: Give your ally units +6/+6 if you have a Golden unit on the board.' Faelan the Gilded meets that condition on turns you have no real golden yet."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "elyra",
+      "rating": "B",
+      "why": "Elyra's card-count and spell-count payoffs read Tuck's hand traffic. Treasures are spells (the dealer spell Yule Express lists 'Brews, Treasures, Focus Spells, or Augments' as faction Spells), and Menacing Carp Diem hands out Coin Spells, which count for Channel.",
+      "crossCombos": [
+        {
+          "name": "Hoots' Treasure Hoard",
+          "pieces": [
+            {
+              "type": "hero",
+              "name": "Sir Hoots"
+            },
+            {
+              "type": "unit",
+              "name": "Hoarding Scavenger"
+            },
+            {
+              "type": "unit",
+              "name": "Lunging Leviathan"
+            },
+            {
+              "type": "unit",
+              "name": "Admiral Booty Bill"
+            }
+          ],
+          "howItWorks": [
+            "Sir Hoots (Elyra hero): 'When you cast a spell or add a card, give your units +1/+1.'",
+            "Hoarding Scavenger ('Play: Get 2 Treasures') and Lunging Leviathan ('Play: Get 3 Treasures', 'Sell: Get 3 Treasures') add Treasure cards to your hand, and each one triggers Hoots on arrival.",
+            "Playing each Treasure is a spell cast, so Hoots triggers again, while the Treasure also feeds Plunder and Admiral Booty Bill's +3/+3 per ally Plunder trigger.",
+            "Watch the 6-card hand limit: play Treasures as they come so nothing is destroyed."
+          ]
+        },
+        {
+          "name": "Carp Coin Channel",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Menacing Carp Diem"
+            },
+            {
+              "type": "unit",
+              "name": "Moonlit Strix"
+            },
+            {
+              "type": "keyword",
+              "name": "Channel (X)"
+            },
+            {
+              "type": "keyword",
+              "name": "Plunder (X)"
+            }
+          ],
+          "howItWorks": [
+            "Menacing Carp Diem: 'Plunder(2): Get a Coin Spell. (2 left!)'. The golden version gets 2 Coin Spells per trigger.",
+            "Channel (X): 'When you cast X Focus, Keyword or Coin spells, do something.' Casting the Coin Spell fires Moonlit Strix's 'Channel(1): Give me +12/+6 permanently.'",
+            "Moonlit Strix also has Piercing, which gives the Tuck board a column hitter into back-row engines."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "xochi",
+      "rating": "B",
+      "why": "Xochi's Dec Tier 3 relic Imperial Urn pays on every sell, and Tuck's churn line sells Pirates every turn (Blacklisted Bounty Board, Lunging Leviathan, Tidal Flash-Sale). In Clan War prep runs and Gauntlet, the dealer spell Frost Purse also counts both sells and sacrifices.",
+      "crossCombos": [
+        {
+          "name": "Urn Sell Churn",
+          "pieces": [
+            {
+              "type": "relic",
+              "name": "Imperial Urn"
+            },
+            {
+              "type": "unit",
+              "name": "Blacklisted Bounty Board"
+            },
+            {
+              "type": "unit",
+              "name": "Lily-Livered Lockbeak"
+            },
+            {
+              "type": "unit",
+              "name": "Lunging Leviathan"
+            }
+          ],
+          "howItWorks": [
+            "Imperial Urn (Xochi, Tier 3): 'When you sacrifice or sell a unit, give other units +2/+2.' It competes with Headhunter's Medal for the Tier 3 relic pick.",
+            "Blacklisted Bounty Board: 'Sell: Get a Pirate.' Each sale pays Urn and replaces itself with a new Pirate to sell later.",
+            "Lily-Livered Lockbeak: 'When you sell a Pirate, give allies +3/+2.' Each Pirate sale is +3/+2 (Lockbeak) plus +2/+2 (Urn) to the board.",
+            "Lunging Leviathan buy-play-sell: 3 Treasures on Play, 3 on Sell, and the sale also pays Urn and Lockbeak. In Clan War prep runs and Gauntlet only, the dealer spell Frost Purse (Dec week 1): 'Gain 1 Coin for each unit you sold ... this turn, up to 12 Coins' refunds the churn turn."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "thunk",
+      "rating": "B",
+      "why": "Thunk's attack-count payoffs count every attack your units make, not only Orc attacks. Tuck's Multistrike grants and attack-trigger Pirates add to the count, and Tyrranical Tul'Rag's per-Orc-attack buff goes to all allies, Pirates included.",
+      "crossCombos": [
+        {
+          "name": "Pirate Swings for the Taskmaster",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Taskmaster Tul'Rag"
+            },
+            {
+              "type": "unit",
+              "name": "Foundering Tidal"
+            },
+            {
+              "type": "unit",
+              "name": "Casual Ezra"
+            },
+            {
+              "type": "unit",
+              "name": "Big Kahuna Titan"
+            },
+            {
+              "type": "keyword",
+              "name": "Multistrike"
+            }
+          ],
+          "howItWorks": [
+            "Taskmaster Tul'Rag: 'End Turn: Give your Orcs +7/+4 for each attack your units made last combat.' 'Your units' counts Pirate attacks too.",
+            "Foundering Tidal: 'Plunder(2): Give an ally Multistrike and +2/+2 until next turn.' It triggers in the shop and lasts through the next combat, so that ally attacks twice.",
+            "Casual Ezra ('Attack: Open a Treasure') and Big Kahuna Titan ('When a Pirate attacks, open a Baewatch Treasure. (5 left!)') turn the same extra Pirate swings into Treasure opens.",
+            "Each Pirate swing is +7/+4 to your Orcs at End Turn and an opened Treasure in combat."
+          ]
+        },
+        {
+          "name": "Tyrant's Wind at the Pirates' Backs",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Tyrranical Tul'Rag"
+            },
+            {
+              "type": "unit",
+              "name": "Uruk Captain"
+            },
+            {
+              "type": "unit",
+              "name": "Admiral Booty Bill"
+            }
+          ],
+          "howItWorks": [
+            "Uruk Captain: 'Kickstart: Give Orc allies in my row Multistrike and Rage.' Tyrranical Tul'Rag: 'When an Orc attacks, give all allies +12/+4.' Every Orc swing pumps your Pirates as well.",
+            "This is a combat-only burst. Admiral Booty Bill's 'give your units +3/+3 permanently' per Plunder trigger buffs the Orcs in return, so both halves of the board scale.",
+            "Tyrranical and Taskmaster share a unit slot: pick Tyrranical for burst Group rounds and Taskmaster for the long Final Stage."
+          ]
+        }
+      ]
+    }
+  ]
+}

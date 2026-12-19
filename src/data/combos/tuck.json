@@ -1,0 +1,4166 @@
+{
+ "dealer": "tuck",
+ "faction": "Pirate",
+ "asOfSeason": 9,
+ "summary": "Tuck wins by turning Treasures into Plunder triggers that Admiral Booty Bill converts into permanent board-wide stats (+3/+3 to all units per ally Plunder trigger, about +12/+12 per Treasure with four Plunder(1) units). The other two axes are combat Treasure opens (Staycation Leviathan + Sun-Kissed Seraphine + Bodacious Booty, the Baewatch line) and Bounty placement (Bloodhound Bounty Hunter / Cursed Bounty Board into Zahara Trueshot and Ezra Dead-Eye). A sell-churn Mutiny line feeds Coins and Lockbeak buffs. The Dec 2026 relics (Treasure Map, Headhunter's Medal, Prohibited Rum, Mining Keepsake) back all three axes.",
+ "triggers": [
+  {
+   "trigger": "Plunder (Treasure played)",
+   "enablers": [
+    "Hoarding Scavenger",
+    "Lunging Leviathan",
+    "Lavish Turncoat",
+    "Abyssal Scavenger",
+    "Deep-Sea Scavenger",
+    "Scavenger",
+    "Tidal Scavenger",
+    "Chortling Buccaneer",
+    "Casual Ezra",
+    "Ferocious Leviathan",
+    "Hostile Leviathan",
+    "Leviathan",
+    "Covetous Leviathan",
+    "Turncoat Smuggler",
+    "Sugar-Blast Bounty Hunter",
+    "Gummy-Gunner Bounty Hunter",
+    "Intimidating Bounty Hunter",
+    "Ruthless Bounty Hunter",
+    "Underhanded Bounty Hunter",
+    "Tsunami Titan",
+    "Yule Express",
+    "Triggered Demise",
+    "Rebounding Trinket",
+    "Treasure Map",
+    "Captain Slow"
+   ],
+   "payoffs": [
+    "Admiral Booty Bill",
+    "Booty Bill",
+    "Captain Booty Bill",
+    "Muscular Sinbad",
+    "Sinbad",
+    "Brawny Sinbad",
+    "Stalwart Sinbad",
+    "Incendiary Sinbad",
+    "Dynamax",
+    "Trainable Dynamax",
+    "Clever Dynamax",
+    "Astute Dynamax",
+    "Bodacious Booty",
+    "Seraphine Bloodwind",
+    "Marauding Pilot",
+    "Ransacking Pilot",
+    "Plundering Pilot",
+    "Pilot's Right-Hook",
+    "Carp Diem",
+    "Maxed-Out Carp Diem",
+    "Fruitful Carp Diem",
+    "Bonanza Carp Diem",
+    "Menacing Carp Diem",
+    "Deckhand Wrangler",
+    "Spotter Deckhand Wrangler",
+    "Cutthroat Deckhand Wrangler",
+    "Tidal Wraith",
+    "Foundering Tidal",
+    "Sunken Tidal",
+    "Plundered Booty"
+   ],
+   "notes": "Plunder(X) fires 'after X Treasures have been played' and keeps counting. Plunder(1) units fire on every Treasure, and each fire is an 'ally's Plunder ability triggered' for the Booty Bill line. Units with '(N left!)' stop after N fires. Plunder reads 'after X Treasures have been played'. Cards that OPEN a Treasure resolve it at once; the community planner (arcanerushed) treats opened Treasures as advancing Plunder. That isn't printed on any card, so check it once in game. Baewatch Treasures (Treasure Map Dec version, Prohibited Rum Dec version, Radical Scavenger, Peeping Dynamax, Staycation Leviathan, Big Kahuna Titan, Tubular Turncoat) only advance the Plunder of Baewatch Pirates; Bodacious Booty is Tuck's only Baewatch Plunder unit. Yule Express, Triggered Demise and Rebounding Trinket are dealer spells, drawn only in Clan War prep runs and Gauntlet (not in standard runs)."
+  },
+  {
+   "trigger": "Treasure opened in combat",
+   "enablers": [
+    "Staycation Leviathan",
+    "Chortling Buccaneer",
+    "Casual Ezra",
+    "Ferocious Leviathan",
+    "Hostile Leviathan",
+    "Leviathan",
+    "Big Kahuna Titan",
+    "Tsunami Titan",
+    "Tubular Turncoat",
+    "Peeping Dynamax"
+   ],
+   "payoffs": [
+    "Sun-Kissed Seraphine",
+    "Bodacious Booty",
+    "Midas-Touched Booty",
+    "Avaricious Booty",
+    "Blasting Booty",
+    "Zahara Quickshot",
+    "Zahara Soakshot"
+   ],
+   "notes": "Sun-Kissed counts only Treasures opened IN COMBAT. The Booty/Quickshot counters read 'Treasure(s) you opened this game'; opener cards (Open a Treasure) certainly count, but whether a Treasure played from hand counts as 'opened' is not printed. Zahara Soakshot counts gets AND opens in combat. Midas-Touched Booty is a payoff only (it opens nothing)."
+  },
+  {
+   "trigger": "Baewatch Treasure",
+   "enablers": [
+    "Staycation Leviathan",
+    "Big Kahuna Titan",
+    "Tubular Turncoat",
+    "Peeping Dynamax",
+    "Radical Scavenger",
+    "Treasure Map",
+    "Prohibited Rum"
+   ],
+   "payoffs": [
+    "Bodacious Booty",
+    "Sun-Kissed Seraphine",
+    "Admiral Booty Bill"
+   ],
+   "notes": "Baewatch Treasures 'can be claimed by Baewatch Pirates only to enhance their Plunder'. Of Tuck's Plunder units only Bodacious Booty is a Baewatch Pirate, so it is the guaranteed Plunder partner for Baewatch sources."
+  },
+  {
+   "trigger": "Bounty placed",
+   "enablers": [
+    "Buccaneer",
+    "Barnacle Buccaneer",
+    "Brineblade Buccaneer",
+    "Scalawag Buccaneer",
+    "Bounty Board",
+    "Marooned Bounty Board",
+    "Black-Mark Bounty Board",
+    "Cursed Bounty Board",
+    "Bounty Hunter",
+    "Bloodhound Bounty Hunter",
+    "Intimidating Bounty Hunter",
+    "Ruthless Bounty Hunter",
+    "Seeker Lockbeak",
+    "Cthul-Boo Leviathan",
+    "Cutlass Crowe",
+    "Restless Tax Collector",
+    "Whirlwind Nedd"
+   ],
+   "payoffs": [
+    "Ezra",
+    "Blindside Ezra",
+    "Ezra One-Eye",
+    "Ezra Dead-Eye",
+    "Zahara Trueshot",
+    "Booty Hunter"
+   ],
+   "notes": "'When a Bounty is set/placed' payoffs fire on placement, not on kill. Restless Tax Collector / Whirlwind Nedd only mark enemies through a Bounty Hunter version (damage → Bounty)."
+  },
+  {
+   "trigger": "Bountied enemy dies",
+   "enablers": [
+    "Scalawag Buccaneer",
+    "Zahara",
+    "Zahara Niceshot",
+    "Zahara Deadshot"
+   ],
+   "payoffs": [
+    "Lookout Dynamax",
+    "Commodore Booty Bill",
+    "Tubular Turncoat"
+   ],
+   "notes": "Bounty: 'This unit drops a Treasure upon death.' The drop is a Treasure gained in combat: it goes to your hand, or is opened at once with Tubular Turncoat."
+  },
+  {
+   "trigger": "Sell / Mutiny (Pirate sold)",
+   "enablers": [
+    "Blacklisted Bounty Board",
+    "Tidal Flash-Sale",
+    "Tidal Soul-Seller",
+    "Pumpkin-Slasher Ezra",
+    "Cunning Deckhand Wrangler",
+    "Lunging Leviathan",
+    "Scavenger",
+    "Tidal Scavenger",
+    "Deep-Sea Scavenger",
+    "Abyssal Scavenger",
+    "Turncoat",
+    "Turncoat Corsair",
+    "Jeweler Turncoat",
+    "Tidal Harbinger",
+    "Arbiter Seraphine"
+   ],
+   "payoffs": [
+    "Lockbeak",
+    "Squawking Lockbeak",
+    "Savvy Lockbeak",
+    "Lily-Livered Lockbeak",
+    "Turncoat Smuggler",
+    "Jeweler Turncoat",
+    "Sugar-Blast Bounty Hunter",
+    "Gummy-Gunner Bounty Hunter",
+    "Ghost's Fiddler Hook",
+    "Candy-Cache Titan",
+    "Sugar-Free Titan",
+    "Pie-rates Booty",
+    "Sweet-Treat Booty",
+    "Broker Booty Bill",
+    "Cthul-Boo Leviathan",
+    "Frost Purse",
+    "Hell's Bells",
+    "High Guardian Liora",
+    "Kalysse"
+   ],
+   "notes": "Mutiny(X) fires 'after X Pirates have been sold'. Lockbeaks, Smuggler and Cthul-Boo count Pirates only; Hell's Bells and the dealer spell Frost Purse (Clan War prep runs and Gauntlet only) count any unit."
+  },
+  {
+   "trigger": "Play",
+   "enablers": [
+    "Captain Slow",
+    "Rebounding Trinket",
+    "Triggered Squire",
+    "Prodigal Son"
+   ],
+   "payoffs": [
+    "Hoarding Scavenger",
+    "Deep-Sea Scavenger",
+    "Abyssal Scavenger",
+    "Radical Scavenger",
+    "Lavish Turncoat",
+    "Lunging Leviathan",
+    "Surging Titan",
+    "Broker Booty Bill",
+    "Gwendolyn"
+   ],
+   "notes": "Play fires when the card is played from hand. Returned or re-bought copies fire again. Rebounding Trinket is a dealer spell, drawn only in Clan War prep runs and Gauntlet (not in standard runs)."
+  },
+  {
+   "trigger": "Kickstart",
+   "enablers": [
+    "Cool Boots",
+    "Temporal Catalyst",
+    "Twofold Pilot",
+    "Mining Keepsake",
+    "Vengeful Shakka"
+   ],
+   "payoffs": [
+    "Staycation Leviathan",
+    "Chortling Buccaneer",
+    "Ferocious Leviathan",
+    "Hostile Leviathan",
+    "Marooned Bounty Board",
+    "Seeker Lockbeak",
+    "Opportunistic Deckhand Wrangler",
+    "Midas-Touched Booty",
+    "Blasting Booty",
+    "Zahara Quickshot",
+    "Cthul-Boo Leviathan",
+    "Gideon",
+    "Cutlass Crowe",
+    "Restless Tax Collector",
+    "Bonnie \"Maid\" Riley"
+   ],
+   "notes": "Kickstart = 'Something happens at the start of Combat.' The order Kickstarts resolve in is not printed or community-confirmed (attacks go in slot order 1 to 6, so slot order is the likely rule); check it in game before relying on 'first Kickstart'. Mining Keepsake (Tuck's Dec T5 offer, level 7, filed under Barmund in the data) repeats the first Kickstart each combat once you have triggered 8 Kickstarts. Twofold Pilot doubles a front-row Pirate's combat trigger once (twice golden). Cool Boots and Temporal Catalyst are dealer spells, drawn only in Clan War prep runs and Gauntlet (not in standard runs)."
+  },
+  {
+   "trigger": "Attack",
+   "enablers": [
+    "Foundering Tidal",
+    "Sunken Tidal",
+    "Oaken Edge",
+    "Blade of Fury",
+    "Bonnie \"Maid\" Riley",
+    "Twofold Pilot"
+   ],
+   "payoffs": [
+    "Barnacle Buccaneer",
+    "Brineblade Buccaneer",
+    "Scalawag Buccaneer",
+    "Casual Ezra",
+    "Sea Titan",
+    "Maelstrom Titan",
+    "Seismic Titan",
+    "Avaricious Booty",
+    "Midas-Touched Booty",
+    "Zahara",
+    "Zahara Niceshot",
+    "Zahara Deadshot",
+    "Big Kahuna Titan",
+    "Filibuster Marco"
+   ],
+   "notes": "Attack fires 'the moment before this unit attacks'. Multistrike = two attacks = two triggers. Big Kahuna Titan triggers on ANY Pirate attack. Oaken Edge and Blade of Fury are dealer spells, drawn only in Clan War prep runs and Gauntlet (not in standard runs)."
+  },
+  {
+   "trigger": "Death",
+   "enablers": [
+    "Double-Trouble Bjorn",
+    "Booker Bjorn",
+    "Triggered Demise",
+    "Cursed Bounty Board"
+   ],
+   "payoffs": [
+    "Buccaneer",
+    "Bounty Board",
+    "Black-Mark Bounty Board",
+    "Cursed Bounty Board",
+    "Cunning Deckhand Wrangler",
+    "Intimidating Bounty Hunter",
+    "Ruthless Bounty Hunter",
+    "Peeping Dynamax",
+    "Radical Scavenger",
+    "Leviathan",
+    "Hostile Leviathan",
+    "Ferocious Leviathan",
+    "Zahara Deadshot"
+   ],
+   "notes": "Taunt units (Cursed Bounty Board, Ruthless Bounty Hunter) die early, so their Deaths come first. The dealer spell Triggered Demise (Clan War prep runs and Gauntlet only) fires a Death in the shop without losing the unit."
+  },
+  {
+   "trigger": "Hurt",
+   "enablers": [
+    "Plunderer's Lens"
+   ],
+   "payoffs": [
+    "Underhanded Bounty Hunter"
+   ],
+   "notes": "Hurt: 'when this unit takes damage (even if the unit dies)'. Every hit = 1 Treasure + 3 DMG."
+  },
+  {
+   "trigger": "Start Turn",
+   "enablers": [
+    "Evergleam"
+   ],
+   "payoffs": [
+    "Lavish Turncoat",
+    "Commodore Booty Bill",
+    "Treasure Map",
+    "Unyielding Helmet",
+    "Calvin Rustburn",
+    "Blog the Hunter"
+   ],
+   "notes": "Lavish Turncoat repeats per Golden ally. Commodore copies a Bountied enemy killed last combat. Evergleam and Unyielding Helmet are dealer spells, drawn only in Clan War prep runs and Gauntlet (not in standard runs)."
+  },
+  {
+   "trigger": "End Turn",
+   "enablers": [
+    "Forbidden Map"
+   ],
+   "payoffs": [
+    "Lucky Penny",
+    "Blessed Penny",
+    "Uncanny Penny",
+    "Venture Penny",
+    "Seraphine",
+    "Seraphine the Fair",
+    "Seraphine the Generous",
+    "Frostgild",
+    "Frostflame Warden",
+    "Slicey Mikey",
+    "Sovereign Shakka"
+   ],
+   "notes": "Forbidden Map (not in a 2026 rotation) makes End Turn abilities trigger an extra time."
+  },
+  {
+   "trigger": "Coins gained / spent",
+   "enablers": [
+    "Carp Diem",
+    "Maxed-Out Carp Diem",
+    "Menacing Carp Diem",
+    "Turncoat",
+    "Turncoat Corsair",
+    "Jeweler Turncoat",
+    "Cthul-Boo Leviathan",
+    "Headhunter's Medal",
+    "Hodler's Fallacy",
+    "Unyielding Helmet",
+    "Frost Purse",
+    "Fisherman John",
+    "Unity Unleashed"
+   ],
+   "payoffs": [
+    "Prodigal Penny",
+    "Covetous Leviathan",
+    "Seraphine",
+    "Seraphine the Fair",
+    "Seraphine the Generous",
+    "Surging Titan",
+    "Frostflame Warden"
+   ],
+   "notes": "Prodigal Penny fires per gain event. Seraphine/Surging count Coins SPENT this turn, so play them after buying. Hodler's Fallacy, Unyielding Helmet and Frost Purse are dealer spells, drawn only in Clan War prep runs and Gauntlet (not in standard runs)."
+  },
+  {
+   "trigger": "Golden ally",
+   "enablers": [
+    "Plundered Booty",
+    "Lieutenant Sam",
+    "First Mate Julian",
+    "Anvil of Fates",
+    "Castigating Noble",
+    "Jabbing Noble"
+   ],
+   "payoffs": [
+    "Lavish Turncoat",
+    "Venture Penny",
+    "Seeker Lockbeak",
+    "Frostgild",
+    "Fisherman John",
+    "Filibuster Marco"
+   ],
+   "notes": "Golden units also give a Discover of shop tier +1 when deployed from hand; a unit turned Golden on the board (Castigating Noble, Plundered Booty, or the dealer spell Anvil of Fates in Clan War prep runs and Gauntlet) is not 'deployed', so do not count on that Discover. Fisherman John pays only when you PLAY a Golden from hand. You play one hero per run (the run offers heroes from its 3 drawn dealers), so other heroes named here are alternatives for the same seat, not partners."
+  },
+  {
+   "trigger": "Bloodthirst",
+   "enablers": [
+    "Restless Tax Collector"
+   ],
+   "payoffs": [
+    "Cthul-Boo Leviathan"
+   ],
+   "notes": "Bloodthirst(2): 'Gain 1 Coin next turn' after 2 enemies die in combat (golden: Bloodthirst(1))."
+  }
+ ],
+ "combos": [
+  {
+   "id": "admiral-plunder-chain",
+   "name": "Admiral's Plunder Chain",
+   "category": "engine",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Admiral Booty Bill",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Bodacious Booty",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Astute Dynamax",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Seraphine Bloodwind",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Muscular Sinbad",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Marauding Pilot",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Lunging Leviathan",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Hoarding Scavenger",
+     "role": "economy"
+    },
+    {
+     "type": "keyword",
+     "name": "Plunder (X)",
+     "role": "trigger"
+    },
+    {
+     "type": "keyword",
+     "name": "Treasure",
+     "role": "fuel"
+    }
+   ],
+   "howItWorks": [
+    "Admiral Booty Bill: 'Ongoing: When an ally's Plunder ability is triggered, give your units +3/+3 permanently.' It counts each ally's trigger separately.",
+    "Plunder(1) units fire on every Treasure played: Muscular Sinbad 'Plunder(1): Gain +2/+1 until next turn', Astute Dynamax 'Plunder(1): Give units in my row +3/+3', Bodacious Booty 'Plunder(1): Gain +3/+3 permanently', Seraphine Bloodwind 'Plunder(1): Give a random Pirate in the front row +3/+3 permanently'. They sit in 4 different slots (Sinbad, Dynamax, Booty, Seraphine), so all four can be on board together.",
+    "One Treasure gives 4 Plunder triggers, so Bill adds 4 x +3/+3 = +12/+12 to every unit you have, on top of each unit's own reward.",
+    "Marauding Pilot 'Plunder(2): Give your units +3/+3 permanently' fires on every 2nd Treasure. That is +3/+3 from the Pilot and another +3/+3 from Bill.",
+    "Fuel: Hoarding Scavenger 'Play: Get 2 Treasures' (T1). Lunging Leviathan 'Play: Get 3 Treasures. Sell: Get 3 Treasures': buy it, play it, play the 3 Treasures, sell it, play 3 more. That's 6 Treasures for 3 Coins minus the 1 Coin back from the sale.",
+    "Play every Treasure the turn you get it: Plunder counts Treasures PLAYED, and the hand only holds 6 cards."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "assemble T1-T3 (Muscular Sinbad, Astute Dynamax), Marauding Pilot at T4, lock in with Bill at T5 (about turns 8-10)",
+    "stage": "late Group Stage and all of the Final Stage"
+   },
+   "positioning": "Top row = slots 1-3 (front), bottom = 4-6 (back); shielding is per column (1 covers 4, 2 covers 5, 3 covers 6). Put Bill (4/7) in the back row behind a sturdy front unit that does NOT have Taunt. Taunt units draw hits and die first, which opens their column. Put Astute Dynamax in the row with the most bodies. Bloodwind only buffs front-row Pirates, so keep 2-3 Pirates in front.",
+   "payoff": "Per Treasure played: +12/+12 to EVERY unit from Bill (4 Plunder(1) allies), +3/+3 Bodacious, +3/+3 to Astute's row, +3/+3 to a front Pirate, plus every 2nd Treasure +6/+6 to all units (Pilot + Bill). One Lunging Leviathan buy-play-sell (6 Treasures) is about +72/+72 to every unit from Bill alone.",
+   "counters": [
+    "Flying units aim at the back row and can kill Bill. Ranged+Flying also reaches it. Taunt still comes first, so a back-row Taunt helps.",
+    "Fast boards that win before T5. The chain is weak until Bill lands.",
+    "Hand overflow destroys extra Treasures, so play them as you get them."
+   ],
+   "notes": "Golden Admiral Booty Bill doubles the payout to +6/+6 per trigger. Golden Astute Dynamax changes to 'Plunder(1): Give your units +6/+6'. Budget: Booty Bill (Rare) only grows itself +3/+3 per trigger; Captain Booty Bill (Epic) buffs only its row. Plunder reads 'after X Treasures have been played'. Cards that OPEN a Treasure resolve it at once; the community planner (arcanerushed) treats opened Treasures as advancing Plunder. That isn't printed on any card, so check it once in game."
+  },
+  {
+   "id": "baewatch-kickstart-bomb",
+   "name": "Baewatch Beach Bomb",
+   "category": "engine",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Staycation Leviathan",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Sun-Kissed Seraphine",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Bodacious Booty",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Admiral Booty Bill",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Big Kahuna Titan",
+     "role": "enabler"
+    },
+    {
+     "type": "keyword",
+     "name": "Baewatch Treasure",
+     "role": "fuel"
+    },
+    {
+     "type": "keyword",
+     "name": "Kickstart",
+     "role": "trigger"
+    }
+   ],
+   "howItWorks": [
+    "Staycation Leviathan: 'Kickstart: Open 4 Baewatch Treasures.' (golden: 8).",
+    "Sun-Kissed Seraphine: 'Ongoing: When you open a Treasure in combat give your units +4/+4 permanently.' 4 opens = +16/+16 to every unit, permanently.",
+    "Bodacious Booty is a Baewatch Pirate, so it can claim Baewatch Treasures for its 'Plunder(1): Gain +3/+3 permanently'. That's 4 triggers.",
+    "Each Bodacious trigger also sets off Admiral Booty Bill ('When an ally's Plunder ability is triggered, give your units +3/+3 permanently'): +12/+12 more to every unit.",
+    "Big Kahuna Titan adds 'Ongoing: When a Pirate attacks, open a Baewatch Treasure. (5 left!)'. Each attack is another +4/+4 (Sun-Kissed) and +3/+3 (Bill via Bodacious)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8-11 (all four are T5 except Big Kahuna Titan, T4)",
+    "stage": "Final Stage closer"
+   },
+   "positioning": "Top row = slots 1-3 (front), bottom = 4-6 (back); shielding is per column (1 covers 4, 2 covers 5, 3 covers 6). Put Staycation in a front slot (slot 1) so Twofold Pilot's 'front row' clause applies and so it is the most likely first Kickstart for Mining Keepsake. The order Kickstarts resolve in is not printed or community-confirmed (attacks go in slot order 1 to 6, so slot order is the likely rule); check it in game before relying on 'first Kickstart'. Sun-Kissed (7/9) and Bill go in back slots, not behind the Taunt column. Bodacious can stand in front: it grows +3/+3 per Baewatch Treasure.",
+   "payoff": "Every combat at Kickstart: +16/+16 (Sun-Kissed) + 12/+12 (Bill) = +28/+28 permanently to every unit, +12/+12 more on Bodacious. Golden Staycation doubles this to +56/+56. Each Big Kahuna attack-open adds +7/+7 to every unit.",
+   "counters": [
+    "Back-row reach (Flying, Ranged+Flying) on Sun-Kissed or Bill before the bonus stacks across rounds.",
+    "Teams that kill units outright on Kickstart. The buffs land at Kickstart, so they are usually up before the first attack."
+   ],
+   "notes": "Baewatch Treasures 'can be claimed by Baewatch Pirates only to enhance their Plunder'. Of Tuck's Plunder units only Bodacious Booty is a Baewatch Pirate, so it is the guaranteed Plunder partner for Baewatch sources. Sun-Kissed's +4/+4 counts ANY Treasure opened in combat, Baewatch included. Four T5 Legendaries: the cheapest working core is Staycation + Sun-Kissed. Hostile Leviathan (Epic, 'Kickstart and Death: Open 1 Treasure') is the budget opener."
+  },
+  {
+   "id": "bounty-blanket",
+   "name": "Bounty Blanket",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Bloodhound Bounty Hunter",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Zahara Trueshot",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Ezra Dead-Eye",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Booty Hunter",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Lookout Dynamax",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Cursed Bounty Board",
+     "role": "enabler"
+    },
+    {
+     "type": "keyword",
+     "name": "Bounty",
+     "role": "trigger"
+    }
+   ],
+   "howItWorks": [
+    "Bloodhound Bounty Hunter: 'Ongoing: The first time any enemy takes damage, set a Bounty on it and give me +3 DMG permanently.'",
+    "Zahara Trueshot: 'When a Bounty is placed on an enemy, give an ally Pirate a random keyword and give your units +2/+2 permanently.'",
+    "Ezra Dead-Eye: 'When a Bounty is set on an enemy, I gain +4/+1 permanently.' Booty Hunter: 'When a Bounty is placed on an enemy, give your Pirates +1/+1 until next turn and improve this by +1/+1 permanently' - the buff it hands out grows by +1/+1 with every Bounty (1st Bounty +1/+1, 2nd +2/+2, 3rd +3/+3 ...), and the growth carries over to later combats.",
+    "Cursed Bounty Board (Taunt) dies early: 'Death: Set a Bounty on 2 random enemies'. That's 2 more triggers for every payoff.",
+    "Bountied enemies 'drop a Treasure upon death' (Bounty keyword). Lookout Dynamax gives the killer +3/+3 permanently, and the dropped Treasures feed Plunder next shop phase."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Ezra Dead-Eye + Cursed Bounty Board from T2 (turns 3-4), Bloodhound/Lookout at T3 (turns 5-6), complete with Trueshot/Booty Hunter at T5 (turns 8-10)",
+    "stage": "mid Group Stage onward"
+   },
+   "positioning": "Top row = slots 1-3 (front), bottom = 4-6 (back); shielding is per column (1 covers 4, 2 covers 5, 3 covers 6). Cursed Bounty Board front (Taunt soak, wants to die). Ezra Dead-Eye (2/4) and Trueshot (9/6) in back slots behind non-Taunt fronts. Bloodhound (2/6) can tank in front.",
+   "payoff": "Per Bounty placed: +2/+2 to all your units (Trueshot), +4/+1 on Ezra Dead-Eye, and a growing temporary Pirate buff from Booty Hunter (6 Bounties in one fight = +1+2+3+4+5+6 = +21/+21 to every Pirate for that combat if the improvement applies at once). If Bloodhound marks all 6 enemies, Trueshot alone gives +12/+12 to every unit per combat.",
+   "counters": [
+    "Barrier and Revive delay the deaths that drop Treasures.",
+    "Few enemy bodies (one huge carry) means few Bounties. This engine scales with the enemy's board width."
+   ],
+   "notes": "Wording caveat: 'The first time any enemy takes damage' can be read as once per enemy (marks the whole board) or once per combat (one Bounty). Payoff counts above assume the per-enemy reading. Under the stricter reading, Cursed/Black-Mark Bounty Board and Ruthless Bounty Hunter carry the engine. Bounty Hunter (Common) has NO golden text in the data, so take Bloodhound (Rare)."
+  },
+  {
+   "id": "mutiny-market",
+   "name": "Mutiny Market Sell Churn",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Lily-Livered Lockbeak",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Pumpkin-Slasher Ezra",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Blacklisted Bounty Board",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Tidal Flash-Sale",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Sugar-Blast Bounty Hunter",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Turncoat Smuggler",
+     "role": "payoff"
+    },
+    {
+     "type": "keyword",
+     "name": "Mutiny (X)",
+     "role": "trigger"
+    },
+    {
+     "type": "keyword",
+     "name": "Sell",
+     "role": "trigger"
+    }
+   ],
+   "howItWorks": [
+    "Lily-Livered Lockbeak: 'Ongoing: When you sell a Pirate, give allies +3/+2.'",
+    "Pirate generators replace what you sell: Blacklisted Bounty Board 'Sell: Get a Pirate', Tidal Flash-Sale 'Sell: Get 2 Pirates and split half my DMG across units on your board', Pumpkin-Slasher Ezra 'Mutiny(2): Get a Pirate. (2 left!)'.",
+    "Every generated Pirate can be played and sold again for 1 Coin. Each sale is another Lockbeak trigger and another Mutiny tick.",
+    "Sugar-Blast Bounty Hunter 'Mutiny(2): Give your units +4/+4 and open 1 Treasure. (3 left!)'. Turncoat Smuggler 'When you sell a Pirate, get a Treasure. (4 left!)' turns the sales into Plunder fuel.",
+    "Selling Tidal Flash-Sale gives 2 Pirates, so 3 sales in a row (Flash-Sale + the 2 Pirates) = 3 x +3/+2 to all allies."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "online at T3 (Lockbeak, Sugar-Blast), peaks at T4 with Tidal Flash-Sale / Turncoat Smuggler",
+    "stage": "Group Stage tempo"
+   },
+   "positioning": "Top row = slots 1-3 (front), bottom = 4-6 (back); shielding is per column (1 covers 4, 2 covers 5, 3 covers 6). Lockbeak (5/3) is fragile, so keep it in the back. Sold units never fight, so the board only needs to hold the carries that collect the buffs.",
+   "payoff": "Per Pirate sold: +3/+2 to all allies (Lily-Livered). Every 2nd sale: +4/+4 to your units and a Treasure opened (Sugar-Blast, 3 times). The first 4 sales also give 4 Treasures (Smuggler).",
+   "counters": [
+    "Coin-starved turns: each sale returns only 1 Coin.",
+    "Generated Pirates are random, so the sales can't be steered toward a specific Pirate. (Official: sold units go back to the shop pool, which holds 6 copies of each unit.)"
+   ],
+   "notes": "Lockbeak versions: Savvy (Epic) gives only Pirates +2/+2, Squawking (Rare) gives 3 Pirates +2/+2. Lily-Livered also buffs Neutrals. The Pirate-sold count also powers Broker Booty Bill, Pie-rates Booty and Cthul-Boo Leviathan. Golden Lily-Livered = +6/+4 per sale."
+  },
+  {
+   "id": "combat-treasure-stream",
+   "name": "Tubular Riptide",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Tubular Turncoat",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Sun-Kissed Seraphine",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Underhanded Bounty Hunter",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Peeping Dynamax",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Cursed Bounty Board",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Bodacious Booty",
+     "role": "payoff"
+    },
+    {
+     "type": "keyword",
+     "name": "Bounty",
+     "role": "fuel"
+    }
+   ],
+   "howItWorks": [
+    "Tubular Turncoat: 'Ongoing: When you get a Treasure in combat, replace it with a Baewatch Treasure and open it.' Every Treasure gained in combat is opened on the spot and never fills your hand.",
+    "Sources of Treasures in combat: Bountied enemies dying ('drops a Treasure upon death'), Peeping Dynamax 'Death: Get 2 Baewatch Treasures', and ONE Bounty Hunter version - Underhanded 'Hurt: Get a Treasure and give me +3 DMG permanently' (every hit) OR Ruthless/Intimidating 'Death: Get a Treasure'. All Bounty Hunter versions share one slot, so you equip only one.",
+    "Each opened Treasure triggers Sun-Kissed Seraphine (+4/+4 to your units permanently) and Bodacious Booty's Plunder(1) (it is a Baewatch Pirate)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tubular at T4 (turns 6-8), complete when Sun-Kissed lands at T5 (turns 8-10)",
+    "stage": "Final Stage"
+   },
+   "positioning": "Top row = slots 1-3 (front), bottom = 4-6 (back); shielding is per column (1 covers 4, 2 covers 5, 3 covers 6). Underhanded Bounty Hunter (2/6) front and centre (slot 2) to take hits. Cursed Bounty Board (Taunt) in another front slot so its Bounties land early. Sun-Kissed and Tubular in the back.",
+   "payoff": "+4/+4 to every unit per Treasure gained in combat. A fight with 3 hits on Underhanded and 3 Bountied kills = +24/+24 to every unit, permanently.",
+   "counters": [
+    "Stealth/Barrier teams that avoid trading hits early.",
+    "Losing Tubular (6/4) early ends the conversion."
+   ],
+   "notes": "Without Tubular, Treasures gained in combat go to your hand (6-card limit) and are played next turn for Plunder. Still good, just not Sun-Kissed. Golden Tubular opens a Golden Baewatch Treasure instead. Whether Tubular also re-opens Peeping Dynamax's Baewatch Treasures (they are already Baewatch) is not printed; Peeping opens them itself only when your hand is full."
+  },
+  {
+   "id": "treasure-counter-scaling",
+   "name": "Treasure Ledger",
+   "category": "engine",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Midas-Touched Booty",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Zahara Quickshot",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Chortling Buccaneer",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Ferocious Leviathan",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Lavish Turncoat",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Casual Ezra",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Midas-Touched Booty: 'Kickstart and Attack: Gain +3/+3 for each Treasure you opened this game.' The count never resets, so it grows every fight.",
+    "Zahara Quickshot: 'Kickstart: Deal 2 DMG for every Treasure opened this game to a random enemy.'",
+    "Openers raise the game-long counter: Chortling Buccaneer 'Kickstart: Open a Treasure', Ferocious Leviathan 'Kickstart and Death: Open 2 Treasures', Casual Ezra 'Attack: Open a Treasure', Lavish Turncoat 'Start Turn and Play: Open a Treasure'."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "start counting from T1 with Chortling; cash in from turn 9+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Top row = slots 1-3 (front), bottom = 4-6 (back); shielding is per column (1 covers 4, 2 covers 5, 3 covers 6). Kickstarts fire in slot order 1->6: openers (Chortling, Ferocious) in lower slot numbers than Midas/Quickshot so this combat's opens are counted first.",
+   "payoff": "With 20 Treasures opened: Midas gains +60/+60 at Kickstart AND on each attack. Quickshot hits one enemy for 40.",
+   "counters": [
+    "Only one big body. Damage-split or Taunt walls blunt it."
+   ],
+   "notes": "The counters read 'Treasure(s) you opened this game'. Opener cards (Chortling, Ferocious, Casual Ezra, Lavish Turncoat) definitely raise it; whether Treasures played from hand also count is not printed, so build around openers. Chortling, Casual Ezra, Lavish, Ferocious, Midas and Quickshot are 6 different slots. Budget: Avaricious Booty (Epic, Attack only, +2/+2 per Treasure), Blasting Booty (Rare, Kickstart only)."
+  },
+  {
+   "id": "bill-bodacious",
+   "name": "Bill & Bodacious",
+   "category": "pair",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Admiral Booty Bill",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Bodacious Booty",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Bodacious Booty 'Plunder(1): Gain +3/+3 permanently' fires on every Treasure, and every Baewatch Treasure too (it is a Baewatch Pirate).",
+    "Each fire is 'an ally's Plunder ability triggered' for Admiral Booty Bill: +3/+3 to all your units.",
+    "Bodacious also copies Treasure effects: 'When a different Ally receives a Treasure Effect I also gain it.'"
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Both T5. Bodacious can go front (it grows fastest); Bill back, not behind a Taunt column.",
+   "payoff": "Per Treasure: +3/+3 to every unit and +6/+6 on Bodacious, and Bodacious also copies the Treasure's own effect when it lands on another ally.",
+   "counters": [
+    "Back-row reach on Bill."
+   ],
+   "notes": "This is the one Plunder pair that is safe with Baewatch-only sources (Treasure Map Dec version, Prohibited Rum, Radical Scavenger)."
+  },
+  {
+   "id": "golden-astute-bill",
+   "name": "Golden Lookout Deck",
+   "category": "pair",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Astute Dynamax",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Admiral Booty Bill",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Golden Astute Dynamax: 'Plunder(1): Give your units +6/+6.' The golden version upgrades the row buff to the whole board.",
+    "Its trigger also counts for Admiral Booty Bill (+3/+3 to your units).",
+    "Astute is T3, so you can triple it by turn 6-7 and it is already pumping your board before Bill arrives."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "golden Astute at T3 (turns 6-8) already pays +6/+6 per Treasure; Bill adds +3/+3 per trigger from T5",
+    "stage": "mid Group Stage onward"
+   },
+   "positioning": "Non-golden Astute: place in the row you want buffed ('units in my row +3/+3'). Golden: anywhere safe.",
+   "payoff": "Per Treasure: +9/+9 to every unit (6 from golden Astute + 3 from Bill).",
+   "counters": [
+    "Slow if Astute Dynamax copies don't show up. The shop pool holds 6 copies of each unit; whether other players in your lobby buy from the same pool is unconfirmed."
+   ],
+   "notes": "Before golden, Astute is still the best Plunder(1) body for row buffs. Budget: Clever Dynamax 'Plunder(1): Give me and an ally +2/+2'."
+  },
+  {
+   "id": "lunging-bill",
+   "name": "Leviathan Flip",
+   "category": "pair",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Lunging Leviathan",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Admiral Booty Bill",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Lunging Leviathan: 'Play: Get 3 Treasures. Sell: Get 3 Treasures.'",
+    "Buy (3 Coins), play it, play the 3 Treasures, sell it (+1 Coin), play 3 more. That's 6 Treasures for 2 net Coins, and the board slot is freed again.",
+    "Each Treasure triggers every Plunder ally, and Bill pays +3/+3 per trigger."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "every turn after T5",
+    "stage": "Final Stage"
+   },
+   "positioning": "Lunging is never meant to stay on the board.",
+   "payoff": "With 3 Plunder(1) allies: 6 Treasures x 3 triggers x +3/+3 = +54/+54 to every unit for 2 Coins.",
+   "counters": [
+    "Hand space: keep 3 free hand slots before selling."
+   ],
+   "notes": "Golden Lunging gives 3 Golden Treasures on each side. Re-buying it is possible because sold units return to the pool. In Clan War prep runs and Gauntlet, the dealer spell Rebounding Trinket returns it to hand for another Play."
+  },
+  {
+   "id": "hoarding-plunder-early",
+   "name": "Early Hoard",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Hoarding Scavenger",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Muscular Sinbad",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Maxed-Out Carp Diem",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Hoarding Scavenger: 'Play: Get 2 Treasures.' (T1).",
+    "Muscular Sinbad 'Plunder(1): Gain +2/+1 until next turn' fires twice. Maxed-Out Carp Diem 'Plunder(2): Gain 1 Coin. (2 left!)' pays a Coin.",
+    "Sell the Scavenger afterwards for 1 Coin. It has done its job."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 2-4",
+    "stage": "early Group Stage"
+   },
+   "positioning": "Sinbad in front (its buff is a temporary attack boost).",
+   "payoff": "Turn 3: +4/+2 on Sinbad for this combat, 1 Coin back, and Plunder counters started for the midgame.",
+   "counters": [
+    "Weak to wide T2 boards; this is tempo, not a win condition."
+   ],
+   "notes": "Golden Hoarding Scavenger = 4 Treasures. Budget: Deep-Sea Scavenger (Play: 1 Treasure) or Abyssal Scavenger (also buffs on Sell)."
+  },
+  {
+   "id": "trueshot-ruthless",
+   "name": "Taunt Bait Bounties",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Ruthless Bounty Hunter",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Zahara Trueshot",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Ezra Dead-Eye",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Ruthless Bounty Hunter: 'Taunt. ... Ongoing: Before I am attacked, set a Bounty on my attacker.' Taunt forces enemies to attack it.",
+    "Each Bounty set fires Zahara Trueshot (+2/+2 to your units permanently and a keyword on a Pirate) and Ezra Dead-Eye (+4/+1 permanently).",
+    "When Ruthless dies: 'Death: Get a Treasure'."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Ruthless T3 with Ezra T2; Trueshot T5",
+    "stage": "Group Stage (Ezra) to Final (Trueshot)"
+   },
+   "positioning": "Ruthless (2/6) can stand in the back row. Taunt ignores column shielding, so it still pulls attacks while front units live longer.",
+   "payoff": "Per enemy attack into Ruthless: +2/+2 to all units and +4/+1 Ezra Dead-Eye.",
+   "counters": [
+    "Multistrike/Cleave enemies kill the 2/6 fast. Buff it with Bill first."
+   ],
+   "notes": "Unlike Bloodhound's wording, this one is unambiguous. Budget: Intimidating Bounty Hunter (Epic, same text without Taunt, so it triggers only when targeted)."
+  },
+  {
+   "id": "cursed-board-ezra",
+   "name": "Marked for Death",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Cursed Bounty Board",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Ezra Dead-Eye",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Cursed Bounty Board: 'Taunt. Death: Set a Bounty on 2 random enemies.' Taunt makes it die early.",
+    "Ezra Dead-Eye: 'When a Bounty is set on an enemy, I gain +4/+1 permanently.'",
+    "Both are T2. This is Tuck's earliest Bounty engine, and the marked enemies drop Treasures when killed."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 3-5",
+    "stage": "early Group Stage"
+   },
+   "positioning": "Board in front, any column. Ezra in back.",
+   "payoff": "+8/+2 permanent on Ezra per combat (golden Board: +16/+4), plus up to 2 Treasures.",
+   "counters": [
+    "Enemies that don't kill the Board (low attack, Frostbite) delay the Death trigger."
+   ],
+   "notes": "Black-Mark Bounty Board (Epic) has the same Death without Taunt. Budget Ezra: Ezra One-Eye (+2/+1 permanently)."
+  },
+  {
+   "id": "scalawag-niceshot",
+   "name": "Open Season",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Scalawag Buccaneer",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Zahara Niceshot",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Bloodhound Bounty Hunter",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Scalawag Buccaneer: 'Attack: Set a Bounty on my target. Ongoing: Your Pirates deal 4 extra damage with attacks to enemies with Bounty.'",
+    "Bloodhound Bounty Hunter marks enemies as they take damage.",
+    "Zahara Niceshot: 'Attack: Deal my DMG to all enemies with a Bounty.' Each Niceshot attack hits the whole marked board."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Scalawag slot 1 (attacks first, marks early). Niceshot (9/6) back row, buffed by Plunder payoffs.",
+   "payoff": "Niceshot's full DMG to every Bountied enemy per attack. With Multistrike from Sunken/Foundering Tidal, twice.",
+   "counters": [
+    "Barrier soaks the first hit of the area damage."
+   ],
+   "notes": "Niceshot replaces Trueshot (same Zahara slot). Golden Niceshot deals double DMG. Zahara Deadshot (Legendary) does it on Attack AND Death. Scalawag's +4 applies to 'attacks' only; Niceshot's 'Deal my DMG' is ability damage and gets no bonus from it."
+  },
+  {
+   "id": "tubular-sunkissed",
+   "name": "Riptide Pair",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Tubular Turncoat",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Sun-Kissed Seraphine",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Tubular Turncoat: any Treasure gained in combat is replaced with a Baewatch Treasure and opened.",
+    "Sun-Kissed Seraphine: each Treasure opened in combat gives your units +4/+4 permanently.",
+    "Bounty drops in combat stop filling your hand and become board-wide stats instead."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Both back row.",
+   "payoff": "+4/+4 to every unit per Bountied enemy killed (and per Hurt/Death Treasure source).",
+   "counters": [
+    "Needs a Bounty or Treasure-on-hit source to do anything."
+   ],
+   "notes": "Bring at least two in-combat Treasure sources (Cursed Bounty Board, Underhanded Bounty Hunter, Peeping Dynamax)."
+  },
+  {
+   "id": "underhanded-tubular",
+   "name": "Punching Bag Payday",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Underhanded Bounty Hunter",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Tubular Turncoat",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Underhanded Bounty Hunter: 'Hurt: Get a Treasure and give me +3 DMG permanently.' Hurt fires every time it takes damage, even if it dies.",
+    "Tubular opens each of those Treasures in combat. Without Tubular they go to your hand for next turn's Plunder."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6-9",
+    "stage": "Group Stage"
+   },
+   "positioning": "Underhanded (2/6) front. Pair it with a Taunt granter, e.g. Plunderer's Lens' spell ('Give an ally Taunt, Rage and +3/+3').",
+   "payoff": "1 Treasure and +3 DMG per hit taken. With Sun-Kissed, +4/+4 to all units per hit.",
+   "counters": [
+    "One-shot by a big attacker: Hurt fires once, then it's gone."
+   ],
+   "notes": "Golden = 2 Treasures and +6 DMG per hit."
+  },
+  {
+   "id": "ferocious-sunkissed",
+   "name": "Double Splash",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Ferocious Leviathan",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Sun-Kissed Seraphine",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Ferocious Leviathan: 'Kickstart and Death: Open 2 Treasures.'",
+    "Both triggers happen in combat, so Sun-Kissed gives +4/+4 per Treasure."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Ferocious (10/6) front: it wants to die eventually for the Death half.",
+   "payoff": "+8/+8 to every unit at Kickstart, +8/+8 more when it dies (golden: double).",
+   "counters": [
+    "Enemies that leave it alive deny the Death half."
+   ],
+   "notes": "Works with Plunder too: these are normal Treasures, so every Plunder unit counts them. Budget: Hostile Leviathan (open 1 + 1)."
+  },
+  {
+   "id": "twofold-staycation",
+   "name": "Twofold Tide",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Twofold Pilot",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Staycation Leviathan",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Twofold Pilot: 'When a Pirate ally in the front row triggers their ability in combat, it triggers twice. (1 left!)'.",
+    "Staycation Leviathan in a front slot: its Kickstart opens 4 Baewatch Treasures, then 4 more."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Staycation in slot 1 (front, first Kickstart). Twofold anywhere.",
+   "payoff": "8 Baewatch Treasures opened at Kickstart: +32/+32 to all units with Sun-Kissed, 8 Bodacious triggers for Bill.",
+   "counters": [
+    "The '(1 left!)' counter limits it; the card does not say whether it refills each combat. Make sure the first front-row combat trigger is the one you want doubled."
+   ],
+   "notes": "Golden Twofold has 2 uses. Alternative target: Chortling Buccaneer (Kickstart: Open a Treasure)."
+  },
+  {
+   "id": "cthulboo-trueshot",
+   "name": "Sold Souls, Marked Foes",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Cthul-Boo Leviathan",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Zahara Trueshot",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Blacklisted Bounty Board",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Cthul-Boo Leviathan: 'Kickstart: Give Bounty to 2 enemies, repeat for every Pirate you sold this turn.'",
+    "Sell Pirates in the shop phase (Blacklisted Bounty Board even replaces itself: 'Sell: Get a Pirate'). Each sale adds another 2 Bounties at the next Kickstart.",
+    "Each Bounty placed fires Zahara Trueshot: +2/+2 to your units permanently and a random keyword on a Pirate."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Cthul-Boo (10/6) front. Trueshot back.",
+   "payoff": "Sold 3 Pirates: 2 x (1+3) = 8 Bounty placements = +16/+16 to every unit and 8 keywords handed out.",
+   "counters": [
+    "Bounties may land on the same enemy repeatedly. Trueshot still fires per placement as worded ('When a Bounty is placed')."
+   ],
+   "notes": "Bloodthirst(2): Gain 1 Coin next turn. Golden lowers it to Bloodthirst(1). Kickstart happens in combat, so 'this turn' is read as the recruit turn just before the fight; if it only counted sales during combat it would always be 0 repeats (2 Bounties). Test it once."
+  },
+  {
+   "id": "lockbeak-pumpkin",
+   "name": "Pumpkin Patch Mutiny",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Lily-Livered Lockbeak",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Pumpkin-Slasher Ezra",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Pumpkin-Slasher Ezra 'Mutiny(2): Get a Pirate. (2 left!)'. Every 2 Pirates sold gives a replacement.",
+    "Lily-Livered Lockbeak: each Pirate sold gives allies +3/+2."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5-7",
+    "stage": "Group Stage"
+   },
+   "positioning": "Both back.",
+   "payoff": "2 sales = +6/+4 to all allies and a free Pirate (which is itself the next sale).",
+   "counters": [
+    "Low Coin turns."
+   ],
+   "notes": "Golden Pumpkin-Slasher has 3 uses."
+  },
+  {
+   "id": "broker-sold-count",
+   "name": "Fence the Goods",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Broker Booty Bill",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Blacklisted Bounty Board",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Tidal Flash-Sale",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Broker Booty Bill: 'Play: Give Pirates in the Shop +5/+3 until next turn for every Pirate you have sold this game.'",
+    "Every sale all game raises the multiplier. Blacklisted and Flash-Sale sales replace themselves with Pirates you can sell again.",
+    "Buy the buffed shop Pirates for this fight."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 9+, after 10+ Pirates sold",
+    "stage": "Final Stage"
+   },
+   "positioning": "N/A (shop effect).",
+   "payoff": "After 12 Pirates sold: +60/+36 on each Pirate in the shop until next turn.",
+   "counters": [
+    "Temporary: 'until next turn'. Treat it as a burst for the next combat, not permanent scaling."
+   ],
+   "notes": "Replaces Admiral Booty Bill (same slot). Pie-rates Booty ('Mutiny(3): Give Pirates in the Shop +3/+3 until next turn for every Pirate you have sold this game') is the Booty-slot version that keeps Bill; it also buffs only Pirates in the Shop."
+  },
+  {
+   "id": "surging-generous-spend",
+   "name": "Big Spender",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Seraphine the Generous",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Surging Titan",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Maxed-Out Carp Diem",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Seraphine the Generous: 'End Turn: Give 3 ally Pirates +2/+2 for each Coin you have spent this turn.'",
+    "Surging Titan: 'Play: Give a random ally Pirate +1/+1 for each Coin you have spent this turn.' Play it last in the turn.",
+    "Extra Coins (Carp Diem, Turncoat sells, Headhunter's Medal) mean more spent."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Generous (7/9) back.",
+   "payoff": "10 Coins spent: +20/+20 on 3 Pirates (Generous) and +10/+10 (Surging when played last).",
+   "counters": [
+    "Pirate-only: neutrals get nothing."
+   ],
+   "notes": "Generous takes the Seraphine slot from Sun-Kissed and Bloodwind. Pick it only in an economy-heavy build without combat opens. Budget: Seraphine the Fair (2 Pirates, +1/+1 per Coin)."
+  },
+  {
+   "id": "lookout-bounty-kills",
+   "name": "Head Collector",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Lookout Dynamax",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Brineblade Buccaneer",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Brineblade Buccaneer: 'Attack: Set a Bounty on my target and gain +2 DMG.' It marks the target it is hitting.",
+    "Lookout Dynamax: 'When an ally kills an enemy with a Bounty, give it +3/+3 permanently.'"
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5-7",
+    "stage": "Group Stage"
+   },
+   "positioning": "Brineblade slot 1 (first attacker).",
+   "payoff": "+3/+3 permanently to whoever lands each Bountied kill, plus a Treasure dropped per kill.",
+   "counters": [
+    "Takes the Dynamax slot from Astute. Only for a Bounty plan without Bill's Plunder chain."
+   ],
+   "notes": "Golden Lookout = +6/+6."
+  },
+  {
+   "id": "commodore-steal-stats",
+   "name": "Commodore's Prize",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Commodore Booty Bill",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Cursed Bounty Board",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Commodore Booty Bill: 'Start Turn: Gain the stats of a random enemy with Bounty killed last combat.'",
+    "Late-game enemies carry huge stats. Any Bounty source that leads to kills (Cursed Board's 2 Bounties, Bloodhound) lets Commodore copy a whole carry's stats every turn."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 9+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Commodore (4/7) back row until it has grown.",
+   "payoff": "Adds one Bountied enemy's full stats per turn (golden: 2 enemies).",
+   "counters": [
+    "Needs kills on Bountied units; a combat with no Bountied kills gives nothing next turn."
+   ],
+   "notes": "Takes Admiral Booty Bill's slot, so it is a Bounty-plan alternative only."
+  },
+  {
+   "id": "tidal-multistrike-attackers",
+   "name": "Twin Cutlass",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Sunken Tidal",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Casual Ezra",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Zahara Niceshot",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Sunken Tidal: 'Plunder(3): Give an ally Cleave or Multistrike and +4/+4 until next turn.' Multistrike: 'This unit attacks twice.'",
+    "Attack-trigger Pirates get a second Attack trigger: Casual Ezra opens 2 Treasures, Niceshot hits all Bountied enemies twice."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Sunken + Casual Ezra from T4 (turns 7+); Niceshot at T5",
+    "stage": "Group Stage / Final"
+   },
+   "positioning": "Attackers in front so they swing early.",
+   "payoff": "Doubles the Attack trigger of the chosen ally for that combat.",
+   "counters": [
+    "Random choice between Cleave and Multistrike.",
+    "'Give an ally' does not name the target; assume it can land on a unit with no Attack ability."
+   ],
+   "notes": "Golden Sunken makes the +4/+4 permanent. Foundering Tidal (Epic, Plunder(2)) always gives Multistrike, so it is the reliable budget pick."
+  },
+  {
+   "id": "seeker-golden-bounties",
+   "name": "Gilded Lookout",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Seeker Lockbeak",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Ezra Dead-Eye",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Seeker Lockbeak: 'Kickstart: Give Bounty to 1 enemy. Repeat if there's a Golden ally.'",
+    "With any Golden ally that is 2 Bounties every combat, each giving Ezra Dead-Eye +4/+1 permanently."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5-7",
+    "stage": "Group Stage"
+   },
+   "positioning": "Any slot; Kickstart has no row condition.",
+   "payoff": "+8/+2 per combat on Ezra Dead-Eye; with Trueshot, +4/+4 to all units.",
+   "counters": [
+    "Low impact without a Golden ally."
+   ],
+   "notes": "Golden Seeker = 2 Bounties, repeated once."
+  },
+  {
+   "id": "soulseller-cashout",
+   "name": "Soul Sale Cash-Out",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Tidal Soul-Seller",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Admiral Booty Bill",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Bill pumps every unit, Tidal Soul-Seller included.",
+    "Tidal Soul-Seller: 'Sell: Get 2 Pirates and split half my stats across units on your board.' Selling it spreads half its gains over the board and gives 2 new bodies."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "when a board slot is needed for a stronger unit",
+    "stage": "Final Stage"
+   },
+   "positioning": "Holds a slot until sold.",
+   "payoff": "Half of Soul-Seller's accumulated stats spread over the board, plus 2 Pirates and a Lockbeak/Mutiny trigger.",
+   "counters": [
+    "Tempo loss if sold too early."
+   ],
+   "notes": "Golden: 'Get 2 Pirates and give them my stats'. Both new Pirates copy all its stats."
+  },
+  {
+   "id": "candy-cache-transfer",
+   "name": "Sugar Rush Transfer",
+   "category": "pair",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Candy-Cache Titan",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Pumpkin-Slasher Ezra",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Candy-Cache Titan: 'Mutiny(3): Transfer half the stats of the next Pirate you sell to the next Pirate you buy.'",
+    "Sell an over-grown Pirate (e.g. a pumped Ezra) to move half its stats onto a fresh buy, such as the 3rd copy you need for a golden."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 7+",
+    "stage": "Group Stage"
+   },
+   "positioning": "N/A.",
+   "payoff": "Moves half the stats of a sold Pirate (golden: all of them).",
+   "counters": [
+    "Clunky; three Mutiny sales needed first."
+   ],
+   "notes": "Filler-tier in most builds. Sugar-Free Titan (Epic) transfers only DMG."
+  },
+  {
+   "id": "hero-frostgild-golden",
+   "name": "Frostgild Gold Standard",
+   "category": "hero",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Frostgild",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Venture Penny",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Lavish Turncoat",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Castigating Noble",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Plundered Booty",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Frostgild: 'End Turn: Give your ally units +6/+6 if you have a Golden unit on the board.'",
+    "Golden sources inside one run: your own triples, Castigating Noble (Jingle Jack T3) 'Play: Make a random Tier 1-3 ally Golden', Plundered Booty 'Plunder(3): Make a different ally Golden until next turn' (it is Golden at the End Turn check of the turn it fires), and, in Clan War prep runs and Gauntlet only, the Dec w1 dealer spell Anvil of Fates.",
+    "The same Golden unit also powers Venture Penny ('End Turn: Give me and an ally +2/+2. Repeat for every Golden unit on the board') and Lavish Turncoat ('Start Turn and Play: Open a Treasure. Repeat for each Golden ally').",
+    "Lieutenant Sam ('Discover a Golden unit', once) is the other way to get an early Golden, but Sam is a different hero: equip both in your 5 Tuck slots and take whichever the run offers."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "from the first triple (turns 3-5); Castigating Noble at T3, Lavish at T4",
+    "stage": "entire run"
+   },
+   "positioning": "Anywhere. Frostgild checks for a Golden unit on your board at End Turn (in the shop), so the Golden unit doesn't need to survive combat.",
+   "payoff": "+6/+6 to every ally every turn: up to +60/+60 on a unit that sits on board for 10 turns, before any engine.",
+   "counters": [
+    "Losing the Golden unit (selling it) turns it off."
+   ],
+   "notes": "Hero slot 1 of 5. Community tier S. You play one hero per run (the run offers heroes from its 3 drawn dealers), so other heroes named here are alternatives for the same seat, not partners."
+  },
+  {
+   "id": "hero-tax-collector-bounty",
+   "name": "Taxman's Bounty",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Restless Tax Collector",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Bloodhound Bounty Hunter",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Zahara Trueshot",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Ezra Dead-Eye",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Restless Tax Collector: 'Kickstart: Deal 1 DMG to all enemies, and an extra 1 DMG for each unspent Coin you had at the end of your last turn.'",
+    "That damages every enemy at the start of combat. Bloodhound Bounty Hunter: 'The first time any enemy takes damage, set a Bounty on it and give me +3 DMG permanently.'",
+    "Under the per-enemy reading, every enemy is marked before anyone attacks: Trueshot fires up to 6 times, Ezra Dead-Eye too."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Bloodhound + Ezra Dead-Eye from T3 (turn 5+); Trueshot at T5 (turn 8+)",
+    "stage": "mid Group Stage onward"
+   },
+   "positioning": "Bloodhound anywhere (Ongoing). Keep it alive through Kickstart: it is 2/6.",
+   "payoff": "Vs 6 enemies: +12/+12 to all units (Trueshot), +24/+6 Ezra Dead-Eye, +18 DMG Bloodhound, every combat, permanently.",
+   "counters": [
+    "The once-per-combat reading of Bounty Hunter cuts this to 1 Bounty, so test it. Barrier pops on the 1 DMG instead."
+   ],
+   "notes": "Hero slot 5 (Bounty build). Whirlwind Nedd (Kickstart damage to a growing number of enemies) is the backup damage source."
+  },
+  {
+   "id": "hero-brownbeard-upgrades",
+   "name": "Brownbeard's Lucky Roll",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Captain Brownbeard",
+     "role": "economy"
+    },
+    {
+     "type": "relic",
+     "name": "Headhunter's Medal",
+     "role": "economy",
+     "id": "Relic_S9_27"
+    },
+    {
+     "type": "unit",
+     "name": "Pilot's Right-Hook",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Captain Brownbeard: 'When you upgrade the Shop, your next 2 Refreshes are free.'",
+    "Headhunter's Medal (Dec offer = EPIC level, picked when you reach T3): 'When you upgrade the Shop, gain 3 Coins.'",
+    "An upgrade turn costs less than it looks: 3 Coins back and 2 free rolls to find Admiral Booty Bill or Plunder(1) units."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "T3->T4 and T4->T5 upgrades (turns 6-9)",
+    "stage": "Group Stage"
+   },
+   "positioning": "N/A.",
+   "payoff": "Per upgrade: 2 free Refreshes (2 Coins) + 3 Coins = 5 Coins of value.",
+   "counters": [
+    "None. Pure economy."
+   ],
+   "notes": "Hero slot 3. Pilot's Right-Hook ('Plunder(3): Your next refresh has 2 random Pirates') makes the free refreshes Pirate-rich."
+  },
+  {
+   "id": "hero-captain-slow-play",
+   "name": "Slow Hands, Double Haul",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Captain Slow",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Hoarding Scavenger",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Lunging Leviathan",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Lavish Turncoat",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Captain Slow: 'The first Play ability you trigger each turn triggers twice.'",
+    "Hoarding Scavenger 'Play: Get 2 Treasures' becomes 4 on turn 1-2. Lunging Leviathan 'Play: Get 3 Treasures' becomes 6. Lavish Turncoat's Play open becomes 2 x (1 + Golden allies)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "from turn 1 with Hoarding Scavenger; best with Lunging Leviathan at T5",
+    "stage": "entire run"
+   },
+   "positioning": "N/A.",
+   "payoff": "One extra Play trigger per turn. Late game that is 3 more Treasures (Lunging), each feeding the Plunder chain.",
+   "counters": [
+    "Hand size: 6 cards."
+   ],
+   "notes": "Community grades Captain Slow D (score 1) in general; Tuck's Play cards are Treasure generators, which lifts it to B here, not higher: it is one extra Play per turn. Hero slot 5 (Treasure build). You play one hero per run (the run offers heroes from its 3 drawn dealers), so other heroes named here are alternatives for the same seat, not partners."
+  },
+  {
+   "id": "hero-lieutenant-sam-golden",
+   "name": "A New Hope",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Lieutenant Sam",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Lavish Turncoat",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Seeker Lockbeak",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Lieutenant Sam: 'Discover a Golden unit. (1 left this game!)'. Also gives a Discover of shop tier +1 when deployed (golden rule).",
+    "Each Golden ally adds a repeat to Lavish Turncoat ('Repeat for each Golden ally') and Seeker Lockbeak ('Repeat if there's a Golden ally')."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "use on turns 1-3; Lavish Turncoat (T4) and Seeker Lockbeak (T3) cash it in later",
+    "stage": "early"
+   },
+   "positioning": "Any.",
+   "payoff": "A Golden unit plus a tier+1 Discover, and it switches on all golden-count cards.",
+   "counters": [
+    "One use per game."
+   ],
+   "notes": "Hero slot 2 of 5 (backup for Frostgild). You play one hero per run (the run offers heroes from its 3 drawn dealers), so other heroes named here are alternatives for the same seat, not partners."
+  },
+  {
+   "id": "hero-gideon-copy",
+   "name": "Gideon's Decoy",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Gideon",
+     "role": "protection"
+    },
+    {
+     "type": "unit",
+     "name": "Admiral Booty Bill",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Gideon: 'Kickstart: Summon a 1/1 plain copy of a random ally unit and give it Taunt.' That's a free Taunt soak every fight.",
+    "Optional, Clan War prep runs and Gauntlet only: the dealer spell Jingle-Go-Round (Dec w1): 'The first (1) unit you summon each combat gains DMG equal to your strongest unit.' The Taunt copy hits as hard as your best unit.",
+    "If the plain copy is of Admiral Booty Bill and keeps its Ongoing text, every Plunder triggered in combat pays twice. Not documented, so treat it as a bonus."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "every combat",
+    "stage": "entire run"
+   },
+   "positioning": "The summon fills an empty slot. Leave one slot open in the column you want guarded.",
+   "payoff": "A Taunt body every combat. With Jingle-Go-Round (Clan War prep runs and Gauntlet) it carries your top DMG.",
+   "counters": [
+    "The copy is random."
+   ],
+   "notes": "Hero slot 4 of 5. Community tier A. You play one hero per run (the run offers heroes from its 3 drawn dealers), so other heroes named here are alternatives for the same seat, not partners."
+  },
+  {
+   "id": "hero-fisherman-john",
+   "name": "Golden Catch",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Fisherman John",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Prodigal Penny",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Fisherman John: 'The first time you play a Golden unit each turn, gain 1 Coin.'",
+    "Prodigal Penny: 'When you gain Coins, give a random ally +2/+2.'"
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "golden turns",
+    "stage": "Group Stage"
+   },
+   "positioning": "N/A.",
+   "payoff": "+1 Coin per Golden played and +2/+2 on a random ally.",
+   "counters": [
+    "Only on turns you play a Golden."
+   ],
+   "notes": "Flex pick if Restless Tax Collector / Captain Slow aren't in your lineup."
+  },
+  {
+   "id": "hero-bonnie-multistrike",
+   "name": "Double Tap Opener",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Bonnie \"Maid\" Riley",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Casual Ezra",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Big Kahuna Titan",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Bonnie \"Maid\" Riley: 'Kickstart: Your left-most unit gains Multistrike.'",
+    "Put Casual Ezra ('Attack: Open a Treasure') in slot 1. It attacks twice and opens 2 Treasures. Each of those attacks is also 'a Pirate attacks' for Big Kahuna Titan's Baewatch open."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Casual Ezra from turn 3; Big Kahuna Titan at T4",
+    "stage": "Group Stage"
+   },
+   "positioning": "Slot 1 = left-most.",
+   "payoff": "2 Treasure opens + 2 Baewatch opens per combat from one unit.",
+   "counters": [
+    "Ezra is 2/4. It needs buffs or dies on the return hit."
+   ],
+   "notes": "arcanerushed lists Bonnie as a Tuck line pick (community C)."
+  },
+  {
+   "id": "hero-cutlass-crowe",
+   "name": "Bounty Call",
+   "category": "hero",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Cutlass Crowe",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Ezra Dead-Eye",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Cutlass Crowe: 'Kickstart: Set a Bounty on a random enemy.' One guaranteed Bounty every combat from turn 1.",
+    "Ezra Dead-Eye +4/+1 permanently per Bounty."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turn 3+",
+    "stage": "early"
+   },
+   "positioning": "N/A.",
+   "payoff": "+4/+1 per combat on Ezra and 1 Treasure per kill on the marked enemy.",
+   "counters": [
+    "Low ceiling."
+   ],
+   "notes": "Only if no better 5th hero."
+  },
+  {
+   "id": "hero-filibuster-marco",
+   "name": "Golden Age Broadsides",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Filibuster Marco",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Venture Penny",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Filibuster Marco: 'When an ally attacks, give it DMG equal to your Tier. Double it if it's Golden.'",
+    "A golden-heavy Tuck board (triples, Castigating Noble, Plundered Booty) gets +10 DMG per attack per Golden attacker at T5 (Tier 5, doubled)."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turn 5+",
+    "stage": "Group Stage onward"
+   },
+   "positioning": "Attackers in front.",
+   "payoff": "+Tier DMG per attack (x2 golden).",
+   "counters": [
+    "Stacks only while units attack."
+   ],
+   "notes": "Alternative to Fisherman John in golden builds. You play one hero per run (the run offers heroes from its 3 drawn dealers), so other heroes named here are alternatives for the same seat, not partners."
+  },
+  {
+   "id": "hero-dean-thomas-steal",
+   "name": "Stolen Credit",
+   "category": "hero",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Dean Thomas",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Pie-rates Booty",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Dean Thomas: 'Steal all the units in your Shop. (1 left!)' (cost 5).",
+    "After Pie-rates Booty ('Mutiny(3): Give Pirates in the Shop +3/+3 until next turn for every Pirate you have sold this game') buffs the shop, steal all 3 buffed Pirates."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "one spike turn after Pie-rates Booty's Mutiny fires",
+    "stage": "Final Stage"
+   },
+   "positioning": "N/A.",
+   "payoff": "3 units for 5 Coins plus the shop buff for that fight.",
+   "counters": [
+    "One use; the shop buff is temporary."
+   ],
+   "notes": "Niche."
+  },
+  {
+   "id": "relic-treasure-map-bodacious",
+   "name": "X Marks the Beach",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Treasure Map",
+     "role": "fuel",
+     "id": "Relic_SK_9_1"
+    },
+    {
+     "type": "unit",
+     "name": "Bodacious Booty",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Admiral Booty Bill",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Treasure Map (Tuck signature version, Dec T2 rotation): 'Get a Baewatch Treasure. At the start of your turn get a Baewatch Treasure.'",
+    "Baewatch Treasures only advance Baewatch Pirates' Plunder: Bodacious Booty is the one that does, and each of its triggers fires Admiral Bill."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "pick it at the T2 upgrade (turns 2-4); it pays off once Bodacious + Bill land at T5",
+    "stage": "entire run"
+   },
+   "positioning": "N/A.",
+   "payoff": "1 Treasure per turn for the whole run (about 10). With Bodacious + Bill: +3/+3 to all units and +3/+3 Bodacious per turn.",
+   "counters": [
+    "Before T5 the Baewatch Treasures only give their own effect (Baewatch Treasure texts are not in the data) and advance no Plunder, because Tuck's other Plunder units are not Baewatch Pirates."
+   ],
+   "notes": "ROTATION: current (Dec 2026, Relic_SK_9_1). The other relic named Treasure Map (Jul/Nov) gives 4 normal Treasures at EPIC, usable by all Plunder units."
+  },
+  {
+   "id": "relic-headhunter-medal-tempo",
+   "name": "Headhunter's Tempo",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Headhunter's Medal",
+     "role": "economy",
+     "id": "Relic_S9_27"
+    },
+    {
+     "type": "hero",
+     "name": "Captain Brownbeard",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Headhunter's Medal: the Dec 2026 offer is the EPIC (level 5) version, 'When you upgrade the Shop, gain 3 Coins.'",
+    "Taken at T3, it pays on T4 and T5 upgrades. That's 6 Coins (EPIC) that go toward reaching Admiral Booty Bill sooner."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "pick at T3, upgrade on the next cheap turn",
+    "stage": "Group Stage"
+   },
+   "positioning": "N/A.",
+   "payoff": "+6 Coins over the run (T3->T4 and T4->T5 upgrades) at the EPIC level offered in Dec.",
+   "counters": [
+    "None."
+   ],
+   "notes": "ROTATION: current (Dec 2026)."
+  },
+  {
+   "id": "relic-prohibited-rum-neutral-sells",
+   "name": "Rum Runner",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Prohibited Rum",
+     "role": "fuel",
+     "id": "Relic_SK_9_3"
+    },
+    {
+     "type": "unit",
+     "name": "Ruh-Roh Dogsitter",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Bodacious Booty",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Prohibited Rum (Tuck signature version, Dec T4): 'Get 2 Baewatch Treasures for each Neutral you sell this turn. (4 left this turn!)'.",
+    "Ruh-Roh Dogsitter (Jingle Jack T1): 'Play: Get a Triggered Doggo that sells for 2 Coins.' Sell the Dogsitter (Neutral) and the Doggo (Neutral): 2 Neutral sales, 3 Coins back on a 3-Coin buy.",
+    "The Baewatch Treasures feed Bodacious Booty's Plunder(1) and through it Admiral Booty Bill."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "pick at T4 (turns 6-8); pays off with Bodacious + Bill at T5",
+    "stage": "Final Stage"
+   },
+   "positioning": "N/A.",
+   "payoff": "Up to the printed 4-per-turn limit of Baewatch Treasures for no net Coins. With Bodacious + Bill: +12/+12 to every unit per turn.",
+   "counters": [
+    "Jingle Jack neutrals must show up in the shop. Hand space."
+   ],
+   "notes": "ROTATION: current (Dec 2026, Relic_SK_9_3). The other Prohibited Rum (S9_29) reads 'When you add a unit or spell, gain 2 Coins next turn. (4 uses left!)'."
+  },
+  {
+   "id": "relic-mining-keepsake-staycation",
+   "name": "Keepsake Double Dip",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Staycation Leviathan",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Chortling Buccaneer",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Marooned Bounty Board",
+     "role": "enabler"
+    },
+    {
+     "type": "keyword",
+     "name": "Kickstart",
+     "role": "trigger"
+    }
+   ],
+   "howItWorks": [
+    "Mining Keepsake is Tuck's Dec T5 relic at level 7: 'After you trigger Kickstart (8) times, gain: The first time you trigger Kickstart in combat it triggers again.'",
+    "Mining Keepsake repeats 'the first time you trigger Kickstart in combat'. The order Kickstarts resolve in is not printed or community-confirmed (attacks go in slot order 1 to 6, so slot order is the likely rule); check it in game before relying on 'first Kickstart'. Put Staycation Leviathan in slot 1 and keep lower-value Kickstart units out of earlier slots: 8 Baewatch Treasures instead of 4.",
+    "To reach 8 Kickstarts fast, field cheap Kickstart Pirates early: Chortling Buccaneer (T1, opens a Treasure), Marooned Bounty Board (T2, 'Kickstart: Set a Bounty on 1 random enemy')."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "T5 pick; charges in 2-3 combats",
+    "stage": "Final Stage"
+   },
+   "positioning": "Best Kickstart unit in slot 1. Hero Kickstarts (Gideon, Restless Tax Collector) may fire first, so check the order in game.",
+   "payoff": "Doubles Staycation's Kickstart: 4 more Baewatch opens = +16/+16 more to every unit (Sun-Kissed) and +12/+12 more (4 Bodacious triggers into Bill).",
+   "counters": [
+    "Without a high-value Kickstart in slot 1 it's a weak T5 pick."
+   ],
+   "notes": "ROTATION: current (Dec 2026). The data files list the relic under Barmund (Relic_S6_44), so it isn't a validated piece here; Tuck's Dec slot is the level-7 version."
+  },
+  {
+   "id": "relic-golden-hook-keywords",
+   "name": "Golden Hook Arsenal",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Golden Hook",
+     "role": "payoff",
+     "id": "Relic_S2_11"
+    },
+    {
+     "type": "unit",
+     "name": "Staycation Leviathan",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Lavish Turncoat",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Golden Hook (EPIC): 'Open (3) Treasures to give 2 allies two random keywords permanently. (3 uses left!)'.",
+    "Lavish Turncoat (opens each Start Turn) and Staycation (opens 4 at Kickstart) burn through the 3 uses within 1-2 turns."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "T5",
+    "stage": "Final Stage"
+   },
+   "positioning": "N/A.",
+   "payoff": "Up to 6 allies x 2 permanent random keywords (Taunt, Barrier, Multistrike, Cleave, Revive and so on).",
+   "counters": [
+    "Random keywords."
+   ],
+   "notes": "ROTATION: NOT current (Aug, Nov 2026). Note for when it returns."
+  },
+  {
+   "id": "relic-hells-bells-churn",
+   "name": "Hell's Bells Clearance",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Hell's Bells",
+     "role": "payoff",
+     "id": "Relic_SK_9_7"
+    },
+    {
+     "type": "unit",
+     "name": "Lily-Livered Lockbeak",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Blacklisted Bounty Board",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Hell's Bells (EPIC): 'When you sell a unit, give your units +4/+2.' Any unit, Neutrals included.",
+    "Stack it with Lily-Livered Lockbeak (+3/+2 per Pirate sold): each Pirate sale = +7/+4 to all allies."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "T4+",
+    "stage": "Group Stage"
+   },
+   "positioning": "N/A.",
+   "payoff": "+7/+4 to every unit per Pirate sold.",
+   "counters": [
+    "Coin-limited."
+   ],
+   "notes": "ROTATION: NOT current (Oct 2026)."
+  },
+  {
+   "id": "relic-plunderers-lens-taunt",
+   "name": "Lens of the Brig",
+   "category": "relic",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Plunderer's Lens",
+     "role": "protection",
+     "id": "Relic_SK_9_4"
+    },
+    {
+     "type": "unit",
+     "name": "Underhanded Bounty Hunter",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Plunderer's Lens (Tuck SK version): 'Get a spell: \"Give an ally Taunt, Rage and +3/+3.\"'",
+    "Put it on Underhanded Bounty Hunter so every hit it takes is a Hurt Treasure. Rage keeps it at 1+ HP only during its own attack."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "T3",
+    "stage": "Group Stage"
+   },
+   "positioning": "Front row.",
+   "payoff": "Turns Underhanded into a Taunt Treasure engine.",
+   "counters": [
+    "One spell."
+   ],
+   "notes": "ROTATION: NOT current (Aug, Oct). The legacy Plunderer's Lens ('Play (2) Treasures to give a random ally +4/+4', 3 uses) shares the name."
+  },
+  {
+   "id": "relic-false-god-statue",
+   "name": "False God Express",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "False God Statue",
+     "role": "enabler",
+     "id": "Relic_S9_31"
+    },
+    {
+     "type": "unit",
+     "name": "Admiral Booty Bill",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "False God Statue (EPIC): 'When you buy a unit, add a unit 2 Tier higher from the same faction to the Shop. (2 uses left!)'.",
+    "Buy a T3 Pirate and a T5 Pirate shows up (Admiral Booty Bill is in that T5 pool)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "first T5 turn",
+    "stage": "Final Stage"
+   },
+   "positioning": "N/A.",
+   "payoff": "Two targeted high-tier Pirate looks.",
+   "counters": [
+    "Random unit within the tier."
+   ],
+   "notes": "ROTATION: NOT current (Apr, Oct). Taken at T5 in rotation."
+  },
+  {
+   "id": "relic-candy-apple-refresh",
+   "name": "Candy Apple Rolls",
+   "category": "relic",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Candy Apple",
+     "role": "economy",
+     "id": "Relic_SK_9_8"
+    },
+    {
+     "type": "unit",
+     "name": "Pilot's Right-Hook",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Candy Apple: 'Your first Refresh each turn is free.'",
+    "Pilot's Right-Hook: 'Plunder(3): Your next refresh has 2 random Pirates. (3 left!)'. The free roll is Pirate-loaded."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "every turn; Pilot's Right-Hook from T4",
+    "stage": "entire run"
+   },
+   "positioning": "N/A.",
+   "payoff": "1 Coin per turn saved (about 10 over a run).",
+   "counters": [
+    "None."
+   ],
+   "notes": "ROTATION: NOT current (Oct)."
+  },
+  {
+   "id": "spell-yule-express-plunder",
+   "name": "Yule Express Haul",
+   "category": "spell",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Yule Express",
+     "role": "fuel"
+    },
+    {
+     "type": "unit",
+     "name": "Admiral Booty Bill",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Bodacious Booty",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Astute Dynamax",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Yule Express (Dec w1): 'Fill your hand with a random assortment of your most common faction's Spells (Brews, Treasures, Focus Spells, or Augments), or Coin Spells.'",
+    "With Pirates as your most common faction this fills your hand with Treasures and Coin Spells.",
+    "Play them all with Bill + Plunder(1) units on board: each Treasure = +3/+3 per Plunder ally to every unit."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "hold until Bill + 2-3 Plunder(1) units are on board",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "N/A.",
+   "payoff": "Up to 5-6 cards. If 4 are Treasures with 4 Plunder(1) allies: 16 Bill triggers = +48/+48 to every unit.",
+   "counters": [
+    "The mix is random; some cards are Coin Spells."
+   ],
+   "notes": "ROTATION (dealer spell, Clan War prep runs and Gauntlet only): Dec week 1. Spells rotate weekly. Empty your hand before casting it."
+  },
+  {
+   "id": "spell-triggered-demise-shop-death",
+   "name": "Fake Funeral",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Triggered Demise",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Ferocious Leviathan",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Peeping Dynamax",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Triggered Demise (Dec w1): 'Trigger an ally's Death ability.' The unit survives.",
+    "Targets: Ferocious Leviathan / Leviathan (open 2 Treasures), Peeping Dynamax ('Get 2 Baewatch Treasures'), Cunning Deckhand Wrangler ('Get a random Pirate'), Intimidating Bounty Hunter ('Get a Treasure')."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "any shop phase",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "N/A.",
+   "payoff": "2 Treasures for one spell, each feeding the Plunder chain. Golden Ferocious/Leviathan = 4.",
+   "counters": [
+    "Bounty Board Deaths do nothing in the shop (no enemies)."
+   ],
+   "notes": "ROTATION (dealer spell, Clan War prep runs and Gauntlet only): Dec week 1 (also many earlier weeks)."
+  },
+  {
+   "id": "spell-rebounding-trinket-replay",
+   "name": "Return to Port",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Rebounding Trinket",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Lunging Leviathan",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Hoarding Scavenger",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Rebounding Trinket (Dec w1): 'Return an ally to your hand.'",
+    "Replay a Play-generator: Lunging Leviathan 'Play: Get 3 Treasures' again, or Hoarding Scavenger 'Play: Get 2 Treasures'. Lavish Turncoat's Play open and Broker Booty Bill's shop buff also work."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "N/A.",
+   "payoff": "+3 Treasures (Lunging) for one spell. With Captain Slow's doubling, +6.",
+   "counters": [
+    "Uses a turn's tempo."
+   ],
+   "notes": "ROTATION (dealer spell, Clan War prep runs and Gauntlet only): Dec week 1."
+  },
+  {
+   "id": "spell-oaken-edge-attackers",
+   "name": "Oaken Broadside",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Oaken Edge",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Midas-Touched Booty",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Zahara Niceshot",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Oaken Edge (Dec w1): 'Give Multistrike to a random ally.'",
+    "A second attack doubles Attack triggers: Midas-Touched Booty gains +3/+3 per Treasure opened on each attack, Niceshot hits all Bountied enemies again, Casual Ezra opens another Treasure."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "any; best once Midas/Niceshot (T5) are on board",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "N/A (random target). Cast it with few allies on board to steer it.",
+   "payoff": "One extra Attack trigger per combat on the target, permanently.",
+   "counters": [
+    "Random target."
+   ],
+   "notes": "ROTATION (dealer spell, Clan War prep runs and Gauntlet only): Dec week 1. Off-rotation upgrade: Blade of Fury ('My Attack ability triggers 1 more time')."
+  },
+  {
+   "id": "spell-anvil-frostgild",
+   "name": "Anvil of Gold",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Anvil of Fates",
+     "role": "protection"
+    },
+    {
+     "type": "hero",
+     "name": "Frostgild",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Lavish Turncoat",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Anvil of Fates (Dec w1): 'The next time you would lose a heart, prevent it and make a random ally Golden next turn.'",
+    "That saves a Final Stage heart, and the Golden ally switches on Frostgild (+6/+6 every End Turn) and adds a Lavish Turncoat repeat."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "before the Final Stage",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "N/A.",
+   "payoff": "One heart saved plus a Golden unit.",
+   "counters": [
+    "Group Stage losses don't cost hearts, so it waits for the Final."
+   ],
+   "notes": "ROTATION (dealer spell, Clan War prep runs and Gauntlet only): Dec week 1. Tuck's Last Shot ('prevent it and get 3 Coins') is the economy twin in the same week."
+  },
+  {
+   "id": "spell-frost-purse-churn",
+   "name": "Frost Purse Fire Sale",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Frost Purse",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Blacklisted Bounty Board",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Tidal Flash-Sale",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Frost Purse (Dec w1): 'Gain 1 Coin for each unit you sold ... this turn, up to 12 Coins.'",
+    "Cast it at the end of a Mutiny churn turn where Blacklisted and Flash-Sale have generated extra Pirates to sell."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "a heavy-sell turn",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "N/A.",
+   "payoff": "Doubles a churn turn's Coin income (up to +12).",
+   "counters": [
+    "Needs many sales in one turn."
+   ],
+   "notes": "ROTATION (dealer spell, Clan War prep runs and Gauntlet only): Dec week 1."
+  },
+  {
+   "id": "spell-coin-spells-penny",
+   "name": "Hodler's Penny",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Hodler's Fallacy",
+     "role": "economy"
+    },
+    {
+     "type": "spell",
+     "name": "Unyielding Helmet",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Prodigal Penny",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Hodler's Fallacy: 'Get (1) Coin. This increases each turn, up to a max of 5.' Unyielding Helmet: 'Start Turn: Gain Coins equal to your Shop Tier.'",
+    "Prodigal Penny: 'When you gain Coins, give a random ally +2/+2.' Every gain event is a buff."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "Helmet early for most value",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "N/A.",
+   "payoff": "Helmet at T5 = 5 Coins every turn plus a Penny buff.",
+   "counters": [
+    "None."
+   ],
+   "notes": "ROTATION (dealer spell, Clan War prep runs and Gauntlet only): both Dec week 1."
+  },
+  {
+   "id": "spell-jingle-go-round-gideon",
+   "name": "Carousel Decoy",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Jingle-Go-Round",
+     "role": "payoff"
+    },
+    {
+     "type": "hero",
+     "name": "Gideon",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Jingle-Go-Round: 'The first (1) unit you summon each combat gains DMG equal to your strongest unit.'",
+    "Gideon summons a Taunt copy at Kickstart every combat. It becomes a Taunt with your top DMG."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "any",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "Leave a free slot.",
+   "payoff": "A second top-DMG attacker that also soaks hits.",
+   "counters": [
+    "The 1/1 body dies to any hit."
+   ],
+   "notes": "ROTATION (dealer spell, Clan War prep runs and Gauntlet only): Dec week 1."
+  },
+  {
+   "id": "spell-cursed-heartstone-bill",
+   "name": "Bill Won't Die",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Cursed Heartstone",
+     "role": "protection"
+    },
+    {
+     "type": "spell",
+     "name": "Safeguard",
+     "role": "protection"
+    },
+    {
+     "type": "unit",
+     "name": "Admiral Booty Bill",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Cursed Heartstone: 'Give Revive to a random ally.' Safeguard: 'Give Barrier to a random ally.'",
+    "Cast them with a small board to steer them onto Admiral Booty Bill (4/7 base). The engine survives back-row reach."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "the turn Bill lands",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "Cast before refilling the board.",
+   "payoff": "Protection for the engine.",
+   "counters": [
+    "Random targets."
+   ],
+   "notes": "ROTATION (dealer spell, Clan War prep runs and Gauntlet only): both Dec week 1."
+  },
+  {
+   "id": "spell-off-rotation-cool-boots",
+   "name": "Cool Boots Staycation",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Cool Boots",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Staycation Leviathan",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Cool Boots: 'Give an ally: \"Ongoing: I trigger my Kickstart ability 1 more time.\"'",
+    "Staycation Leviathan opens 8 Baewatch Treasures instead of 4 every combat, permanently."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "N/A.",
+   "payoff": "+16/+16 more per combat with Sun-Kissed; 4 more Bill triggers via Bodacious.",
+   "counters": [
+    "Not offered this week."
+   ],
+   "notes": "ROTATION (dealer spell, Clan War prep runs and Gauntlet only): NOT current (Nov w1-w2). Temporal Catalyst ('Trigger an ally's Kickstart abilities') is a one-time shop version."
+  },
+  {
+   "id": "eco-carp-diem-coins",
+   "name": "Carpe Coin",
+   "category": "economy",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Maxed-Out Carp Diem",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Hoarding Scavenger",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Prodigal Penny",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Maxed-Out Carp Diem: 'Plunder(2): Gain 1 Coin. (2 left!)' (golden: 2 Coins).",
+    "Hoarding Scavenger's 2 Treasures fill one Plunder(2) right away.",
+    "Prodigal Penny turns each Coin gain into +2/+2."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 3-5",
+    "stage": "early Group Stage"
+   },
+   "positioning": "Back row.",
+   "payoff": "+2 Coins (golden +4) and +2/+2 per gain.",
+   "counters": [
+    "Limited uses."
+   ],
+   "notes": "Menacing Carp Diem gives Coin Spells instead (bankable, but they use hand slots). Bonanza Carp Diem: next unit +2/+2 and 1 cheaper (2 uses)."
+  },
+  {
+   "id": "eco-turncoat-sell-coins",
+   "name": "Corsair cash-out (Dealmaker)",
+   "category": "economy",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Turncoat Corsair",
+     "role": "economy"
+    },
+    {
+     "type": "hero",
+     "name": "Jenna Dealmaker",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Turncoat Corsair: 'Sell: Gain 3 Coins next turn.' Buy for 3, fight with a 6/4 T4 body, sell for 1 now + 3 next turn.",
+    "Jenna Dealmaker (Active, 0 cost): 'Choose a unit. It sells for 2 more Coins.' Mark the Corsair: it now sells for 3 now + 3 next turn = 6 Coins from a 3-Coin buy.",
+    "Jeweler Turncoat is the SAME slot as Corsair (SK_9_13), so it is not part of this pair; see the Jeweler churn combo."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 7+",
+    "stage": "Group/Final"
+   },
+   "positioning": "N/A.",
+   "payoff": "+3 net Coins per Corsair cycle (+6 with Dealmaker, golden Corsair 6 next turn).",
+   "counters": [
+    "Corsair must be re-found in the shop to repeat it."
+   ],
+   "notes": "Turncoat (Rare) gives 2 next turn. You play one hero per run (the run offers heroes from its 3 drawn dealers), so other heroes named here are alternatives for the same seat, not partners."
+  },
+  {
+   "id": "eco-covetous-spend",
+   "name": "Covetous Cash Flow",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Covetous Leviathan",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Seraphine the Generous",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Covetous Leviathan: 'After you spent (3) Coins, open a Treasure. (3 left!)'. Normal buying and rolling becomes Treasures.",
+    "Seraphine the Generous then pays +2/+2 x Coins spent to 3 Pirates at End Turn."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Back.",
+   "payoff": "Up to 3 Treasures opened for Coins you were spending anyway.",
+   "counters": [
+    "Limited uses."
+   ],
+   "notes": "Golden opens 2 per trigger."
+  },
+  {
+   "id": "eco-upgrade-ladder",
+   "name": "Upgrade Ladder",
+   "category": "economy",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Headhunter's Medal",
+     "role": "economy"
+    },
+    {
+     "type": "hero",
+     "name": "Captain Brownbeard",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Cutthroat Deckhand Wrangler",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Every relic comes from upgrading (T2 Treasure Map, T3 Headhunter's Medal, T4 Prohibited Rum, T5 Mining Keepsake in Dec).",
+    "Headhunter's Medal refunds 3 per later upgrade, and Brownbeard adds 2 free rolls.",
+    "Cutthroat Deckhand Wrangler ('Plunder(2): Get a Pirate. (2 left!)') gives free Pirates, so you can upgrade instead of buying."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "upgrade T2 by turn 3, T3 by turn 5, T4 by turn 7, T5 by turn 9",
+    "stage": "Group Stage"
+   },
+   "positioning": "N/A.",
+   "payoff": "Reach T5 (Admiral Booty Bill) about a turn sooner.",
+   "counters": [
+    "Weak boards while upgrading cost Group Stage points."
+   ],
+   "notes": "The upgrade cost drops by 1 every turn you don't upgrade. Upgrade on turns where it is cheap and the board holds."
+  },
+  {
+   "id": "eco-free-pirates",
+   "name": "Press-Ganged Crew",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Cutthroat Deckhand Wrangler",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Blacklisted Bounty Board",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Bonanza Carp Diem",
+     "role": "economy"
+    }
+   ],
+   "howItWorks": [
+    "Units are free value: Deckhand Wrangler 'Get a Pirate' (Plunder 2, 2 uses), Blacklisted Bounty Board 'Sell: Get a Pirate'.",
+    "Bonanza Carp Diem: 'Plunder(2): Give the next unit you buy +2/+2. It costs 1 less. (2 left!)'."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5-8",
+    "stage": "Group Stage"
+   },
+   "positioning": "N/A.",
+   "payoff": "Each free Pirate = 3 Coins saved, and it can be sold for 1.",
+   "counters": [
+    "Random Pirates."
+   ],
+   "notes": "Opportunistic Deckhand Wrangler: 'Kickstart: Get a Tier 2 or above Pirate' every combat (in hand, so watch the hand limit)."
+  },
+  {
+   "id": "golden-plundered-lavish",
+   "name": "Fool's Gold Rush",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Plundered Booty",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Lavish Turncoat",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Venture Penny",
+     "role": "payoff"
+    },
+    {
+     "type": "hero",
+     "name": "Frostgild",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Plundered Booty: 'Plunder(3): Make a different ally Golden until next turn. (2 left!)'.",
+    "Golden allies on board at End Turn switch on Frostgild (+6/+6 allies) and add Venture Penny repeats ('Repeat for every Golden unit on the board').",
+    "Lavish Turncoat: 'Start Turn and Play: Open a Treasure. Repeat for each Golden ally.' Real triples keep it repeating every turn."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Any.",
+   "payoff": "2 temporary Golden allies. With 2 Golden allies, Lavish opens 3 Treasures every Start Turn.",
+   "counters": [
+    "Temporary goldens may expire before Start Turn; real triples are the reliable fuel."
+   ],
+   "notes": "Takes the Booty slot from Bodacious. Only for a golden-focus build."
+  },
+  {
+   "id": "golden-cursed-board",
+   "name": "Golden Wanted Poster",
+   "category": "golden",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Cursed Bounty Board",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Zahara Trueshot",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Golden Cursed Bounty Board: 'Taunt. Death: Set a Bounty on 4 random enemies.'",
+    "Each Bounty fires Trueshot (+2/+2 to your units, a keyword on a Pirate) and drops a Treasure on the kill."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "triple the Board by turns 5-6; Trueshot at T5",
+    "stage": "Group Stage onward"
+   },
+   "positioning": "Front (Taunt).",
+   "payoff": "+8/+8 to every unit via Trueshot per Board death. 4 Treasure drops.",
+   "counters": [
+    "Enemies with fewer than 4 units."
+   ],
+   "notes": "T2 triple: also gives a T3 Discover when deployed."
+  },
+  {
+   "id": "golden-staycation",
+   "name": "Golden Staycation",
+   "category": "golden",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Staycation Leviathan",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Sun-Kissed Seraphine",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Golden Staycation Leviathan: 'Kickstart: Open 8 Baewatch Treasures.'",
+    "With Sun-Kissed: 8 x +4/+4 = +32/+32 to every unit every combat."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 10+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Slot 1.",
+   "payoff": "+32/+32 to every unit per combat, plus 8 Bodacious/Bill triggers.",
+   "counters": [
+    "3 copies of a T5 Legendary is hard. Prohibited Rum/Discovers help."
+   ],
+   "notes": "Golden Sun-Kissed (+8/+8 per open) multiplies again."
+  },
+  {
+   "id": "golden-lunging",
+   "name": "Golden Haul",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Lunging Leviathan",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Bodacious Booty",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Golden Lunging Leviathan: 'Play: Get 3 Golden Treasures. Sell: Get 3 Golden Treasures.'",
+    "Bodacious copies Treasure effects that land on other allies."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 10+",
+    "stage": "Final Stage"
+   },
+   "positioning": "N/A.",
+   "payoff": "6 Golden Treasures per buy-play-sell (each one played ticks every Plunder counter), plus the golden-deploy Discover.",
+   "counters": [
+    "Golden Treasure text is not in data. Treat its effect as an upgraded Treasure."
+   ],
+   "notes": "The golden copy is sold after Play, so you also keep the Discover."
+  },
+  {
+   "id": "golden-astute",
+   "name": "Golden Astute Fleet",
+   "category": "golden",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Astute Dynamax",
+     "role": "carry"
+    },
+    {
+     "type": "keyword",
+     "name": "Plunder (X)",
+     "role": "trigger"
+    }
+   ],
+   "howItWorks": [
+    "Normal: 'Plunder(1): Give units in my row +3/+3.' Golden: 'Plunder(1): Give your units +6/+6.' Row-limited becomes board-wide, and doubled.",
+    "Astute Dynamax is a T3 Legendary. Tripling a T3 unit by turns 6-8 is realistic, and deploying it gives a T4 Discover."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 6-8",
+    "stage": "mid Group Stage"
+   },
+   "positioning": "Any.",
+   "payoff": "+6/+6 to every unit per Treasure played, before Bill even arrives.",
+   "counters": [
+    "Tripling needs 3 of the 6 Astute Dynamax copies in the shop pool. If the pool is shared with the other players in your lobby (unconfirmed), they can take copies too."
+   ],
+   "notes": "Highest-value T3 golden for Tuck."
+  },
+  {
+   "id": "neutral-double-trouble-deaths",
+   "name": "Double-Trouble Wreckage",
+   "category": "neutral",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Double-Trouble Bjorn",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Ferocious Leviathan",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Cursed Bounty Board",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Peeping Dynamax",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Double-Trouble Bjorn (Jingle Jack T5): 'Ongoing: Your Death abilities trigger twice in combat. (5 left!)'.",
+    "Ferocious Leviathan's Death opens 4 Treasures (Sun-Kissed: +16/+16). Cursed Bounty Board sets 4 Bounties. Peeping Dynamax gets 4 Baewatch. Ruthless/Intimidating Bounty Hunter get 2 Treasures."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Bjorn (12/4) back. The Death units in front, so they die first.",
+   "payoff": "Doubles every Tuck Death trigger in combat (5 times).",
+   "counters": [
+    "Enemies that avoid killing your Death units."
+   ],
+   "notes": "Community tier S. Booker Bjorn (Epic) doubles only the ally in front of it."
+  },
+  {
+   "id": "neutral-castigating-noble-gold",
+   "name": "Noble Gilding",
+   "category": "neutral",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Castigating Noble",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Lavish Turncoat",
+     "role": "payoff"
+    },
+    {
+     "type": "hero",
+     "name": "Frostgild",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Castigating Noble (Jingle Jack T3): 'Play: Make a random Tier 1-3 ally Golden.' Permanent, unlike Jabbing Noble's 'until next turn'.",
+    "That Golden unit switches on Frostgild (if that is your hero), Lavish Turncoat repeats, Venture Penny repeats and Seeker Lockbeak's repeat. It is made Golden on the board, not deployed from hand, so do not expect the tier+1 Discover."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Noble at T3 (turns 5-7), Lavish at T4",
+    "stage": "Group Stage"
+   },
+   "positioning": "Keep only the T1-3 you WANT golden on board when you play it (e.g. Astute Dynamax, Cursed Bounty Board).",
+   "payoff": "A free Golden on a T1-3 Pirate (stats of a golden, golden text) without needing 3 copies.",
+   "counters": [
+    "Random among eligible allies."
+   ],
+   "notes": "Faction glue: Tuck golden engine."
+  },
+  {
+   "id": "neutral-triggered-squire-lunging",
+   "name": "Squire's Encore",
+   "category": "neutral",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Triggered Squire",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Lunging Leviathan",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Hoarding Scavenger",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Triggered Squire (Jingle Jack T3): 'Play: Choose a different ally to trigger its Play ability. (1 left!)'.",
+    "Target Lunging Leviathan (3 more Treasures) or Hoarding Scavenger (2 more)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "N/A.",
+   "payoff": "+3 Treasures (golden Squire triggers twice: +6).",
+   "counters": [
+    "Lunging must be on board, so play Squire before selling Lunging."
+   ],
+   "notes": "Faction glue: Tuck Play-generators."
+  },
+  {
+   "id": "neutral-ruhroh-rum",
+   "name": "Doggo Smuggling",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Ruh-Roh Dogsitter",
+     "role": "economy"
+    },
+    {
+     "type": "relic",
+     "name": "Prohibited Rum",
+     "role": "payoff",
+     "id": "Relic_SK_9_3"
+    },
+    {
+     "type": "unit",
+     "name": "Bodacious Booty",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Ruh-Roh Dogsitter: 'Play: Get a Triggered Doggo that sells for 2 Coins.'",
+    "Two Neutral sales (Dogsitter + Doggo) pay 3 Coins back and, with Prohibited Rum, 2 Baewatch Treasures each."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Rum at T4; the Treasures matter once Bodacious (T5) is out",
+    "stage": "Final Stage"
+   },
+   "positioning": "N/A.",
+   "payoff": "Coin-neutral Treasure generation every turn the Dogsitter appears.",
+   "counters": [
+    "Depends on Jingle Jack shop luck."
+   ],
+   "notes": "Faction glue: Tuck Rum line. Golden Ruh-Roh gets 2 Doggos."
+  },
+  {
+   "id": "neutral-sovereign-shakka",
+   "name": "Sovereign Fleet",
+   "category": "neutral",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Sovereign Shakka",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Admiral Booty Bill",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Sovereign Shakka: 'End Turn: Give different allies +4/+4 for each different faction on the board.'",
+    "'Give different allies +4/+4 for each different faction on the board': every ally other than Shakka gets +4/+4 per faction. Pirates + Neutral (Shakka itself) + one partner faction = 3 factions = +12/+12 to each other ally every End Turn."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Back.",
+   "payoff": "+4/+4 x factions on board to each other ally, every End Turn.",
+   "counters": [
+    "Mono-Pirate boards get only 1 faction."
+   ],
+   "notes": "Faction glue: any multi-faction Tuck board."
+  },
+  {
+   "id": "neutral-charging-unity-revive",
+   "name": "Unity Lifeline",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Charging Unity",
+     "role": "protection"
+    },
+    {
+     "type": "unit",
+     "name": "Admiral Booty Bill",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Charging Unity: 'Taunt. Kickstart: Give the ally to my left Revive.'",
+    "Unity gives Revive to the ally on its LEFT, so put Bill in slot 4 and Unity in slot 5. Bill gets Revive ('Resurrects with 1 HP the first time it dies') every combat, and Unity's Taunt draws attacks."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Unity at T4, Bill at T5",
+    "stage": "Final Stage"
+   },
+   "positioning": "Back row: Bill slot 4, Unity slot 5 (slot order = left to right).",
+   "payoff": "The engine survives one death per combat.",
+   "counters": [
+    "Revive brings Bill back at 1 HP, so splash or a second hit finishes it."
+   ],
+   "notes": "Faction glue: protection for Tuck's back-row engine. Golden gives Revive to its whole row."
+  },
+  {
+   "id": "neutral-well-balanced-bounty",
+   "name": "Joke's on Them",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Well-Balanced Joke",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Bloodhound Bounty Hunter",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Well-Balanced Joke: 'Taunt. Ongoing: When I would take damage, deal it to a random enemy instead. (1 left!)'.",
+    "The redirected damage hits an enemy, which is a first-damage trigger for Bounty Hunter's Bounty."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turn 7+",
+    "stage": "Group Stage"
+   },
+   "positioning": "Front.",
+   "payoff": "A Taunt that turns the first big hit back at the enemy and marks the enemy it lands on.",
+   "counters": [
+    "1 use."
+   ],
+   "notes": "Faction glue: Tuck Bounty line."
+  },
+  {
+   "id": "neutral-unity-unleashed-penny",
+   "name": "Unity Dividend",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Unity Unleashed",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Prodigal Penny",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Seraphine the Generous",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Unity Unleashed: 'Start Turn: Gain 3 Coins.' Every turn.",
+    "Prodigal Penny buffs on the gain. Seraphine the Generous converts the extra spending into +2/+2 per Coin on 3 Pirates."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Unity Unleashed at T4; Seraphine the Generous at T5",
+    "stage": "Group Stage"
+   },
+   "positioning": "Back.",
+   "payoff": "+3 Coins per turn, which turns into stats.",
+   "counters": [
+    "Body is only 6/6."
+   ],
+   "notes": "Faction glue: Tuck economy."
+  },
+  {
+   "id": "neutral-prodigal-son-replay",
+   "name": "Prodigal Return",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Prodigal Son",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Hoarding Scavenger",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Prodigal Son: 'Play: Transform a unit into another of the same faction from 1 Tier higher and return it to your hand.'",
+    "Transform a spent Hoarding Scavenger (T1) into a random T2 Pirate in hand. Your Plunder board gets refreshed toward higher tiers while the Scavenger has already paid out."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 3-6",
+    "stage": "early Group Stage"
+   },
+   "positioning": "N/A.",
+   "payoff": "Tier-up value on spent T1 economy pieces.",
+   "counters": [
+    "Random outcome."
+   ],
+   "notes": "Faction glue: early Tuck."
+  },
+  {
+   "id": "tsunami-sunkissed",
+   "name": "Tidal Wave Payday",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Tsunami Titan",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Sun-Kissed Seraphine",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Admiral Booty Bill",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Tsunami Titan: 'Ongoing: After Pirate allies damage enemies, open a Treasure and give me +1/+1 permanently. (4 left!)'. Your first 4 Pirate hits in a fight open 4 normal Treasures.",
+    "Sun-Kissed Seraphine: 'When you open a Treasure in combat give your units +4/+4 permanently' = +16/+16 to every unit.",
+    "They are normal (not Baewatch) Treasures, so every Plunder unit on board can count them, and each Plunder trigger pays Admiral Booty Bill's +3/+3."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tsunami at T4 (turns 6-8), Sun-Kissed at T5",
+    "stage": "Final Stage"
+   },
+   "positioning": "Tsunami Titan (9/3) is fragile: back row behind a non-Taunt front. Pirates in slots 1-3 deal the early hits, so the 4 opens come in the first attack round.",
+   "payoff": "+16/+16 to every unit per combat (golden Tsunami opens 2 per trigger: +32/+32), plus Plunder/Bill triggers.",
+   "counters": [
+    "Barrier fronts and Stealth delay the first Pirate hits.",
+    "Losing Tsunami before your Pirates attack."
+   ],
+   "notes": "Tsunami Titan and Big Kahuna Titan are the SAME slot (SK_9_15): pick Tsunami for normal Treasures that feed every Plunder unit, Big Kahuna for Baewatch-only opens that only Bodacious can Plunder with."
+  },
+  {
+   "id": "kahuna-sunkissed",
+   "name": "Beach Party Swings",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Big Kahuna Titan",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Sun-Kissed Seraphine",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Bodacious Booty",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Big Kahuna Titan: 'Ongoing: When a Pirate attacks, open a Baewatch Treasure. (5 left!)'.",
+    "Each open in combat triggers Sun-Kissed Seraphine (+4/+4 to your units permanently); 5 attacks = +20/+20.",
+    "Bodacious Booty is a Baewatch Pirate, so each Baewatch Treasure fires its 'Plunder(1): Gain +3/+3 permanently' (and Admiral Booty Bill if he is out)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Big Kahuna at T4, Sun-Kissed/Bodacious at T5",
+    "stage": "Final Stage"
+   },
+   "positioning": "Front row full of Pirates so the first 5 attacks are Pirate attacks; Big Kahuna (9/3) and Sun-Kissed in the back.",
+   "payoff": "+20/+20 to every unit per combat once 5 Pirates have attacked, plus +15/+15 on Bodacious.",
+   "counters": [
+    "Neutral attackers do not count ('When a Pirate attacks').",
+    "Teams that kill your front Pirates before they swing."
+   ],
+   "notes": "Same slot as Tsunami Titan. Golden Big Kahuna opens Golden Baewatch Treasures (their text is not in the data)."
+  },
+  {
+   "id": "deadshot-cursed-board",
+   "name": "Dead Man's Volley",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Zahara Deadshot",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Cursed Bounty Board",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Zahara Deadshot: 'Attack and Death: Deal my DMG to all enemies with a Bounty.' It fires even when it dies before attacking.",
+    "Bounty source: Cursed Bounty Board 'Taunt. Death: Set a Bounty on 2 random enemies'. Its slot-mate Marooned Bounty Board ('Kickstart: Set a Bounty on 1 random enemy') is the alternative if you want the mark before any attack; you can equip only one Bounty Board version.",
+    "Every Bountied enemy Deadshot kills drops a Treasure for the Plunder chain."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Board at T2, Deadshot at T5 (turn 8+)",
+    "stage": "Final Stage"
+   },
+   "positioning": "Deadshot (9/6) back row; the Board in front so its Taunt/Death or Kickstart lands first.",
+   "payoff": "9+ DMG (plus all buffs) to every Bountied enemy on each attack AND on death; golden = double DMG.",
+   "counters": [
+    "Barrier on the marked enemies.",
+    "Few Bounties = few targets."
+   ],
+   "notes": "Deadshot shares the Zahara slot with Trueshot and Niceshot - pick one Zahara."
+  },
+  {
+   "id": "jeweler-churn-cashout",
+   "name": "Jeweler's Last Call",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Jeweler Turncoat",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Blacklisted Bounty Board",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Tidal Flash-Sale",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Lily-Livered Lockbeak",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Jeweler Turncoat: 'Sell: Gain +1 Coin for each Pirate you have sold this turn, up to 7.' Sell it LAST.",
+    "Generate cheap sales first: Blacklisted Bounty Board 'Sell: Get a Pirate', Tidal Flash-Sale 'Sell: Get 2 Pirates ...'. Sell Flash-Sale, Blacklisted and the Pirates they give.",
+    "Each Pirate sale also fires Lily-Livered Lockbeak ('When you sell a Pirate, give allies +3/+2')."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 7+ on a churn turn",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Lockbeak stays on board in the back; everything else is sold.",
+   "payoff": "Selling Jeweler as the 5th Pirate of the turn: +5 Coins on top of its 1 Coin sale, and 5 x +3/+2 to all allies.",
+   "counters": [
+    "Needs 4+ other Pirate sales in one turn.",
+    "The card shows '(Currently: 1 Coin(s))' before any sale, which suggests Jeweler counts itself; the payoff above assumes that (if not, it is +4)."
+   ],
+   "notes": "Jeweler, Corsair, Smuggler, Lavish and Tubular are all one slot (SK_9_13). Golden Jeweler: +2 per Pirate, up to 14."
+  },
+  {
+   "id": "opportunistic-wrangler-pipeline",
+   "name": "Press-Gang Pipeline",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Opportunistic Deckhand Wrangler",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Lily-Livered Lockbeak",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Opportunistic Deckhand Wrangler: 'Kickstart: Get a Tier 2 or above Pirate.' One free Pirate (worth 3 Coins) in hand after every combat.",
+    "Play it if it upgrades your board or helps a triple; otherwise sell it for 1 Coin, which fires Lily-Livered Lockbeak (+3/+2 to all allies) and ticks every Mutiny counter."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5+",
+    "stage": "entire run"
+   },
+   "positioning": "Any slot; Kickstart has no row condition. Keep a hand slot free or the Pirate is destroyed.",
+   "payoff": "+1 Pirate per combat = about 3 Coins of value per turn; golden adds a random keyword to it.",
+   "counters": [
+    "Full hand destroys the card."
+   ],
+   "notes": "Cutthroat Deckhand Wrangler (Plunder(2), 2 uses) is the Treasure-build version of the slot."
+  },
+  {
+   "id": "spell-tucks-last-shot",
+   "name": "Last Shot Insurance",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Tuck's Last Shot",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Admiral Booty Bill",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Tuck's Last Shot (Dec w1): 'The next time you would lose a heart, prevent it and get 3 Coins.'",
+    "Final Stage hearts are the only thing that ends a Tuck run while the Plunder engine is still assembling; this buys one more turn and 3 Coins toward Bill, Lunging Leviathan or a Yule Express turn."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "before the Final Stage",
+    "stage": "Clan War prep runs and Gauntlet only"
+   },
+   "positioning": "N/A.",
+   "payoff": "One heart saved + 3 Coins.",
+   "counters": [
+    "Does nothing in the Group Stage (no hearts there)."
+   ],
+   "notes": "ROTATION (dealer spell, Clan War prep runs and Gauntlet only): Dec week 1. Anvil of Fates is the Golden-ally twin in the same week."
+  }
+ ],
+ "economy": {
+  "summary": "Tuck's profit comes from (1) Treasures that pay Coins and stats through Plunder (Carp Diem line), (2) Pirates that pay on Sell (Turncoat line, Jeweler) or replace themselves (Blacklisted Bounty Board, Tidal Flash-Sale, Pumpkin-Slasher Ezra), and (3) the Dec relic ladder: Headhunter's Medal refunds 3 Coins per upgrade, and Captain Brownbeard turns each upgrade into 2 free rolls. Every relic comes on an upgrade, so upgrading steadily is how Tuck makes the most profit.",
+  "loop": [
+   "T1 (turns 1-2): buy Hoarding Scavenger, play its 2 Treasures immediately, sell it once the slot is needed (+1 Coin). Upgrade to T2 by turn 3 to take Treasure Map (Dec): a Baewatch Treasure every Start Turn.",
+   "T2: Maxed-Out Carp Diem turns every 2 Treasures into a Coin (2 uses). Prodigal Penny turns each gain into +2/+2. Cursed Bounty Board + Ezra Dead-Eye hold the board.",
+   "T3: take Headhunter's Medal. Every later upgrade refunds 3 Coins (+2 free refreshes if Captain Brownbeard is your hero). Cutthroat Deckhand Wrangler and Blacklisted Bounty Board give free Pirates to sell (1 Coin each, plus Lockbeak/Mutiny triggers).",
+   "T4: Turncoat Corsair = fight with it, sell for 1 + 3 next turn. Prohibited Rum (Dec) + Ruh-Roh Dogsitter = Coin-neutral Baewatch Treasures.",
+   "T5: Lunging Leviathan buy-play-sell = 6 Treasures for 2 net Coins every turn it is offered. In Clan War prep runs and Gauntlet only, the dealer spells Unyielding Helmet / Hodler's Fallacy (Dec w1) add flat Coins."
+  ],
+  "bestCoinCards": [
+   "Maxed-Out Carp Diem",
+   "Menacing Carp Diem",
+   "Carp Diem",
+   "Turncoat Corsair",
+   "Jeweler Turncoat",
+   "Turncoat",
+   "Cthul-Boo Leviathan",
+   "Blacklisted Bounty Board",
+   "Lunging Leviathan",
+   "Ruh-Roh Dogsitter",
+   "Unity Unleashed"
+  ],
+  "refreshTips": [
+   "Captain Brownbeard: plan upgrades on turns you also want to roll. Each upgrade = 2 free Refreshes.",
+   "Pilot's Right-Hook ('Your next refresh has 2 random Pirates') and Ghost's Fiddler Hook (Mutiny(3): next Refresh has 2 Pirates with a random keyword) make one roll Pirate-heavy. Roll right after they fire.",
+   "Admiral Arabella (Legendary hero): 'The first 2 refreshes each turn only contain units from your most common faction.' Pirate-only rolls when you are hunting Bill.",
+   "Hustling Coinflipper (Jingle Jack): 'After you sell a unit, your next Refresh costs 1 less.' Pairs with sell churn.",
+   "Broker Booty Bill / Pie-rates Booty buffs last only 'until next turn'. Buy the buffed Pirates the same turn; do not count on a frozen shop keeping a buff that lasts 'until next turn'.",
+   "Off-rotation relics Candy Apple (first Refresh free), Captain Shark and Admiral Parrot (next refresh costs 0) are refresh savers when they return.",
+   "Clan War prep runs and Gauntlet only: the Dec week 1 dealer spells Unyielding Helmet ('Start Turn: Gain Coins equal to your Shop Tier.'), Hodler's Fallacy ('Get (1) Coin. This increases each turn, up to a max of 5.'), Frost Purse ('Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.') and Tuck's Last Shot ('The next time you would lose a heart, prevent it and get 3 Coins.') add value when drawn. Standard runs don't draw dealer spells, so the loop above doesn't count on them."
+  ],
+  "upgradeTiming": "Upgrade to T2 on turn 2-3 (Treasure Map comes with it), to T3 on turn 4-5 (Headhunter's Medal; Astute Dynamax and Bounty Hunter unlock), to T4 on turn 6-7 (Headhunter pays 3, Brownbeard 2 free rolls, Prohibited Rum), to T5 on turn 8-9 (Admiral Booty Bill, Staycation, Sun-Kissed, Mining Keepsake). Tuck's T1-T2 cards are weak, so take a few Group Stage losses rather than delaying T5. The engine snowballs in the Final Stage where only losses cost hearts."
+ },
+ "goldenPriorities": [
+  {
+   "name": "Astute Dynamax",
+   "why": "Golden: 'Plunder(1): Give your units +6/+6.' The row-only buff becomes board-wide and doubles. Best T3 triple."
+  },
+  {
+   "name": "Admiral Booty Bill",
+   "why": "Golden: 'When an ally's Plunder ability is triggered, give your units +6/+6 permanently.' Doubles the whole engine."
+  },
+  {
+   "name": "Staycation Leviathan",
+   "why": "Golden: 'Kickstart: Open 8 Baewatch Treasures.' +32/+32 per combat with Sun-Kissed."
+  },
+  {
+   "name": "Bodacious Booty",
+   "why": "Golden: 'Plunder(1): Gain +6/+6 permanently.' Plus the Treasure-effect copy."
+  },
+  {
+   "name": "Cursed Bounty Board",
+   "why": "Golden: 'Taunt. Death: Set a Bounty on 4 random enemies.' A cheap T2 triple that doubles Bounty payoffs and gives a T3 Discover."
+  },
+  {
+   "name": "Hoarding Scavenger",
+   "why": "Golden: 'Play: Get 4 Treasures.' A T1 triple that floods Plunder early and gives a T2 Discover."
+  },
+  {
+   "name": "Zahara Trueshot",
+   "why": "Golden: 'give 2 ally Pirates a random keyword and give your units +4/+4 permanently' per Bounty."
+  },
+  {
+   "name": "Sun-Kissed Seraphine",
+   "why": "Golden: '+8/+8 permanently' per Treasure opened in combat."
+  },
+  {
+   "name": "Lily-Livered Lockbeak",
+   "why": "Golden: 'When you sell a Pirate, give allies +6/+4.'"
+  },
+  {
+   "name": "Twofold Pilot",
+   "why": "Golden: same doubling with '(2 left!)'. Two doubled front-row combat triggers."
+  },
+  {
+   "name": "Lunging Leviathan",
+   "why": "Golden: 'Play: Get 3 Golden Treasures. Sell: Get 3 Golden Treasures.'"
+  }
+ ],
+ "gamePlans": [
+  {
+   "name": "Admiral's Plunder (Treasure chain)",
+   "opener": "T1 Hoarding Scavenger + Muscular Sinbad. Play every Treasure the turn you get it. T2 upgrade for Treasure Map (Baewatch every Start Turn). Add Cursed Bounty Board as the Taunt front. (Heroes listed = the 5 to equip on Tuck, in priority order; you play whichever one the run offers. Relics: Treasure Map and Prohibited Rum mean the Dec 2026 Baewatch versions.)",
+   "midgame": "T3: Astute Dynamax (aim for golden), Maxed-Out Carp Diem for Coins, Headhunter's Medal. T4: Marauding Pilot and Lavish Turncoat (opens a Treasure every Start Turn). Frostgild + any golden for +6/+6 per turn.",
+   "endgame": "T5: Admiral Booty Bill first, then Bodacious Booty and Seraphine Bloodwind. Each Treasure = +12/+12 to every unit. Lunging Leviathan buy-play-sell every time it shows up. Optional, Clan War prep runs and Gauntlet only: cast the dealer spell Yule Express when you draw it.",
+   "keyPieces": [
+    "Admiral Booty Bill",
+    "Bodacious Booty",
+    "Astute Dynamax",
+    "Seraphine Bloodwind",
+    "Muscular Sinbad",
+    "Marauding Pilot",
+    "Lunging Leviathan",
+    "Hoarding Scavenger",
+    "Lavish Turncoat"
+   ],
+   "heroes": [
+    "Frostgild",
+    "Lieutenant Sam",
+    "Captain Brownbeard",
+    "Gideon",
+    "Captain Slow"
+   ],
+   "relics": [
+    "Treasure Map#Relic_SK_9_1",
+    "Headhunter's Medal",
+    "Prohibited Rum#Relic_SK_9_3"
+   ],
+   "loadout": [
+    {
+     "card": "Chortling Buccaneer",
+     "budget": "Brineblade Buccaneer",
+     "why": "Kickstart opens a Treasure every fight (counts for Plunder and the Booty counters)"
+    },
+    {
+     "card": "Hoarding Scavenger",
+     "budget": "Deep-Sea Scavenger",
+     "why": "2 Treasures on Play, the best T1 Plunder fuel"
+    },
+    {
+     "card": "Muscular Sinbad",
+     "why": "Plunder(1) at T1 (Rare): an extra Bill trigger per Treasure"
+    },
+    {
+     "card": "Casual Ezra",
+     "budget": "Ezra One-Eye",
+     "why": "Attack: open a Treasure"
+    },
+    {
+     "card": "Cursed Bounty Board",
+     "budget": "Black-Mark Bounty Board",
+     "why": "Taunt soak; Bounties drop Treasures"
+    },
+    {
+     "card": "Maxed-Out Carp Diem",
+     "budget": "Carp Diem",
+     "why": "Plunder(2) Coins"
+    },
+    {
+     "card": "Prodigal Penny",
+     "budget": "Uncanny Penny",
+     "why": "+2/+2 per Coin gain"
+    },
+    {
+     "card": "Cutthroat Deckhand Wrangler",
+     "budget": "Spotter Deckhand Wrangler",
+     "why": "Plunder(2): free Pirates"
+    },
+    {
+     "card": "Ruthless Bounty Hunter",
+     "budget": "Intimidating Bounty Hunter",
+     "why": "Taunt + Death Treasure"
+    },
+    {
+     "card": "Astute Dynamax",
+     "budget": "Clever Dynamax",
+     "why": "Plunder(1); golden = units +6/+6"
+    },
+    {
+     "card": "Lily-Livered Lockbeak",
+     "budget": "Savvy Lockbeak",
+     "why": "Sells of spent Scavengers/Lunging buff allies"
+    },
+    {
+     "card": "Marauding Pilot",
+     "budget": "Ransacking Pilot",
+     "why": "Plunder(2): units +3/+3 permanently"
+    },
+    {
+     "card": "Lavish Turncoat",
+     "budget": "Turncoat Corsair",
+     "why": "Opens Treasures every Start Turn"
+    },
+    {
+     "card": "Sunken Tidal",
+     "budget": "Foundering Tidal",
+     "why": "Plunder(3) Multistrike/Cleave"
+    },
+    {
+     "card": "Tsunami Titan",
+     "why": "Opens Treasures as Pirates deal damage"
+    },
+    {
+     "card": "Bodacious Booty",
+     "budget": "Avaricious Booty",
+     "why": "Plunder(1), Baewatch-legal"
+    },
+    {
+     "card": "Admiral Booty Bill",
+     "budget": "Booty Bill",
+     "why": "The engine"
+    },
+    {
+     "card": "Zahara Trueshot",
+     "budget": "Zahara Niceshot",
+     "why": "Bounty drops back the chain"
+    },
+    {
+     "card": "Lunging Leviathan",
+     "budget": "Leviathan",
+     "why": "6 Treasures per buy-play-sell"
+    },
+    {
+     "card": "Seraphine Bloodwind",
+     "why": "Plunder(1): front Pirate +3/+3 permanently"
+    }
+   ]
+  },
+  {
+   "name": "Baewatch Beach Bomb (combat opens)",
+   "opener": "Chortling Buccaneer and Radical Scavenger, Cursed Bounty Board. T2 Treasure Map. Marooned Bounty Board and Chortling build Kickstart count toward Mining Keepsake. (Heroes listed = the 5 to equip on Tuck, in priority order; you play whichever one the run offers. Relics: Treasure Map and Prohibited Rum mean the Dec 2026 Baewatch versions.)",
+   "midgame": "T3-T4: Astute Dynamax for early scaling, Tubular Turncoat and Big Kahuna Titan, Twofold Pilot. Get Bodacious online as soon as T5 opens.",
+   "endgame": "Staycation Leviathan in slot 1 + Sun-Kissed Seraphine + Bodacious Booty + Admiral Booty Bill: +28/+28 to every unit per combat (Sun-Kissed 16 + Bill 12). Twofold Pilot (front-row Staycation) or Mining Keepsake (if Staycation is your first Kickstart) can double it. Gideon, if he is your hero, adds a Taunt decoy.",
+   "keyPieces": [
+    "Staycation Leviathan",
+    "Sun-Kissed Seraphine",
+    "Bodacious Booty",
+    "Admiral Booty Bill",
+    "Big Kahuna Titan",
+    "Tubular Turncoat",
+    "Twofold Pilot"
+   ],
+   "heroes": [
+    "Frostgild",
+    "Lieutenant Sam",
+    "Captain Brownbeard",
+    "Gideon",
+    "Bonnie \"Maid\" Riley"
+   ],
+   "relics": [
+    "Treasure Map#Relic_SK_9_1",
+    "Headhunter's Medal",
+    "Prohibited Rum#Relic_SK_9_3"
+   ],
+   "loadout": [
+    {
+     "card": "Chortling Buccaneer",
+     "budget": "Buccaneer",
+     "why": "Kickstart opener for Sun-Kissed and the Keepsake count"
+    },
+    {
+     "card": "Radical Scavenger",
+     "budget": "Tidal Scavenger",
+     "why": "Play and Death: Baewatch Treasure (Bodacious-legal)"
+    },
+    {
+     "card": "Muscular Sinbad",
+     "why": "Cheap Plunder(1)"
+    },
+    {
+     "card": "Casual Ezra",
+     "why": "Attack opener in slot 1 with Bonnie"
+    },
+    {
+     "card": "Marooned Bounty Board",
+     "budget": "Bounty Board",
+     "why": "Kickstart Bounty; adds Kickstart count"
+    },
+    {
+     "card": "Maxed-Out Carp Diem",
+     "budget": "Carp Diem",
+     "why": "Coins"
+    },
+    {
+     "card": "Venture Penny",
+     "budget": "Uncanny Penny",
+     "why": "End Turn buffs scale with golden"
+    },
+    {
+     "card": "Opportunistic Deckhand Wrangler",
+     "budget": "Spotter Deckhand Wrangler",
+     "why": "Kickstart: free T2+ Pirate each fight"
+    },
+    {
+     "card": "Intimidating Bounty Hunter",
+     "budget": "Bounty Hunter",
+     "why": "Death Treasure; Tubular opens it"
+    },
+    {
+     "card": "Peeping Dynamax",
+     "budget": "Trainable Dynamax",
+     "why": "Death: 2 Baewatch (opened if hand full)"
+    },
+    {
+     "card": "Seeker Lockbeak",
+     "budget": "Squawking Lockbeak",
+     "why": "Kickstart Bounties; repeat with golden ally"
+    },
+    {
+     "card": "Twofold Pilot",
+     "budget": "Ransacking Pilot",
+     "why": "Doubles front Staycation"
+    },
+    {
+     "card": "Tubular Turncoat",
+     "budget": "Turncoat",
+     "why": "Combat Treasures become opens"
+    },
+    {
+     "card": "Foundering Tidal",
+     "budget": "Tidal Wraith",
+     "why": "Multistrike for Casual Ezra/Big Kahuna"
+    },
+    {
+     "card": "Big Kahuna Titan",
+     "budget": "Maelstrom Titan",
+     "why": "Each Pirate attack opens a Baewatch"
+    },
+    {
+     "card": "Bodacious Booty",
+     "budget": "Blasting Booty",
+     "why": "The only Baewatch Plunder unit"
+    },
+    {
+     "card": "Admiral Booty Bill",
+     "budget": "Booty Bill",
+     "why": "Converts Bodacious triggers into board stats"
+    },
+    {
+     "card": "Zahara Soakshot",
+     "budget": "Zahara",
+     "why": "After 6 Treasures in combat, deal its DMG (Baewatch card)"
+    },
+    {
+     "card": "Staycation Leviathan",
+     "budget": "Hostile Leviathan",
+     "why": "Opens 4 Baewatch at Kickstart"
+    },
+    {
+     "card": "Sun-Kissed Seraphine",
+     "why": "+4/+4 to all units per combat open"
+    }
+   ]
+  },
+  {
+   "name": "Bounty Blanket (Trueshot)",
+   "opener": "Scalawag/Brineblade Buccaneer + Cursed Bounty Board + Ezra Dead-Eye (+4/+1 per Bounty). Cutlass Crowe or Restless Tax Collector from turn 1. (Heroes listed = the 5 to equip on Tuck, in priority order; you play whichever one the run offers. Relics: Treasure Map and Prohibited Rum mean the Dec 2026 Baewatch versions.)",
+   "midgame": "T3: Bloodhound Bounty Hunter (marks damaged enemies), Lookout Dynamax, Seeker Lockbeak. T4: Marauding Pilot / Lavish Turncoat, Seismic Titan for back-row splash damage that marks the back row.",
+   "endgame": "T5: Zahara Trueshot (+2/+2 to all per Bounty), Booty Hunter, Cthul-Boo Leviathan (2 Bounties per Pirate sold this turn), Admiral Booty Bill to turn Bounty drops into Plunder.",
+   "keyPieces": [
+    "Zahara Trueshot",
+    "Bloodhound Bounty Hunter",
+    "Ezra Dead-Eye",
+    "Cursed Bounty Board",
+    "Booty Hunter",
+    "Cthul-Boo Leviathan",
+    "Lookout Dynamax"
+   ],
+   "heroes": [
+    "Frostgild",
+    "Restless Tax Collector",
+    "Lieutenant Sam",
+    "Captain Brownbeard",
+    "Cutlass Crowe"
+   ],
+   "relics": [
+    "Treasure Map#Relic_SK_9_1",
+    "Headhunter's Medal",
+    "Prohibited Rum#Relic_SK_9_3"
+   ],
+   "loadout": [
+    {
+     "card": "Scalawag Buccaneer",
+     "budget": "Brineblade Buccaneer",
+     "why": "Marks attack targets; Pirates +4 DMG vs Bounty"
+    },
+    {
+     "card": "Abyssal Scavenger",
+     "budget": "Deep-Sea Scavenger",
+     "why": "Treasure on Play, +2/+2 x2 on Sell"
+    },
+    {
+     "card": "Stalwart Sinbad",
+     "budget": "Brawny Sinbad",
+     "why": "Bounty drops feed its Plunder(2) +3/+3 permanently"
+    },
+    {
+     "card": "Ezra Dead-Eye",
+     "budget": "Ezra One-Eye",
+     "why": "+4/+1 permanently per Bounty"
+    },
+    {
+     "card": "Cursed Bounty Board",
+     "budget": "Black-Mark Bounty Board",
+     "why": "Taunt; Death 2 Bounties"
+    },
+    {
+     "card": "Bonanza Carp Diem",
+     "budget": "Fruitful Carp Diem",
+     "why": "Cheaper, bigger buys"
+    },
+    {
+     "card": "Uncanny Penny",
+     "budget": "Blessed Penny",
+     "why": "Steady End Turn growth"
+    },
+    {
+     "card": "Cutthroat Deckhand Wrangler",
+     "budget": "Spotter Deckhand Wrangler",
+     "why": "Free Pirates"
+    },
+    {
+     "card": "Bloodhound Bounty Hunter",
+     "budget": "Bounty Hunter",
+     "why": "Marks enemies as they take damage"
+    },
+    {
+     "card": "Lookout Dynamax",
+     "budget": "Clever Dynamax",
+     "why": "+3/+3 to killers of Bountied enemies"
+    },
+    {
+     "card": "Seeker Lockbeak",
+     "budget": "Squawking Lockbeak",
+     "why": "Kickstart Bounties"
+    },
+    {
+     "card": "Marauding Pilot",
+     "budget": "Ransacking Pilot",
+     "why": "Bounty Treasures → Plunder(2) +3/+3"
+    },
+    {
+     "card": "Lavish Turncoat",
+     "budget": "Turncoat Corsair",
+     "why": "Treasures every Start Turn"
+    },
+    {
+     "card": "Sunken Tidal",
+     "budget": "Foundering Tidal",
+     "why": "Multistrike → more attacks/marks"
+    },
+    {
+     "card": "Seismic Titan",
+     "budget": "Maelstrom Titan",
+     "why": "Back-row splash hits mark more enemies"
+    },
+    {
+     "card": "Booty Hunter",
+     "why": "Pirates +1/+1 per Bounty, grows permanently"
+    },
+    {
+     "card": "Admiral Booty Bill",
+     "budget": "Booty Bill",
+     "why": "Bounty drops → Plunder → board stats"
+    },
+    {
+     "card": "Zahara Trueshot",
+     "budget": "Zahara Niceshot",
+     "why": "+2/+2 to all units per Bounty"
+    },
+    {
+     "card": "Cthul-Boo Leviathan",
+     "budget": "Hostile Leviathan",
+     "why": "Mass Bounties at Kickstart"
+    },
+    {
+     "card": "Seraphine Bloodwind",
+     "why": "Plunder(1) front-row growth from Bounty drops"
+    }
+   ]
+  },
+  {
+   "name": "Mutiny Market (sell churn)",
+   "opener": "Abyssal Scavenger, Hoarding Scavenger sells, Blacklisted Bounty Board (sell → new Pirate). Keep Coins flowing with Carp Diem. (Heroes listed = the 5 to equip on Tuck, in priority order; you play whichever one the run offers. Relics: Treasure Map and Prohibited Rum mean the Dec 2026 Baewatch versions.)",
+   "midgame": "T3: Lily-Livered Lockbeak + Sugar-Blast Bounty Hunter (Mutiny(2) units +4/+4 and a Treasure), Pumpkin-Slasher Ezra for replacement Pirates. T4: Tidal Flash-Sale and Jeweler/Turncoat Smuggler, Ghost's Fiddler Hook rolls.",
+   "endgame": "T5: Cthul-Boo Leviathan (Bounties scale with sells this turn) + Zahara Trueshot, Pie-rates Booty, Admiral Booty Bill. Optional, Clan War prep runs and Gauntlet only: the dealer spell Frost Purse on the big churn turn.",
+   "keyPieces": [
+    "Lily-Livered Lockbeak",
+    "Sugar-Blast Bounty Hunter",
+    "Blacklisted Bounty Board",
+    "Pumpkin-Slasher Ezra",
+    "Tidal Flash-Sale",
+    "Cthul-Boo Leviathan"
+   ],
+   "heroes": [
+    "Frostgild",
+    "Lieutenant Sam",
+    "Captain Brownbeard",
+    "Gideon",
+    "High Guardian Liora"
+   ],
+   "relics": [
+    "Treasure Map#Relic_SK_9_1",
+    "Headhunter's Medal",
+    "Prohibited Rum#Relic_SK_9_3"
+   ],
+   "loadout": [
+    {
+     "card": "Chortling Buccaneer",
+     "budget": "Buccaneer",
+     "why": "Kickstart Treasure"
+    },
+    {
+     "card": "Abyssal Scavenger",
+     "budget": "Tidal Scavenger",
+     "why": "Sell: 2 allies +2/+2"
+    },
+    {
+     "card": "Incendiary Sinbad",
+     "budget": "Brawny Sinbad",
+     "why": "Plunder(2) row buff from Smuggler Treasures"
+    },
+    {
+     "card": "Pumpkin-Slasher Ezra",
+     "why": "Mutiny(2): get a Pirate (2 uses)"
+    },
+    {
+     "card": "Blacklisted Bounty Board",
+     "why": "Sell: get a Pirate. A self-replacing sale"
+    },
+    {
+     "card": "Menacing Carp Diem",
+     "budget": "Carp Diem",
+     "why": "Coin Spells bank the extra"
+    },
+    {
+     "card": "Prodigal Penny",
+     "budget": "Lucky Penny",
+     "why": "Coin gains → +2/+2"
+    },
+    {
+     "card": "Cunning Deckhand Wrangler",
+     "budget": "Deckhand Wrangler",
+     "why": "Death: random Pirate to sell"
+    },
+    {
+     "card": "Sugar-Blast Bounty Hunter",
+     "budget": "Gummy-Gunner Bounty Hunter",
+     "why": "Mutiny(2): units +4/+4, open a Treasure"
+    },
+    {
+     "card": "Astute Dynamax",
+     "budget": "Trainable Dynamax",
+     "why": "Plunder(1) from Smuggler/Sugar-Blast Treasures"
+    },
+    {
+     "card": "Lily-Livered Lockbeak",
+     "budget": "Savvy Lockbeak",
+     "why": "+3/+2 to all allies per Pirate sold"
+    },
+    {
+     "card": "Ghost's Fiddler Hook",
+     "why": "Mutiny(3): Pirate rolls with keywords"
+    },
+    {
+     "card": "Turncoat Smuggler",
+     "budget": "Turncoat Corsair",
+     "why": "Sell a Pirate → Treasure (4 uses)"
+    },
+    {
+     "card": "Tidal Flash-Sale",
+     "why": "Sell: 2 Pirates"
+    },
+    {
+     "card": "Candy-Cache Titan",
+     "budget": "Sugar-Free Titan",
+     "why": "Move stats from sold to bought Pirate"
+    },
+    {
+     "card": "Pie-rates Booty",
+     "budget": "Sweet-Treat Booty",
+     "why": "Shop Pirates +3/+3 per Pirate sold this game"
+    },
+    {
+     "card": "Admiral Booty Bill",
+     "budget": "Booty Bill",
+     "why": "Plunder payoff for the churn Treasures"
+    },
+    {
+     "card": "Zahara Trueshot",
+     "budget": "Zahara",
+     "why": "Cthul-Boo Bounties → +2/+2 to all each"
+    },
+    {
+     "card": "Cthul-Boo Leviathan",
+     "why": "2 Bounties per Pirate sold this turn"
+    },
+    {
+     "card": "Arbiter Seraphine",
+     "budget": "Seraphine the Fair",
+     "why": "Gains keywords in shop per Pirate sold; passes them on"
+    }
+   ]
+  }
+ ],
+ "slotCoverage": {
+  "note": "All 20 Tuck slots appear above. Filler versions: Barnacle Buccaneer (worse Brineblade), Scavenger/Tidal Scavenger (1 Treasure only on Sell), Sinbad (temporary DMG), Ezra/Blindside Ezra (temporary gains vs Dead-Eye's permanent), Bounty Board (Death without Taunt, 1 Bounty), Fruitful Carp Diem (discount only), Lucky/Blessed Penny (self-only growth), Deckhand Wrangler (T1-2 Pirates), Dynamax/Trainable (small Plunder(1) buffs, but still Bill triggers), Lockbeak/Squawking (Pirate-only sell buffs), Plundering Pilot (Plunder(3) +2/+1), Turncoat (2 Coins next turn), Tidal Wraith/Tidal Harbinger (temporary/random), Sea Titan (half DMG to one back-row enemy), Blasting Booty/Sweet-Treat Booty (weaker versions), Booty Bill/Captain Booty Bill (self/row versions of Admiral), Zahara (3 targets), Leviathan (Death-only), Seraphine/Seraphine the Fair (smaller spend payoffs)."
+ }
+}

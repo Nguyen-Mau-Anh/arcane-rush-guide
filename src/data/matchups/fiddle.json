@@ -1,0 +1,732 @@
+{
+  "dealer": "fiddle",
+  "vs": [
+    {
+      "opponent": "thunk",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "Thunk scales by attacking more often, and every Thunk swing feeds Fiddle. Heckle is 'Before an enemy attacks X times, do something', so each Multistrike from Uruk Captain ('Kickstart: Give Orc allies in my row Multistrike and Rage'), each Double Trouble and each Two-Time Kaz swing fires every living Heckle(1) unit. That means Delirious Duo ('Give your units +6/+3 permanently'), After-You Straggler and Rampant-Ref Dodo all trigger, and Overhead Outrider pays '+9/+1 for every Heckle triggered last combat' at End Turn. Tyrranical Tul'Rag's '+12/+4 to all allies when an Orc attacks' lasts only for that combat, while Fiddle's gains are permanent. Rage only keeps the attacker alive during its own attack, so it does not protect against Fiddle's Taunt Shroomers or Trap pings. Thunk's real answers are hits that land before or outside the swing: Double-Nocked Farshot's 'Kickstart and Attack: Deal 5 DMG to the enemy with the lowest HP' and Farshot Volley's 'Attack: Deal 6 DMG to units in the back row' reach the back-row Heckle units, and the Overwhelm Axers clear 1-HP Traps. Early on, Whetstone Armsbearer stacks can also beat Fiddle before Tier 4.",
+      "howToWin": [
+        "Turns 1-5: don't race Armsbearer. Smug Rigger and Euphoric Sapper put Revive and Taunt Traps in its way. Tap-In Scavenger turns Thunk's early attacks into coins ('Heckle(1): Gain 1 Coin next turn').",
+        "Tier 4: put Delirious Duo in the back row behind a living column. A Captain row with Multistrike adds 3 or more extra swings per fight, and each one gives your board another +6/+3 permanently.",
+        "Tier 5: Rampant-Ref Dodo plus Overhead Outrider. Against Thunk, 12 or more Heckles per combat is normal, so Overhead alone gives +108/+12 or more to every unit at End Turn.",
+        "Poison Siphon on the carry: Frothing Guzzler Poisons 'the strongest enemy' (usually the stacked Kaz or Tul'Rag), and Glowcap Cherisher hands half its permanent Armsbearer/Taskmaster stacks to the ally on its left every Start Turn.",
+        "Take Vyper Shroom at Tier 4 so the back-right unit (Duo) starts each fight with Barrier against Farshot Volley's back-row hit."
+      ],
+      "positioning": "Delirious Duo goes in slot 6, which Vyper Shroom gives Barrier and Stealth. Rampant-Ref Dodo goes in slot 4 or 5. Put Taunt Shroomers in front to soak the Multistrike Rage swings. Farshot Volley hits the whole back row, so give your back-row Heckle units HP, not DMG. Overhead Outrider can go anywhere, because End Turn fires in the Recruit Phase.",
+      "threats": [
+        "Whetstone Armsbearer",
+        "Farshot Volley",
+        "Double-Nocked Farshot",
+        "Overwhelming Kaz",
+        "Tyrranical Tul'Rag",
+        "Uruk Captain"
+      ],
+      "tech": [
+        "Delirious Duo",
+        "Rampant-Ref Dodo",
+        "Overhead Outrider",
+        "After-You Straggler",
+        "Frothing Guzzler",
+        "Glowcap Cherisher",
+        "Vyper Shroom"
+      ]
+    },
+    {
+      "opponent": "roni",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "Roni grows in the Recruit Phase, which Fiddle can't stop, but its combat tools add attacks, and attacks feed Heckle. Windstrike Grandmaster gives its row Multistrike. Quickshot Archer ('When an enemy unit is summoned, I attack it immediately. (5 left!)') attacks Fiddle's Traps as they appear. Each of those swings is a Heckle trigger, and each Trap it kills still fires its Death (Tumbler Trap: 'Deal 2 DMG to an enemy and improve this by 2 DMG everywhere') and counts for Crash-Course Outrider. Roni's permanent carries are single units (Faelan Twinspell: 'Combo: Give me +7/+5 permanently'), which makes them good targets for Frothing Guzzler plus Glowcap Cherisher. Roni has little back-row reach: Aerion Cloudscale's hero Flying, and Aeris Stormsplitter, whose Cleave lasts 'until next turn' and only hits the target's row neighbours. On Roni's side, Barrier (Oakheart Warden, Faelan's Barrier mode) blanks the first ping from Traps and Danglers.",
+      "howToWin": [
+        "Race permanent stats with permanent stats. Delirious Duo plus Rampant-Ref Dodo plus Overhead Outrider keep pace with Faelan and Recurring Archivist growth in the Final Stage.",
+        "Let Quickshot Archer waste its 5 shots on Tumbler Traps from Smug Rigger and Scheming Scavenger. Every shot is a Heckle, and every dead Trap pings back.",
+        "Point Frothing Guzzler at Faelan Twinspell. Poisoned still lands even if the 2 DMG hits Barrier, and Glowcap Cherisher or Glowcap Reverie then copies half its stats every Start Turn.",
+        "Use Dangler Surprise ('Heckle(1) and Death: Deal 4 DMG to a random enemy') to strip Barriers before your Apex Dodo Trap or Halfback Glowcap swings."
+      ],
+      "positioning": "Roni has no printed Flying, so the column shield holds: keep Duo and Dodo behind living front units. Aeris Stormsplitter's Cleave hits a row's neighbours, so don't line your three most valuable units up in one row. Barbarian Jordani is worth it when Roni's Ranged carries sit in the back: the row swap pulls them forward, and your units deal double damage to the back row.",
+      "threats": [
+        "Faelan Twinspell",
+        "Recurring Archivist",
+        "Unifying Swordmaster",
+        "Aeris Stormsplitter",
+        "Oakheart Warden",
+        "Quickshot Archer"
+      ],
+      "tech": [
+        "Delirious Duo",
+        "Rampant-Ref Dodo",
+        "Overhead Outrider",
+        "Frothing Guzzler",
+        "Glowcap Cherisher",
+        "Dangler Surprise",
+        "Barbarian Jordani"
+      ]
+    },
+    {
+      "opponent": "jingle_jack",
+      "score": -1,
+      "verdict": "Unfavored",
+      "why": "A neutral-heavy board holds several cards that answer Fiddle's engine. Getova Here ('Kickstart: Enemy units swap rows') moves Delirious Duo and Rampant-Ref Dodo into the front row before the first swing. Vengeful Shakka ('Kickstart: Steal Taunt from all enemy units') strips the printed Taunt from Grooming and Prize-Winning Shroomer. Shay the Warden ('Give Barrier to your units with Taunt') blanks the first Trap and Dangler ping on each Taunt body. Deadly Joke ('Death: Destroy the enemy that killed me') kills whatever finishes it. Sovereign Shakka spreads its stats evenly across the board, so Glowcap Cherisher's half-stats steal takes little. Fiddle still collects a Heckle on every Jack attack, and Jack has no reliable Cleave (only Swanky Couple's random grant), so Traps keep soaking attacks.",
+      "howToWin": [
+        "Use Taunt that arrives after Kickstart. Vengeful Shakka only steals at Kickstart, so Traps from Euphoric Sapper ('Death: Summon a Tumbler Trap, then give it Taunt and Revive'), Junkpiled Sapper (Attack) and Prize-Winning Shroomer's Toxic Trap keep their Taunt.",
+        "Build so that Getova's swap costs you little. Taunt ignores back-row shielding, so Taunt units moved to the back still pull the attacks. Keep Duo's HP high, because the swap may put it in front.",
+        "Let a cheap unit (a Trap, Nasty Heckler) take the Deadly Joke kill, never Halfback Glowcap or an Apex-boosted carry.",
+        "Win with the Heckle storm and End Turn payouts (Overhead Outrider), which Jack's Kickstart tricks cannot undo, not with Poison Siphon."
+      ],
+      "positioning": "Expect the rows to swap. Put a Taunt body in each row, and put Delirious Duo where it survives in front for a turn (3/8 base plus permanent stacks). Vyper Shroom's back-right Barrier is applied at Kickstart; its order against Getova's swap is not confirmed, so don't rely on it here.",
+      "threats": [
+        "Getova Here",
+        "Vengeful Shakka",
+        "Shay the Warden",
+        "Deadly Joke",
+        "Sovereign Shakka",
+        "Double-Trouble Bjorn"
+      ],
+      "tech": [
+        "Euphoric Sapper",
+        "Junkpiled Sapper",
+        "Prize-Winning Shroomer",
+        "Delirious Duo",
+        "Overhead Outrider",
+        "Rampant-Ref Dodo"
+      ]
+    },
+    {
+      "opponent": "barmund",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Both dealers are late, permanent scalers that barely touch each other's engine. Barmund's growth happens in the Recruit Phase (Cheerer's Union: 'When you trigger a Cheers ability, give your units +5/+5'; Toastmaster Thorim), which Fiddle cannot disrupt. Fiddle's Heckles fire on every Barmund attack, and Barmund has almost no back-row reach: its only spill is Overwhelm on AWOL Warcrier and Dromlim Smash, where excess damage hits one random enemy. On Barmund's side, Barrier Rock Bouncers and Skab's Shield blank the first Trap and Dangler pings. Its stats are spread board-wide, so Poison Siphon takes half of only one unit. Its Taunt walls (Grand Vaultkeeper) are where Poisoned pays off: 'After this unit is damaged, it takes DMG equal to the total DMG it received this combat', which roughly doubles damage into high-HP walls.",
+      "howToWin": [
+        "Barmund is weak on Tier 1-2 boards too. Take Group Stage wins with a Tier 3 Trap wall (Smug Rigger, Euphoric Sapper, Prize-Winning Shroomer) and Crash-Course Outrider before the Tier 4 Unions land.",
+        "Late game, match Barmund's Union growth with Delirious Duo, Rampant-Ref Dodo and Overhead Outrider. Golden Duo (+12/+6 per Heckle) is the priority.",
+        "Barbarian Jordani: 'Enemy units swap rows. Your units deal double damage to enemies in the back row.' Taunt walls swapped to the back still draw your attacks but take double damage.",
+        "Megashroom Meltdown ('Heckle(1): Give Poisoned to 2 enemies and give your Goblins +2/+2 permanently') Poisons the big Taunt walls so every later hit counts twice."
+      ],
+      "positioning": "Overwhelm spill lands on a random enemy, so the back row isn't safe. Give Delirious Duo HP and Vyper Shroom's Barrier (slot 6). Keep 1-HP Traps away from the column in front of your carries: when they die, the carry behind them is exposed.",
+      "threats": [
+        "Cheerer's Union",
+        "Toastmaster Thorim",
+        "AWOL Warcrier",
+        "Dromlim Smash",
+        "Grand Vaultkeeper",
+        "Skab's Shield"
+      ],
+      "tech": [
+        "Barbarian Jordani",
+        "Megashroom Meltdown",
+        "Delirious Duo",
+        "Overhead Outrider",
+        "Crash-Course Outrider",
+        "Vyper Shroom"
+      ]
+    },
+    {
+      "opponent": "gorm",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "Survive reads 'When you survive an attack (either you attack an enemy or an enemy attacks you)'. It pays Gorm against any board, so Fiddle's Traps are not a special gift, and three things in Fiddle's kit point this matchup Fiddle's way. (1) Heckle reads 'Before an enemy attacks X times, do something', so Fiddle's buffs land before Gorm's swing connects. Delirious Duo's 'Heckle(1): Give your units +6/+3 permanently' and After-You Straggler's 'Heckle(1): Give allies +3/+1 permanently' also hit the Traps already on the board. A Taunting Rigger's 0/1 Tumbler Trap is 6/4 after one Duo Heckle, before the first Gorm unit hits it. Low-HP Survive units such as Yeti Clubber (1/3) die on that swing, and a dead unit gets no Survive. Volley Yeti Huckster (8/4) has the same problem once Heckle stacks outpace its Kickstart self-trigger. (2) Fiddle chooses where Gorm's swings land. Clean-Sheet Fumigator's 'Heckle(1): Gain Barrier and force the attack to target me' sends the attack into an 8/8 Barrier. Booby Trap's 'Ambush: Give Confused to a random enemy. It attacks me immediately' forces an extra attack, which is another Heckle, and Confused makes that unit 'deal half my damage to a random ally first'. (3) Cleave clearing Traps feeds Fiddle. Rampaging Yeti on the Rocks (Multistrike, Survive gains Cleave) and Cael Splitshot trigger Tumbler Trap's 'Death: Deal 2 DMG to an enemy and improve this by 2 DMG everywhere' and Toxic Trap's 'Death: Deal 5 DMG to an enemy, then give it Poisoned'. Bone-Rattling Madcap gives 'Goblins everywhere +4 DMG' for each Goblin death. Mayday Outrider, Crash-Course Outrider and Foolhardy Outrider scale with 'each Goblin that died last combat'. Gorm's real threats are still Volley Yeti Huckster's 'Kickstart and Attack: Trigger all Survive abilities of your units', Rhino Ravager ('+6 DMG permanently for each ally with Survive') and Riderless Rhino ('your units +3/+3 permanently'). Those two Rhinos and Cold as Ice Queen have Barrier, so they ignore the first hit and get a Survive off it. Fiddle's best answers (Delirious Duo T4, Clean-Sheet Fumigator and the Outriders T5) are Tier 4-5, so this is +1, not +2.",
+      "howToWin": [
+        "Make Heckle the engine. Delirious Duo first, then After-You Straggler and Nasty Heckler. Each Gorm swing fires them before it connects, so your Traps and front-liners hit back hard enough to kill the attacker instead of feeding its Survive.",
+        "Put Taunt on Traps (Reckless Scavenger, Junkpiled Sapper, Grooming Shroomer, Prize-Winning Shroomer) so Gorm's early swings go into bodies that a Heckle has already buffed and that pay out on Death.",
+        "At Tier 5, Clean-Sheet Fumigator ('force the attack to target me', with Barrier) keeps Gorm's swings off Duo and the Outriders. Spring-Loaded Trickster or Over-Cranked Trickster brings Booby Trap, which forces a Confused attack, one more Heckle with half its damage on a Gorm ally.",
+        "Let Cleave clear Traps. Bone-Rattling Madcap, Mayday Outrider, Crash-Course Outrider and Foolhardy Outrider turn those Goblin deaths into damage now and stats next turn.",
+        "Kill Volley Yeti Huckster (4 HP) before its Survive stacks grow. Scorching Dangler or Dangler Surprise ('Deal 4 DMG to a random enemy') can do it, and Barbarian Jordani's row swap plus double back-row damage reaches it and Glacial Gains: Warcry behind Cold as Ice Queen."
+      ],
+      "positioning": "Front row: Taunt Traps and Clean-Sheet Fumigator, where Gorm has to swing into Heckle-buffed bodies. Back row: Delirious Duo, Overhead Outrider and the other Outriders, away from Cleave targets (Gorm has no Flying to reach them). Cleave hits units next to the target. Cheap Traps next to each other are fine, because their deaths pay you, but don't stand Duo next to a Taunt Trap. Expect Hailwing Zenith, Battle-scarred Mountaineer and Cael Splitshot to Frostbite your attackers. Frostbite doesn't stop Heckles, so keep your damage in Heckle, Trap Death and End Turn effects.",
+      "threats": [
+        "Volley Yeti Huckster",
+        "Rhino Ravager",
+        "Riderless Rhino",
+        "Cold as Ice Queen",
+        "Cael Splitshot",
+        "Hailwing Zenith",
+        "Rampaging Yeti on the Rocks"
+      ],
+      "tech": [
+        "Delirious Duo",
+        "Clean-Sheet Fumigator",
+        "Spring-Loaded Trickster",
+        "Bone-Rattling Madcap",
+        "Overhead Outrider",
+        "Dangler Surprise",
+        "Barbarian Jordani"
+      ]
+    },
+    {
+      "opponent": "saya",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Saya's growth comes from summoning, not from hitting you. Shuriken Savant gives 'allies +6/+6 permanently' per Ninja summoned in combat, and Nightclaw Posse pays at End Turn, so Saya grows even in fights it loses, just like Fiddle. Saya's Captures only take its own allies (Gym-Rat Shuriken, Drop-Set Tekko, Oni Spirit), so Fiddle's Heckle units are never removed. Its summons attack, though (Gym-Rat Shuriken 'attack immediately'), and Iron-Grip Ambushido pays per Ninja attack, so Saya attacks a lot: every swing is a Heckle. Saya's counterplay is Straw Hat Ronin ('Ambush and Death: Deal 2 DMG to all enemies'), which wipes 1-HP Traps (their Death pings still fire), and Pouncing Nightclaw ('Avenge(1): give your units +5/+5 permanently'), which grows when its 1/2 summons die to you. Saya's back-row payoffs (Shuriken Savant 8/4, Iron-Grip Ambushido 5/4) are exposed to Fiddle's random-target pings. Stealth does not stop ability damage.",
+      "howToWin": [
+        "Heckle storm first. Saya's many attacks fill Overhead Outrider's count, and Rampant-Ref Dodo's 3 cascades fire on the first summoned Ninjas' swings.",
+        "Random pings snipe the back row. Dangler Surprise, Tumbler Trap deaths and Megashroom Meltdown's 2 Poisons per Heckle all ignore Stealth (Rin Shadowstrike's back-right unit).",
+        "Don't rely on Poison Siphon. Kunoichi Twinblade copies are summoned mid-combat, after Frothing Guzzler's Kickstart, so the 'strongest enemy' at Kickstart is usually not the real carry."
+      ],
+      "positioning": "Straw Hat Ronin deals 2 to every unit, so keep Heckle units above 2 HP (Nasty Heckler 2/2 dies, Delirious Duo 3/8 lives). Put Revive and Taunt bodies in front: Saya's summons attack immediately, and you want them to hit a Trap, not Duo.",
+      "threats": [
+        "Shuriken Savant",
+        "Nightclaw Posse",
+        "Iron-Grip Ambushido",
+        "Pouncing Nightclaw",
+        "Straw Hat Ronin",
+        "Kunoichi Twinblade"
+      ],
+      "tech": [
+        "Delirious Duo",
+        "Rampant-Ref Dodo",
+        "Overhead Outrider",
+        "Dangler Surprise",
+        "Megashroom Meltdown",
+        "Euphoric Sapper"
+      ]
+    },
+    {
+      "opponent": "tuck",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Tuck makes most of its value in the shop and at Kickstart, not by attacking: Admiral Booty Bill pays per Plunder, Staycation Leviathan's 'Kickstart: Open 4 Baewatch Treasures' feeds Sun-Kissed Seraphine's permanent per-open buff. So Tuck feeds fewer Heckles than attack-count dealers do. Tuck can also reach the back row: Seismic Titan's 'Attack: Deal my DMG randomly split across enemy units in the back row', Zahara Quickshot's Kickstart ping and Sunken Tidal's Cleave or Multistrike grant. Bloodhound Bounty Hunter sets a Bounty 'the first time any enemy takes damage', and a Bountied unit 'drops a Treasure upon death', so Fiddle's dying Traps can feed Tuck's Plunder. On the other side, Tuck's engine bodies sit in the back with low HP (Admiral Booty Bill 4/7), which Barbarian Jordani punishes. Bill spreads stats evenly, so Poison Siphon gains little.",
+      "howToWin": [
+        "Barbarian Jordani swaps Bill, Sun-Kissed Seraphine and the Titans to the front, and your units deal double damage to whatever Tuck had in front.",
+        "Against Bounty lines, cut the cheapest Trap makers and rely on Heckle payoffs (Delirious Duo, Overhead Outrider) and Taunt Shroomers, so you hand out fewer Treasure-dropping deaths.",
+        "Seismic Titan's back-row split and Zahara Quickshot's ping are both random. Give Duo HP and the Vyper Shroom Barrier.",
+        "Every Pirate swing (and Sunken Tidal's Multistrike) is still a Heckle, so Rampant-Ref Dodo plus Overhead keep pace in the Final Stage."
+      ],
+      "positioning": "Duo in slot 6 with Vyper Shroom. Taunt Shroomers in front so Tuck's attacks go into bodies that hit back. Leave Apex Dodo's Revive Trap as the first summon (Apex Dodo in an earlier slot than Smug Rigger).",
+      "threats": [
+        "Admiral Booty Bill",
+        "Staycation Leviathan",
+        "Sun-Kissed Seraphine",
+        "Seismic Titan",
+        "Zahara Quickshot",
+        "Bloodhound Bounty Hunter"
+      ],
+      "tech": [
+        "Barbarian Jordani",
+        "Delirious Duo",
+        "Overhead Outrider",
+        "Vyper Shroom",
+        "Apex Dodo",
+        "Grooming Shroomer"
+      ]
+    },
+    {
+      "opponent": "brimlet",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Brimlet's main growth (Mild Gorgon Zola: 'When a unit is discarded, give your units +6/+6', fed by Balrock) happens in the shop, out of Fiddle's reach. In combat it brings exactly what Fiddle hates. Lucifair, Terrorizer Lucifair and Lucifair Eveningstar 'destroy a random enemy' at Kickstart, which can hit Delirious Duo or Rampant-Ref Dodo. Cleaving Cerberus and Eternal Wrath ('Discarded: Give your Demons Cleave') sweep Trap rows. Fiddle's edge: Brimlet's combat plans build single carries (MVP Lucifair: 'Discard all units in your hand to gain their stats'; Fangirl Gorgon Zola's summoned hand-carry), which are ideal Poison Siphon targets. Every Ankle-Breaker Bullish it summons attacks, and that is a Heckle. Both dealers are slow, so the Final Stage decides it.",
+      "howToWin": [
+        "Poison Siphon: Frothing Guzzler Poisons the strongest enemy, then Glowcap Reverie ('half the stats of a random enemy that received Poisoned last combat') or Glowcap Cherisher copies the MVP Lucifair or Fangirl carry each Start Turn. Keep Frothing as your only Poison source so it is the only Poisoned enemy.",
+        "Run two or more Heckle payoffs (Delirious Duo plus After-You Straggler, then Overhead Outrider), so one random destroy doesn't end the engine.",
+        "Bullish summons and Maestro Soulflame's Taunt body make long fights: more enemy swings and more Heckles. Don't try to end fights fast."
+      ],
+      "positioning": "A full 6-unit board spreads Lucifair's random destroy across more targets. Cleave hits a target's row neighbours, so split your Heckle units across rows (Duo in the back, After-You Straggler in front).",
+      "threats": [
+        "Mild Gorgon Zola",
+        "MVP Lucifair",
+        "Terrorizer Lucifair",
+        "Cleaving Cerberus",
+        "Eternal Wrath",
+        "Ankle-Breaker Bullish",
+        "Fangirl Gorgon Zola"
+      ],
+      "tech": [
+        "Frothing Guzzler",
+        "Glowcap Reverie",
+        "Glowcap Cherisher",
+        "Delirious Duo",
+        "After-You Straggler",
+        "Overhead Outrider"
+      ]
+    },
+    {
+      "opponent": "mimi",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Mimi's wide token board attacks a lot, and every attack is a Heckle. Mimi also has no Flying, Cleave, Overwhelm or Piercing, so Fiddle's back-row Heckle units are safe. But Fiddle's damage-based lines play into Mimi. Watts the Freak gets 'When an ally with Link dies, give your Gnomes +3/+3 permanently', so every Trap or Dangler ping that kills a Linked token grows Mimi. Link ('When a Gnome ally takes damage, allies with Link split the damage') spreads pings so they rarely kill the back-row Wrenching Outmaneuver, and Barrier on Scuttler: Fortify Mode and Aegis Wall-o-matic blanks them. Mimi's Module growth (Wrenching: '+2/+2 permanently' per Module) happens in the shop. Its Kickstart finishers (Bro Over 9000, Ho-Ho-Bro 9000) are big but last only one combat.",
+      "howToWin": [
+        "Play the Heckle storm, not the ping plan. Delirious Duo, Rampant-Ref Dodo and Overhead Outrider turn Mimi's many token swings into permanent stats.",
+        "Answer the Kickstart burst in the same fight: Chant-Charged Outrider ('When a Heckle is triggered, give your units +7/+1') grows your board during combat while Bro Over 9000's stats are active.",
+        "Barbarian Jordani pulls Wrenching Outmaneuver and Watts the Freak (6/2) to the front, and your units deal double damage to the tokens swapped to the back."
+      ],
+      "positioning": "Mimi can't reach your back row, so stack every Heckle payoff there (slots 4-6). Put Taunt Shroomers in front. Skip the 1-HP Trap spam, because each Trap you lose is an easy attack for Mimi's tokens.",
+      "threats": [
+        "Wrenching Outmaneuver",
+        "Watts the Freak",
+        "Bro Over 9000",
+        "Ho-Ho-Bro 9000",
+        "Botsitter Legion",
+        "Aegis Wall-o-matic"
+      ],
+      "tech": [
+        "Delirious Duo",
+        "Rampant-Ref Dodo",
+        "Overhead Outrider",
+        "Chant-Charged Outrider",
+        "Barbarian Jordani",
+        "Grooming Shroomer"
+      ]
+    },
+    {
+      "opponent": "xochi",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "Xochi has no Flying, Cleave, Overwhelm or Piercing, so Fiddle's back-row Heckle units are safe and its Traps aren't swept. Xochi's board is big Guardian and Paragon bodies that attack every round, so each of them is a Heckle. Its single carries are perfect Poison Siphon targets: Starbound Ruler ('When a unit is sacrificed, give me its stats'), Bloodthirsty Ruler and 25/25 Paragons are 'the strongest enemy' for Frothing Guzzler, and Glowcap Cherisher hands half of that to an ally every Start Turn. Poisoned also roughly doubles the damage into those huge bodies. Xochi's back-row payoffs are tiny (Floating Ghost Stepper 2/3), and random pings kill them. On Xochi's side, its sacrifice and Ritual growth happens in the shop. Crimson Tonalli's 'Kickstart: Give your units +10/+10 for each unit you sacrificed this game' is a huge combat spike, and Blood Bond ('Damage I take is also dealt to another ally with Blood Bond') punishes wide Fiddle boards.",
+      "howToWin": [
+        "Frothing Guzzler plus Glowcap Cherisher or Glowcap Reverie from Tier 4. Every turn you steal half of the Ruler's or a Paragon's stats, and those stats are permanent.",
+        "Heckle storm late. Six big Xochi attackers per round fill Overhead Outrider's count.",
+        "Dangler Surprise and Megashroom Meltdown pings kill Floating Ghost Stepper and Poison the Paragons, so your Taunt Traps' hits count double."
+      ],
+      "positioning": "Put the Glowcap Cherisher target (an Apex Dodo or Halfback Glowcap) in the slot to Cherisher's left. Keep Taunt Shroomers in front to absorb the oversized swings. Blood Bond spreads damage between bonded allies, so don't rely on chip-HP Heckle units in front.",
+      "threats": [
+        "Crimson Tonalli",
+        "Starbound Ruler",
+        "Bloodthirsty Ruler",
+        "Beach Bod Chalchi",
+        "Playday Oracle",
+        "Huitzilopochtli Paragon"
+      ],
+      "tech": [
+        "Frothing Guzzler",
+        "Glowcap Cherisher",
+        "Glowcap Reverie",
+        "Delirious Duo",
+        "Overhead Outrider",
+        "Dangler Surprise",
+        "Megashroom Meltdown"
+      ]
+    },
+    {
+      "opponent": "gulfang",
+      "score": -1,
+      "verdict": "Unfavored",
+      "why": "Gulfang hits every Fiddle weakness. Flying (Extremely Sore Loser, Engulfing Menace, Pyrotechnics Subjugator) aims at the back-row Heckle units. Cleave (Rampant Chaos, Cascading Chaos) clears 1-HP Trap rows. Maw ('Kickstart: Capture the enemy opposite to me. Hurt: Deal 20 DMG to the captured unit') removes a Fiddle unit before it can Heckle. Bountiful Sore Loser ('Give your units +6/+6 permanently each time a Dragon ally kills an enemy') turns your cheap Traps into free permanent stats. Gulfang's lean board (Lonewing Alpha, Voltara the Cyclone) attacks only a few times, so it barely feeds Heckle. Fiddle's outs: that lone giant carry is Poison Siphon's best target, and the combat-summon line (Funkadelic Noxious Drake's summons 'attack immediately') adds extra Heckles.",
+      "howToWin": [
+        "Against the lean board, Frothing Guzzler plus Glowcap Reverie or Glowcap Cherisher copies half of the Voltara or Sore Loser carry every Start Turn. That is the best way to keep up with its devour growth.",
+        "Against Flying, Vyper Shroom ('Give Barrier and Stealth to your back-right unit') protects Duo in slot 6. A Stealth unit cannot be attacked directly while a non-Stealth ally stands. Clean-Sheet Fumigator ('Heckle(1): Gain Barrier and force the attack to target me. (2 left!)') pulls the first two swings onto itself.",
+        "Cut cheap 1-HP Traps against Bountiful Sore Loser and Cleave Chaos. Use Taunt Shroomers and Protective Pranksters instead.",
+        "Take early Group Stage points. Gulfang is slow before Tier 5 too, but its Final Stage boards beat Fiddle's."
+      ],
+      "positioning": "Maw takes the unit directly opposite it, so put a cheap body (Smug Rigger, Nasty Heckler) in the front slot facing their Maw, never Delirious Duo. Slot 6 with Vyper Shroom is your safest Heckle slot against Flying.",
+      "threats": [
+        "Maw",
+        "Bountiful Sore Loser",
+        "Rampant Chaos",
+        "Extremely Sore Loser",
+        "Pyrotechnics Subjugator",
+        "Voltara the Cyclone",
+        "Overcharged Voltara"
+      ],
+      "tech": [
+        "Frothing Guzzler",
+        "Glowcap Reverie",
+        "Glowcap Cherisher",
+        "Vyper Shroom",
+        "Clean-Sheet Fumigator",
+        "Protective Pranksters"
+      ]
+    },
+    {
+      "opponent": "mortimer",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "Cursed means 'This unit dies immediately after it attacks', so Mortimer has to swing to fire its Death engine, and every swing is a Heckle. Masquerading Spiders and Infesting Spider Mama's 8 Cursed Spiders are attack bodies that pay Delirious Duo, After-You Straggler and Overhead Outrider. Mortimer has no Flying, Cleave, Overwhelm or Piercing, so the column shield protects Fiddle's back row. Its real answer is Ungoliant-Phobia ('Attack and Death: Deal 1 DMG to all units'), which clears 1-HP Traps. Each Trap that dies still fires its Death, and Bone-Rattling Madcap gives Goblins everywhere +4 DMG per Goblin death. Mortimer's Hurt ladder (Zombie Shelob Syphi, Riptide Bulwark) banks permanent stats from its own damage, which Fiddle cannot stop.",
+      "howToWin": [
+        "Heckle storm: Delirious Duo, After-You Straggler, Rampant-Ref Dodo, Overhead Outrider. A Spider-heavy Mortimer gives 10 or more swings per fight.",
+        "Run Bone-Rattling Madcap ('When a Goblin dies, give Goblins everywhere +4 DMG'), so Ungoliant-Phobia's 1-DMG sweeps over your Traps make your Goblins bigger.",
+        "Skip Poison here. Zombie Shelob Syphi and Riptide Bulwark pay every time an ally Undead 'takes damage', and Poisoned adds another damage instance after each hit (whether it counts is untested, so don't feed it).",
+        "Taunt Shroomers absorb Review-Bombed Summoner's '+10 DMG' Cursed hits. The attacker dies afterwards anyway."
+      ],
+      "positioning": "Put Taunt in front and every Heckle payoff in the back row, which Mortimer can't reach. Ungoliant-Phobia deals 1 to all units, so don't run Batter-Bruised Sweeper ('When an ally Goblin would take damage, I take it instead'): it would soak every 1-DMG ping and die.",
+      "threats": [
+        "Ungoliant-Phobia",
+        "Zombie Shelob Syphi",
+        "Riptide Bulwark",
+        "Madame Ghoulish",
+        "Review-Bombed Summoner",
+        "Doyenne Ghoulish"
+      ],
+      "tech": [
+        "Delirious Duo",
+        "After-You Straggler",
+        "Rampant-Ref Dodo",
+        "Overhead Outrider",
+        "Bone-Rattling Madcap",
+        "Grooming Shroomer"
+      ]
+    },
+    {
+      "opponent": "elyra",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Elyra grows in the Recruit Phase (Harmonic Astrolabe: 'End Turn: Give your units +10/+10. Repeat for each unique Focus Spell you cast this turn'), which Fiddle can't touch. In combat, Piercing ('deals its damage to enemies in its target's column') on Moonlit Strix, Ominous Talos, Titanic Talos and Lightweaver Ambrose hits the back-row unit behind whatever it attacks, so the column shield doesn't protect Delirious Duo. Fiddle's answers: Piercing swings are still attacks, so they Heckle (Lightweaver Ambrose's Multistrike gives two). Elyra's Starbound Recursion line (Recursive Fizzlewick: 'Recast the last Focus Spell you cast this turn on to me 3 times') piles hundreds of stats onto one unit, and that unit is 'the strongest enemy' for Frothing Guzzler and Glowcap Reverie. Elyra's payoff Spellweaver Beatrix is 4/4 base, in range of random pings.",
+      "howToWin": [
+        "Poison Siphon on the Fizzlewick or Zephyr carry: Frothing Guzzler at Kickstart, then Glowcap Reverie or Glowcap Cherisher every Start Turn.",
+        "Barbarian Jordani swaps Spellweaver Beatrix and other back-row payoffs to the front, and your units deal double damage to the Talos and Strix bodies swapped to the back.",
+        "Heckle storm for the Final Stage. Elyra's Multistrike (Attack-Mode Talos's Focus Spell) and Ambrose swings each add Heckles."
+      ],
+      "positioning": "Piercing follows Taunt. A Taunt unit pulls the Piercing attack, and the hit then runs down that column, so never put Delirious Duo behind a Taunt Shroomer. Put Duo behind a non-Taunt front unit, and the Taunt in a column whose back slot is empty or holds a cheap unit. Vyper Shroom's Barrier soaks the first column hit. Stealth likely won't stop column damage, the same way it doesn't stop Cleave splash.",
+      "threats": [
+        "Lightweaver Ambrose",
+        "Moonlit Strix",
+        "Ominous Talos",
+        "Harmonic Astrolabe",
+        "Recursive Fizzlewick",
+        "Spellweaver Beatrix"
+      ],
+      "tech": [
+        "Frothing Guzzler",
+        "Glowcap Reverie",
+        "Glowcap Cherisher",
+        "Barbarian Jordani",
+        "Vyper Shroom",
+        "Delirious Duo",
+        "Dangler Surprise"
+      ]
+    }
+  ],
+  "pairings": [
+    {
+      "partner": "mortimer",
+      "rating": "S",
+      "why": "Mortimer's best payoffs count any summon or any ally death, not just Undead ones. Doyenne Ghoulish buffs every unit you summon in combat, Riptide Reaver's Avenge counts every ally death, and Viktor Soul counts every ally Death ability. Fiddle's Trap factory produces exactly those events, and every Trap is a Goblin, so Fiddle's own Goblin-death payoffs fire on the same deaths.",
+      "crossCombos": [
+        {
+          "name": "Doyenne's Trap House",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Doyenne Ghoulish"
+            },
+            {
+              "type": "unit",
+              "name": "Junkpiled Sapper"
+            },
+            {
+              "type": "unit",
+              "name": "Scheming Scavenger"
+            },
+            {
+              "type": "unit",
+              "name": "Euphoric Sapper",
+              "alternative": true
+            },
+            {
+              "type": "unit",
+              "name": "Tumbler Trap"
+            }
+          ],
+          "howItWorks": [
+            "Doyenne Ghoulish: 'Ongoing: When you summon a unit in combat, give it +8/+8. If there is no space gain +8/+8 permanently instead.' It says 'a unit', not 'an Undead', so it covers Goblin Traps.",
+            "Junkpiled Sapper: 'Attack: Summon 2 Tumbler Traps and give them Taunt.' Each 0/1 Trap arrives as an 8/9 Taunt body.",
+            "Scheming Scavenger ('Death: Summon 2 Tumbler Traps and give them +3 DMG') makes 11/9 Traps. Junkpiled Sapper or Euphoric Sapper: they are versions of the same Sapper slot, so you equip one. Euphoric ('Death: Summon a Tumbler Trap, then give it Taunt and Revive.') is the alternative: one Taunt+Revive Trap when it dies instead of 2 Taunt Traps on every swing.",
+            "Once the board is full, each Trap summon that finds no space gives Doyenne +8/+8 permanently, so Junkpiled Sapper attacking into a full board is +16/+16 on Doyenne per swing (Euphoric: +8/+8 once, on its death).",
+            "Don't use Over-Cranked Trickster here: its 'when you have space' summon waits for a slot instead of paying Doyenne."
+          ]
+        },
+        {
+          "name": "Reaver's Trap Funeral",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Riptide Reaver"
+            },
+            {
+              "type": "unit",
+              "name": "Smug Rigger"
+            },
+            {
+              "type": "unit",
+              "name": "Scheming Scavenger"
+            },
+            {
+              "type": "hero",
+              "name": "Viktor Soul"
+            },
+            {
+              "type": "keyword",
+              "name": "Avenge (X)"
+            }
+          ],
+          "howItWorks": [
+            "Riptide Reaver: 'Avenge(1): Gain +3/+3 permanently. Gain +6/+6 permanently instead if the ally that died is Cursed.' Avenge counts allies dying in combat, so every Trap death is +3/+3 permanently.",
+            "Smug Rigger's Trap has Revive, so it dies twice (two Avenge ticks). Scheming Scavenger's death is one tick, and its 2 Tumbler Traps add two more.",
+            "Viktor Soul (Mortimer hero): 'After an ally's Death ability triggers, give your units +1 DMG permanently. (6 left!)' Each Tumbler Trap's 'Death: Deal 2 DMG to an enemy' uses one of the 6 charges.",
+            "Riptide Reaver's own 'Death: Give my stats to a random ally' passes the banked stats on when it falls."
+          ]
+        },
+        {
+          "name": "Ungoliant Pops the Traps",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Ungoliant-Phobia"
+            },
+            {
+              "type": "unit",
+              "name": "Bone-Rattling Madcap"
+            },
+            {
+              "type": "unit",
+              "name": "Scheming Scavenger"
+            },
+            {
+              "type": "unit",
+              "name": "Crash-Course Outrider"
+            }
+          ],
+          "howItWorks": [
+            "Ungoliant-Phobia: 'Cursed. Attack and Death: Deal 1 DMG to all units.' It fires once when it attacks, then again when Cursed kills it. 'All units' includes your own 0/1 Tumbler Traps.",
+            "Each Trap that dies fires its own 'Death: Deal 2 DMG to an enemy and improve this by 2 DMG everywhere'.",
+            "Bone-Rattling Madcap: 'When a Goblin dies, give Goblins everywhere +4 DMG.' Traps are Goblins, so a 3-Trap wipe is +12 DMG to every Goblin.",
+            "Crash-Course Outrider: 'End Turn: Give me +7/+7 and allies +3/+3. Repeat for each Goblin that died last combat.' Every popped Trap is a permanent repeat.",
+            "The cost: the sweep also hits your own Heckle units for 1, and pops their Barriers. Don't pair it with Batter-Bruised Sweeper."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "saya",
+      "rating": "A",
+      "why": "Saya's ally-death and Ambush payoffs are not Ninja-locked on the trigger side. Pouncing Nightclaw's Avenge counts any ally death, and Iron-Grip Ambushido repeats for every Ambush you triggered. Fiddle's Traps die constantly, and its Booby Trap is an Ambush unit. The one conflict is board space: Saya's 'when you have space' summons and Fiddle's Trap summons compete for slots.",
+      "crossCombos": [
+        {
+          "name": "Pouncing Trap Funeral",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Pouncing Nightclaw"
+            },
+            {
+              "type": "unit",
+              "name": "Smug Rigger"
+            },
+            {
+              "type": "unit",
+              "name": "Scheming Scavenger"
+            },
+            {
+              "type": "unit",
+              "name": "Euphoric Sapper"
+            },
+            {
+              "type": "hero",
+              "name": "Ratt"
+            }
+          ],
+          "howItWorks": [
+            "Pouncing Nightclaw: 'Kickstart and Avenge(1): Give an ally Ninja First Strike until next turn and give your units +5/+5 permanently.' Avenge(1) fires on every ally death, so every Goblin Trap that dies gives your whole board +5/+5 permanently.",
+            "Smug Rigger's Trap has Revive, so it dies twice. Euphoric Sapper dies, then its Taunt and Revive Trap dies twice. Scheming Scavenger dies and leaves 2 more Traps. One Tier 1-3 Trap package is about 7 or more deaths, or +35/+35 permanently per fight.",
+            "Ratt (Fiddle hero): 'Avenge(1): Give your units +1 HP' stacks on the same deaths."
+          ]
+        },
+        {
+          "name": "Booby Ambush",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Spring-Loaded Trickster"
+            },
+            {
+              "type": "unit",
+              "name": "Iron-Grip Ambushido"
+            },
+            {
+              "type": "unit",
+              "name": "Delirious Duo"
+            },
+            {
+              "type": "keyword",
+              "name": "Ambush"
+            }
+          ],
+          "howItWorks": [
+            "Spring-Loaded Trickster: 'Kickstart: Summon a Booby Trap.' Booby Trap: 'Ambush: Give Confused to a random enemy. It attacks me immediately.'",
+            "That forced swing is an enemy attack, so Delirious Duo's 'Heckle(1): Give your units +6/+3 permanently' fires before it. The Confused attacker also deals 'half my damage to a random ally first'.",
+            "Iron-Grip Ambushido: 'When a Ninja attacks, give allies +4/+4 permanently. Repeat for each time you triggered Ambush this combat.' The Booby Trap's Ambush is one you triggered, so each of your Ninja attacks pays one extra +4/+4 permanently."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "tuck",
+      "rating": "B",
+      "why": "Tuck's Bounty payoffs fire 'the first time any enemy takes damage', and Fiddle deals damage from many small random sources (Trap deaths, Dangler pings, Frothing Guzzler's Kickstart hit). Fiddle's Dec T5 relic Naughty Spanker fires a Tuck Death ability at Kickstart.",
+      "crossCombos": [
+        {
+          "name": "Ping the Bounty Board",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Bloodhound Bounty Hunter"
+            },
+            {
+              "type": "unit",
+              "name": "Frothing Guzzler"
+            },
+            {
+              "type": "unit",
+              "name": "Dangler Surprise"
+            },
+            {
+              "type": "unit",
+              "name": "Zahara Trueshot"
+            },
+            {
+              "type": "unit",
+              "name": "Ezra Dead-Eye"
+            }
+          ],
+          "howItWorks": [
+            "Bloodhound Bounty Hunter: 'The first time any enemy takes damage, set a Bounty on it and give me +3 DMG permanently.'",
+            "Frothing Guzzler's 'Kickstart: Deal 2 DMG to the strongest enemy' marks their carry at the start of combat. Dangler Surprise ('Heckle(1) and Death: Deal 4 DMG to a random enemy') and each Tumbler Trap death ('Deal 2 DMG to an enemy') spread more first hits.",
+            "Zahara Trueshot: 'When a Bounty is placed on an enemy, give an ally Pirate a random keyword and give your units +2/+2 permanently.' Ezra Dead-Eye gains '+4/+1 permanently' per Bounty set.",
+            "Bountied enemies 'drop a Treasure upon death' (Bounty), which feeds Tuck's Plunder units."
+          ]
+        },
+        {
+          "name": "Spanked Bounty Board",
+          "pieces": [
+            {
+              "type": "relic",
+              "name": "Naughty Spanker",
+              "id": "Relic_SK_4_4"
+            },
+            {
+              "type": "unit",
+              "name": "Cursed Bounty Board"
+            },
+            {
+              "type": "unit",
+              "name": "Zahara Trueshot"
+            }
+          ],
+          "howItWorks": [
+            "Naughty Spanker (Fiddle Tier 5, Dec rotation): 'Kickstart: Destroy your front left unit and summon a copy of it when you have space.'",
+            "Put Cursed Bounty Board ('Taunt. Death: Set a Bounty on 2 random enemies') in slot 1. It dies at Kickstart and Bounties 2 enemies before anyone attacks.",
+            "Zahara Trueshot gives your units +2/+2 permanently per Bounty (+4/+4 here). The copy comes back with Taunt and the same Death, so it can Bounty 2 more when it dies later."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "thunk",
+      "rating": "B",
+      "why": "Thunk's Avenge units count any ally death, and Fiddle's Traps die all the time. Naughty Spanker fires a Thunk Death ability at Kickstart. The payoffs only buff Orcs, so this pairing works with an Orc-heavy board fed by Fiddle Traps.",
+      "crossCombos": [
+        {
+          "name": "Trap Graveyard",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Smug Rigger"
+            },
+            {
+              "type": "unit",
+              "name": "Scheming Scavenger"
+            },
+            {
+              "type": "unit",
+              "name": "Grimsnout Revenger"
+            },
+            {
+              "type": "unit",
+              "name": "Studs-Up Twinfang"
+            }
+          ],
+          "howItWorks": [
+            "Smug Rigger: 'Kickstart: Summon a Tumbler Trap and give it Revive.' Scheming Scavenger: 'Death: Summon 2 Tumbler Traps and give them +3 DMG.'",
+            "Grimsnout Revenger: 'Avenge(1): Give your Orcs +4/+2 permanently.' Every Trap death counts, and the Revived Trap counts twice.",
+            "Studs-Up Twinfang: 'Avenge(4) and Death: Summon a Drakosh. It attacks immediately. (2 left!)' cashes in every 4 Trap deaths.",
+            "Summons need space, so leave a slot open at combat start."
+          ]
+        },
+        {
+          "name": "Spanked Whetstone",
+          "pieces": [
+            {
+              "type": "relic",
+              "name": "Naughty Spanker",
+              "id": "Relic_SK_4_4"
+            },
+            {
+              "type": "unit",
+              "name": "Whetstone Warrior"
+            }
+          ],
+          "howItWorks": [
+            "Naughty Spanker: 'Kickstart: Destroy your front left unit and summon a copy of it when you have space.'",
+            "Whetstone Warrior in slot 1 ('Kickstart and Death: Give your Orcs +2/+2 permanently') dies at Kickstart, so its Death gives your Orcs +2/+2 permanently before the first attack. The copy comes back in the freed slot with the same Death ability."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "elyra",
+      "rating": "B",
+      "why": "Elyra's Focus Spells target 'a unit', so they work on Goblins. Core-Crystal Astrolabe adds permanent stats to any unit a Focus Spell is cast on. Talos spells give Multistrike or HP and Mend, which fix Fiddle's two problems: too few self-made Heckles, and Heckle units dying before the enemy swings.",
+      "crossCombos": [
+        {
+          "name": "Twin-Swing Stinker",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Attack-Mode Talos"
+            },
+            {
+              "type": "spell",
+              "name": "Attack-Mode Talos's Focus Spell"
+            },
+            {
+              "type": "unit",
+              "name": "Absolute Stinker"
+            },
+            {
+              "type": "unit",
+              "name": "Delirious Duo"
+            },
+            {
+              "type": "unit",
+              "name": "Core-Crystal Astrolabe"
+            }
+          ],
+          "howItWorks": [
+            "Attack-Mode Talos's Focus Spell: 'Give a unit Multistrike until next turn.' Cast it on Absolute Stinker ('Attack and Death: Trigger a Heckle ability').",
+            "With Multistrike the Stinker attacks twice, so it triggers a Heckle on each attack and again on Death, 3 self-made Heckles that don't wait for the enemy.",
+            "If Delirious Duo is your only Heckle unit, each of those is 'Give your units +6/+3 permanently'.",
+            "Core-Crystal Astrolabe: 'When you cast a Focus Spell on a unit, give it +10/+10 permanently.' The Stinker also banks +10/+10 per cast."
+          ]
+        },
+        {
+          "name": "Mended Duo",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Monolithic Talos"
+            },
+            {
+              "type": "spell",
+              "name": "Monolithic Talos's Focus Spell"
+            },
+            {
+              "type": "unit",
+              "name": "Core-Crystal Astrolabe"
+            },
+            {
+              "type": "unit",
+              "name": "Delirious Duo"
+            },
+            {
+              "type": "keyword",
+              "name": "Mend"
+            }
+          ],
+          "howItWorks": [
+            "Monolithic Talos's Focus Spell: 'Give a unit +20 HP and Mend until next turn.' Cast it on Delirious Duo each turn (Focus gives you the spell every Start Turn).",
+            "Mend: 'If this unit's HP is below half, remove its negative status effects, then restore its HP to full and remove Mend.' Duo survives back-row reach (Flying, Piercing, spill) long enough to Heckle many more enemy attacks.",
+            "Core-Crystal Astrolabe gives Duo +10/+10 permanently per cast, so it grows as a carry on top of its Heckle output."
+          ]
+        }
+      ]
+    }
+  ]
+}

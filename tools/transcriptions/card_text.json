@@ -1,0 +1,2134 @@
+{
+ "_note": "Card text read from the official wiki's card images (two independent transcription passes, disagreements adjudicated against the original image). Used by tools/build/transcriptions.py to fill effect text missing from every data source. Keys: spell:<spellId> | unit:<unitId> (normal) | unit:<unitId>_Gold (golden).",
+ "entries": {
+  "spell:Dealer_Spell_1": {
+   "name": "Cool Boots",
+   "text": "Give an ally: \"Ongoing: I trigger my Kickstart ability 1 more time.\""
+  },
+  "spell:Dealer_Spell_10": {
+   "name": "Wicked Mic",
+   "text": "Destroy an ally to discover a unit of its faction and Tier."
+  },
+  "spell:Dealer_Spell_11": {
+   "name": "Thrashy Jacket",
+   "text": "Give 2 random keywords to each of the units in your current shop."
+  },
+  "spell:Dealer_Spell_12": {
+   "name": "Bad Dream Drum",
+   "text": "Give a random ally with a Death ability: \"Ongoing: My Death abilities trigger an extra time in combat.\""
+  },
+  "spell:Dealer_Spell_13": {
+   "name": "Momentum Mallet",
+   "text": "Give an ally +5/+5 for each unit you've played this game. (Played: 0)"
+  },
+  "spell:Dealer_Spell_14": {
+   "name": "Captain's Boon",
+   "text": "Reduce the cost of upgrading the Shop by 2 for each empty slot on your board."
+  },
+  "spell:Dealer_Spell_15": {
+   "name": "Bad Dream Drum",
+   "text": "Give a random ally with a Death ability: \"Ongoing: After I die, summon a copy of me when you have space.\""
+  },
+  "spell:Dealer_Spell_17": {
+   "name": "Sweaty Palm Squeezer",
+   "text": "Choose an ally. Refresh the Shop with 3 units of its faction."
+  },
+  "spell:Dealer_Spell_18": {
+   "name": "Heavy Crown Kettles",
+   "text": "Get 3 units of your Shop Tier."
+  },
+  "spell:Dealer_Spell_19": {
+   "name": "Apex Entertainer Bell",
+   "text": "Your next Shop refresh only includes Golden units."
+  },
+  "spell:Dealer_Spell_2": {
+   "name": "Blade Of Fury",
+   "text": "Give an ally: \"Ongoing: My Attack ability triggers 1 more time.\""
+  },
+  "spell:Dealer_Spell_20": {
+   "name": "Swole Maker 3000",
+   "text": "Give Revive to the first (1) units you summon each combat."
+  },
+  "spell:Dealer_Spell_21": {
+   "name": "Variable-Length Rope",
+   "text": "Choose 2 allies. The first captures the second."
+  },
+  "spell:Dealer_Spell_22": {
+   "name": "Sketchy Treats",
+   "text": "The first (1) units you sell each turn give their DMG randomly split among allies."
+  },
+  "spell:Dealer_Spell_23": {
+   "name": "Revitalize Hat",
+   "text": "The next time you sell a unit, get an exact copy of it."
+  },
+  "spell:Dealer_Spell_24": {
+   "name": "Shady Soup",
+   "text": "Give a random keyword to the first (1) unit you summon each combat."
+  },
+  "spell:Dealer_Spell_25": {
+   "name": "Scream Scheme",
+   "text": "Double the DMG and give Cursed to the first (2) units you summon each combat."
+  },
+  "spell:Dealer_Spell_26": {
+   "name": "Spooky Surprise",
+   "text": "Double the stats of units in the shop of your most common faction until next turn."
+  },
+  "spell:Dealer_Spell_27": {
+   "name": "Reanimated Jack",
+   "text": "Double the stats of the first unit you summon each combat."
+  },
+  "spell:Dealer_Spell_28": {
+   "name": "Grimoire Inscription",
+   "text": "Discover a Tier (1) unit. Increases by 1 each time you cast a spell or play a unit until next turn."
+  },
+  "spell:Dealer_Spell_29": {
+   "name": "Starlight Quill",
+   "text": "Gain 3 Coins for each combat you won this game. (Won: 0)"
+  },
+  "spell:Dealer_Spell_3": {
+   "name": "Staff Of Devotion",
+   "text": "Sacrifice a unit, then give its stats to a random ally."
+  },
+  "spell:Dealer_Spell_30": {
+   "name": "LLP Magic Robe",
+   "text": "Fill your hand with random units of your Tier."
+  },
+  "spell:Dealer_Spell_31": {
+   "name": "Variable Sands",
+   "text": "Kickstart: Give a random ally a random keyword. Repeat for each card you added to your hand this turn."
+  },
+  "spell:Dealer_Spell_32": {
+   "name": "Toto's Reflection",
+   "text": "Give an ally Mend and double its HP."
+  },
+  "spell:Dealer_Spell_33": {
+   "name": "Temporal Catalyst",
+   "text": "Trigger an ally's Kickstart abilities."
+  },
+  "spell:Dealer_Spell_34": {
+   "name": "Yuletide Chime",
+   "text": "The first (3) units you summon each combat gain +3/+3 everywhere."
+  },
+  "spell:Dealer_Spell_35": {
+   "name": "Evergleam",
+   "text": "Give an ally: \"Ongoing: My Start Turn and Ritual abilities trigger an extra time the first time they're used each turn.\""
+  },
+  "spell:Dealer_Spell_36": {
+   "name": "Winter Trove",
+   "text": "Your first refresh each round has at least (1) unit of your most common faction in it."
+  },
+  "spell:Dealer_Spell_37": {
+   "name": "Jingle-Go-Round",
+   "text": "The first (1) unit you summon each combat gains DMG equal to your strongest unit."
+  },
+  "spell:Dealer_Spell_38": {
+   "name": "Frost Purse",
+   "text": "Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins. (Currently: 0 Coins)."
+  },
+  "spell:Dealer_Spell_39": {
+   "name": "Yule Express",
+   "text": "Fill your hand with a random assortment of your most common faction's Spells (Brews, Treasures, Focus Spells, or Augments), or Coin Spells."
+  },
+  "spell:Dealer_Spell_4": {
+   "name": "Decayed Source",
+   "text": "After (10) allies die in combat increase your max coins by 1 this game."
+  },
+  "spell:Dealer_Spell_5": {
+   "name": "Nightmare Fuel",
+   "text": "Your units trigger their Death abilities an extra time in combat."
+  },
+  "spell:Dealer_Spell_6": {
+   "name": "Manager's Megaphone",
+   "text": "After each Refresh, give a unit in the Shop a random keyword."
+  },
+  "spell:Dealer_Spell_7": {
+   "name": "Epic Bracer",
+   "text": "Choose an ally to absorb the units in your current Shop."
+  },
+  "spell:Dealer_Spell_8": {
+   "name": "Chaotic Keyboard",
+   "text": "Give an ally \"Death: Split my DMG randomly between your units.\""
+  },
+  "spell:Dealer_Spell_9": {
+   "name": "Shredding Guitar",
+   "text": "Give Requiem to a random non-Neutral ally with a Death ability."
+  },
+  "spell:Dealer_Spell_S4_1": {
+   "name": "Safeguard",
+   "text": "Give Barrier to a random ally."
+  },
+  "spell:Dealer_Spell_S4_10": {
+   "name": "Wick Of Fate",
+   "text": "Get a unit."
+  },
+  "spell:Dealer_Spell_S4_11": {
+   "name": "Cogturn Key",
+   "text": "Reduce the cost of upgrading the shop by 2."
+  },
+  "spell:Dealer_Spell_S4_12": {
+   "name": "Spare Change",
+   "text": "Get 1 Coin Spell."
+  },
+  "spell:Dealer_Spell_S4_13": {
+   "name": "Momentum Mallet",
+   "text": "Give an ally +5/+5 for each unit you've played this turn. (Played: 0)"
+  },
+  "spell:Dealer_Spell_S4_14": {
+   "name": "Runefang",
+   "text": "Give an ally +1 DMG for each Coin you spent this game. (Coins: 0)"
+  },
+  "spell:Dealer_Spell_S4_15": {
+   "name": "Bargain Bin",
+   "text": "Gain 1 extra Coin for each of the next (3) units you sell."
+  },
+  "spell:Dealer_Spell_S4_16": {
+   "name": "Hodler's Fallacy",
+   "text": "Get (1) Coin. This increases each turn, up to a max of 5."
+  },
+  "spell:Dealer_Spell_S4_17": {
+   "name": "Equitable Earnings",
+   "text": "Get a Coin for each different faction on your board."
+  },
+  "spell:Dealer_Spell_S4_18": {
+   "name": "Headhunting",
+   "text": "Refresh the shop, including a unit from 1 shop tier higher."
+  },
+  "spell:Dealer_Spell_S4_19": {
+   "name": "Captain's Boon",
+   "text": "Reduce the cost of upgrading the shop by 1 for each empty slot on your board."
+  },
+  "spell:Dealer_Spell_S4_2": {
+   "name": "Cursed Heartstone",
+   "text": "Give Revive to a random ally."
+  },
+  "spell:Dealer_Spell_S4_20": {
+   "name": "Genie's Sleight",
+   "text": "Steal 2 random units in the shop."
+  },
+  "spell:Dealer_Spell_S4_21": {
+   "name": "Fiddle's Price",
+   "text": "Destroy an ally to give its stats to a random ally."
+  },
+  "spell:Dealer_Spell_S4_22": {
+   "name": "Shank",
+   "text": "Give a random ally +4 DMG."
+  },
+  "spell:Dealer_Spell_S4_23": {
+   "name": "Mystic's Veil",
+   "text": "Give a random ally +3 HP."
+  },
+  "spell:Dealer_Spell_S4_24": {
+   "name": "Journeyman's Boots",
+   "text": "Give 3 random allies +1/+1."
+  },
+  "spell:Dealer_Spell_S4_25": {
+   "name": "Conquest Hammer",
+   "text": "Give your units +2/+2 for each combat you won this game. (Won: 0)"
+  },
+  "spell:Dealer_Spell_S4_26": {
+   "name": "Earthshaker's Rune",
+   "text": "Give Overwhelm to units in the current shop."
+  },
+  "spell:Dealer_Spell_S4_27": {
+   "name": "Sundering Claw",
+   "text": "Give Cleave to a random ally."
+  },
+  "spell:Dealer_Spell_S4_28": {
+   "name": "Trueshot",
+   "text": "Give Ranged to units in the current shop."
+  },
+  "spell:Dealer_Spell_S4_29": {
+   "name": "Arcane Meldpot",
+   "text": "Get a unit from a faction that's not on your board."
+  },
+  "spell:Dealer_Spell_S4_3": {
+   "name": "Oaken Edge",
+   "text": "Give Multistrike to a random ally."
+  },
+  "spell:Dealer_Spell_S4_30": {
+   "name": "Transmuter's Cane",
+   "text": "Transform an ally into a different unit of the same tier."
+  },
+  "spell:Dealer_Spell_S4_31": {
+   "name": "Inkbound Pact",
+   "text": "Get a unit that is from a lower tier than your current shop."
+  },
+  "spell:Dealer_Spell_S4_32": {
+   "name": "Oracle's Lantern",
+   "text": "Discover a Common Spell."
+  },
+  "spell:Dealer_Spell_S4_33": {
+   "name": "Spellbound Whirl",
+   "text": "Get a unit from the next Shop Tier."
+  },
+  "spell:Dealer_Spell_S4_34": {
+   "name": "Drums Of Duplication",
+   "text": "Get a copy of a random ally."
+  },
+  "spell:Dealer_Spell_S4_35": {
+   "name": "Spyglass",
+   "text": "Get a unit of your shop tier."
+  },
+  "spell:Dealer_Spell_S4_36": {
+   "name": "Arcane Contract",
+   "text": "Get a unit of your most common faction."
+  },
+  "spell:Dealer_Spell_S4_37": {
+   "name": "Dealer's Discovery",
+   "text": "Discover a unit."
+  },
+  "spell:Dealer_Spell_S4_38": {
+   "name": "Spellweaver's Brush",
+   "text": "Get a copy of a different Basic Spell."
+  },
+  "spell:Dealer_Spell_S4_39": {
+   "name": "Beginner's Luck",
+   "text": "Make a Tier 1-2 ally Golden."
+  },
+  "spell:Dealer_Spell_S4_4": {
+   "name": "Ward",
+   "text": "Give +2 HP and Taunt to a random ally."
+  },
+  "spell:Dealer_Spell_S4_40": {
+   "name": "Tripler's Treasure",
+   "text": "Get a Triple Reward."
+  },
+  "spell:Dealer_Spell_S4_41": {
+   "name": "Playful Reroll",
+   "text": "Refresh the shop, including only units with Play abilities."
+  },
+  "spell:Dealer_Spell_S4_42": {
+   "name": "Fatal Refresh",
+   "text": "Refresh the shop, including only units with Death abilities."
+  },
+  "spell:Dealer_Spell_S4_43": {
+   "name": "Rebounding Trinket",
+   "text": "Return an ally to your hand."
+  },
+  "spell:Dealer_Spell_S4_44": {
+   "name": "Apprentice's Tome",
+   "text": "Get 2 random Basic Spells."
+  },
+  "spell:Dealer_Spell_S4_45": {
+   "name": "Weaver's Scroll",
+   "text": "Discover a Rare Spell."
+  },
+  "spell:Dealer_Spell_S4_46": {
+   "name": "Blast From The Past",
+   "text": "Get a copy of a spell you've already used this game."
+  },
+  "spell:Dealer_Spell_S4_47": {
+   "name": "Forceful Replay",
+   "text": "Trigger an ally's Play ability."
+  },
+  "spell:Dealer_Spell_S4_48": {
+   "name": "Apprentice's Sweeper",
+   "text": "Get 2 copies of the different lowest rarity spell in your deck."
+  },
+  "spell:Dealer_Spell_S4_49": {
+   "name": "Fiddle's Fortune",
+   "text": "Fill your hand with Coin Spells."
+  },
+  "spell:Dealer_Spell_S4_5": {
+   "name": "Smuggler's Hourglass",
+   "text": "Your next 2 Shop Refreshes cost 0."
+  },
+  "spell:Dealer_Spell_S4_50": {
+   "name": "Gilded Grog",
+   "text": "Make a random unit in your hand Golden."
+  },
+  "spell:Dealer_Spell_S4_51": {
+   "name": "Assassin's Call",
+   "text": "Transform an ally into \"Deadpan Joke\"."
+  },
+  "spell:Dealer_Spell_S4_52": {
+   "name": "Scrying Scope",
+   "text": "Fill your hand with random Common Spells."
+  },
+  "spell:Dealer_Spell_S4_53": {
+   "name": "Tuck's Last Shot",
+   "text": "The next time you would lose a heart, prevent it and get 3 Coins."
+  },
+  "spell:Dealer_Spell_S4_54": {
+   "name": "Golden Wayfinder",
+   "text": "Make a random ally Golden."
+  },
+  "spell:Dealer_Spell_S4_55": {
+   "name": "Heroic Call",
+   "text": "The Shop only offers units of your Tier for your next (8) Shop refreshes."
+  },
+  "spell:Dealer_Spell_S4_56": {
+   "name": "Oathbound Crest",
+   "text": "Get 2 units from the next Shop Tier."
+  },
+  "spell:Dealer_Spell_S4_57": {
+   "name": "Vanguard's Shiv",
+   "text": "Give each ally in the front row a random keyword."
+  },
+  "spell:Dealer_Spell_S4_58": {
+   "name": "Cogwork Toolkit",
+   "text": "Discover a Golden unit."
+  },
+  "spell:Dealer_Spell_S4_59": {
+   "name": "Inventor's Insight",
+   "text": "Discover a Rare Spell and get 2 copies of it."
+  },
+  "spell:Dealer_Spell_S4_6": {
+   "name": "Booty Bag",
+   "text": "Gain 2 Coins."
+  },
+  "spell:Dealer_Spell_S4_60": {
+   "name": "Refresh Regulator",
+   "text": "Your next 7 Refreshes cost 0."
+  },
+  "spell:Dealer_Spell_S4_61": {
+   "name": "Munch Mates",
+   "text": "Choose a unit. It devours all its allies."
+  },
+  "spell:Dealer_Spell_S4_62": {
+   "name": "Loaded Luck",
+   "text": "Get a Tier 4 unit."
+  },
+  "spell:Dealer_Spell_S4_63": {
+   "name": "Tuck's Fortune",
+   "text": "Discover a Legendary Spell."
+  },
+  "spell:Dealer_Spell_S4_64": {
+   "name": "Twinned Tricorn",
+   "text": "Give an ally \"Kickstart: Summon a copy of me and give it my stats.\""
+  },
+  "spell:Dealer_Spell_S4_65": {
+   "name": "Ancestral Heirloom",
+   "text": "Upgrade your Shop."
+  },
+  "spell:Dealer_Spell_S4_66": {
+   "name": "Mystery Meat",
+   "text": "Every 2 turns, get a random Rare Spell."
+  },
+  "spell:Dealer_Spell_S4_67": {
+   "name": "Cost-Cutter's Clamps",
+   "text": "The cost of upgrading your Shop reduces by 2 each turn."
+  },
+  "spell:Dealer_Spell_S4_68": {
+   "name": "Jankomatic Mk-2",
+   "text": "Give a different random keyword to each of your units."
+  },
+  "spell:Dealer_Spell_S4_7": {
+   "name": "Dealer's Pendant",
+   "text": "The next unit you buy costs 0."
+  },
+  "spell:Dealer_Spell_S4_8": {
+   "name": "Triggered Demise",
+   "text": "Trigger an ally's Death ability."
+  },
+  "spell:Dealer_Spell_S4_9": {
+   "name": "Arcane Carver",
+   "text": "Give units in the shop +5/+5 this turn."
+  },
+  "spell:Dealer_Spell_S5_1": {
+   "name": "Necronomicon",
+   "text": "Get 2 random Epic Spells."
+  },
+  "spell:Dealer_Spell_S5_2": {
+   "name": "Binding Chest",
+   "text": "Get 4 random units of your most common faction."
+  },
+  "spell:Dealer_Spell_S5_3": {
+   "name": "Sweet Elixir",
+   "text": "The next time you would lose a heart, prevent it and get a unit of your current Tier."
+  },
+  "spell:Dealer_Spell_S5_4": {
+   "name": "Lasting Coin",
+   "text": "End Turn: Get 1 Coin Spell."
+  },
+  "spell:Dealer_Spell_S5_5": {
+   "name": "Spectral Runes",
+   "text": "Give your units +6/+6."
+  },
+  "spell:Dealer_Spell_S6_1": {
+   "name": "Jack-O'-Lantern",
+   "text": "Get 5 Coins."
+  },
+  "spell:Dealer_Spell_S6_10": {
+   "name": "Wolf Totem",
+   "text": "Choose an ally. Get a plain copy of it."
+  },
+  "spell:Dealer_Spell_S6_11": {
+   "name": "First Round Keg",
+   "text": "Start Turn: Get 2 Coins."
+  },
+  "spell:Dealer_Spell_S6_12": {
+   "name": "Cursed Hook",
+   "text": "Give 2 random keywords to your front row units."
+  },
+  "spell:Dealer_Spell_S6_13": {
+   "name": "Horn Of Plenty",
+   "text": "Make 2 units in your current Shop Golden."
+  },
+  "spell:Dealer_Spell_S6_14": {
+   "name": "Submersible Visor",
+   "text": "Get a random Epic, Rare, Common, and Basic spell."
+  },
+  "spell:Dealer_Spell_S6_15": {
+   "name": "Free Drink",
+   "text": "The next 3 units you buy cost 0."
+  },
+  "spell:Dealer_Spell_S6_16": {
+   "name": "Kitsune's Trickery",
+   "text": "Get 3 random Rare Spells."
+  },
+  "spell:Dealer_Spell_S6_17": {
+   "name": "Spiked Bludgeon",
+   "text": "Steal the units in the Shop."
+  },
+  "spell:Dealer_Spell_S6_18": {
+   "name": "Golden Fan",
+   "text": "Make the highest Tier unit in your hand Golden."
+  },
+  "spell:Dealer_Spell_S6_19": {
+   "name": "Shrine Offerings",
+   "text": "End Turn: Get 1 Coin Spell."
+  },
+  "spell:Dealer_Spell_S6_2": {
+   "name": "Oil Lamp",
+   "text": "The next 3 units you buy cost 1."
+  },
+  "spell:Dealer_Spell_S6_20": {
+   "name": "Solid Shuriken",
+   "text": "Give each of your units DMG equal to its HP."
+  },
+  "spell:Dealer_Spell_S6_21": {
+   "name": "Dual Kunai",
+   "text": "Give an ally First Strike and double its DMG."
+  },
+  "spell:Dealer_Spell_S6_22": {
+   "name": "Gilded Ingot",
+   "text": "Get 1 Coin."
+  },
+  "spell:Dealer_Spell_S6_23": {
+   "name": "Soldier's Grindstone",
+   "text": "Give 3 random allies +1 DMG."
+  },
+  "spell:Dealer_Spell_S6_24": {
+   "name": "Reckoner's Chime",
+   "text": "Give 3 random allies +1 HP."
+  },
+  "spell:Dealer_Spell_S6_25": {
+   "name": "Fate's Folly",
+   "text": "Transform an ally into a different unit from 1 Tier lower."
+  },
+  "spell:Dealer_Spell_S6_26": {
+   "name": "Piggy Banked",
+   "text": "Destroy an ally to get 2 Coins."
+  },
+  "spell:Dealer_Spell_S6_27": {
+   "name": "Honest Bargain",
+   "text": "Give units in the shop +1/+1 this turn."
+  },
+  "spell:Dealer_Spell_S6_28": {
+   "name": "Apprentice's Gambit",
+   "text": "Transform a random unit in the shop into a different unit of the same Tier."
+  },
+  "spell:Dealer_Spell_S6_29": {
+   "name": "Thief's Toolkit",
+   "text": "Refresh the Shop."
+  },
+  "spell:Dealer_Spell_S6_3": {
+   "name": "Djinn's Kettle",
+   "text": "Choose a unit. Discover a unit of its faction."
+  },
+  "spell:Dealer_Spell_S6_30": {
+   "name": "Quillspill",
+   "text": "Reduce the cost of upgrading the Shop by 1 Coin."
+  },
+  "spell:Dealer_Spell_S6_31": {
+   "name": "Heartlink Charm",
+   "text": "Give 2 random allies +1/+1."
+  },
+  "spell:Dealer_Spell_S6_32": {
+   "name": "Forgebound Loop",
+   "text": "Give your units +1 DMG."
+  },
+  "spell:Dealer_Spell_S6_33": {
+   "name": "Ocarina",
+   "text": "Give your units +1 HP."
+  },
+  "spell:Dealer_Spell_S6_34": {
+   "name": "Training Dummy",
+   "text": "Give a random ally +3/+3."
+  },
+  "spell:Dealer_Spell_S6_35": {
+   "name": "Overgrown Shroom",
+   "text": "Give an ally +4 HP."
+  },
+  "spell:Dealer_Spell_S6_36": {
+   "name": "Many-Faced Bauble",
+   "text": "Transform a unit in the shop into a different unit from 1 Tier higher."
+  },
+  "spell:Dealer_Spell_S6_4": {
+   "name": "Best Bells",
+   "text": "Give Barrier to 2 random allies."
+  },
+  "spell:Dealer_Spell_S6_5": {
+   "name": "Fireball",
+   "text": "Give an ally Overwhelm."
+  },
+  "spell:Dealer_Spell_S6_6": {
+   "name": "Cleaving Mask",
+   "text": "Give an ally Cleave."
+  },
+  "spell:Dealer_Spell_S6_7": {
+   "name": "Inheritance's Crown",
+   "text": "Choose a unit. Give its keywords to a random ally."
+  },
+  "spell:Dealer_Spell_S6_8": {
+   "name": "Voodoo Doll",
+   "text": "Get a Tier 4 unit."
+  },
+  "spell:Dealer_Spell_S6_9": {
+   "name": "Golden Scarab",
+   "text": "Choose a unit. Double its stats."
+  },
+  "spell:Dealer_Spell_S7_1": {
+   "name": "Skullcrusher's Axe",
+   "text": "Give an ally Attack: Double my DMG."
+  },
+  "spell:Dealer_Spell_S7_2": {
+   "name": "Raider's Chest",
+   "text": "When you sell a unit get 1 extra Coin. (max 5 per turn!)"
+  },
+  "spell:Dealer_Spell_S7_3": {
+   "name": "Tribal Rack",
+   "text": "For the next 3 units you sell, get a unit of the same faction of a higher Tier."
+  },
+  "spell:Dealer_Spell_S7_4": {
+   "name": "Shieldbasher's Tactics",
+   "text": "Give your front row units First Strike."
+  },
+  "spell:Dealer_Spell_S7_5": {
+   "name": "Chieftain's Seat",
+   "text": "Give Rage to units in the current Shop."
+  },
+  "spell:Dealer_Spell_S7_6": {
+   "name": "Shaman's Tent",
+   "text": "Discover a Tier 3 unit."
+  },
+  "spell:Dealer_Spell_S7_7": {
+   "name": "Explorer's Backpack",
+   "text": "The next time you discover a unit, get an extra plain copy of it."
+  },
+  "spell:Dealer_Spell_S7_8": {
+   "name": "Leo's Spear",
+   "text": "The next time you discover a spell, get an extra copy of it"
+  },
+  "spell:Dealer_Spell_S8_1": {
+   "name": "Jaguar's Aegis",
+   "text": "Get (2) Coins, this increases each turn by 2, up to 10."
+  },
+  "spell:Dealer_Spell_S8_2": {
+   "name": "Predator Visage",
+   "text": "Discover a Tier (2) unit of your most commmon faction. (increases Tier every turn)"
+  },
+  "spell:Dealer_Spell_S8_3": {
+   "name": "Mictlan's Edge",
+   "text": "Give an ally \"Kickstart: Give Blood Bond to 2 random enemies.\""
+  },
+  "spell:Dealer_Spell_S8_4": {
+   "name": "Feathered Statuette",
+   "text": "Get 2 Blessing Spells"
+  },
+  "spell:Dealer_Spell_S8_5": {
+   "name": "Fury Beat",
+   "text": "Get a Blessing Spell"
+  },
+  "spell:Dealer_Spell_S8_6": {
+   "name": "Plague Pot",
+   "text": "Get a unit of your most common faction of your shop Tier."
+  },
+  "spell:Dealer_Spell_S9_1": {
+   "name": "Anvil Of Fates",
+   "text": "The next time you would lose a heart, prevent it and make a random ally Golden next turn."
+  },
+  "spell:Dealer_Spell_S9_2": {
+   "name": "Unyielding Helmet",
+   "text": "Start Turn: Gain Coins equal to your Shop Tier."
+  },
+  "spell:Dealer_Spell_S9_3": {
+   "name": "Crown Of Jarl",
+   "text": "Discover a Golden unit of your most common faction."
+  },
+  "spell:Dealer_Spell_S9_4": {
+   "name": "Granite Aegis",
+   "text": "Give an ally \"Kickstart: Gain Barrier and attack immediately\"."
+  },
+  "spell:Dealer_Spell_S9_5": {
+   "name": "Blasted Barrel",
+   "text": "Equalize DMG and HP of your units to the higher value."
+  },
+  "spell:Dealer_Spell_S9_6": {
+   "name": "Glyph Greataxe",
+   "text": "End Turn: If you have 2 copies of a unit on the board, give them +4/+4 and a random keyword."
+  },
+  "spell:SK_17_11_1_FS": {
+   "name": "Illuminated Conjurer's Focus Spell",
+   "text": "Get a different Arcanist unit."
+  },
+  "spell:SK_17_11_2_FS": {
+   "name": "Squeezing Conjurer's Focus Spell",
+   "text": "Choose a unit. Refresh the Shop, including 2 units of its faction."
+  },
+  "spell:SK_17_11_3_FS": {
+   "name": "Whirling Conjurer's Focus Spell",
+   "text": "Get a different Focus Spell."
+  },
+  "spell:SK_17_11_4_FS": {
+   "name": "Grimoire Conjurer's Focus Spell",
+   "text": "Get a Tier 1-3 Arcanist unit."
+  },
+  "spell:SK_17_11_5_FS": {
+   "name": "Conjurer's Focus Spell",
+   "text": "Get a Tier 1-3 unit."
+  },
+  "spell:SK_17_14_1_FS": {
+   "name": "Relentless Spellwhip's Focus Spell",
+   "text": "Give your units +5/+5 until next turn. If they survive combat, give it to them permanently."
+  },
+  "spell:SK_17_14_2_FS": {
+   "name": "Ascending Spellwhip's Focus Spell",
+   "text": "Choose an Arcanist. It absorbs the strongest unit in the Shop."
+  },
+  "spell:SK_17_14_3_FS": {
+   "name": "Spellwhip Charmer's Focus Spell",
+   "text": "Give your units +5/+5 until next turn."
+  },
+  "spell:SK_17_14_4_FS": {
+   "name": "Braided Spellwhip's Focus Spell",
+   "text": "Give 3 random units +5/+5 until next turn."
+  },
+  "spell:SK_17_14_5_FS": {
+   "name": "Spellwhip's Focus Spell",
+   "text": "Give a random unit +5/+5 until next turn."
+  },
+  "spell:SK_17_15_2_FS": {
+   "name": "Talos's Focus Spell",
+   "text": "Give a unit Piercing until next turn."
+  },
+  "spell:SK_17_15_3_FS": {
+   "name": "Ominous Talos's Focus Spell",
+   "text": "Give a unit Piercing and +10 DMG until next turn."
+  },
+  "spell:SK_17_15_4_FS": {
+   "name": "Monolithic Talos's Focus Spell",
+   "text": "Give a unit +20 HP and Mend until next turn."
+  },
+  "spell:SK_17_15_5_FS": {
+   "name": "Attack-Mode Talos's Focus Spell",
+   "text": "Give a unit Multistrike until next turn."
+  },
+  "spell:SK_17_15_6_FS": {
+   "name": "Titanic Talos's Focus Spell",
+   "text": "Give a unit Piercing and \"Kickstart: Double my DMG\" until next turn."
+  },
+  "spell:SK_17_20_1_FS": {
+   "name": "Zephyr's Focus Spell",
+   "text": "Give your units \"Kickstart: Gain +2/+2\" until next turn."
+  },
+  "spell:SK_17_20_2_FS": {
+   "name": "Zephyr Handler's Focus Spell",
+   "text": "Give your units \"Kickstart: Gain +2/+2\" until next turn."
+  },
+  "spell:SK_17_20_3_FS": {
+   "name": "Feather-Storm Zephyr's Focus Spell",
+   "text": "Give your units \"Kickstart: Gain +2/+2\" until next turn."
+  },
+  "spell:SK_17_20_4_FS": {
+   "name": "Starbound Zephyr's Focus Spell",
+   "text": "Give a unit +12/+12. Repeat for each Focus Spell you cast this turn. (Cast: 0)"
+  },
+  "spell:SK_17_20_5_FS": {
+   "name": "Astral Zephyr's Focus Spell",
+   "text": "Give an Arcanist +10/+10 and \"Kickstart: Summon an exact copy of me\" until next turn."
+  },
+  "spell:SK_17_2_1_FS": {
+   "name": "Erudite Scribe's Focus Spell",
+   "text": "Give a unit \"Death: Summon a Triggered Doggo and give it +2/+2.\" until next turn."
+  },
+  "spell:SK_17_2_2_FS": {
+   "name": "Draconic Scribe's Focus Spell",
+   "text": "Give a unit stats equal to your Shop Tier."
+  },
+  "spell:SK_17_2_3_FS": {
+   "name": "Archival Scribe's Focus Spell",
+   "text": "Give a unit \"Death: Summon a Triggered Doggo and give it +1/+1.\" until next turn."
+  },
+  "spell:SK_17_2_4_FS": {
+   "name": "Bookish Scribe's Focus Spell",
+   "text": "Give a unit \"Death: Summon a Triggered Doggo.\" until next turn."
+  },
+  "spell:SK_17_2_5_FS": {
+   "name": "Scribe's Focus Spell",
+   "text": "Give a random unit \"Death: Summon a Triggered Doggo.\" until next turn."
+  },
+  "spell:SK_17_4_1_FS": {
+   "name": "Lotus-Cutting Herbalist's Focus Spell",
+   "text": "Give your units +2 DMG."
+  },
+  "spell:SK_17_4_2_FS": {
+   "name": "Everblooming Herbalist's Focus Spell",
+   "text": "Give your units +3/+3 until next turn."
+  },
+  "spell:SK_17_4_3_FS": {
+   "name": "Vine-Weaving Herbalist's Focus Spell",
+   "text": "Give 3 random units +3/+3 until next turn."
+  },
+  "spell:SK_17_4_4_FS": {
+   "name": "Sylvan Herbalist's Focus Spell",
+   "text": "Give 3 random units +2/+2 until next turn."
+  },
+  "spell:SK_17_4_5_FS": {
+   "name": "Herbalist's Focus Spell",
+   "text": "Give 2 random units +2/+2 until next turn."
+  },
+  "spell:SK_17_7_1_FS": {
+   "name": "Synchronized Magister's Focus Spell",
+   "text": "Give a unit +3/+3."
+  },
+  "spell:SK_17_7_2_FS": {
+   "name": "Arcane Surge",
+   "text": "Give a unit +2/+2 until next turn and improve this by +4/+4 everywhere."
+  },
+  "spell:SK_17_7_3_FS": {
+   "name": "Glyph-Scribe Magister's Focus Spell",
+   "text": "Give a unit +2/+2."
+  },
+  "spell:SK_17_7_4_FS": {
+   "name": "Mentoring Magister's Focus Spell",
+   "text": "Give a random unit +2/+2."
+  },
+  "spell:SK_17_7_5_FS": {
+   "name": "Magister's Focus Spell",
+   "text": "Give a random unit +1/+1."
+  },
+  "spell:Spell_Brew": {
+   "name": "Brew",
+   "text": "Give a unit +1/+1."
+  },
+  "spell:Spell_Brew_Splash": {
+   "name": "Splash-Brew",
+   "text": "Give an ally a Brew that splashes twice."
+  },
+  "spell:Spell_MegaModAugment": {
+   "name": "Mega-Augment Spell",
+   "text": "Discover a MegaMod to attach to a Gnome."
+  },
+  "spell:Spell_Offering": {
+   "name": "Offering Spell",
+   "text": "Reduce a unit's Ritual by 1."
+  },
+  "spell:Spell_Recall": {
+   "name": "Recall",
+   "text": "Return an Elf to your hand."
+  },
+  "spell:Spell_Toggle_Link": {
+   "name": "Link Spell",
+   "text": "Choose a unit and give it Link. If it already has Link, remove it."
+  },
+  "unit:GD_1_1": {
+   "name": "Kukulkan Guardian",
+   "text": "Play: Sacrifice a unit. Death: Summon an exact copy of different strongest Aztec you sacrificed this game and give it Cursed."
+  },
+  "unit:GD_1_1_Gold": {
+   "name": "Kukulkan Guardian",
+   "text": "Play: Sacrifice a unit. Death: Summon 2 exact copies of different strongest Aztecs you sacrificed this game and give them Cursed."
+  },
+  "unit:GD_2_1": {
+   "name": "Ocelotl Guardian",
+   "text": "Kickstart: Equalize my DMG to the different strongest ally. Death: Split half of my DMG between your different Aztecs."
+  },
+  "unit:GD_2_1_Gold": {
+   "name": "Ocelotl Guardian",
+   "text": "Kickstart: Equalize my DMG to the different strongest ally. Death: Split my DMG between your different Aztecs."
+  },
+  "unit:GD_3_1": {
+   "name": "Xolotl Guardian",
+   "text": "Ritual(2): Absorb the units in the Shop, keep half of their stats and Refresh it. Attack: Give an enemy Blood Bond, then deal half my DMG to it."
+  },
+  "unit:GD_3_1_Gold": {
+   "name": "Xolotl Guardian",
+   "text": "Ritual(2): Absorb the units in the Shop, keep half of their stats and Refresh it. Attack: Give two enemies Blood Bond, then deal my DMG to it."
+  },
+  "unit:GD_4_1": {
+   "name": "Tezcatlipoca Guardian",
+   "text": "Kickstart: Gain half the stats of all units you sacrificed this game."
+  },
+  "unit:GD_4_1_Gold": {
+   "name": "Tezcatlipoca Guardian",
+   "text": "Kickstart: Gain the stats of all units you sacrificed this game."
+  },
+  "unit:Give_Keyword_Taunt": {
+   "name": "Taunt Spell",
+   "text": "Give a unit Taunt. If it already has Taunt, remove it."
+  },
+  "unit:M_MD_1": {
+   "name": "Grabber Megamod",
+   "text": "End Turn: Give MegaMods everywhere +3/+3 for each Gnome that died last turn. (Died: 0)"
+  },
+  "unit:M_MD_1_Gold": {
+   "name": "Grabber Megamod",
+   "text": "End Turn: Give MegaMods everywhere +6/+6 for each Gnome that died last turn. (Died: 0)"
+  },
+  "unit:M_MD_2": {
+   "name": "Power-Gauntlet Megamod",
+   "text": "Kickstart: Give half this MegaMod's stats to Gnomes in my row. (+0/+0)"
+  },
+  "unit:M_MD_2_Gold": {
+   "name": "Power-Gauntlet Megamod",
+   "text": "Kickstart: Give this MegaMod's stats to Gnomes in my row. (+0/+0)"
+  },
+  "unit:M_MD_3": {
+   "name": "Clawbot Megamod",
+   "text": "Death: Give a Gnome ally a different MegaMod."
+  },
+  "unit:M_MD_3_Gold": {
+   "name": "Clawbot Megamod",
+   "text": "Death: Give a Gnome ally a different Golden MegaMod."
+  },
+  "unit:M_MD_4": {
+   "name": "Thruster Megamod",
+   "text": "End Turn: Give a MegaMod to a Gnome ally that doesn't have one."
+  },
+  "unit:M_MD_4_Gold": {
+   "name": "Thruster Megamod",
+   "text": "End Turn: Give a Golden MegaMod to a Gnome ally that doesn't have one."
+  },
+  "unit:M_MD_5": {
+   "name": "Wham-Bam Megamod",
+   "text": "Death: Deal DMG to a random enemy equal to half the damage I took this combat."
+  },
+  "unit:M_MD_5_Gold": {
+   "name": "Wham-Bam Megamod",
+   "text": "Death: Deal DMG to a random enemy equal to the damage I took this combat."
+  },
+  "unit:M_MD_6": {
+   "name": "Arc-Saw Megamod",
+   "text": "Ongoing: When the Gnome I am attached to dies, summon me when you have space."
+  },
+  "unit:M_MD_6_Gold": {
+   "name": "Arc-Saw Megamod",
+   "text": "Ongoing: When the Gnome I am attached to dies, summon me when you have space."
+  },
+  "unit:M_MD_7": {
+   "name": "Raygun Megamod",
+   "text": "Death: Give this +1/+1 everywhere for each Module on your units. (Modules: 0)"
+  },
+  "unit:M_MD_7_Gold": {
+   "name": "Raygun Megamod",
+   "text": "Death: Give this +2/+2 everywhere for each Module on your units. (Modules: 0)"
+  },
+  "unit:M_MD_8": {
+   "name": "Stomp-Boot Megamod",
+   "text": "Ongoing: When you attack with a Gnome, give your MegaMods +1/+1 everywhere."
+  },
+  "unit:M_MD_8_Gold": {
+   "name": "Stomp-Boot Megamod",
+   "text": "Ongoing: When you attack with a Gnome, give your MegaMods +2/+2 everywhere."
+  },
+  "unit:M_MD_9": {
+   "name": "Cryo-Core Megamod",
+   "text": "Hurt: Give your MegaMods everywhere +1/+1."
+  },
+  "unit:M_MD_9_Gold": {
+   "name": "Cryo-Core Megamod",
+   "text": "Hurt: Give your MegaMods everywhere +2/+2."
+  },
+  "unit:PA_1": {
+   "name": "Ehecatl Paragon",
+   "text": "Ritual(2): Reduce a different unit's Rituals by 1. Has +3/+3 for each time a unit's Ritual has been reduced this game. (Rituals: 0)"
+  },
+  "unit:PA_1_Gold": {
+   "name": "Ehecatl Paragon",
+   "text": "Ritual(2): Reduce a different unit's Rituals by 1. Has +6/+6 for each time a unit's Ritual has been reduced this game. (Rituals: 0)"
+  },
+  "unit:PA_2": {
+   "name": "Matlalcueitl Paragon",
+   "text": "Ritual(12): Sacrifice the unit to my left to gain 1 Coin and split its stats evenly among your units. (3 left!)"
+  },
+  "unit:PA_2_Gold": {
+   "name": "Matlalcueitl Paragon",
+   "text": "Ritual(12): Sacrifice the unit to my left to gain 1 Coin and split double its stats evenly among your units. (3 left!)"
+  },
+  "unit:PA_3": {
+   "name": "Huitzilopochtli Paragon",
+   "text": "Kickstart and Attack: Give an enemy Blood Bond. Death: Deal my DMG to enemies with Blood Bond."
+  },
+  "unit:PA_3_Gold": {
+   "name": "Huitzilopochtli Paragon",
+   "text": "Kickstart and Attack: Give an enemy Blood Bond. Death: Deal double my DMG to enemies with Blood Bond."
+  },
+  "unit:PA_4": {
+   "name": "Metztli Paragon",
+   "text": "Taunt. Mend. Hurt: Give an enemy Blood Bond. Death: Give allies in my row Barrier and Mend."
+  },
+  "unit:PA_4_Gold": {
+   "name": "Metztli Paragon",
+   "text": "Taunt. Mend. Hurt: Give 2 enemies Blood Bond. Death: Give your allies Barrier and Mend."
+  },
+  "unit:PA_5": {
+   "name": "Tonatiuh Paragon",
+   "text": "Ongoing: When you sacrifice an ally, give Aztecs everywhere +3/+3 and improve this by +3/+3."
+  },
+  "unit:PA_5_Gold": {
+   "name": "Tonatiuh Paragon",
+   "text": "Ongoing: When you sacrifice an ally, give Aztecs everywhere +6/+6 and improve this by +6/+6."
+  },
+  "unit:PA_6": {
+   "name": "Xipe Totec Paragon",
+   "text": "Ongoing: When you play a non-Aztec unit, sacrifice it and get an Aztec of the same tier. (2 left!)"
+  },
+  "unit:PA_6_Gold": {
+   "name": "Xipe Totec Paragon",
+   "text": "Ongoing: When you play a non-Aztec unit, sacrifice it and get an Aztec of the same tier. (4 left!)"
+  },
+  "unit:PA_7": {
+   "name": "Yacatecuhtli Paragon",
+   "text": "Ritual(6): Sacrifice me. Ongoing: When you sacrifice me, gain 1 Coin for each unit sacrificed this turn, up to 10. (Sacrificed: 0)"
+  },
+  "unit:PA_7_Gold": {
+   "name": "Yacatecuhtli Paragon",
+   "text": "Ritual(6): Sacrifice me. Ongoing: When you sacrifice me, gain 2 Coins for each unit sacrificed this turn, up to 20. (Sacrificed: 0)"
+  },
+  "unit:SK_12_21_2": {
+   "name": "Surprise Egg",
+   "text": "Death: Summon a Dragon."
+  },
+  "unit:SK_12_21_2_Gold": {
+   "name": "Surprise Egg",
+   "text": "Death: Summon 2 Dragons."
+  },
+  "unit:SK_15_21_2": {
+   "name": "Buddy Bot",
+   "text": "Link. Death: Give your units +2 DMG."
+  },
+  "unit:SK_15_21_2_Gold": {
+   "name": "Buddy Bot",
+   "text": "Link. Death: Give your units +4 DMG."
+  },
+  "unit:SK_15_22_1": {
+   "name": "Junkyard Bot",
+   "text": "Ongoing: When a Gnome ally dies, give me 1 of its Modules."
+  },
+  "unit:SK_15_22_1_Gold": {
+   "name": "Junkyard Bot",
+   "text": "Ongoing: When a Gnome ally dies, give me 2 of its Modules."
+  },
+  "unit:SK_15_22_2": {
+   "name": "Junkyard Bot",
+   "text": "Ongoing: The first time I see a Gnome ally die, gain a Module everywhere."
+  },
+  "unit:SK_15_22_2_Gold": {
+   "name": "Junkyard Bot",
+   "text": "Ongoing: The first time I see a Gnome ally die, gain a Module everywhere."
+  },
+  "unit:SK_15_22_3": {
+   "name": "Junkyard Bot",
+   "text": "Ongoing: When a Gnome ally dies, give me 1 of its Modules."
+  },
+  "unit:SK_15_22_3_Gold": {
+   "name": "Junkyard Bot",
+   "text": "Ongoing: When a Gnome ally dies, give me 2 of its Modules."
+  },
+  "unit:SK_15_22_4": {
+   "name": "Junkyard Bot",
+   "text": "Ongoing: When a Gnome ally dies, give me 1 of its Modules."
+  },
+  "unit:SK_15_22_4_Gold": {
+   "name": "Junkyard Bot",
+   "text": "Ongoing: When a Gnome ally dies, give me 2 of its Modules."
+  },
+  "unit:SK_15_22_5": {
+   "name": "Junkyard Bot",
+   "text": "Ongoing: When a Gnome ally dies, give me 1 of its Modules."
+  },
+  "unit:SK_15_22_5_Gold": {
+   "name": "Junkyard Bot",
+   "text": "Ongoing: When a Gnome ally dies, give me 2 of its Modules."
+  },
+  "unit:SK_16_21_1": {
+   "name": "Cursed Spiders",
+   "text": "Cursed."
+  },
+  "unit:SK_16_21_1_Gold": {
+   "name": "Cursed Spiders",
+   "text": "Cursed."
+  },
+  "unit:SK_16_21_2": {
+   "name": "Cursed Spiders",
+   "text": "Cursed."
+  },
+  "unit:SK_16_21_2_Gold": {
+   "name": "Cursed Spiders",
+   "text": "Cursed."
+  },
+  "unit:SK_16_21_3": {
+   "name": "Cursed Spiders",
+   "text": "Cursed."
+  },
+  "unit:SK_16_21_3_Gold": {
+   "name": "Cursed Spiders",
+   "text": "Cursed."
+  },
+  "unit:SK_16_21_4": {
+   "name": "Cursed Spiders",
+   "text": "Cursed."
+  },
+  "unit:SK_16_21_4_Gold": {
+   "name": "Cursed Spiders",
+   "text": "Cursed."
+  },
+  "unit:SK_16_21_5": {
+   "name": "Cursed Spiders",
+   "text": "Cursed."
+  },
+  "unit:SK_16_21_5_Gold": {
+   "name": "Cursed Spiders",
+   "text": "Cursed."
+  },
+  "unit:SK_16_22_1": {
+   "name": "Risen",
+   "text": "Cursed. Ongoing: When this is summoned, give your Risen everywhere +1 DMG."
+  },
+  "unit:SK_16_22_1_Gold": {
+   "name": "Risen",
+   "text": "Cursed. Ongoing: When this is summoned, give your Risen everywhere +2 DMG."
+  },
+  "unit:SK_16_22_2": {
+   "name": "Risen",
+   "text": "Cursed. Ongoing: When this is summoned, give your Risen everywhere +2/+2."
+  },
+  "unit:SK_16_22_2_Gold": {
+   "name": "Risen",
+   "text": "Cursed. Ongoing: When this is summoned, give your Risen everywhere +4/+4."
+  },
+  "unit:SK_16_22_3": {
+   "name": "Risen",
+   "text": "Cursed. Ongoing: When this is summoned, give your Risen everywhere +3 DMG."
+  },
+  "unit:SK_16_22_3_Gold": {
+   "name": "Risen",
+   "text": "Cursed. Ongoing: When this is summoned, give your Risen everywhere +6 DMG."
+  },
+  "unit:SK_16_22_4": {
+   "name": "Risen",
+   "text": "Cursed. Ongoing: When this is summoned, give your Risen everywhere +5 DMG."
+  },
+  "unit:SK_16_22_4_Gold": {
+   "name": "Risen",
+   "text": "Cursed. Ongoing: When this is summoned, give your Risen everywhere +10 DMG."
+  },
+  "unit:SK_16_22_5": {
+   "name": "Risen",
+   "text": "Cursed. Ongoing: When this is summoned, give your Risen everywhere +3/+3."
+  },
+  "unit:SK_16_22_5_Gold": {
+   "name": "Risen",
+   "text": "Cursed. Ongoing: When this is summoned, give your Risen everywhere +6/+6."
+  },
+  "unit:SK_16_23_1": {
+   "name": "Ascended Syphi",
+   "text": "Has +5/+5 for each unit you summoned in combat this game (wherever this is)."
+  },
+  "unit:SK_16_23_1_Gold": {
+   "name": "Ascended Syphi",
+   "text": "Has +10/+10 for each unit you summoned in combat this game (wherever this is)."
+  },
+  "unit:SK_16_23_2": {
+   "name": "Ascended Syphi",
+   "text": "Has +5/+5 for each unit you summoned in combat this game (wherever this is)."
+  },
+  "unit:SK_16_23_2_Gold": {
+   "name": "Ascended Syphi",
+   "text": "Has +10/+10 for each unit you summoned in combat this game (wherever this is)."
+  },
+  "unit:SK_16_23_3": {
+   "name": "Ascended Syphi",
+   "text": "Has +6/+6 for each unit you summoned in combat this game (wherever this is)."
+  },
+  "unit:SK_16_23_3_Gold": {
+   "name": "Ascended Syphi",
+   "text": "Has +12/+12 for each unit you summoned in combat this game (wherever this is)."
+  },
+  "unit:SK_16_23_4": {
+   "name": "Ascended Syphi",
+   "text": "Has +8/+4 for each unit you summoned in combat this game (wherever this is)."
+  },
+  "unit:SK_16_23_4_Gold": {
+   "name": "Ascended Syphi",
+   "text": "Has +16/+8 for each unit you summoned in combat this game (wherever this is)."
+  },
+  "unit:SK_16_23_5": {
+   "name": "Ascended Syphi",
+   "text": "Has +4/+8 for each unit you summoned in combat this game (wherever this is)."
+  },
+  "unit:SK_16_23_5_Gold": {
+   "name": "Ascended Syphi",
+   "text": "Has +8/+16 for each unit you summoned in combat this game (wherever this is)."
+  },
+  "unit:SK_16_24_1": {
+   "name": "Bonewarden",
+   "text": "Cursed. Taunt."
+  },
+  "unit:SK_16_24_1_Gold": {
+   "name": "Bonewarden",
+   "text": "Cursed. Taunt."
+  },
+  "unit:SK_16_24_2": {
+   "name": "Bonewarden",
+   "text": "Cursed. Taunt."
+  },
+  "unit:SK_16_24_2_Gold": {
+   "name": "Bonewarden",
+   "text": "Cursed. Taunt."
+  },
+  "unit:SK_16_24_3": {
+   "name": "Bonewarden",
+   "text": "Cursed. Taunt."
+  },
+  "unit:SK_16_24_3_Gold": {
+   "name": "Bonewarden",
+   "text": "Cursed. Taunt."
+  },
+  "unit:SK_16_24_4": {
+   "name": "Bonewarden",
+   "text": "Cursed. Taunt."
+  },
+  "unit:SK_16_24_4_Gold": {
+   "name": "Bonewarden",
+   "text": "Cursed. Taunt."
+  },
+  "unit:SK_16_24_5": {
+   "name": "Bonewarden",
+   "text": "Cursed. Taunt."
+  },
+  "unit:SK_16_24_5_Gold": {
+   "name": "Bonewarden",
+   "text": "Cursed. Taunt."
+  },
+  "unit:SK_16_25_1": {
+   "name": "Filthy Squeaker",
+   "text": "Cursed. Taunt. Hurt: Your Filthy Squeakers gain +1 DMG (wherever they are)."
+  },
+  "unit:SK_16_25_1_Gold": {
+   "name": "Filthy Squeaker",
+   "text": "Cursed. Taunt. Hurt: Your Filthy Squeakers gain +2 DMG (wherever they are)."
+  },
+  "unit:SK_16_25_2": {
+   "name": "Zombie Squeaker",
+   "text": "Cursed. Taunt. Hurt: Your Zombie Squeakers everywhere gain +2 DMG."
+  },
+  "unit:SK_16_25_2_Gold": {
+   "name": "Zombie Squeaker",
+   "text": "Cursed. Taunt. Hurt: Your Zombie Squeakers everywhere gain +4 DMG."
+  },
+  "unit:SK_16_25_3": {
+   "name": "Filthy Squeaker",
+   "text": "Cursed. Taunt. Hurt: Your Filthy Squeakers gain +2/+1 (wherever they are)."
+  },
+  "unit:SK_16_25_3_Gold": {
+   "name": "Filthy Squeaker",
+   "text": "Cursed. Taunt. Hurt: Your Filthy Squeakers gain +4/+2 (wherever they are)."
+  },
+  "unit:SK_16_25_4": {
+   "name": "Filthy Squeaker",
+   "text": "Cursed. Taunt. Hurt: Your Filthy Squeakers gain +4/+1 (wherever they are)."
+  },
+  "unit:SK_16_25_4_Gold": {
+   "name": "Filthy Squeaker",
+   "text": "Cursed. Taunt. Hurt: Your Filthy Squeakers gain +8/+2 (wherever they are)."
+  },
+  "unit:SK_16_25_5": {
+   "name": "Filthy Squeaker",
+   "text": "Cursed. Taunt. Hurt: Your Filthy Squeakers gain +3/+2 (wherever they are)."
+  },
+  "unit:SK_16_25_5_Gold": {
+   "name": "Filthy Squeaker",
+   "text": "Cursed. Taunt. Hurt: Your Filthy Squeakers gain +6/+4 (wherever they are)."
+  },
+  "unit:SK_16_26_1": {
+   "name": "Necroplenty",
+   "text": "Cursed. Death: Gain 1 Coin next turn."
+  },
+  "unit:SK_16_26_1_Gold": {
+   "name": "Necroplenty",
+   "text": "Cursed. Death: Gain 2 Coins next turn.",
+   "adjudicated": true
+  },
+  "unit:SK_16_26_2": {
+   "name": "Zombie Necroplenty",
+   "text": "Cursed. Death: Gain 1 Coin next turn."
+  },
+  "unit:SK_16_26_2_Gold": {
+   "name": "Zombie Necroplenty",
+   "text": "Cursed. Death: Gain 2 Coins next turn."
+  },
+  "unit:SK_16_26_3": {
+   "name": "Necroplenty",
+   "text": "Cursed. Death: Gain 1 Coin next turn."
+  },
+  "unit:SK_16_26_3_Gold": {
+   "name": "Necroplenty",
+   "text": "Cursed. Death: Gain 2 Coins next turn."
+  },
+  "unit:SK_16_26_4": {
+   "name": "Necroplenty",
+   "text": "Cursed. Death: Gain 1 Coin next turn."
+  },
+  "unit:SK_16_26_4_Gold": {
+   "name": "Necroplenty",
+   "text": "Cursed. Death: Gain 2 Coins next turn."
+  },
+  "unit:SK_16_26_5": {
+   "name": "Necroplenty",
+   "text": "Cursed. Death: Gain 1 Coin next turn."
+  },
+  "unit:SK_16_26_5_Gold": {
+   "name": "Necroplenty",
+   "text": "Cursed. Death: Gain 2 Coins next turn."
+  },
+  "unit:SK_16_27_2": {
+   "name": "Zombie Betty",
+   "text": "Cursed."
+  },
+  "unit:SK_16_27_2_Gold": {
+   "name": "Zombie Betty",
+   "text": "Cursed."
+  },
+  "unit:SK_17_11_1_FS": {
+   "name": "Illuminated Conjurer's Focus Spell",
+   "text": "Get a different Arcanist unit."
+  },
+  "unit:SK_17_11_1_FS_Gold": {
+   "name": "Illuminated Conjurer's Focus Spell",
+   "text": "Get 2 different Arcanist units."
+  },
+  "unit:SK_17_11_2_FS": {
+   "name": "Squeezing Conjurer's Focus Spell",
+   "text": "Choose a unit. Refresh the Shop, including 2 units of its faction."
+  },
+  "unit:SK_17_11_2_FS_Gold": {
+   "name": "Squeezing Conjurer's Focus Spell",
+   "text": "Choose a unit. Refresh the Shop, including 3 units of its faction."
+  },
+  "unit:SK_17_11_3_FS": {
+   "name": "Whirling Conjurer's Focus Spell",
+   "text": "Get a different Focus Spell."
+  },
+  "unit:SK_17_11_3_FS_Gold": {
+   "name": "Whirling Conjurer's Focus Spell",
+   "text": "Get 2 different Focus Spells."
+  },
+  "unit:SK_17_11_4_FS": {
+   "name": "Grimoire Conjurer's Focus Spell",
+   "text": "Get a Tier 1-3 Arcanist unit."
+  },
+  "unit:SK_17_11_4_FS_Gold": {
+   "name": "Grimoire Conjurer's Focus Spell",
+   "text": "Get 2 Tier 1-3 Arcanist units."
+  },
+  "unit:SK_17_11_5_FS": {
+   "name": "Conjurer's Focus Spell",
+   "text": "Get a Tier 1-3 unit."
+  },
+  "unit:SK_17_11_5_FS_Gold": {
+   "name": "Conjurer's Focus Spell",
+   "text": "Get 2 Tier 1-3 units."
+  },
+  "unit:SK_17_14_1_FS": {
+   "name": "Relentless Spellwhip's Focus Spell",
+   "text": "Give your units +5/+5 until next turn. If they survive combat, give it to them permanently."
+  },
+  "unit:SK_17_14_1_FS_Gold": {
+   "name": "Relentless Spellwhip's Focus Spell",
+   "text": "Give your units +10/+10 until next turn. If they survive combat, give it to them permanently."
+  },
+  "unit:SK_17_14_2_FS": {
+   "name": "Ascending Spellwhip's Focus Spell",
+   "text": "Choose an Arcanist. It absorbs the strongest unit in the Shop."
+  },
+  "unit:SK_17_14_2_FS_Gold": {
+   "name": "Ascending Spellwhip's Focus Spell",
+   "text": "Choose an Arcanist. It absorbs the 2 strongest units in the Shop."
+  },
+  "unit:SK_17_14_3_FS": {
+   "name": "Spellwhip Charmer's Focus Spell",
+   "text": "Give your units +5/+5 until next turn."
+  },
+  "unit:SK_17_14_3_FS_Gold": {
+   "name": "Spellwhip Charmer's Focus Spell",
+   "text": "Give your units +10/+10 until next turn."
+  },
+  "unit:SK_17_14_4_FS": {
+   "name": "Braided Spellwhip's Focus Spell",
+   "text": "Give 3 random units +5/+5 until next turn."
+  },
+  "unit:SK_17_14_4_FS_Gold": {
+   "name": "Braided Spellwhip's Focus Spell",
+   "text": "Give 3 random units +10/+10 until next turn."
+  },
+  "unit:SK_17_14_5_FS": {
+   "name": "Spellwhip's Focus Spell",
+   "text": "Give a random unit +5/+5 until next turn."
+  },
+  "unit:SK_17_14_5_FS_Gold": {
+   "name": "Spellwhip's Focus Spell",
+   "text": "Give a random unit +10/+10 until next turn."
+  },
+  "unit:SK_17_15_2_FS": {
+   "name": "Talos's Focus Spell",
+   "text": "Give a unit Piercing until next turn."
+  },
+  "unit:SK_17_15_2_FS_Gold": {
+   "name": "Talos's Focus Spell",
+   "text": "Give a unit Piercing until next turn."
+  },
+  "unit:SK_17_15_3_FS": {
+   "name": "Ominous Talos's Focus Spell",
+   "text": "Give a unit Piercing and +10 DMG until next turn."
+  },
+  "unit:SK_17_15_3_FS_Gold": {
+   "name": "Ominous Talos's Focus Spell",
+   "text": "Give a unit Piercing and +20 DMG until next turn."
+  },
+  "unit:SK_17_15_4_FS": {
+   "name": "Monolithic Talos's Focus Spell",
+   "text": "Give a unit +20 HP and Mend until next turn."
+  },
+  "unit:SK_17_15_4_FS_Gold": {
+   "name": "Monolithic Talos's Focus Spell",
+   "text": "Give a unit +40 HP and Mend until next turn."
+  },
+  "unit:SK_17_15_5_FS": {
+   "name": "Attack-Mode Talos's Focus Spell",
+   "text": "Give a unit Multistrike until next turn."
+  },
+  "unit:SK_17_15_5_FS_Gold": {
+   "name": "Attack-Mode Talos's Focus Spell",
+   "text": "Give a unit Multistrike until next turn."
+  },
+  "unit:SK_17_15_6_FS": {
+   "name": "Titanic Talos's Focus Spell",
+   "text": "Give a unit Piercing and \"Kickstart: Double my DMG\" until next turn."
+  },
+  "unit:SK_17_15_6_FS_Gold": {
+   "name": "Titanic Talos's Focus Spell",
+   "text": "Give a unit Piercing and \"Kickstart: Triple my DMG\" until next turn."
+  },
+  "unit:SK_17_20_1_FS": {
+   "name": "Zephyr's Focus Spell",
+   "text": "Give your units \"Kickstart: Gain +2/+2\" until next turn."
+  },
+  "unit:SK_17_20_1_FS_Gold": {
+   "name": "Zephyr's Focus Spell",
+   "text": "Give your units \"Kickstart: Gain +4/+4\" until next turn."
+  },
+  "unit:SK_17_20_2_FS": {
+   "name": "Zephyr Handler's Focus Spell",
+   "text": "Give your units \"Kickstart: Gain +2/+2\" until next turn."
+  },
+  "unit:SK_17_20_2_FS_Gold": {
+   "name": "Zephyr Handler's Focus Spell",
+   "text": "Give your units \"Kickstart: Gain +4/+4\" until next turn."
+  },
+  "unit:SK_17_20_3_FS": {
+   "name": "Feather-Storm Zephyr's Focus Spell",
+   "text": "Give your units \"Kickstart: Gain +2/+2\" until next turn."
+  },
+  "unit:SK_17_20_3_FS_Gold": {
+   "name": "Feather-Storm Zephyr's Focus Spell",
+   "text": "Give your units \"Kickstart: Gain +4/+4\" until next turn."
+  },
+  "unit:SK_17_20_4_FS": {
+   "name": "Starbound Zephyr's Focus Spell",
+   "text": "Give a unit +12/+12. Repeat for each Focus Spell you cast this turn. (Cast: 0)"
+  },
+  "unit:SK_17_20_4_FS_Gold": {
+   "name": "Starbound Zephyr's Focus Spell",
+   "text": "Give a unit +24/+24. Repeat for each Focus Spell you cast this turn. (Cast: 0)"
+  },
+  "unit:SK_17_20_5_FS": {
+   "name": "Astral Zephyr's Focus Spell",
+   "text": "Give an Arcanist +10/+10 and \"Kickstart: Summon an exact copy of me\" until next turn."
+  },
+  "unit:SK_17_20_5_FS_Gold": {
+   "name": "Astral Zephyr's Focus Spell",
+   "text": "Give an Arcanist +20/+20 and \"Kickstart: Summon 2 exact copies of me\" until next turn."
+  },
+  "unit:SK_17_2_1_FS": {
+   "name": "Erudite Scribe's Focus Spell",
+   "text": "Give a unit \"Death: Summon a Triggered Doggo and give it +2/+2.\" until next turn."
+  },
+  "unit:SK_17_2_1_FS_Gold": {
+   "name": "Erudite Scribe's Focus Spell",
+   "text": "Give a unit \"Death: Summon 2 Triggered Doggos and give them +2/+2.\" until next turn."
+  },
+  "unit:SK_17_2_2_FS": {
+   "name": "Draconic Scribe's Focus Spell",
+   "text": "Give a unit stats equal to your Shop Tier."
+  },
+  "unit:SK_17_2_2_FS_Gold": {
+   "name": "Draconic Scribe's Focus Spell",
+   "text": "Give a unit stats equal to double your Shop Tier."
+  },
+  "unit:SK_17_2_3_FS": {
+   "name": "Archival Scribe's Focus Spell",
+   "text": "Give a unit \"Death: Summon a Triggered Doggo and give it +1/+1.\" until next turn."
+  },
+  "unit:SK_17_2_3_FS_Gold": {
+   "name": "Archival Scribe's Focus Spell",
+   "text": "Give a unit \"Death: Summon 2 Triggered Doggos and give them +1/+1.\" until next turn."
+  },
+  "unit:SK_17_2_4_FS": {
+   "name": "Bookish Scribe's Focus Spell",
+   "text": "Give a unit \"Death: Summon a Triggered Doggo.\" until next turn."
+  },
+  "unit:SK_17_2_4_FS_Gold": {
+   "name": "Bookish Scribe's Focus Spell",
+   "text": "Give a unit \"Death: Summon 2 Triggered Doggos.\" until next turn."
+  },
+  "unit:SK_17_2_5_FS": {
+   "name": "Scribe's Focus Spell",
+   "text": "Give a random unit \"Death: Summon a Triggered Doggo.\" until next turn."
+  },
+  "unit:SK_17_2_5_FS_Gold": {
+   "name": "Scribe's Focus Spell",
+   "text": "Give a random unit \"Death: Summon 2 Triggered Doggos.\" until next turn."
+  },
+  "unit:SK_17_4_1_FS": {
+   "name": "Lotus-Cutting Herbalist's Focus Spell",
+   "text": "Give your units +2 DMG."
+  },
+  "unit:SK_17_4_1_FS_Gold": {
+   "name": "Lotus-Cutting Herbalist's Focus Spell",
+   "text": "Give your units +4 DMG."
+  },
+  "unit:SK_17_4_2_FS": {
+   "name": "Everblooming Herbalist's Focus Spell",
+   "text": "Give your units +3/+3 until next turn."
+  },
+  "unit:SK_17_4_2_FS_Gold": {
+   "name": "Everblooming Herbalist's Focus Spell",
+   "text": "Give your units +6/+6 until next turn."
+  },
+  "unit:SK_17_4_3_FS": {
+   "name": "Vine-Weaving Herbalist's Focus Spell",
+   "text": "Give 3 random units +3/+3 until next turn."
+  },
+  "unit:SK_17_4_3_FS_Gold": {
+   "name": "Vine-Weaving Herbalist's Focus Spell",
+   "text": "Give 3 random units +6/+6 until next turn."
+  },
+  "unit:SK_17_4_4_FS": {
+   "name": "Sylvan Herbalist's Focus Spell",
+   "text": "Give 3 random units +2/+2 until next turn."
+  },
+  "unit:SK_17_4_4_FS_Gold": {
+   "name": "Sylvan Herbalist's Focus Spell",
+   "text": "Give 3 random units +4/+4 until next turn."
+  },
+  "unit:SK_17_4_5_FS": {
+   "name": "Herbalist's Focus Spell",
+   "text": "Give 2 random units +2/+2 until next turn."
+  },
+  "unit:SK_17_4_5_FS_Gold": {
+   "name": "Herbalist's Focus Spell",
+   "text": "Give 2 random units +4/+4 until next turn."
+  },
+  "unit:SK_17_7_1_FS": {
+   "name": "Synchronized Magister's Focus Spell",
+   "text": "Give a unit +3/+3."
+  },
+  "unit:SK_17_7_1_FS_Gold": {
+   "name": "Synchronized Magister's Focus Spell",
+   "text": "Give a unit +6/+6."
+  },
+  "unit:SK_17_7_2_FS": {
+   "name": "Arcane Surge",
+   "text": "Give a unit +2/+2 until next turn and improve this by +4/+4 everywhere."
+  },
+  "unit:SK_17_7_2_FS_Gold": {
+   "name": "Arcane Surge",
+   "text": "Give a unit +4/+4 until next turn and improve this by +8/+8 everywhere."
+  },
+  "unit:SK_17_7_3_FS": {
+   "name": "Glyph-Scribe Magister's Focus Spell",
+   "text": "Give a unit +2/+2."
+  },
+  "unit:SK_17_7_3_FS_Gold": {
+   "name": "Glyph-Scribe Magister's Focus Spell",
+   "text": "Give a unit +4/+4."
+  },
+  "unit:SK_17_7_4_FS": {
+   "name": "Mentoring Magister's Focus Spell",
+   "text": "Give a random unit +2/+2."
+  },
+  "unit:SK_17_7_4_FS_Gold": {
+   "name": "Mentoring Magister's Focus Spell",
+   "text": "Give a random unit +4/+4."
+  },
+  "unit:SK_17_7_5_FS": {
+   "name": "Magister's Focus Spell",
+   "text": "Give a random unit +1/+1."
+  },
+  "unit:SK_17_7_5_FS_Gold": {
+   "name": "Magister's Focus Spell",
+   "text": "Give a random unit +2/+2."
+  },
+  "unit:SK_1_21_1": {
+   "name": "Clubber",
+   "text": "Taunt."
+  },
+  "unit:SK_1_21_1_Gold": {
+   "name": "Clubber",
+   "text": "Taunt."
+  },
+  "unit:SK_1_21_2": {
+   "name": "Clubber",
+   "text": "Taunt."
+  },
+  "unit:SK_1_21_2_Gold": {
+   "name": "Clubber",
+   "text": "Taunt."
+  },
+  "unit:SK_1_21_3": {
+   "name": "Clubber",
+   "text": "Taunt."
+  },
+  "unit:SK_1_21_3_Gold": {
+   "name": "Clubber",
+   "text": "Taunt."
+  },
+  "unit:SK_1_21_4": {
+   "name": "Clubber",
+   "text": "Taunt."
+  },
+  "unit:SK_1_21_4_Gold": {
+   "name": "Clubber",
+   "text": "Taunt."
+  },
+  "unit:SK_1_21_5": {
+   "name": "Clubber",
+   "text": "Taunt."
+  },
+  "unit:SK_1_21_5_Gold": {
+   "name": "Clubber",
+   "text": "Taunt."
+  },
+  "unit:SK_2_21_1": {
+   "name": "Faekin Ambassador",
+   "text": "Play: Give allies +2/+2."
+  },
+  "unit:SK_2_21_1_Gold": {
+   "name": "Faekin Ambassador",
+   "text": "Play: Give allies +4/+4."
+  },
+  "unit:SK_3_21_1": {
+   "name": "Doggo",
+   "text": "Man's best friend."
+  },
+  "unit:SK_3_21_1_Gold": {
+   "name": "Doggo",
+   "text": "Man's best friend."
+  },
+  "unit:SK_3_21_2": {
+   "name": "Triggered Doggo",
+   "text": "Man's best friend."
+  },
+  "unit:SK_3_21_2_Gold": {
+   "name": "Triggered Doggo",
+   "text": "Man's best friend."
+  },
+  "unit:SK_3_21_3": {
+   "name": "Doggo",
+   "text": "Man's best friend."
+  },
+  "unit:SK_3_21_3_Gold": {
+   "name": "Doggo",
+   "text": "Man's best friend."
+  },
+  "unit:SK_3_21_4": {
+   "name": "Doggo",
+   "text": "Man's best friend."
+  },
+  "unit:SK_3_21_4_Gold": {
+   "name": "Doggo",
+   "text": "Man's best friend."
+  },
+  "unit:SK_3_21_5": {
+   "name": "Doggo",
+   "text": "Man's best friend."
+  },
+  "unit:SK_3_21_5_Gold": {
+   "name": "Doggo",
+   "text": "Man's best friend."
+  },
+  "unit:SK_3_22_1": {
+   "name": "Warhorse",
+   "text": "Play: Give an ally of each faction and a different Neutral unit +4/+4."
+  },
+  "unit:SK_3_22_1_Gold": {
+   "name": "Warhorse",
+   "text": "Play: Give an ally of each faction and a different Neutral unit +8/+8."
+  },
+  "unit:SK_3_22_2": {
+   "name": "Warhorse",
+   "text": "Play: Give an ally of each faction and a different Neutral unit +4/+4."
+  },
+  "unit:SK_3_22_2_Gold": {
+   "name": "Warhorse",
+   "text": "Play: Give an ally of each faction and a different Neutral unit +8/+8."
+  },
+  "unit:SK_3_22_3": {
+   "name": "Warhorse",
+   "text": "Play: Give an ally of each faction and a different Neutral unit +4/+4."
+  },
+  "unit:SK_3_22_3_Gold": {
+   "name": "Warhorse",
+   "text": "Play: Give an ally of each faction and a different Neutral unit +8/+8."
+  },
+  "unit:SK_3_22_4": {
+   "name": "Warhorse",
+   "text": "Play: Give an ally of each faction and a different Neutral unit +4/+4."
+  },
+  "unit:SK_3_22_4_Gold": {
+   "name": "Warhorse",
+   "text": "Play: Give an ally of each faction and a different Neutral unit +8/+8."
+  },
+  "unit:SK_3_22_5": {
+   "name": "Warhorse",
+   "text": "Play: Give an ally of each faction and a different Neutral unit +4/+4."
+  },
+  "unit:SK_3_22_5_Gold": {
+   "name": "Warhorse",
+   "text": "Play: Give an ally of each faction and a different Neutral unit +8/+8."
+  },
+  "unit:SK_4_21_1": {
+   "name": "Batter-Bruised Sweeper",
+   "text": "Heckle(1): Give an ally +10 DMG permanently. Ongoing: When an ally Goblin would take damage, I take it instead."
+  },
+  "unit:SK_4_21_1_Gold": {
+   "name": "Batter-Bruised Sweeper",
+   "text": "Heckle(1): Give an ally +20 DMG permanently. Ongoing: When an ally Goblin would take damage, I take it instead."
+  },
+  "unit:SK_5_21_1": {
+   "name": "Graham",
+   "text": "Play: Discard a unit to gain +2/+2."
+  },
+  "unit:SK_5_21_1_Gold": {
+   "name": "Graham",
+   "text": "Play: Discard a unit to gain +4/+4."
+  },
+  "unit:SK_5_21_2": {
+   "name": "Graham",
+   "text": "Play: Discard a unit to gain +3/+3."
+  },
+  "unit:SK_5_21_2_Gold": {
+   "name": "Graham",
+   "text": "Play: Discard a unit to gain +6/+6."
+  },
+  "unit:SK_5_21_3": {
+   "name": "Graham",
+   "text": "Play: Discard a unit to gain +4/+4."
+  },
+  "unit:SK_5_21_3_Gold": {
+   "name": "Graham",
+   "text": "Play: Discard a unit to gain +8/+8."
+  },
+  "unit:SK_5_21_4": {
+   "name": "Graham",
+   "text": "Play: Discard a unit to gain +6/+6."
+  },
+  "unit:SK_5_21_4_Gold": {
+   "name": "Graham",
+   "text": "Play: Discard a unit to gain +12/+12."
+  },
+  "unit:SK_5_21_5": {
+   "name": "Graham",
+   "text": "Play: Discard a unit to gain +8/+8."
+  },
+  "unit:SK_5_21_5_Gold": {
+   "name": "Graham",
+   "text": "Play: Discard a unit to gain +16/+16."
+  },
+  "unit:SK_7_21_1": {
+   "name": "Personal Trainer",
+   "text": "Taunt. Ambush: Summon an exact copy of the different ally I replaced and give it half my DMG when you have space. (1 left!)"
+  },
+  "unit:SK_7_21_1_Gold": {
+   "name": "Personal Trainer",
+   "text": "Taunt. Ambush: Summon an exact copy of the different ally I replaced and give it my DMG when you have space. (1 left!)"
+  },
+  "unit:Spell_Brew": {
+   "name": "Brew",
+   "text": "Give a unit +1/+1."
+  },
+  "unit:Spell_Brew_Splash": {
+   "name": "Splash-Brew",
+   "text": "Give an ally a Brew that splashes twice."
+  },
+  "unit:Spell_Offering": {
+   "name": "Offering Spell",
+   "text": "Reduce a unit's Ritual by 1."
+  },
+  "unit:Spell_Recall": {
+   "name": "Recall",
+   "text": "Return an Elf to your hand."
+  },
+  "unit:Trap_1_1": {
+   "name": "Tumbler Trap",
+   "text": "Death: Deal 2 DMG to an enemy and improve this by 2 DMG everywhere."
+  },
+  "unit:Trap_1_1_Gold": {
+   "name": "Tumbler Trap",
+   "text": "Death: Deal 2 DMG to an enemy and improve this by 4 DMG everywhere."
+  },
+  "unit:Trap_2_1": {
+   "name": "Toxic Trap",
+   "text": "Death: Deal 5 DMG to an enemy, then give it Poisoned."
+  },
+  "unit:Trap_2_1_Gold": {
+   "name": "Toxic Trap",
+   "text": "Death: Deal 5 DMG to 2 enemies, then give them Poisoned."
+  },
+  "unit:Trap_3_1": {
+   "name": "Booby Trap",
+   "text": "Ambush: Give Confused to a random enemy. It attacks me immediately."
+  },
+  "unit:Trap_3_1_Gold": {
+   "name": "Booby Trap",
+   "text": "Ambush: Give Confused to 2 random enemies. They attack me immediately."
+  },
+  "unit:Trap_4_1": {
+   "name": "Flinger Trap",
+   "text": "Death: Your strongest Goblin deals half its DMG to an enemy."
+  },
+  "unit:Trap_4_1_Gold": {
+   "name": "Flinger Trap",
+   "text": "Death: Your strongest Goblin deals its DMG to an enemy."
+  },
+  "unit:MD_1_1": {
+   "name": "Aegis Emitter",
+   "text": "Module. Taunt."
+  },
+  "unit:MD_1_1_Gold": {
+   "name": "Aegis Emitter",
+   "text": "Module. Taunt."
+  },
+  "unit:MD_2_1": {
+   "name": "Hover Core",
+   "text": "Module. Attack: Give your units +2 DMG."
+  },
+  "unit:MD_2_1_Gold": {
+   "name": "Hover Core",
+   "text": "Module. Attack: Give your units +4 DMG."
+  },
+  "unit:MD_3_1": {
+   "name": "Vital Megafone",
+   "text": "Module. End Turn: Gain +1 HP."
+  },
+  "unit:MD_3_1_Gold": {
+   "name": "Vital Megafone",
+   "text": "Module. End Turn: Gain +2 HP."
+  },
+  "unit:MD_4_1": {
+   "name": "Force Multiplier",
+   "text": "Module. Multistrike."
+  },
+  "unit:MD_4_1_Gold": {
+   "name": "Force Multiplier",
+   "text": "Module. Multistrike."
+  },
+  "unit:MD_5_1": {
+   "name": "Hotshot 2000",
+   "text": "Module. Death: Give an ally +2/+2."
+  },
+  "unit:MD_5_1_Gold": {
+   "name": "Hotshot 2000",
+   "text": "Module. Death: Give an ally +4/+4."
+  },
+  "unit:MD_6_1": {
+   "name": "Thermo Burst",
+   "text": "Module. Start Turn: Gain 1 Coin."
+  },
+  "unit:MD_6_1_Gold": {
+   "name": "Thermo Burst",
+   "text": "Module. Start Turn: Gain 2 Coins."
+  },
+  "unit:MD_7_1": {
+   "name": "Buzzkill",
+   "text": "Module. End Turn: Gain +1 DMG."
+  },
+  "unit:MD_7_1_Gold": {
+   "name": "Buzzkill",
+   "text": "Module. End Turn: Gain +2 DMG."
+  },
+  "unit:MD_8_1": {
+   "name": "Claw Machine",
+   "text": "Module. End Turn: Gain +1/+1."
+  },
+  "unit:MD_8_1_Gold": {
+   "name": "Claw Machine",
+   "text": "Module. End Turn: Gain +2/+2."
+  },
+  "unit:MD_9_1": {
+   "name": "Hooked",
+   "text": "Module. Kickstart: Give an ally a Module."
+  },
+  "unit:MD_9_1_Gold": {
+   "name": "Hooked",
+   "text": "Module. Kickstart: Give an ally a Golden Module."
+  },
+  "unit:MD_10_1": {
+   "name": "Gold Digger MK-2",
+   "text": "Module. Death: Give me +2/+2 permanently."
+  },
+  "unit:MD_10_1_Gold": {
+   "name": "Gold Digger MK-2",
+   "text": "Module. Death: Give me +4/+4 permanently."
+  },
+  "unit:MD_11_1": {
+   "name": "Propello",
+   "text": "Module. Death: Give your Gnomes +2/+2."
+  },
+  "unit:MD_11_1_Gold": {
+   "name": "Propello",
+   "text": "Module. Death: Give your Gnomes +4/+4."
+  },
+  "unit:MD_12_1": {
+   "name": "Railgun MK-4",
+   "text": "Module. End Turn: Give me a different Module."
+  },
+  "unit:MD_12_1_Gold": {
+   "name": "Railgun MK-4",
+   "text": "Module. End Turn: Give me a different Golden Module."
+  },
+  "unit:MD_13_1": {
+   "name": "Plasma Shield",
+   "text": "Module. Barrier."
+  },
+  "unit:MD_13_1_Gold": {
+   "name": "Plasma Shield",
+   "text": "Module. Barrier."
+  },
+  "unit:MD_14_1": {
+   "name": "Irontooth Chomper",
+   "text": "Module. Kickstart: Give your Gnomes +2/+2."
+  },
+  "unit:MD_14_1_Gold": {
+   "name": "Irontooth Chomper",
+   "text": "Module. Kickstart: Give your Gnomes +4/+4."
+  },
+  "unit:MD_15_1": {
+   "name": "GA-3 Avenger",
+   "text": "Module. Death: Give your units +2 DMG permanently."
+  },
+  "unit:MD_15_1_Gold": {
+   "name": "GA-3 Avenger",
+   "text": "Module. Death: Give your units +4 DMG permanently."
+  },
+  "unit:MD_16_1": {
+   "name": "X-TRA Life",
+   "text": "Module. Revive."
+  },
+  "unit:MD_16_1_Gold": {
+   "name": "X-TRA Life",
+   "text": "Module. Revive."
+  },
+  "unit:MD_17_1": {
+   "name": "Zapper MK-5",
+   "text": "Module. Death: Give your Gnomes +2/+2 permanently."
+  },
+  "unit:MD_17_1_Gold": {
+   "name": "Zapper MK-5",
+   "text": "Module. Death: Give your Gnomes +4/+4 permanently."
+  },
+  "unit:MD_18_1": {
+   "name": "Pressure Cooker MK-5",
+   "text": "Module. End Turn: Give your units +1/+1."
+  },
+  "unit:MD_18_1_Gold": {
+   "name": "Pressure Cooker MK-5",
+   "text": "Module. End Turn: Give your units +2/+2."
+  },
+  "unit:MD_19_1": {
+   "name": "Remote Controller",
+   "text": "Module. Death: Summon a random Gnome and give it Link."
+  },
+  "unit:MD_19_1_Gold": {
+   "name": "Remote Controller",
+   "text": "Module. Death: Summon 2 random Gnomes and give them Link."
+  },
+  "unit:TC_1": {
+   "name": "Banana Split",
+   "text": "Fading. Double a random ally's DMG until next turn."
+  },
+  "unit:TC_1_Gold": {
+   "name": "Banana Split",
+   "text": "Fading. Triple a random ally's DMG until next turn."
+  },
+  "unit:TC_2": {
+   "name": "Cherry Float",
+   "text": "Fading. Give your units +2/+2 until next turn."
+  },
+  "unit:TC_2_Gold": {
+   "name": "Cherry Float",
+   "text": "Fading. Give your units +4/+4 until next turn."
+  },
+  "unit:TC_3": {
+   "name": "Choco Taco",
+   "text": "Fading. Give an ally \"Death: Deal my DMG to a random enemy.\" until next turn."
+  },
+  "unit:TC_3_Gold": {
+   "name": "Choco Taco",
+   "text": "Fading. Give an ally \"Death: Deal double my DMG to a random enemy.\" until next turn."
+  },
+  "unit:TC_4": {
+   "name": "Coconut",
+   "text": "Fading. Give a random ally +5/+5 until next turn."
+  },
+  "unit:TC_4_Gold": {
+   "name": "Coconut",
+   "text": "Fading. Give a random ally +10/+10 until next turn."
+  },
+  "unit:TC_5": {
+   "name": "Watermelon Smoothy",
+   "text": "Fading. Give an ally \"Death: Gain 2 coins next turn.\" until next turn."
+  },
+  "unit:TC_5_Gold": {
+   "name": "Watermelon Smoothy",
+   "text": "Fading. Give an ally \"Death: Gain 3 coins next turn.\" until next turn."
+  },
+  "unit:TC_6": {
+   "name": "Mango Cream",
+   "text": "Fading. Give an ally \"Death: Open 2 Treasures.\" until next turn."
+  },
+  "unit:TC_6_Gold": {
+   "name": "Mango Cream",
+   "text": "Fading. Give an ally \"Death: Open 3 Treasures.\" until next turn."
+  },
+  "unit:TC_7": {
+   "name": "Pina Colada",
+   "text": "Fading. Give a random ally Cleave until next turn."
+  },
+  "unit:TC_7_Gold": {
+   "name": "Pina Colada",
+   "text": "Fading. Give 2 random allies Cleave until next turn."
+  },
+  "unit:TC_8": {
+   "name": "Tropical Punch",
+   "text": "Fading. Give a random ally Multistrike until next turn."
+  },
+  "unit:TC_8_Gold": {
+   "name": "Tropical Punch",
+   "text": "Fading. Give 2 random allies Multistrike until next turn."
+  },
+  "unit:TC_9": {
+   "name": "Slushy",
+   "text": "Fading. Trigger a random ally's Plunder ability."
+  },
+  "unit:TC_9_Gold": {
+   "name": "Slushy",
+   "text": "Fading. Trigger 2 random ally's Plunder abilities."
+  },
+  "unit:TC_10": {
+   "name": "Golden Sundae",
+   "text": "Fading. Make a random ally Golden until next turn."
+  },
+  "unit:TC_10_Gold": {
+   "name": "Golden Sundae",
+   "text": "Fading. Make 2 random allies Golden until next turn."
+  },
+  "unit:Treasure_Chest_Allies_Gain_ATK_HP": {
+   "name": "Kraken Rum",
+   "text": "Give all Pirate allies +1/+1."
+  },
+  "unit:Treasure_Chest_Allies_Gain_ATK_HP_Gold": {
+   "name": "Kraken Rum",
+   "text": "Give all Pirate allies +2/+2."
+  },
+  "unit:Treasure_Chest_Ally_Gain_ATK": {
+   "name": "Rocco's Anchor",
+   "text": "Give a random ally +2 DMG."
+  },
+  "unit:Treasure_Chest_Ally_Gain_ATK_Gold": {
+   "name": "Rocco's Anchor",
+   "text": "Give a random ally +4 DMG."
+  },
+  "unit:Treasure_Chest_Ally_Gain_HP": {
+   "name": "Health Potion",
+   "text": "Give a random ally +2 HP."
+  },
+  "unit:Treasure_Chest_Ally_Gain_HP_Gold": {
+   "name": "Health Potion",
+   "text": "Give a random ally +4 HP."
+  },
+  "unit:Treasure_Chest_Change_Refresh_Cost": {
+   "name": "Refreshing Pearl",
+   "text": "Your next refresh costs 0."
+  },
+  "unit:Treasure_Chest_Change_Refresh_Cost_Gold": {
+   "name": "Refreshing Pearl",
+   "text": "Your next 2 refreshes cost 0."
+  },
+  "unit:Treasure_Chest_Get_Random_Pirate": {
+   "name": "Tortuga's Finest",
+   "text": "Get a random Pirate."
+  },
+  "unit:Treasure_Chest_Get_Random_Pirate_Gold": {
+   "name": "Tortuga's Finest",
+   "text": "Get 2 random Pirates."
+  },
+  "unit:Treasure_Chest_Steal_From_Shop": {
+   "name": "Captain's Hook",
+   "text": "Steal a random unit in the Shop."
+  },
+  "unit:Treasure_Chest_Steal_From_Shop_Gold": {
+   "name": "Captain's Hook",
+   "text": "Steal 2 random units in the Shop."
+  },
+  "unit:Treasure_Chest_Get_Gold_Treasure_Chest": {
+   "name": "Treasure Chest",
+   "text": "Get a Golden Treasure Chest."
+  },
+  "unit:Treasure_Chest_Get_Gold_Treasure_Chest_Gold": {
+   "name": "Treasure Chest",
+   "text": "Get 2 Golden Treasure Chests."
+  },
+  "unit:Spell_Toggle_Link": {
+   "name": "Link Spell",
+   "text": "Choose a unit and give it Link. If it already has Link, remove it."
+  },
+  "unit:Treasure_Chest_Gain": {
+   "name": "Pieces of Eight",
+   "text": "Gain 1 Coin.",
+   "note": "Art file treasures/Treasure_Chest_Gain_Gold.png ('gain gold')."
+  },
+  "unit:Treasure_Chest_Gain_Gold": {
+   "name": "Pieces of Eight",
+   "text": "Gain 2 Coins.",
+   "note": "Art file treasures/Treasure_Chest_Gain_Gold_Gold.png."
+  },
+  "unit:Treasure_Chest_Make_Card_Gold": {
+   "name": "Gilded Compass",
+   "text": "Make a random unit golden until next turn.",
+   "note": "Only in the official Treasure keyword's art list (treasures/Treasure_Chest_Make_Card_Gold.png); no card record or name entry in the wiki data."
+  },
+  "unit:Treasure_Chest_Make_Card_Gold_Gold": {
+   "name": "Gilded Compass",
+   "text": "Make 2 random units golden until next turn."
+  },
+  "spell:Spell_Augment": {
+   "name": "Augment Spell",
+   "text": "Augment a Gnome.",
+   "note": "Card art wording; the data text 'Discover a Module to attach to a Gnome.' is the official Augment keyword definition."
+  }
+ }
+}

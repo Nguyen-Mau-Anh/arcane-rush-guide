@@ -1,0 +1,701 @@
+{
+  "dealer": "brimlet",
+  "vs": [
+    {
+      "opponent": "thunk",
+      "score": -1,
+      "verdict": "Unfavored",
+      "why": "Both decks peak at Tier 5, but Thunk applies pressure sooner and wins the combat itself. Whetstone Armsbearer ('Play: Give your Orcs +4/+4 permanently and increase this by +3/+3 everywhere') can steal Group Stage rounds while Brimlet is still banking Compounding Devilkin coins. Late, Uruk Captain hands Orcs in its row Multistrike and Rage, and Tyrranical Tul'Rag gives all their allies +12/+4 every time an Orc attacks. A Multistrike unit attacks twice, so the first hit pops a Brimlet Barrier (Hardented Wrath, Auric Mimic, Fangirl Gorgon Zola) and the second one lands. Rage keeps the Orc alive while it swings into Brimlet's big bodies. The Breathstealer relic gives Overwhelm, so excess damage spills onto back-row Mild Gorgon Zola. Brimlet's edge is the permanent ceiling: Mild Gorgon Zola gives +6/+6 to all your units per discard, and Balrock the Fallen alone adds 3 discards every End Turn. Tyrranical's buff is combat-only. Brimlet also has Kickstart answers to the one Orc that makes the engine work.",
+      "howToWin": [
+        "Do not fall too far behind early. Play Baron Thraal or Batibat the Butcher to reach Tier 3-4 on time, and use Expressive Imp Poster or Late-Registered Demonologist for board stats in turns 3-6 instead of pure economy.",
+        "Build the shop-discard engine (Mild Gorgon Zola + Balrock the Fallen + Hardented Wrath) for permanent stats, so each lost round still leaves you bigger. Thunk's Tyrranical burst resets every fight.",
+        "Use Terrorizer Lucifair or Calculated Lucifair at Kickstart to remove the key Orc. Calculated turns an enemy into a Sturdy Mimic with the same stats and keywords, so a transformed Tyrranical Tul'Rag or Uruk Captain loses its printed ability.",
+        "Pick Wamphisto if offered. The first enemy that attacks becomes Confused and deals half its damage to a random ally first, which is very strong when Two-Time Kaz or a Multistrike Orc opens the fight.",
+        "Save golden Mild Gorgon Zola (+12/+12 per discard) for the Final Stage: with permanent stats you out-scale Taskmaster Tul'Rag's +7/+4 per attack."
+      ],
+      "positioning": "Put Maestro Soulflame (Taunt) in the front so Orc swings go into a body that pays you on Death. Keep Mild Gorgon Zola in the back row behind a high-HP front unit in the same column. Overwhelm spill picks a random enemy, so the Barrier from Hardented Wrath should go on Mild. Uruk Captain has Taunt, so your swings go into it first. If it sits in slot 2, Cleaving Cerberus's splash hits the Orcs in slots 1 and 3, the same row Captain buffs.",
+      "threats": [
+        "Uruk Captain (row Multistrike + Rage)",
+        "Tyrranical Tul'Rag (+12/+4 to all allies per Orc attack)",
+        "Two-Time Kaz (Multistrike, doubles its DMG each attack)",
+        "Whetstone Armsbearer (early permanent Orc growth)",
+        "Redfang Rager (Taunt, +4/+4 permanent at Kickstart)",
+        "Breathstealer (Overwhelm for Orcs)"
+      ],
+      "tech": [
+        "Wamphisto (Confuses the first attacker)",
+        "Calculated Lucifair (transform a key Orc)",
+        "Terrorizer Lucifair (destroy a random enemy)",
+        "Hardented Wrath (permanent stats + Barrier on 2 Demons)",
+        "Maestro Soulflame (Taunt soak that discards on Death)",
+        "Baron Thraal (faster upgrades)",
+        "Shieldbasher's Tactics (front-row First Strike; dealer spell, Clan War prep runs / Gauntlet only)"
+      ]
+    },
+    {
+      "opponent": "roni",
+      "score": 0,
+      "verdict": "Even",
+      "why": "This is a mirror of two recruit-phase scalers. Roni's permanent stats come from Combos (Faelan Twinspell +7/+5 permanently per Combo, Recurring Archivist +6/+4 to allies per Combo triggered). Brimlet's come from discards (Mild Gorgon Zola +6/+6 per discard). Roni has the better early game: Windstrike Grandmaster gives its row +4/+4 and Multistrike at Tier 2, while Brimlet's T1-T2 bodies are small. In combat, Roni stacks Barrier (Oakheart Warden, Faelan Twinspell, Glorious Enchanter), which wastes Brimlet's first hits, and Quickshot Archer attacks every enemy unit the moment it is summoned. That hurts Brimlet's combat axis: Ankle-Breaker Bullish, Tourney Host Hell Bloom and Fangirl Gorgon Zola all summon. Brimlet has the tools that strip Barrier: Cleave from Cleaving Cerberus and Eternal Wrath, Joyride Cerberus's Death damage, and Kickstart removal on Roni's back-row Ranged carries.",
+      "howToWin": [
+        "Survive the Windstrike Grandmaster rounds. Do not over-invest in economy on turns 2-4 when Roni shows a Multistrike row.",
+        "Prefer the Mild Gorgon Zola shop-discard plan over the summon-heavy combat line: Quickshot Archer (5 uses) snipes every summon.",
+        "Get Cleave online. Cleaving Cerberus grows +2/+2 per discard this game, and Eternal Wrath's Discarded gives your Demons Cleave. Each Cleave swing pops up to 3 Barriers in a row.",
+        "Final Stage: golden Mild Gorgon Zola or golden Master Doomsayer keeps pace with Recurring Archivist. Contest Tier 5 so you keep growing every turn."
+      ],
+      "positioning": "Quickshot Archer and Sharpshooter Aeris are Ranged, and Ranged alone does not reach the back row (Ranged plus Flying does). Keep Mild Gorgon Zola in the back behind your sturdiest front unit in the same column. Leave a slot open only if you are on the Ankle-Breaker plan and Quickshot Archer is not on their board.",
+      "threats": [
+        "Windstrike Grandmaster (row +4/+4 and Multistrike)",
+        "Quickshot Archer (attacks every summoned enemy)",
+        "Faelan Twinspell (+7/+5 permanent per Combo, Barrier)",
+        "Recurring Archivist (+6/+4 to allies per Combo)",
+        "Sharpshooter Aeris (follow-up attacks)",
+        "Oakheart Warden (Barrier to 2 allies)"
+      ],
+      "tech": [
+        "Cleaving Cerberus (Cleave strips Barrier rows)",
+        "Eternal Wrath (Demons gain Cleave)",
+        "Joyride Cerberus (3 DMG per discard this game on Death)",
+        "Terrorizer Lucifair (destroy a random enemy)",
+        "Mild Gorgon Zola (permanent per-discard scaling)",
+        "Baron Thraal (keep pace on tempo)"
+      ]
+    },
+    {
+      "opponent": "jingle_jack",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "A neutral-heavy board scales late through faction counts and doubled Death triggers. Its big pieces are fragile Tier 5 bodies: Double-Trouble Bjorn 12/4, Shay Everlight 9/2, Shay the Warden 9/2. Sovereign Shakka's End Turn growth is +4/+4 per faction on the board, and a run has at most 4 factions (3 dealers plus neutral). Brimlet out-scales that: each discard gives +6/+6 to all your units through Mild Gorgon Zola, with several discards every turn. Brimlet also has Kickstart removal (Terrorizer or Eveningstar Lucifair destroy a random enemy) and Joyride Cerberus's Death damage for those low-HP payoffs. The neutral board's tools against Brimlet are specific, not structural. Deadly Joke destroys the enemy that killed it, Vengeful Shakka steals Maestro Soulflame's Taunt, and Getova Here swaps your rows so back-row Mild Gorgon Zola comes forward.",
+      "howToWin": [
+        "Scale through the shop. The neutral board has little that interacts with your Recruit-Phase discards, and its main late-game threat is Sovereign Shakka's End Turn stats, which you out-pace.",
+        "Use Kickstart Lucifairs and Cleave to kill the 4-HP and 2-HP Tier 5 pieces (Double-Trouble Bjorn, Shay Everlight) before their doubled Death triggers pile up.",
+        "Against Deadly Joke, do not let your single carry be the unit that kills it. Spread stats with Mild Gorgon Zola rather than putting everything into a Fangirl-summoned Trivela.",
+        "Expect early losses to their coin-plus-tempo openings to be light. Their early game is mostly economy, so your Devilkin bank costs little here."
+      ],
+      "positioning": "Against Getova Here (enemy units swap rows at Kickstart), keep your back row sturdy too: Balrock the Fallen (5/8) and Mild Gorgon Zola grow from Mild's permanent stats anyway. If Vengeful Shakka is on their board, do not rely on Maestro Soulflame's Taunt to protect anything; put a high-HP unit in front of Mild in the same column.",
+      "threats": [
+        "Deadly Joke (destroys the enemy that killed it)",
+        "Vengeful Shakka (steals your Taunt)",
+        "Getova Here (swaps your rows)",
+        "Double-Trouble Bjorn (Death triggers twice)",
+        "Sovereign Shakka (End Turn faction scaling)",
+        "Shay the Warden (Barrier on their Taunt units)"
+      ],
+      "tech": [
+        "Terrorizer Lucifair (destroy a random enemy)",
+        "Lucifair Eveningstar (destroy a random enemy)",
+        "Cleaving Cerberus (Cleave through 2-HP Shays)",
+        "Joyride Cerberus (Death ability damage)",
+        "Mild Gorgon Zola (out-scale faction counts)"
+      ]
+    },
+    {
+      "opponent": "barmund",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Two slow, greedy Recruit-Phase engines with unbounded ceilings. Cheerer's Union gives +5/+5 to all per Cheers, and Toastmaster Thorim plays every Brew twice. Brimlet's Mild Gorgon Zola gives +6/+6 to all per discard (+12/+12 golden). Neither deck has early pressure, so it usually comes down to who assembles the Tier 4-5 core first. In combat, Barmund brings Overwhelm (AWOL Warcrier, Dromlim Smash), which spills onto Brimlet's back-row Ongoing payoffs. Skab's Shield gives all their allies Barrier at Kickstart. Brimlet's Cleave (Cleaving Cerberus, Eternal Wrath) strips up to three Barriers per swing, and its Kickstart removal can hit a Cheers carry. The removal does not touch stats Barmund already banked board-wide.",
+      "howToWin": [
+        "Race the engine: Book of Doom at Tier 4 and Devil's Gauntlet at Tier 5 toward golden Mild Gorgon Zola. A golden Mild matches golden Cheerer's Union in scaling.",
+        "Keep the End Turn discards maxed every turn (Balrock the Fallen, Expressive Imp Poster, Compounding Devilkin Fading). Barmund grows every turn too, so a skipped discard turn is lost ground.",
+        "Bring Cleave for the Skab's Shield and Rock Bouncer Barrier walls, and Taunt (Maestro Soulflame) to absorb AWOL Warcrier's +15 DMG swing.",
+        "Barmund is weak to 6-card hand clog too. Their game is all in the shop, so you cannot disrupt it; just out-build it."
+      ],
+      "positioning": "Overwhelm spill hits a random enemy, so give Mild Gorgon Zola a Barrier (Hardented Wrath picks 2 Demons) and keep it in the back. Spread your board so Dromlim Smash's excess has worse targets than your 6-HP engine.",
+      "threats": [
+        "Cheerer's Union (+5/+5 to all per Cheers)",
+        "Toastmaster Thorim (Brews played twice)",
+        "AWOL Warcrier (Overwhelm, +15 DMG)",
+        "Dromlim Smash (Overwhelm, End Turn growth)",
+        "Skab's Shield (Barrier on all allies at Kickstart)"
+      ],
+      "tech": [
+        "Mild Gorgon Zola (per-discard board stats)",
+        "Cleaving Cerberus (Cleave strips Barriers)",
+        "Eternal Wrath (Demons gain Cleave)",
+        "Hardented Wrath (Barrier on key Demons)",
+        "Devil's Gauntlet (extra copy toward golden Mild)",
+        "Maestro Soulflame (Taunt soak)"
+      ]
+    },
+    {
+      "opponent": "gorm",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Gorm's Survive engine puts huge permanent DMG on every unit from Tier 4. Volley Yeti Huckster triggers every Survive at Kickstart and on Attack, and Rhino Ravager gives +6 DMG per Survive ally each time. Its Frostbite units (Hailwing Zenith, Battle-scarred Mountaineer, the hero Shamrock Hitman) zero the first swings of Brimlet's units at Kickstart. Brimlet's counterplay is built in: Fangirl Gorgon Zola's 'summon ... to attack first', Ankle-Breaker Bullish's 'summon me' and Tourney Host Hell Bloom's summon all bring fresh units in mid-combat, after the Kickstart Frostbite has been applied. Gorm's payoffs are fragile back-row bodies (Volley Yeti Huckster 8/4, Glacial Gains: Warcry 4/6). Brimlet's Kickstart Lucifairs and Joyride Cerberus's Death damage can reach them, but Barrier, Taunt and Cold as Ice Queen slow Brimlet's hits.",
+      "howToWin": [
+        "Scale the Mild Gorgon Zola engine for permanent stats. Gorm's +6 DMG stacks are also permanent, so you need HP from Mild's +6/+6 per discard to absorb them.",
+        "Against Shamrock Hitman, which Frostbites the strongest unit of both sides at Kickstart, avoid a single huge carry. Even spread from Mild is better than one giant Trivela.",
+        "Use Terrorizer Lucifair to fish for Volley Yeti Huckster or Rhino Ravager. Destroying one before its Kickstart value lands removes a large share of their DMG for that fight.",
+        "Do not waste Joyride or Cleave damage on Gorm units that Frostbit themselves (Hailwing Zenith): damage removes their Frostbite."
+      ],
+      "positioning": "Keep 1 board slot open so Ankle-Breaker and Fangirl summons arrive mid-combat after the Frostbite. Put Maestro Soulflame's Taunt in front to take the first, frost-free Gorm hits, and keep Mild Gorgon Zola behind a high-HP column guard.",
+      "threats": [
+        "Volley Yeti Huckster (triggers all Survives)",
+        "Rhino Ravager (+6 DMG per Survive ally)",
+        "Cold as Ice Queen (Barrier, Taunt, chains a Survive)",
+        "Hailwing Zenith (Frostbites 3 random enemies)",
+        "Shamrock Hitman (Frostbites your strongest unit)",
+        "Glacial Gains: Warcry (permanent stats per Frostbite)"
+      ],
+      "tech": [
+        "Fangirl Gorgon Zola (summons dodge Kickstart Frostbite)",
+        "Ankle-Breaker Bullish (mid-combat summons)",
+        "Terrorizer Lucifair (destroy a random enemy)",
+        "Mild Gorgon Zola (spread permanent HP)",
+        "Wamphisto (Confuses the first attacker)"
+      ]
+    },
+    {
+      "opponent": "saya",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Both decks bank permanent stats every fight, even fights they lose. Saya does it through Ninja summons in combat (Shuriken Savant gives allies +6/+6 permanently per Ninja summoned) and Brimlet through shop discards (Mild Gorgon Zola). Saya's summons need empty slots on its own board, which Brimlet cannot deny. Brimlet's Barrier units only cost Saya one hit each. Brimlet's levers are reach and removal. Stealth (Rin Shadowstrike's slot-6 carry) does not stop Cleave splash or ability damage, so Cleaving Cerberus and Joyride Cerberus can still hit it, and Kickstart Lucifairs can remove the back-row payoffs (Shuriken Savant 8/4, Iron-Grip Ambushido 5/4). Saya's Death chain (Kabukingpin, Pouncing Nightclaw) replaces bodies, so destroying a front-liner often just feeds it.",
+      "howToWin": [
+        "Out-scale in the shop. Saya's growth needs combat summons, yours does not, so maximise discards per End Turn (Balrock the Fallen, Expressive Imp Poster, Fading loopers).",
+        "Use Lucifair removal for back-row payoffs, not front-line Death units. Pouncing Nightclaw gives +5/+5 permanently on Avenge(1), so every ally death you cause pays it.",
+        "Cleaving Cerberus in the column opposite their slot 5-6 carries gets splash in once the front falls.",
+        "Do not bother denying space; you cannot touch their board count. Just keep your own board with 1 free slot if you run Ankle-Breaker Bullish."
+      ],
+      "positioning": "Saya's back-right carry (Rin Shadowstrike gives it Stealth and doubles its DMG) attacks a random legal target. Maestro Soulflame's Taunt makes sure that target is a body that discards your hand on Death. Keep Mild Gorgon Zola behind your highest-HP front unit in the same column.",
+      "threats": [
+        "Shuriken Savant (+6/+6 permanent per Ninja summon)",
+        "Iron-Grip Ambushido (permanent stats per Ninja attack)",
+        "Nightclaw Posse (Taunt, End Turn +8/+8 per summon)",
+        "Pouncing Nightclaw (+5/+5 permanent per ally death)",
+        "Rin Shadowstrike (Stealth, double DMG back-right carry)",
+        "Kunoichi Twinblade (hand-DMG carry with Revive)"
+      ],
+      "tech": [
+        "Cleaving Cerberus (Cleave reaches Stealth)",
+        "Joyride Cerberus (ability damage ignores Stealth)",
+        "Terrorizer Lucifair (random removal)",
+        "Mild Gorgon Zola (shop-phase permanent scaling)",
+        "Maestro Soulflame (Taunt soak)"
+      ]
+    },
+    {
+      "opponent": "tuck",
+      "score": 0,
+      "verdict": "Even",
+      "why": "This is a late-game scaling race. Tuck's main engine is shop-phase too: Admiral Booty Bill gives your units +3/+3 permanently per Plunder trigger, with Plunder(1) units multiplying each Treasure. Brimlet cannot interfere with it in the shop, and Tuck cannot interfere with Mild Gorgon Zola. In combat, Tuck's Baewatch line (Staycation Leviathan opens 4 Treasures at Kickstart, Sun-Kissed Seraphine gives +4/+4 permanently per Treasure opened in combat) adds stats during the fight. The Bounty line (Bloodhound Bounty Hunter, Zahara Deadshot) needs your units to take hits. Tuck's engine pieces are low-HP back-row units: Booty Bill 4/7, Tsunami and Kahuna Titans 9/3. That makes them targets for Brimlet's Kickstart removal and Joyride Cerberus's Death damage.",
+      "howToWin": [
+        "Match Tuck's T5 timing. Both decks are slow, so the player who hits Tier 5 core first (for you: Mild Gorgon Zola + Balrock the Fallen) usually takes the Final Stage.",
+        "Fish for Admiral Booty Bill or Staycation Leviathan with Terrorizer Lucifair. A random destroy on a 6-unit board is a 1-in-6 per piece, so it is a bonus, not a plan.",
+        "Spread stats with Mild Gorgon Zola. Zahara Deadshot hits ALL Bountied enemies, so many mid-sized units beat one carry.",
+        "In Clan War prep runs / Gauntlet only, use the Tuck's Last Shot or Anvil of Fates dealer spells if they roll late in the run. Close late races often come down to one heart."
+      ],
+      "positioning": "Bloodhound Bounty Hunter marks the first enemy damaged. Put Maestro Soulflame's Taunt up front so the Bounty lands on a body that discards your hand on Death, and keep Mild Gorgon Zola protected in the back.",
+      "threats": [
+        "Admiral Booty Bill (+3/+3 permanent per Plunder)",
+        "Sun-Kissed Seraphine (+4/+4 permanent per Treasure opened in combat)",
+        "Staycation Leviathan (4 Treasures at Kickstart)",
+        "Zahara Deadshot (hits all Bountied enemies)",
+        "Bloodhound Bounty Hunter (sets Bounties)"
+      ],
+      "tech": [
+        "Mild Gorgon Zola (per-discard board stats)",
+        "Terrorizer Lucifair (random removal)",
+        "Joyride Cerberus (Death damage on low-HP engines)",
+        "Maestro Soulflame (Taunt)",
+        "Tuck's Last Shot (prevents a heart loss; dealer spell, Clan War prep runs / Gauntlet only)"
+      ]
+    },
+    {
+      "opponent": "mimi",
+      "score": 1,
+      "verdict": "Favored",
+      "why": "Mimi's own counters list reads like Brimlet's tech list. Mimi is weak to Cleave and ability damage that wipe 1-HP Linked tokens and strip Barriers, and to removal before Kickstart. Brimlet has Cleave (Cleaving Cerberus; Eternal Wrath gives your Demons Cleave), Death ability damage (Joyride Cerberus, 3 DMG per Demon discarded this game) and Kickstart removal (Terrorizer Lucifair, Calculated Lucifair). Mimi's biggest swings are Kickstart finishers: Bro Over 9000 (+4/+4 per Module per unit) and Ho-Ho-Bro 9000 (+10/+10 per MegaMod). Those reset after the fight, while Mild Gorgon Zola's discards are permanent. Mimi is just as slow early as Brimlet.",
+      "howToWin": [
+        "Scale through the shop. Mimi has no way to interact with your Recruit-Phase discards.",
+        "Bring Cleave into the Link swarm. Linked allies split damage, so each Cleave swing spreads damage across several 1-HP tokens and Barrier tanks at once.",
+        "Kickstart removal on Bro Over 9000 or Ho-Ho-Bro 9000 cuts the combat spike. Calculated Lucifair keeps the unit's stats and keywords but removes its printed ability. Kickstart order is not stated on the cards, so treat it as a bonus.",
+        "Joyride Cerberus late (after 20+ Demon discards that is 60+ DMG to an enemy) kills Watts the Freak (6/2) or Wrenching Outmaneuver (6/5) outright."
+      ],
+      "positioning": "Mimi's damage is mostly stat bulk, not reach, so your standard layout works: Maestro Soulflame (Taunt) in front, Mild Gorgon Zola behind a high-HP column guard. Cleave hits the TARGET's row neighbours, so it does the most against their full front row of Linked tokens.",
+      "threats": [
+        "Bro Over 9000 (Kickstart +4/+4 per Module per unit)",
+        "Ho-Ho-Bro 9000 (Kickstart +10/+10 per MegaMod)",
+        "Wrenching Outmaneuver (permanent Gnome stats per Module)",
+        "Aegis Wall-o-matic (Link, Barrier, Revive)",
+        "Timely Deliverer (Death: +2/+2 to Gnomes per Gnome)"
+      ],
+      "tech": [
+        "Cleaving Cerberus (Cleave through Link tokens)",
+        "Eternal Wrath (Demons gain Cleave)",
+        "Joyride Cerberus (Death damage on back-row payoffs)",
+        "Calculated Lucifair (transform a Kickstart finisher)",
+        "Terrorizer Lucifair (random removal)",
+        "Mild Gorgon Zola (permanent scaling)"
+      ]
+    },
+    {
+      "opponent": "xochi",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Both decks are slow-to-mid and very strong late. Xochi's finishers count sacrifices this game: Crimson Tonalli (Taunt) gives +10/+10 per sacrifice at Kickstart, and Bloodthirsty Ruler and Starbound Ruler grow when a unit is sacrificed. By turns 8-10 its Paragon and Guardian bodies reach 15/15-25/25+. Brimlet's permanent Mild Gorgon Zola stats keep pace. Its Barrier units blunt Xochi's Blood Bond side axis, which is weak into Barrier, and its Kickstart removal answers single-carry Ruler lines. Calculated Lucifair turns a Ruler into a Sturdy Mimic with the same stats and keywords, so the Ruler loses its 'When a unit is sacrificed' growth. Crimson Tonalli's +10/+10 per sacrifice resets each fight. Mild's stats do not.",
+      "howToWin": [
+        "Stay level early. Xochi's Ritual(1) cascade gives solid mid-game tempo, so use Late-Registered Demonologist and Expressive Imp Poster for board stats in turns 3-6.",
+        "Kill or transform the single Ruler carry with Terrorizer or Calculated Lucifair when the Xochi board is lean.",
+        "Put Cleave into Crimson Tonalli's Taunt row. Taunt forces your attacks there, and Cleave turns each forced hit into 3 hits.",
+        "Late, play golden Mild Gorgon Zola and keep discarding every End Turn. Crimson Tonalli's Kickstart stats reset after each fight, and Mild's stay."
+      ],
+      "positioning": "Crimson Tonalli's Taunt forces your attacks onto it, Cleaving Cerberus's included. When Tonalli sits in slot 2, the splash hits slots 1 and 3 as well. Keep Mild Gorgon Zola behind a sturdy column guard against Lady Tonalli's Blood Bond pressure.",
+      "threats": [
+        "Crimson Tonalli (Taunt, +10/+10 per sacrifice at Kickstart)",
+        "Starbound Ruler (gains sacrificed units' stats)",
+        "Bloodthirsty Ruler (+3/+3 per sacrifice this game)",
+        "Sunspear Guardian (Guardian bodies)",
+        "Lady Tonalli (Blood Bond on enemies)"
+      ],
+      "tech": [
+        "Calculated Lucifair (transform the Ruler)",
+        "Terrorizer Lucifair (random removal)",
+        "Cleaving Cerberus (Cleave into the Taunt row)",
+        "Hardented Wrath (Barrier blanks Blood Bond hits)",
+        "Mild Gorgon Zola (permanent scaling)"
+      ]
+    },
+    {
+      "opponent": "gulfang",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Gulfang's devour feasts (Overcharged Voltara +11/+11 to all per devour this turn, Voltara the Cyclone +22/+22 per devour) are shop-phase and permanent, like Brimlet's discards, so the late race is close. The matchup turns on which Gulfang line you face. The LEAN BOARD line (Lonewing Alpha, Voltara the Cyclone) runs 1-2 giant carries. Brimlet's Terrorizer Lucifair and Lucifair Eveningstar destroy a random enemy, which on a 2-unit board hits a carry half the time or more, and Calculated Lucifair transforms one. The COMBAT SUMMONS line (Funkadelic Noxious Drake summons 3 Dragons that attack immediately) is wide and bursty. Brimlet's Taunt and Barrier soak the 'attack immediately' swings, and Cleave sweeps the small summons. Gulfang is just as slow early as Brimlet.",
+      "howToWin": [
+        "Read the board. Against 1-3 big Gulfang units, run Lucifair removal (it is random, so fewer enemies means better odds). Against a wide summon board, run Cleaving Cerberus and Maestro Soulflame.",
+        "Keep the Mild Gorgon Zola engine discarding every End Turn. Gulfang's feast turns are spiky, but your growth is steady.",
+        "Bountiful Sore Loser gives Gulfang +6/+6 permanently whenever a Dragon kills an enemy, so do not feed it many small Brimlet summons. Prefer fewer, bigger units."
+      ],
+      "positioning": "Against Flying Dragons (Extremely Sore Loser), Taunt still comes first, so Maestro Soulflame's Taunt protects your back-row Mild Gorgon Zola. Against the lean board, put your biggest Mild-boosted unit opposite their single carry.",
+      "threats": [
+        "Overcharged Voltara (+11/+11 to all per devour)",
+        "Voltara the Cyclone (+22/+22 per devour, Kickstart self-copy)",
+        "Lonewing Alpha (+3/+3 per empty slot each End Turn)",
+        "Funkadelic Noxious Drake (3 Dragons attack immediately)",
+        "Bountiful Sore Loser (+6/+6 per Dragon kill)",
+        "Extremely Sore Loser (Flying)"
+      ],
+      "tech": [
+        "Terrorizer Lucifair (random destroy vs a lean board)",
+        "Calculated Lucifair (transform the single carry)",
+        "Maestro Soulflame (Taunt vs immediate attackers)",
+        "Cleaving Cerberus (Cleave vs summons)",
+        "Mild Gorgon Zola (steady permanent scaling)"
+      ]
+    },
+    {
+      "opponent": "mortimer",
+      "score": 0,
+      "verdict": "Even",
+      "why": "Mortimer's Cursed units die right after attacking, so each of their swings is a one-shot hit. Brimlet's Barrier units (Auric Mimic gains Barrier until next turn whenever you add a Demon, Hardented Wrath's targets, Fangirl Gorgon Zola) absorb those hits for free. Zombie Frightful Baggins's Kickstart damage hits Mortimer's OWN units, so it does not strip your Barriers. On the other side, Mortimer's permanent banks (Zombie Shelob Syphi, Doyenne Ghoulish) grow every fight, and Infesting Spider Mama's 8 Cursed Spiders and Madame Ghoulish's +10/+10 to Undead flood the board. Brimlet's Cleave clears small summons. Kickstart removal can reach the back-row Zombie Shelob Syphi (9/6) or Doyenne Ghoulish. Mortimer's recursion does not depend on you, so neither deck disrupts the other's scaling much.",
+      "howToWin": [
+        "Keep Barrier up. Auric Mimic re-gains Barrier until next turn every time you add a Demon, so keep feeding it with exact-copy returners in the shop.",
+        "Use Cleaving Cerberus or Eternal Wrath's Cleave against Spider swarms. Each Cleave swing kills up to 3 small Cursed tokens.",
+        "Fish for Zombie Shelob Syphi or Doyenne Ghoulish with Terrorizer Lucifair. These Ongoing banks must survive in the back row for Mortimer to scale.",
+        "Win the long game with Mild Gorgon Zola. Mortimer loses scaling when it loses fights fast (fewer deaths), so tempo matters too."
+      ],
+      "positioning": "Cursed attackers pick random legal targets. Put your Barrier units (Auric Mimic, Fangirl Gorgon Zola) in the front row where most swings land. Keep Mild Gorgon Zola in the back behind an intact column guard.",
+      "threats": [
+        "Zombie Shelob Syphi (+5/+5 permanent per Undead hit)",
+        "Doyenne Ghoulish (+8/+8 per summon)",
+        "Madame Ghoulish (+10/+10 to Undead per death)",
+        "Infesting Spider Mama (8 Cursed Spiders)",
+        "Voidbound Blade (December rotation, Epic level: 'Kickstart: Trigger the Death ability of a random ally.')"
+      ],
+      "tech": [
+        "Auric Mimic (repeatable Barrier)",
+        "Hardented Wrath (Barrier + permanent stats)",
+        "Cleaving Cerberus (Cleave through Spiders)",
+        "Terrorizer Lucifair (random removal on banks)",
+        "Mild Gorgon Zola (permanent scaling)"
+      ]
+    },
+    {
+      "opponent": "fiddle",
+      "score": -1,
+      "verdict": "Unfavored",
+      "why": "Fiddle's Heckle storm grows from YOUR attacks. Heckle fires before an enemy attacks. Delirious Duo gives Fiddle's units +6/+3 permanently per Heckle, Rampant-Ref Dodo re-fires the other Heckles (3 uses) for +8/+4 more, and Overhead Outrider adds +9/+1 per Heckle at End Turn. Every Brimlet attack is fuel, including the extra attackers from the combat-discard axis: Ankle-Breaker Bullish summons, Tourney Host Hell Bloom's summoned Demon, and Fangirl Gorgon Zola's 'attack first' summons. Fiddle also beats slow, fixed-size boards, and Brimlet is slow. Frothing Guzzler pings and Poisons your strongest unit, and Glowcap Cherisher then copies half its stats every Start Turn, which punishes a single Trivela or MVP Lucifair carry. Brimlet's outs: the Heckle units must be alive, which Kickstart Lucifairs and Joyride Cerberus's Death damage can deny, and Cleave sweeps 1-HP Traps.",
+      "howToWin": [
+        "Play the Mild Gorgon Zola shop line, not the summon-heavy combat line. Fewer Brimlet attackers means fewer Heckle triggers.",
+        "Spread stats evenly with Mild Gorgon Zola so Frothing Guzzler's strongest-enemy Poison and Glowcap Cherisher's siphon have no single big target.",
+        "Kill Heckle pieces early in the fight: Terrorizer Lucifair at Kickstart, and Joyride Cerberus's Death damage on Delirious Duo or Nasty Heckler.",
+        "Use Cleaving Cerberus to clear Trap rows (Tumbler and Toxic Traps are 1-HP) instead of attacking each one."
+      ],
+      "positioning": "Fiddle's Trap and Revive front line stalls. Cleave splash depends on the TARGET's slot, so Cleaving Cerberus does the most when their Taunt Traps sit in slot 2. Keep Barrier units (Auric Mimic, Hardented Wrath's targets) on the units most likely to be Poisoned. Barrier ignores Frothing Guzzler's 2 damage.",
+      "threats": [
+        "Delirious Duo (+6/+3 permanent per Heckle)",
+        "Rampant-Ref Dodo (re-fires Heckles, +8/+4)",
+        "Overhead Outrider (+9/+1 per Heckle at End Turn)",
+        "Frothing Guzzler (Poisons your strongest unit)",
+        "Glowcap Cherisher (siphons half a Poisoned enemy's stats)",
+        "Absolute Stinker (triggers Heckles on its own)"
+      ],
+      "tech": [
+        "Mild Gorgon Zola (scale without extra attacks)",
+        "Terrorizer Lucifair (kill a Heckle unit)",
+        "Joyride Cerberus (Death damage on Heckle units)",
+        "Cleaving Cerberus (Cleave clears Traps)",
+        "Auric Mimic (Barrier vs Guzzler ping)"
+      ]
+    },
+    {
+      "opponent": "elyra",
+      "score": 0,
+      "verdict": "Even",
+      "why": "This is a mirror of slow Recruit-Phase scalers. Elyra turns spell casts into board-wide permanent stats: Harmonic Astrolabe gives +10/+10 to all units per unique Focus Spell cast each End Turn, Spellweaver Beatrix gives +6/+6 per cast on Kickstart and Attack. Brimlet turns discards into stats through Mild Gorgon Zola. Both decks are weak before Tier 4 and both choke on the 6-card hand cap. Elyra's real combat edge is Piercing: Moonlit Strix and Titanic Talos hit the whole column of their target, so the back-row Mild Gorgon Zola takes damage whenever its column guard is attacked. Brimlet's edge is removal on Elyra's single-carry lines. Recursive Fizzlewick recasts the last Focus Spell on itself 3 times, so one unit holds everything, and Kickstart Lucifairs or Calculated Lucifair can remove or neuter it.",
+      "howToWin": [
+        "Race to Tier 5. Whoever sets up Mild Gorgon Zola or Harmonic Astrolabe first usually wins the Final Stage.",
+        "If Elyra runs the Starbound Zephyr + Recursive Fizzlewick single-carry line, plan Lucifair removal. Calculated Lucifair keeps the carry's stats and keywords but strips its ability.",
+        "Do not overfill your hand. Both decks lose cards to the 6-card cap, and your exact-copy returners need a free slot each time they come back.",
+        "Low-HP Elyra payoffs (Spellweaver Beatrix 4/4) die to Cleave and Joyride Cerberus's Death damage once their column guard falls."
+      ],
+      "positioning": "Piercing hits every enemy in the target's column, so a hit on Mild Gorgon Zola's column guard also hits Mild. Give Mild a Barrier with Hardented Wrath, and put Maestro Soulflame's Taunt in a different column so it pulls the Piercing attacks away from Mild's column.",
+      "threats": [
+        "Harmonic Astrolabe (+10/+10 per unique Focus cast)",
+        "Spellweaver Beatrix (+6/+6 per cast, Kickstart and Attack)",
+        "Moonlit Strix (Piercing, +12/+6 per Channel)",
+        "Titanic Talos (Piercing, Kickstart DMG doubling)",
+        "Recursive Fizzlewick (single-carry recast)",
+        "Overseer Strix (single-target nuke)"
+      ],
+      "tech": [
+        "Calculated Lucifair (neuter the single carry)",
+        "Terrorizer Lucifair (random removal)",
+        "Maestro Soulflame (Taunt pulls Piercing away)",
+        "Hardented Wrath (Barrier on Mild Gorgon Zola)",
+        "Mild Gorgon Zola (permanent scaling)"
+      ]
+    }
+  ],
+  "pairings": [
+    {
+      "partner": "roni",
+      "rating": "A",
+      "why": "Roni's Combo fires when you play ANY unit at least the Combo unit's Tier. Brimlet produces free high-Tier plays every turn: Soulflame Resurgence returns your back-right Demon to hand at Start Turn, and Balrock the Fallen turns 3 junk cards into a Tier 4-5 Demon every End Turn. Each replay of a Tier 5 Demon fires every Roni Combo on the board. Glorious Enchanter's Combo also gives any ally Barrier and permanent stats, which covers Mild Gorgon Zola.",
+      "crossCombos": [
+        {
+          "name": "Infernal Encore",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Soulflame Resurgence"
+            },
+            {
+              "type": "unit",
+              "name": "Soulkeeper Balrock"
+            },
+            {
+              "type": "unit",
+              "name": "Faelan Twinspell"
+            },
+            {
+              "type": "unit",
+              "name": "Glorious Enchanter"
+            },
+            {
+              "type": "keyword",
+              "name": "Combo"
+            }
+          ],
+          "howItWorks": [
+            "Put Soulkeeper Balrock (Tier 5) in slot 6 (back-right) and keep Soulflame Resurgence on the board.",
+            "Start Turn: Soulflame Resurgence 'Return your back-right Demon to your hand', so Soulkeeper Balrock comes back to hand for free.",
+            "Play your Roni units from hand first. Then replay Soulkeeper Balrock, a Tier 5 play, which fires Faelan Twinspell's Combo (Tier 5: '+7/+5 permanently and Ranged or Barrier until next turn') and Glorious Enchanter's Combo (Tier 3: 'an ally stats equal to its Tier permanently and Barrier until next turn').",
+            "Soulkeeper Balrock's Play then discards your hand and gives your Demons in hand and on the board +2/+2 for each unit discarded. With Mild Gorgon Zola out, each discard also gives your units +6/+6.",
+            "Soulkeeper discards the WHOLE hand, so play any Roni units you want to keep before replaying it."
+          ]
+        },
+        {
+          "name": "Fallen Archive",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Balrock the Fallen"
+            },
+            {
+              "type": "unit",
+              "name": "Recurring Archivist"
+            },
+            {
+              "type": "unit",
+              "name": "Triumphant Archivist",
+              "alternative": true
+            },
+            {
+              "type": "unit",
+              "name": "Faelan Twinspell"
+            }
+          ],
+          "howItWorks": [
+            "End Turn: Balrock the Fallen discards 3 units to get a Tier 4-5 Demon (golden: a Demon of your Shop Tier).",
+            "Next turn, playing that Demon is a Tier 4-5 play, so it fires Faelan Twinspell's Tier 5 Combo when the Demon is Tier 5. It also fires any lower-Tier Combo units.",
+            "Every Combo you trigger counts for Recurring Archivist ('End Turn: Give allies +6/+4 for each Combo triggered this turn') or, if you equip Triumphant Archivist in that slot instead, for its 'Kickstart: Gain +12/+12 for each Combo triggered this game'.",
+            "The 3 discards also pay Mild Gorgon Zola (+6/+6 to your units each) if you have it."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "mortimer",
+      "rating": "A",
+      "why": "Mortimer's December relics and Doyenne Ghoulish multiply Brimlet's combat-discard axis. Voidbound Blade (December rotation, Epic level: 'Kickstart: Trigger the Death ability of a random ally.') fires a random ally's Death at Kickstart, Revival Scroll hands out Revive, and both create extra Maestro Soulflame whole-hand discards in combat. Each of those discards fires Ankle-Breaker Bullish's +10/+10. Doyenne Ghoulish pays +8/+8 on every unit summoned in combat, or permanently to itself when there is no space, and Brimlet summons constantly.",
+      "crossCombos": [
+        {
+          "name": "Void Requiem",
+          "pieces": [
+            {
+              "type": "relic",
+              "name": "Voidbound Blade"
+            },
+            {
+              "type": "unit",
+              "name": "Maestro Soulflame"
+            },
+            {
+              "type": "unit",
+              "name": "Ankle-Breaker Bullish"
+            }
+          ],
+          "howItWorks": [
+            "Voidbound Blade (December rotation, Epic level): 'Kickstart: Trigger the Death ability of a random ally.' Fewer units on board means a better chance it picks Maestro Soulflame.",
+            "If it does, Maestro's Death gives all units in your hand +4/+4, improves itself by +2/+1, then discards them, all at Kickstart, which is in combat.",
+            "Ankle-Breaker Bullish in hand: 'Discarded: If it was in combat, give your units +10/+10 and summon me, then get an exact copy of this.' The copy is back in hand for the next discard.",
+            "When Maestro (Taunt) actually dies later, its Death discards the hand again, and Ankle-Breaker fires a second time."
+          ]
+        },
+        {
+          "name": "Scroll of Encores",
+          "pieces": [
+            {
+              "type": "relic",
+              "name": "Revival Scroll"
+            },
+            {
+              "type": "unit",
+              "name": "Maestro Soulflame"
+            },
+            {
+              "type": "unit",
+              "name": "Ankle-Breaker Bullish"
+            },
+            {
+              "type": "unit",
+              "name": "Starboy Wrath"
+            }
+          ],
+          "howItWorks": [
+            "Revival Scroll: 'Get 3 spells: Give an ally Revive.' Cast one on Maestro Soulflame.",
+            "Maestro has Taunt, so it takes hits early. It dies, discards your hand (Ankle-Breaker: +10/+10 to your units; Starboy Wrath: gives its stats to a random Demon ally when discarded in combat), and both return as exact copies.",
+            "Revive brings Maestro back with 1 HP. Its second death discards the hand again for a second +10/+10 wave."
+          ]
+        },
+        {
+          "name": "Doyenne's Bench",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Doyenne Ghoulish"
+            },
+            {
+              "type": "unit",
+              "name": "Ankle-Breaker Bullish"
+            },
+            {
+              "type": "unit",
+              "name": "Fangirl Gorgon Zola"
+            }
+          ],
+          "howItWorks": [
+            "Doyenne Ghoulish: 'Ongoing: When you summon a unit in combat, give it +8/+8. If there is no space gain +8/+8 permanently instead.'",
+            "Fangirl Gorgon Zola's Attack summons the highest-DMG Demon from your hand to attack first, and Doyenne gives it +8/+8 before it swings.",
+            "Ankle-Breaker Bullish's in-combat discard gives +10/+10 to your units and then tries to summon it. On a full board Doyenne gets +8/+8 permanently instead, so a full board is not wasted here."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "saya",
+      "rating": "B",
+      "why": "Several of Saya's hand-summoners summon 'a unit from your hand' with no Ninja restriction, and Kunoichi Twinblade's Ambush counts the DMG of ALL units in your hand. Brimlet keeps a hand of big exact-copy returners (Trivela Chainbreaker grows +4/+4 whenever a Demon is played or discarded while it is in hand), and Sweeper Hellspawn pumps every unit in hand on each discard. The catch: Brimlet's whole-hand discarders (MVP Lucifair, Maestro Soulflame, Hellspawn Bounder) would throw away the Saya cards, so build the two halves around each other.",
+      "crossCombos": [
+        {
+          "name": "Twinblade Bench Press",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Kunoichi Twinblade"
+            },
+            {
+              "type": "unit",
+              "name": "Scarlet Ruse"
+            },
+            {
+              "type": "unit",
+              "name": "Trivela Chainbreaker"
+            },
+            {
+              "type": "unit",
+              "name": "Sweeper Hellspawn"
+            }
+          ],
+          "howItWorks": [
+            "Hold Kunoichi Twinblade and Trivela Chainbreaker in hand. Sweeper Hellspawn on board: 'When you discard a unit, give +2/+2 to units in your hand', so both grow on every discard.",
+            "Trivela also gains +4/+4 whenever a Demon is played or discarded while it is in hand, so its DMG climbs fastest.",
+            "In combat, Scarlet Ruse's Death summons an exact copy of a unit with Ambush from your hand, which is Twinblade. Ambush: 'Gain DMG equal to the total DMG of units in your hand', which includes Trivela's.",
+            "Do not run Hellspawn Bounder, MVP Lucifair or Maestro Soulflame here, because they discard the whole hand. Single discarders whose target the card does not specify (Expressive Imp Poster, Balrock the Fallen) can also hit Twinblade, so use them with care."
+          ]
+        },
+        {
+          "name": "Reaper Delivery",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Tekko Reaper"
+            },
+            {
+              "type": "unit",
+              "name": "Phantom Invoker"
+            },
+            {
+              "type": "unit",
+              "name": "Trivela Chainbreaker"
+            }
+          ],
+          "howItWorks": [
+            "Phantom Invoker: 'Kickstart and Death: Give a unit in your hand +3/+1, then summon it.' Tekko Reaper: 'Kickstart and Death: When you have space, summon a unit from your hand.'",
+            "Neither is Ninja-locked, so they can put your hand-pumped Trivela Chainbreaker into the fight.",
+            "Keep 1-2 slots open so the summons find space. Phantom Invoker's Death summons again after its first one."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "elyra",
+      "rating": "B",
+      "why": "Elyra's 'add a card' payoffs count every card Brimlet gets. Every exact-copy returner (Compounding Devilkin, Trivela Chainbreaker, Hardented Wrath, Bullish Phenom) adds a card when discarded, and so do Balrock the Fallen and Master Doomsayer. Supreme Beatrix and Elyra's hero Sir Hoots turn each of those into board-wide stats on top of Mild Gorgon Zola. Both decks strain the 6-card hand cap, so keep the hand trimmed.",
+      "crossCombos": [
+        {
+          "name": "Copy Ledger",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Supreme Beatrix"
+            },
+            {
+              "type": "hero",
+              "name": "Sir Hoots"
+            },
+            {
+              "type": "unit",
+              "name": "Compounding Devilkin"
+            },
+            {
+              "type": "unit",
+              "name": "Balrock the Fallen"
+            },
+            {
+              "type": "unit",
+              "name": "Mild Gorgon Zola"
+            }
+          ],
+          "howItWorks": [
+            "Compounding Devilkin has Fading, so it is discarded at End Turn and 'get[s] an exact copy of me'. That is one card added every turn, from Tier 1.",
+            "Sir Hoots: 'When you cast a spell or add a card, give your units +1/+1.' Supreme Beatrix: 'Ongoing: When you add a card, give allies +1/+2.'",
+            "Balrock the Fallen discards 3 units and gets a Demon. Each exact-copy returner among those 3 adds a card back, plus the Demon itself, and every discard also pays Mild Gorgon Zola's +6/+6 to your units.",
+            "Elyra's own Focus Spells also count for Sir Hoots when cast, so the hero pays on both decks' turns."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "barmund",
+      "rating": "B",
+      "why": "Grand Heist Grifter's one-time 'Steal all units from the Shop' fills Brimlet's hand with free discard fodder. A whole-hand discarder (Hellspawn Bounder or Soulkeeper Balrock) then turns every stolen unit into a Mild Gorgon Zola trigger. Barmund's Brews are spells in hand, which also feed Greedy Imp Poster's '+2/+2 for each unit or spell in your hand'. Cheerer's Union's '+5/+5 to your units' buffs Demons as well as Dwarves.",
+      "crossCombos": [
+        {
+          "name": "Heist and Dump",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Grand Heist Grifter"
+            },
+            {
+              "type": "keyword",
+              "name": "Brew"
+            },
+            {
+              "type": "unit",
+              "name": "Hellspawn Bounder"
+            },
+            {
+              "type": "unit",
+              "name": "Mild Gorgon Zola"
+            }
+          ],
+          "howItWorks": [
+            "Empty your hand first: the hand holds 6 cards and anything beyond that is destroyed.",
+            "Play a Brew on Grand Heist Grifter. Cheers: 'Steal all units from the Shop. (1 left!)' The shop's units go to your hand.",
+            "Play Hellspawn Bounder: 'Discard your hand to give your units +3/+3 for each Demon on the board.'",
+            "Every unit discarded fires Mild Gorgon Zola ('When a unit is discarded, give your units +6/+6'), so each stolen unit is another +6/+6 to your units, on top of Bounder's buff."
+          ]
+        },
+        {
+          "name": "Brew-Stuffed Poster",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Benevolent Protector"
+            },
+            {
+              "type": "unit",
+              "name": "Greedy Imp Poster"
+            },
+            {
+              "type": "keyword",
+              "name": "Brew"
+            }
+          ],
+          "howItWorks": [
+            "Keep at least one exact-copy returner (Trivela Chainbreaker, Bullish Phenom) in hand. Benevolent Protector: 'Start Turn: Fill your hands with Brews.' This fills the remaining slots.",
+            "Keep the Brews you do not need in hand until End Turn. Greedy Imp Poster: 'End Turn: Discard a unit to gain +2/+2 for each unit or spell in your hand.' Brews are spells, so with a near-full hand that is about +10/+10 to +12/+12 each End Turn (double when golden).",
+            "The unit it discards (your returner) fires Mild Gorgon Zola and its own Discarded ability, then comes back as an exact copy."
+          ]
+        }
+      ]
+    },
+    {
+      "partner": "thunk",
+      "rating": "B",
+      "why": "Tyrranical Tul'Rag's payoff is not race-locked: 'When an Orc attacks, give all allies +12/+4' buffs your Demons too. Uruk Captain's Multistrike doubles the Orc attacks that feed it. In return, Mild Gorgon Zola's '+6/+6 to your units' per discard permanently grows the Orcs, so the Orc attackers survive longer and swing more. Thunk's own Orc buffs (Whetstone Armsbearer, Uruk Captain's grant) do not reach Demons.",
+      "crossCombos": [
+        {
+          "name": "Tyrant's Cheese Board",
+          "pieces": [
+            {
+              "type": "unit",
+              "name": "Mild Gorgon Zola"
+            },
+            {
+              "type": "unit",
+              "name": "Tyrranical Tul'Rag"
+            },
+            {
+              "type": "unit",
+              "name": "Uruk Captain"
+            },
+            {
+              "type": "unit",
+              "name": "Two-Time Kaz"
+            }
+          ],
+          "howItWorks": [
+            "Shop phase: each discard gives ALL your units +6/+6 through Mild Gorgon Zola, so the Orcs are big without Orc-only buffs.",
+            "Put Uruk Captain in the front row with Two-Time Kaz beside it. At Kickstart, Captain gives Orc allies in its row Multistrike and Rage.",
+            "Each Orc attack fires Tyrranical Tul'Rag's 'give all allies +12/+4', so Kaz's two swings (and Captain's) also pump your Demons for the rest of the fight.",
+            "Two-Time Kaz doubles its DMG on each attack, starting from the permanent Mild stats.",
+            "Leave the back row to Mild Gorgon Zola and Tyrranical Tul'Rag. Both are Ongoing and only need to stay alive."
+          ]
+        }
+      ]
+    }
+  ]
+}

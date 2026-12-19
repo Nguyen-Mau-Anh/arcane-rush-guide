@@ -1,0 +1,3562 @@
+{
+ "dealer": "barmund",
+ "faction": "Dwarf",
+ "asOfSeason": 9,
+ "summary": "Barmund wins by turning Brews (free +1/+1 spells) into board-wide stats: Cheers fires every time a Brew lands on a Cheers unit, and Cheerer's Union, Dromlim Smash and AWOL Warcrier turn each Cheers into +5/+5 for the whole board or +15 DMG. The three combo axes are hand Brews doubled by Toastmaster Thorim into uncapped Cheers sinks, End-Turn Brew rain (Grand Vaultkeeper, Gunnar Copperhammer, Brew-Mammy Boima), and Kickstart combat Brews; Grifter and Strongarm Cheers plus Goldstem sells fund it.",
+ "triggers": [
+  {
+   "trigger": "Cheers",
+   "enablers": [
+    "Brew",
+    "Splash-Brew",
+    "Grand Vaultkeeper",
+    "Benevolent Vaultkeeper",
+    "Lounging Vaultkeeper",
+    "Gunnar Copperhammer",
+    "Last-Call Gunnar",
+    "Gunnar",
+    "Brew-Pappy Thorim",
+    "Whirling Gunnar",
+    "Fortunate Attendant",
+    "Inebriated Minstrel",
+    "Resident Minstrel",
+    "Minstrel",
+    "Resourceful Beverage Bearer",
+    "Self-Serving Beverage Bearer",
+    "Volatile Alchemist",
+    "Crazed Alchemist",
+    "Stazarious Alchemist",
+    "Infusion Alchemist",
+    "Tapmaster Brews Lee",
+    "Brew-Mammy Boima",
+    "Toastmaster Thorim",
+    "Instructor Thorim",
+    "Pint-Pilfered Gunnar",
+    "Cannonball Protector",
+    "Shield-Surfer Boima",
+    "Bling Buddies' Union",
+    "Benevolent Protector",
+    "Mithril Mead",
+    "Yule Express"
+   ],
+   "payoffs": [
+    "Cheerer's Union",
+    "Rolling Union",
+    "Union",
+    "Dromlim",
+    "Dromlim Smash",
+    "Show-off Dromlim",
+    "Crossover Vaultkeeper",
+    "AWOL Warcrier",
+    "Fearless Warcrier",
+    "Warcrier",
+    "Rock Bouncer",
+    "Deflecting Rock Bouncer",
+    "Ruffled Rock Bouncer",
+    "Heaving Rock Bouncer",
+    "Skab Copperhide",
+    "Skab the Unbreakable",
+    "Splashguard Skab",
+    "Barrel-Beat Thorim",
+    "Tab Patron Dromlim",
+    "Executive Accountant",
+    "Jackpot Accountant",
+    "Tycoon Accountant",
+    "Underhill Accountant",
+    "Accountant",
+    "Self-Serving Alchemist",
+    "Strongarm",
+    "Burly Strongarm",
+    "Recruiting Strongarm",
+    "Strongarm Flexer",
+    "Strongarm Shifter",
+    "Grifter",
+    "Gifted Grifter",
+    "All-In Grifter",
+    "Penny-Pinching Grifter",
+    "Grand Heist Grifter",
+    "Drifting Grifter",
+    "Brew-Mammy Boima"
+   ],
+   "notes": "Cheers = 'Something happens when a Brew is played on this'. 35 of 113 Dwarf cards. UNCAPPED Cheers (no '(X left!)'): Rock Bouncer, Deflecting Rock Bouncer, Ruffled Rock Bouncer, Fearless Warcrier, AWOL Warcrier, Crossover Vaultkeeper, Dromlim Smash, Show-off Dromlim - these are the sinks for big Brew volumes. Every other Cheers stops at its per-turn cap. Cheerer's/Rolling Union, Union and Dromlim count every Cheers; Dromlim Smash and Brew-Mammy Boima count Cheers triggered this turn at End Turn. Brews given in combat (Splash-Brews, Pint-Pilfered, Mithril Mead) fire Cheers in combat (official wiki). Dealer spells in this row (Yule Express) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Brew played from hand",
+   "enablers": [
+    "Beverage Bearer",
+    "Well-Tipped Beverage Bearer",
+    "Best Brews Lee",
+    "Vintage Brews Lee",
+    "Brews Lee",
+    "Malt Brews Lee",
+    "Attendant",
+    "Boima",
+    "Boima Goldshield",
+    "Swirling Boima",
+    "Big-Spender Boima",
+    "Benevolent Protector",
+    "Taxmaster Gunnar",
+    "Self-Serving Alchemist",
+    "Jackpot Accountant",
+    "Goldstem",
+    "Yule Express",
+    "Runic Protector",
+    "Protector",
+    "Brewstorm Protector",
+    "Ramping Vaultkeeper",
+    "Enthused Beverage Bearer",
+    "Clumsy Attendant",
+    "Adventurous Attendant",
+    "Brewful Protector",
+    "Off-Duty Attendant"
+   ],
+   "payoffs": [
+    "Toastmaster Thorim",
+    "Union Benefactor",
+    "Gainer's Union",
+    "Coin-Counter Dromlim",
+    "Dromlim Stoutheart",
+    "Instructor Thorim"
+   ],
+   "notes": "'Get N Brews' puts Brew spells in hand (hand limit 6; a card received with a full hand is destroyed - official). 'Give/Gain a Brew' puts it straight on a unit and is not 'played from hand'. Hurt/Death 'Get a Brew' in combat lands Brews in hand that persist into the next Recruit Phase. Scrollkeeper Bagarn is the opposite payoff: it rewards HOLDING cards ('+3/+3 for each unit or spell in your hand'). Dealer spells in this row (Yule Express) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Brew value (extra stats per Brew)",
+   "enablers": [
+    "Aleheart Forge",
+    "Aleheart Two-Forge",
+    "Aleheart Shrine",
+    "Prime Aleheart Forge",
+    "Aleheart Brew-Spiker",
+    "Thorim",
+    "Locked-In Thorim",
+    "Bottoms-Up Thorim",
+    "Brew-Pappy Thorim",
+    "Barrel-Beat Thorim",
+    "Drifting Grifter"
+   ],
+   "payoffs": [
+    "Brew-Mammy Boima",
+    "Gunnar Copperhammer",
+    "Grand Vaultkeeper",
+    "Benevolent Protector",
+    "Pint-Pilfered Gunnar",
+    "Bottoms-Up Thorim"
+   ],
+   "notes": "A plain Brew is 'Give a unit +1/+1'. 'Your Brews give an extra ...' raises that; 'this game' versions (Aleheart Play/End Turn, Locked-In, Brew-Pappy, Bottoms-Up) stack permanently; Barrel-Beat lasts 'until next turn' (that combat). Drifting Grifter's data text reads 'Attack: Your Brews give an extra 11+1 until next turn' - apparently a garbled '+1/+1'; confirm the number in game before relying on it. Best with high-volume Brew givers."
+  },
+  {
+   "trigger": "Play",
+   "enablers": [
+    "Triggered Squire",
+    "Rebounding Trinket",
+    "Wartime Recruiter",
+    "Prodigal Son"
+   ],
+   "payoffs": [
+    "Best Brews Lee",
+    "Tapmaster Brews Lee",
+    "Gunnar Copperhammer",
+    "Last-Call Gunnar",
+    "Brew-Pappy Thorim",
+    "Locked-In Thorim",
+    "Inebriated Minstrel",
+    "Resident Minstrel",
+    "Alehouse Minstrel",
+    "Crowd-Pleasing Minstrel",
+    "Minstrel",
+    "Well-Tipped Beverage Bearer",
+    "Resourceful Beverage Bearer",
+    "Self-Serving Beverage Bearer",
+    "Beverage Bearer",
+    "Aleheart Shrine",
+    "Aleheart Two-Forge",
+    "Aleheart Forge",
+    "Aleheart Brew-Spiker",
+    "Gold Digger",
+    "Lucky Gold Digger",
+    "Recurring Gold Digger"
+   ],
+   "notes": "22 Dwarf Play cards. Re-trigger the big ones (Brew-Pappy, Copperhammer, Inebriated Minstrel) with Triggered Squire (or, in Clan War prep runs / Gauntlet only, the dealer spell Rebounding Trinket). Dealer spells in this row (Rebounding Trinket) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Play a Dwarf (Ongoing)",
+   "enablers": [
+    "Grand Heist Grifter",
+    "Shoplifting Gold Digger",
+    "Strongarm Flexer",
+    "Arcane Contract",
+    "Spyglass",
+    "Rebounding Trinket",
+    "Herbalist Durn",
+    "Taxmaster Gunnar"
+   ],
+   "payoffs": [
+    "Whirling Gunnar",
+    "Fortunate Attendant",
+    "Boima Goldshield",
+    "Swirling Boima",
+    "Infusion Alchemist",
+    "Stazarious Alchemist",
+    "Gloin"
+   ],
+   "notes": "Race-restricted: only Dwarves count (a neutral unit played does nothing here). Cheap/stolen Dwarves are fuel. Dealer spells in this row (Arcane Contract, Spyglass, Rebounding Trinket) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Sell",
+   "enablers": [
+    "Guy Dunyen",
+    "Grand Heist Grifter",
+    "Shoplifting Gold Digger"
+   ],
+   "payoffs": [
+    "Shoplifting Gold Digger",
+    "Recurring Gold Digger",
+    "Enthused Beverage Bearer",
+    "Aleheart Brew-Spiker",
+    "Benevolent Protector",
+    "Taxmaster Gunnar",
+    "Whirling Gunnar",
+    "Slurring Union",
+    "Goldstem",
+    "Frost Purse",
+    "Soldout Recruit",
+    "Dutiful Recruit",
+    "Happy Gronk",
+    "Goira Hammerlock",
+    "Grolok Earthshaper",
+    "Well-Tipped Beverage Bearer"
+   ],
+   "notes": "Units sell for 1 coin (official). Guy Dunyen fires a Sell ability every Start Turn without selling. Well-Tipped Beverage Bearer's Sell exists only on its golden ('Play and Sell: Fill your hand with Brews'). Dealer spells in this row (Frost Purse) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Start Turn",
+   "enablers": [],
+   "payoffs": [
+    "Attendant",
+    "Vintage Brews Lee",
+    "Best Brews Lee",
+    "Benevolent Protector",
+    "Boima",
+    "Brew-Mammy Boima",
+    "Guy Dunyen",
+    "Ricky Bellboa",
+    "Jaxxie Buckleberry",
+    "Baron Balin",
+    "Unyielding Helmet",
+    "Unity Unleashed",
+    "Keeper of Unity"
+   ],
+   "notes": "Nothing in the pool makes Start Turn fire twice, so there are no enablers. Brew income at the start of each Recruit Phase: Benevolent Protector fills the hand, Brew-Mammy banks 12 on herself, Best/Vintage Brews Lee 3/2 to hand, Boima 3, Attendant 1. Guy Dunyen ('Start Turn: Trigger a Sell ability') turns a board Sell unit (Taxmaster Gunnar, Benevolent Protector) into a Start Turn effect. Unity Unleashed / Keeper of Unity are neutral units; Unyielding Helmet is a Dec w1 dealer spell. Dealer spells in this row (Unyielding Helmet) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "End Turn",
+   "enablers": [
+    "Alehouse Minstrel",
+    "Crowd-Pleasing Minstrel"
+   ],
+   "payoffs": [
+    "Grand Vaultkeeper",
+    "Vaultkeeper",
+    "Lounging Vaultkeeper",
+    "Benevolent Vaultkeeper",
+    "Ramping Vaultkeeper",
+    "Gunnar",
+    "Last-Call Gunnar",
+    "Gunnar Copperhammer",
+    "Brews Lee",
+    "Malt Brews Lee",
+    "Prime Aleheart Forge",
+    "Enthused Beverage Bearer",
+    "Union Benefactor",
+    "Dromlim Stoutheart",
+    "Dromlim Smash",
+    "Brew-Mammy Boima",
+    "Bottoms-Up Thorim",
+    "Brew-Pappy Thorim",
+    "Locked-In Thorim",
+    "Stazarious Alchemist",
+    "Scrollkeeper Bagarn",
+    "Brynna Battlebrew",
+    "Haldor Hammerfist"
+   ],
+   "notes": "Resolves in slot order 1-6 (official). Brew GIVERS (Vaultkeepers, Gunnars, Brew-Pappy) go in low slots; COUNTERS (Dromlim Smash, Union Benefactor, Dromlim Stoutheart) after them; Brew-Mammy's transfer target sits directly on her left. Alehouse/Crowd-Pleasing Minstrel grant 'End Turn: Gain (2) Brew(s)' to an ally."
+  },
+  {
+   "trigger": "Kickstart",
+   "enablers": [
+    "Ragnarok Calls"
+   ],
+   "payoffs": [
+    "Pint-Pilfered Gunnar",
+    "Barrel-Beat Thorim",
+    "Heaving Rock Bouncer",
+    "Skab",
+    "Line-Breaker Skab",
+    "Tactical Skab",
+    "Mithril Mead",
+    "Skab's Shield",
+    "Golden Hammer",
+    "Soren Grimbraid",
+    "Getova the Mighty",
+    "Shay the Warden"
+   ],
+   "notes": "Start of combat; units resolve in slot order 1-6 (official). Gains are temporary unless the card says permanent (official). Barrel-Beat in a lower slot than Pint-Pilfered so combat Brews are boosted. Relic names are shared: the Kickstart relics here are Mithril Mead = Relic_SK_10_1 (Dec), Skab's Shield = Relic_S7_7 (Dec), Golden Hammer = Relic_SK_10_3 and Ragnarok Calls = Relic_SK_10_4 (both off-rotation in December). Where relic/hero Kickstarts fall relative to slot order is not documented."
+  },
+  {
+   "trigger": "Attack",
+   "enablers": [
+    "Oaken Edge",
+    "Splashguard Skab",
+    "Executive Accountant"
+   ],
+   "payoffs": [
+    "Ruffled Rock Bouncer",
+    "Drifting Grifter",
+    "All-In Warcrier",
+    "Cannonball Protector",
+    "Tab Patron Dromlim",
+    "Tactical Skab"
+   ],
+   "notes": "Fires the moment before the unit attacks; Multistrike doubles it. Only Tab Patron Dromlim's gain is permanent. Dealer spells in this row (Oaken Edge) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Hurt",
+   "enablers": [
+    "Adventurous Attendant",
+    "Brewful Protector",
+    "Grand Vaultkeeper"
+   ],
+   "payoffs": [
+    "Clumsy Attendant",
+    "Adventurous Attendant",
+    "Brewful Protector",
+    "Shield-Surfer Boima",
+    "Fortunate Son"
+   ],
+   "notes": "Fires even if the unit dies. Hurt Brews go to hand and carry into the next turn. Barrier prevents the damage and therefore the Hurt. Brewful Protector redirects hits on the ally in front of it to itself; a Taunt tank (Grand Vaultkeeper) in front makes it absorb many hits."
+  },
+  {
+   "trigger": "Death",
+   "enablers": [
+    "Triggered Demise"
+   ],
+   "payoffs": [
+    "Off-Duty Attendant"
+   ],
+   "notes": "Only 1 Death card in the pool - Death-doubling neutrals (Double-Trouble Bjorn) are not worth it here. Dealer spells in this row (Triggered Demise) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Avenge",
+   "enablers": [
+    "Off-Duty Attendant",
+    "Cursed Heartstone"
+   ],
+   "payoffs": [
+    "Bling Buddies' Union",
+    "Warcrier of the Fallen"
+   ],
+   "notes": "Bling Buddies' Union is the only Avenge card; Warcrier of the Fallen is an Ongoing 'ally dies in combat' payoff. Cheap bodies that die early (Off-Duty Attendant also leaves a Brew in hand) feed the count; whether a Revive death (the Clan War/Gauntlet dealer spell Cursed Heartstone) counts for Avenge is untested. Dealer spells in this row (Cursed Heartstone) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Barrier",
+   "enablers": [
+    "Rock Bouncer",
+    "Deflecting Rock Bouncer",
+    "Ruffled Rock Bouncer",
+    "Heaving Rock Bouncer",
+    "Skab",
+    "Line-Breaker Skab",
+    "Skab Copperhide",
+    "Skab the Unbreakable",
+    "Splashguard Skab",
+    "Skab's Shield",
+    "Safeguard",
+    "Shay the Warden",
+    "Tobias the Blessed",
+    "Ricky Bellboa"
+   ],
+   "payoffs": [
+    "Guarded Rock Bouncer"
+   ],
+   "notes": "Barrier breaks on the first damage of any kind (community rule). Guarded Rock Bouncer turns every break into +1/+1 permanently. Dealer spells in this row (Safeguard) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Refresh",
+   "enablers": [
+    "Gold Digger",
+    "Shoplifting Gold Digger",
+    "Strongarm",
+    "Strongarm Flexer",
+    "Lucky Gold Digger",
+    "Recurring Gold Digger",
+    "Burly Strongarm",
+    "Tolund",
+    "Sylveig Thornbriar",
+    "Halfdan Stoutheart",
+    "Drolm Axe-Wielder"
+   ],
+   "payoffs": [
+    "Plotting Gold Digger",
+    "Brewstorm Protector",
+    "Sylvestre",
+    "Scarlett",
+    "Vilda Hexbrew"
+   ],
+   "notes": "A refresh costs 1 coin and shows 3 new units (official). Free refreshes still count for 'after you Refresh (3) times' cards (Plotting Gold Digger, Brewstorm Protector) and for Scarlett/Vilda Hexbrew counters. Recruiting Strongarm ('Your next Refresh only contains Dwarves') is a refresh FILTER, not a payoff. Whether card-made refreshes (Strongarm, Gold Digger, Shoplifting) count as 'you Refresh' for Sylvestre is not stated."
+  },
+  {
+   "trigger": "Coins (gain / spend / reach 0)",
+   "enablers": [
+    "Penny-Pinching Grifter",
+    "Unyielding Helmet",
+    "Hodler's Fallacy",
+    "Frost Purse",
+    "Unity Unleashed",
+    "Keeper of Unity",
+    "Tuck's Last Shot"
+   ],
+   "payoffs": [
+    "Big-Spender Boima",
+    "Runic Protector",
+    "Protector",
+    "Princess Dahl"
+   ],
+   "notes": "Big-Spender converts spending into Brews (one per 2 coins, '(8 left!)' cap); Protectors reward ending at 0 coins once ('(1 left!)'). Unity Unleashed / Keeper of Unity are neutral Start Turn coin units. Dealer spells in this row (Unyielding Helmet, Hodler's Fallacy, Frost Purse, Tuck's Last Shot) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
+   "trigger": "Brew transfer",
+   "enablers": [
+    "Brew-Mammy Boima",
+    "Ramping Vaultkeeper",
+    "Enthused Beverage Bearer",
+    "Vaultkeeper",
+    "Benevolent Vaultkeeper",
+    "Locked-In Thorim",
+    "Bottoms-Up Thorim",
+    "Stazarious Alchemist"
+   ],
+   "payoffs": [
+    "Tapmaster Brews Lee",
+    "All-In Warcrier",
+    "Warcrier of the Fallen",
+    "Slurring Union",
+    "Whirling Gunnar",
+    "Stazarious Alchemist",
+    "Brew-Mammy Boima",
+    "Vintage Sword"
+   ],
+   "notes": "Enablers = units that BANK Brews on themselves ('Give me N Brews' / 'Gain a Brew'): Brew-Mammy (12 per Start Turn), Ramping Vaultkeeper, Enthused Bearer, Vaultkeepers, Locked-In/Bottoms-Up Thorim, Stazarious ('End Turn: Give me 4 Brews'). Payoffs = cards that MOVE banked Brews: Tapmaster (Play), All-In Warcrier (Attack, adjacent units), Warcrier of the Fallen (ally dies in combat), Slurring Union (sell a Dwarf), Whirling Gunnar (its own Sell), Stazarious (play a Dwarf), Brew-Mammy (End Turn, per Cheers), Vintage Sword (off-rotation relic). Whether transferred Brews fire the receiver's Cheers is not printed; the community planner plays Brew-Mammy as if they do."
+  }
+ ],
+ "combos": [
+  {
+   "id": "open-tab-toastmaster-cheers",
+   "name": "Open Tab (hand Brews into an uncapped Cheers sink)",
+   "category": "engine",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Benevolent Protector",
+     "role": "enabler (Brew fuel)"
+    },
+    {
+     "type": "unit",
+     "name": "Toastmaster Thorim",
+     "role": "multiplier"
+    },
+    {
+     "type": "unit",
+     "name": "Cheerer's Union",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Ruffled Rock Bouncer",
+     "role": "uncapped Cheers sink"
+    },
+    {
+     "type": "unit",
+     "name": "AWOL Warcrier",
+     "role": "uncapped Cheers sink / damage"
+    },
+    {
+     "type": "spell",
+     "name": "Brew",
+     "role": "resource"
+    },
+    {
+     "type": "keyword",
+     "name": "Cheers",
+     "role": "keyword"
+    }
+   ],
+   "howItWorks": [
+    "Benevolent Protector: \"Start Turn: Fill your hands with Brews.\" Every Recruit Phase starts with as many Brews as you have free hand slots (hand limit 6, official).",
+    "Toastmaster Thorim: \"Your Brews played from hand are played twice.\" Each Brew from hand lands two times on the unit you target.",
+    "Cheers = \"Something happens when a Brew is played on this.\" Target a Cheers unit WITHOUT a \"(X left!)\" cap: Ruffled Rock Bouncer (\"Cheers and Attack: Gain +1 DMG until next turn\"), Rock Bouncer, AWOL Warcrier or Dromlim Smash. A capped unit (Grifters, Accountants, Alchemists) stops firing once its per-turn uses are spent (official wiki note on \"(1 left!)\").",
+    "Cheerer's Union: \"When you trigger a Cheers ability, give your units +5/+5.\" Every one of those Cheers is +5/+5 to your whole board, permanently (Recruit-Phase gains are permanent, official).",
+    "If the sink is AWOL Warcrier, each Cheers also gives \"a Dwarf ally Overwhelm and +15 DMG until next turn\", so the same Brews load the next fight with damage."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "T4 half-engine (Benevolent + Cheerer's) around turns 6-7; full with Toastmaster from turn 8+",
+    "stage": "Late Group Stage -> Final Stage"
+   },
+   "positioning": "Board = 6 slots: 1-3 front row, 4-6 back row; slot 1 shields 4, 2 shields 5, 3 shields 6 (rules.json community). Attack, Kickstart and End Turn all resolve in slot order 1 to 6 (official). Cheerer's Union and Toastmaster Thorim are Ongoing, so hide them in the back row (slots 4-6) behind live front units. Benevolent Protector (3/10 base) is a fine front-row body. Put the Brew sink wherever it is safest; AWOL Warcrier (8/5, Overwhelm) in slot 1-2 attacks early.",
+   "payoff": "6 Brews -> 12 Cheers -> +60/+60 to every unit per turn from Cheerer's Union, plus +12/+12 of raw Brew stats on the sink (Brew = \"Give a unit +1/+1\"). With AWOL Warcrier as the sink: +180 DMG (12 x 15) handed to Dwarf allies for the next combat.",
+   "counters": [
+    "Fast aggro in Group Stage before T4-T5 pieces arrive",
+    "Hand clog: a card received with a full hand is destroyed (official), so Discovers/golden rewards get lost if you never empty the hand",
+    "Kill-punishers such as Deadly Joke on your biggest unit (stats are spread board-wide, so this hurts less than with one carry)"
+   ],
+   "notes": "Golden Toastmaster Thorim plays each Brew three times (18 Cheers from 6 Brews = +90/+90); golden Cheerer's Union is +10/+10 per Cheers. Whether Toastmaster's second play fires Cheers is not spelled out beyond 'played twice'; the repeat is a Brew played on the unit, so Cheers should fire, but confirm in game. Budget: Rock Bouncer (Common) is also an uncapped sink (\"Cheers: Gain Barrier until next turn\"); Rolling Union (Epic, allies +2/+2 per Cheers) replaces Cheerer's; Best Brews Lee (3 Brews per Start Turn) replaces Benevolent Protector as fuel."
+  },
+  {
+   "id": "round-on-the-house-end-turn-rain",
+   "name": "Round on the House (End Turn Brew rain)",
+   "category": "engine",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Grand Vaultkeeper",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Gunnar Copperhammer",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Cheerer's Union",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Dromlim Smash",
+     "role": "payoff / uncapped sink"
+    },
+    {
+     "type": "unit",
+     "name": "Executive Accountant",
+     "role": "capped Cheers"
+    },
+    {
+     "type": "unit",
+     "name": "Volatile Alchemist",
+     "role": "Cheers chain"
+    }
+   ],
+   "howItWorks": [
+    "Grand Vaultkeeper: \"Taunt. End Turn: Give a Brew to your units.\" Gunnar Copperhammer: \"Play and End Turn: Give 2 Brews to all your units.\" Every unit receives 3 Brews each End Turn (5 on the turn Copperhammer is played).",
+    "Each Brew that lands on a Cheers unit fires its Cheers (the official wiki confirms Brews handed out by Gunnar Copperhammer trigger Cheers). Dromlim Smash has no cap: 3 Brews = 3 x \"Give allies +3/+3\".",
+    "Capped units still add their quota: Executive Accountant fires 3 times (\"Give me and an ally a random keyword until next turn. (3 left!)\"), Volatile Alchemist 3 times and each of its Cheers gives \"2 different allies a Brew\", which fires their Cheers too.",
+    "Cheerer's Union turns every Cheers into +5/+5 for all units. Dromlim Smash's own \"End Turn: Gain +5/+5 for each Cheers triggered this turn\" counts them if Smash resolves AFTER the two givers."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Vaultkeeper + Cheerer's from T4 (turns 5-7); Copperhammer at T5",
+    "stage": "Group Stage (partial) -> Final Stage"
+   },
+   "positioning": "Board = 6 slots: 1-3 front row, 4-6 back row; slot 1 shields 4, 2 shields 5, 3 shields 6 (rules.json community). Attack, Kickstart and End Turn all resolve in slot order 1 to 6 (official). Seat the givers first in End Turn order: Grand Vaultkeeper slot 1 (its Taunt also makes it the tank), Gunnar Copperhammer slot 2, Dromlim Smash slot 3 or later so its count includes their Cheers. Cheerer's Union in the back row.",
+   "payoff": "With Smash, Executive Accountant and Volatile Alchemist on board: 3 + 3 + 3 = 9 Cheers before Volatile's extra Brews, so at least +45/+45 to every unit per End Turn from Cheerer's, allies +9/+9 from Smash, Smash itself +45/+45, plus 3 raw Brews (+3/+3) on every unit.",
+   "counters": [
+    "Barrier strippers and Cleave do not matter much; the real counter is tempo before T5",
+    "Opponents that kill Grand Vaultkeeper early in combat don't stop it: the engine runs in the Recruit Phase"
+   ],
+   "notes": "Golden Gunnar Copperhammer gives 4 Brews; golden Grand Vaultkeeper gives 2. Budget: Lounging/Benevolent Vaultkeeper (Brews to 'me and allies in my row'), Last-Call Gunnar (1 Brew to all on Play and End Turn), Gunnar (Rare, End Turn 1 Brew to all). Show-off Dromlim (\"Cheers: Give your units +2/+2\", uncapped) is the Epic substitute for Smash."
+  },
+  {
+   "id": "brew-mammy-pass-to-smash",
+   "name": "Brew-Mammy Pass",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Brew-Mammy Boima",
+     "role": "Brew bank"
+    },
+    {
+     "type": "unit",
+     "name": "Dromlim Smash",
+     "role": "receiver / uncapped Cheers"
+    },
+    {
+     "type": "unit",
+     "name": "Tapmaster Brews Lee",
+     "role": "bank dump"
+    },
+    {
+     "type": "unit",
+     "name": "Cheerer's Union",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Brew-Mammy Boima: \"Start Turn: Give me 12 Brews.\" She banks 12 Brews (+12/+12 with plain Brews) every turn, permanently.",
+    "\"End Turn: Transfer 1 of my Brew to the ally to my left for every Cheers triggered this turn.\" Seat an uncapped Cheers unit (Dromlim Smash) directly to her left so the transferred Brews fire Cheers again (the community planner plays it this way).",
+    "Every transferred Brew on Smash = allies +3/+3 and, with Cheerer's Union, +5/+5 to all: the Cheers you made during the turn are echoed at End Turn.",
+    "Tapmaster Brews Lee: \"Play: Transfer all Brews from an ally to random allies and give these allies 2 additional Brews.\" Aim it at Brew-Mammy to spray her whole bank over your Cheers units in one go."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+ (both Brew-Mammy and Smash are Tier 5)",
+    "stage": "Final Stage"
+   },
+   "positioning": "Board = 6 slots: 1-3 front row, 4-6 back row; slot 1 shields 4, 2 shields 5, 3 shields 6 (rules.json community). Attack, Kickstart and End Turn all resolve in slot order 1 to 6 (official). Same row, Smash immediately left of Brew-Mammy (e.g. Smash slot 2, Brew-Mammy slot 3; or slots 5 and 6). Smash's own End Turn resolves before Brew-Mammy's, so its +5/+5-per-Cheers count misses the echo; a second Smash copy later in the order catches it (community planner advice).",
+   "payoff": "A turn with 10 Cheers echoes 10 Brews onto Smash: allies +30/+30 from Smash and +50/+50 to all from Cheerer's Union. Tapmaster on a Brew-Mammy holding 24+ Brews spreads them all, +2 extra Brews per receiving ally.",
+   "counters": [
+    "Brew-Mammy dying in combat does not matter (bank refills each Start Turn), but losing tempo before T5 does",
+    "If the left neighbour has no Cheers (wrong seat) the echo is wasted"
+   ],
+   "notes": "That transfers fire Cheers is community-observed, not printed. Golden Brew-Mammy: 24 Brews and 2 Brews transferred per Cheers. Tapmaster and Best Brews Lee share the Brews Lee slot: choose Tapmaster in this plan."
+  },
+  {
+   "id": "hand-count-benefactor-loop",
+   "name": "Hand Count (Union Benefactor + Brew refunds)",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Union Benefactor",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Self-Serving Alchemist",
+     "role": "Brew refund"
+    },
+    {
+     "type": "unit",
+     "name": "Toastmaster Thorim",
+     "role": "multiplier"
+    },
+    {
+     "type": "unit",
+     "name": "Best Brews Lee",
+     "role": "fuel"
+    },
+    {
+     "type": "unit",
+     "name": "Jackpot Accountant",
+     "role": "Brew refund"
+    }
+   ],
+   "howItWorks": [
+    "Best Brews Lee: \"Play and Start Turn: Get 3 Brews.\"",
+    "Self-Serving Alchemist: \"Cheers: Get a Brew. (4 left!)\" Each Brew played on it refunds a Brew to hand up to 4 times per turn; Jackpot Accountant refunds 2 more (\"... and get a Brew (2 left!)\").",
+    "So 3 starting Brews become 3 + 4 + 2 = 9 Brews played from hand in one turn.",
+    "Union Benefactor: \"End Turn: Give your units +4/+8 for each Brew played from hand this turn.\" Toastmaster Thorim doubles each play (and the refunds come back twice as fast because each Brew fires Self-Serving's Cheers twice)."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6-8",
+    "stage": "Late Group Stage -> Final Stage"
+   },
+   "positioning": "Board = 6 slots: 1-3 front row, 4-6 back row; slot 1 shields 4, 2 shields 5, 3 shields 6 (rules.json community). Attack, Kickstart and End Turn all resolve in slot order 1 to 6 (official). Union Benefactor resolves at End Turn: nothing needs to precede it except Brew-producing End Turn units, which only add hand Brews for the NEXT turn. Keep Ongoing pieces in the back row.",
+   "payoff": "9 Brews played from hand -> +36/+72 to every unit per turn (more if Toastmaster's repeat counts as a Brew played from hand; not confirmed in text).",
+   "counters": [
+    "Same slot as Cheerer's Union: you cannot run both",
+    "Hand clog if refunds arrive while full"
+   ],
+   "notes": "Gainer's Union (Epic, same slot: \"Give your units +3/+3 when you play a Brew from hand\") pays immediately instead of at End Turn and is the budget pick. Dromlim Stoutheart (\"+8/+8 for each Brew you played from hand this turn and a random keyword\") and Coin-Counter Dromlim (\"When you play a Brew from hand, give me +6/+6\") are single-unit versions of the same count."
+  },
+  {
+   "id": "kickstart-keg-combat-brews",
+   "name": "Kickstart Keg (combat Brews)",
+   "category": "engine",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Barrel-Beat Thorim",
+     "role": "Brew amplifier"
+    },
+    {
+     "type": "unit",
+     "name": "Pint-Pilfered Gunnar",
+     "role": "combat Brews"
+    },
+    {
+     "type": "unit",
+     "name": "Splashguard Skab",
+     "role": "extra attacks"
+    },
+    {
+     "type": "unit",
+     "name": "Crossover Vaultkeeper",
+     "role": "row buff"
+    },
+    {
+     "type": "relic",
+     "name": "Mithril Mead",
+     "role": "combat Brew",
+     "id": "Relic_SK_10_1"
+    },
+    {
+     "type": "spell",
+     "name": "Splash-Brew",
+     "role": "resource"
+    },
+    {
+     "type": "keyword",
+     "name": "Kickstart",
+     "role": "keyword"
+    }
+   ],
+   "howItWorks": [
+    "Kickstart fires at the start of combat in slot order 1-6 (official). Barrel-Beat Thorim first: \"Kickstart: Give your Brews +8/+8 until next turn.\"",
+    "Then Pint-Pilfered Gunnar: \"Kickstart: Give your units 2 Splash-Brews\" (Splash-Brew = \"Give an ally a Brew that splashes twice\"). Mithril Mead (Dec relic): \"Kickstart: Give an ally a Splash-Brew.\"",
+    "Brews given in combat fire Cheers in combat (official wiki). Splashguard Skab: \"Cheers: Give Barrier to a random Dwarf ally in my row until next turn, if in combat it attacks immediately. (2 left!)\" -> two free immediate attacks.",
+    "Crossover Vaultkeeper (\"Cheers: Give units in my row +4/+4\", uncapped) and Cheerer's Union pay out again on every combat Cheers; Barrel-Beat's own Cheers \"Improve this ability by +1/+1 permanently (2 left!)\"."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Board = 6 slots: 1-3 front row, 4-6 back row; slot 1 shields 4, 2 shields 5, 3 shields 6 (rules.json community). Attack, Kickstart and End Turn all resolve in slot order 1 to 6 (official). Barrel-Beat in a lower slot than Pint-Pilfered so the +8/+8 is live when the Splash-Brews land. Splashguard Skab in the same row as your hardest hitter (Dromlim / AWOL Warcrier) so the immediate attacks come from it.",
+   "payoff": "Every unit gets 2 Splash-Brews at combat start; each Brew worth an extra +8/+8 that fight. Splashguard grants 2 immediate Barrier attacks; Crossover row +4/+4 per Brew on it.",
+   "counters": [
+    "Combat gains are temporary (official) - the board does not grow between rounds except Barrel-Beat's +1/+1 improvements",
+    "Barrier strippers (Cleave splash, Overwhelm spill) pop Splashguard's Barriers"
+   ],
+   "notes": "Banzai Brews Lee (\"Ongoing: Permanently keep the stats gained from ally units and Brews in combat\") is the card meant to bank these gains; its text does not say whether only Banzai or all units keep them, so treat the board-wide reading as unconfirmed. Off-rotation Ragnarok Calls (\"The first time you trigger Kickstart in combat it triggers again\") doubles Pint-Pilfered if it is your first Kickstart."
+  },
+  {
+   "id": "dwarf-parade-play-triggers",
+   "name": "Dwarf Parade (every Dwarf played pours Brews)",
+   "category": "engine",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Whirling Gunnar",
+     "role": "row Brews"
+    },
+    {
+     "type": "unit",
+     "name": "Fortunate Attendant",
+     "role": "Brews to Dwarves"
+    },
+    {
+     "type": "unit",
+     "name": "Boima Goldshield",
+     "role": "hand Brews"
+    },
+    {
+     "type": "unit",
+     "name": "Infusion Alchemist",
+     "role": "board Brews"
+    },
+    {
+     "type": "hero",
+     "name": "Gloin",
+     "role": "bonus"
+    }
+   ],
+   "howItWorks": [
+    "All four are Ongoing \"when you play a Dwarf\" cards: Whirling Gunnar \"give units in my row 2 Brews\", Fortunate Attendant \"give 2 ally Dwarves a Brew\", Boima Goldshield \"get 2 Brews\", Infusion Alchemist \"After you play (4) Dwarves, give your units 2 Brews\".",
+    "Each Dwarf you play therefore lands ~8 Brews on the board (6 from Whirling on a full row + 2 from Fortunate) and 2 in hand; those Brews fire Cheers on whoever has it.",
+    "Gloin (hero): \"When you play a Dwarf, give it +1 HP.\""
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 7+ (Fortunate is T2, Whirling/Goldshield T5)",
+    "stage": "Final Stage"
+   },
+   "positioning": "Board = 6 slots: 1-3 front row, 4-6 back row; slot 1 shields 4, 2 shields 5, 3 shields 6 (rules.json community). Attack, Kickstart and End Turn all resolve in slot order 1 to 6 (official). Whirling Gunnar only feeds its own row: put it with your two best Cheers units (e.g. front row Whirling + Dromlim Smash + AWOL Warcrier).",
+   "payoff": "Per Dwarf played: 6 Brews in Whirling's row, 2 on Dwarves, +2 hand Brews (Goldshield), and every 4th Dwarf +2 Brews to every unit.",
+   "counters": [
+    "Needs a steady stream of Dwarves to play: pair with Grand Heist Grifter / Shoplifting Gold Digger / Strongarm Flexer",
+    "Whirling, Goldshield and Fortunate share slots with Copperhammer, Brew-Mammy/Big-Spender and Adventurous Attendant"
+   ],
+   "notes": "Arcane Contract (\"Get a unit of your most common faction\") and Rebounding Trinket (replay an ally) are Dec dealer spells (Clan War prep runs / Gauntlet only) that add extra Dwarf plays. Stazarious Alchemist (\"When you play a Dwarf, transfer a Brew from me to 3 random allies. End Turn: Give me 4 Brews\") is the Alchemist-slot alternative to Infusion."
+  },
+  {
+   "id": "self-serving-refund-cheerers",
+   "name": "Bottomless Glass",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Self-Serving Alchemist",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Cheerer's Union",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Self-Serving Alchemist: \"Cheers: Get a Brew. (4 left!)\" - a Brew played on it comes straight back to hand.",
+    "Replay it on the Alchemist: one Brew yields 4 Cheers per turn before the cap.",
+    "Cheerer's Union: +5/+5 to your units per Cheers."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6-7",
+    "stage": "Group Stage -> Final Stage"
+   },
+   "positioning": "Both Ongoing/Recruit-Phase; keep Cheerer's Union in the back row.",
+   "payoff": "1 Brew -> 4 Cheers -> +20/+20 to every unit per turn, and the Brew is still in hand afterwards for another target.",
+   "counters": [
+    "None in the shop phase; only tempo"
+   ],
+   "notes": "Golden: \"Get 2 Brews. (4 left!)\" - each Cheers nets +1 Brew. Jackpot Accountant (\"...get a Brew (2 left!)\") adds 2 more refund Cheers. Budget: Crazed Alchemist."
+  },
+  {
+   "id": "volatile-alchemist-chain",
+   "name": "Volatile Chain",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Volatile Alchemist",
+     "role": "chain"
+    },
+    {
+     "type": "unit",
+     "name": "Cheerer's Union",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Dromlim Smash",
+     "role": "second Cheers"
+    }
+   ],
+   "howItWorks": [
+    "Volatile Alchemist: \"Cheers: Give 2 different allies a Brew. (3 left!)\"",
+    "A Brew given to an ally with Cheers fires that ally's Cheers too (official wiki, Crazed Alchemist example).",
+    "So one Brew on Volatile = its own Cheers + 2 more Cheers on Cheers allies; Cheerer's Union pays each."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6-7",
+    "stage": "Group Stage -> Final Stage"
+   },
+   "positioning": "Targets are not row-bound; fill the board with Cheers units so the random 'different allies' are Cheers units.",
+   "payoff": "3 Brews on Volatile -> up to 9 Cheers -> +45/+45 to every unit (if both receivers have Cheers).",
+   "counters": [
+    "Receivers without Cheers waste the chain"
+   ],
+   "notes": "Golden gives 3 different allies a Brew (up to 12 Cheers from 3 Brews). Budget: Crazed Alchemist (\"Give a Brew to a different ally. (3 left!)\")."
+  },
+  {
+   "id": "awol-copperhammer-damage",
+   "name": "AWOL Barrage",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "AWOL Warcrier",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Gunnar Copperhammer",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "AWOL Warcrier: \"Overwhelm. Cheers: Give a Dwarf ally Overwhelm and +15 DMG until next turn.\" No (X left!) cap.",
+    "Gunnar Copperhammer: \"Play and End Turn: Give 2 Brews to all your units.\" -> 2 AWOL Cheers every End Turn.",
+    "\"Until next turn\" covers the coming combat, so End Turn grants are live in the fight."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "AWOL anywhere; the +15 DMG goes to Dwarf allies, so keep Dwarves (not neutrals) in attacking slots 1-3.",
+   "payoff": "+30 DMG and Overwhelm to Dwarf allies every combat (+45 with Grand Vaultkeeper's extra Brew); hand Brews played on AWOL add +15 each.",
+   "counters": [
+    "Barrier and Taunt walls absorb the first big hits; Overwhelm spill helps through them"
+   ],
+   "notes": "Golden AWOL gives 2 Dwarf allies Overwhelm and +15 DMG per Cheers. Budget: Fearless Warcrier (uncapped, Overwhelm only)."
+  },
+  {
+   "id": "inebriated-minstrel-smash",
+   "name": "Four Rounds for Smash",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Inebriated Minstrel",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Dromlim Smash",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Inebriated Minstrel: \"Play: Get a Taunt keyword spell and give an ally 4 Brews.\"",
+    "Target Dromlim Smash (uncapped Cheers): 4 x \"Give allies +3/+3\".",
+    "Smash's \"End Turn: Gain +5/+5 for each Cheers triggered this turn\" counts all 4."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turn of Smash arrival onward",
+    "stage": "Final Stage"
+   },
+   "positioning": "Use the Taunt spell on a front-row tank (or Smash itself if it is your slot-1 wall).",
+   "payoff": "Allies +12/+12, Smash +20/+20 at End Turn, +20/+20 more to all if Cheerer's Union is out.",
+   "counters": [
+    "One-shot per copy; replay it with Triggered Squire (or, in Clan War prep runs / Gauntlet only, the dealer spell Rebounding Trinket)"
+   ],
+   "notes": "Golden Minstrel gives 8 Brews (allies +24/+24). Early it is also the best way to fire a Grifter/Strongarm economy Cheers. Budget: Resident Minstrel (\"Give an ally Taunt and a Brew\")."
+  },
+  {
+   "id": "brew-pappy-copperhammer-value",
+   "name": "Pappy's Tap",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Brew-Pappy Thorim",
+     "role": "Brew value + Dwarf Brews"
+    },
+    {
+     "type": "unit",
+     "name": "Gunnar Copperhammer",
+     "role": "Brews to all"
+    }
+   ],
+   "howItWorks": [
+    "Brew-Pappy Thorim: \"Play: Your Brews give an extra +3/+3 this game. End Turn: Give your Dwarves 2 Brews.\"",
+    "Brew base = \"Give a unit +1/+1\", so each Brew is now +4/+4.",
+    "Copperhammer adds 2 Brews to all units every End Turn."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Order does not matter for stat value; put both givers early in slot order if Dromlim Smash/Union Benefactor need to count Cheers after them.",
+   "payoff": "Each Dwarf gets 4 Brews per End Turn = +16/+16 per Dwarf per turn before any Cheers payoff.",
+   "counters": [
+    "Same slot as Toastmaster Thorim (choose)"
+   ],
+   "notes": "Golden Brew-Pappy: extra +6/+6 and 4 Brews to Dwarves. Budget: Locked-In Thorim (\"Play: Your Brews give an extra +2/+2 this game. End Turn: Give me a Brew\")."
+  },
+  {
+   "id": "crossover-row-party",
+   "name": "Crossover Row Party",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Crossover Vaultkeeper",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Gunnar Copperhammer",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Crossover Vaultkeeper: \"Cheers: Give units in my row +4/+4.\" No cap.",
+    "Copperhammer's 2 End Turn Brews = 2 Crossover Cheers each turn; any hand Brew adds another."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Put Crossover in the row with your carries (it includes itself in 'units in my row').",
+   "payoff": "Row +8/+8 per End Turn, +4/+4 per extra Brew, uncapped.",
+   "counters": [
+    "Same slot as Grand Vaultkeeper (choose)",
+    "Crossover has no Taunt, unlike the other Vaultkeepers"
+   ],
+   "notes": "Golden: row +8/+8 per Cheers. Also strong in combat with Pint-Pilfered Gunnar's Splash-Brews."
+  },
+  {
+   "id": "whirling-fortunate-parade",
+   "name": "Every Dwarf a Toast",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Whirling Gunnar",
+     "role": "row Brews"
+    },
+    {
+     "type": "unit",
+     "name": "Fortunate Attendant",
+     "role": "Dwarf Brews"
+    }
+   ],
+   "howItWorks": [
+    "Whirling Gunnar: \"Ongoing: When you play a Dwarf, give units in my row 2 Brews.\"",
+    "Fortunate Attendant: \"Ongoing: When you play a Dwarf, give 2 ally Dwarves a Brew.\"",
+    "Each Dwarf played = 8 Brews spread over Cheers units."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 7+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Whirling in the same row as two Cheers units.",
+   "payoff": "Up to 8 Cheers per Dwarf played; with Cheerer's Union +40/+40 to all per Dwarf.",
+   "counters": [
+    "Needs Dwarves to play every turn"
+   ],
+   "notes": "Whirling's Sell (\"Transfer my Brews randomly split across allies\") lets you cash in its own Brews when you replace it. Golden Whirling gives 4 Brews; golden Fortunate 3 Dwarves."
+  },
+  {
+   "id": "splashguard-pint-pilfered",
+   "name": "Splashguard Volley",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Splashguard Skab",
+     "role": "extra attacks"
+    },
+    {
+     "type": "unit",
+     "name": "Pint-Pilfered Gunnar",
+     "role": "combat Brews"
+    }
+   ],
+   "howItWorks": [
+    "Pint-Pilfered Gunnar: \"Kickstart: Give your units 2 Splash-Brews.\"",
+    "On Splashguard Skab those Brews fire \"Cheers: Give Barrier to a random Dwarf ally in my row until next turn, if in combat it attacks immediately. (2 left!)\"."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Splashguard in the row of your strongest Dwarf; front row if you want the immediate attacks before the enemy's slot 1 swings.",
+   "payoff": "2 extra attacks with Barrier from a Dwarf in Splashguard's row at the very start of combat.",
+   "counters": [
+    "Barrier strippers",
+    "Random target in the row: keep weak units out of that row"
+   ],
+   "notes": "Golden Splashguard has 4 uses. Mithril Mead's Kickstart Splash-Brew is a third trigger source."
+  },
+  {
+   "id": "brewful-taunt-hurt-bank",
+   "name": "Hurt Bank",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Brewful Protector",
+     "role": "Hurt engine"
+    },
+    {
+     "type": "unit",
+     "name": "Grand Vaultkeeper",
+     "role": "Taunt magnet"
+    },
+    {
+     "type": "keyword",
+     "name": "Hurt",
+     "role": "keyword"
+    }
+   ],
+   "howItWorks": [
+    "Brewful Protector: \"Hurt: Get a Brew. Ongoing: When the ally in front of me would take damage, I take it instead.\"",
+    "Grand Vaultkeeper (Taunt) draws enemy attacks; with Brewful behind it, Brewful takes every hit and gets a Brew each time.",
+    "Hurt fires \"even if the unit dies\"; the Brews go to your hand and stay there into the next Recruit Phase (hand cards persist, official)."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6+",
+    "stage": "Group Stage -> Final Stage"
+   },
+   "positioning": "Grand Vaultkeeper slot 1, Brewful Protector slot 4 (directly behind it). Taunt units are targetable even in the back row, so keep Taunt in front.",
+   "payoff": "One hand Brew per hit absorbed - typically 3-6 extra Brews for the next turn, which Toastmaster doubles.",
+   "counters": [
+    "Big single hits kill Brewful fast; Barrier on Vaultkeeper (Skab's Shield) means the first hit is ignored, not redirected"
+   ],
+   "notes": "Clumsy Attendant (\"Hurt: Get a Brew\") and Adventurous Attendant (\"Taunt. Hurt: Get a Brew\") do the same from the Attendant slot; only Adventurous has Taunt. Don't give Barrier to the Hurt units: Barrier ignores the damage, so no Hurt."
+  },
+  {
+   "id": "prime-aleheart-brew-mammy",
+   "name": "Aged Cask",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Prime Aleheart Forge",
+     "role": "Brew value"
+    },
+    {
+     "type": "unit",
+     "name": "Brew-Mammy Boima",
+     "role": "volume"
+    }
+   ],
+   "howItWorks": [
+    "Prime Aleheart Forge: \"End Turn: Your Brews give an extra +2 DMG this game.\" It stacks every End Turn.",
+    "Brew-Mammy Boima receives 12 Brews every Start Turn, so each new batch is worth more DMG than the last."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "from turn 3 (Prime is T2) - start stacking early",
+    "stage": "Whole run"
+   },
+   "positioning": "Prime has no positional need; tuck it in the back row.",
+   "payoff": "After N End Turns each Brew is +1+2N DMG / +1 HP: after 4 turns, Brew-Mammy's 12 Brews are +108/+12 per turn.",
+   "counters": [
+    "Prime is a 2/3 body; it is a long-term investment slot"
+   ],
+   "notes": "Whether 'extra' also upgrades Brews already sitting on units is not stated; the value above only counts new Brews. Golden: +4 DMG per End Turn. Alternatives in the same slot: Aleheart Shrine (\"Play: +2/+1 this game\"), Aleheart Brew-Spiker (Play and Sell: +2/+1)."
+  },
+  {
+   "id": "guarded-copperhide-barriers",
+   "name": "Shield Wall Gains",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Guarded Rock Bouncer",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Skab Copperhide",
+     "role": "Barrier source"
+    },
+    {
+     "type": "keyword",
+     "name": "Barrier",
+     "role": "keyword"
+    }
+   ],
+   "howItWorks": [
+    "Skab Copperhide: \"Barrier. Cheers: Give a Dwarf ally Barrier until next turn. (6 left!)\" - up to 6 uses per turn, but with at most 5 other units on a 6-slot board only 5 distinct Barriers are useful (a unit that already has Barrier gains nothing obvious from a second one).",
+    "Guarded Rock Bouncer: \"Barrier. Ongoing: When a Barrier breaks, gain +1/+1 permanently.\"",
+    "Barrier is removed by the first damage of any kind (community rule), so in combat every Barrier breaks quickly and each one feeds Guarded."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Spread Barriers on front-row units that will be hit first.",
+   "payoff": "+1/+1 permanent per Barrier broken: Guarded's own + Copperhide's own + up to 5 Copperhide grants (+ Skab's Shield's front-left Barrier, and in Clan War prep runs / Gauntlet the dealer spell Safeguard) - roughly +5/+5 to +8/+8 per combat if the board gets hit everywhere; golden Guarded doubles to +2/+2 each.",
+   "counters": [
+    "Opponents that never hit Barriered units"
+   ],
+   "notes": "The text does not limit 'a Barrier' to your units. Guarded shares the Rock Bouncer slot with the uncapped Cheers sinks - choose by plan."
+  },
+  {
+   "id": "stoutheart-toastmaster",
+   "name": "Stoutheart's Double",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Dromlim Stoutheart",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Toastmaster Thorim",
+     "role": "multiplier"
+    }
+   ],
+   "howItWorks": [
+    "Dromlim Stoutheart: \"End Turn: Give me +8/+8 for each Brew you played from hand this turn and a random keyword.\"",
+    "Toastmaster Thorim plays each hand Brew twice; at minimum each Brew still counts once for Stoutheart."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Stoutheart is the single carry: slot 2 front (shielding 5) with a Taunt next to it.",
+   "payoff": "6 hand Brews -> +48/+48 per End Turn (+96/+96 if Toastmaster's repeats count as Brews played from hand) plus a keyword.",
+   "counters": [
+    "Single-carry plan: Deadly Joke and similar kill-punishers"
+   ],
+   "notes": "Golden Stoutheart: +16/+16 per Brew and 2 random keywords. Same slot as Dromlim Smash. Rated B: it buffs one unit only, while Cheerer's Union / Union Benefactor convert the same Brews into board-wide stats."
+  },
+  {
+   "id": "tab-patron-multistrike",
+   "name": "Tab Patron's Running Tab",
+   "category": "pair",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Tab Patron Dromlim",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Executive Accountant",
+     "role": "keyword source"
+    },
+    {
+     "type": "keyword",
+     "name": "Attack",
+     "role": "keyword"
+    }
+   ],
+   "howItWorks": [
+    "Tab Patron Dromlim: \"Cheers: Gain +5/+5 until next turn. Attack: Gain 5 Brews and a keyword permanently. (2 left!)\" - one of the few PERMANENT combat gains.",
+    "Executive Accountant: \"Cheers: Give me and an ally a random keyword until next turn. (3 left!)\" - the wiki lists the pool as Taunt, Barrier, Overwhelm, Multistrike or Cleave. Multistrike only helps if it rolls AND lands on Tab Patron; Multistrike makes Tab Patron reach its 2 Attack triggers faster (official: Multistrike triggers Attack twice)."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Front row, low slot (1-2) so it attacks early and often; it needs to survive to attack twice.",
+   "payoff": "Up to 10 permanent Brews (2 x 5) and 2 keywords per combat on Tab Patron - the cap is '(2 left!)', so Multistrike only makes sure both fire before it dies.",
+   "counters": [
+    "Dies before attacking twice"
+   ],
+   "notes": "Golden: 10 Brews per Attack (20 per combat). Oaken Edge (Dec w1 dealer spell, Clan War prep runs / Gauntlet only) gives Multistrike to a RANDOM ally, so it is not a reliable enabler either. Rated C because both enablers are random."
+  },
+  {
+   "id": "strongarm-shifter-upgrade",
+   "name": "Shifter's Swap",
+   "category": "pair",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Strongarm Shifter",
+     "role": "transformer"
+    },
+    {
+     "type": "unit",
+     "name": "Inebriated Minstrel",
+     "role": "Brew source"
+    }
+   ],
+   "howItWorks": [
+    "Strongarm Shifter: \"Cheers: Transform a unit in hand into a random Dwarf and give it +1/+1. (2 left!)\"",
+    "Hold dead cards (unwanted Discovers, stolen junk) in hand and turn them into random Dwarves; Inebriated Minstrel's 4 Brews fire both uses at once."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 3-6",
+    "stage": "Group Stage"
+   },
+   "positioning": "Recruit-Phase only.",
+   "payoff": "2 random Dwarves (+1/+1) per turn from hand junk, feeding 'when you play a Dwarf' cards.",
+   "counters": [
+    "Random tier/version - unreliable"
+   ],
+   "notes": "Golden: 4 uses, +2/+2. Usually Strongarm Flexer is the better pick in this slot."
+  },
+  {
+   "id": "enthused-bearer-slurring-cashout",
+   "name": "Last Orders Cash-out",
+   "category": "pair",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Enthused Beverage Bearer",
+     "role": "Brew bank"
+    },
+    {
+     "type": "unit",
+     "name": "Slurring Union",
+     "role": "transfer"
+    }
+   ],
+   "howItWorks": [
+    "Enthused Beverage Bearer: \"End Turn: Gain a Brew. Sell: Get the same amount of Brew that I have.\"",
+    "Slurring Union: \"When you sell a Dwarf, transfer all of its Brews to a random ally and give it 1 additional Brew.\"",
+    "Selling a Bearer that held N Brews gives N hand Brews AND moves N+1 Brews to an ally."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "sell after 3-5 turns of banking",
+    "stage": "Group Stage"
+   },
+   "positioning": "Recruit-Phase only.",
+   "payoff": "2N+1 Brews from one sale (e.g. 9 after 4 turns).",
+   "counters": [
+    "Slow; Slurring Union takes the Union slot from Cheerer's"
+   ],
+   "notes": "Goldstem adds 3 more Brews on the same sale. Golden Bearer gains 2 per turn and returns double."
+  },
+  {
+   "id": "warcrier-of-the-fallen-inheritance",
+   "name": "Fallen Comrade's Round",
+   "category": "pair",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Warcrier of the Fallen",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Brew-Mammy Boima",
+     "role": "Brew holder"
+    },
+    {
+     "type": "keyword",
+     "name": "Death",
+     "role": "keyword"
+    }
+   ],
+   "howItWorks": [
+    "Warcrier of the Fallen: \"Ongoing: When an ally dies in combat, give me its Brews. (2 left!)\"",
+    "When a Brew-heavy ally (Brew-Mammy) falls, the 8/5 Warcrier inherits its Brews for the rest of the fight."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Warcrier in the back row so it is still alive when the front falls.",
+   "payoff": "A second 'Brew-Mammy-sized' body for the rest of that combat (temporary).",
+   "counters": [
+    "Temporary combat stats only"
+   ],
+   "notes": "All-In Warcrier (\"Attack: Transfer all Brews from adjacent different units to myself, and then give me the same amount of Brews\") is the aggressive alternative; also temporary."
+  },
+  {
+   "id": "bling-buddies-avenge",
+   "name": "Wake Round",
+   "category": "pair",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Bling Buddies' Union",
+     "role": "Avenge payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Skab Copperhide",
+     "role": "Cheers receiver"
+    },
+    {
+     "type": "keyword",
+     "name": "Avenge (X)",
+     "role": "keyword"
+    }
+   ],
+   "howItWorks": [
+    "Bling Buddies' Union: \"Avenge(1): Give a Brew to 3 allies. If the ally that died was a Dwarf, give 1 Splash-Brew instead.\"",
+    "Every ally death in combat drops more Brews, firing Cheers mid-fight (Skab Copperhide hands Barrier to a Dwarf each time)."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Back row so it survives several deaths.",
+   "payoff": "Brews/Splash-Brews to 3 allies per death -> combat Cheers.",
+   "counters": [
+    "Temporary; takes the Union slot"
+   ],
+   "notes": "Only Avenge card in the pool. Off-Duty Attendant (\"Death: Get a Brew\") is the only Death card."
+  },
+  {
+   "id": "guy-dunyen-taxmaster",
+   "name": "Tax Day Every Day",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Guy Dunyen",
+     "role": "hero"
+    },
+    {
+     "type": "unit",
+     "name": "Taxmaster Gunnar",
+     "role": "Sell payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Toastmaster Thorim",
+     "role": "multiplier"
+    }
+   ],
+   "howItWorks": [
+    "Guy Dunyen: \"Start Turn: Trigger a Sell ability. If there's none, get a Coin spell.\"",
+    "Taxmaster Gunnar: \"Sell: Discover a Dwarf then fill your hand with Brews.\" - fired every Start Turn without selling it.",
+    "Toastmaster doubles the resulting hand of Brews."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Taxmaster anywhere; it never leaves the board.",
+   "payoff": "Every turn: a Dwarf Discover + a full hand of Brews (up to 6, doubled to 12 plays).",
+   "counters": [
+    "If several Sell units are on board, the card doesn't say which one Guy triggers - keep Taxmaster as your only Sell unit"
+   ],
+   "notes": "Golden Taxmaster discovers a GOLDEN Dwarf every turn (deploying it gives a further Discover). Alternatives: Benevolent Protector's Sell (\"Give your units a Brew\") or Shoplifting Gold Digger's Sell (\"Refresh the Shop and steal a unit\") every turn. Equip Guy Dunyen in one of the 5 hero slots."
+  },
+  {
+   "id": "sylvestre-refresh-buffs",
+   "name": "Sylvestre's Rounds",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Sylvestre",
+     "role": "hero"
+    },
+    {
+     "type": "unit",
+     "name": "Strongarm Flexer",
+     "role": "free refresh"
+    },
+    {
+     "type": "unit",
+     "name": "Recurring Gold Digger",
+     "role": "cheap refresh"
+    },
+    {
+     "type": "hero",
+     "name": "Tolund",
+     "role": "free refresh"
+    }
+   ],
+   "howItWorks": [
+    "Sylvestre: \"When you Refresh the Shop, give your units +1/+1. Increase this by +1/+1 when you upgrade the Shop.\" At shop Tier 5 every refresh is +5/+5 to all units.",
+    "Strongarm Flexer: \"Cheers: Refresh the Shop with units from your most common faction. (1 left!)\" - a free refresh that also digs Dwarves.",
+    "Recurring Gold Digger (\"Play and Sell: Your next Refresh costs 1 less\") makes a 1-coin refresh free twice per copy, and Tolund (\"The first Shop Refresh each turn is free\") adds one free refresh every turn. Burly Strongarm (\"Cheers: Your next Refresh costs 1 less. (2 left!)\") is an alternative to Strongarm Flexer, NOT an addition: both are versions of the same Strongarm slot."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "from turn 4; scales with every upgrade",
+    "stage": "Whole run"
+   },
+   "positioning": "Recruit-Phase only.",
+   "payoff": "At T5, each 1-coin refresh = +5/+5 to every unit; 4 refreshes a turn = +20/+20 board-wide while also digging.",
+   "counters": [
+    "Whether card-triggered refreshes count as 'you Refresh' is not stated; paid refreshes certainly do"
+   ],
+   "notes": "Strongarm, Burly Strongarm, Recruiting Strongarm, Strongarm Flexer and Strongarm Shifter are all versions of ONE slot - equip one. Sylvestre is the strongest generic hero for a refresh-heavy Barmund; Tolund is a second hero slot that feeds it."
+  },
+  {
+   "id": "sylveig-tier-dig",
+   "name": "Sylveig's Dig",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Sylveig Thornbriar",
+     "role": "hero"
+    },
+    {
+     "type": "unit",
+     "name": "Cheerer's Union",
+     "role": "T4 target"
+    },
+    {
+     "type": "unit",
+     "name": "Toastmaster Thorim",
+     "role": "T5 target"
+    },
+    {
+     "type": "unit",
+     "name": "Brewstorm Protector",
+     "role": "refresh payoff"
+    }
+   ],
+   "howItWorks": [
+    "Sylveig Thornbriar: \"After you upgrade the Shop, the next 3 Refreshes are free and only contain units of your Shop tier.\"",
+    "On reaching T4 you see 9 Tier-4-only offers for free (Cheerer's Union, Benevolent Protector, AWOL Warcrier); at T5 nine Tier-5 offers (Toastmaster, Brew-Mammy, Dromlim Smash, Copperhammer).",
+    "Brewstorm Protector (\"After you Refresh (3) times, get a Brew\") turns the 3 free refreshes into a Brew."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "the turn of each upgrade",
+    "stage": "Group Stage -> Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "Finds the slot-defining Tier 4/5 Dwarves 1-2 turns earlier; saves 3 coins per upgrade.",
+   "counters": [
+    "Nothing; the only cost is the hero slot"
+   ],
+   "notes": "Planner's highest-scoring Barmund hero (community A). Equip in all plans."
+  },
+  {
+   "id": "princess-dahl-coin-cheers",
+   "name": "Dahl's Dividend",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Princess Dahl",
+     "role": "hero"
+    },
+    {
+     "type": "unit",
+     "name": "Penny-Pinching Grifter",
+     "role": "coins"
+    }
+   ],
+   "howItWorks": [
+    "Princess Dahl: \"When you gain Coins, give 3 random units +1/+1.\"",
+    "Penny-Pinching Grifter: \"Cheers: Gain 3 Coins. (1 left!)\" (golden: 2 left).",
+    "Optional, Clan War prep runs / Gauntlet only: the dealer spell Unyielding Helmet (Dec): \"Start Turn: Gain Coins equal to your Shop Tier.\""
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 4+",
+    "stage": "Group Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "Penny-Pinching Grifter's Cheers is capped '(1 left!)': +3 coins once per turn (twice when golden). Each coin-gain event gives 3 random units +1/+1; in Clan War prep runs / Gauntlet, Unyielding Helmet adds one more event every Start Turn.",
+   "counters": [
+    "Small stats late; it is an economy hero"
+   ],
+   "notes": "Keeper of Unity / Unity Unleashed (neutral Start Turn coins) add more gain events."
+  },
+  {
+   "id": "wartime-recruiter-play-dwarves",
+   "name": "Recruiter's Happy Hour",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Wartime Recruiter",
+     "role": "hero"
+    },
+    {
+     "type": "unit",
+     "name": "Best Brews Lee",
+     "role": "Play"
+    },
+    {
+     "type": "unit",
+     "name": "Inebriated Minstrel",
+     "role": "Play"
+    },
+    {
+     "type": "unit",
+     "name": "Whirling Gunnar",
+     "role": "play-a-Dwarf payoff"
+    }
+   ],
+   "howItWorks": [
+    "Wartime Recruiter: \"Your first Shop Refresh each turn contains units with Play ability and cost 1 less.\"",
+    "Barmund has 22 Play cards (Beverage Bearers, Minstrels, Best/Tapmaster Brews Lee, Gunnar Copperhammer, Brew-Pappy Thorim...).",
+    "Each cheap Play Dwarf also triggers Whirling Gunnar / Fortunate Attendant."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "every turn",
+    "stage": "Whole run"
+   },
+   "positioning": "n/a",
+   "payoff": "One refresh of 2-coin Play units per turn.",
+   "counters": [
+    "Low ceiling"
+   ],
+   "notes": "Community B. Good fifth hero."
+  },
+  {
+   "id": "scrollkeeper-bagarn-full-hand",
+   "name": "Bagarn's Cellar",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Scrollkeeper Bagarn",
+     "role": "hero"
+    },
+    {
+     "type": "unit",
+     "name": "Well-Tipped Beverage Bearer",
+     "role": "fill hand"
+    },
+    {
+     "type": "unit",
+     "name": "Benevolent Protector",
+     "role": "fill hand"
+    }
+   ],
+   "howItWorks": [
+    "Scrollkeeper Bagarn: \"End Turn: Give a random ally +3/+3 for each unit or spell in your hand.\" Brews are spells.",
+    "Well-Tipped Beverage Bearer (\"Play: Fill your hand with Brews\") / Benevolent Protector (\"Start Turn: Fill your hands with Brews\") keep 6 cards in hand."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6+",
+    "stage": "Group Stage -> Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "+18/+18 to a random ally per End Turn with 6 cards held.",
+   "counters": [
+    "Conflicts with spending Brews (Toastmaster plans) and with receiving Discovers"
+   ],
+   "notes": "Best in a Brew-Mammy/End-Turn plan that doesn't need hand Brews; Benevolent refills the hand each Start Turn anyway, so play 0-2 and hold the rest."
+  },
+  {
+   "id": "soren-grimbraid-wide-board",
+   "name": "Soren's Opening Toast",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Soren Grimbraid",
+     "role": "hero"
+    },
+    {
+     "type": "unit",
+     "name": "Cheerer's Union",
+     "role": "board-wide DMG"
+    }
+   ],
+   "howItWorks": [
+    "Soren Grimbraid: \"If you have 6 units on the board, Kickstart: Deal the DMG of a random ally split randomly to all enemies.\"",
+    "Cheerer's Union makes EVERY unit huge, so the 'random ally' is never a weak one."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Keep the board at 6 at all times (Barmund wants 6 anyway).",
+   "payoff": "Before anyone attacks, the full DMG of one of your Cheerer's-buffed units is split randomly across the enemy board, popping Barriers and finishing weak units.",
+   "counters": [
+    "Fewer than 6 units = nothing"
+   ],
+   "notes": "Community rates it D; it scales with Barmund's board-wide buffs better than with most factions."
+  },
+  {
+   "id": "tolund-free-refresh",
+   "name": "Tolund's First Round",
+   "category": "hero",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Tolund",
+     "role": "hero"
+    },
+    {
+     "type": "unit",
+     "name": "Plotting Gold Digger",
+     "role": "refresh payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Brewstorm Protector",
+     "role": "refresh payoff"
+    }
+   ],
+   "howItWorks": [
+    "Tolund: \"The first Shop Refresh each turn is free.\"",
+    "Plotting Gold Digger: \"After (3) Refreshes, your next Refresh costs 1 less. (3 left!)\" and Brewstorm Protector: \"After you Refresh (3) times, get a Brew\" count those free refreshes."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "every turn",
+    "stage": "Whole run"
+   },
+   "positioning": "n/a",
+   "payoff": "1 coin per turn saved, more digging per coin.",
+   "counters": [
+    "Low ceiling"
+   ],
+   "notes": "Common hero, always available. Halfdan Stoutheart (\"Refresh the Shop, then give its units +1/+2\", 0 gold active) is the Rare alternative."
+  },
+  {
+   "id": "tobias-ricky-barrier-backup",
+   "name": "Last Dwarf Standing",
+   "category": "hero",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Tobias the Blessed",
+     "role": "hero"
+    },
+    {
+     "type": "unit",
+     "name": "Dromlim Smash",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Tobias the Blessed: \"Give Barrier to your last-standing unit in combat.\"",
+    "A Barmund board's last unit is usually a big Dromlim; Barrier ignores one more hit."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "always",
+    "stage": "Final Stage (draws save hearts)"
+   },
+   "positioning": "n/a",
+   "payoff": "One extra absorbed hit - often the difference between a loss and a draw (a draw costs no heart, official).",
+   "counters": [
+    "Overwhelm spill / Cleave pop it"
+   ],
+   "notes": "Ricky Bellboa (\"Start Turn: If you lost the previous combat, give Barrier to a random ally\") is the loss-gated alternative."
+  },
+  {
+   "id": "goldstem-shoplifting-sell-loop",
+   "name": "Goldstem Sell Loop [Dec rotation]",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Goldstem",
+     "role": "Brew per sell",
+     "id": "Relic_33"
+    },
+    {
+     "type": "unit",
+     "name": "Shoplifting Gold Digger",
+     "role": "sell payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Toastmaster Thorim",
+     "role": "multiplier"
+    }
+   ],
+   "howItWorks": [
+    "Goldstem (Tier 3 relic, December EPIC level): \"When you sell a unit, get 3 Brews. (5 left!)\"",
+    "Shoplifting Gold Digger: \"Sell: Refresh the Shop and steal a unit.\" Buy it for 3, sell it for 1 coin + a free refresh + a free unit + 3 Brews.",
+    "With Toastmaster each sale is 6 Brew plays."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "pick Goldstem on the T3 upgrade (turns 3-5)",
+    "stage": "Group Stage"
+   },
+   "positioning": "Recruit-Phase only.",
+   "payoff": "Up to 15 Brews from 5 sells; every Shoplifting sale is net-positive (1 coin + 1 unit + 1 refresh for a 3-coin card).",
+   "counters": [
+    "5 uses only"
+   ],
+   "notes": "In the December 2026 rotation (Relic_Seasonal_Dec). Shoplifting Gold Digger is Tier 1, so it keeps appearing in the shop all game; golden: \"Play and Sell: Refresh the Shop with units of your Shop tier and steal one\"."
+  },
+  {
+   "id": "goldstem-grand-heist",
+   "name": "Heist and Fence [Dec rotation]",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Goldstem",
+     "role": "Brew per sell",
+     "id": "Relic_33"
+    },
+    {
+     "type": "unit",
+     "name": "Grand Heist Grifter",
+     "role": "free units"
+    }
+   ],
+   "howItWorks": [
+    "Grand Heist Grifter: \"Cheers: Steal all units from the Shop. (1 left!)\" - 3 free units per turn.",
+    "Keep what you need, sell the rest for 1 coin each; Goldstem adds 3 Brews per sale."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 4+",
+    "stage": "Group Stage"
+   },
+   "positioning": "Recruit-Phase only.",
+   "payoff": "Per turn: 3 free units, ~2 coins and ~6 Brews from fencing two of them.",
+   "counters": [
+    "Stolen units need hand space (hand limit 6)"
+   ],
+   "notes": "December rotation relic. Grand Heist Grifter has no golden effect (goldenEffect is empty) - don't triple it."
+  },
+  {
+   "id": "mithril-mead-splash-kickstart",
+   "name": "Mithril Mead Opener [Dec rotation]",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Mithril Mead",
+     "role": "combat Brew",
+     "id": "Relic_SK_10_1"
+    },
+    {
+     "type": "unit",
+     "name": "Splashguard Skab",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Barrel-Beat Thorim",
+     "role": "amplifier"
+    }
+   ],
+   "howItWorks": [
+    "Mithril Mead (Tier 2 signature relic, Dec rotation): \"Kickstart: Give an ally a Splash-Brew.\"",
+    "Brews given in combat fire Cheers in combat (official wiki keyword note: 'Brews given to allies with a Cheers keyword during combat also trigger the Cheers ability'). On Splashguard Skab = an immediate Barrier attack. Barrel-Beat Thorim's \"Give your Brews +8/+8 until next turn\" makes the Splash-Brew worth +9/+9 only if Barrel-Beat's Kickstart resolves first - units resolve in slot order 1-6 (official), but where a relic Kickstart falls in that order is not documented, so test it."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "pick at the T2 upgrade (turn 2-3)",
+    "stage": "Whole run"
+   },
+   "positioning": "n/a (target is 'an ally').",
+   "payoff": "One free combat Brew (plus its two splashes) every fight from turn 2.",
+   "counters": [
+    "Small early impact"
+   ],
+   "notes": "December offers the dealer-exclusive Mithril Mead (Relic_SK_10_1: 'Kickstart: Give an ally a Splash-Brew'). The other Mithril Mead record (Relic_3, 'Get N Brews' levels) is legacy rarity-level data (seasons.json notes) and is not what the rotation offers. The target is 'an ally' with no rule stated - do not count on it hitting a specific Cheers unit."
+  },
+  {
+   "id": "skabs-shield-taunt-front",
+   "name": "Skab's Shield on the Tank [Dec rotation]",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Skab's Shield",
+     "role": "Barrier",
+     "id": "Relic_S7_7"
+    },
+    {
+     "type": "unit",
+     "name": "Grand Vaultkeeper",
+     "role": "Taunt tank"
+    },
+    {
+     "type": "unit",
+     "name": "Guarded Rock Bouncer",
+     "role": "Barrier payoff"
+    }
+   ],
+   "howItWorks": [
+    "Skab's Shield (Tier 5, Dec EPIC level): \"Kickstart: Give your front-left ally Barrier.\"",
+    "Front-left = slot 1. Put Grand Vaultkeeper (Taunt) there: it ignores the first hit of the fight.",
+    "Guarded Rock Bouncer gains +1/+1 permanently whenever a Barrier breaks."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "T5 upgrade",
+    "stage": "Final Stage"
+   },
+   "positioning": "Slot 1 = your Taunt tank; Guarded Rock Bouncer anywhere.",
+   "payoff": "One free blocked hit per combat on your tank, +1/+1 on Guarded.",
+   "counters": [
+    "Barrier strippers"
+   ],
+   "notes": "Don't put a Hurt-Brew unit (Adventurous Attendant) in slot 1 with it: Barrier stops the Hurt."
+  },
+  {
+   "id": "strongarms-anvil-overwhelm-carry",
+   "name": "Strongarm's Anvil Dig [Dec rotation]",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Strongarm's Anvil",
+     "role": "discover",
+     "id": "Relic_S7_5"
+    },
+    {
+     "type": "unit",
+     "name": "Brew-Mammy Boima",
+     "role": "Overwhelm target"
+    }
+   ],
+   "howItWorks": [
+    "Strongarm's Anvil (Tier 4, Dec EPIC level): \"Get a spell: Discover a unit, give it Overwhelm. (1 use left!)\"",
+    "Use it to find the missing slot piece (Toastmaster, Brew-Mammy), or hold it for a carry that lacks Overwhelm.",
+    "Brew-Mammy Boima banks 12+ Brews a turn; with Overwhelm her excess damage spills onto a random enemy."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "T4 upgrade; cast when you can take the unit",
+    "stage": "Group Stage -> Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "A Discover (1 of 3) plus Overwhelm on that unit.",
+   "counters": [
+    "One use"
+   ],
+   "notes": "The Discover is not faction-locked at EPIC level (LEGENDARY level would be). AWOL Warcrier and Dromlim Smash already have Overwhelm."
+  },
+  {
+   "id": "ragnarok-calls-double-pint",
+   "name": "Ragnarok Double Pint [off-rotation: Jul, Nov]",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Ragnarok Calls",
+     "role": "Kickstart repeat",
+     "id": "Relic_SK_10_4"
+    },
+    {
+     "type": "unit",
+     "name": "Pint-Pilfered Gunnar",
+     "role": "Kickstart"
+    }
+   ],
+   "howItWorks": [
+    "Ragnarok Calls (SK_10_4): \"The first time you trigger Kickstart in combat it triggers again.\"",
+    "Make Pint-Pilfered Gunnar your first Kickstart (lowest slot among Kickstart units): 4 Splash-Brews to every unit."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "when it rotates back (July / November 2026 pattern)",
+    "stage": "Final Stage"
+   },
+   "positioning": "Pint-Pilfered in slot 1 or before any other Kickstart unit (Heaving Rock Bouncer, Skabs, Barrel-Beat).",
+   "payoff": "Doubles the combat-Brew engine's main source.",
+   "counters": [
+    "Relic and hero Kickstarts may resolve first - test the order"
+   ],
+   "notes": "Not in the December rotation. Pin the dealer-exclusive record Relic_SK_10_4; the same-name Relic_S9_24 ('When you sell a unit, get a unit of your most common faction') is a different relic. The relic says 'the first time you trigger Kickstart' - if a relic or hero Kickstart (Mithril Mead, Skab's Shield) resolves first, it gets the repeat instead."
+  },
+  {
+   "id": "golden-hammer-random-golden",
+   "name": "Golden Hammer [off-rotation: May, Jul, Nov]",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Golden Hammer",
+     "role": "golden",
+     "id": "Relic_SK_10_3"
+    },
+    {
+     "type": "unit",
+     "name": "Cheerer's Union",
+     "role": "best target"
+    }
+   ],
+   "howItWorks": [
+    "Golden Hammer (SK_10_3): \"Kickstart: Make a random ally Golden.\"",
+    "Random target; with a board of 6 core pieces any hit is a golden effect (golden Cheerer's = +10/+10 per Cheers)."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "when rotated",
+    "stage": "Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "A random golden every combat.",
+   "counters": [
+    "Randomness"
+   ],
+   "notes": "Not in December. Dealer-exclusive record Relic_SK_10_3; the same-name Relic_S7_6 ('After you refresh the Shop (N) times make a unit in the Shop golden') is a different relic. Whether the Kickstart golden persists after combat isn't stated on the card."
+  },
+  {
+   "id": "yule-express-toastmaster",
+   "name": "Yule Express Refill",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Yule Express",
+     "role": "hand fill"
+    },
+    {
+     "type": "unit",
+     "name": "Toastmaster Thorim",
+     "role": "multiplier"
+    },
+    {
+     "type": "unit",
+     "name": "Cheerer's Union",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Yule Express: \"Fill your hand with a random assortment of your most common faction's Spells (Brews, Treasures, Focus Spells, or Augments), or Coin Spells.\" For a Dwarf board that means Brews (or Coin spells).",
+    "Toastmaster plays each Brew twice; Cheerer's pays +5/+5 per Cheers."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "the turn Toastmaster/Cheerer's are out",
+    "stage": "Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "Up to 6 Brews -> up to 12 Cheers -> +60/+60 to all units (any Coin spells are economy).",
+   "counters": [
+    "Dwarves must be your most common faction"
+   ],
+   "notes": "Dec week-1 Dealer Spell pool (Spell_Seasonal_Dec_w1); dealer spells rotate weekly. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
+  },
+  {
+   "id": "rebounding-trinket-replay",
+   "name": "One More Round (Rebounding Trinket)",
+   "category": "spell",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Rebounding Trinket",
+     "role": "replay"
+    },
+    {
+     "type": "unit",
+     "name": "Gunnar Copperhammer",
+     "role": "Play"
+    },
+    {
+     "type": "unit",
+     "name": "Brew-Pappy Thorim",
+     "role": "Play"
+    }
+   ],
+   "howItWorks": [
+    "Rebounding Trinket: \"Return an ally to your hand.\"",
+    "Replay a Play Dwarf: Gunnar Copperhammer (\"Play and End Turn: Give 2 Brews to all your units\"), Brew-Pappy Thorim (\"Play: Your Brews give an extra +3/+3 this game\" - stacks again), Inebriated Minstrel, Best Brews Lee.",
+    "The replay also counts as playing a Dwarf for Whirling Gunnar / Fortunate Attendant."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Re-seat the returned unit in its old slot to keep End Turn order.",
+   "payoff": "Brew-Pappy replay: every future Brew +3/+3 more (Brew = +7/+7 total); Copperhammer replay: 2 more Brews on every unit.",
+   "counters": [
+    "Costs a board slot for the turn"
+   ],
+   "notes": "Dec w1 pool. Neutral Triggered Squire does the same from the shop. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
+  },
+  {
+   "id": "unyielding-helmet-big-spender",
+   "name": "Helmet Money",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Unyielding Helmet",
+     "role": "coins"
+    },
+    {
+     "type": "unit",
+     "name": "Big-Spender Boima",
+     "role": "Brew per coins"
+    }
+   ],
+   "howItWorks": [
+    "Unyielding Helmet: \"Start Turn: Gain Coins equal to your Shop Tier.\"",
+    "Big-Spender Boima: \"After you spend (2) Coins, get a Brew. (8 left!)\""
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "cast early - it pays every Start Turn",
+    "stage": "Whole run"
+   },
+   "positioning": "n/a",
+   "payoff": "+3 to +5 coins per turn, i.e. +1 unit per turn and (with Big-Spender) +2 Brews.",
+   "counters": [
+    "None"
+   ],
+   "notes": "Dec w1 pool. Hodler's Fallacy (\"Get (1) Coin. This increases each turn, up to a max of 5\") is the cheaper Rare alternative. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
+  },
+  {
+   "id": "oaken-edge-attack-brews",
+   "name": "Oaken Edge Double Attack",
+   "category": "spell",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Oaken Edge",
+     "role": "Multistrike"
+    },
+    {
+     "type": "unit",
+     "name": "Tab Patron Dromlim",
+     "role": "Attack payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Cannonball Protector",
+     "role": "Attack payoff"
+    }
+   ],
+   "howItWorks": [
+    "Oaken Edge: \"Give Multistrike to a random ally.\" Multistrike = attacks twice.",
+    "Attack payoffs fire on each attack: Tab Patron Dromlim (\"Attack: Gain 5 Brews and a keyword permanently. (2 left!)\"), Cannonball Protector (\"Attack: Give 2 Splash-Brews to Dwarf allies\")."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Random target - cast when the board is mostly Attack units.",
+   "payoff": "If Multistrike lands on Tab Patron: both of its '(2 left!)' Attack triggers in its first attack turn (+10 permanent Brews total); on Cannonball Protector: 4 Splash-Brews per attack turn to Dwarf allies. On any other unit it is just a double attack.",
+   "counters": [
+    "Random target"
+   ],
+   "notes": "Dec w1 pool. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
+  },
+  {
+   "id": "frost-purse-sell-turn",
+   "name": "Frost Purse Liquidation",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Frost Purse",
+     "role": "coins"
+    },
+    {
+     "type": "unit",
+     "name": "Shoplifting Gold Digger",
+     "role": "sell"
+    },
+    {
+     "type": "relic",
+     "name": "Goldstem",
+     "role": "Brews per sell",
+     "id": "Relic_33"
+    }
+   ],
+   "howItWorks": [
+    "Frost Purse: \"Gain 1 Coin for each unit you sold ... this turn, up to 12 Coins.\"",
+    "Do a big sell turn (stolen Grand Heist units, Shoplifting Gold Diggers): each sale is +1 coin (base) +1 coin (Purse) +3 Brews (Goldstem)."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "a pivot turn (e.g. clearing early units before T4-T5)",
+    "stage": "Group Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "Doubles sell income on that turn.",
+   "counters": [
+    "One-shot"
+   ],
+   "notes": "Dec w1 pool. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
+  },
+  {
+   "id": "safeguard-guarded-bouncer",
+   "name": "Safeguard Stack",
+   "category": "spell",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Safeguard",
+     "role": "Barrier"
+    },
+    {
+     "type": "unit",
+     "name": "Guarded Rock Bouncer",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Safeguard: \"Give Barrier to a random ally.\"",
+    "Guarded Rock Bouncer: \"When a Barrier breaks, gain +1/+1 permanently.\""
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "any",
+    "stage": "Group Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "+1/+1 permanent per broken Barrier and a blocked hit.",
+   "counters": [
+    "Small"
+   ],
+   "notes": "Dec w1 pool. Fine filler pick. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
+  },
+  {
+   "id": "heart-insurance-slow-scaler",
+   "name": "Heart Insurance",
+   "category": "spell",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "spell",
+     "name": "Tuck's Last Shot",
+     "role": "heart save"
+    },
+    {
+     "type": "spell",
+     "name": "Anvil of Fates",
+     "role": "heart save + golden"
+    }
+   ],
+   "howItWorks": [
+    "Tuck's Last Shot: \"The next time you would lose a heart, prevent it and get 3 Coins.\"",
+    "Anvil of Fates: \"The next time you would lose a heart, prevent it and make a random ally Golden next turn.\"",
+    "Barmund's engines come online at T4-T5; one saved heart in the Final Stage buys the turn the engine needs."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Final Stage",
+    "stage": "Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "One extra loss allowed in the Final Stage (+3 coins or a random golden).",
+   "counters": [
+    "n/a"
+   ],
+   "notes": "Dec w1 pool. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
+  },
+  {
+   "id": "strongarm-heist",
+   "name": "Strongarm Heist",
+   "category": "economy",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Strongarm Flexer",
+     "role": "refresh"
+    },
+    {
+     "type": "unit",
+     "name": "Grand Heist Grifter",
+     "role": "steal"
+    },
+    {
+     "type": "spell",
+     "name": "Brew",
+     "role": "fuel"
+    }
+   ],
+   "howItWorks": [
+    "Play a Brew on Strongarm Flexer: \"Cheers: Refresh the Shop with units from your most common faction. (1 left!)\" - a free refresh full of Dwarves.",
+    "Then a Brew on Grand Heist Grifter: \"Cheers: Steal all units from the Shop. (1 left!)\" - all of them go to your hand for 0 coins (wiki: 'steal (add to hand)').",
+    "Spend coins on more refreshes/units afterwards."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "from turn 4 (Grifter is T3)",
+    "stage": "Group Stage -> Final Stage"
+   },
+   "positioning": "Recruit-Phase only.",
+   "payoff": "2 Brews -> 1 free refresh + 3 free Dwarves per turn (9 coins of purchases). Unwanted ones sell for 1 coin (+3 Brews each with Goldstem).",
+   "counters": [
+    "Hand limit 6: play/empty the hand first"
+   ],
+   "notes": "Strongarm (Common: \"Cheers: Refresh the Shop. (1 left!)\") and Recruiting Strongarm (\"Your next Refresh only contains Dwarves\") are budget versions. Grand Heist has no golden effect."
+  },
+  {
+   "id": "penny-pinching-big-spender",
+   "name": "Pennies to Pints",
+   "category": "economy",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Penny-Pinching Grifter",
+     "role": "coins"
+    },
+    {
+     "type": "unit",
+     "name": "Big-Spender Boima",
+     "role": "Brews from spending"
+    }
+   ],
+   "howItWorks": [
+    "Penny-Pinching Grifter: \"Cheers: Gain 3 Coins. (1 left!)\"",
+    "Big-Spender Boima: \"After you spend (2) Coins, get a Brew. (8 left!)\" - spending those 3 coins returns 1-2 Brews, refunding the Brew you used."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "Grifter turns 4+; Big-Spender at T5",
+    "stage": "Whole run"
+   },
+   "positioning": "Recruit-Phase only.",
+   "payoff": "+3 coins per turn for a Brew that pays itself back; golden Grifter (2 left) = +6 coins.",
+   "counters": [
+    "None"
+   ],
+   "notes": "Penny-Pinching shares the Grifter slot with Grand Heist - Grand Heist is stronger once the shop has good units; Penny-Pinching is more flexible (coins can upgrade the shop)."
+  },
+  {
+   "id": "shoplifting-gold-digger-loop",
+   "name": "Shoplifter's Loop",
+   "category": "economy",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Shoplifting Gold Digger",
+     "role": "sell value"
+    },
+    {
+     "type": "hero",
+     "name": "Tolund",
+     "role": "free refresh"
+    }
+   ],
+   "howItWorks": [
+    "Shoplifting Gold Digger: \"Sell: Refresh the Shop and steal a unit.\"",
+    "Buying it costs 3; selling returns 1 coin + a refresh (1 coin of value) + a stolen unit (3 coins of value).",
+    "It is Tier 1, so copies keep showing up; steal another copy to repeat."
+   ],
+   "timing": {
+    "shopTier": 1,
+    "turn": "turns 1-5",
+    "stage": "Group Stage"
+   },
+   "positioning": "Recruit-Phase only.",
+   "payoff": "Net +2 coins of value per cycle and a steady stream of units.",
+   "counters": [
+    "Only 6 copies of each unit in the shop pool (official)"
+   ],
+   "notes": "Golden: \"Play and Sell: Refresh the Shop with units of your Shop tier and steal one\" - two shop-tier steals per golden. Pairs with Goldstem (+3 Brews per sale) and, in Clan War prep runs / Gauntlet only, the dealer spell Frost Purse."
+  },
+  {
+   "id": "refresh-discount-stack",
+   "name": "Cheap Rounds",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Recurring Gold Digger",
+     "role": "discount"
+    },
+    {
+     "type": "unit",
+     "name": "Burly Strongarm",
+     "role": "discount"
+    },
+    {
+     "type": "unit",
+     "name": "Brewstorm Protector",
+     "role": "refresh payoff"
+    }
+   ],
+   "howItWorks": [
+    "Recurring Gold Digger: \"Play and Sell: Your next Refresh costs 1 less.\"",
+    "Burly Strongarm: \"Cheers: Your next Refresh costs 1 less. (2 left!)\"",
+    "Brewstorm Protector: \"After you Refresh (3) times, get a Brew.\" - the free refreshes pay out Brews."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 2-6",
+    "stage": "Group Stage"
+   },
+   "positioning": "Recruit-Phase only.",
+   "payoff": "2-3 free refreshes per turn and a Brew every third refresh.",
+   "counters": [
+    "Low ceiling late"
+   ],
+   "notes": "With Sylvestre each free refresh is also a board buff."
+  },
+  {
+   "id": "all-in-grifter-free-unit",
+   "name": "On the House",
+   "category": "economy",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "All-In Grifter",
+     "role": "free unit"
+    },
+    {
+     "type": "unit",
+     "name": "Resourceful Beverage Bearer",
+     "role": "Brews"
+    }
+   ],
+   "howItWorks": [
+    "All-In Grifter: \"Cheers: The next unit you buy costs 0 Coins. (1 left!)\"",
+    "Resourceful Beverage Bearer: \"Play: Give allies a Brew and get 2 Brews.\" - fires the Grifter and leaves Brews for next turn."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 4-6",
+    "stage": "Group Stage"
+   },
+   "positioning": "Recruit-Phase only.",
+   "payoff": "3 coins per turn (6 when golden: next 2 units free).",
+   "counters": [
+    "Only for unit purchases"
+   ],
+   "notes": "Epic budget for the Grifter slot."
+  },
+  {
+   "id": "runic-protector-spend-all",
+   "name": "Empty Purse, Full Mug",
+   "category": "economy",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Runic Protector",
+     "role": "Brews at 0 coins"
+    },
+    {
+     "type": "unit",
+     "name": "Big-Spender Boima",
+     "role": "Brews from spending"
+    }
+   ],
+   "howItWorks": [
+    "Runic Protector: \"When you reach 0 Coins, get 3 Brews. (1 left!)\"",
+    "Spend every coin each turn (Big-Spender pays a Brew per 2 spent) to also collect Runic's 3."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6+",
+    "stage": "Group Stage -> Final Stage"
+   },
+   "positioning": "Recruit-Phase only.",
+   "payoff": "+3 Brews per turn for simply ending at 0 coins.",
+   "counters": [
+    "Takes the Protector slot from Benevolent Protector"
+   ],
+   "notes": "Budget Protector option; golden gets 6 Brews."
+  },
+  {
+   "id": "golden-cheerers-union",
+   "name": "Golden Cheerer's Union",
+   "category": "golden",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Cheerer's Union",
+     "role": "golden payoff"
+    }
+   ],
+   "howItWorks": [
+    "Golden: \"When you trigger a Cheers ability, give your units +10/+10.\" - doubles every engine above.",
+    "3 copies merge, and the shop pool holds only 6 copies of each unit (official). Whether other players in the lobby buy from the same pool is unconfirmed, so do not count on extra copies showing up - buy copies early."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6-8",
+    "stage": "Final Stage"
+   },
+   "positioning": "Back row.",
+   "payoff": "12 Cheers per turn = +120/+120 to every unit.",
+   "counters": [
+    "Only 6 copies in the shop pool (official); contested only if the pool is shared between players (unconfirmed)"
+   ],
+   "notes": "Deploying the golden also gives a Discover of shop tier +1 (official)."
+  },
+  {
+   "id": "golden-toastmaster",
+   "name": "Golden Toastmaster",
+   "category": "golden",
+   "rating": "S",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Toastmaster Thorim",
+     "role": "golden multiplier"
+    }
+   ],
+   "howItWorks": [
+    "Golden: \"Your Brews played from hand are played three times.\"",
+    "Every hand Brew = 3 Cheers on an uncapped sink."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Back row.",
+   "payoff": "6 hand Brews = 18 Cheers.",
+   "counters": [
+    "Tier 5 copies are hard to triple"
+   ],
+   "notes": "Taxmaster Gunnar's golden ('Sell: Discover a Golden Dwarf') can shortcut it (a Discover offers 3 choices, so not guaranteed). Golden Hammer (Relic_SK_10_3, 'Kickstart: Make a random ally Golden') is off-rotation in December, random, and fires in combat - do not plan on it."
+  },
+  {
+   "id": "golden-brew-mammy",
+   "name": "Golden Brew-Mammy",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Brew-Mammy Boima",
+     "role": "golden bank"
+    }
+   ],
+   "howItWorks": [
+    "Golden: \"Start Turn: Give me 24 Brews. End Turn: Transfer 2 of my Brews to the ally to my left for every Cheers triggered this turn.\""
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Smash on her left.",
+   "payoff": "Double bank and double echo (10 Cheers -> 20 Brews on Smash).",
+   "counters": [
+    "Only 6 copies in the shop pool (official); contested only if the pool is shared between players (unconfirmed)"
+   ],
+   "notes": "Pair with a golden or second Dromlim Smash on her left to soak the doubled echo."
+  },
+  {
+   "id": "golden-copperhammer",
+   "name": "Golden Copperhammer",
+   "category": "golden",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Gunnar Copperhammer",
+     "role": "golden Brews"
+    }
+   ],
+   "howItWorks": [
+    "Golden: \"Play and End Turn: Give 4 Brews to all your units.\""
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 9+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Early slot (before Smash/Brew-Mammy in End Turn order).",
+   "payoff": "4 Brews x 6 units per End Turn; 4 Cheers per uncapped unit.",
+   "counters": [
+    "Tier 5 copies are scarce: 6 copies of each unit in the shop pool (official); whether other players share that pool is unconfirmed"
+   ],
+   "notes": "Last-Call Gunnar / Gunnar versions give 1-2 Brews; only Copperhammer's golden reaches 4."
+  },
+  {
+   "id": "golden-tier1-discover",
+   "name": "Tier-1 Golden Springboard",
+   "category": "golden",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Resourceful Beverage Bearer",
+     "role": "early triple"
+    },
+    {
+     "type": "unit",
+     "name": "Shoplifting Gold Digger",
+     "role": "early triple"
+    },
+    {
+     "type": "unit",
+     "name": "Rock Bouncer",
+     "role": "early triple"
+    }
+   ],
+   "howItWorks": [
+    "Tier 1 Dwarves appear at every shop tier, so they are the easiest triples; deploying a golden gives a Discover of shop tier +1 (official).",
+    "Golden Resourceful Beverage Bearer: \"Play: Give allies a Brew and get 4 Brews.\" Golden Shoplifting Gold Digger: \"Play and Sell: Refresh the Shop with units of your Shop tier and steal one.\""
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 2-5",
+    "stage": "Group Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "An early Tier 3-4 Discover (Grifter/Vaultkeeper/Union) plus the golden's own value.",
+   "counters": [
+    "Only 6 copies of each unit in the shop pool (official)"
+   ],
+   "notes": "Grand Heist / Shoplifting steals help collect copies cheaply. Plain Rock Bouncer's goldenEffect is empty in the data (it is just a 4/2 body when golden) - triple it only for the Discover; Deflecting/Ruffled Rock Bouncer have real golden text ('+2 DMG')."
+  },
+  {
+   "id": "golden-penny-pinching",
+   "name": "Golden Penny-Pincher",
+   "category": "golden",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Penny-Pinching Grifter",
+     "role": "golden economy"
+    }
+   ],
+   "howItWorks": [
+    "Golden: \"Cheers: Gain 3 Coins. (2 left!)\" - 6 coins per turn for 2 Brews."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 5+",
+    "stage": "Group Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "+6 coins per turn = two extra units per turn.",
+   "counters": [
+    "Shares the slot with Grand Heist Grifter"
+   ],
+   "notes": "Best Tier-3 triple target for a pure economy start."
+  },
+  {
+   "id": "triggered-squire-play-echo",
+   "name": "Squire's Encore",
+   "category": "neutral",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Triggered Squire",
+     "role": "Play retrigger"
+    },
+    {
+     "type": "unit",
+     "name": "Brew-Pappy Thorim",
+     "role": "Play"
+    },
+    {
+     "type": "unit",
+     "name": "Gunnar Copperhammer",
+     "role": "Play"
+    }
+   ],
+   "howItWorks": [
+    "Triggered Squire (Neutral T3): \"Play: Choose a different ally to trigger its Play ability. (1 left!)\" (golden: twice).",
+    "Re-fire Brew-Pappy Thorim (+3/+3 per Brew this game, again) or Gunnar Copperhammer (2 Brews to all units, again), Best Brews Lee (+3 Brews), Inebriated Minstrel (4 Brews)."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "any turn after the Play Dwarf is down",
+    "stage": "Whole run"
+   },
+   "positioning": "n/a",
+   "payoff": "A second copy of your best Play effect for one shop card.",
+   "counters": [
+    "Neutral body doesn't benefit from 'Dwarf' effects"
+   ],
+   "notes": "Neutral glue for the Barmund (Dwarf) Direct and Hand engines."
+  },
+  {
+   "id": "shay-warden-taunt-barriers",
+   "name": "Warden's Wall",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Shay the Warden",
+     "role": "Barrier"
+    },
+    {
+     "type": "unit",
+     "name": "Grand Vaultkeeper",
+     "role": "Taunt"
+    },
+    {
+     "type": "unit",
+     "name": "Adventurous Attendant",
+     "role": "Taunt"
+    },
+    {
+     "type": "unit",
+     "name": "Guarded Rock Bouncer",
+     "role": "Barrier payoff"
+    }
+   ],
+   "howItWorks": [
+    "Shay the Warden: \"Taunt. Kickstart: Give Barrier to your units with Taunt.\"",
+    "Barmund's Taunt units (Vaultkeepers, Adventurous Attendant, Resident Minstrel's grant, Inebriated Minstrel's Taunt spell) all start combat Barriered; Guarded Rock Bouncer grows on each break."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "Taunt units front row; Shay itself has Taunt (9/2) - it will be hit, so Barrier it too.",
+   "payoff": "2-4 blocked hits per combat and +2-4/+2-4 permanent on Guarded.",
+   "counters": [
+    "Cleave/Overwhelm splash strips several Barriers"
+   ],
+   "notes": "Neutral glue for the Dwarf Taunt front line. Don't Barrier Hurt-Brew units if you want their Brews."
+  },
+  {
+   "id": "soldout-recruit-sell-loop",
+   "name": "Fencing Party",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Soldout Recruit",
+     "role": "sell payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Shoplifting Gold Digger",
+     "role": "sell"
+    },
+    {
+     "type": "relic",
+     "name": "Goldstem",
+     "role": "Brews",
+     "id": "Relic_33"
+    }
+   ],
+   "howItWorks": [
+    "Soldout Recruit (Neutral T2): \"Ongoing: When you sell a unit, give allies +1/+1.\"",
+    "Each Shoplifting sale: refresh + stolen unit + allies +1/+1 + 3 Brews (Goldstem)."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 3-6",
+    "stage": "Group Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "+1/+1 board-wide per sale on top of the economy.",
+   "counters": [
+    "Low late value"
+   ],
+   "notes": "Neutral glue for the Dwarf sell economy; Dutiful Recruit (\"Gain +2/+2 when you sell a unit\") is the self-buff version."
+  },
+  {
+   "id": "unity-unleashed-coins",
+   "name": "Union Dues",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Unity Unleashed",
+     "role": "coins"
+    },
+    {
+     "type": "unit",
+     "name": "Big-Spender Boima",
+     "role": "Brews from spending"
+    }
+   ],
+   "howItWorks": [
+    "Unity Unleashed (Neutral T4): \"Start Turn: Gain 3 Coins.\"",
+    "Spend them for Big-Spender's Brews (1 per 2 coins)."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6+",
+    "stage": "Group Stage -> Final Stage"
+   },
+   "positioning": "Back row (6/6 body).",
+   "payoff": "+3 coins and ~1-2 Brews per turn.",
+   "counters": [
+    "Costs a board slot"
+   ],
+   "notes": "Keeper of Unity (Rare: \"Start Turn: Gain 1 Coin\") is the budget version; both feed Princess Dahl."
+  },
+  {
+   "id": "castigating-noble-golden",
+   "name": "Noble Pour",
+   "category": "neutral",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Castigating Noble",
+     "role": "golden maker"
+    },
+    {
+     "type": "unit",
+     "name": "Grand Vaultkeeper",
+     "role": "T3 target"
+    },
+    {
+     "type": "unit",
+     "name": "Best Brews Lee",
+     "role": "T3 target"
+    }
+   ],
+   "howItWorks": [
+    "Castigating Noble: \"Play: Make a random Tier 1-3 ally Golden.\"",
+    "Keep only valuable Tier 1-3 Dwarves on board when you play it: golden Grand Vaultkeeper (\"Give 2 Brews to your units\"), golden Best Brews Lee (6 Brews), golden Penny-Pinching Grifter."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 4-7",
+    "stage": "Group Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "A free golden effect on a core Tier 1-3 piece.",
+   "counters": [
+    "Random among eligible allies"
+   ],
+   "notes": "Neutral glue for Dwarf goldens. Jabbing Noble's version is only 'until next turn'."
+  },
+  {
+   "id": "getova-banzai-combat-keep",
+   "name": "Getova's Toast",
+   "category": "neutral",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Getova the Mighty",
+     "role": "combat DMG"
+    },
+    {
+     "type": "unit",
+     "name": "Banzai Brews Lee",
+     "role": "keep combat stats"
+    }
+   ],
+   "howItWorks": [
+    "Getova the Mighty: \"Kickstart: Allies gain my DMG.\"",
+    "Banzai Brews Lee: \"Ongoing: Permanently keep the stats gained from ally units and Brews in combat.\" Getova is an ally unit, so Banzai keeps that DMG."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "Banzai permanently gains Getova's DMG every combat (more if the board-wide reading holds).",
+   "counters": [
+    "Unclear scope of Banzai"
+   ],
+   "notes": "Neutral glue for the Dwarf combat-Brew line."
+  },
+  {
+   "id": "prodigal-son-dwarf-upgrade",
+   "name": "Prodigal Promotion",
+   "category": "neutral",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Prodigal Son",
+     "role": "transform"
+    },
+    {
+     "type": "unit",
+     "name": "Fortunate Attendant",
+     "role": "play-a-Dwarf payoff"
+    }
+   ],
+   "howItWorks": [
+    "Prodigal Son: \"Play: Transform a unit into another of the same faction from 1 Tier higher and return it to your hand.\"",
+    "Turn a spent Dwarf into a higher-tier Dwarf and replay it - another 'play a Dwarf' trigger."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 3-6",
+    "stage": "Group Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "Tier upgrade + extra Dwarf play.",
+   "counters": [
+    "Random result"
+   ],
+   "notes": "Neutral glue for the Dwarf Parade engine."
+  },
+  {
+   "id": "gainers-union-refund-loop",
+   "name": "Gainer's Bottomless Glass",
+   "category": "pair",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Gainer's Union",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Self-Serving Alchemist",
+     "role": "Brew refund"
+    },
+    {
+     "type": "spell",
+     "name": "Brew",
+     "role": "resource"
+    }
+   ],
+   "howItWorks": [
+    "Gainer's Union: \"Ongoing: Give your units +3/+3 when you play a Brew from hand.\" It pays on every hand play, immediately, with no cap.",
+    "Self-Serving Alchemist: \"Cheers: Get a Brew. (4 left!)\" - each Brew played on it puts a new Brew in hand, 4 times per turn.",
+    "Play 1 Brew on the Alchemist -> Cheers -> get a Brew -> play it on the Alchemist again ... after the 4th refund you still hold one Brew; play it on any unit. That is 5 Brews played from hand from 1 starting Brew."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6-8 (both Tier 4)",
+    "stage": "Late Group Stage -> Final Stage"
+   },
+   "positioning": "Recruit-Phase engine; both are Ongoing/Cheers cards, so keep them in the back row (slots 4-6) behind live front units (rules.json community: slot 1 shields 4, 2 shields 5, 3 shields 6).",
+   "payoff": "1 Brew -> 5 hand plays -> +15/+15 to every unit per turn (+5/+5 raw on the Alchemist). Every further hand Brew adds +3/+3 to all.",
+   "counters": [
+    "Gainer's Union is the SAME slot as Cheerer's Union and Union Benefactor - you pick one Union",
+    "Tempo before Tier 4"
+   ],
+   "notes": "Golden Gainer's Union is +6/+6 per hand Brew; golden Self-Serving gets 2 Brews per Cheers (each Cheers nets +1 Brew). Compared with Cheerer's Union (+5/+5 per Cheers, 4 Cheers from the same Brew = +20/+20) Gainer's is weaker per Brew but also pays for Brews played on non-Cheers units. Toastmaster Thorim's repeat may or may not count as a second 'play from hand' - not stated."
+  },
+  {
+   "id": "guy-dunyen-benevolent-protector",
+   "name": "Free Round Every Morning",
+   "category": "hero",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "hero",
+     "name": "Guy Dunyen",
+     "role": "hero"
+    },
+    {
+     "type": "unit",
+     "name": "Benevolent Protector",
+     "role": "Sell + Start Turn fuel"
+    },
+    {
+     "type": "unit",
+     "name": "Cheerer's Union",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Guy Dunyen: \"Start Turn: Trigger a Sell ability. If there's none, get a Coin spell.\"",
+    "Benevolent Protector: \"Start Turn: Fill your hands with Brews. Sell: Give your units a Brew.\" With Guy, its Sell fires every Start Turn while it stays on the board: every unit gets a Brew, which fires the Cheers of every Cheers unit (official: Brews given to allies with Cheers trigger it).",
+    "Its own Start Turn still fills the hand with Brews for the Recruit Phase; Cheerer's Union pays +5/+5 to all for each Cheers from both sources."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "turns 6+ (Benevolent Protector is Tier 4)",
+    "stage": "Late Group Stage -> Final Stage"
+   },
+   "positioning": "Benevolent Protector (3/10) can sit front-row; it never has to be sold. Keep it as your ONLY Sell unit on board - Guy's text does not say which Sell ability it picks if there are several.",
+   "payoff": "Every Start Turn: 1 Brew on each of your 6 units (= one Cheers per Cheers unit, e.g. 3-4 Cheers -> +15/+15 to +20/+20 to all with Cheerer's Union) plus a full hand of Brews.",
+   "counters": [
+    "Extra Sell units on board (Whirling Gunnar, Taxmaster Gunnar, Shoplifting Gold Digger) make the trigger target uncertain"
+   ],
+   "notes": "Golden Benevolent Protector's Sell gives 2 Brews to every unit. The order of the two Start Turn effects (Guy's and the Protector's) is not documented; either order works because the Sell Brews go on units, not into the hand. Equip Guy Dunyen in one of the 5 hero slots for the Open Tab plan."
+  }
+ ],
+ "economy": {
+  "summary": "Barmund converts Brews (free cards) into coins and free units through capped economy Cheers (Grifter and Strongarm slots), and recycles units through Sell cards (Shoplifting Gold Digger, Goldstem). With 3 starting coins, +1 per turn, 3-coin units and 1-coin refreshes (official), one Penny-Pinching Grifter Cheers (+3) or one Grand Heist steal (3 units) is worth a whole turn's income early.",
+  "loop": [
+   "Turns 1-2: buy Tier-1 Brew makers (Beverage Bearer line) and Shoplifting/Recurring Gold Digger; sell Shoplifting copies for refresh + steal.",
+   "Pick Mithril Mead at the T2 upgrade; at T2 add Strongarm Flexer/Strongarm (Cheers refresh) and Inebriated Minstrel.",
+   "Rush T3 (turn 3-4): Grand Heist Grifter or Penny-Pinching Grifter; take Goldstem as the T3 relic.",
+   "Each turn: Brew on Strongarm (refresh to Dwarves) -> Brew on Grand Heist (steal all) -> keep upgrades, sell the rest (+1 coin, +3 Brews each with Goldstem) -> spend down to 0 (Big-Spender Brews, Runic Protector Brews).",
+   "Convert the surplus into tempo upgrades to T4 (Cheerer's Union / Benevolent Protector) and T5 (Toastmaster, Brew-Mammy, Copperhammer)."
+  ],
+  "bestCoinCards": [
+   "Grand Heist Grifter",
+   "Penny-Pinching Grifter",
+   "All-In Grifter",
+   "Shoplifting Gold Digger",
+   "Strongarm Flexer",
+   "Recurring Gold Digger",
+   "Burly Strongarm",
+   "Big-Spender Boima",
+   "Runic Protector",
+   "Unity Unleashed"
+  ],
+  "refreshTips": [
+   "Fire Strongarm/Strongarm Flexer's free refresh BEFORE paying for any refresh, and before Grand Heist steals.",
+   "Recurring Gold Digger discounts on both Play and Sell - play it, then sell it later for a second discount.",
+   "Sylveig Thornbriar's 3 free shop-tier refreshes after each upgrade are the best moment to dig the key Tier 4/5 slot pieces.",
+   "Keep hand space: stolen units, Discovers and Brews all go to a 6-card hand and overflow is destroyed.",
+   "Free refreshes still count for Brewstorm Protector and Plotting Gold Digger ('after (3) Refreshes').",
+   "In Clan War prep runs / Gauntlet only (dealer spells are not drawn in standard runs), the Dec week-1 coin spells Unyielding Helmet ('Start Turn: Gain Coins equal to your Shop Tier'), Hodler's Fallacy ('Get (1) Coin. This increases each turn, up to a max of 5') and Frost Purse (+1 Coin per unit sold, +2 per unit sacrificed, up to 12) add income."
+  ],
+  "upgradeTiming": "Upgrade to T2 on turn 2-3 (Mithril Mead), push T3 by turn 4 at the latest - the Grifter economy and Grand Vaultkeeper/Best Brews Lee live there. Stabilise the Group Stage at T3-T4 with Taunt walls and Cheerer's Union, then spend Grifter/Heist surplus to reach T5 early in the Final Stage for Toastmaster Thorim / Brew-Mammy Boima / Gunnar Copperhammer. The upgrade cost drops by 1 each turn you don't upgrade (official), so a turn of economy before a jump is not wasted."
+ },
+ "goldenPriorities": [
+  {
+   "name": "Cheerer's Union",
+   "why": "Golden: \"When you trigger a Cheers ability, give your units +10/+10.\" Doubles every Cheers engine."
+  },
+  {
+   "name": "Toastmaster Thorim",
+   "why": "Golden: \"Your Brews played from hand are played three times.\" +50% Cheers and hand-count value."
+  },
+  {
+   "name": "Gunnar Copperhammer",
+   "why": "Golden: \"Play and End Turn: Give 4 Brews to all your units.\" 4 Cheers per uncapped unit each End Turn."
+  },
+  {
+   "name": "Brew-Mammy Boima",
+   "why": "Golden: \"Start Turn: Give me 24 Brews. End Turn: Transfer 2 of my Brews ... for every Cheers triggered this turn.\""
+  },
+  {
+   "name": "Grand Vaultkeeper",
+   "why": "Golden: \"Taunt. End Turn: Give 2 Brews to your units.\""
+  },
+  {
+   "name": "Taxmaster Gunnar",
+   "why": "Golden: \"Sell: Discover a Golden Dwarf then fill your hand with Brews.\" With Guy Dunyen that is a golden Dwarf every turn."
+  },
+  {
+   "name": "Penny-Pinching Grifter",
+   "why": "Golden: \"Cheers: Gain 3 Coins. (2 left!)\" - 6 coins per turn."
+  },
+  {
+   "name": "Shoplifting Gold Digger",
+   "why": "Golden: \"Play and Sell: Refresh the Shop with units of your Shop tier and steal one.\" Two shop-tier steals."
+  },
+  {
+   "name": "AWOL Warcrier",
+   "why": "Golden: \"Cheers: Give 2 Dwarf allies Overwhelm and +15 DMG until next turn.\" Double damage handout per Cheers."
+  },
+  {
+   "name": "Dromlim Smash",
+   "why": "Golden: \"Cheers: Give allies +6/+6. End Turn: Gain +10/+10 for each Cheers triggered this turn.\""
+  },
+  {
+   "name": "Resourceful Beverage Bearer",
+   "why": "Golden: \"Play: Give allies a Brew and get 4 Brews.\" Easy Tier-1 triple that also gives an early T+1 Discover."
+  }
+ ],
+ "gamePlans": [
+  {
+   "name": "Open Tab (Hand Brews into Cheers)",
+   "opener": "T1: Beverage Bearer / Rock Bouncer / Shoplifting-style Gold Digger; T2 (Mithril Mead): Inebriated Minstrel, Strongarm Flexer, Adventurous Attendant as a Taunt Hurt-Brew body. Spend early Brews on economy Cheers (Strongarm refresh, Grifter at T3).",
+   "midgame": "T3 (Goldstem): Grand Heist Grifter + Best Brews Lee + Grand Vaultkeeper. T4 (Strongarm's Anvil): Cheerer's Union first, then Benevolent Protector, Self-Serving Alchemist, AWOL Warcrier. From here pour every hand Brew into Ruffled Rock Bouncer / AWOL (uncapped) for +5/+5 board-wide per Cheers.",
+   "endgame": "T5 (Skab's Shield): Toastmaster Thorim doubles every hand Brew; Dromlim Smash as second uncapped sink; Gunnar Copperhammer for End Turn Brews. Aim for golden Cheerer's Union. Layout: front Grand Vaultkeeper (slot 1, Skab's Shield Barrier), AWOL Warcrier, Dromlim Smash; back Benevolent Protector (behind Vaultkeeper), Cheerer's Union, Toastmaster Thorim.",
+   "keyPieces": [
+    "Benevolent Protector",
+    "Toastmaster Thorim",
+    "Cheerer's Union",
+    "Ruffled Rock Bouncer",
+    "AWOL Warcrier",
+    "Self-Serving Alchemist",
+    "Dromlim Smash",
+    "Grand Heist Grifter"
+   ],
+   "heroes": [
+    "Sylveig Thornbriar",
+    "Guy Dunyen",
+    "Sylvestre",
+    "Wartime Recruiter",
+    "Tolund"
+   ],
+   "relics": [
+    "Mithril Mead#Relic_SK_10_1",
+    "Goldstem",
+    "Strongarm's Anvil",
+    "Skab's Shield"
+   ],
+   "loadout": [
+    {
+     "card": "Ruffled Rock Bouncer",
+     "budget": "Rock Bouncer",
+     "why": "Uncapped Tier-1 Cheers sink (+1 DMG per Brew)"
+    },
+    {
+     "card": "Shoplifting Gold Digger",
+     "budget": "Recurring Gold Digger",
+     "why": "Sell: refresh + steal; Goldstem sell fuel"
+    },
+    {
+     "card": "Well-Tipped Beverage Bearer",
+     "budget": "Beverage Bearer",
+     "why": "Play: fill your hand with Brews"
+    },
+    {
+     "card": "Strongarm Flexer",
+     "budget": "Strongarm",
+     "why": "Cheers: free Dwarf refresh before the Heist"
+    },
+    {
+     "card": "Prime Aleheart Forge",
+     "budget": "Aleheart Two-Forge",
+     "why": "Stacking Brew value"
+    },
+    {
+     "card": "Inebriated Minstrel",
+     "budget": "Resident Minstrel",
+     "why": "4 Brews + Taunt spell"
+    },
+    {
+     "card": "Adventurous Attendant",
+     "budget": "Attendant",
+     "why": "Taunt + Hurt Brews to hand"
+    },
+    {
+     "card": "Best Brews Lee",
+     "budget": "Vintage Brews Lee",
+     "why": "3 hand Brews on Play and every Start Turn"
+    },
+    {
+     "card": "Jackpot Accountant",
+     "budget": "Tycoon Accountant",
+     "why": "Cheers refunds a Brew (2/turn)"
+    },
+    {
+     "card": "Grand Vaultkeeper",
+     "budget": "Benevolent Vaultkeeper",
+     "why": "Taunt + End Turn Brew to every unit"
+    },
+    {
+     "card": "Grand Heist Grifter",
+     "budget": "All-In Grifter",
+     "why": "Steal the whole shop each turn"
+    },
+    {
+     "card": "AWOL Warcrier",
+     "budget": "Fearless Warcrier",
+     "why": "Uncapped Cheers: +15 DMG & Overwhelm"
+    },
+    {
+     "card": "Cheerer's Union",
+     "budget": "Rolling Union",
+     "why": "+5/+5 to all per Cheers"
+    },
+    {
+     "card": "Benevolent Protector",
+     "budget": "Runic Protector",
+     "why": "Start Turn: fill hand with Brews"
+    },
+    {
+     "card": "Self-Serving Alchemist",
+     "budget": "Crazed Alchemist",
+     "why": "Brew refund loop (4/turn)"
+    },
+    {
+     "card": "Dromlim Smash",
+     "budget": "Show-off Dromlim",
+     "why": "Uncapped Cheers: allies +3/+3"
+    },
+    {
+     "card": "Big-Spender Boima",
+     "budget": "Swirling Boima",
+     "why": "Spending -> Brews"
+    },
+    {
+     "card": "Toastmaster Thorim",
+     "budget": "Locked-In Thorim",
+     "why": "Hand Brews played twice"
+    },
+    {
+     "card": "Skab Copperhide",
+     "budget": "Line-Breaker Skab",
+     "why": "Barrier + 6-use Cheers outlet"
+    },
+    {
+     "card": "Gunnar Copperhammer",
+     "budget": "Last-Call Gunnar",
+     "why": "Play/End Turn Brews to all"
+    }
+   ]
+  },
+  {
+   "name": "Brew-Mammy Round (End Turn Cheers)",
+   "opener": "T1-T2: Resourceful Beverage Bearer, Heaving Rock Bouncer, Fortunate Attendant, Prime Aleheart Forge early (it stacks every End Turn). Mithril Mead at T2.",
+   "midgame": "T3: Grand Vaultkeeper in slot 1 (Taunt + End Turn Brews), Tapmaster Brews Lee, Penny-Pinching Grifter for coins, Executive Accountant. T4: Cheerer's Union, Volatile Alchemist, AWOL Warcrier, Brewful Protector behind the Vaultkeeper.",
+   "endgame": "T5: Gunnar Copperhammer, Dromlim Smash and Brew-Mammy Boima; play Brew-Pappy Thorim (its '+3/+3 this game' Brew value stays after it leaves the board) and Tapmaster Brews Lee as Play effects, then sell them for board space. Final board (End Turn order 1-6, official): front Grand Vaultkeeper (1, Taunt + End Turn Brew to all), Gunnar Copperhammer (2), AWOL Warcrier (3); back Cheerer's Union (4), Dromlim Smash (5), Brew-Mammy Boima (6) - Smash sits directly LEFT of Brew-Mammy in the same row so her End Turn echo lands on it, and Smash's own End Turn count (slot 5) already includes the Vaultkeeper/Copperhammer Cheers. Every End Turn rains 3 Brews (5 on Copperhammer's Play turn) on each unit.",
+   "keyPieces": [
+    "Grand Vaultkeeper",
+    "Gunnar Copperhammer",
+    "Brew-Mammy Boima",
+    "Dromlim Smash",
+    "Cheerer's Union",
+    "Volatile Alchemist",
+    "Tapmaster Brews Lee",
+    "Brew-Pappy Thorim"
+   ],
+   "heroes": [
+    "Sylvestre",
+    "Sylveig Thornbriar",
+    "Princess Dahl",
+    "Scrollkeeper Bagarn",
+    "Tolund"
+   ],
+   "relics": [
+    "Mithril Mead#Relic_SK_10_1",
+    "Goldstem",
+    "Strongarm's Anvil",
+    "Skab's Shield"
+   ],
+   "loadout": [
+    {
+     "card": "Heaving Rock Bouncer",
+     "budget": "Deflecting Rock Bouncer",
+     "why": "Barrier for a Dwarf on Kickstart and Cheers"
+    },
+    {
+     "card": "Recurring Gold Digger",
+     "budget": "Lucky Gold Digger",
+     "why": "Cheap refreshes"
+    },
+    {
+     "card": "Resourceful Beverage Bearer",
+     "budget": "Self-Serving Beverage Bearer",
+     "why": "Brew to every ally on Play"
+    },
+    {
+     "card": "Recruiting Strongarm",
+     "budget": "Strongarm",
+     "why": "Dwarf-only refresh"
+    },
+    {
+     "card": "Prime Aleheart Forge",
+     "budget": "Aleheart Shrine",
+     "why": "+2 DMG per Brew every End Turn"
+    },
+    {
+     "card": "Inebriated Minstrel",
+     "budget": "Minstrel",
+     "why": "4 Brews on Smash"
+    },
+    {
+     "card": "Fortunate Attendant",
+     "budget": "Attendant",
+     "why": "Each Dwarf played: 2 Dwarves a Brew"
+    },
+    {
+     "card": "Tapmaster Brews Lee",
+     "budget": "Malt Brews Lee",
+     "why": "Dump Brew-Mammy's bank"
+    },
+    {
+     "card": "Executive Accountant",
+     "budget": "Tycoon Accountant",
+     "why": "3 Cheers + keywords per turn"
+    },
+    {
+     "card": "Grand Vaultkeeper",
+     "budget": "Lounging Vaultkeeper",
+     "why": "Taunt + End Turn Brew to all"
+    },
+    {
+     "card": "Penny-Pinching Grifter",
+     "budget": "Gifted Grifter",
+     "why": "+3 coins per turn"
+    },
+    {
+     "card": "AWOL Warcrier",
+     "budget": "Fearless Warcrier",
+     "why": "End Turn Brews -> +15 DMG grants"
+    },
+    {
+     "card": "Cheerer's Union",
+     "budget": "Union",
+     "why": "+5/+5 to all per Cheers"
+    },
+    {
+     "card": "Brewful Protector",
+     "budget": "Protector",
+     "why": "Absorbs hits behind the tank, Hurt Brews"
+    },
+    {
+     "card": "Volatile Alchemist",
+     "budget": "Crazed Alchemist",
+     "why": "Cheers chain"
+    },
+    {
+     "card": "Dromlim Smash",
+     "budget": "Show-off Dromlim",
+     "why": "Echo receiver, uncapped"
+    },
+    {
+     "card": "Brew-Mammy Boima",
+     "budget": "Boima",
+     "why": "12 Brews per turn + echo"
+    },
+    {
+     "card": "Brew-Pappy Thorim",
+     "budget": "Locked-In Thorim",
+     "why": "+3/+3 per Brew, Dwarves 2 Brews"
+    },
+    {
+     "card": "Skab Copperhide",
+     "budget": "Skab",
+     "why": "Barrier outlet for extra Cheers"
+    },
+    {
+     "card": "Gunnar Copperhammer",
+     "budget": "Gunnar",
+     "why": "2 Brews to all each End Turn"
+    }
+   ]
+  },
+  {
+   "name": "Kickstart Keg (combat Brews)",
+   "opener": "T1-T2: Guarded Rock Bouncer, Adventurous Attendant, Resourceful Beverage Bearer; take Mithril Mead (Kickstart Splash-Brew) at T2.",
+   "midgame": "T3: Crossover Vaultkeeper in your carry row, Banzai Brews Lee, Executive Accountant, Drifting Grifter. T4: Cheerer's Union (combat Cheers count too), Cannonball Protector, Volatile Alchemist, AWOL Warcrier.",
+   "endgame": "T5: Barrel-Beat Thorim (low slot), Pint-Pilfered Gunnar (after it), Splashguard Skab in the carry row, Tab Patron Dromlim front, Shield-Surfer Boima. Front: Tab Patron (1), AWOL (2), Splashguard (3); back: Barrel-Beat (4), Pint-Pilfered (5), Cheerer's Union (6).",
+   "keyPieces": [
+    "Barrel-Beat Thorim",
+    "Pint-Pilfered Gunnar",
+    "Splashguard Skab",
+    "Tab Patron Dromlim",
+    "Crossover Vaultkeeper",
+    "Banzai Brews Lee",
+    "Cheerer's Union"
+   ],
+   "heroes": [
+    "Sylveig Thornbriar",
+    "Soren Grimbraid",
+    "Tobias the Blessed",
+    "Sylvestre",
+    "Ricky Bellboa"
+   ],
+   "relics": [
+    "Mithril Mead#Relic_SK_10_1",
+    "Goldstem",
+    "Strongarm's Anvil",
+    "Skab's Shield"
+   ],
+   "loadout": [
+    {
+     "card": "Guarded Rock Bouncer",
+     "budget": "Deflecting Rock Bouncer",
+     "why": "Permanent +1/+1 per Barrier broken"
+    },
+    {
+     "card": "Recurring Gold Digger",
+     "budget": "Lucky Gold Digger",
+     "why": "Refresh economy"
+    },
+    {
+     "card": "Resourceful Beverage Bearer",
+     "budget": "Beverage Bearer",
+     "why": "Brews to all"
+    },
+    {
+     "card": "Strongarm Flexer",
+     "budget": "Strongarm",
+     "why": "Dig Dwarves"
+    },
+    {
+     "card": "Aleheart Shrine",
+     "budget": "Aleheart Forge",
+     "why": "+2/+1 per Brew this game"
+    },
+    {
+     "card": "Inebriated Minstrel",
+     "budget": "Resident Minstrel",
+     "why": "4 Brews + Taunt"
+    },
+    {
+     "card": "Adventurous Attendant",
+     "budget": "Clumsy Attendant",
+     "why": "Taunt, Hurt Brews"
+    },
+    {
+     "card": "Banzai Brews Lee",
+     "why": "Keeps combat stats from allies and Brews"
+    },
+    {
+     "card": "Executive Accountant",
+     "budget": "Underhill Accountant",
+     "why": "Random keywords incl. Multistrike"
+    },
+    {
+     "card": "Crossover Vaultkeeper",
+     "budget": "Vaultkeeper",
+     "why": "Uncapped row +4/+4 Cheers, also in combat"
+    },
+    {
+     "card": "Drifting Grifter",
+     "budget": "Gifted Grifter",
+     "why": "Attack: Brews give extra stats this fight"
+    },
+    {
+     "card": "AWOL Warcrier",
+     "budget": "Fearless Warcrier",
+     "why": "Overwhelm + DMG on Cheers"
+    },
+    {
+     "card": "Cheerer's Union",
+     "budget": "Rolling Union",
+     "why": "Pays combat Cheers too"
+    },
+    {
+     "card": "Cannonball Protector",
+     "budget": "Runic Protector",
+     "why": "Attack: 2 Splash-Brews to Dwarves"
+    },
+    {
+     "card": "Volatile Alchemist",
+     "budget": "Crazed Alchemist",
+     "why": "Cheers chain"
+    },
+    {
+     "card": "Tab Patron Dromlim",
+     "budget": "Show-off Dromlim",
+     "why": "Attack: 5 Brews + keyword permanently"
+    },
+    {
+     "card": "Shield-Surfer Boima",
+     "budget": "Boima",
+     "why": "Hurt: 2 Splash-Brews to allies"
+    },
+    {
+     "card": "Barrel-Beat Thorim",
+     "budget": "Thorim",
+     "why": "Kickstart: Brews +8/+8"
+    },
+    {
+     "card": "Splashguard Skab",
+     "budget": "Line-Breaker Skab",
+     "why": "Cheers in combat = immediate attacks"
+    },
+    {
+     "card": "Pint-Pilfered Gunnar",
+     "budget": "Last-Call Gunnar",
+     "why": "Kickstart: 2 Splash-Brews to all"
+    }
+   ]
+  },
+  {
+   "name": "Grand Heist Tempo (economy into Union Benefactor)",
+   "opener": "T1: Shoplifting Gold Digger loop, Beverage Bearer, Rock Bouncer. T2: Strongarm Flexer + Inebriated Minstrel; Mithril Mead.",
+   "midgame": "T3 (Goldstem): Grand Heist Grifter - every turn Flexer refresh -> Heist steal -> fence extras for coins + 3 Brews each. Best Brews Lee and Jackpot Accountant for hand Brews. T4: Union Benefactor + Self-Serving Alchemist turn each Brew into several hand plays.",
+   "endgame": "T5: Toastmaster Thorim, Dromlim Stoutheart as the carry, Taxmaster Gunnar (with Guy Dunyen: Discover + full hand every Start Turn), Big-Spender Boima.",
+   "keyPieces": [
+    "Grand Heist Grifter",
+    "Strongarm Flexer",
+    "Shoplifting Gold Digger",
+    "Union Benefactor",
+    "Self-Serving Alchemist",
+    "Toastmaster Thorim",
+    "Taxmaster Gunnar",
+    "Dromlim Stoutheart"
+   ],
+   "heroes": [
+    "Guy Dunyen",
+    "Sylveig Thornbriar",
+    "Tolund",
+    "Wartime Recruiter",
+    "Princess Dahl"
+   ],
+   "relics": [
+    "Mithril Mead#Relic_SK_10_1",
+    "Goldstem",
+    "Strongarm's Anvil",
+    "Skab's Shield"
+   ],
+   "loadout": [
+    {
+     "card": "Rock Bouncer",
+     "why": "Common uncapped sink / Barrier"
+    },
+    {
+     "card": "Shoplifting Gold Digger",
+     "budget": "Gold Digger",
+     "why": "Sell loop"
+    },
+    {
+     "card": "Beverage Bearer",
+     "why": "Cheap 2 Brews"
+    },
+    {
+     "card": "Strongarm Flexer",
+     "budget": "Recruiting Strongarm",
+     "why": "Refresh into Dwarves before the Heist"
+    },
+    {
+     "card": "Aleheart Brew-Spiker",
+     "budget": "Aleheart Shrine",
+     "why": "Play and Sell: +2/+1 per Brew"
+    },
+    {
+     "card": "Inebriated Minstrel",
+     "budget": "Resident Minstrel",
+     "why": "Early economy Cheers fuel"
+    },
+    {
+     "card": "Adventurous Attendant",
+     "budget": "Attendant",
+     "why": "Taunt + Hurt Brews"
+    },
+    {
+     "card": "Best Brews Lee",
+     "budget": "Vintage Brews Lee",
+     "why": "3 hand Brews per turn"
+    },
+    {
+     "card": "Jackpot Accountant",
+     "budget": "Underhill Accountant",
+     "why": "Brew refunds"
+    },
+    {
+     "card": "Benevolent Vaultkeeper",
+     "budget": "Vaultkeeper",
+     "why": "Taunt + Brews to its row"
+    },
+    {
+     "card": "Grand Heist Grifter",
+     "budget": "Grifter",
+     "why": "Steal all"
+    },
+    {
+     "card": "Fearless Warcrier",
+     "budget": "Warcrier",
+     "why": "Uncapped Overwhelm grants"
+    },
+    {
+     "card": "Union Benefactor",
+     "budget": "Gainer's Union",
+     "why": "+4/+8 per hand Brew"
+    },
+    {
+     "card": "Runic Protector",
+     "budget": "Protector",
+     "why": "0-coin Brews after spending sprees"
+    },
+    {
+     "card": "Self-Serving Alchemist",
+     "budget": "Alchemist",
+     "why": "Hand-Brew refund loop"
+    },
+    {
+     "card": "Dromlim Stoutheart",
+     "budget": "Coin-Counter Dromlim",
+     "why": "+8/+8 per hand Brew"
+    },
+    {
+     "card": "Big-Spender Boima",
+     "budget": "Swirling Boima",
+     "why": "Spending -> Brews"
+    },
+    {
+     "card": "Toastmaster Thorim",
+     "budget": "Instructor Thorim",
+     "why": "Doubles hand Brews"
+    },
+    {
+     "card": "Skab the Unbreakable",
+     "budget": "Skab",
+     "why": "Barrier + keyword Cheers"
+    },
+    {
+     "card": "Taxmaster Gunnar",
+     "budget": "Last-Call Gunnar",
+     "why": "Sell (or Guy Dunyen): Discover + full hand"
+    }
+   ]
+  }
+ ]
+}
