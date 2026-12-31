@@ -181,6 +181,34 @@ def check_combos(route):
             if fam in fams:
                 errs.append(f"{w} loadout: {n!r} and {fams[fam]!r} are versions of the same unit slot ({fam}) — pick one")
             fams[fam] = n
+        errs += check_board(gp, route, w)
+    return errs
+
+
+def check_board(gp, route, w):
+    """Final board: six seats, each a real card from the loadout (or a neutral) or an `open` note, one per unit slot."""
+    board = gp.get("board")
+    if not board:
+        return [f"{w}: missing final board"]
+    errs = [] if len(board) == 6 else [f"{w} board: {len(board)} seats, expected 6"]
+    loadout = {p.get("card") if isinstance(p, dict) else p for p in gp.get("loadout", [])}
+    fams = {}
+    for seat in board:
+        n = seat.get("card")
+        if not n:
+            if not seat.get("open"):
+                errs.append(f"{w} board: a seat has neither 'card' nor 'open'")
+            continue
+        us = [u for u in unit_by_name.get(n, []) if u.get("dealer") in (route, NEUTRAL) and u.get("inPool")]
+        if not us:
+            errs.append(f"{w} board: {n!r} is not a {route} or neutral card in the current pool")
+            continue
+        if us[0].get("dealer") == route and n not in loadout:
+            errs.append(f"{w} board: {n!r} is not in this plan's loadout")
+        fam = us[0].get("family")
+        if fam in fams:
+            errs.append(f"{w} board: {n!r} and {fams[fam]!r} are versions of the same unit slot ({fam})")
+        fams[fam] = n
     return errs
 
 
