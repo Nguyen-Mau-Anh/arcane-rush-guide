@@ -65,7 +65,7 @@ From the Overhaul FAQ:
 - Drop rates are listed in each pack's PACK INFO popup.
 - On the official wiki, Featured Units have a 50% chance to appear when you pull from that pack.
 
-Event packs bundle new cards for a few Dealers each. The current one is **Jingle Bell Brawl**, with 22 Aztec and Gnome cards for [[dealer:xochi]] and [[dealer:mimi]]. See the Packs page.
+Event packs bundle new cards for a few Dealers each. The current one is **Jingle Bell Brawl**, with 32 cards: 22 for [[dealer:xochi]] and [[dealer:mimi]] on 1 December, then 10 for [[dealer:gorm]], [[dealer:elyra]] and [[dealer:jingle_jack]] on 18 December. See the Packs page.
 
 A free-to-play rule of thumb that follows from the lineup rules: upgrades to [[dealer:jingle_jack]]'s cards pay off in every run, while an upgrade for one faction Dealer only shows up in about 43% of runs.
 

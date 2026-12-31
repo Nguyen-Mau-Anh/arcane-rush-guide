@@ -4,9 +4,9 @@ summary: How Elyra's Arcanists turn Focus Spells into board-wide stats, which of
 order: 14
 ---
 
-[[dealer:elyra]] is the Arcanist dealer (shop id `SK_17`). She is the second dealer added after the overhaul: all 100 Arcanist cards are timestamped 2026-11-01, the start of Season 8, "The Arcanists".
+[[dealer:elyra]] is the Arcanist dealer (shop id `SK_17`). She is the second dealer added after the overhaul: her first 100 Arcanist cards are timestamped 2026-11-01, the start of Season 8, "The Arcanists", and 3 more followed on 2026-12-18.
 
-Her loadout has the standard 20 slots (3 at Tier 1, 4 each at Tiers 2–4, 5 at Tier 5) with 100 collectible cards. She also has 31 heroes, all with ids `Commander_SK_17_*`, and 35 **Focus Spells**: one for each card with Focus.
+Her loadout has the standard 20 slots (3 at Tier 1, 4 each at Tiers 2–4, 5 at Tier 5) with 103 collectible cards. She also has 31 heroes, all with ids `Commander_SK_17_*`, and 35 **Focus Spells**: one for each card with Focus.
 
 > **One card per slot, and the rarity order is mostly reversed.** You equip one card per slot (official FAQ: "20 units, each with 5+ unique cards"). In most of Elyra's slots, version 1 is a Legendary and the last version the lowest rarity, the opposite of older dealers. The Talos and Zephyr slots run the other way (Rare first, Legendaries last). [[unit:Spellweaver Beatrix]] and [[unit:Radiant Beatrix]] share the Beatrix slot, so you can't run both.
 
@@ -33,7 +33,7 @@ Arcanists are a spell engine.
 | Keyword | Official text | Elyra use |
 |---|---|---|
 | [[kw:Focus]] | Get my Focus Spell with Fading when you play me and at the start of each turn. | The engine. Seven slots carry Focus: Scribe, Herbalist, Magister, Spellwhip, Conjurer, Talos and Zephyr. |
-| [[kw:Channel (X)]] | When you cast X Focus, Keyword or Coin spells, do something. | Used by the Potioneers, Ramping Auraweaver, most Spires, the Strixes, the Beatrix Ongoing cards and the Zephyrs. |
+| [[kw:Channel (X)]] | When you cast X Focus, Keyword or Coin spells, do something. | Used by the Potioneers, Ramping Auraweaver, most Spires, the Strixes, [[unit:Midnight-Spark Astrolabe]], [[unit:Jingle-Globe Astrolabe]], the Beatrix Ongoing cards and the Zephyrs. |
 | [[kw:Fading]] | This unit is automatically discarded if it is in your hand at the end of your turn. | Applies to Focus Spells. Unused spells are lost at End Turn. |
 | [[kw:Piercing]] | When attacking, this unit deals its damage to enemies in its target's column. | One attack hits the front unit and the one behind it. On Strix, Talos and Lightweaver Ambrose. |
 | [[kw:Mend]] | If this unit's HP is below half, remove its negative status effects, then restore its HP to full and remove Mend. | One full heal. From [[unit:Monolithic Talos]], [[unit:Tempestuous Strix]] and the [[relic:Rune Pouch]] relic. |
@@ -77,6 +77,7 @@ Stats are the slot's base DMG/HP, doubled when golden. "Comm." is the arcanerush
 | [[unit:Unbreakable Trio]] | 4/2 | B | Selling a unit gives a random Focus Spell (3 uses). |
 | [[unit:Ascending Spellwhip]] | 4/1 | B | Focus: a chosen Arcanist absorbs the strongest unit in the Shop. |
 | [[unit:Muffled Auraweaver]] | 4/3 | B | Kickstart: a random ally gets +5/+5 per Focus Spell cast this game. |
+| [[unit:Starlight-Hour Timebender]] | 5/4 | C | Hurt: get a Focus Spell you don't already hold, with no use limit. New on 18 Dec 2026. It has to take damage and shares Warped Timebender's slot, so Warped stays the pick. |
 
 ### Tier 4 (4 slots)
 
@@ -85,6 +86,7 @@ Stats are the slot's base DMG/HP, doubled when golden. "Comm." is the arcanerush
 | [[unit:Harmonic Astrolabe]] | 7/7 | S | End Turn: your units get +10/+10, repeated for each **unique** Focus Spell cast this turn. The faction's best Tier 4. |
 | [[unit:Core-Crystal Astrolabe]] | 7/7 | A | Each Focus Spell you cast on a unit also gives it +10/+10 permanently. |
 | [[unit:Cosmic Astrolabe]] | 7/7 | A | Start Turn: it and the ally to its left get +6/+12 per Focus Spell you cast last turn. |
+| [[unit:Midnight-Spark Astrolabe]] | 7/7 | B | End Turn: for each unique Focus Spell cast this turn, an ally gets +2/+2 and a random keyword until next turn. Channel(2) improves the stats by +2/+2 everywhere. New on 18 Dec 2026. It buffs one ally per spell, while Harmonic buffs the whole board, so Harmonic stays the default. [[unit:Jingle-Globe Astrolabe]] is the Epic version without keywords. |
 | [[unit:Transcendent Spire]] | 3/7 | A | Focus Spells you get at Start Turn are cast immediately on Arcanist allies **in its row**. Free casts that don't need your attention. |
 | [[unit:Moonlit Strix]] | 6/9 | A | Piercing. Channel(1): +12/+6 permanently. |
 | [[unit:Tempestuous Strix]] | 6/9 | A | Has +8/+16 per Focus Spell cast this game. Channel(1) gives it Revive, Mend or Taunt until next turn. |
@@ -270,7 +272,7 @@ The board has two rows: slots 1–3 in front, 4–6 behind. Columns pair slots 1
 
 ## Common mistakes
 
-- **Equipping by rarity alone.** Every Elyra slot has 2–3 Legendaries with different roles. Card Quick Equip picks the rarest card and, among equals, keeps whatever is already equipped. Choose Harmonic, Core-Crystal or Cosmic Astrolabe, and Spellweaver, Radiant or Supreme Beatrix, by line.
+- **Equipping by rarity alone.** Elyra's slots have several Legendaries each with different roles. Card Quick Equip picks the rarest card and, among equals, keeps whatever is already equipped. Choose Harmonic, Core-Crystal or Cosmic Astrolabe, and Spellweaver, Radiant or Supreme Beatrix, by line.
 - **Casting the scaler first.** Starbound Zephyr and Harmonic Astrolabe count casts this turn. Cast the small spells first.
 - **Duplicating the same Focus unit.** Harmonic Astrolabe and Archmagus Fizzlewick count **unique** spells.
 - **Letting spells fade.** Every uncast Focus Spell is lost at End Turn, along with its Channel and counter value.

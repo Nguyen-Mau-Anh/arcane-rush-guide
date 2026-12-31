@@ -117,7 +117,10 @@
     "Mask of Skadi",
     "Expeditioner's Helmet",
     "Frost Crest",
-    "Ice Crown"
+    "Ice Crown",
+    "Festive-Feast Winter Winds",
+    "Frost-Breeze Winter Winds",
+    "Snow-Day Testudo"
    ],
    "notes": "Survive is 'When you survive an attack (either you attack an enemy or an enemy attacks you)'. Gorm is the only dealer with Survive units. Survive can also be FORCED without any attack. Volley Yeti Huckster's 'Kickstart and Attack: Trigger all Survive abilities of your units' and Knee Slide Yeti Huckster's 'Death: Trigger all Survive abilities of your units' fire every Survive at once, Cold as Ice Queen's 'Survive: Trigger a different ally's Survive ability' chains one more, and Tucked Yeti Chonker's Kickstart triggers one ally's Survive. Bicycle Kick Yeti Chonker does it only 'in combat'. Barrier (Cold as Ice Queen, Rhino Ravager, Riderless Rhino, Frosty Testudo, Ascendant Ice Queen) and Berserk ('Your damage is reduced before your HP') keep units alive, so they survive more often. Superfan Mama Yeti, Mask of Skadi and Expeditioner's Helmet count 'Survive abilities triggered', so forced triggers count. Yeti Drum Solo, Concert Yeti Drummer, Showman Yeti Drummer, Frost Crest and Ice Crown say 'Survives damage' / 'survive damage', which most likely needs a real hit, so forced triggers may not count for them. Two more natural-Survive enablers: Protective Yeti Chonker ('When a Nord ally is about to take damage from an enemy unit, Frostbite the enemy. (2 left!)') zeroes the attacker's DMG just before the hit, and Bus Parker Tetsudo ('When a Nord would take damage, I take it instead') makes every other Nord come through attacks unhurt while it lives. Bus Parker also blocks Hurt on your Nords and the Berserk drain that Icebreaker wants. Safeguard and Triggered Demise are dealer spells, drawn only in Clan War prep runs and Gauntlet (not in standard runs)."
   },
@@ -1378,7 +1381,7 @@
    "counters": [
     "It drains your own attackers, so it is bad next to real damage dealers"
    ],
-   "notes": "The Winter Winds slot is Gorm's weakest. This is its most synergistic use. Vuvuzela Winter Winds (Survive: 'Double my DMG') is the Survive-line alternative."
+   "notes": "The Winter Winds slot is Gorm's weakest. This is its most synergistic use. Festive-Feast Winter Winds (18 Dec 2026) is the Survive-line alternative."
   },
   {
    "id": "giant-jurgen-free-frost",
@@ -3046,7 +3049,7 @@
     "'Different allies with Survive' doesn't say how many, so on a board full of Survive units Vuvuzela may not get the gift",
     "The doubling isn't permanent and has 1 use (2 golden)"
    ],
-   "notes": "Golden Soccer Mom gives 'double my DMG'. Vuvuzela is the Survive-plan pick for the weak Winter Winds slot."
+   "notes": "Golden Soccer Mom gives 'double my DMG'. Festive-Feast Winter Winds is now the Survive-plan pick for this slot; equip Vuvuzela only for this combo."
   },
   {
    "id": "stormer-refreeze-warcry",
@@ -3196,6 +3199,73 @@
     "A 2/3 body dies fast"
    ],
    "notes": "Neutral (Jingle Jack) unit for Gorm's Hurt/Yeti axis (Nord faction). Golden Frozen Chonker pings twice."
+  },
+  {
+   "id": "volley-festive-feast",
+   "name": "Volley + Festive-Feast: snowballing Survives",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Volley Yeti Huckster",
+     "role": "fires every Survive"
+    },
+    {
+     "type": "unit",
+     "name": "Festive-Feast Winter Winds",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Cold as Ice Queen",
+     "role": "extra Survive"
+    }
+   ],
+   "howItWorks": [
+    "Volley Yeti Huckster's 'Kickstart and Attack: Trigger all Survive abilities of your units' fires every Survive on the board, Festive-Feast's included.",
+    "Each Festive-Feast Survive gives your units +1 DMG permanently for every Survive triggered this turn, so later triggers in the same fight pay more than the first.",
+    "Festive-Feast's own Kickstart then gives your units HP equal to half their DMG."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "stage": "Late game"
+   },
+   "payoff": "Permanent board-wide DMG that grows with every Survive in the fight.",
+   "positioning": "Put Volley in a lower slot than Festive-Feast. Volley's forced Survives raise DMG first, so the HP bonus is worked out from the higher number.",
+   "counters": [
+    "Effects that kill Volley before it attacks"
+   ],
+   "notes": "New card (18 Dec 2026). Our reading of the text: the order in which Volley fires the Survives isn't published, so the first payout can be smaller than the full count."
+  },
+  {
+   "id": "festive-feast-sparkling-yeti",
+   "name": "Festive-Feast + Sparkling Yeti: HP into damage",
+   "category": "pair",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Festive-Feast Winter Winds",
+     "role": "raises HP"
+    },
+    {
+     "type": "unit",
+     "name": "Sparkling Yeti on the Rock",
+     "role": "turns HP into DMG"
+    }
+   ],
+   "howItWorks": [
+    "Festive-Feast's Kickstart gives your units HP equal to half their DMG.",
+    "Sparkling Yeti: 'The first time a unit with Berserk attacks, deal DMG to an enemy equal to its HP.' Higher HP means a bigger hit.",
+    "Sparkling Yeti's Survive gives an ally Berserk until next turn."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "stage": "Late game"
+   },
+   "payoff": "Extra damage on top of a Berserk attack.",
+   "notes": "New cards (18 Dec 2026). The text doesn't say whether this works once per combat or once per Berserk unit. If it is once per unit, rate it higher. Sparkling Yeti takes the slot of Rampaging and Vengeful Yeti on the Rocks."
   }
  ],
  "economy": {
@@ -3540,8 +3610,9 @@
      "why": "Kickstart forced Survive."
     },
     {
-     "card": "Vuvuzela Winter Winds",
-     "why": "Survive body: 'Double my DMG' once."
+     "card": "Festive-Feast Winter Winds",
+     "budget": "Frost-Breeze Winter Winds",
+     "why": "Each Survive pays +1 DMG to your units permanently per Survive this turn."
     },
     {
      "card": "Glacial Gains: Permafrost",

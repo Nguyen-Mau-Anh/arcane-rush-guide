@@ -7,7 +7,7 @@ order: 12
 > **As of Season 9 (December 2026; started 1 Dec 2026, rotation `Relic_Seasonal_Dec`).**
 > Everything on this page is **community-derived opinion**, not official data. Gear Games publishes no tier lists.
 > - **Hero tiers (S–D):** from the community tool [arcanerushed.app](https://arcanerushed.app), which says players who own each hero vote on its tier every season. Its data is labelled Season 9.
-> - **Card grades (S–D):** the same tool's internal grades. They cover every shop card up to the 1 Dec 2026 release, but the arcanerushbook catalogue the tool maps from reports a **1 Oct 2026** sync (arcanerushbook v2.11.10), so some later balance changes may be missing.
+> - **Card grades (S–D):** the same tool's internal grades. They cover every shop card up to the 18 Dec 2026 release, but the arcanerushbook catalogue the tool maps from reports a **1 Oct 2026** sync (arcanerushbook v2.11.10), so some later balance changes may be missing.
 > - **Dealer tiers:** our own reading of the two sources above plus creator commentary. The method is explained below.
 
 ## How we built the dealer tier list

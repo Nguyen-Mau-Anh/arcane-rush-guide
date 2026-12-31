@@ -8,7 +8,7 @@ order: 5
 
 ## Identity & how this faction wins
 
-[[dealer:gorm]] is the Nord dealer (unit ids `SK_8_*`). All 109 of his cards are race Nord, and 46 of them also carry the official **Yeti** label, which a handful of Yeti-only cards care about. Like every faction dealer he has 20 unit slots (3 at T1, 4 each at T2–T4, 5 at T5). You equip one card version per slot, so building Gorm means choosing which version of each slot shows up in your shop.
+[[dealer:gorm]] is the Nord dealer (unit ids `SK_8_*`). All 114 of his cards are race Nord, and 48 of them also carry the official **Yeti** label, which a handful of Yeti-only cards care about. Like every faction dealer he has 20 unit slots (3 at T1, 4 each at T2–T4, 5 at T5). You equip one card version per slot, so building Gorm means choosing which version of each slot shows up in your shop.
 
 Gorm has two mechanics that work together:
 
@@ -33,7 +33,7 @@ Community view: arcanerushed lists three play styles for Gorm: **Freeze**, **Yet
 
 ## Key units by tier
 
-Every version in a slot shares the slot's tier. All but two slots also share base stats: the base Mama Yeti is 9/5 while its other versions are 5/9, and Siphoning and Vengeful Yeti on the Rocks are 11/7 while the rest of that slot is 7/11. A golden card's base stats are double the normal card's. The tables below list the versions worth equipping in each slot, not all 109 cards.
+Every version in a slot shares the slot's tier. All but two slots also share base stats: the base Mama Yeti is 9/5 while its other versions are 5/9, and Siphoning and Vengeful Yeti on the Rocks are 11/7 while the rest of that slot is 7/11. A golden card's base stats are double the normal card's. The tables below list the versions worth equipping in each slot, not all 114 cards.
 
 ### Tier 1
 
@@ -57,7 +57,7 @@ Every version in a slot shares the slot's tier. All but two slots also share bas
 | Slot (stats) | Version(s) to equip | Community tier | Why it matters |
 |---|---|---|---|
 | Yeti Drummer (4/5) | [[unit:Yeti Drum Solo]] | B | Allies get +2/+2 whenever an ally Survives damage. |
-| Testudo (4/4) | [[unit:Rebounding Testudo]] or [[unit:Bus Parker Tetsudo]] | B | Rebounding: Taunt; its Death Frostbites the killer and makes it hit your strongest ally, setting up a Survive. Bus Parker redirects damage taken by Nords to itself and gives +2/+2 on Death. |
+| Testudo (4/4) | [[unit:Rebounding Testudo]] or [[unit:Bus Parker Tetsudo]] | B | Rebounding: Taunt; its Death Frostbites the killer and makes it hit your strongest ally, setting up a Survive. Bus Parker redirects damage taken by Nords to itself and gives +2/+2 on Death. [[unit:Snow-Day Testudo]] (18 Dec 2026, C) is a Survive option: Barrier, Berserk and Taunt, and each Survive gives a different ally Barrier, Berserk, Rage or Multistrike until next turn. |
 | Protector (3/5) | [[unit:Peerless Protector]] | A | Berserk; each Survive gives different allies +4/+4 permanently. |
 | Yeti Bros (2/6) | [[unit:Tiki-taka Yeti Bros]] or [[unit:Super Yeti Bros]] | A / B | Tiki-taka gives Nords in its row Berserk at Kickstart (all Nords when golden). Super is a Taunt Yeti whose Death passes its DMG on. |
 
@@ -74,11 +74,11 @@ Every version in a slot shares the slot's tier. All but two slots also share bas
 
 | Slot (stats) | Version(s) to equip | Community tier | Why it matters |
 |---|---|---|---|
-| Winter Winds (10/4) | [[unit:Winter's Calling]] or [[unit:Winter's Harbinger]] | B / C | Weaker slot. Calling steals the DMG of units in its row at Kickstart, so place it beside units you don't mind draining. |
+| Winter Winds (10/4) | [[unit:Winter's Calling]] or [[unit:Festive-Feast Winter Winds]] | B / C | Weaker slot. Festive-Feast (18 Dec 2026) is our pick for the Survive line: at Kickstart your units gain HP equal to half their DMG, and each time it Survives, your units get +1 DMG permanently for every Survive triggered this turn. [[unit:Frost-Breeze Winter Winds]] is the Epic version without the Kickstart. Calling steals the DMG of units in its row at Kickstart, so place it beside units you don't mind draining. |
 | Glacial Gains (4/6) | [[unit:Glacial Gains: Warcry]] | **S** | When a Nord attacks, your units get +3/+3 permanently per Frostbite applied this turn. The Freeze win condition. Permafrost and Touchline Tantrum (both A) instead give +DMG per Nord on Death. |
 | Hailwing (10/7) | [[unit:Hailwing Ascendant]] | B | Berserk; Survive gives +6 DMG permanently and Frostbites a fresh enemy. |
 | Mama Yeti (5/9; base version 9/5) | [[unit:Superfan Mama Yeti]] or [[unit:Charging Mama Yeti]] | A / A | Superfan gives its stats to every Survive ally at Kickstart and grows with every Survive this game. Charging absorbs your other Yetis on Play, then buffs Yetis everywhere +9/+9 per absorbed Yeti each End Turn. |
-| Yeti on the Rocks (Vengeful 11/7; base 7/11) | [[unit:Vengeful Yeti on the Rocks]] | A | Berserk + Rage; each ally Yeti death restores its DMG and adds +15 DMG permanently. The Yeti line's carry. |
+| Yeti on the Rocks (Vengeful 11/7; base 7/11) | [[unit:Vengeful Yeti on the Rocks]] | A | Berserk + Rage; each ally Yeti death restores its DMG and adds +15 DMG permanently. The Yeti line's carry. [[unit:Sparkling Yeti on the Rock]] (18 Dec 2026, C) is a burst option for boards full of Berserk units; [[unit:Cozy Yeti on the Rock]] is its weaker Epic version. |
 
 Golden tip: [[unit:Nurturing Mama Yeti]] has no golden effect text in the data, and neither does the base Rare [[unit:Cael]]. Spend your triples on the Rhinos, Huckster or Wolf Gang.
 
@@ -93,7 +93,7 @@ Golden tip: [[unit:Nurturing Mama Yeti]] has no golden effect text in the data, 
 ### 2. Survive chain
 
 - **Core:** [[unit:Volley Yeti Huckster]] + [[unit:Rhino Ravager]] + [[unit:Riderless Rhino]] + [[unit:Cold as Ice Queen]].
-- **Support:** [[unit:Peerless Protector]], [[unit:Superfan Mama Yeti]], [[unit:Reformed Yeti Clubber]], [[unit:Knee Slide Yeti Huckster]] (Death fires all Survives).
+- **Support:** [[unit:Peerless Protector]], [[unit:Superfan Mama Yeti]], [[unit:Reformed Yeti Clubber]], [[unit:Knee Slide Yeti Huckster]] (Death fires all Survives), [[unit:Festive-Feast Winter Winds]] (permanent DMG that grows with the number of Survives this turn).
 - **How it works:** Volley Huckster's Kickstart fires every Survive on your board at the start of combat, before the first attack. Ravager pays +6 DMG per Survive ally each time it fires, and Riderless Rhino grows each turn. You need only one of the two Rhinos in your loadout, since they share a slot. Pick **Ravager** for burst on a board full of Survive units, or **Riderless** for steady growth across long games. Berserk (Viking Crest, Hearthkeeper's Mark, Tiki-taka Yeti Bros) keeps these units alive so they keep surviving.
 
 ### 3. Yeti tribal
@@ -137,7 +137,7 @@ Earlier rotations also offered [[relic:Spoil of War]] (upgrades cost 3 less, T3)
 
 ## Spells
 
-Spells are not tied to a dealer, and dealer spells are not part of standard runs. The official wiki says: "Spells are used in both Clan War and Gauntlet. All players share a pool of 18 spells, which changes each season." The official Clan War guide adds: "You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total." The official rotation data has changed that pool weekly since June 2026. So the spell combos on the Combos page (badged "Clan War & Gauntlet only") are for Clan War prep runs and Gauntlet, and none of the standard-run game plans on this page depends on a dealer spell. The 18 spells in the **Dec 2026 week 1** pool include [[spell:Frost Purse]] and [[spell:Yule Express]]. The official wiki prints spell text only on the card images; our [Spells](/spells) page has all 167 dealer spells transcribed from that art (card-art transcription). Frost Purse, for example, reads "Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins." This guide doesn't rate individual spells because the pool changes every week.
+Spells are not tied to a dealer, and dealer spells are not part of standard runs. The official wiki says: "Spells are used in both Clan War and Gauntlet. All players share a pool of 18 spells, which changes each season." The official Clan War guide adds: "You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total." The official rotation data has changed that pool weekly since June 2026. So the spell combos on the Combos page (badged "Clan War & Gauntlet only") are for Clan War prep runs and Gauntlet, and none of the standard-run game plans on this page depends on a dealer spell. The 18 spells in the **Dec 2026 week 4** pool (to 1 January) include [[spell:Frost Purse]] and [[spell:Oaken Edge]]. The official wiki prints spell text only on the card images; our [Spells](/spells) page has all 167 dealer spells transcribed from that art (card-art transcription). Frost Purse, for example, reads "Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins." This guide doesn't rate individual spells because the pool changes every week.
 
 The in-run spell Gorm does generate comes from [[relic:Hearthkeeper's Mark]]. Spells take one of your 6 hand slots until you cast them, so cast it on the turn you get it.
 

@@ -1,16 +1,12 @@
 {
  "wikiReferenceTime": {
-  "unix": 1796144400,
-  "iso": "2026-12-01T17:00:00Z",
+  "unix": null,
+  "iso": null,
   "note": "The official wiki pins its clock to this value (bundle const R4) to decide which rotation is current."
  },
  "currentAtWikiReference": {
-  "spellRotations": [
-   "Spell_Seasonal_Dec_w1"
-  ],
-  "relicRotations": [
-   "Relic_Seasonal_Dec"
-  ]
+  "spellRotations": [],
+  "relicRotations": []
  },
  "months": [
   {
@@ -236,7 +232,10 @@
    "seasonNumber": 9,
    "relicRotation": "Relic_Seasonal_Dec",
    "spellRotations": [
-    "Spell_Seasonal_Dec_w1"
+    "Spell_Seasonal_Dec_w1",
+    "Spell_Seasonal_Dec_w2",
+    "Spell_Seasonal_Dec_w3",
+    "Spell_Seasonal_Dec_w4"
    ],
    "dealersWithRelics": [
     "barmund",
@@ -254,7 +253,7 @@
     "xochi"
    ],
    "start": "2026-12-01T00:00:00Z",
-   "end": "2027-01-01T00:00:00Z"
+   "end": "2027-01-01T02:00:00Z"
   }
  ],
  "relicRotations": [
@@ -2544,6 +2543,177 @@
     "RARE": 7,
     "EPIC": 7,
     "LEGENDARY": 4
+   }
+  },
+  {
+   "id": "Spell_Seasonal_Dec_w2",
+   "seasonNameKey": "text_spell_seasonal_dec",
+   "name": "December",
+   "month": "2026-12",
+   "week": 2,
+   "start": "2026-12-11T09:00:00Z",
+   "end": "2026-12-18T09:00:00Z",
+   "startUnix": 1796979600,
+   "endUnix": 1797584400,
+   "durationDays": 7.0,
+   "spellIds": [
+    "Dealer_Spell_3",
+    "Dealer_Spell_35",
+    "Dealer_Spell_36",
+    "Dealer_Spell_37",
+    "Dealer_Spell_38",
+    "Dealer_Spell_39",
+    "Dealer_Spell_S4_1",
+    "Dealer_Spell_S4_2",
+    "Dealer_Spell_S4_3",
+    "Dealer_Spell_S4_8",
+    "Dealer_Spell_S4_16",
+    "Dealer_Spell_S4_25",
+    "Dealer_Spell_S4_36",
+    "Dealer_Spell_S4_43",
+    "Dealer_Spell_S4_53",
+    "Dealer_Spell_S6_11",
+    "Dealer_Spell_S7_4",
+    "Dealer_Spell_S9_1"
+   ],
+   "spellWeights": {
+    "Dealer_Spell_3": 3,
+    "Dealer_Spell_35": 3,
+    "Dealer_Spell_36": 3,
+    "Dealer_Spell_37": 3,
+    "Dealer_Spell_38": 3,
+    "Dealer_Spell_39": 3,
+    "Dealer_Spell_S4_1": 3,
+    "Dealer_Spell_S4_2": 3,
+    "Dealer_Spell_S4_3": 3,
+    "Dealer_Spell_S4_8": 3,
+    "Dealer_Spell_S4_16": 3,
+    "Dealer_Spell_S4_25": 3,
+    "Dealer_Spell_S4_36": 3,
+    "Dealer_Spell_S4_43": 3,
+    "Dealer_Spell_S4_53": 3,
+    "Dealer_Spell_S6_11": 3,
+    "Dealer_Spell_S7_4": 3,
+    "Dealer_Spell_S9_1": 3
+   },
+   "rarityCounts": {
+    "RARE": 6,
+    "EPIC": 6,
+    "LEGENDARY": 6
+   }
+  },
+  {
+   "id": "Spell_Seasonal_Dec_w3",
+   "seasonNameKey": "text_spell_seasonal_dec",
+   "name": "December",
+   "month": "2026-12",
+   "week": 3,
+   "start": "2026-12-18T09:00:00Z",
+   "end": "2026-12-25T09:00:00Z",
+   "startUnix": 1797584400,
+   "endUnix": 1798189200,
+   "durationDays": 7.0,
+   "spellIds": [
+    "Dealer_Spell_3",
+    "Dealer_Spell_34",
+    "Dealer_Spell_35",
+    "Dealer_Spell_36",
+    "Dealer_Spell_37",
+    "Dealer_Spell_38",
+    "Dealer_Spell_39",
+    "Dealer_Spell_S4_1",
+    "Dealer_Spell_S4_3",
+    "Dealer_Spell_S4_8",
+    "Dealer_Spell_S4_25",
+    "Dealer_Spell_S4_36",
+    "Dealer_Spell_S4_43",
+    "Dealer_Spell_S4_53",
+    "Dealer_Spell_S4_64",
+    "Dealer_Spell_S6_11",
+    "Dealer_Spell_S7_4",
+    "Dealer_Spell_S9_5"
+   ],
+   "spellWeights": {
+    "Dealer_Spell_3": 3,
+    "Dealer_Spell_34": 3,
+    "Dealer_Spell_35": 3,
+    "Dealer_Spell_36": 3,
+    "Dealer_Spell_37": 3,
+    "Dealer_Spell_38": 3,
+    "Dealer_Spell_39": 3,
+    "Dealer_Spell_S4_1": 3,
+    "Dealer_Spell_S4_3": 3,
+    "Dealer_Spell_S4_8": 3,
+    "Dealer_Spell_S4_25": 3,
+    "Dealer_Spell_S4_36": 3,
+    "Dealer_Spell_S4_43": 3,
+    "Dealer_Spell_S4_53": 3,
+    "Dealer_Spell_S4_64": 3,
+    "Dealer_Spell_S6_11": 3,
+    "Dealer_Spell_S7_4": 3,
+    "Dealer_Spell_S9_5": 3
+   },
+   "rarityCounts": {
+    "RARE": 5,
+    "EPIC": 6,
+    "LEGENDARY": 7
+   }
+  },
+  {
+   "id": "Spell_Seasonal_Dec_w4",
+   "seasonNameKey": "text_spell_seasonal_dec",
+   "name": "December",
+   "month": "2026-12",
+   "week": 4,
+   "start": "2026-12-25T09:00:00Z",
+   "end": "2027-01-01T02:00:00Z",
+   "startUnix": 1798189200,
+   "endUnix": 1798768800,
+   "durationDays": 6.71,
+   "spellIds": [
+    "Dealer_Spell_3",
+    "Dealer_Spell_11",
+    "Dealer_Spell_34",
+    "Dealer_Spell_35",
+    "Dealer_Spell_36",
+    "Dealer_Spell_37",
+    "Dealer_Spell_38",
+    "Dealer_Spell_S4_1",
+    "Dealer_Spell_S4_3",
+    "Dealer_Spell_S4_8",
+    "Dealer_Spell_S4_25",
+    "Dealer_Spell_S4_43",
+    "Dealer_Spell_S4_64",
+    "Dealer_Spell_S6_9",
+    "Dealer_Spell_S6_11",
+    "Dealer_Spell_S6_15",
+    "Dealer_Spell_S7_4",
+    "Dealer_Spell_S9_5"
+   ],
+   "spellWeights": {
+    "Dealer_Spell_3": 3,
+    "Dealer_Spell_11": 3,
+    "Dealer_Spell_34": 3,
+    "Dealer_Spell_35": 3,
+    "Dealer_Spell_36": 3,
+    "Dealer_Spell_37": 3,
+    "Dealer_Spell_38": 3,
+    "Dealer_Spell_S4_1": 3,
+    "Dealer_Spell_S4_3": 3,
+    "Dealer_Spell_S4_8": 3,
+    "Dealer_Spell_S4_25": 3,
+    "Dealer_Spell_S4_43": 3,
+    "Dealer_Spell_S4_64": 3,
+    "Dealer_Spell_S6_9": 3,
+    "Dealer_Spell_S6_11": 3,
+    "Dealer_Spell_S6_15": 3,
+    "Dealer_Spell_S7_4": 3,
+    "Dealer_Spell_S9_5": 3
+   },
+   "rarityCounts": {
+    "RARE": 4,
+    "EPIC": 5,
+    "LEGENDARY": 9
    }
   }
  ],

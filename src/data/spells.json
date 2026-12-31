@@ -58,7 +58,10 @@
    "Spell_Seasonal_May",
    "Spell_Seasonal_June_w3",
    "Spell_Seasonal_June_w4",
-   "Spell_Seasonal_Dec_w1"
+   "Spell_Seasonal_Dec_w1",
+   "Spell_Seasonal_Dec_w2",
+   "Spell_Seasonal_Dec_w3",
+   "Spell_Seasonal_Dec_w4"
   ],
   "months": [
    "2026-05",
@@ -66,7 +69,7 @@
    "2026-12"
   ],
   "firstSeen": "2026-05-01T12:00:00Z",
-  "lastSeen": "2026-12-11T09:00:00Z"
+  "lastSeen": "2027-01-01T02:00:00Z"
  },
  {
   "id": "Dealer_Spell_4",
@@ -208,14 +211,16 @@
    "Spell_Seasonal_Aug_w4",
    "Spell_Seasonal_Sep_w2",
    "Spell_Seasonal_Sep_w3",
-   "Spell_Seasonal_Sep_w4"
+   "Spell_Seasonal_Sep_w4",
+   "Spell_Seasonal_Dec_w4"
   ],
   "months": [
    "2026-08",
-   "2026-09"
+   "2026-09",
+   "2026-12"
   ],
   "firstSeen": "2026-08-07T09:00:00Z",
-  "lastSeen": "2026-10-01T02:00:00Z"
+  "lastSeen": "2027-01-01T02:00:00Z"
  },
  {
   "id": "Dealer_Spell_12",
@@ -610,10 +615,15 @@
   "text": "The first (3) units you summon each combat gain +3/+3 everywhere.",
   "textSource": "card-art transcription",
   "image": "/img/items/Card_Dealer_Spell_34.webp",
-  "rotations": [],
-  "months": [],
-  "firstSeen": null,
-  "lastSeen": null
+  "rotations": [
+   "Spell_Seasonal_Dec_w3",
+   "Spell_Seasonal_Dec_w4"
+  ],
+  "months": [
+   "2026-12"
+  ],
+  "firstSeen": "2026-12-18T09:00:00Z",
+  "lastSeen": "2027-01-01T02:00:00Z"
  },
  {
   "id": "Dealer_Spell_35",
@@ -623,10 +633,16 @@
   "text": "Give an ally: \"Ongoing: My Start Turn and Ritual abilities trigger an extra time the first time they're used each turn.\"",
   "textSource": "card-art transcription",
   "image": "/img/items/Card_Dealer_Spell_35.webp",
-  "rotations": [],
-  "months": [],
-  "firstSeen": null,
-  "lastSeen": null
+  "rotations": [
+   "Spell_Seasonal_Dec_w2",
+   "Spell_Seasonal_Dec_w3",
+   "Spell_Seasonal_Dec_w4"
+  ],
+  "months": [
+   "2026-12"
+  ],
+  "firstSeen": "2026-12-11T09:00:00Z",
+  "lastSeen": "2027-01-01T02:00:00Z"
  },
  {
   "id": "Dealer_Spell_36",
@@ -636,10 +652,16 @@
   "text": "Your first refresh each round has at least (1) unit of your most common faction in it.",
   "textSource": "card-art transcription",
   "image": "/img/items/Card_Dealer_Spell_36.webp",
-  "rotations": [],
-  "months": [],
-  "firstSeen": null,
-  "lastSeen": null
+  "rotations": [
+   "Spell_Seasonal_Dec_w2",
+   "Spell_Seasonal_Dec_w3",
+   "Spell_Seasonal_Dec_w4"
+  ],
+  "months": [
+   "2026-12"
+  ],
+  "firstSeen": "2026-12-11T09:00:00Z",
+  "lastSeen": "2027-01-01T02:00:00Z"
  },
  {
   "id": "Dealer_Spell_37",
@@ -650,13 +672,16 @@
   "textSource": "card-art transcription",
   "image": "/img/items/Card_Dealer_Spell_37.webp",
   "rotations": [
-   "Spell_Seasonal_Dec_w1"
+   "Spell_Seasonal_Dec_w1",
+   "Spell_Seasonal_Dec_w2",
+   "Spell_Seasonal_Dec_w3",
+   "Spell_Seasonal_Dec_w4"
   ],
   "months": [
    "2026-12"
   ],
   "firstSeen": "2026-12-01T02:00:00Z",
-  "lastSeen": "2026-12-11T09:00:00Z"
+  "lastSeen": "2027-01-01T02:00:00Z"
  },
  {
   "id": "Dealer_Spell_38",
@@ -667,13 +692,16 @@
   "textSource": "card-art transcription",
   "image": "/img/items/Card_Dealer_Spell_38.webp",
   "rotations": [
-   "Spell_Seasonal_Dec_w1"
+   "Spell_Seasonal_Dec_w1",
+   "Spell_Seasonal_Dec_w2",
+   "Spell_Seasonal_Dec_w3",
+   "Spell_Seasonal_Dec_w4"
   ],
   "months": [
    "2026-12"
   ],
   "firstSeen": "2026-12-01T02:00:00Z",
-  "lastSeen": "2026-12-11T09:00:00Z"
+  "lastSeen": "2027-01-01T02:00:00Z"
  },
  {
   "id": "Dealer_Spell_39",
@@ -684,13 +712,15 @@
   "textSource": "card-art transcription",
   "image": "/img/items/Card_Dealer_Spell_39.webp",
   "rotations": [
-   "Spell_Seasonal_Dec_w1"
+   "Spell_Seasonal_Dec_w1",
+   "Spell_Seasonal_Dec_w2",
+   "Spell_Seasonal_Dec_w3"
   ],
   "months": [
    "2026-12"
   ],
   "firstSeen": "2026-12-01T02:00:00Z",
-  "lastSeen": "2026-12-11T09:00:00Z"
+  "lastSeen": "2026-12-25T09:00:00Z"
  },
  {
   "id": "Dealer_Spell_S4_1",
@@ -708,7 +738,10 @@
    "Spell_Seasonal_Oct_w4",
    "Spell_Seasonal_Nov_w1",
    "Spell_Seasonal_Nov_w2",
-   "Spell_Seasonal_Dec_w1"
+   "Spell_Seasonal_Dec_w1",
+   "Spell_Seasonal_Dec_w2",
+   "Spell_Seasonal_Dec_w3",
+   "Spell_Seasonal_Dec_w4"
   ],
   "months": [
    "2026-06",
@@ -717,7 +750,7 @@
    "2026-12"
   ],
   "firstSeen": "2026-06-01T00:00:00Z",
-  "lastSeen": "2026-12-11T09:00:00Z"
+  "lastSeen": "2027-01-01T02:00:00Z"
  },
  {
   "id": "Dealer_Spell_S4_2",
@@ -734,7 +767,8 @@
    "Spell_Seasonal_July_w1",
    "Spell_Seasonal_July_w2",
    "Spell_Seasonal_July_w3",
-   "Spell_Seasonal_Dec_w1"
+   "Spell_Seasonal_Dec_w1",
+   "Spell_Seasonal_Dec_w2"
   ],
   "months": [
    "2026-04",
@@ -743,7 +777,7 @@
    "2026-12"
   ],
   "firstSeen": "2026-03-28T00:00:00Z",
-  "lastSeen": "2026-12-11T09:00:00Z"
+  "lastSeen": "2026-12-18T09:00:00Z"
  },
  {
   "id": "Dealer_Spell_S4_3",
@@ -766,7 +800,10 @@
    "Spell_Seasonal_Nov_w2",
    "Spell_Seasonal_Nov_w3",
    "Spell_Seasonal_Nov_w4",
-   "Spell_Seasonal_Dec_w1"
+   "Spell_Seasonal_Dec_w1",
+   "Spell_Seasonal_Dec_w2",
+   "Spell_Seasonal_Dec_w3",
+   "Spell_Seasonal_Dec_w4"
   ],
   "months": [
    "2026-05",
@@ -776,7 +813,7 @@
    "2026-12"
   ],
   "firstSeen": "2026-05-01T12:00:00Z",
-  "lastSeen": "2026-12-11T09:00:00Z"
+  "lastSeen": "2027-01-01T02:00:00Z"
  },
  {
   "id": "Dealer_Spell_S4_4",
@@ -864,7 +901,10 @@
    "Spell_Seasonal_Oct_w2",
    "Spell_Seasonal_Oct_w3",
    "Spell_Seasonal_Oct_w4",
-   "Spell_Seasonal_Dec_w1"
+   "Spell_Seasonal_Dec_w1",
+   "Spell_Seasonal_Dec_w2",
+   "Spell_Seasonal_Dec_w3",
+   "Spell_Seasonal_Dec_w4"
   ],
   "months": [
    "2026-07",
@@ -873,7 +913,7 @@
    "2026-12"
   ],
   "firstSeen": "2026-07-01T09:00:00Z",
-  "lastSeen": "2026-12-11T09:00:00Z"
+  "lastSeen": "2027-01-01T02:00:00Z"
  },
  {
   "id": "Dealer_Spell_S4_9",
@@ -1019,7 +1059,8 @@
    "Spell_Seasonal_Nov_w1",
    "Spell_Seasonal_Nov_w2",
    "Spell_Seasonal_Nov_w3",
-   "Spell_Seasonal_Dec_w1"
+   "Spell_Seasonal_Dec_w1",
+   "Spell_Seasonal_Dec_w2"
   ],
   "months": [
    "2026-04",
@@ -1030,7 +1071,7 @@
    "2026-12"
   ],
   "firstSeen": "2026-03-28T00:00:00Z",
-  "lastSeen": "2026-12-11T09:00:00Z"
+  "lastSeen": "2026-12-18T09:00:00Z"
  },
  {
   "id": "Dealer_Spell_S4_17",
@@ -1170,7 +1211,10 @@
   "rotations": [
    "Spell_Seasonal_May",
    "Spell_Seasonal_Sep_w1",
-   "Spell_Seasonal_Dec_w1"
+   "Spell_Seasonal_Dec_w1",
+   "Spell_Seasonal_Dec_w2",
+   "Spell_Seasonal_Dec_w3",
+   "Spell_Seasonal_Dec_w4"
   ],
   "months": [
    "2026-05",
@@ -1178,7 +1222,7 @@
    "2026-12"
   ],
   "firstSeen": "2026-05-01T12:00:00Z",
-  "lastSeen": "2026-12-11T09:00:00Z"
+  "lastSeen": "2027-01-01T02:00:00Z"
  },
  {
   "id": "Dealer_Spell_S4_26",
@@ -1402,7 +1446,9 @@
    "Spell_Seasonal_Sep_w2",
    "Spell_Seasonal_Sep_w3",
    "Spell_Seasonal_Sep_w4",
-   "Spell_Seasonal_Dec_w1"
+   "Spell_Seasonal_Dec_w1",
+   "Spell_Seasonal_Dec_w2",
+   "Spell_Seasonal_Dec_w3"
   ],
   "months": [
    "2026-04",
@@ -1412,7 +1458,7 @@
    "2026-12"
   ],
   "firstSeen": "2026-03-28T00:00:00Z",
-  "lastSeen": "2026-12-11T09:00:00Z"
+  "lastSeen": "2026-12-25T09:00:00Z"
  },
  {
   "id": "Dealer_Spell_S4_37",
@@ -1553,7 +1599,10 @@
    "Spell_Seasonal_Oct_w3",
    "Spell_Seasonal_Oct_w4",
    "Spell_Seasonal_Nov_w1",
-   "Spell_Seasonal_Dec_w1"
+   "Spell_Seasonal_Dec_w1",
+   "Spell_Seasonal_Dec_w2",
+   "Spell_Seasonal_Dec_w3",
+   "Spell_Seasonal_Dec_w4"
   ],
   "months": [
    "2026-04",
@@ -1565,7 +1614,7 @@
    "2026-12"
   ],
   "firstSeen": "2026-03-28T00:00:00Z",
-  "lastSeen": "2026-12-11T09:00:00Z"
+  "lastSeen": "2027-01-01T02:00:00Z"
  },
  {
   "id": "Dealer_Spell_S4_44",
@@ -1745,7 +1794,9 @@
    "Spell_Seasonal_Oct_w2",
    "Spell_Seasonal_Oct_w3",
    "Spell_Seasonal_Oct_w4",
-   "Spell_Seasonal_Dec_w1"
+   "Spell_Seasonal_Dec_w1",
+   "Spell_Seasonal_Dec_w2",
+   "Spell_Seasonal_Dec_w3"
   ],
   "months": [
    "2026-04",
@@ -1754,7 +1805,7 @@
    "2026-12"
   ],
   "firstSeen": "2026-03-28T00:00:00Z",
-  "lastSeen": "2026-12-11T09:00:00Z"
+  "lastSeen": "2026-12-25T09:00:00Z"
  },
  {
   "id": "Dealer_Spell_S4_54",
@@ -1961,14 +2012,17 @@
   "rotations": [
    "Spell_Seasonal_June_w3",
    "Spell_Seasonal_June_w4",
-   "Spell_Seasonal_Aug_w4"
+   "Spell_Seasonal_Aug_w4",
+   "Spell_Seasonal_Dec_w3",
+   "Spell_Seasonal_Dec_w4"
   ],
   "months": [
    "2026-06",
-   "2026-08"
+   "2026-08",
+   "2026-12"
   ],
   "firstSeen": "2026-06-19T09:00:00Z",
-  "lastSeen": "2026-09-01T02:00:00Z"
+  "lastSeen": "2027-01-01T02:00:00Z"
  },
  {
   "id": "Dealer_Spell_S4_65",
@@ -2323,17 +2377,19 @@
    "Spell_Seasonal_Aug_w2",
    "Spell_Seasonal_Aug_w3",
    "Spell_Seasonal_Sep_w4",
-   "Spell_Seasonal_Nov_w4"
+   "Spell_Seasonal_Nov_w4",
+   "Spell_Seasonal_Dec_w4"
   ],
   "months": [
    "2026-05",
    "2026-06",
    "2026-08",
    "2026-09",
-   "2026-11"
+   "2026-11",
+   "2026-12"
   ],
   "firstSeen": "2026-05-01T12:00:00Z",
-  "lastSeen": "2026-12-01T02:00:00Z"
+  "lastSeen": "2027-01-01T02:00:00Z"
  },
  {
   "id": "Dealer_Spell_S6_10",
@@ -2364,13 +2420,17 @@
   "textSource": "card-art transcription",
   "image": "/img/items/Card_Dealer_Spell_S6_11.webp",
   "rotations": [
-   "Spell_Seasonal_Oct_w1"
+   "Spell_Seasonal_Oct_w1",
+   "Spell_Seasonal_Dec_w2",
+   "Spell_Seasonal_Dec_w3",
+   "Spell_Seasonal_Dec_w4"
   ],
   "months": [
-   "2026-10"
+   "2026-10",
+   "2026-12"
   ],
   "firstSeen": "2026-10-01T02:00:00Z",
-  "lastSeen": "2026-10-09T09:00:00Z"
+  "lastSeen": "2027-01-01T02:00:00Z"
  },
  {
   "id": "Dealer_Spell_S6_12",
@@ -2434,13 +2494,15 @@
   "rotations": [
    "Spell_Seasonal_July_w2",
    "Spell_Seasonal_July_w3",
-   "Spell_Seasonal_July_w4"
+   "Spell_Seasonal_July_w4",
+   "Spell_Seasonal_Dec_w4"
   ],
   "months": [
-   "2026-07"
+   "2026-07",
+   "2026-12"
   ],
   "firstSeen": "2026-07-10T09:00:00Z",
-  "lastSeen": "2026-08-01T09:00:00Z"
+  "lastSeen": "2027-01-01T02:00:00Z"
  },
  {
   "id": "Dealer_Spell_S6_16",
@@ -2787,14 +2849,17 @@
   "rotations": [
    "Spell_Seasonal_July_w3",
    "Spell_Seasonal_July_w4",
-   "Spell_Seasonal_Dec_w1"
+   "Spell_Seasonal_Dec_w1",
+   "Spell_Seasonal_Dec_w2",
+   "Spell_Seasonal_Dec_w3",
+   "Spell_Seasonal_Dec_w4"
   ],
   "months": [
    "2026-07",
    "2026-12"
   ],
   "firstSeen": "2026-07-17T09:00:00Z",
-  "lastSeen": "2026-12-11T09:00:00Z"
+  "lastSeen": "2027-01-01T02:00:00Z"
  },
  {
   "id": "Dealer_Spell_S7_5",
@@ -2974,14 +3039,15 @@
    "Spell_Seasonal_July_w1",
    "Spell_Seasonal_July_w2",
    "Spell_Seasonal_July_w3",
-   "Spell_Seasonal_Dec_w1"
+   "Spell_Seasonal_Dec_w1",
+   "Spell_Seasonal_Dec_w2"
   ],
   "months": [
    "2026-07",
    "2026-12"
   ],
   "firstSeen": "2026-07-01T09:00:00Z",
-  "lastSeen": "2026-12-11T09:00:00Z"
+  "lastSeen": "2026-12-18T09:00:00Z"
  },
  {
   "id": "Dealer_Spell_S9_2",
@@ -3054,15 +3120,18 @@
    "Spell_Seasonal_July_w4",
    "Spell_Seasonal_Aug_w1",
    "Spell_Seasonal_Aug_w2",
-   "Spell_Seasonal_Nov_w4"
+   "Spell_Seasonal_Nov_w4",
+   "Spell_Seasonal_Dec_w3",
+   "Spell_Seasonal_Dec_w4"
   ],
   "months": [
    "2026-07",
    "2026-08",
-   "2026-11"
+   "2026-11",
+   "2026-12"
   ],
   "firstSeen": "2026-07-24T09:00:00Z",
-  "lastSeen": "2026-12-01T02:00:00Z"
+  "lastSeen": "2027-01-01T02:00:00Z"
  },
  {
   "id": "Dealer_Spell_S9_6",
@@ -3563,6 +3632,70 @@
   "goldenText": "Get 2 Tier 1-3 units."
  },
  {
+  "id": "SK_17_12_6_FS",
+  "name": "Captain Beatrix's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": null,
+  "textSource": null,
+  "image": null,
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_12_6",
+  "dealer": "elyra"
+ },
+ {
+  "id": "SK_17_12_7_FS",
+  "name": "Winger Beatrix's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": null,
+  "textSource": null,
+  "image": null,
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_12_7",
+  "dealer": "elyra"
+ },
+ {
+  "id": "SK_17_13_6_FS",
+  "name": "Goal-Horn Spire's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": null,
+  "textSource": null,
+  "image": null,
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_13_6",
+  "dealer": "elyra"
+ },
+ {
+  "id": "SK_17_13_7_FS",
+  "name": "Arena Spire's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": null,
+  "textSource": null,
+  "image": null,
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_13_7",
+  "dealer": "elyra"
+ },
+ {
   "id": "SK_17_14_1_FS",
   "name": "Relentless Spellwhip's Focus Spell",
   "category": "focus-spell",
@@ -3781,6 +3914,22 @@
   ],
   "imageGold": "/img/cards/SK_17_15_6_FS_Gold.webp",
   "goldenText": "Give a unit Piercing and \"Kickstart: Triple my DMG\" until next turn."
+ },
+ {
+  "id": "SK_17_15_7_FS",
+  "name": "Hype-Man Talos's Focus Spell",
+  "category": "focus-spell",
+  "rarity": null,
+  "text": null,
+  "textSource": null,
+  "image": null,
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedKeyword": "Focus",
+  "parentUnit": "SK_17_15_7",
+  "dealer": "elyra"
  },
  {
   "id": "SK_17_20_1_FS",
@@ -4043,6 +4192,20 @@
   "relatedRelic": "Relic_SK_9_4",
   "tier": 3,
   "race": "Neutral"
+ },
+ {
+  "id": "Spell_Relic_SK_17_5",
+  "name": "Iridescent Skates",
+  "category": "relic-spell",
+  "rarity": null,
+  "text": null,
+  "textSource": null,
+  "image": null,
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "relatedRelic": null
  },
  {
   "id": "Spell_Toggle_Link",

@@ -187,19 +187,19 @@ The official text says the shared 18-spell pool "changes each season", and a sea
 
 Both fit together. The Overhaul FAQ says: "Spells and Relics will rotate on a seasonal basis. We plan to experiment with the volume of this seasonal content and may even implement mid-season updates to keep the metagame evolving and fresh." The weekly rotations match those mid-season updates (our reading). So there is always one pool of 18 shared by all players, it is replaced every season, and since June it is also replaced about once a week within the season. Check the current week's pool before each Clan War or Gauntlet session.
 
-- **Rarity mix.** Every rotation is made of Rare, Epic and Legendary spells (most often 7/7/4: 15 of the 27 rotations; others range from 4/6/8 to 6/8/4), and every spell has the same draw weight.
+- **Rarity mix.** Every rotation is made of Rare, Epic and Legendary spells (most often 7/7/4: 15 of the 30 rotations; the latest is 4/5/9), and every spell has the same draw weight.
 - **No more owning spells.** Buying and upgrading spells was removed in the overhaul (Overhaul FAQ).
 - **Hand space.** Spells share your 6-card hand, so in a Prep Run keep room for your draws.
 
 ### This week's Dealer Spell pool (Clan War and Gauntlet)
 
-The current pool (rotation Spell_Seasonal_Dec_w1, 1–11 December 2026) is:
+The latest published pool (rotation Spell_Seasonal_Dec_w4, 25 December 2026 to 1 January 2027, 02:00 UTC) is below. The January pools aren't in the data yet; [Seasons](/seasons) lists every published rotation.
 
 | Rarity | Spells |
 |---|---|
-| Legendary | [[spell:Jingle-Go-Round]], [[spell:Shieldbasher's Tactics]], [[spell:Anvil of Fates]], [[spell:Unyielding Helmet]] |
-| Epic | [[spell:Staff of Devotion]], [[spell:Frost Purse]], [[spell:Yule Express]], [[spell:Safeguard]], [[spell:Cursed Heartstone]], [[spell:Tuck's Last Shot]], [[spell:Chieftain's Seat]] |
-| Rare | [[spell:Oaken Edge]], [[spell:Triggered Demise]], [[spell:Hodler's Fallacy]], [[spell:Conquest Hammer]], [[spell:Spyglass]], [[spell:Arcane Contract]], [[spell:Rebounding Trinket]] |
+| Legendary | [[spell:Jingle-Go-Round]], [[spell:Shieldbasher's Tactics]], [[spell:Yuletide Chime]], [[spell:Evergleam]], [[spell:Winter Trove]], [[spell:Twinned Tricorn]], [[spell:Golden Scarab]], [[spell:First Round Keg]], [[spell:Free Drink]] |
+| Epic | [[spell:Staff of Devotion]], [[spell:Thrashy Jacket]], [[spell:Frost Purse]], [[spell:Safeguard]], [[spell:Blasted Barrel]] |
+| Rare | [[spell:Oaken Edge]], [[spell:Triggered Demise]], [[spell:Conquest Hammer]], [[spell:Rebounding Trinket]] |
 
 The official wiki draws Dealer Spell effects only inside the card image. Each spell's page on this site shows that card art with a text transcription of it; if the two ever disagree, trust the card art.
 

@@ -12118,6 +12118,56 @@
   }
  },
  {
+  "id": "SK_3_4_6",
+  "name": "Secret-Santa Recruit",
+  "slug": "secret_santa_recruit",
+  "kind": "unit",
+  "family": "SK_3_4",
+  "version": 6,
+  "dealer": "jingle_jack",
+  "dealerName": "Jingle Jack",
+  "dealerSource": "id",
+  "race": "Neutral",
+  "tier": 2,
+  "rarity": "Legendary",
+  "attack": 2,
+  "health": 5,
+  "goldenAttack": 4,
+  "goldenHealth": 10,
+  "keywords": [
+   "Ongoing",
+   "Sell"
+  ],
+  "labels": [],
+  "categories": [],
+  "upgradeAbility": false,
+  "isSummon": false,
+  "releasedAt": "2026-12-18",
+  "packs": [
+   "Jingle Bell Brawl"
+  ],
+  "parentUnit": null,
+  "focusSpell": null,
+  "associated": [],
+  "effect": "Ongoing: Gain +2/+2 when you sell a unit. Sell: Give half my stats to the weakest ally.",
+  "goldenEffect": "Ongoing: Gain +2/+2 when you sell a unit. Sell: Give my stats to the weakest ally.",
+  "effectSource": "bookmap",
+  "communityTier": "C",
+  "plannerId": 1657,
+  "inPool": true,
+  "image": "/img/cards/SK_3_4_6.webp",
+  "goldenImage": "/img/cards/SK_3_4_6_Gold.webp",
+  "effectAsOf": {
+   "source": "https://arcanerushbook.vercel.app",
+   "appVersion": "2.11.10",
+   "syncedAt": "2026-10-01"
+  },
+  "statsAsOf": {
+   "source": "official wiki",
+   "patch": "2.8.2"
+  }
+ },
+ {
   "id": "SK_3_5_1",
   "name": "Battle Caster",
   "slug": "battle_caster",
@@ -13858,6 +13908,55 @@
   "inPool": true,
   "image": "/img/cards/SK_3_11_5.webp",
   "goldenImage": "/img/cards/SK_3_11_5_Gold.webp",
+  "effectAsOf": {
+   "source": "https://arcanerushbook.vercel.app",
+   "appVersion": "2.11.10",
+   "syncedAt": "2026-10-01"
+  },
+  "statsAsOf": {
+   "source": "official wiki",
+   "patch": "2.8.2"
+  }
+ },
+ {
+  "id": "SK_3_11_6",
+  "name": "Getova the Avalanche",
+  "slug": "getova_the_avalanche",
+  "kind": "unit",
+  "family": "SK_3_11",
+  "version": 6,
+  "dealer": "jingle_jack",
+  "dealerName": "Jingle Jack",
+  "dealerSource": "id",
+  "race": "Neutral",
+  "tier": 3,
+  "rarity": "Legendary",
+  "attack": 4,
+  "health": 4,
+  "goldenAttack": 8,
+  "goldenHealth": 8,
+  "keywords": [
+   "Sell"
+  ],
+  "labels": [],
+  "categories": [],
+  "upgradeAbility": false,
+  "isSummon": false,
+  "releasedAt": "2026-12-18",
+  "packs": [
+   "Jingle Bell Brawl"
+  ],
+  "parentUnit": null,
+  "focusSpell": null,
+  "associated": [],
+  "effect": "Sell: Give my DMG to different front row allies.",
+  "goldenEffect": "Sell: Give double my DMG to different front row allies.",
+  "effectSource": "bookmap",
+  "communityTier": "C",
+  "plannerId": 1658,
+  "inPool": true,
+  "image": "/img/cards/SK_3_11_6.webp",
+  "goldenImage": "/img/cards/SK_3_11_6_Gold.webp",
   "effectAsOf": {
    "source": "https://arcanerushbook.vercel.app",
    "appVersion": "2.11.10",
@@ -21399,7 +21498,7 @@
   "effectSource": "card-art transcription",
   "communityTier": null,
   "plannerId": null,
-  "inPool": true,
+  "inPool": false,
   "image": "/img/cards/SK_4_21_1.webp",
   "goldenImage": "/img/cards/SK_4_21_1_Gold.webp",
   "effectAsOf": {
@@ -33286,7 +33385,7 @@
   "effectSource": "card-art transcription",
   "communityTier": null,
   "plannerId": null,
-  "inPool": true,
+  "inPool": false,
   "image": "/img/cards/SK_7_21_1.webp",
   "goldenImage": "/img/cards/SK_7_21_1_Gold.webp",
   "effectAsOf": {
@@ -35511,6 +35610,55 @@
   }
  },
  {
+  "id": "SK_8_9_7",
+  "name": "Snow-Day Testudo",
+  "slug": "snow_day_testudo",
+  "kind": "unit",
+  "family": "SK_8_9",
+  "version": 7,
+  "dealer": "gorm",
+  "dealerName": "Gorm",
+  "dealerSource": "id",
+  "race": "Nord",
+  "tier": 3,
+  "rarity": "Legendary",
+  "attack": 4,
+  "health": 4,
+  "goldenAttack": 8,
+  "goldenHealth": 8,
+  "keywords": [
+   "Survive"
+  ],
+  "labels": [],
+  "categories": [],
+  "upgradeAbility": false,
+  "isSummon": false,
+  "releasedAt": "2026-12-18",
+  "packs": [
+   "Jingle Bell Brawl"
+  ],
+  "parentUnit": null,
+  "focusSpell": null,
+  "associated": [],
+  "effect": "Barrier. Berserk. Taunt. Survive: Give a different ally Barrier, Berserk, Rage, or Multistrike until next turn.",
+  "goldenEffect": "Barrier. Berserk. Taunt. Survive: Give 2 different allies Barrier, Berserk, Rage, or Multistrike until next turn.",
+  "effectSource": "bookmap",
+  "communityTier": "C",
+  "plannerId": 1659,
+  "inPool": true,
+  "image": "/img/cards/SK_8_9_7.webp",
+  "goldenImage": "/img/cards/SK_8_9_7_Gold.webp",
+  "effectAsOf": {
+   "source": "https://arcanerushbook.vercel.app",
+   "appVersion": "2.11.10",
+   "syncedAt": "2026-10-01"
+  },
+  "statsAsOf": {
+   "source": "official wiki",
+   "patch": "2.8.2"
+  }
+ },
+ {
   "id": "SK_8_10_1",
   "name": "Northern Protector",
   "slug": "northern_protector",
@@ -37454,6 +37602,105 @@
   }
  },
  {
+  "id": "SK_8_16_7",
+  "name": "Festive-Feast Winter Winds",
+  "slug": "festive_feast_winter_winds",
+  "kind": "unit",
+  "family": "SK_8_16",
+  "version": 7,
+  "dealer": "gorm",
+  "dealerName": "Gorm",
+  "dealerSource": "id",
+  "race": "Nord",
+  "tier": 5,
+  "rarity": "Legendary",
+  "attack": 10,
+  "health": 4,
+  "goldenAttack": 20,
+  "goldenHealth": 8,
+  "keywords": [
+   "Kickstart",
+   "Survive"
+  ],
+  "labels": [],
+  "categories": [],
+  "upgradeAbility": false,
+  "isSummon": false,
+  "releasedAt": "2026-12-18",
+  "packs": [
+   "Jingle Bell Brawl"
+  ],
+  "parentUnit": null,
+  "focusSpell": null,
+  "associated": [],
+  "effect": "Berserk. Kickstart: Give your units HP equal to half their DMG. Survive: Give your units +1 DMG permanently for each Survive ability triggered this turn.",
+  "goldenEffect": "Berserk. Kickstart: Give your units HP equal to their DMG. Survive: Give your units +2 DMG permanently for each Survive ability triggered this turn.",
+  "effectSource": "bookmap",
+  "communityTier": "C",
+  "plannerId": 1660,
+  "inPool": true,
+  "image": "/img/cards/SK_8_16_7.webp",
+  "goldenImage": "/img/cards/SK_8_16_7_Gold.webp",
+  "effectAsOf": {
+   "source": "https://arcanerushbook.vercel.app",
+   "appVersion": "2.11.10",
+   "syncedAt": "2026-10-01"
+  },
+  "statsAsOf": {
+   "source": "official wiki",
+   "patch": "2.8.2"
+  }
+ },
+ {
+  "id": "SK_8_16_8",
+  "name": "Frost-Breeze Winter Winds",
+  "slug": "frost_breeze_winter_winds",
+  "kind": "unit",
+  "family": "SK_8_16",
+  "version": 8,
+  "dealer": "gorm",
+  "dealerName": "Gorm",
+  "dealerSource": "id",
+  "race": "Nord",
+  "tier": 5,
+  "rarity": "Epic",
+  "attack": 10,
+  "health": 4,
+  "goldenAttack": 20,
+  "goldenHealth": 8,
+  "keywords": [
+   "Survive"
+  ],
+  "labels": [],
+  "categories": [],
+  "upgradeAbility": false,
+  "isSummon": false,
+  "releasedAt": "2026-12-18",
+  "packs": [
+   "Jingle Bell Brawl"
+  ],
+  "parentUnit": null,
+  "focusSpell": null,
+  "associated": [],
+  "effect": "Berserk. Survive: Give your units +1 DMG permanently for each Survive ability triggered this turn.",
+  "goldenEffect": "Berserk. Survive: Give your units +2 DMG permanently for each Survive ability triggered this turn.",
+  "effectSource": "bookmap",
+  "communityTier": "D",
+  "plannerId": 1661,
+  "inPool": true,
+  "image": "/img/cards/SK_8_16_8.webp",
+  "goldenImage": "/img/cards/SK_8_16_8_Gold.webp",
+  "effectAsOf": {
+   "source": "https://arcanerushbook.vercel.app",
+   "appVersion": "2.11.10",
+   "syncedAt": "2026-10-01"
+  },
+  "statsAsOf": {
+   "source": "official wiki",
+   "patch": "2.8.2"
+  }
+ },
+ {
   "id": "SK_8_17_1",
   "name": "Glacial Gains",
   "slug": "glacial_gains",
@@ -38560,6 +38807,109 @@
   "inPool": true,
   "image": "/img/cards/SK_8_20_5.webp",
   "goldenImage": "/img/cards/SK_8_20_5_Gold.webp",
+  "effectAsOf": {
+   "source": "https://arcanerushbook.vercel.app",
+   "appVersion": "2.11.10",
+   "syncedAt": "2026-10-01"
+  },
+  "statsAsOf": {
+   "source": "official wiki",
+   "patch": "2.8.2"
+  }
+ },
+ {
+  "id": "SK_8_20_6",
+  "name": "Sparkling Yeti on the Rock",
+  "slug": "sparkling_yeti_on_the_rock",
+  "kind": "unit",
+  "family": "SK_8_20",
+  "version": 6,
+  "dealer": "gorm",
+  "dealerName": "Gorm",
+  "dealerSource": "id",
+  "race": "Nord",
+  "tier": 5,
+  "rarity": "Legendary",
+  "attack": 7,
+  "health": 11,
+  "goldenAttack": 14,
+  "goldenHealth": 22,
+  "keywords": [
+   "Ongoing",
+   "Survive"
+  ],
+  "labels": [
+   "Yeti"
+  ],
+  "categories": [],
+  "upgradeAbility": false,
+  "isSummon": false,
+  "releasedAt": "2026-12-18",
+  "packs": [
+   "Jingle Bell Brawl"
+  ],
+  "parentUnit": null,
+  "focusSpell": null,
+  "associated": [],
+  "effect": "Berserk. Ongoing: The first time a unit with Berserk attacks, deal DMG to an enemy equal to its HP. Survive: Give an ally Berserk until next turn.",
+  "goldenEffect": "Berserk. Ongoing: The first time a unit with Berserk attacks, deal DMG to an enemy equal to its HP twice. Survive: Give an ally Berserk until next turn.",
+  "effectSource": "bookmap",
+  "communityTier": "C",
+  "plannerId": 1662,
+  "inPool": true,
+  "image": "/img/cards/SK_8_20_6.webp",
+  "goldenImage": "/img/cards/SK_8_20_6_Gold.webp",
+  "effectAsOf": {
+   "source": "https://arcanerushbook.vercel.app",
+   "appVersion": "2.11.10",
+   "syncedAt": "2026-10-01"
+  },
+  "statsAsOf": {
+   "source": "official wiki",
+   "patch": "2.8.2"
+  }
+ },
+ {
+  "id": "SK_8_20_7",
+  "name": "Cozy Yeti on the Rock",
+  "slug": "cozy_yeti_on_the_rock",
+  "kind": "unit",
+  "family": "SK_8_20",
+  "version": 7,
+  "dealer": "gorm",
+  "dealerName": "Gorm",
+  "dealerSource": "id",
+  "race": "Nord",
+  "tier": 5,
+  "rarity": "Epic",
+  "attack": 7,
+  "health": 11,
+  "goldenAttack": 14,
+  "goldenHealth": 22,
+  "keywords": [
+   "Ongoing"
+  ],
+  "labels": [
+   "Yeti"
+  ],
+  "categories": [],
+  "upgradeAbility": false,
+  "isSummon": false,
+  "releasedAt": "2026-12-18",
+  "packs": [
+   "Jingle Bell Brawl"
+  ],
+  "parentUnit": null,
+  "focusSpell": null,
+  "associated": [],
+  "effect": "Berserk. Ongoing: The first time a unit with Berserk attacks, deal DMG to an enemy equal to half its HP.",
+  "goldenEffect": "Berserk. Ongoing: The first time a unit with Berserk attacks, deal DMG to an enemy equal to half its HP twice.",
+  "effectSource": "bookmap",
+  "communityTier": "D",
+  "plannerId": 1663,
+  "inPool": true,
+  "image": "/img/cards/SK_8_20_7.webp",
+  "goldenImage": "/img/cards/SK_8_20_7_Gold.webp",
   "effectAsOf": {
    "source": "https://arcanerushbook.vercel.app",
    "appVersion": "2.11.10",
@@ -78469,6 +78819,59 @@
   }
  },
  {
+  "id": "SK_17_10_6",
+  "name": "Starlight-Hour Timebender",
+  "slug": "starlight_hour_timebender",
+  "kind": "unit",
+  "family": "SK_17_10",
+  "version": 6,
+  "dealer": "elyra",
+  "dealerName": "Elyra",
+  "dealerSource": "id",
+  "race": "Arcanist",
+  "tier": 3,
+  "rarity": "Legendary",
+  "attack": 5,
+  "health": 4,
+  "goldenAttack": 10,
+  "goldenHealth": 8,
+  "keywords": [
+   "Hurt"
+  ],
+  "labels": [],
+  "categories": [],
+  "upgradeAbility": false,
+  "isSummon": false,
+  "releasedAt": "2026-12-18",
+  "packs": [
+   "Jingle Bell Brawl"
+  ],
+  "parentUnit": null,
+  "focusSpell": null,
+  "associated": [],
+  "effect": "Hurt: Get a Focus Spell not currently in your hand.",
+  "goldenEffect": "Hurt: Get a Golden Focus Spell not currently in your hand.",
+  "effectSource": "bookmap",
+  "communityTier": "C",
+  "plannerId": 1664,
+  "inPool": true,
+  "image": "/img/cards/SK_17_10_6.webp",
+  "goldenImage": "/img/cards/SK_17_10_6_Gold.webp",
+  "effectAsOf": {
+   "source": "https://arcanerushbook.vercel.app",
+   "appVersion": "2.11.10",
+   "syncedAt": "2026-10-01"
+  },
+  "statsAsOf": {
+   "source": "official wiki",
+   "patch": "2.8.2"
+  },
+  "recheck": {
+   "since": "2026-11-30",
+   "note": "The 30 Nov 2026 balance update changed Arcanist cards; this text and these stats predate it. Check the card in game."
+  }
+ },
+ {
   "id": "SK_17_11_1",
   "name": "Illuminated Conjurer",
   "slug": "illuminated_conjurer",
@@ -80284,6 +80687,114 @@
   "inPool": true,
   "image": "/img/cards/SK_17_17_5.webp",
   "goldenImage": "/img/cards/SK_17_17_5_Gold.webp",
+  "effectAsOf": {
+   "source": "https://arcanerushbook.vercel.app",
+   "appVersion": "2.11.10",
+   "syncedAt": "2026-10-01"
+  },
+  "statsAsOf": {
+   "source": "official wiki",
+   "patch": "2.8.2"
+  },
+  "recheck": {
+   "since": "2026-11-30",
+   "note": "The 30 Nov 2026 balance update changed Arcanist cards; this text and these stats predate it. Check the card in game."
+  }
+ },
+ {
+  "id": "SK_17_17_6",
+  "name": "Midnight-Spark Astrolabe",
+  "slug": "midnight_spark_astrolabe",
+  "kind": "unit",
+  "family": "SK_17_17",
+  "version": 6,
+  "dealer": "elyra",
+  "dealerName": "Elyra",
+  "dealerSource": "id",
+  "race": "Arcanist",
+  "tier": 4,
+  "rarity": "Legendary",
+  "attack": 7,
+  "health": 7,
+  "goldenAttack": 14,
+  "goldenHealth": 14,
+  "keywords": [
+   "End Turn",
+   "Channel (X)"
+  ],
+  "labels": [],
+  "categories": [],
+  "upgradeAbility": false,
+  "isSummon": false,
+  "releasedAt": "2026-12-18",
+  "packs": [
+   "Jingle Bell Brawl"
+  ],
+  "parentUnit": null,
+  "focusSpell": null,
+  "associated": [],
+  "effect": "End Turn: For each Unique Focus Spell you cast this turn, give a random keyword to an ally until next turn and +2/+2. (Cast: 0) Channel(2): Improve this by +2/+2 everywhere.",
+  "goldenEffect": "End Turn: For each Unique Focus Spell you cast this turn, give a random keyword to an ally until next turn and +4/+4. (Cast: 0) Channel(2): Improve this by +4/+4 everywhere.",
+  "effectSource": "bookmap",
+  "communityTier": "B",
+  "plannerId": 1665,
+  "inPool": true,
+  "image": "/img/cards/SK_17_17_6.webp",
+  "goldenImage": "/img/cards/SK_17_17_6_Gold.webp",
+  "effectAsOf": {
+   "source": "https://arcanerushbook.vercel.app",
+   "appVersion": "2.11.10",
+   "syncedAt": "2026-10-01"
+  },
+  "statsAsOf": {
+   "source": "official wiki",
+   "patch": "2.8.2"
+  },
+  "recheck": {
+   "since": "2026-11-30",
+   "note": "The 30 Nov 2026 balance update changed Arcanist cards; this text and these stats predate it. Check the card in game."
+  }
+ },
+ {
+  "id": "SK_17_17_7",
+  "name": "Jingle-Globe Astrolabe",
+  "slug": "jingle_globe_astrolabe",
+  "kind": "unit",
+  "family": "SK_17_17",
+  "version": 7,
+  "dealer": "elyra",
+  "dealerName": "Elyra",
+  "dealerSource": "id",
+  "race": "Arcanist",
+  "tier": 4,
+  "rarity": "Epic",
+  "attack": 7,
+  "health": 7,
+  "goldenAttack": 14,
+  "goldenHealth": 14,
+  "keywords": [
+   "End Turn",
+   "Channel (X)"
+  ],
+  "labels": [],
+  "categories": [],
+  "upgradeAbility": false,
+  "isSummon": false,
+  "releasedAt": "2026-12-18",
+  "packs": [
+   "Jingle Bell Brawl"
+  ],
+  "parentUnit": null,
+  "focusSpell": null,
+  "associated": [],
+  "effect": "End Turn: For each Unique Focus Spell you cast this turn, give an ally +2/+2. (Cast: 0) Channel(2): Improve this by +2/+2 everywhere.",
+  "goldenEffect": "End Turn: For each Unique Focus Spell you cast this turn, give an ally +4/+4. (Cast: 0) Channel(2): Improve this by +4/+4 everywhere.",
+  "effectSource": "bookmap",
+  "communityTier": "D",
+  "plannerId": 1666,
+  "inPool": true,
+  "image": "/img/cards/SK_17_17_7.webp",
+  "goldenImage": "/img/cards/SK_17_17_7_Gold.webp",
   "effectAsOf": {
    "source": "https://arcanerushbook.vercel.app",
    "appVersion": "2.11.10",

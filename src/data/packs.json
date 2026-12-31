@@ -352,12 +352,25 @@
    "SK_15_6_6",
    "SK_15_20_6",
    "SK_15_17_7",
-   "SK_15_18_6"
+   "SK_15_18_6",
+   "SK_8_16_8",
+   "SK_8_20_7",
+   "SK_17_17_7",
+   "SK_8_16_7",
+   "SK_8_20_6",
+   "SK_8_9_7",
+   "SK_17_17_6",
+   "SK_17_10_6",
+   "SK_3_4_6",
+   "SK_3_11_6"
   ],
-  "cardCount": 22,
+  "cardCount": 32,
   "dealers": [
    "xochi",
-   "mimi"
+   "mimi",
+   "gorm",
+   "elyra",
+   "jingle_jack"
   ],
   "note": "Featured Units have a 50% chance to appear when you pull from this pack (official wiki).",
   "sourceUrl": "https://wiki.arcanerush.geargames.com/gacha-pack/jingle-bell-brawl"

@@ -4,7 +4,7 @@ summary: How the always-present neutral pool works, how Jingle Jack's units glue
 order: 3
 ---
 
-[[dealer:jingle_jack]] is the Neutral dealer (shopkeeper SK_3). He is currently the only neutral dealer, and he is locked into every player's lineup (official Overhaul FAQ). He has the standard 20 unit slots (3 at Tier 1, 4 each at Tiers 2–4, 5 at Tier 5) and 103 collectible cards. Unlike every other dealer, he has **no heroes and no relics** (official).
+[[dealer:jingle_jack]] is the Neutral dealer (shopkeeper SK_3). He is currently the only neutral dealer, and he is locked into every player's lineup (official Overhaul FAQ). He has the standard 20 unit slots (3 at Tier 1, 4 each at Tiers 2–4, 5 at Tier 5) and 105 collectible cards. Unlike every other dealer, he has **no heroes and no relics** (official).
 
 > **How to read this page.** Stats, tiers and rarities come from the official wiki data. Card effect text comes from the community planner at arcanerushed.app, last synced to app 2.11.10 on 2026-10-01. A community creator reported a Bjorn nerf on 2026-10-16, which may not be reflected here. "Community tier" is the planner's grade. It is opinion, not official.
 
@@ -39,7 +39,7 @@ Neutral units are not Orcs, Elves or Dwarves. Every "your Orcs", "Elf ally" or "
 | [[kw:Death]] | Fires when the unit dies. | 16 neutral cards have it. Bjorn doubles them. |
 | [[kw:Kickstart]] | Fires at the start of combat, slots 1→6. | Faction-count growth, Getova's DMG sharing, Shay's Barriers. |
 | [[kw:Play]] | Fires when played from hand. | 29 neutral Play cards: keyword grants, transforms, generators. |
-| [[kw:Sell]] | Fires when sold. | 16 neutral Sell cards: Traders, Recruits, Gilded, Death Metal. |
+| [[kw:Sell]] | Fires when sold. | 18 neutral Sell cards: Traders, Recruits, Gilded, Death Metal. |
 | [[kw:End Turn]] | Fires at the end of your turn. | Sovereign Shakka's faction-count buff. |
 | [[kw:Taunt]] | Enemies attack this first. | Honest Fellow, Charging Unity, Shay Everlight and the Battle Caster Taunt spells. |
 | [[kw:Revive]] | Returns with 1 HP the first time it dies. | [[unit:Charging Unity]] grants it, and it has Taunt itself. [[unit:Pumped-Up Shakka]] has it. |
@@ -63,7 +63,7 @@ Stats are the base DMG/HP of the slot. Every version in a slot shares them, and 
 |---|---|---|---|
 | Son | [[unit:Prodigal Son]] (alt: [[unit:Self-Absorbed Son]]) | 2/3 | Turns a unit into one of the same faction 1 Tier higher and returns it to hand. That is tier-skipping for any faction, and Elves get a replay out of it. Community tier B. |
 | Battle Caster | [[unit:Aegis Battle Caster]] or [[unit:Doubletime Battle Caster]] | 4/2 | Aegis gives any unit a random keyword. Doubletime makes Taunt keyword spells on Play and on Sell. The community planner has no golden text for any Battle Caster version. |
-| Recruit | [[unit:Soldout Recruit]] (alt: [[unit:Greenhorn Recruit]]) | 2/5 | Soldout gives allies +1/+1 whenever you sell a unit, a good fit with sell-heavy turns. Greenhorn passes its stats to your strongest ally when sold. |
+| Recruit | [[unit:Soldout Recruit]] (alt: [[unit:Greenhorn Recruit]]) | 2/5 | Soldout gives allies +1/+1 whenever you sell a unit, a good fit with sell-heavy turns. Greenhorn passes its stats to your strongest ally when sold. [[unit:Secret-Santa Recruit]] (18 Dec 2026) gains +2/+2 per unit you sell, then gives half its stats to your weakest ally when you sell it. |
 | Trader | [[unit:Shady Trader]] or [[unit:Progressive Hoarder]] | 3/2 | Shady: when sold, get a Tier 1 unit of your *most common faction*, and the Tier rises everywhere. Hoarder sells for more coins each time it dies. |
 
 ### Tier 3
@@ -71,7 +71,7 @@ Stats are the base DMG/HP of the slot. Every version in a slot shares them, and 
 | Slot | Unit (pick) | Stats | Why it matters |
 |---|---|---|---|
 | Noble | [[unit:Castigating Noble]] | 5/5 | "Play: make a random Tier 1–3 ally Golden." Permanently, not just until next turn. A Golden also gives a Discover when you play it (official). Community tier B. |
-| Getova | [[unit:Getova the Mighty]] (alt: [[unit:Getova Here]]) | 4/4 | Mighty: at Kickstart, allies gain its DMG. Here: at Kickstart, enemy units swap rows, which exposes their back-row carries. A tech pick. |
+| Getova | [[unit:Getova the Mighty]] (alt: [[unit:Getova Here]]) | 4/4 | Mighty: at Kickstart, allies gain its DMG. Here: at Kickstart, enemy units swap rows, which exposes their back-row carries. A tech pick. [[unit:Getova the Avalanche]] (18 Dec 2026) works in the shop instead: Sell to give its DMG to your other front-row allies, so buff its DMG first. |
 | Squire | [[unit:Southpaw Squire]] or [[unit:Earnest Squire]] or [[unit:Triggered Squire]] | 5/5 | Southpaw ("Play: destroy an ally", 1 use) is a community-flagged key pick: it clears a slot and can set off a Death effect. Whether Death effects fire outside combat this way isn't confirmed. Earnest gives shop units +2/+2 for the rest of the game. Triggered re-fires another ally's Play. |
 | Lora Craft | [[unit:Seeker Lora Craft]] or [[unit:Chasing Lora Craft]] | 3/5 | Discover tools. Seeker discovers a unit of a chosen unit's Tier. Chasing discovers from a faction *not* on your board. |
 

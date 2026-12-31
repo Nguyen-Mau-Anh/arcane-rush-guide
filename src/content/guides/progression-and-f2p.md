@@ -32,7 +32,7 @@ A Dealer's 20 slots are fixed. What you collect are **versions** of each slot.
 
 **What stays the same across a slot.** Every version of a slot has the same **shop tier**, and almost always the same **base DMG/HP**: in 12 of the 280 slots one or more versions have different base stats (for example [[unit:Shay the Vanguard]] is 2/9 where the other Shay versions are 9/2). A Golden copy has double stats in every case but one in the official data ([[unit:Junkpiled Sapper]], listed at 3/4 golden). Otherwise versions differ in **name, rarity and effect**. For example, every version of [[unit:Gold Rush]] is a Tier 1, 3/1 unit, but the effects range from "Sell: Gain 1 Coin next turn" to [[unit:Certified Gold Rush]]'s "Rage. Attack: Gain 1 Coin next turn".
 
-**Typical rarity by version number** (counts across all 1,571 shop cards):
+**Typical rarity by version number** (counts across all 1,581 shop cards):
 
 | Version | Most common rarity | Count |
 |---|---|---|
@@ -40,9 +40,9 @@ A Dealer's 20 slots are fixed. What you collect are **versions** of each slot.
 | 2 | Rare | 144 of 280 |
 | 3 | Epic | 155 of 280 |
 | 4–5 | Legendary | 513 of 554 |
-| 6–9 | Event and season cards | 178, mostly Epic or Legendary |
+| 6–9 | Event and season cards | 188, mostly Epic or Legendary |
 
-**Rarity across all shop cards:** 788 Legendary, 349 Epic, 280 Rare and 154 Common. Half of the shop is Legendary.
+**Rarity across all shop cards:** 795 Legendary, 352 Epic, 280 Rare and 154 Common. Half of the shop is Legendary.
 
 **Equipping.** **CARD QUICK EQUIP**, on each Dealer's UNITS screen, equips your rarest owned card in every slot. On a rarity tie it keeps the card already equipped (official FAQ). Rarest isn't always best for your build, so look over the result.
 
@@ -84,7 +84,7 @@ A few players report numbers that conflict with this. One French App Store revie
 | Gainsville | Saya, Roni, Mimi, Barmund, Jingle Jack | 29 | 1 Sep 2026 (+12 on 18 Sep) |
 | Festival Of Frights | Tuck, Mortimer, Thunk, Fiddle, Brimlet | 30 | 1 Oct 2026 (+9 on 16 Oct) |
 | Player's Choice | 12 Dealers (mixed) | 30 | not timestamped |
-| **Jingle Bell Brawl** (active) | Xochi, Mimi | 22 | 1 Dec 2026 |
+| **Jingle Bell Brawl** (active) | Xochi, Mimi, Gorm, Elyra, Jingle Jack | 32 | 1 Dec 2026 (+10 on 18 Dec) |
 
 ## Currencies and resources
 

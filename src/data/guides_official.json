@@ -844,25 +844,10 @@
     {
      "title": "About the game",
      "paragraphs": [
-      "ARCANE RUSH is a PvP-focused card battler game based on the high fantasy theme. Players face off in a series of 1vs1 rounds with the goal of being the last man standing among 16 players. The game features 260+ units from 13 different factions."
+      "ARCANE RUSH is a PvP-focused card battler game based on the high fantasy theme. Players face off in a series of 1vs1 rounds with the goal of being the last man standing among 16 players. The game features 260+ units from 14 different factions."
      ],
      "image": null,
      "images": []
-    },
-    {
-     "title": "Wiki snapshot",
-     "paragraphs": [
-      "Latest Patch: 2.8.2",
-      "Factions Available: 14",
-      "Cards: 1609"
-     ],
-     "image": null,
-     "images": [],
-     "stats": {
-      "patchVersion": "2.8.2",
-      "factionsCount": 14,
-      "cardsCount": 1609
-     }
     },
     {
      "title": "Contact",

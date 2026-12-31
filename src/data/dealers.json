@@ -1160,8 +1160,8 @@
   "dealerNo": 3,
   "shopkeeperId": "SK_3",
   "wikiUrl": "https://wiki.arcanerush.geargames.com/dealer/jingle_jack",
-  "poolSize": 103,
-  "unitCount": 103,
+  "poolSize": 105,
+  "unitCount": 105,
   "familyCount": 20,
   "tierDistribution": {
    "1": 3,
@@ -1191,6 +1191,7 @@
    "SK_3_4_3",
    "SK_3_4_4",
    "SK_3_4_5",
+   "SK_3_4_6",
    "SK_3_5_1",
    "SK_3_5_2",
    "SK_3_5_3",
@@ -1228,6 +1229,7 @@
    "SK_3_11_3",
    "SK_3_11_4",
    "SK_3_11_5",
+   "SK_3_11_6",
    "SK_3_12_1",
    "SK_3_12_2",
    "SK_3_12_3",
@@ -1313,7 +1315,8 @@
      "SK_3_4_2",
      "SK_3_4_3",
      "SK_3_4_4",
-     "SK_3_4_5"
+     "SK_3_4_5",
+     "SK_3_4_6"
     ]
    },
    {
@@ -1385,7 +1388,8 @@
      "SK_3_11_2",
      "SK_3_11_3",
      "SK_3_11_4",
-     "SK_3_11_5"
+     "SK_3_11_5",
+     "SK_3_11_6"
     ]
    },
    {
@@ -2119,8 +2123,8 @@
   "dealerNo": 8,
   "shopkeeperId": "SK_8",
   "wikiUrl": "https://wiki.arcanerush.geargames.com/dealer/gorm",
-  "poolSize": 109,
-  "unitCount": 109,
+  "poolSize": 114,
+  "unitCount": 114,
   "familyCount": 20,
   "tierDistribution": {
    "1": 3,
@@ -2176,6 +2180,7 @@
    "SK_8_9_4",
    "SK_8_9_5",
    "SK_8_9_6",
+   "SK_8_9_7",
    "SK_8_10_1",
    "SK_8_10_2",
    "SK_8_10_3",
@@ -2216,6 +2221,8 @@
    "SK_8_16_4",
    "SK_8_16_5",
    "SK_8_16_6",
+   "SK_8_16_7",
+   "SK_8_16_8",
    "SK_8_17_1",
    "SK_8_17_2",
    "SK_8_17_3",
@@ -2238,7 +2245,9 @@
    "SK_8_20_2",
    "SK_8_20_3",
    "SK_8_20_4",
-   "SK_8_20_5"
+   "SK_8_20_5",
+   "SK_8_20_6",
+   "SK_8_20_7"
   ],
   "families": [
    {
@@ -2329,7 +2338,8 @@
      "SK_8_9_3",
      "SK_8_9_4",
      "SK_8_9_5",
-     "SK_8_9_6"
+     "SK_8_9_6",
+     "SK_8_9_7"
     ]
    },
    {
@@ -2404,7 +2414,9 @@
      "SK_8_16_3",
      "SK_8_16_4",
      "SK_8_16_5",
-     "SK_8_16_6"
+     "SK_8_16_6",
+     "SK_8_16_7",
+     "SK_8_16_8"
     ]
    },
    {
@@ -2447,7 +2459,9 @@
      "SK_8_20_2",
      "SK_8_20_3",
      "SK_8_20_4",
-     "SK_8_20_5"
+     "SK_8_20_5",
+     "SK_8_20_6",
+     "SK_8_20_7"
     ]
    }
   ],
@@ -2675,7 +2689,7 @@
   "dealerNo": 7,
   "shopkeeperId": "SK_7",
   "wikiUrl": "https://wiki.arcanerush.geargames.com/dealer/saya",
-  "poolSize": 109,
+  "poolSize": 108,
   "unitCount": 108,
   "familyCount": 20,
   "tierDistribution": {
@@ -6750,7 +6764,7 @@
   "dealerNo": 4,
   "shopkeeperId": "SK_4",
   "wikiUrl": "https://wiki.arcanerush.geargames.com/dealer/fiddle",
-  "poolSize": 102,
+  "poolSize": 101,
   "unitCount": 101,
   "familyCount": 20,
   "tierDistribution": {
@@ -7246,8 +7260,8 @@
   "dealerNo": 17,
   "shopkeeperId": "SK_17",
   "wikiUrl": "https://wiki.arcanerush.geargames.com/dealer/elyra",
-  "poolSize": 100,
-  "unitCount": 100,
+  "poolSize": 103,
+  "unitCount": 103,
   "familyCount": 20,
   "tierDistribution": {
    "1": 3,
@@ -7307,6 +7321,7 @@
    "SK_17_10_3",
    "SK_17_10_4",
    "SK_17_10_5",
+   "SK_17_10_6",
    "SK_17_11_1",
    "SK_17_11_2",
    "SK_17_11_3",
@@ -7342,6 +7357,8 @@
    "SK_17_17_3",
    "SK_17_17_4",
    "SK_17_17_5",
+   "SK_17_17_6",
+   "SK_17_17_7",
    "SK_17_18_1",
    "SK_17_18_2",
    "SK_17_18_3",
@@ -7456,7 +7473,8 @@
      "SK_17_10_2",
      "SK_17_10_3",
      "SK_17_10_4",
-     "SK_17_10_5"
+     "SK_17_10_5",
+     "SK_17_10_6"
     ]
    },
    {
@@ -7526,7 +7544,9 @@
      "SK_17_17_2",
      "SK_17_17_3",
      "SK_17_17_4",
-     "SK_17_17_5"
+     "SK_17_17_5",
+     "SK_17_17_6",
+     "SK_17_17_7"
     ]
    },
    {

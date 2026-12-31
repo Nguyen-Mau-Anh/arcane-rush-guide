@@ -224,7 +224,7 @@ arcanerushed lists all four in both of its play styles.
 ## Spells
 
 - **Generated:** [[spell:Offering Spell]] from the Coyotl and Spear Thrower families, and [[spell:Blessing Spell]] from Wind Splitter and relics. Both take a hand slot (6-card limit, overflow destroyed). Use Offerings promptly so they don't clog the hand.
-- **Dealer Spells (Clan War and Gauntlet only):** an official shared pool of 18 (official Spells entry). The official Spells entry says the pool "changes each season"; the official rotation data shows it has changed weekly since June 2026. The current pool includes [[spell:Staff of Devotion]] ("Sacrifice a unit, then give its stats to a random ally.") and [[spell:Chieftain's Seat]] ("Give Rage to units in the current Shop."). That text is a card-art transcription; Staff of Devotion is a sacrifice, so it advances Xochi's Sacrifice counters.
+- **Dealer Spells (Clan War and Gauntlet only):** an official shared pool of 18 (official Spells entry). The official Spells entry says the pool "changes each season"; the official rotation data shows it has changed weekly since June 2026. All four December 2026 pools include [[spell:Staff of Devotion]] ("Sacrifice a unit, then give its stats to a random ally.") and week 1 also had [[spell:Chieftain's Seat]] ("Give Rage to units in the current Shop."). That text is a card-art transcription; Staff of Devotion is a sacrifice, so it advances Xochi's Sacrifice counters.
 
 ## Positioning
 

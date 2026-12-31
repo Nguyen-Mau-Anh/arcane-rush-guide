@@ -4,7 +4,7 @@ summary: How combos work, the strongest combo for every Dealer, the 20 best comb
 order: 7
 ---
 
-> **As of Season 9 (December 2026; relic rotation `Relic_Seasonal_Dec`, spell rotation `Spell_Seasonal_Dec_w1`).**
+> **As of Season 9 (December 2026; relic rotation `Relic_Seasonal_Dec`, spell rotation `Spell_Seasonal_Dec_w4`).**
 >
 > **Dealer Spells are Clan War and Gauntlet only.** A standard ranked run never draws one (official: "Spells are used in both Clan War and Gauntlet"; see [which modes use Dealer Spells](/guides/heroes-relics-spells#which-modes-use-dealer-spells)). Every Dealer Spell mention on this page is labelled (Clan War/Gauntlet). Spells that cards create (Coin Spells, Brews, Treasures, Focus Spells, Offerings, relic spells) work in every run.
 >
@@ -175,7 +175,7 @@ Official numbers: you start with 3 coins and gain 1 more each turn. A unit costs
 
 **Upgrade relics that pay back.** In the December rotation, [[relic:Headhunter's Medal]] (Tuck, "When you upgrade the Shop, gain 3 Coins"), [[relic:Trophy Necklace]] (Thunk, "After you buy (1) unit get 4 Coins"), [[relic:Tiger Claw]] (Saya, "After (2) turns get 5 Coins"), [[relic:Heavy Wheel]] (Mimi, upgrade cost −1 each Start Turn, 5 uses) and [[relic:Drakeheart Ruby]] (Gulfang, +1 maximum Coins twice) each buy you about a turn of tempo.
 
-**Clan War and Gauntlet only: coin spells.** None of these exist in a standard run; the official Spells entry places dealer spells in Clan War and Gauntlet only. The December week-1 pool has four coin spells: [[spell:Unyielding Helmet]] ("Start Turn: Gain Coins equal to your Shop Tier"; take it early), [[spell:Hodler's Fallacy]] ("Get (1) Coin. This increases each turn, up to a max of 5"), [[spell:Frost Purse]] (1 Coin per unit sold and 2 per unit sacrificed this turn, up to 12; huge on a Xochi sacrifice turn or a Warhorse sell turn) and [[spell:Tuck's Last Shot]] (a saved heart plus 3 Coins).
+**Clan War and Gauntlet only: coin spells.** None of these exist in a standard run; the official Spells entry places dealer spells in Clan War and Gauntlet only. The December week-4 pool (25 December to 1 January) has three economy spells: [[spell:First Round Keg]] ("Start Turn: Get 2 Coins"; take it early), [[spell:Free Drink]] ("The next 3 units you buy cost 0") and [[spell:Frost Purse]] (1 Coin per unit sold and 2 per unit sacrificed this turn, up to 12; huge on a Xochi sacrifice turn or a Warhorse sell turn). When they are offered again, [[spell:Unyielding Helmet]], [[spell:Hodler's Fallacy]] and [[spell:Tuck's Last Shot]] also pay Coins.
 
 **Spend it on tier timing.** Upgrade on the turn your next key piece unlocks: Thunk at Tier 2 (Armsbearer) and Tier 3 (Captain); Gorm, Elyra and Mimi at Tier 4; Gulfang, Brimlet and Tuck need Tier 5 for their main payoffs.
 
@@ -194,7 +194,7 @@ The neutral Dealer is in every run, so these pieces combine with whatever 3 fact
 - **[[unit:Deadly Joke]]**: "Death: Destroy the enemy that killed me." It answers any single giant carry (Starbound, Kunoichi, a lean Gulfang board).
 - **[[unit:Unity Unleashed]]** and **[[unit:Soldout Recruit]]**: coins and sell payoffs for any deck that sells.
 
-### Dealer spells (Clan War and Gauntlet only, week 1 of December)
+### Dealer spells (Clan War and Gauntlet only, week 4 of December)
 
 These are **not** part of standard ranked runs (see [which modes use Dealer Spells](/guides/heroes-relics-spells#which-modes-use-dealer-spells)). Use them in Clan War Prep Runs (1 draw every other turn, up to 6) and in Gauntlet. Every combo below still works in a standard run without the spell; the spell is an optional extra.
 
@@ -203,13 +203,14 @@ These are **not** part of standard ranked runs (see [which modes use Dealer Spel
 | [[spell:Triggered Demise]] | "Trigger an ally's Death ability." | Cast in the **shop**, so the Death payoff is permanent and the unit still dies later in combat: [[unit:Timely Deliverer]] (+2/+2 per Gnome ally to every Gnome), [[unit:Madame Ghoulish]] (+10/+10 to every Undead) |
 | [[spell:Rebounding Trinket]] | "Return an ally to your hand." | Replay a Play payoff: [[unit:Whetstone Armsbearer]], [[unit:Unifying Swordmaster]], [[unit:Shinobro Alliance]], [[unit:Lunging Leviathan]] |
 | [[spell:Oaken Edge]] | "Give Multistrike to a random ally." | Every Attack-trigger engine: [[unit:Volley Yeti Huckster]], [[unit:Spellweaver Beatrix]], [[unit:Frolicking Double Trouble]]. The target is random, so cast it with few units on the board |
-| [[spell:Cursed Heartstone]] | "Give Revive to a random ally." | A second Death for a Death payoff |
+| [[spell:Twinned Tricorn]] | "Give an ally "Kickstart: Summon a copy of me and give it my stats."" | Your biggest carry. Leave a slot open for the copy |
+| [[spell:Golden Scarab]] | "Choose a unit. Double its stats." | Cast it late, on a carry that already holds permanent stats |
 | [[spell:Staff of Devotion]] | "Sacrifice a unit, then give its stats to a random ally." | A free sacrifice for Xochi's Ritual(1) Cascade and Crimson counter |
-| [[spell:Yule Express]] | "Fill your hand with … your most common faction's Spells (Brews, Treasures, Focus Spells, or Augments), or Coin Spells." | Barmund Cheers, Tuck Plunder, Elyra Harmonic/Beatrix, Mimi Wrenching. Cast it with an empty hand |
 | [[spell:Jingle-Go-Round]] | "The first (1) unit you summon each combat gains DMG equal to your strongest unit." | A guaranteed summon: [[unit:Purr-fect Phantom]], [[unit:Smug Rigger]]'s Trap, [[unit:Metalhead Emberclaw]] |
-| [[spell:Anvil of Fates]] | A saved heart, and "make a random ally Golden next turn" | Final Stage insurance that also unlocks a golden breakpoint |
+| [[spell:Evergleam]] | "Give an ally: "Ongoing: My Start Turn and Ritual abilities trigger an extra time the first time they're used each turn."" | A Start Turn engine such as [[unit:Snow Day Botsitter]], or a Xochi Ritual unit |
+| [[spell:Yuletide Chime]] | "The first (3) units you summon each combat gain +3/+3 everywhere." | Summon boards: Saya, Mortimer, Gulfang |
 
-Not in the current pool: [[spell:Nightmare Fuel]] ("Your units trigger their Death abilities an extra time in combat") was last offered in June week 1. If it returns, it is the strongest Death multiplier in Clan War and Gauntlet, because it has no use limit.
+Not in the week-4 pool: [[spell:Yule Express]], [[spell:Cursed Heartstone]] and [[spell:Anvil of Fates]], which were offered earlier in December. [[spell:Nightmare Fuel]] ("Your units trigger their Death abilities an extra time in combat") is also out; it was last offered in June week 1. If Nightmare Fuel returns, it is the strongest Death multiplier in Clan War and Gauntlet, because it has no use limit.
 
 ## Best faction pairings (3-of-7 draws)
 

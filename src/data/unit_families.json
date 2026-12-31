@@ -1242,7 +1242,8 @@
    "SK_3_4_2",
    "SK_3_4_3",
    "SK_3_4_4",
-   "SK_3_4_5"
+   "SK_3_4_5",
+   "SK_3_4_6"
   ]
  },
  {
@@ -1433,7 +1434,8 @@
    "SK_3_11_2",
    "SK_3_11_3",
    "SK_3_11_4",
-   "SK_3_11_5"
+   "SK_3_11_5",
+   "SK_3_11_6"
   ]
  },
  {
@@ -2267,7 +2269,7 @@
   "tier": 1,
   "race": "Goblin",
   "isToken": true,
-  "inPool": true,
+  "inPool": false,
   "attack": 1,
   "health": 1,
   "rarities": [
@@ -3401,7 +3403,7 @@
   "tier": 1,
   "race": "Ninja",
   "isToken": true,
-  "inPool": true,
+  "inPool": false,
   "attack": 3,
   "health": 1,
   "rarities": [
@@ -3652,7 +3654,8 @@
    "SK_8_9_3",
    "SK_8_9_4",
    "SK_8_9_5",
-   "SK_8_9_6"
+   "SK_8_9_6",
+   "SK_8_9_7"
   ]
  },
  {
@@ -3841,7 +3844,9 @@
    "SK_8_16_3",
    "SK_8_16_4",
    "SK_8_16_5",
-   "SK_8_16_6"
+   "SK_8_16_6",
+   "SK_8_16_7",
+   "SK_8_16_8"
   ]
  },
  {
@@ -3930,7 +3935,7 @@
   "dealer": "gorm",
   "slot": 20,
   "name": "Yeti on the Rocks",
-  "nameSource": "planner-famName (in every version name)",
+  "nameSource": "planner-famName (extends wiki common words)",
   "communityName": "Yeti on the Rocks",
   "tier": 5,
   "race": "Nord",
@@ -3948,7 +3953,9 @@
    "SK_8_20_2",
    "SK_8_20_3",
    "SK_8_20_4",
-   "SK_8_20_5"
+   "SK_8_20_5",
+   "SK_8_20_6",
+   "SK_8_20_7"
   ]
  },
  {
@@ -7756,7 +7763,8 @@
    "SK_17_10_2",
    "SK_17_10_3",
    "SK_17_10_4",
-   "SK_17_10_5"
+   "SK_17_10_5",
+   "SK_17_10_6"
   ]
  },
  {
@@ -7939,7 +7947,9 @@
    "SK_17_17_2",
    "SK_17_17_3",
    "SK_17_17_4",
-   "SK_17_17_5"
+   "SK_17_17_5",
+   "SK_17_17_6",
+   "SK_17_17_7"
   ]
  },
  {

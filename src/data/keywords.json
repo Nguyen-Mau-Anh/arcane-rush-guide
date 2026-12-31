@@ -2301,10 +2301,7 @@
     "spellIds": [
      "Dealer_Spell_S4_3",
      "Dealer_Spell_S4_8",
-     "Dealer_Spell_S4_16",
      "Dealer_Spell_S4_25",
-     "Dealer_Spell_S4_35",
-     "Dealer_Spell_S4_36",
      "Dealer_Spell_S4_43"
     ]
    },
@@ -2313,26 +2310,29 @@
     "rarity": "EPIC",
     "spellIds": [
      "Dealer_Spell_3",
+     "Dealer_Spell_11",
      "Dealer_Spell_38",
-     "Dealer_Spell_39",
      "Dealer_Spell_S4_1",
-     "Dealer_Spell_S4_2",
-     "Dealer_Spell_S4_53",
-     "Dealer_Spell_S7_5"
+     "Dealer_Spell_S9_5"
     ]
    },
    {
     "title": "Legendary Spells",
     "rarity": "LEGENDARY",
     "spellIds": [
+     "Dealer_Spell_34",
+     "Dealer_Spell_35",
+     "Dealer_Spell_36",
      "Dealer_Spell_37",
-     "Dealer_Spell_S7_4",
-     "Dealer_Spell_S9_1",
-     "Dealer_Spell_S9_2"
+     "Dealer_Spell_S4_64",
+     "Dealer_Spell_S6_9",
+     "Dealer_Spell_S6_11",
+     "Dealer_Spell_S6_15",
+     "Dealer_Spell_S7_4"
     ]
    }
   ],
-  "spellRotationId": "Spell_Seasonal_Dec_w1"
+  "spellRotationId": "Spell_Seasonal_Dec_w4"
  },
  {
   "name": "Ambush",

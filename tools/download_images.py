@@ -15,7 +15,7 @@ import sys
 import time
 import urllib.request
 
-from PIL import Image
+from PIL import Image, ImageChops
 
 RAW, BUNDLE, OUT = sys.argv[1], sys.argv[2], sys.argv[3]
 RECHECK = "--recheck" in sys.argv[4:]
@@ -94,6 +94,21 @@ def fetch(url):
     return "ERR"
 
 
+def same_picture(a, b):
+    """Compare pixels, not bytes: another Pillow/libwebp version encodes the same picture differently.
+
+    Scored on 8x8 block averages (0-255). Re-encodes score 0; real card text or art changes scored 56 and up.
+    """
+    def flat(data):
+        im = Image.open(io.BytesIO(data)).convert("RGBA")
+        return Image.alpha_composite(Image.new("RGBA", im.size, (128, 128, 128, 255)), im).convert("RGB")
+
+    x, y = flat(a), flat(b)
+    if x.size != y.size:
+        return False
+    return max(hi for _, hi in ImageChops.difference(x, y).reduce(8).getextrema()) < 10
+
+
 def run(item):
     key, (cands, w) = item
     dest = os.path.join(OUT, key + ".webp")
@@ -118,7 +133,7 @@ def run(item):
             im.save(buf, "WEBP", quality=78, method=5)
             if exists:
                 with open(dest, "rb") as f:
-                    if f.read() == buf.getvalue():
+                    if same_picture(f.read(), buf.getvalue()):
                         return key, os.path.relpath(dest, OUT), "cached"
                 print(f"changed: {key}", flush=True)
             os.makedirs(os.path.dirname(dest), exist_ok=True)

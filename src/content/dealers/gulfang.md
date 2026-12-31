@@ -198,7 +198,7 @@ Name collision: [[relic:Drakeheart#Relic_62]] is also the name of `Relic_62` ("G
 
 Gulfang generates few spells of his own. Two Hatchlings ([[unit:Hatchling Doubler]] and Deft Hatchling) pay **Coin Spells** for Devouring a Dragon, and [[relic:Emberclaws]], [[relic:Eye of the Maw]] and [[relic:Dragon's Hoard]] hand out one-shot spells. Coin Spells still take one of your 6 hand slots.
 
-**Dealer Spells** are an official shared pool of 18, used only in **Clan War and Gauntlet** (official Spells entry). The official Spells entry says the pool "changes each season"; the official rotation data shows it has changed weekly since June 2026. The current pool includes [[spell:Triggered Demise]] ("Trigger an ally's Death ability.") and [[spell:Cursed Heartstone]] ("Give Revive to a random ally."); that text is a card-art transcription, and the rest are on the [Spells](/spells) page.
+**Dealer Spells** are an official shared pool of 18, used only in **Clan War and Gauntlet** (official Spells entry). The official Spells entry says the pool "changes each season"; the official rotation data shows it has changed weekly since June 2026. All four December 2026 pools include [[spell:Triggered Demise]] ("Trigger an ally's Death ability.") and weeks 1 and 2 also had [[spell:Cursed Heartstone]] ("Give Revive to a random ally."); that text is a card-art transcription, and the rest are on the [Spells](/spells) page.
 
 ## Positioning
 

@@ -22,7 +22,7 @@ The current season is **Season 9 (December 2026)**. Season numbers are inferred:
 | **S6** | 1 Sep → 1 Oct | 12 | Weekly (4) | 17 (1 Sep: Roni 9, Saya 8), 12 (18 Sep: Barmund 5, Mimi 5, Jingle Jack 2) | Gainsville |
 | **S7** | 1 Oct → 1 Nov | 12 | Weekly (4) | 21 (1 Oct: Mortimer 11, Tuck 10), 9 (16 Oct: Thunk 5, Fiddle 2, Brimlet 2) | Festival Of Frights |
 | **S8 "The Arcanists"** | 1 Nov → 1 Dec | 13 (+Elyra) | Weekly (4) | **100 Arcanist** (1 Nov) | — |
-| **S9 (holiday)** | 1 Dec → 1 Jan 2027 | 13 | Week 1 published (1–11 Dec) | 22 (1 Dec: Xochi 12, Mimi 10), plus 9 Gnome MegaMods and 7 Aztec Paragons | Jingle Bell Brawl (active) |
+| **S9 (holiday)** | 1 Dec → 1 Jan 2027 | 13 | Weekly (4) | 22 (1 Dec: Xochi 12, Mimi 10), 10 (18 Dec: Gorm 5, Elyra 3, Jingle Jack 2), plus 9 Gnome MegaMods and 7 Aztec Paragons | Jingle Bell Brawl (active) |
 
 **Where the numbers come from**
 
@@ -101,10 +101,10 @@ The current season is **Season 9 (December 2026)**. Season numbers are inferred:
 - **1 Nov 2026: Season 8 "The Arcanists". Elyra (Arcanist)** is the second new Dealer, with 100 shop cards. Thirteen faction Dealers now have relics. **[O]**
 - **Late Nov 2026:** App Store history reaches **v2.8.2**, the patch version the official wiki shows. **[O]**
 - **1 Dec 2026: Season 9 (holiday).** **[O]**
-  - The Jingle Bell Brawl pack brings 22 cards (12 Aztec, 10 Gnome).
+  - The Jingle Bell Brawl pack brings 22 cards (12 Aztec, 10 Gnome), with 10 more on 18 Dec.
   - Nine Gnome MegaMod tokens arrive: Grabber, Power-Gauntlet, Clawbot, Thruster, Wham-Bam, Arc-Saw, Raygun, Stomp-Boot and Cryo-Core. Seven Aztec Paragons arrive too.
   - Festive versions of Xochi, Mimi, Elyra and Jingle Jack.
-  - The spell pool for 1–11 December is published. Later December weeks aren't in the data yet.
+  - The Dealer Spell pool rotates weekly; all four December pools are published. Three more spells debut after week 1: [[spell:Evergleam]] and [[spell:Winter Trove]] from 11 December, and [[spell:Yuletide Chime]] from 18 December.
 - **Between 3 and 20 Dec 2026: card changes without patch notes.** We compared the official card art from both dates. The new art was uploaded on 18 Dec; the exact in-game date is unknown. **[O]/[I]**
   - [[unit:Mega Jump Scare]] (Mortimer), **nerf**: its Death gives one Undead ally +3/+3 and the ability, where the old card gave 2 allies +2/+2. Golden also went from 2 allies at +2/+2 to one at +3/+3 (ability passed on twice). *Takeaway:* the buff no longer spreads wider with each death, so treat it as an early Taunt, not an engine.
   - [[unit:Snow Day Botsitter]] (Mimi), **golden buff**: the golden card now gives a Golden Mega-Augment Spell each Start Turn. *Takeaway:* a better triple for MegaMod boards; the normal card is unchanged.
@@ -115,6 +115,10 @@ The current season is **Season 9 (December 2026)**. Season numbers are inferred:
   - [[unit:Matlalcueitl Paragon]] (Xochi), **nerf**: splits half the sacrificed unit's stats, down from all. Golden splits all of them, down from double, but pays 2 Coins instead of 1.
   - [[unit:Yacatecuhtli Paragon]] (Xochi), **nerf**: the Coin cap is 7, down from 10 (golden 14, down from 20). Normal turns rarely reach it; only full-board wipes lose Coins.
   - [[hero:Topper Morgayne]] (Elyra), **rework**: copies the first non-summoned **ally** to die, 5 times per game instead of 3. The old text said "first unit to die". *Takeaway:* more copies, and you choose the unit by putting it where it dies first.
+- **18 Dec 2026: 10 new cards.** The date is the release timestamp in the official card data; we found no patch notes. The community planner grades them B to D, so no Dealer moves in our tier list. **[O]/[I]**
+  - **Gorm (5):** [[unit:Festive-Feast Winter Winds]], [[unit:Frost-Breeze Winter Winds]], [[unit:Snow-Day Testudo]], [[unit:Sparkling Yeti on the Rock]] and [[unit:Cozy Yeti on the Rock]]. *Takeaway:* they reward Survive and Berserk boards. Festive-Feast takes the Winter Winds slot in our Survive loadout.
+  - **Elyra (3):** [[unit:Midnight-Spark Astrolabe]], [[unit:Jingle-Globe Astrolabe]] and [[unit:Starlight-Hour Timebender]]. *Takeaway:* side options; Harmonic Astrolabe and Warped Timebender keep their slots.
+  - **Jingle Jack (2):** [[unit:Secret-Santa Recruit]] and [[unit:Getova the Avalanche]]. *Takeaway:* both pay out when sold, for decks that sell a lot.
 
 ## Dealer arrival order
 

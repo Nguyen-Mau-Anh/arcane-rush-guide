@@ -3093,6 +3093,40 @@
     "It costs a board slot that a Focus unit could use"
    ],
    "notes": "Lily and Beakachu each take one of the 5 hero slots; usually only one of them makes the cut next to Sir Hoots, Mentor Hans and Astrid."
+  },
+  {
+   "id": "midnight-spark-spell-variety",
+   "name": "Midnight-Spark + varied Focus Spells",
+   "category": "engine",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Midnight-Spark Astrolabe",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Whirling Conjurer",
+     "role": "Focus unit"
+    },
+    {
+     "type": "unit",
+     "name": "Relentless Spellwhip",
+     "role": "Focus unit"
+    }
+   ],
+   "howItWorks": [
+    "Cast as many different Focus Spells as you can each turn.",
+    "End Turn: for each unique one, an ally gets +2/+2 and a random keyword until next turn.",
+    "Channel(2) improves the stats by +2/+2 everywhere, so every second cast raises later payouts."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "stage": "Mid game"
+   },
+   "payoff": "One buffed ally per unique spell, growing every turn.",
+   "notes": "New card (18 Dec 2026). Shares its slot with Harmonic Astrolabe, which gives +10/+10 to every unit per unique spell and is stronger on a full board. Use this one if you don't own Harmonic."
   }
  ],
  "economy": {

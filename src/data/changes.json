@@ -1,5 +1,905 @@
 [
  {
+  "id": "20261231T185004Z",
+  "from": "20261231T184904Z",
+  "to": "2026-12-31T18:50:04+00:00",
+  "summary": {
+   "unit": {
+    "added": 10,
+    "changed": 2
+   },
+   "spell": {
+    "added": 6,
+    "rotation": 24
+   },
+   "dealer": {
+    "changed": 3
+   }
+  },
+  "changes": [
+   {
+    "entity": "unit",
+    "id": "SK_17_10_6",
+    "name": "Starlight-Hour Timebender",
+    "dealer": "elyra",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "unit",
+    "id": "SK_17_17_6",
+    "name": "Midnight-Spark Astrolabe",
+    "dealer": "elyra",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "unit",
+    "id": "SK_17_17_7",
+    "name": "Jingle-Globe Astrolabe",
+    "dealer": "elyra",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "unit",
+    "id": "SK_3_11_6",
+    "name": "Getova the Avalanche",
+    "dealer": "jingle_jack",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "unit",
+    "id": "SK_3_4_6",
+    "name": "Secret-Santa Recruit",
+    "dealer": "jingle_jack",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "unit",
+    "id": "SK_8_16_7",
+    "name": "Festive-Feast Winter Winds",
+    "dealer": "gorm",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "unit",
+    "id": "SK_8_16_8",
+    "name": "Frost-Breeze Winter Winds",
+    "dealer": "gorm",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "unit",
+    "id": "SK_8_20_6",
+    "name": "Sparkling Yeti on the Rock",
+    "dealer": "gorm",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "unit",
+    "id": "SK_8_20_7",
+    "name": "Cozy Yeti on the Rock",
+    "dealer": "gorm",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "unit",
+    "id": "SK_8_9_7",
+    "name": "Snow-Day Testudo",
+    "dealer": "gorm",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "unit",
+    "id": "SK_4_21_1",
+    "name": "Batter-Bruised Sweeper",
+    "dealer": "fiddle",
+    "kind": "changed",
+    "fields": {
+     "inPool": [
+      true,
+      false
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_7_21_1",
+    "name": "Personal Trainer",
+    "dealer": "saya",
+    "kind": "changed",
+    "fields": {
+     "inPool": [
+      true,
+      false
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "SK_17_12_6_FS",
+    "name": "Captain Beatrix's Focus Spell",
+    "dealer": "elyra",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "spell",
+    "id": "SK_17_12_7_FS",
+    "name": "Winger Beatrix's Focus Spell",
+    "dealer": "elyra",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "spell",
+    "id": "SK_17_13_6_FS",
+    "name": "Goal-Horn Spire's Focus Spell",
+    "dealer": "elyra",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "spell",
+    "id": "SK_17_13_7_FS",
+    "name": "Arena Spire's Focus Spell",
+    "dealer": "elyra",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "spell",
+    "id": "SK_17_15_7_FS",
+    "name": "Hype-Man Talos's Focus Spell",
+    "dealer": "elyra",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "spell",
+    "id": "Spell_Relic_SK_17_5",
+    "name": "Iridescent Skates",
+    "dealer": null,
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_11",
+    "name": "Thrashy Jacket",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Spell_Seasonal_Aug_w2",
+       "Spell_Seasonal_Aug_w3",
+       "Spell_Seasonal_Aug_w4",
+       "Spell_Seasonal_Sep_w2",
+       "Spell_Seasonal_Sep_w3",
+       "Spell_Seasonal_Sep_w4"
+      ],
+      [
+       "Spell_Seasonal_Aug_w2",
+       "Spell_Seasonal_Aug_w3",
+       "Spell_Seasonal_Aug_w4",
+       "Spell_Seasonal_Sep_w2",
+       "Spell_Seasonal_Sep_w3",
+       "Spell_Seasonal_Sep_w4",
+       "Spell_Seasonal_Dec_w4"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_3",
+    "name": "Staff of Devotion",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Spell_Seasonal_May",
+       "Spell_Seasonal_June_w3",
+       "Spell_Seasonal_June_w4",
+       "Spell_Seasonal_Dec_w1"
+      ],
+      [
+       "Spell_Seasonal_May",
+       "Spell_Seasonal_June_w3",
+       "Spell_Seasonal_June_w4",
+       "Spell_Seasonal_Dec_w1",
+       "Spell_Seasonal_Dec_w2",
+       "Spell_Seasonal_Dec_w3",
+       "Spell_Seasonal_Dec_w4"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_34",
+    "name": "Yuletide Chime",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [],
+      [
+       "Spell_Seasonal_Dec_w3",
+       "Spell_Seasonal_Dec_w4"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_35",
+    "name": "Evergleam",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [],
+      [
+       "Spell_Seasonal_Dec_w2",
+       "Spell_Seasonal_Dec_w3",
+       "Spell_Seasonal_Dec_w4"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_36",
+    "name": "Winter Trove",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [],
+      [
+       "Spell_Seasonal_Dec_w2",
+       "Spell_Seasonal_Dec_w3",
+       "Spell_Seasonal_Dec_w4"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_37",
+    "name": "Jingle-Go-Round",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Spell_Seasonal_Dec_w1"
+      ],
+      [
+       "Spell_Seasonal_Dec_w1",
+       "Spell_Seasonal_Dec_w2",
+       "Spell_Seasonal_Dec_w3",
+       "Spell_Seasonal_Dec_w4"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_38",
+    "name": "Frost Purse",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Spell_Seasonal_Dec_w1"
+      ],
+      [
+       "Spell_Seasonal_Dec_w1",
+       "Spell_Seasonal_Dec_w2",
+       "Spell_Seasonal_Dec_w3",
+       "Spell_Seasonal_Dec_w4"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_39",
+    "name": "Yule Express",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Spell_Seasonal_Dec_w1"
+      ],
+      [
+       "Spell_Seasonal_Dec_w1",
+       "Spell_Seasonal_Dec_w2",
+       "Spell_Seasonal_Dec_w3"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_S4_1",
+    "name": "Safeguard",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Spell_Seasonal_June_w1",
+       "Spell_Seasonal_June_w2",
+       "Spell_Seasonal_June_w3",
+       "Spell_Seasonal_Oct_w3",
+       "Spell_Seasonal_Oct_w4",
+       "Spell_Seasonal_Nov_w1",
+       "Spell_Seasonal_Nov_w2",
+       "Spell_Seasonal_Dec_w1"
+      ],
+      [
+       "Spell_Seasonal_June_w1",
+       "Spell_Seasonal_June_w2",
+       "Spell_Seasonal_June_w3",
+       "Spell_Seasonal_Oct_w3",
+       "Spell_Seasonal_Oct_w4",
+       "Spell_Seasonal_Nov_w1",
+       "Spell_Seasonal_Nov_w2",
+       "Spell_Seasonal_Dec_w1",
+       "Spell_Seasonal_Dec_w2",
+       "Spell_Seasonal_Dec_w3",
+       "Spell_Seasonal_Dec_w4"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_S4_16",
+    "name": "Hodler's Fallacy",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Spell_Seasonal_1",
+       "Spell_Seasonal_June_w1",
+       "Spell_Seasonal_June_w2",
+       "Spell_Seasonal_June_w3",
+       "Spell_Seasonal_June_w4",
+       "Spell_Seasonal_July_w1",
+       "Spell_Seasonal_July_w2",
+       "Spell_Seasonal_July_w3",
+       "Spell_Seasonal_July_w4",
+       "Spell_Seasonal_Sep_w1",
+       "Spell_Seasonal_Sep_w2",
+       "Spell_Seasonal_Sep_w3",
+       "Spell_Seasonal_Sep_w4",
+       "Spell_Seasonal_Nov_w1",
+       "Spell_Seasonal_Nov_w2",
+       "Spell_Seasonal_Nov_w3",
+       "Spell_Seasonal_Dec_w1"
+      ],
+      [
+       "Spell_Seasonal_1",
+       "Spell_Seasonal_June_w1",
+       "Spell_Seasonal_June_w2",
+       "Spell_Seasonal_June_w3",
+       "Spell_Seasonal_June_w4",
+       "Spell_Seasonal_July_w1",
+       "Spell_Seasonal_July_w2",
+       "Spell_Seasonal_July_w3",
+       "Spell_Seasonal_July_w4",
+       "Spell_Seasonal_Sep_w1",
+       "Spell_Seasonal_Sep_w2",
+       "Spell_Seasonal_Sep_w3",
+       "Spell_Seasonal_Sep_w4",
+       "Spell_Seasonal_Nov_w1",
+       "Spell_Seasonal_Nov_w2",
+       "Spell_Seasonal_Nov_w3",
+       "Spell_Seasonal_Dec_w1",
+       "Spell_Seasonal_Dec_w2"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_S4_2",
+    "name": "Cursed Heartstone",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Spell_Seasonal_1",
+       "Spell_Seasonal_June_w1",
+       "Spell_Seasonal_June_w2",
+       "Spell_Seasonal_July_w1",
+       "Spell_Seasonal_July_w2",
+       "Spell_Seasonal_July_w3",
+       "Spell_Seasonal_Dec_w1"
+      ],
+      [
+       "Spell_Seasonal_1",
+       "Spell_Seasonal_June_w1",
+       "Spell_Seasonal_June_w2",
+       "Spell_Seasonal_July_w1",
+       "Spell_Seasonal_July_w2",
+       "Spell_Seasonal_July_w3",
+       "Spell_Seasonal_Dec_w1",
+       "Spell_Seasonal_Dec_w2"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_S4_25",
+    "name": "Conquest Hammer",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Spell_Seasonal_May",
+       "Spell_Seasonal_Sep_w1",
+       "Spell_Seasonal_Dec_w1"
+      ],
+      [
+       "Spell_Seasonal_May",
+       "Spell_Seasonal_Sep_w1",
+       "Spell_Seasonal_Dec_w1",
+       "Spell_Seasonal_Dec_w2",
+       "Spell_Seasonal_Dec_w3",
+       "Spell_Seasonal_Dec_w4"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_S4_3",
+    "name": "Oaken Edge",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Spell_Seasonal_May",
+       "Spell_Seasonal_July_w1",
+       "Spell_Seasonal_July_w2",
+       "Spell_Seasonal_July_w3",
+       "Spell_Seasonal_Sep_w1",
+       "Spell_Seasonal_Sep_w2",
+       "Spell_Seasonal_Sep_w3",
+       "Spell_Seasonal_Sep_w4",
+       "Spell_Seasonal_Nov_w1",
+       "Spell_Seasonal_Nov_w2",
+       "Spell_Seasonal_Nov_w3",
+       "Spell_Seasonal_Nov_w4",
+       "Spell_Seasonal_Dec_w1"
+      ],
+      [
+       "Spell_Seasonal_May",
+       "Spell_Seasonal_July_w1",
+       "Spell_Seasonal_July_w2",
+       "Spell_Seasonal_July_w3",
+       "Spell_Seasonal_Sep_w1",
+       "Spell_Seasonal_Sep_w2",
+       "Spell_Seasonal_Sep_w3",
+       "Spell_Seasonal_Sep_w4",
+       "Spell_Seasonal_Nov_w1",
+       "Spell_Seasonal_Nov_w2",
+       "Spell_Seasonal_Nov_w3",
+       "Spell_Seasonal_Nov_w4",
+       "Spell_Seasonal_Dec_w1",
+       "Spell_Seasonal_Dec_w2",
+       "Spell_Seasonal_Dec_w3",
+       "Spell_Seasonal_Dec_w4"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_S4_36",
+    "name": "Arcane Contract",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Spell_Seasonal_1",
+       "Spell_Seasonal_May",
+       "Spell_Seasonal_July_w1",
+       "Spell_Seasonal_July_w2",
+       "Spell_Seasonal_July_w3",
+       "Spell_Seasonal_July_w4",
+       "Spell_Seasonal_Sep_w1",
+       "Spell_Seasonal_Sep_w2",
+       "Spell_Seasonal_Sep_w3",
+       "Spell_Seasonal_Sep_w4",
+       "Spell_Seasonal_Dec_w1"
+      ],
+      [
+       "Spell_Seasonal_1",
+       "Spell_Seasonal_May",
+       "Spell_Seasonal_July_w1",
+       "Spell_Seasonal_July_w2",
+       "Spell_Seasonal_July_w3",
+       "Spell_Seasonal_July_w4",
+       "Spell_Seasonal_Sep_w1",
+       "Spell_Seasonal_Sep_w2",
+       "Spell_Seasonal_Sep_w3",
+       "Spell_Seasonal_Sep_w4",
+       "Spell_Seasonal_Dec_w1",
+       "Spell_Seasonal_Dec_w2",
+       "Spell_Seasonal_Dec_w3"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_S4_43",
+    "name": "Rebounding Trinket",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Spell_Seasonal_1",
+       "Spell_Seasonal_June_w1",
+       "Spell_Seasonal_June_w2",
+       "Spell_Seasonal_June_w3",
+       "Spell_Seasonal_June_w4",
+       "Spell_Seasonal_July_w1",
+       "Spell_Seasonal_July_w2",
+       "Spell_Seasonal_July_w3",
+       "Spell_Seasonal_July_w4",
+       "Spell_Seasonal_Aug_w1",
+       "Spell_Seasonal_Aug_w2",
+       "Spell_Seasonal_Aug_w3",
+       "Spell_Seasonal_Aug_w4",
+       "Spell_Seasonal_Oct_w1",
+       "Spell_Seasonal_Oct_w2",
+       "Spell_Seasonal_Oct_w3",
+       "Spell_Seasonal_Oct_w4",
+       "Spell_Seasonal_Nov_w1",
+       "Spell_Seasonal_Dec_w1"
+      ],
+      [
+       "Spell_Seasonal_1",
+       "Spell_Seasonal_June_w1",
+       "Spell_Seasonal_June_w2",
+       "Spell_Seasonal_June_w3",
+       "Spell_Seasonal_June_w4",
+       "Spell_Seasonal_July_w1",
+       "Spell_Seasonal_July_w2",
+       "Spell_Seasonal_July_w3",
+       "Spell_Seasonal_July_w4",
+       "Spell_Seasonal_Aug_w1",
+       "Spell_Seasonal_Aug_w2",
+       "Spell_Seasonal_Aug_w3",
+       "Spell_Seasonal_Aug_w4",
+       "Spell_Seasonal_Oct_w1",
+       "Spell_Seasonal_Oct_w2",
+       "Spell_Seasonal_Oct_w3",
+       "Spell_Seasonal_Oct_w4",
+       "Spell_Seasonal_Nov_w1",
+       "Spell_Seasonal_Dec_w1",
+       "Spell_Seasonal_Dec_w2",
+       "Spell_Seasonal_Dec_w3",
+       "Spell_Seasonal_Dec_w4"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_S4_53",
+    "name": "Tuck's Last Shot",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Spell_Seasonal_1",
+       "Spell_Seasonal_Aug_w1",
+       "Spell_Seasonal_Aug_w2",
+       "Spell_Seasonal_Aug_w3",
+       "Spell_Seasonal_Aug_w4",
+       "Spell_Seasonal_Oct_w1",
+       "Spell_Seasonal_Oct_w2",
+       "Spell_Seasonal_Oct_w3",
+       "Spell_Seasonal_Oct_w4",
+       "Spell_Seasonal_Dec_w1"
+      ],
+      [
+       "Spell_Seasonal_1",
+       "Spell_Seasonal_Aug_w1",
+       "Spell_Seasonal_Aug_w2",
+       "Spell_Seasonal_Aug_w3",
+       "Spell_Seasonal_Aug_w4",
+       "Spell_Seasonal_Oct_w1",
+       "Spell_Seasonal_Oct_w2",
+       "Spell_Seasonal_Oct_w3",
+       "Spell_Seasonal_Oct_w4",
+       "Spell_Seasonal_Dec_w1",
+       "Spell_Seasonal_Dec_w2",
+       "Spell_Seasonal_Dec_w3"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_S4_64",
+    "name": "Twinned Tricorn",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Spell_Seasonal_June_w3",
+       "Spell_Seasonal_June_w4",
+       "Spell_Seasonal_Aug_w4"
+      ],
+      [
+       "Spell_Seasonal_June_w3",
+       "Spell_Seasonal_June_w4",
+       "Spell_Seasonal_Aug_w4",
+       "Spell_Seasonal_Dec_w3",
+       "Spell_Seasonal_Dec_w4"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_S4_8",
+    "name": "Triggered Demise",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Spell_Seasonal_July_w1",
+       "Spell_Seasonal_July_w2",
+       "Spell_Seasonal_July_w3",
+       "Spell_Seasonal_July_w4",
+       "Spell_Seasonal_Aug_w1",
+       "Spell_Seasonal_Aug_w2",
+       "Spell_Seasonal_Aug_w3",
+       "Spell_Seasonal_Oct_w1",
+       "Spell_Seasonal_Oct_w2",
+       "Spell_Seasonal_Oct_w3",
+       "Spell_Seasonal_Oct_w4",
+       "Spell_Seasonal_Dec_w1"
+      ],
+      [
+       "Spell_Seasonal_July_w1",
+       "Spell_Seasonal_July_w2",
+       "Spell_Seasonal_July_w3",
+       "Spell_Seasonal_July_w4",
+       "Spell_Seasonal_Aug_w1",
+       "Spell_Seasonal_Aug_w2",
+       "Spell_Seasonal_Aug_w3",
+       "Spell_Seasonal_Oct_w1",
+       "Spell_Seasonal_Oct_w2",
+       "Spell_Seasonal_Oct_w3",
+       "Spell_Seasonal_Oct_w4",
+       "Spell_Seasonal_Dec_w1",
+       "Spell_Seasonal_Dec_w2",
+       "Spell_Seasonal_Dec_w3",
+       "Spell_Seasonal_Dec_w4"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_S6_11",
+    "name": "First Round Keg",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Spell_Seasonal_Oct_w1"
+      ],
+      [
+       "Spell_Seasonal_Oct_w1",
+       "Spell_Seasonal_Dec_w2",
+       "Spell_Seasonal_Dec_w3",
+       "Spell_Seasonal_Dec_w4"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_S6_15",
+    "name": "Free Drink",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Spell_Seasonal_July_w2",
+       "Spell_Seasonal_July_w3",
+       "Spell_Seasonal_July_w4"
+      ],
+      [
+       "Spell_Seasonal_July_w2",
+       "Spell_Seasonal_July_w3",
+       "Spell_Seasonal_July_w4",
+       "Spell_Seasonal_Dec_w4"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_S6_9",
+    "name": "Golden Scarab",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Spell_Seasonal_May",
+       "Spell_Seasonal_June_w4",
+       "Spell_Seasonal_Aug_w1",
+       "Spell_Seasonal_Aug_w2",
+       "Spell_Seasonal_Aug_w3",
+       "Spell_Seasonal_Sep_w4",
+       "Spell_Seasonal_Nov_w4"
+      ],
+      [
+       "Spell_Seasonal_May",
+       "Spell_Seasonal_June_w4",
+       "Spell_Seasonal_Aug_w1",
+       "Spell_Seasonal_Aug_w2",
+       "Spell_Seasonal_Aug_w3",
+       "Spell_Seasonal_Sep_w4",
+       "Spell_Seasonal_Nov_w4",
+       "Spell_Seasonal_Dec_w4"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_S7_4",
+    "name": "Shieldbasher's Tactics",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Spell_Seasonal_July_w3",
+       "Spell_Seasonal_July_w4",
+       "Spell_Seasonal_Dec_w1"
+      ],
+      [
+       "Spell_Seasonal_July_w3",
+       "Spell_Seasonal_July_w4",
+       "Spell_Seasonal_Dec_w1",
+       "Spell_Seasonal_Dec_w2",
+       "Spell_Seasonal_Dec_w3",
+       "Spell_Seasonal_Dec_w4"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_S9_1",
+    "name": "Anvil of Fates",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Spell_Seasonal_July_w1",
+       "Spell_Seasonal_July_w2",
+       "Spell_Seasonal_July_w3",
+       "Spell_Seasonal_Dec_w1"
+      ],
+      [
+       "Spell_Seasonal_July_w1",
+       "Spell_Seasonal_July_w2",
+       "Spell_Seasonal_July_w3",
+       "Spell_Seasonal_Dec_w1",
+       "Spell_Seasonal_Dec_w2"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_S9_5",
+    "name": "Blasted Barrel",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Spell_Seasonal_July_w4",
+       "Spell_Seasonal_Aug_w1",
+       "Spell_Seasonal_Aug_w2",
+       "Spell_Seasonal_Nov_w4"
+      ],
+      [
+       "Spell_Seasonal_July_w4",
+       "Spell_Seasonal_Aug_w1",
+       "Spell_Seasonal_Aug_w2",
+       "Spell_Seasonal_Nov_w4",
+       "Spell_Seasonal_Dec_w3",
+       "Spell_Seasonal_Dec_w4"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "dealer",
+    "id": "elyra",
+    "name": "Elyra",
+    "dealer": "elyra",
+    "kind": "changed",
+    "fields": {
+     "unitIds#": [
+      100,
+      103
+     ]
+    }
+   },
+   {
+    "entity": "dealer",
+    "id": "gorm",
+    "name": "Gorm",
+    "dealer": "gorm",
+    "kind": "changed",
+    "fields": {
+     "unitIds#": [
+      109,
+      114
+     ]
+    }
+   },
+   {
+    "entity": "dealer",
+    "id": "jingle_jack",
+    "name": "Jingle Jack",
+    "dealer": "jingle_jack",
+    "kind": "changed",
+    "fields": {
+     "unitIds#": [
+      103,
+      105
+     ]
+    }
+   }
+  ]
+ },
+ {
   "id": "20261219T183642Z",
   "from": "20261219T183640Z",
   "to": "2026-12-19T18:36:42+00:00",

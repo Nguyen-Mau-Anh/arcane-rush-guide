@@ -22,7 +22,7 @@ In game this reward is called the **Triple Reward**. That is the name of the con
 
 ### How golden abilities change
 
-The official wiki shows golden text only inside card images. The community planner has golden text for 1,522 of the 1,571 shop cards. A quick count of that text:
+The official wiki shows golden text only inside card images. The community planner has golden text for 1,532 of the 1,581 shop cards. A quick count of that text, made before the 10 cards of 18 December 2026:
 
 - about a third (527) are **the same sentence with every number doubled**,
 - about half (794) **change the wording**,
