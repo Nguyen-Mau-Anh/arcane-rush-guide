@@ -3781,6 +3781,26 @@
      "card": "Seraphine Bloodwind",
      "why": "Plunder(1): front Pirate +3/+3 permanently"
     }
+   ],
+   "board": [
+    {
+     "card": "Bodacious Booty"
+    },
+    {
+     "card": "Tsunami Titan"
+    },
+    {
+     "card": "Ruthless Bounty Hunter"
+    },
+    {
+     "card": "Admiral Booty Bill"
+    },
+    {
+     "card": "Seraphine Bloodwind"
+    },
+    {
+     "card": "Astute Dynamax"
+    }
    ]
   },
   {
@@ -3906,6 +3926,26 @@
     {
      "card": "Sun-Kissed Seraphine",
      "why": "+4/+4 to all units per combat open"
+    }
+   ],
+   "board": [
+    {
+     "card": "Staycation Leviathan"
+    },
+    {
+     "card": "Twofold Pilot"
+    },
+    {
+     "card": "Bodacious Booty"
+    },
+    {
+     "card": "Big Kahuna Titan"
+    },
+    {
+     "card": "Sun-Kissed Seraphine"
+    },
+    {
+     "card": "Admiral Booty Bill"
     }
    ]
   },
@@ -4034,6 +4074,26 @@
      "card": "Seraphine Bloodwind",
      "why": "Plunder(1) front-row growth from Bounty drops"
     }
+   ],
+   "board": [
+    {
+     "card": "Cursed Bounty Board"
+    },
+    {
+     "card": "Booty Hunter"
+    },
+    {
+     "card": "Bloodhound Bounty Hunter"
+    },
+    {
+     "card": "Zahara Trueshot"
+    },
+    {
+     "card": "Cthul-Boo Leviathan"
+    },
+    {
+     "card": "Admiral Booty Bill"
+    }
    ]
   },
   {
@@ -4156,6 +4216,26 @@
      "card": "Arbiter Seraphine",
      "budget": "Seraphine the Fair",
      "why": "Gains keywords in shop per Pirate sold; passes them on"
+    }
+   ],
+   "board": [
+    {
+     "card": "Pie-rates Booty"
+    },
+    {
+     "card": "Blacklisted Bounty Board"
+    },
+    {
+     "card": "Lily-Livered Lockbeak"
+    },
+    {
+     "card": "Zahara Trueshot"
+    },
+    {
+     "card": "Cthul-Boo Leviathan"
+    },
+    {
+     "card": "Admiral Booty Bill"
     }
    ]
   }

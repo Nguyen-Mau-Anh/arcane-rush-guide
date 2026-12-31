@@ -3714,6 +3714,26 @@
      "budget": "Tekko Assassin",
      "why": "Kickstart and Death hand pulls"
     }
+   ],
+   "board": [
+    {
+     "card": "Nightclaw Posse"
+    },
+    {
+     "card": "Waylayer Lotus"
+    },
+    {
+     "card": "Shuriken Savant"
+    },
+    {
+     "card": "Straw Hat Outcast"
+    },
+    {
+     "card": "Front-loaded Shadybunny"
+    },
+    {
+     "card": "Saya's Fist"
+    }
    ]
   },
   {
@@ -3841,6 +3861,26 @@
      "budget": "Tekko Assassin",
      "why": "Death: summon 2 units from hand"
     }
+   ],
+   "board": [
+    {
+     "card": "Nightclaw Posse"
+    },
+    {
+     "card": "Kabukingpin"
+    },
+    {
+     "open": "Leave open for units from your hand"
+    },
+    {
+     "card": "Scarlet Ruse"
+    },
+    {
+     "card": "Phantom Invoker"
+    },
+    {
+     "card": "Shuriken Savant"
+    }
    ]
   },
   {
@@ -3963,6 +4003,26 @@
      "card": "Drop-Set Tekko",
      "budget": "Plate-Stacker Tekko",
      "why": "Stealth capturer: delayed Ambush entries"
+    }
+   ],
+   "board": [
+    {
+     "card": "Kabutitan"
+    },
+    {
+     "card": "Shinobro Alliance"
+    },
+    {
+     "card": "Drop-Set Tekko"
+    },
+    {
+     "card": "Whirling Raijin"
+    },
+    {
+     "card": "Front-loaded Shadybunny"
+    },
+    {
+     "card": "Saya's Deep-Squat Disciple"
     }
    ]
   }

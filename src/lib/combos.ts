@@ -33,6 +33,8 @@ export interface GamePlan {
   heroes?: string[]
   relics?: string[]
   loadout?: { card: string; budget?: string; why?: string }[]
+  /** final board in slot order: 1-3 front row, 4-6 back row. A seat is a card, or `open` text when it depends on the run */
+  board?: { card?: string; open?: string }[]
 }
 
 export interface DealerCombos {

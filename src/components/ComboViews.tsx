@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { refHref } from '../lib/content'
 import { CATEGORY_LABEL, CATEGORY_ORDER, RATING_ORDER, timingText, type Combo, type DealerCombos, type DealerMatchups, type Piece } from '../lib/combos'
 import { dealerName, resolveRef, type Indexes } from '../lib/data'
+import { BoardPlanner } from './BoardPlanner'
 import { Img } from './Details'
 
 const refType = (t: Piece['type']) => (t === 'keyword' ? 'kw' : t)
@@ -156,6 +157,7 @@ export function DealerCombosView({ data, idx }: { data: DealerCombos; idx: Index
                     {gp.relics?.map(n => <PieceChip key={n} p={namedPiece('relic', n)} idx={idx} />)}
                   </div>
                 )}
+                <BoardPlanner plan={gp} dealer={data.dealer} idx={idx} />
                 {gp.loadout && gp.loadout.length > 0 && (
                   <details className="loadout">
                     <summary>Recommended loadout ({gp.loadout.length} unit slots)</summary>

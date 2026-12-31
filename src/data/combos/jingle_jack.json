@@ -3476,6 +3476,26 @@
      "budget": "Heavy Death Metal",
      "why": "Warhorse engine"
     }
+   ],
+   "board": [
+    {
+     "card": "Sovereign Shakka"
+    },
+    {
+     "card": "Thrashing Death Metal"
+    },
+    {
+     "card": "Getova the Mighty"
+    },
+    {
+     "open": "Your best unit from faction 1"
+    },
+    {
+     "open": "Your best unit from faction 2"
+    },
+    {
+     "open": "Your best unit from faction 3"
+    }
    ]
   },
   {
@@ -3592,6 +3612,26 @@
      "card": "Death Metal Pays",
      "budget": "Heavy Death Metal",
      "why": "8 Coins per death"
+    }
+   ],
+   "board": [
+    {
+     "card": "Charging Unity"
+    },
+    {
+     "card": "Shay Everlight"
+    },
+    {
+     "card": "Death Metal Pays"
+    },
+    {
+     "card": "Double-Trouble Bjorn"
+    },
+    {
+     "card": "Vengeful Shakka"
+    },
+    {
+     "card": "Graveshift Lora Craft"
     }
    ]
   },
@@ -3710,6 +3750,26 @@
      "budget": "Heavy Death Metal",
      "why": "Warhorses"
     }
+   ],
+   "board": [
+    {
+     "open": "Your carry (Chosen Squire goes into it)"
+    },
+    {
+     "card": "Shay Everlight"
+    },
+    {
+     "card": "Getova the Mighty"
+    },
+    {
+     "card": "Thrashing Death Metal"
+    },
+    {
+     "card": "Sovereign Shakka"
+    },
+    {
+     "card": "Unity Unleashed"
+    }
    ]
   },
   {
@@ -3818,6 +3878,26 @@
      "card": "Heavy Death Metal",
      "budget": "Death Metal",
      "why": "Warhorses"
+    }
+   ],
+   "board": [
+    {
+     "card": "Charging Unity"
+    },
+    {
+     "card": "Well-Balanced Joke"
+    },
+    {
+     "card": "Honest Fellow"
+    },
+    {
+     "card": "Shay the Warden"
+    },
+    {
+     "card": "Vengeful Shakka"
+    },
+    {
+     "open": "Your best faction damage dealer"
     }
    ]
   }

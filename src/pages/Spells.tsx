@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
-import { Drawer, Img, SpellDetail } from '../components/Details'
+import { Drawer, Img, NO_ART, SpellDetail } from '../components/Details'
 import { norm, rarityKey, rarityLabel, RARITY_ORDER, type Item } from '../lib/data'
 import { useDocumentTitle, useIndexes, useQueryState } from '../lib/hooks'
 import { useCardParam } from './Units'
@@ -62,7 +62,7 @@ export default function Spells() {
           <div className="grid">
             {list.map(s => (
               <button key={s.id} type="button" className={`tile rarity-${rarityKey(s.rarity)}`} onClick={() => setSpell(s.id)}>
-                <Img src={s.image} alt="" />
+                <Img src={s.image} alt="" fallback={NO_ART} />
                 <span className="tile-name">{s.name}</span>
                 <span className="tile-meta">{rarityLabel(s.rarity)}</span>
               </button>
@@ -120,9 +120,9 @@ export function Items() {
             {list.length} of {idx.items.length}
           </p>
           <div className="grid">
-            {list.map(i => (
+            {[...list].sort((a, b) => Number(!a.image) - Number(!b.image)).map(i => (
               <button key={i.id} type="button" className="tile" onClick={() => setOpen(i)}>
-                <Img src={i.image} alt="" />
+                <Img src={i.image} alt="" fallback={NO_ART} />
                 <span className="tile-name">{i.name}</span>
                 <span className="tile-meta">{i.kind}</span>
               </button>
@@ -134,7 +134,7 @@ export function Items() {
         <Drawer onClose={() => setOpen(null)} label={open.name}>
           <div className="muted">{open.kind}</div>
           <h2>{open.name}</h2>
-          <Img src={open.image} alt={open.name} style={{ maxWidth: '16rem', margin: '1rem 0' }} />
+          <Img src={open.image} alt={open.name} style={{ maxWidth: '16rem', margin: '1rem 0' }} fallback={NO_ART} />
           {open.text && <div className="effect">{open.text}</div>}
           {open.goldenText && open.goldenText !== open.text && (
             <div className="effect golden">

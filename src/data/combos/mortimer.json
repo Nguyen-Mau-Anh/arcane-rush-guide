@@ -4159,6 +4159,26 @@
      "budget": "Countess Ghoulish",
      "why": "Avenge(1): ping all Undead + +5/+5"
     }
+   ],
+   "board": [
+    {
+     "card": "Zombie Spider Mama II"
+    },
+    {
+     "card": "Empress Ghoulish"
+    },
+    {
+     "card": "Zombie Fishman II"
+    },
+    {
+     "card": "Riptide Bulwark"
+    },
+    {
+     "card": "Zombie Shelob Syphi"
+    },
+    {
+     "card": "Zombie Seti"
+    }
    ]
   },
   {
@@ -4290,6 +4310,26 @@
      "budget": "Lady Ghoulish",
      "why": "+10/+10 Undead everywhere per death"
     }
+   ],
+   "board": [
+    {
+     "card": "Infesting Spider Mama"
+    },
+    {
+     "card": "Riptide Reaver"
+    },
+    {
+     "card": "Deathly Invoker"
+    },
+    {
+     "card": "Madame Ghoulish"
+    },
+    {
+     "card": "Baron Von Buffed"
+    },
+    {
+     "card": "Soul Reap Seti"
+    }
    ]
   },
   {
@@ -4420,6 +4460,26 @@
      "budget": "Countess Ghoulish",
      "why": "+8/+8 permanently per failed summon"
     }
+   ],
+   "board": [
+    {
+     "card": "Infesting Spider Mama"
+    },
+    {
+     "card": "Bloodless Mary"
+    },
+    {
+     "card": "Deathly Invoker"
+    },
+    {
+     "card": "Doyenne Ghoulish"
+    },
+    {
+     "card": "Spider Queen Syphi"
+    },
+    {
+     "card": "Soul Reap Seti"
+    }
    ]
   },
   {
@@ -4547,6 +4607,26 @@
      "card": "Countess Ghoulish",
      "budget": "Lady Ghoulish",
      "why": "+6/+6 permanently + copy"
+    }
+   ],
+   "board": [
+    {
+     "card": "Triplet Spider Mama"
+    },
+    {
+     "card": "Countess Ghoulish"
+    },
+    {
+     "card": "Riptide Finhead"
+    },
+    {
+     "card": "Syphi"
+    },
+    {
+     "card": "Baron Von Boost"
+    },
+    {
+     "card": "Soul Nuke Seti"
     }
    ]
   }

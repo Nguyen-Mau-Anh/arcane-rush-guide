@@ -3167,6 +3167,26 @@
      "budget": "Last-Call Gunnar",
      "why": "Play/End Turn Brews to all"
     }
+   ],
+   "board": [
+    {
+     "card": "Grand Vaultkeeper"
+    },
+    {
+     "card": "AWOL Warcrier"
+    },
+    {
+     "card": "Dromlim Smash"
+    },
+    {
+     "card": "Benevolent Protector"
+    },
+    {
+     "card": "Cheerer's Union"
+    },
+    {
+     "card": "Toastmaster Thorim"
+    }
    ]
   },
   {
@@ -3298,6 +3318,26 @@
      "budget": "Gunnar",
      "why": "2 Brews to all each End Turn"
     }
+   ],
+   "board": [
+    {
+     "card": "Grand Vaultkeeper"
+    },
+    {
+     "card": "Gunnar Copperhammer"
+    },
+    {
+     "card": "AWOL Warcrier"
+    },
+    {
+     "card": "Cheerer's Union"
+    },
+    {
+     "card": "Dromlim Smash"
+    },
+    {
+     "card": "Brew-Mammy Boima"
+    }
    ]
   },
   {
@@ -3427,6 +3467,26 @@
      "budget": "Last-Call Gunnar",
      "why": "Kickstart: 2 Splash-Brews to all"
     }
+   ],
+   "board": [
+    {
+     "card": "Tab Patron Dromlim"
+    },
+    {
+     "card": "AWOL Warcrier"
+    },
+    {
+     "card": "Splashguard Skab"
+    },
+    {
+     "card": "Barrel-Beat Thorim"
+    },
+    {
+     "card": "Pint-Pilfered Gunnar"
+    },
+    {
+     "card": "Cheerer's Union"
+    }
    ]
   },
   {
@@ -3555,6 +3615,26 @@
      "card": "Taxmaster Gunnar",
      "budget": "Last-Call Gunnar",
      "why": "Sell (or Guy Dunyen): Discover + full hand"
+    }
+   ],
+   "board": [
+    {
+     "card": "Dromlim Stoutheart"
+    },
+    {
+     "card": "Big-Spender Boima"
+    },
+    {
+     "card": "Self-Serving Alchemist"
+    },
+    {
+     "card": "Union Benefactor"
+    },
+    {
+     "card": "Taxmaster Gunnar"
+    },
+    {
+     "card": "Toastmaster Thorim"
     }
    ]
   }

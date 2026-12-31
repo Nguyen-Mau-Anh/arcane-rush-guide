@@ -3958,6 +3958,26 @@
      "budget": "Barnaby Brightspark",
      "why": "2 Augment Spells per Start Turn"
     }
+   ],
+   "board": [
+    {
+     "card": "Doodling Auto Bot"
+    },
+    {
+     "card": "Botsitter Gamba"
+    },
+    {
+     "card": "Funicycle Joyride"
+    },
+    {
+     "card": "Wrenching Outmaneuver"
+    },
+    {
+     "card": "Johnny Octane"
+    },
+    {
+     "card": "Bro Over 9000"
+    }
    ]
   },
   {
@@ -4086,6 +4106,26 @@
      "card": "Patented Barnaby",
      "budget": "Barnaby Brightspark",
      "why": "Death: 1 Module + up to 10 repeats"
+    }
+   ],
+   "board": [
+    {
+     "card": "Patented Barnaby"
+    },
+    {
+     "card": "Watts the Freak"
+    },
+    {
+     "card": "Botsitter Legion"
+    },
+    {
+     "card": "Junkyard Assembly"
+    },
+    {
+     "card": "Double-Trouble Bjorn"
+    },
+    {
+     "card": "Master Outmaneuver"
     }
    ]
   },
@@ -4217,6 +4257,26 @@
      "budget": "Barnaby Bulbstring",
      "why": "Dead Gnome's strongest MegaMod becomes a body"
     }
+   ],
+   "board": [
+    {
+     "card": "Barnaby Festivolt"
+    },
+    {
+     "card": "Snow Day Botsitter"
+    },
+    {
+     "card": "Cookie-Sass Lass"
+    },
+    {
+     "card": "Santa's Little Deliverer"
+    },
+    {
+     "card": "Johnny Octane"
+    },
+    {
+     "card": "Ho-Ho-Bro 9000"
+    }
    ]
   },
   {
@@ -4345,6 +4405,26 @@
      "card": "Live-Wire Barnaby",
      "budget": "Barnaby",
      "why": "4 Module gives per copy"
+    }
+   ],
+   "board": [
+    {
+     "card": "Grit & Grind Outmaneuver"
+    },
+    {
+     "card": "Botsitter Gamba"
+    },
+    {
+     "card": "Captain Sparks McFly"
+    },
+    {
+     "card": "Collab Lass"
+    },
+    {
+     "card": "Johnny Jenkins"
+    },
+    {
+     "card": "Bro Over 9000"
     }
    ]
   }

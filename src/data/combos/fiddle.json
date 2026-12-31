@@ -3250,6 +3250,26 @@
      "budget": "Wheezing Convoy",
      "why": "Taunt front + free card"
     }
+   ],
+   "board": [
+    {
+     "card": "Megashroom Meltdown"
+    },
+    {
+     "card": "Protective Pranksters"
+    },
+    {
+     "card": "Overhead Outrider"
+    },
+    {
+     "card": "Rampant-Ref Dodo"
+    },
+    {
+     "card": "Halfback Glowcap"
+    },
+    {
+     "card": "Delirious Duo"
+    }
    ]
   },
   {
@@ -3379,6 +3399,26 @@
      "card": "Ruinous Convoy",
      "budget": "Wheezing Convoy",
      "why": "Taunt; summon AND get a Death Goblin"
+    }
+   ],
+   "board": [
+    {
+     "card": "Prize-Winning Shroomer"
+    },
+    {
+     "card": "Crash-Course Outrider"
+    },
+    {
+     "card": "Fumigator got Rhythm!"
+    },
+    {
+     "card": "Apex Dodo"
+    },
+    {
+     "card": "Smug Rigger"
+    },
+    {
+     "card": "Double-Trouble Bjorn"
     }
    ]
   },
@@ -3510,6 +3550,26 @@
      "budget": "Scrapkin Convoy",
      "why": "Taunt; free Death Goblins"
     }
+   ],
+   "board": [
+    {
+     "card": "Holy Diver Straggler"
+    },
+    {
+     "card": "Fumigator got Rhythm!"
+    },
+    {
+     "card": "Groupie Sapper"
+    },
+    {
+     "card": "Foolhardy Outrider"
+    },
+    {
+     "card": "Spring-Loaded Pranksters"
+    },
+    {
+     "card": "Encore Megashroom"
+    }
    ]
   },
   {
@@ -3637,6 +3697,26 @@
      "card": "Juiced-Up Convoy",
      "budget": "Scrapkin Convoy",
      "why": "Taunt; get a Goblin with half its DMG"
+    }
+   ],
+   "board": [
+    {
+     "card": "Megashroom Meltdown"
+    },
+    {
+     "card": "Frothing Guzzler"
+    },
+    {
+     "card": "Madcap Enjoyer"
+    },
+    {
+     "card": "Apex Dodo"
+    },
+    {
+     "card": "Glowcap Cherisher"
+    },
+    {
+     "card": "Frantic Fumigator"
     }
    ]
   }

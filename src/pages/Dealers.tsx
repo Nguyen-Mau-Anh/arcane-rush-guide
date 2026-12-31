@@ -1,6 +1,6 @@
 import { useMemo } from 'react'
 import { Link, NavLink, useParams } from 'react-router-dom'
-import { Drawer, HeroDetail, Img, RelicDetail, SpellDetail, UnitDetail } from '../components/Details'
+import { Drawer, HeroDetail, Img, NO_ART, RelicDetail, SpellDetail, UnitDetail } from '../components/Details'
 import { Markdown } from '../components/Markdown'
 import { headingsOf, loadDoc } from '../lib/content'
 import { rarityKey, rarityLabel } from '../lib/data'
@@ -176,7 +176,7 @@ export function DealerPage() {
           <div className="grid">
             {spells.map(s => (
               <button key={s.id} type="button" className={`tile rarity-${rarityKey(s.rarity)}`} onClick={() => setSpell(s.id)}>
-                <Img src={s.image} alt="" />
+                <Img src={s.image} alt="" fallback={NO_ART} />
                 <span className="tile-name">{s.name}</span>
                 <span className="tile-meta">{rarityLabel(s.rarity)}</span>
               </button>

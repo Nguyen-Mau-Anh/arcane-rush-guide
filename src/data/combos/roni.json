@@ -3648,6 +3648,26 @@
      "budget": "Senior Archivist",
      "why": "+12/+12 per Combo this game at Kickstart"
     }
+   ],
+   "board": [
+    {
+     "card": "Unifying Swordmaster"
+    },
+    {
+     "card": "Recaller Lyrielle"
+    },
+    {
+     "card": "Glorious Enchanter"
+    },
+    {
+     "card": "Faelan Twinspell"
+    },
+    {
+     "card": "Triumphant Archivist"
+    },
+    {
+     "card": "Echo Weaver"
+    }
    ]
   },
   {
@@ -3775,6 +3795,26 @@
      "card": "Chaining Archivist",
      "budget": "Archivist",
      "why": "Row +8/+8 per Elf played"
+    }
+   ],
+   "board": [
+    {
+     "card": "Chaining Archivist"
+    },
+    {
+     "card": "Recaller Lyrielle"
+    },
+    {
+     "card": "Faelan Twinspell"
+    },
+    {
+     "card": "Resplendant Weaver"
+    },
+    {
+     "card": "Archmage Caedrel"
+    },
+    {
+     "card": "Stoic Aeris"
     }
    ]
   },
@@ -3905,6 +3945,26 @@
      "budget": "Form-Check Archivist",
      "why": "Shop Elves +6/+4 per Combo this game"
     }
+   ],
+   "board": [
+    {
+     "card": "Unifying Swordmaster"
+    },
+    {
+     "card": "Master Enchanter"
+    },
+    {
+     "card": "Superman Caedrel"
+    },
+    {
+     "card": "Flexing Archivist"
+    },
+    {
+     "card": "Melody the Scion"
+    },
+    {
+     "card": "Flowing Everglow"
+    }
    ]
   },
   {
@@ -4031,6 +4091,26 @@
      "card": "Recurring Archivist",
      "budget": "Archivist",
      "why": "Allies +6/+4 per Combo"
+    }
+   ],
+   "board": [
+    {
+     "card": "Oakheart Warden"
+    },
+    {
+     "card": "Selfless Tactician"
+    },
+    {
+     "card": "Poised Stag"
+    },
+    {
+     "card": "Windstrike Grandmaster"
+    },
+    {
+     "card": "Sharpshooter Aeris"
+    },
+    {
+     "card": "Peak Caedrel"
     }
    ]
   }

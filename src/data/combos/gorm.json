@@ -3415,6 +3415,26 @@
      "budget": "Enraged Yeti on the Rocks",
      "why": "Late carry. Yeti deaths from Munchkins feed it."
     }
+   ],
+   "board": [
+    {
+     "card": "Rival Yaketi Yak"
+    },
+    {
+     "card": "Tucked Yeti Chonker"
+    },
+    {
+     "card": "Frosty Testudo"
+    },
+    {
+     "card": "Battle-scarred Mountaineer"
+    },
+    {
+     "card": "Hailwing Zenith"
+    },
+    {
+     "card": "Glacial Gains: Warcry"
+    }
    ]
   },
   {
@@ -3543,6 +3563,26 @@
      "budget": "Enraged Yeti on the Rocks",
      "why": "Multistrike carry, +6/+6 permanently and Cleave per Survive."
     }
+   ],
+   "board": [
+    {
+     "card": "Cold as Ice Queen"
+    },
+    {
+     "card": "Volley Yeti Huckster"
+    },
+    {
+     "card": "Rhino Ravager"
+    },
+    {
+     "card": "Superfan Mama Yeti"
+    },
+    {
+     "card": "Rampaging Yeti on the Rocks"
+    },
+    {
+     "card": "Peerless Protector"
+    }
    ]
   },
   {
@@ -3670,6 +3710,26 @@
      "budget": "Enraged Yeti on the Rocks",
      "why": "+15 DMG permanently per Yeti death."
     }
+   ],
+   "board": [
+    {
+     "card": "Scheming Yeti Munchkins"
+    },
+    {
+     "card": "Frozen Yeti Chonker"
+    },
+    {
+     "card": "Yaketi Yeti Bros"
+    },
+    {
+     "card": "Charging Mama Yeti"
+    },
+    {
+     "card": "Vengeful Yeti on the Rocks"
+    },
+    {
+     "card": "Touchline Tantrum Glacial Gains"
+    }
    ]
   },
   {
@@ -3795,6 +3855,26 @@
      "card": "Vengeful Yeti on the Rocks",
      "budget": "Enraged Yeti on the Rocks",
      "why": "Grows from every Yeti death in this plan."
+    }
+   ],
+   "board": [
+    {
+     "card": "Super Yeti Bros"
+    },
+    {
+     "card": "Rebounding Testudo"
+    },
+    {
+     "card": "Hunting Wolf Gang"
+    },
+    {
+     "card": "Touchline Tantrum Glacial Gains"
+    },
+    {
+     "card": "Double-Trouble Bjorn"
+    },
+    {
+     "card": "Knee Slide Yeti Huckster"
     }
    ]
   }

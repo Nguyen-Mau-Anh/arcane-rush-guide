@@ -1,7 +1,8 @@
 import { useMemo, type ReactNode } from 'react'
 import { Markdown } from '../components/Markdown'
 import { Link, useSearchParams } from 'react-router-dom'
-import { Img } from '../components/Details'
+import { Img, NO_ART } from '../components/Details'
+import { REMOVED_VIDEOS, videoId } from '../lib/videos'
 import { slugify } from '../lib/content'
 import {
   dealerName,
@@ -302,7 +303,7 @@ export function Packs() {
               <div className="grid" style={{ gridTemplateColumns: 'repeat(auto-fill, minmax(8rem, 1fr))' }}>
                 {cards.map(u => (
                   <Link key={u!.id} to={`/units?card=${u!.id}`} className={`tile rarity-${rarityKey(u!.rarity)}`}>
-                    <Img src={u!.image} alt="" />
+                    <Img src={u!.image} alt="" fallback={NO_ART} />
                     <span className="tile-name">{u!.name}</span>
                     <span className="tile-meta">
                       {rarityLabel(u!.rarity)} · {dealerName(idx, u!.dealer)}
@@ -321,7 +322,7 @@ export function Packs() {
 export function Videos() {
   useDocumentTitle('Gameplay videos')
   const videos = useAsync<Video[]>(loadVideos)
-  const sorted = useMemo(() => [...(videos ?? [])].sort((a, b) => String(b.date ?? '').localeCompare(String(a.date ?? ''))), [videos])
+  const sorted = useMemo(() => (videos ?? []).filter(v => !REMOVED_VIDEOS.has(videoId(v))).sort((a, b) => String(b.date ?? '').localeCompare(String(a.date ?? ''))), [videos])
   return (
     <>
       <div className="page-head">
@@ -334,7 +335,7 @@ export function Videos() {
         <div className="video-grid">
           {sorted.map((v, i) => (
             <a key={i} className="video" href={v.url} target="_blank" rel="noopener noreferrer">
-              <img src={`https://i.ytimg.com/vi/${v.yt_id ?? v.ytId}/hqdefault.jpg`} alt="" loading="lazy" onError={e => ((e.currentTarget as HTMLImageElement).style.visibility = 'hidden')} />
+              <Img src={`https://i.ytimg.com/vi/${videoId(v)}/hqdefault.jpg`} fallback="Thumbnail unavailable" />
               <strong>{v.title}</strong>
               <span>
                 {v.channel} {v.date ? `· ${fmtDate(v.date)}` : ''}

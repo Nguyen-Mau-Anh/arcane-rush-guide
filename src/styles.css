@@ -1441,3 +1441,127 @@ button {
 .sheet code {
   overflow-wrap: anywhere;
 }
+
+/* ---------------- missing art ---------------- */
+.art-missing {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  aspect-ratio: 599 / 740;
+  padding: 0.5rem;
+  border: 1px dashed var(--felt-line);
+  border-radius: 6px;
+  background: var(--felt-deep);
+  color: var(--on-felt-soft);
+  font-family: var(--font-ui);
+  font-size: 0.8rem;
+  line-height: 1.25;
+  text-align: center;
+}
+.preview-media .art-missing {
+  width: 6.5rem;
+  flex: none;
+  align-self: flex-start;
+}
+.video .art-missing {
+  aspect-ratio: 16 / 9;
+}
+
+/* ---------------- final board + stand-ins ---------------- */
+.board-plan {
+  margin-top: 0.8rem;
+  font-family: var(--font-ui);
+}
+.board-plan h5 {
+  margin: 0;
+  font-size: 1rem;
+}
+.plan .board-hint {
+  margin: 0.1rem 0 0.4rem;
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+}
+.board-row-label {
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+.board-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.5rem;
+  margin: 0.2rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.seat {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.25rem;
+  padding: 0.4rem;
+  border: 1px solid var(--parchment-line);
+  border-radius: 8px;
+  background: var(--parchment-deep);
+  font-size: 0.85rem;
+  line-height: 1.2;
+  overflow-wrap: break-word;
+}
+.seat img {
+  width: 100%;
+  aspect-ratio: 599 / 740;
+  object-fit: contain;
+}
+.seat small {
+  color: var(--ink-soft);
+}
+.seat-swapped {
+  border: 2px solid var(--arcane);
+}
+.seat-open {
+  align-items: center;
+  justify-content: center;
+  min-height: 6rem;
+  border-style: dashed;
+  background: none;
+  color: var(--ink-soft);
+  text-align: center;
+}
+.seat button {
+  width: 100%;
+  min-height: 2rem;
+  padding: 0.2rem 0.3rem;
+  border: 1px solid var(--ink-soft);
+  border-radius: 6px;
+  background: var(--parchment);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+.seat small + button,
+.seat a + button {
+  margin-top: auto;
+}
+.seat button:hover {
+  border-color: var(--arcane);
+  color: var(--arcane-ink);
+}
+.alternatives ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.alternatives li + li {
+  margin-top: 0.35rem;
+}
+.alternatives li small {
+  display: block;
+  color: var(--ink-soft);
+}
+.alternatives .is-missing {
+  opacity: 0.6;
+  text-decoration: line-through;
+}

@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
-import { Drawer, Img, UnitDetail } from '../components/Details'
+import { Drawer, Img, NO_ART, UnitDetail } from '../components/Details'
 import { dealerName, norm, rarityKey, rarityLabel, RARITY_ORDER, type Unit } from '../lib/data'
 import { useDocumentTitle, useIndexes, useQueryState } from '../lib/hooks'
 
@@ -22,7 +22,7 @@ export function useCardParam(key = 'card') {
 export function UnitTile({ u, golden, onOpen }: { u: Unit; golden?: boolean; onOpen: (id: string) => void }) {
   return (
     <button type="button" className={`tile rarity-${rarityKey(u.rarity)}`} onClick={() => onOpen(u.id)} aria-label={`${u.name}, tier ${u.tier}`}>
-      <Img src={golden ? u.goldenImage : u.image} alt="" />
+      <Img src={golden ? u.goldenImage : u.image} alt="" fallback={NO_ART} />
       <span className="tile-name">{u.name}</span>
       <span className="tile-meta">
         T{u.tier} · <span className="stat stat-atk">{golden ? u.goldenAttack : u.attack}</span>/

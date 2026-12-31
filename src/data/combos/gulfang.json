@@ -3862,6 +3862,26 @@
      "budget": "Roosted Maw",
      "why": "Death: Dragons +5/+5 per devour this game"
     }
+   ],
+   "board": [
+    {
+     "card": "Ru the Tyrant"
+    },
+    {
+     "card": "Guardian Subjugator"
+    },
+    {
+     "card": "Wyrm Archon"
+    },
+    {
+     "open": "A cheap Dragon for Righteous Rong to eat"
+    },
+    {
+     "card": "Righteous Rong"
+    },
+    {
+     "card": "Overcharged Voltara"
+    }
    ]
   },
   {
@@ -3991,6 +4011,26 @@
      "budget": "Maw",
      "why": "Taunt + capture-kill"
     }
+   ],
+   "board": [
+    {
+     "card": "Bonzo Guardian"
+    },
+    {
+     "card": "Slashy Rong"
+    },
+    {
+     "open": "Leave open for summons"
+    },
+    {
+     "card": "Funkadelic Noxious Drake"
+    },
+    {
+     "card": "Thunderstrucked Voltara"
+    },
+    {
+     "open": "Leave open for summons"
+    }
    ]
   },
   {
@@ -4117,6 +4157,26 @@
      "card": "Gluttonous Maw",
      "budget": "Maw",
      "why": "Taunt, gain captured stats if it survives"
+    }
+   ],
+   "board": [
+    {
+     "card": "Extremely Sore Loser"
+    },
+    {
+     "card": "Ru the Tyrant"
+    },
+    {
+     "open": "Leave open for Voltara's copy"
+    },
+    {
+     "card": "Lonewing Alpha"
+    },
+    {
+     "card": "Voltara the Cyclone"
+    },
+    {
+     "open": "Leave open (feeds Lonewing Alpha)"
     }
    ]
   }

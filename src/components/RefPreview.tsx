@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { dealerName, rarityKey, rarityLabel, relicText, resolveRef as resolve, type Dealer, type Hero, type Indexes, type Keyword, type Relic, type Item, type Spell, type Unit } from '../lib/data'
 import { useIndexes } from '../lib/hooks'
+import { Img, NO_ART } from './Details'
 import { slugify } from '../lib/content'
 
 interface Target {
@@ -23,7 +24,7 @@ function PreviewBody({ idx, type, name, id }: { idx: Indexes; type: string; name
     if (!u) return <p>No unit called “{name}” in the data.</p>
     return (
       <div className="preview-media">
-        <img src={u.image} alt="" />
+        <Img src={u.image} fallback={NO_ART} />
         <div>
           <h4>{u.name}</h4>
           <div className="meta">
@@ -49,7 +50,7 @@ function PreviewBody({ idx, type, name, id }: { idx: Indexes; type: string; name
     if (!h) return <p>No hero called “{name}” in the data.</p>
     return (
       <div className="preview-media">
-        <img src={h.image} alt="" />
+        <Img src={h.image} fallback={NO_ART} />
         <div>
           <h4>{h.name}</h4>
           <div className="meta">
@@ -69,7 +70,7 @@ function PreviewBody({ idx, type, name, id }: { idx: Indexes; type: string; name
     const top = r.levels[r.levels.length - 1]
     return (
       <div className="preview-media">
-        <img src={r.image} alt="" style={{ width: '4.5rem' }} />
+        <Img src={r.image} style={{ width: '4.5rem' }} />
         <div>
           <h4>{r.name}</h4>
           <div className="meta">
@@ -87,7 +88,7 @@ function PreviewBody({ idx, type, name, id }: { idx: Indexes; type: string; name
     if (!s) return <p>No spell called “{name}” in the data.</p>
     return (
       <div className="preview-media">
-        {s.image && <img src={s.image} alt="" />}
+        <Img src={s.image} fallback={NO_ART} />
         <div>
           <h4>{s.name}</h4>
           <div className="meta">{rarityLabel(s.rarity)} spell</div>
@@ -112,7 +113,7 @@ function PreviewBody({ idx, type, name, id }: { idx: Indexes; type: string; name
     if (!d) return <p>Unknown dealer.</p>
     return (
       <div className="preview-media">
-        <img src={d.image} alt="" />
+        <Img src={d.image} />
         <div>
           <h4>{d.name}</h4>
           <div className="meta">{d.faction}</div>
@@ -126,7 +127,7 @@ function PreviewBody({ idx, type, name, id }: { idx: Indexes; type: string; name
     if (!it) return <p>No card called “{name}” in the data.</p>
     return (
       <div className="preview-media">
-        {it.image && <img src={it.image} alt="" />}
+        <Img src={it.image} fallback={NO_ART} />
         <div>
           <h4>{it.name}</h4>
           <div className="meta">{it.kind.replace(/-/g, ' ')}</div>

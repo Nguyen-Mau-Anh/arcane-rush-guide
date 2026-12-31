@@ -3339,6 +3339,26 @@
      "budget": "Ruler",
      "why": "Gains the stats of every sacrificed unit."
     }
+   ],
+   "board": [
+    {
+     "card": "Starbound Ruler"
+    },
+    {
+     "open": "Your biggest Paragon or Guardian"
+    },
+    {
+     "card": "Crimson Tonalli"
+    },
+    {
+     "card": "Playday Oracle"
+    },
+    {
+     "card": "Pa-Rum-Pum Drummer"
+    },
+    {
+     "card": "Sacrificial Chalchi"
+    }
    ]
   },
   {
@@ -3468,6 +3488,26 @@
      "budget": "Snow-Shield Ruler",
      "why": "Banks half of sacrificed allies; Paragon when sacrificed."
     }
+   ],
+   "board": [
+    {
+     "open": "A Guardian"
+    },
+    {
+     "open": "A second Guardian"
+    },
+    {
+     "card": "Slammin' Chalchi"
+    },
+    {
+     "card": "Primordial Vengeance"
+    },
+    {
+     "card": "Lady Tonalli's Bond"
+    },
+    {
+     "card": "Floating Ghost Stepper"
+    }
    ]
   },
   {
@@ -3594,6 +3634,26 @@
      "card": "Starbound Ruler",
      "budget": "Ruler",
      "why": "Takes the stats of every sacrificed unit."
+    }
+   ],
+   "board": [
+    {
+     "card": "Starbound Ruler"
+    },
+    {
+     "open": "Xolotl Guardian (from Altar of Divinity)"
+    },
+    {
+     "card": "Flexing Cuicapicqui"
+    },
+    {
+     "card": "Primordial Exorcist"
+    },
+    {
+     "card": "Tide Bender"
+    },
+    {
+     "card": "Sacrificial Chalchi"
     }
    ]
   }

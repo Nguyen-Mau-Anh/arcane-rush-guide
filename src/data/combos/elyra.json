@@ -3292,6 +3292,26 @@
      "budget": "Zephyr Handler",
      "why": "+12/+12 per cast, cast last"
     }
+   ],
+   "board": [
+    {
+     "card": "Tempestuous Strix"
+    },
+    {
+     "card": "Archmagus Fizzlewick"
+    },
+    {
+     "card": "Attack-Mode Talos"
+    },
+    {
+     "card": "Harmonic Astrolabe"
+    },
+    {
+     "card": "Spellweaver Beatrix"
+    },
+    {
+     "card": "Starbound Zephyr"
+    }
    ]
   },
   {
@@ -3420,6 +3440,26 @@
      "card": "Starbound Zephyr",
      "budget": "Zephyr Handler",
      "why": "+12/+12 per cast"
+    }
+   ],
+   "board": [
+    {
+     "card": "Monolithic Talos"
+    },
+    {
+     "card": "Tempestuous Strix"
+    },
+    {
+     "card": "Warded Spire"
+    },
+    {
+     "card": "Recursive Fizzlewick"
+    },
+    {
+     "card": "Starbound Zephyr"
+    },
+    {
+     "card": "Core-Crystal Astrolabe"
     }
    ]
   },
@@ -3550,6 +3590,26 @@
      "card": "Feather-Storm Zephyr",
      "budget": "Zephyr",
      "why": "Channel grows team Kickstart buff"
+    }
+   ],
+   "board": [
+    {
+     "card": "Titanic Talos"
+    },
+    {
+     "card": "Moonlit Strix"
+    },
+    {
+     "card": "Warded Spire"
+    },
+    {
+     "card": "Lightweaver Ambrose"
+    },
+    {
+     "card": "Feather-Storm Zephyr"
+    },
+    {
+     "card": "Radiant Beatrix"
     }
    ]
   }

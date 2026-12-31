@@ -3426,6 +3426,26 @@
      "budget": "Lucifair",
      "why": "Late cash-out: absorbs your pumped hand at Kickstart"
     }
+   ],
+   "board": [
+    {
+     "card": "Hardented Wrath"
+    },
+    {
+     "card": "Trivela Chainbreaker"
+    },
+    {
+     "card": "Balrock the Fallen"
+    },
+    {
+     "card": "Mild Gorgon Zola"
+    },
+    {
+     "card": "Late-Registered Demonologist"
+    },
+    {
+     "card": "Unbothered Soulflame"
+    }
    ]
   },
   {
@@ -3556,6 +3576,26 @@
      "budget": "Lucifair",
      "why": "Kickstart: discard whole hand, gain stats"
     }
+   ],
+   "board": [
+    {
+     "card": "Maestro Soulflame"
+    },
+    {
+     "card": "Ankle-Breaker Bullish"
+    },
+    {
+     "open": "Leave open for Ankle-Breaker summons"
+    },
+    {
+     "card": "MVP Lucifair"
+    },
+    {
+     "card": "Web-Hands Doomsayer"
+    },
+    {
+     "card": "Box-to-Box Hellspawn"
+    }
    ]
   },
   {
@@ -3683,6 +3723,26 @@
      "card": "Terrorizer Lucifair",
      "budget": "Lucifair",
      "why": "Frees a slot for Fangirl's summon and kills an enemy"
+    }
+   ],
+   "board": [
+    {
+     "card": "Fangirl Gorgon Zola"
+    },
+    {
+     "card": "Sweeper Hellspawn"
+    },
+    {
+     "card": "Cleaving Cerberus"
+    },
+    {
+     "card": "Terrorizer Lucifair"
+    },
+    {
+     "card": "Soulflame Resurgence"
+    },
+    {
+     "card": "Soulkeeper Balrock"
     }
    ]
   }
