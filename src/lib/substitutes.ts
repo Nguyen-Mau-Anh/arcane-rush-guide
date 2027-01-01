@@ -175,25 +175,7 @@ export function boardSeats(plan: GamePlan, dealer: string, units: Unit[]): Board
 }
 
 /** Cards doing the main job first, whichever slot they come from; the same slot breaks ties. */
-function fallbackOrder(subs: Substitute[]): Substitute[] {
+export function bestFirst(subs: Substitute[]): Substitute[] {
   const rank = (s: Substitute) => (s.core ? 0 : s.job ? 2 : 4) + (s.kind === 'same-slot' ? 0 : 1)
   return [...subs].sort((a, b) => rank(a) - rank(b))
-}
-
-/** Who actually sits in each seat, given the cards the reader said they don't have. Never seats one unit slot twice. */
-export function resolveBoard(seats: BoardSeat[], missing: ReadonlySet<string>): (Unit | null)[] {
-  const used = new Set<string | undefined>()
-  const out = seats.map(s => {
-    if (!s.card || missing.has(s.card.id)) return null
-    used.add(s.card.family)
-    return s.card
-  })
-  seats.forEach((s, i) => {
-    if (!s.card || out[i]) return
-    const pick = fallbackOrder(s.subs).find(x => !missing.has(x.unit.id) && !used.has(x.unit.family))
-    if (!pick) return
-    used.add(pick.unit.family)
-    out[i] = pick.unit
-  })
-  return out
 }
