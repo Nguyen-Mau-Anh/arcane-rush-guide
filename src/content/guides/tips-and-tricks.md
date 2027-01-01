@@ -4,7 +4,7 @@ summary: 50 concrete, rules-grounded tips for every phase of an ARCANE RUSH run,
 order: 8
 ---
 
-Every tip here is built on a rule from the official wiki or on official card, hero and relic text. Where a tip relies on community testing or a creator's opinion, it says so. Card and relic text is from the Season 9 data (December 2026). Check the in-game text if a balance patch has landed since.
+Every tip here is built on a rule from the official wiki or on official card, hero and relic text. Where a tip relies on community testing or a creator's opinion, it says so. Card and relic text is from the Season 10 data (January 2027). Check the in-game text if a balance patch has landed since.
 
 **Rules this page leans on** (official Beginner Guide):
 
@@ -33,14 +33,14 @@ Every tip here is built on a rule from the official wiki or on official card, he
 
 9. **Aim for triples deliberately.** Three copies merge on their own into a Golden unit with the stats of the two strongest copies and a stronger ability. The shop pool holds 6 copies of each unit, and a copy you buy leaves the pool (official), so with 2 already in hand up to 4 more can still show up.
 10. **Upgrade first, then play your Golden.** A Golden placed on the board gives a Discover of *your current shop tier + 1*. If you can afford both this turn, upgrade the shop first so the Discover lands one tier higher.
-11. **Plan around the free relic at each new tier.** Each time the shop reaches a new tier you pick a relic of that tier. In the Season 9 rotation every faction dealer has exactly one relic at each of Tiers 2, 3, 4 and 5 (seasons data). So your options at each upgrade come from your 3 active dealers' relics of that tier. Read them before the run starts, so you know which upgrade gives the relic you want.
-12. **Take economy relics early when they are on offer.** In Season 9 these include:
-    - [[relic:Tiger Claw]] (Saya, T2): 5 coins after 2 turns.
-    - [[relic:Heavy Wheel]] (Mimi, T2): upgrades 1 cheaper each turn, 5 uses.
-    - [[relic:Drakeheart Ruby]] (Gulfang, T2): +1 maximum coins after 3 turns, 2 uses.
-    - [[relic:Trophy Necklace]] (Thunk, T3): 4 coins after your next buy.
-    - [[relic:Headhunter's Medal]] (Tuck, T3): +3 coins on every upgrade.
-    - [[relic:Fortune Blade]] (Xochi, T5): a coin for each of the first 2 sacrifices or sells each turn.
+11. **Plan around the free relic at each new tier.** Each time the shop reaches a new tier you pick a relic of that tier. In the Season 10 rotation every faction dealer has exactly one relic at each of Tiers 2, 3, 4 and 5 (seasons data). So your options at each upgrade come from your 3 active dealers' relics of that tier. Read them before the run starts, so you know which upgrade gives the relic you want.
+12. **Take economy relics early when they are on offer.** In January 2027 (Season 10) these include:
+    - [[relic:Warforged Pauldrons]] (Thunk, T2): 2 Coin Spells, or 4 if you won the last combat.
+    - [[relic:Sinister Charm]] (Brimlet, T2): 2 Coin Spells and +2/+2 to two allies.
+    - [[relic:Witch Broom]] (Mortimer, T2): a free first unit and a Coin Spell when you upgrade the shop.
+    - [[relic:Moon Dew]] (Roni, T3): playing a unit cuts the upgrade cost by 2, 4 uses.
+    - [[relic:Weekly Wages]] (Saya, T3): 2 coins a turn, 3 uses.
+    - [[relic:Bracer of Midas]] (Barmund, T5): +1 maximum coins, 3 uses.
 
     Content creator Vyper also lists "take economy relics" as a top-10 tip (community).
 13. **Put permanent buffs on units you will keep.** Stats gained in the Recruit Phase last the whole run. Stats gained in combat vanish at the next Recruit Phase unless the card says "permanently". So aim shop-phase buffs at your carries, not at filler you plan to sell.
@@ -104,7 +104,7 @@ Every tip here is built on a rule from the official wiki or on official card, he
 - Official Beginner Guide (run rules, economy, Goldens, relics, matchmaking): https://wiki.arcanerush.geargames.com/guide/beginner
 - Official Overhaul FAQ (dealers, heroes, relic and spell rotation): https://wiki.arcanerush.geargames.com/guide/overhaul-faq
 - Official Spells codex (Dealer Spells in Clan War and Gauntlet): https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Spells
-- Official card, hero and relic data and the Season 9 relic rotation (wiki data blocks `_He`, `_JK`, `_QK`, `_K4`): https://wiki.arcanerush.geargames.com
+- Official card, hero and relic data and the Season 10 relic rotation (wiki data blocks `_He`, `_JK`, `_QK`, `_K4`): https://wiki.arcanerush.geargames.com
 - Community card effect text, hero grades and targeting notes: https://arcanerushed.app
 - Vyper, "10 tips" video (community): https://www.youtube.com/watch?v=OkQWhziFjZs
 - Older Steam community discussions (unspent gold, coin cap; search snippets only): https://steamcommunity.com/app/3039040/discussions/

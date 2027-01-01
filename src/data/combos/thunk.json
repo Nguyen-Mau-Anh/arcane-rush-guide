@@ -1,7 +1,7 @@
 {
  "dealer": "thunk",
  "faction": "Orc",
- "asOfSeason": 9,
+ "asOfSeason": 10,
  "summary": "Thunk's Orcs win by attacking more often than the opponent and turning every swing into stats: Uruk Captain hands out Multistrike and Rage, and attack-count payoffs (Tyrranical Tul'Rag in combat, Taskmaster Tul'Rag/Chillin' Orclops/Thyra permanently) cash it in. The second axis is permanent Orc stacking from Whetstone Armsbearer, Redfang Rager, Frolicking Double Trouble and Grimsnout Packleader/Revenger; a third, Death/Avenge line turns Prankster Clubbers into Revenger stacks and Implacable/Studs-Up summons.",
  "triggers": [
   {
@@ -141,7 +141,7 @@
     "Savage Jersey",
     "Axe of Savagery"
    ],
-   "notes": "Kickstart = start of combat. The order in which your own Kickstarts resolve is NOT confirmed, so do not count on a buffer landing before Doubling Grimsnout doubles. Combat gains are temporary unless the text says 'permanently' (Redfang Rager, Whetstone Striker/Warrior, Chillin'/Haunter Orclops, Last-Stand Redfang are permanent). Cool Boots / Temporal Catalyst are rotating dealer spells (not in Dec week 1); Vengeful Shakka (neutral) re-triggers an ally's Kickstart on its death. Dealer spells in this row (Cool Boots, Temporal Catalyst) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+   "notes": "Kickstart = start of combat. Your Kickstarts resolve in slot order 1 to 6 (official beginner guide), so a buffer must sit in a lower slot than Doubling Grimsnout for its stats to be doubled. Combat gains are temporary unless the text says 'permanently' (Redfang Rager, Whetstone Striker/Warrior, Chillin'/Haunter Orclops, Last-Stand Redfang are permanent). Cool Boots / Temporal Catalyst are rotating dealer spells (not in January week 1); Vengeful Shakka (neutral) re-triggers an ally's Kickstart on its death. Dealer spells in this row (Cool Boots, Temporal Catalyst) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
   },
   {
    "trigger": "Death",
@@ -260,7 +260,7 @@
     "Twinfang Psycho-Killers",
     "Counter-Attack Kaz"
    ],
-   "notes": "Overwhelm spill (Axers, Overwhelming Kaz, Breathstealer, Khurn) and ability damage aimed at the lowest-HP enemy (Patient/Double-Nocked Farshot) finish units for kill counters: Grimgut 'When you slay (2) enemies' and Brutal Charm (not in Dec rotation). A Slay unit only counts its own kills."
+   "notes": "Overwhelm spill (Axers, Overwhelming Kaz, Breathstealer, Khurn) and ability damage aimed at the lowest-HP enemy (Patient/Double-Nocked Farshot) finish units for kill counters: Grimgut 'When you slay (2) enemies' and Brutal Charm (not in the January rotation). A Slay unit only counts its own kills."
   },
   {
    "trigger": "Play",
@@ -284,7 +284,7 @@
     "Double Trouble",
     "Bolg Grimtooth"
    ],
-   "notes": "Play fires when you play the unit from your hand during Recruit, so its stats are permanent. Rebounding Trinket (Dec week-1 spell) returns an ally to hand to replay it. War Drums / Uruk Banner relics are not in current rotations. Dealer spells in this row (Rebounding Trinket, Forceful Replay) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+   "notes": "Play fires when you play the unit from your hand during Recruit, so its stats are permanent. Rebounding Trinket (dealer spell, last offered December 2026) returns an ally to hand to replay it. War Drums / Uruk Banner relics are not in current rotations. Dealer spells in this row (Rebounding Trinket, Forceful Replay) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
   },
   {
    "trigger": "Sell",
@@ -390,7 +390,7 @@
     "Grimsnout Revenger",
     "Taskmaster Tul'Rag"
    ],
-   "notes": "Summons need an empty slot. Post-Pounded Axer gives its keywords (Overwhelm + any granted Rage/Multistrike) to the next Orc you summon in combat (2 uses). Kaz the Crusher (+8 DMG per Orc on board) and Drakosh (10 DMG per Orc ally) count summoned Clubbers. Summoned units that die feed Grimsnout Revenger's Avenge, and summons that 'attack immediately' add to Taskmaster's attack count. Summoned bodies are gone by the next Recruit phase, so they do NOT raise Packleader's End Turn count. Dealer spells in this row (Jingle-Go-Round) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+   "notes": "Summons need an empty slot. Post-Pounded Axer gives its keywords (Overwhelm + any granted Rage/Multistrike) to the next Orc you summon in combat (3 uses). Kaz the Crusher (+8 DMG per Orc on board) and Drakosh (10 DMG per Orc ally) count summoned Clubbers. Summoned units that die feed Grimsnout Revenger's Avenge, and summons that 'attack immediately' add to Taskmaster's attack count. Summoned bodies are gone by the next Recruit phase, so they do NOT raise Packleader's End Turn count. Dealer spells in this row (Jingle-Go-Round) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
   },
   {
    "trigger": "Shop upgrade / buy / win-lose",
@@ -405,13 +405,14 @@
     "Trophy Necklace",
     "Raider's Lunchbox",
     "Bloodcall Horn",
+    "Warforged Pauldrons",
     "Skullsplitter",
     "Master's Order",
     "Ornate Spearhead",
     "Smirk Lord",
     "Conquest Hammer"
    ],
-   "notes": "Run-economy triggers. Dec 2026 Thunk relic rotation: Raider's Lunchbox (T2), Trophy Necklace (T3), Ring of Power (T4), Breathstealer (T5). Dealer spells in this row (Conquest Hammer) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+   "notes": "Run-economy triggers. January 2027 Thunk relic rotation: Warforged Pauldrons (T2), Warrior’s Mantle (T3), Skullsplitter (T4), Shamanic Potion (T5). Dealer spells in this row (Conquest Hammer) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
   }
  ],
  "combos": [
@@ -468,7 +469,7 @@
     "turn": "turns 8+ (Tul'Rag is Tier 5); Captain online from Tier 3",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Front row: Uruk Captain in slot 2 (Taunt) with two non-Multistrike Orcs in slots 1 and 3 so Captain's row-only Multistrike + Rage is not wasted. Back row: Redfang Rager (row Rage), Frolicking/Two-Time Kaz (native Multistrike) and Tyrranical Tul'Rag in slot 5 behind the Taunt Captain (column 2 shields it) - Tul'Rag only needs to be alive. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Front row: Uruk Captain in slot 2 (Taunt) with two non-Multistrike Orcs in slots 1 and 3 so Captain's row-only Multistrike + Rage is not wasted. Back row: Redfang Rager (row Rage), Frolicking/Two-Time Kaz (native Multistrike) and Tyrranical Tul'Rag in slot 5 behind the Taunt Captain (column 2 shields it) - Tul'Rag only needs to be alive. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "+12/+4 to every ally per Orc attack (combat-only). Example first cycle: 2 Captain-row Orcs x2 swings + Frolicking x2 + Two-Time Kaz x2 + Captain x1 = 9 Orc attacks = +108/+36 to every ally.",
    "counters": [
     "Units that kill Tul'Rag before Orcs swing (Flying back-row hitters, ability damage to the back row)",
@@ -526,7 +527,7 @@
     "turn": "Tier-5 turn onward; set up Multistrike from Tier 3-4",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Multistrike/Rage attackers in Captain's row (front). Taskmaster Tul'Rag does not need to survive combat - its End Turn reads the finished combat - so it can sit in a front Taunt-less slot or back row. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Multistrike/Rage attackers in Captain's row (front). Taskmaster Tul'Rag does not need to survive combat - its End Turn reads the finished combat - so it can sit in a front Taunt-less slot or back row. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "+7/+4 permanent to every Orc per attack. A modest 12-attack combat = +84/+48 to every Orc each turn, compounding.",
    "counters": [
     "Fast boards that kill your attackers before they swing twice",
@@ -582,7 +583,7 @@
     "turn": "Armsbearer from Tier 2 (turns 2-4); full engine Tier 4 (turns 6-8)",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Redfang Rager (Taunt) front; Frolicking front in a Rage row so it survives both swings; Packleader anywhere (End Turn ignores position). Keep 6 Orcs on the board for Packleader. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Redfang Rager (Taunt) front; Frolicking front in a Rage row so it survives both swings; Packleader anywhere (End Turn ignores position). Keep 6 Orcs on the board for Packleader. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "Per turn with 6 Orcs: +4/+4 (Rager) + 2x(+4/+2) (Frolicking one cycle) + 12/+12 (Packleader) = +24/+20 to every Orc permanently, plus Armsbearer plays and Orclops.",
    "counters": [
     "Very fast early aggro before the stack builds",
@@ -638,7 +639,7 @@
     "turn": "Soothsayer at Tier 3, payoffs Tier 4 (turns 6-8)",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Slot 1 should hold the best Attack-ability unit (Frolicking or Duty-Calls) because the 3 uses are consumed by the first triggers in attack order. Costume-Winner itself has no positional requirement - back row (slot 4-6) keeps it alive. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Slot 1 should hold the best Attack-ability unit (Frolicking or Duty-Calls) because the 3 uses are consumed by the first triggers in attack order. Costume-Winner itself has no positional requirement - back row (slot 4-6) keeps it alive. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "Each of the 3 uses adds one extra copy of an Attack/Slay trigger: e.g. 2 extra Frolicking triggers (+8/+4 to all Orcs, permanent) + 1 extra Duty-Calls (+3/+3 permanent and one more Slay trigger) = +11/+7 extra permanent to every Orc per combat, plus +3 Chillin' Orclops counts.",
    "counters": [
     "Early-slot units with junk Attack abilities eat the 3 uses (e.g. Farshot pings) - plan the order",
@@ -696,7 +697,7 @@
     "turn": "Revenger at Tier 4, Twinfang/Warchief at Tier 5",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Pranksters and Clubbers (Taunt) front so they die first; Revenger, your Twinfang and Implacable in the back row (slots 4-6) - they must stay alive to see deaths. Leave 1-2 slots empty: every summon (Clubbers, Implacable, Studs-Up Drakosh) needs a free slot. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Pranksters and Clubbers (Taunt) front so they die first; Revenger, your Twinfang and Implacable in the back row (slots 4-6) - they must stay alive to see deaths. Leave 1-2 slots empty: every summon (Clubbers, Implacable, Studs-Up Drakosh) needs a free slot. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "Revenger: +4/+2 permanent to all Orcs per ally death (5 deaths = +20/+10 permanent per combat). Implacable: up to 3 extra attackers carrying Warchief's DMG.",
    "counters": [
     "Back-row damage (Flying, Farshot Volley-style abilities) that kills Revenger/Twinfang before deaths pile up",
@@ -730,33 +731,27 @@
      "type": "unit",
      "name": "Redfang Rager",
      "role": "enabler"
-    },
-    {
-     "type": "relic",
-     "name": "Breathstealer",
-     "role": "enabler",
-     "id": "Relic_71"
     }
    ],
    "howItWorks": [
-    "The Definitive Kaz: 'End Turn: Double my DMG until next turn' - the doubled DMG lasts through the coming combat.",
+    "The Definitive Kaz: 'End Turn: Double my stats until next turn' - the doubled DMG and HP last through the coming combat.",
     "Doubling Grimsnout: 'Kickstart: Double the stats of the Orc in front of me' - put Kaz in slot 1-3 and Grimsnout directly behind it (slot 4-6) for x2 on top of the End Turn x2.",
-    "Uruk Captain gives The Definitive Kaz (which has no printed Multistrike) Multistrike + Rage. Whether Captain's / Redfang Rager's Kickstart buffs land BEFORE Doubling Grimsnout's Kickstart (and so get doubled) depends on Kickstart resolution order, which is not confirmed - treat it as a bonus, not a given.",
-    "When Kaz finally dies: 'Death: Give my DMG to a random Orc ally' passes the quadrupled DMG on."
+    "Uruk Captain gives The Definitive Kaz (which has no printed Multistrike) Multistrike + Rage. Whether Captain's / Redfang Rager's Kickstart buffs land BEFORE Doubling Grimsnout's Kickstart (and so get doubled) depends on their slots: Kickstarts go off in slot order 1 to 6 (official), so put Captain and Rager in lower slots than Doubling Grimsnout.",
+    "When Kaz finally dies: 'Death: Give my DMG to a random Orc ally' passes the quadrupled DMG on (DMG only, not HP)."
    ],
    "timing": {
     "shopTier": 5,
     "turn": "Tier 5, turns 8+",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Kaz slot 1 or 3 next to Uruk Captain (slot 2) for row Multistrike/Rage; Doubling Grimsnout directly behind Kaz (slot 4 behind 1, or 6 behind 3). Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
-   "payoff": "Kaz DMG x4 per combat (x6 with golden Grimsnout 'Triple the stats'), swinging twice with Rage.",
+   "positioning": "Kaz slot 1 or 3 next to Uruk Captain (slot 2) for row Multistrike/Rage; Doubling Grimsnout directly behind Kaz (slot 4 behind 1, or 6 behind 3). Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
+   "payoff": "Kaz DMG and HP x4 per combat (x6 with golden Grimsnout 'Triple the stats'), swinging twice with Rage.",
    "counters": [
     "Taunt bodies that soak a single big hit",
     "Urzak Bonecrush-style 'destroy the highest DMG unit' effects",
     "Getova Here swapping rows so Grimsnout is no longer behind Kaz"
    ],
-   "notes": "Two-Time Kaz works too ('Multistrike. Attack: Double my DMG' - x4 over its two swings). Breathstealer (Dec T5 relic) 'Give Overwhelm to your strongest Orc' gives the carry spill damage."
+   "notes": "Two-Time Kaz works too ('Multistrike. Attack: Double my DMG' - x4 over its two swings). The HP doubling is what sets Definitive Kaz apart: the carry also survives being attacked, which Rage doesn't help with. For spill damage use Khurn Poison-Blade; the Breathstealer relic ('Give Overwhelm to your strongest Orc') is not in the January rotation (last Dec 2026)."
   },
   {
    "id": "spook-officer-mirror",
@@ -801,7 +796,7 @@
     "turn": "Tier 5 (both Spook and Tul'Rag are Tier 5)",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Spook in Captain's row (Rage is printed, but Multistrike comes from Captain). Keep 6 Orcs on board - every non-Orc reduces copies. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Spook in Captain's row (Rage is printed, but Multistrike comes from Captain). Keep 6 Orcs on board - every non-Orc reduces copies. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "+72/+24 per Orc attack on Spook with Tyrranical and 6 Orcs; golden Spook doubles the copied amount.",
    "counters": [
     "Taunt chump walls (Spook still has to hit things)",
@@ -835,7 +830,7 @@
     "turn": "turns 8+",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Kaz and Captain in the same row; Kaz in slot 1 attacks first. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Kaz and Captain in the same row; Kaz in slot 1 attacks first. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "Kaz DMG x4 per cycle (x9 golden: 'Triple my DMG' twice).",
    "counters": [
     "Taunt chumps",
@@ -869,7 +864,7 @@
     "turn": "turns 8+",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Tree Tusk in the back row so it survives the whole combat. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Tree Tusk in the back row so it survives the whole combat. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "10 Orc attacks in a combat = +20 permanent HP on every Orc.",
    "counters": [
     "Killing Tree Tusk early"
@@ -902,7 +897,7 @@
     "turn": "turns 8+",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Drenchlord in the row of your best attacker so the bonus swing comes from the carry. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Drenchlord in the row of your best attacker so the bonus swing comes from the carry. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "+3/+3 permanent to Orcs plus +5 permanent DMG on Drakosh and an extra carry attack, twice per combat.",
    "counters": [
     "Killing the Doomcaller (5/2 base) before it attacks"
@@ -935,7 +930,7 @@
     "turn": "turns 6-8",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Grimsnout in the front so it dies after its bonus swings and spreads DMG. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Grimsnout in the front so it dies after its bonus swings and spreads DMG. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "2 extra attacks (count for Taskmaster/Tyrranical) + half its DMG to every Orc on death.",
    "counters": [
     "Rage on Grimsnout delays its Death payoff - keep it out of Captain's row"
@@ -978,7 +973,7 @@
     "turn": "turns 6-8",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Same row as Captain. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Same row as Captain. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "Up to two permanent keyword grants per combat (the '(2 left!)' counter) - which keyword is passed is not chosen, so Rage may go instead of Multistrike.",
    "counters": [
     "Random keyword pick may give Rage instead of Multistrike"
@@ -1016,7 +1011,7 @@
     "turn": "Axer from Tier 3, pair complete when Kaz arrives at Tier 5 (turns 8+)",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Axer (1/7) in a front slot - its 7 HP tanks. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Axer (1/7) in a front slot - its 7 HP tanks. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "One permanent keyword per combat (Overwhelm, or Rage/Multistrike if Captain gave them).",
    "counters": [
     "Random ally target"
@@ -1054,7 +1049,7 @@
     "turn": "turns 8+",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Conduit in the back row (it only needs to live). Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Conduit in the back row (it only needs to live). Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "With 60 DMG on Conduit, each Raging swing gains +30 DMG.",
    "counters": [
     "Killing Conduit"
@@ -1087,7 +1082,7 @@
     "turn": "turns 8+",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Studs-Up in the back row; Prankster front. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Studs-Up in the back row; Prankster front. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "A summoned Drakosh that attacks at once - with 5 Orc allies the base Drakosh text deals 50 DMG to a random enemy.",
    "counters": [
     "Board full: Drakosh needs an empty slot"
@@ -1120,7 +1115,7 @@
     "turn": "turns 8+",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Warchief (9/4) in the back row behind a Taunt. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Warchief (9/4) in the back row behind a Taunt. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "Three free attacks from random Orcs carrying Warchief's DMG.",
    "counters": [
     "No empty slot for the summons"
@@ -1153,7 +1148,7 @@
     "turn": "turns 6-8",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Revenger (7/5) in the back row so it sees the most deaths. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Revenger (7/5) in the back row so it sees the most deaths. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "5 deaths per combat = +20/+10 permanent to every Orc, win or lose.",
    "counters": [
     "Revenger dying early"
@@ -1186,7 +1181,7 @@
     "turn": "turns 4-6",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Toothpicker beside Captain in the front row, slot 1 to fire first. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Toothpicker beside Captain in the front row, slot 1 to fire first. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "+6 permanent DMG to all allies per cycle from a Tier-1 card.",
    "counters": [
     "Getting killed by the first enemy attack before its turn (Rage doesn't help when defending)"
@@ -1219,7 +1214,7 @@
     "turn": "turns 8+",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Omega in an early slot so the extra Kaz swings come before the enemy acts. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Omega in an early slot so the extra Kaz swings come before the enemy acts. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "One extra Kaz attack per Omega attack (two per cycle only if Omega also gets Multistrike, e.g. from Uruk Captain's row or Vroshak); Kaz natively strikes twice on that extra attack too (Multistrike), each strike doubling DMG.",
    "counters": [
     "Kaz dying"
@@ -1252,12 +1247,50 @@
     "turn": "Tosser from Tier 3, carry (The Definitive Kaz) at Tier 5",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Tosser front (Taunt). Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Tosser front (Taunt). Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "+6 permanent DMG per combat and an extra attack on the carry.",
    "counters": [
     "Cleave or Overwhelm killing the carry first"
    ],
    "notes": "Golden hits the 2 strongest. Pairs with Double-Trouble Bjorn for a double trigger."
+  },
+  {
+   "id": "vanguard-avenge-kaz",
+   "name": "Vanguard's Orders",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Twinfang Vanguard"
+    },
+    {
+     "type": "unit",
+     "name": "The Definitive Kaz"
+    },
+    {
+     "type": "unit",
+     "name": "Charismatic Prankster"
+    }
+   ],
+   "howItWorks": [
+    "Twinfang Vanguard: 'Avenge(2): The strongest Orc ally attacks immediately.' Every 2 ally deaths give your carry a free swing.",
+    "The Definitive Kaz ('End Turn: Double my stats until next turn') is normally the strongest Orc, so the free swings are its swings.",
+    "Charismatic Prankster's 2/2 Taunt Clubbers are allies too, so they supply the deaths and take hits for Kaz."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5, turns 8+",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Kaz anywhere that a Clubber or Taunt covers, Vanguard in the back row so it lives to count deaths, and free slots for the Clubbers.",
+   "payoff": "One extra carry attack per 2 ally deaths. With Taskmaster Tul'Rag each of those attacks is also +7/+4 permanent for your Orcs at the next End Turn.",
+   "counters": [
+    "Full board: no Clubbers",
+    "Kaz dying first",
+    "Fights that end before 2 allies die"
+   ],
+   "notes": "Golden makes the 2 strongest Orcs attack. Twinfang Avengers (same slot) attacks itself on Avenge(2) and gains +4 DMG: take Vanguard only when your strongest Orc hits much harder than an 11/7. Studs-Up Twinfang stays the better pick in the summon plan."
   },
   {
    "id": "unshakable-slay",
@@ -1285,7 +1318,7 @@
     "turn": "turns 5+",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Unshakable Uruk (6/3, no Taunt on this version) in the front row so its Death comes early; keep one slot free for its summon. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Unshakable Uruk (6/3, no Taunt on this version) in the front row so its Death comes early; keep one slot free for its summon. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "Up to two summons that attack immediately with +10 DMG (possibly to all Orcs, see notes).",
    "counters": [
     "Full board blocks the summon"
@@ -1318,7 +1351,7 @@
     "turn": "turns 4+",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Doomcaller itself in the back row; Captain row in front. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Doomcaller itself in the back row; Captain row in front. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "+27/+6 permanent per turn across three front units.",
    "counters": [
     "Getova Here row swap"
@@ -1351,7 +1384,7 @@
     "turn": "turns 6+",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Slot 6 (attacks last, protected behind slot 3). Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Slot 6 (attacks last, protected behind slot 3). Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "Sum of all your Orcs' DMG per cycle.",
    "counters": [
     "Dies before swinging if column 3 falls"
@@ -1384,7 +1417,7 @@
     "turn": "turns 8+",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Kaz in Captain's row for Multistrike. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Kaz in Captain's row for Multistrike. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "+48 DMG per swing with 6 Orcs.",
    "counters": [
     "Board shrinking as Orcs die"
@@ -1417,7 +1450,7 @@
     "turn": "turns 8+",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Psycho-Killers anywhere; the Slay unit in front. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Psycho-Killers anywhere; the Slay unit in front. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "One extra attack at Kickstart (two golden).",
    "counters": [
     "Other Slay units diluting the random pick"
@@ -1461,7 +1494,7 @@
    "id": "siphoning-multistrike",
    "name": "Siphon Twice",
    "category": "pair",
-   "rating": "C",
+   "rating": "B",
    "pieces": [
     {
      "type": "unit",
@@ -1475,20 +1508,20 @@
     }
    ],
    "howItWorks": [
-    "Siphoning Orclops: 'Attack: Gain the DMG of the ally with the highest DMG.'",
-    "Multistrike from Captain fires it twice per cycle."
+    "Siphoning Orclops: 'Attack: Gain the stats of the strongest ally. (3 left!)'",
+    "Multistrike from Captain fires it twice in its first attack turn, so Siphoning holds about twice your strongest ally's DMG and HP on top of its own. The third use comes on its next attack."
    ],
    "timing": {
     "shopTier": 4,
     "turn": "turns 6+",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Captain's row. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
-   "payoff": "Doubles into the team's top DMG each cycle.",
+   "positioning": "Captain's row. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
+   "payoff": "+2x your strongest ally's DMG and HP in the first cycle, +3x over the fight.",
    "counters": [
     "Low-DMG boards"
    ],
-   "notes": "Combat-only gain."
+   "notes": "Combat-only gain. Golden counts the 2 strongest allies per attack. Chillin' Orclops shares this slot and gives the whole board permanent stats, so Siphoning is the one-fight burst pick next to a big Kaz."
   },
   {
    "id": "tactical-equalizer",
@@ -1516,7 +1549,7 @@
     "turn": "turns 8+",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Frolicking in slot n-1 of Tul'Rag's row. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Frolicking in slot n-1 of Tul'Rag's row. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "A second carry-sized Multistrike attacker.",
    "counters": [
     "Takes the Tul'Rag slot from Tyrranical/Taskmaster"
@@ -1549,7 +1582,7 @@
     "turn": "turns 8+",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "Kaz gains half your best ally's stats.",
    "counters": [
     "Self-inflicted: loses an attacker"
@@ -1592,7 +1625,7 @@
     "turn": "whole run",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "+3 permanent HP to all units per 2 kills.",
    "counters": [
     "Barrier/Taunt stall boards"
@@ -1630,7 +1663,7 @@
     "turn": "whole run",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "One extra attack per combat + Barrier on the carry.",
    "counters": [
     "Enemy Barrier on the weakest enemy wastes the swing",
@@ -1669,7 +1702,7 @@
     "turn": "whole run",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "~+2 to +6 permanent DMG per unit per turn.",
    "counters": [
     "Losing fast (fewer attacks)"
@@ -1717,7 +1750,7 @@
     "turn": "turns 3+",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "Doubles one unit's attacks for 2 gold.",
    "counters": [
     "Gold-tight turns"
@@ -1743,14 +1776,14 @@
    ],
    "howItWorks": [
     "Mohawk Jerr: 'After you upgrade the Shop, get 3 Coins next turn.'",
-    "Upgrade turns are your poorest turns; Jerr refunds them and Trophy Necklace (Dec T3) adds 4 coins after your next buy."
+    "Upgrade turns are your poorest turns; Jerr refunds them. Trophy Necklace (T3 relic, last Dec 2026) adds 4 coins after your next buy in months it is offered; in January, Warforged Pauldrons (T2) is the coin relic."
    ],
    "timing": {
     "shopTier": 2,
     "turn": "every upgrade",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "+3 coins after each of 4 upgrades = 12 coins per run.",
    "counters": [
     "None"
@@ -1783,7 +1816,7 @@
     "turn": "whole run",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "One free keyword per turn if you buy it.",
    "counters": [
     "Random"
@@ -1821,7 +1854,7 @@
     "turn": "turns 2-6",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "+1/+2 per Orc played.",
    "counters": [
     "None"
@@ -1854,7 +1887,7 @@
     "turn": "Final Stage",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "Clutch Rage once.",
    "counters": [
     "Being out-valued"
@@ -1887,7 +1920,7 @@
     "turn": "whole run",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Slot 1. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Slot 1. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "Free Rage on slot 1.",
    "counters": [
     "Losing the first-attack coin flip only delays it"
@@ -1920,7 +1953,7 @@
     "turn": "turns 5+",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "+3 coins of value every turn afterwards.",
    "counters": [
     "None"
@@ -1953,7 +1986,7 @@
     "turn": "Tier-5 upgrade turn",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "Up to 6 free random Orcs (hand limit 6).",
    "counters": [
     "Full hand"
@@ -1986,7 +2019,7 @@
     "turn": "turn 3",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "Golden T2 + Tier-3 discover on turn 3.",
    "counters": [
     "Random unit"
@@ -1995,7 +2028,7 @@
   },
   {
    "id": "relic-breathstealer-kaz",
-   "name": "Breathstealer Carry (Dec T5)",
+   "name": "Breathstealer Carry",
    "category": "relic",
    "rating": "A",
    "pieces": [
@@ -2012,7 +2045,7 @@
     }
    ],
    "howItWorks": [
-    "Breathstealer (Relic_71, Dec rotation, Epic text): 'Give your units +12/+6. Give Overwhelm to your strongest Orc.'",
+    "Breathstealer (Relic_71, Epic text): 'Give your units +12/+6. Give Overwhelm to your strongest Orc.'",
     "Picked in Recruit = permanent. Overwhelm on Kaz makes each doubled hit spill onto a second enemy."
    ],
    "timing": {
@@ -2020,16 +2053,16 @@
     "turn": "Tier-5 upgrade",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "+12/+6 to every unit + Overwhelm on carry.",
    "counters": [
     "None"
    ],
-   "notes": "IN the Dec 2026 rotation. Not to be confused with the T4 signature 'Breathstealer' (Relic_SK_1_2)."
+   "notes": "NOT in the January rotation (last Dec 2026), so this is reference for months it returns. Not to be confused with the T4 signature 'Breathstealer' (Relic_SK_1_2)."
   },
   {
    "id": "relic-ring-of-power",
-   "name": "Ring of Power Golden (Dec T4)",
+   "name": "Ring of Power Golden",
    "category": "relic",
    "rating": "A",
    "pieces": [
@@ -2050,7 +2083,7 @@
     }
    ],
    "howItWorks": [
-    "Ring of Power (Dec, Epic): 'Start Turn: If total team DMG is above 100, discover a Golden unit. (1 use left!)'.",
+    "Ring of Power (Epic): 'Start Turn: If total team DMG is above 100, discover a Golden unit. (1 use left!)'.",
     "Two Armsbearer plays (+4 then +7 DMG to each Orc) on a 6-Orc board already add 66 DMG; Thunk clears 100 by Tier 4."
    ],
    "timing": {
@@ -2058,16 +2091,16 @@
     "turn": "pick at the Tier-4 upgrade; it fires on the first Start Turn where total team DMG > 100",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "A Golden discover (whose deploy then grants a Tier+1 discover).",
    "counters": [
     "None"
    ],
-   "notes": "IN the Dec 2026 rotation."
+   "notes": "NOT in the January rotation (last Dec 2026), so this is reference for months it returns."
   },
   {
    "id": "relic-trophy-necklace",
-   "name": "Necklace Refund (Dec T3)",
+   "name": "Necklace Refund",
    "category": "relic",
    "rating": "B",
    "pieces": [
@@ -2083,7 +2116,7 @@
     }
    ],
    "howItWorks": [
-    "Trophy Necklace (Dec, Epic): 'After you buy (1) unit get 4 Coins. (1 use left!)'.",
+    "Trophy Necklace (Epic): 'After you buy (1) unit get 4 Coins. (1 use left!)'.",
     "Buy one unit right after taking it: net +1 coin and a free unit."
    ],
    "timing": {
@@ -2091,16 +2124,16 @@
     "turn": "Tier-3 upgrade turn",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "+4 coins once.",
    "counters": [
     "None"
    ],
-   "notes": "IN the Dec 2026 rotation."
+   "notes": "NOT in the January rotation (last Dec 2026), so this is reference for months it returns."
   },
   {
    "id": "relic-raiders-lunchbox",
-   "name": "Lunchbox Insurance (Dec T2)",
+   "name": "Lunchbox Insurance",
    "category": "relic",
    "rating": "B",
    "pieces": [
@@ -2116,7 +2149,7 @@
     }
    ],
    "howItWorks": [
-    "Raider's Lunchbox (Dec, Epic): 'After you lose (1) combat discover a Tier 3 unit. (1 use left!)'.",
+    "Raider's Lunchbox (Epic): 'After you lose (1) combat discover a Tier 3 unit. (1 use left!)'.",
     "Turn an early Group-Stage loss into a Tier-3 discover. The discover is not faction-locked by its text, so Uruk Captain / Costume-Winner Soothsayer are possible but not guaranteed."
    ],
    "timing": {
@@ -2124,12 +2157,12 @@
     "turn": "Group Stage",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "One Tier-3 discover.",
    "counters": [
     "Winning (no trigger)"
    ],
-   "notes": "IN the Dec 2026 rotation."
+   "notes": "NOT in the January rotation (last Dec 2026), so this is reference for months it returns."
   },
   {
    "id": "relic-battle-shield",
@@ -2157,12 +2190,12 @@
     "turn": "every upgrade",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "3 Multistrike grants.",
    "counters": [
     "None"
    ],
-   "notes": "NOT in Dec rotation (last Oct 2026) - after the overhaul only the 4 rotating relics per dealer are offered, so this is reference for months it returns. Rated as if available."
+   "notes": "NOT in the January rotation (last Oct 2026) - after the overhaul only the 4 rotating relics per dealer are offered, so this is reference for months it returns. Rated as if available."
   },
   {
    "id": "relic-apex-cleaver",
@@ -2190,12 +2223,12 @@
     "turn": "Tier 4",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "+12/+8 and Rage.",
    "counters": [
     "None"
    ],
-   "notes": "NOT in Dec rotation (last Nov 2026) - after the overhaul only the 4 rotating relics per dealer are offered (Dec: Raider's Lunchbox, Trophy Necklace, Ring of Power, Breathstealer)."
+   "notes": "NOT in the January rotation (last Nov 2026) - after the overhaul only the 4 rotating relics per dealer are offered (Jan: Warforged Pauldrons, Warrior’s Mantle, Skullsplitter, Shamanic Potion)."
   },
   {
    "id": "relic-savage-jersey",
@@ -2223,12 +2256,12 @@
     "turn": "Tier 5",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Slot 6. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Slot 6. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "An extra permanent +2/+2 trigger.",
    "counters": [
     "Random"
    ],
-   "notes": "NOT in Dec rotation (last Nov 2026) - after the overhaul only the 4 rotating relics per dealer are offered (Dec: Raider's Lunchbox, Trophy Necklace, Ring of Power, Breathstealer)."
+   "notes": "NOT in the January rotation (last Nov 2026) - after the overhaul only the 4 rotating relics per dealer are offered (Jan: Warforged Pauldrons, Warrior’s Mantle, Skullsplitter, Shamanic Potion)."
   },
   {
    "id": "relic-blazed-helm",
@@ -2256,12 +2289,76 @@
     "turn": "Tier 5",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Slot 1. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Slot 1. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "Rage on slot 1.",
    "counters": [
     "None"
    ],
-   "notes": "NOT in Dec rotation - after the overhaul only the 4 rotating relics per dealer are offered (Dec: Raider's Lunchbox, Trophy Necklace, Ring of Power, Breathstealer)."
+   "notes": "NOT in the January rotation - after the overhaul only the 4 rotating relics per dealer are offered (Jan: Warforged Pauldrons, Warrior’s Mantle, Skullsplitter, Shamanic Potion)."
+  },
+  {
+   "id": "relic-skullsplitter-tier5",
+   "name": "Skullsplitter Early Tier 5 (Jan T4)",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Skullsplitter"
+    },
+    {
+     "type": "hero",
+     "name": "Mad Monk Morgaz"
+    }
+   ],
+   "howItWorks": [
+    "Skullsplitter (Jan, Epic): 'After you win (1) combats, get a Tier 5 Orc. (1 use left!)'.",
+    "Taken at the Tier-4 upgrade, one win puts a Tier 5 Orc in hand while you still roll Tier 4 shops. Mad Monk Morgaz's opening hit helps you win that fight."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Tier-4 upgrade turn",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Relic: no board position.",
+   "payoff": "One free Tier 5 Orc, a turn or more ahead of the Tier 5 upgrade.",
+   "counters": [
+    "Losing streaks (no trigger)",
+    "Random Orc: you choose only which version fills each slot"
+   ],
+   "notes": "IN the January 2027 rotation. All five of your Tier 5 slots are useful, so the random result rarely misses. Our pick of the four January relics."
+  },
+  {
+   "id": "relic-warforged-pauldrons",
+   "name": "Winner's Purse (Jan T2)",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Warforged Pauldrons"
+    },
+    {
+     "type": "unit",
+     "name": "Whetstone Armsbearer"
+    }
+   ],
+   "howItWorks": [
+    "Warforged Pauldrons (Jan, Epic): 'Give an ally +3/+3 and get 2 Coin Spells. If you won the last combat, get 4 Coin Spells instead.'",
+    "Upgrade to Tier 2 right after a win, then spend the Coin Spells on the first Whetstone Armsbearer."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "Tier-2 upgrade turn",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Relic: no board position.",
+   "payoff": "+3/+3 and 2 Coin Spells, or 4 after a win.",
+   "counters": [
+    "A loss just before the upgrade",
+    "Hand limit of 6: cast the Coin Spells at once"
+   ],
+   "notes": "IN the January 2027 rotation."
   },
   {
    "id": "spell-rebounding-armsbearer",
@@ -2281,7 +2378,7 @@
     }
    ],
    "howItWorks": [
-    "Rebounding Trinket (Dec week 1): 'Return an ally to your hand.'",
+    "Rebounding Trinket (last offered December 2026): 'Return an ally to your hand.'",
     "Replay Whetstone Armsbearer: its Play gives all Orcs the (already increased) +X/+X permanently and grows again by +3/+3."
    ],
    "timing": {
@@ -2289,7 +2386,7 @@
     "turn": "any turn",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "A free extra Armsbearer play (+7/+7 or more to every Orc).",
    "counters": [
     "None"
@@ -2319,7 +2416,7 @@
     }
    ],
    "howItWorks": [
-    "Triggered Demise (Dec week 1): 'Trigger an ally's Death ability.'",
+    "Triggered Demise (January week 1): 'Trigger an ally's Death ability.'",
     "Cast in Recruit on Whetstone Warrior: '+2/+2 permanently' to Orcs; or on Trophy-Toasting Grimsnout: half its DMG to Orcs everywhere until next turn (covers the coming combat)."
    ],
    "timing": {
@@ -2327,7 +2424,7 @@
     "turn": "turns 6+",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "One extra Death payoff.",
    "counters": [
     "None"
@@ -2360,7 +2457,7 @@
     "turn": "Tier 5",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "Rage on all shop units.",
    "counters": [
     "Bad shop"
@@ -2393,7 +2490,7 @@
     "turn": "early",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "Permanent Multistrike.",
    "counters": [
     "Random target"
@@ -2426,7 +2523,7 @@
     "turn": "Tier 5",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "A carry-sized immediate attacker.",
    "counters": [
     "Prankster Clubbers taking the first summon"
@@ -2459,7 +2556,7 @@
     "turn": "mid",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "Second Death trigger.",
    "counters": [
     "Random"
@@ -2492,7 +2589,7 @@
     "turn": "mid",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "No return hit on kills.",
    "counters": [
     "Non-lethal hits"
@@ -2525,12 +2622,12 @@
     "turn": "turns 6+ when the spell is in rotation",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Frolicking in Captain's row so it lives through both Multistrike swings. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Frolicking in Captain's row so it lives through both Multistrike swings. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "+8/+4 permanent to all Orcs per Frolicking swing (no use limit printed, unlike Costume-Winner's 3).",
    "counters": [
     "Frolicking dying before it swings"
    ],
-   "notes": "NOT in Dec week 1 (last seen Nov weeks 3-4). Dealer spells rotate weekly and are used in Clan War Prep Runs and Gauntlet. Dealer spells are only drawn in Clan War Prep Runs and Gauntlet (1 random draw every other turn, max 6 per run, from the weekly 18-spell pool), so treat this as a bonus when it shows up, not a plan."
+   "notes": "Not in the January 2027 week-1 pool (last offered November 2026). Dealer spells rotate weekly and are used in Clan War Prep Runs and Gauntlet. Dealer spells are only drawn in Clan War Prep Runs and Gauntlet (1 random draw every other turn, max 6 per run, from the weekly 18-spell pool), so treat this as a bonus when it shows up, not a plan."
   },
   {
    "id": "spell-staff-of-devotion",
@@ -2555,7 +2652,7 @@
     }
    ],
    "howItWorks": [
-    "Staff of Devotion (Dec week 1): 'Sacrifice a unit, then give its stats to a random ally.'",
+    "Staff of Devotion (last offered December 2026): 'Sacrifice a unit, then give its stats to a random ally.'",
     "Sacrifice a stale early Orc that has soaked up Armsbearer/Packleader stacks; a RANDOM ally inherits its stats. Frost Purse ('2 Coins for each unit you sacrificed this turn') refunds it - but both are random draws, so expect to have only one."
    ],
    "timing": {
@@ -2563,7 +2660,7 @@
     "turn": "mid game when you need a slot",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "Keeps the stacked stats when upgrading a slot.",
    "counters": [
     "Random recipient - cast with few units on board"
@@ -2601,7 +2698,7 @@
     "turn": "turn 1 buy; best turns 2-8",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Slot 1 (attacks first, before the enemy can kill it) and in Captain's row once Captain arrives. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Slot 1 (attacks first, before the enemy can kill it) and in Captain's row once Captain arrives. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "1 coin per attack: 2-4 coins next turn with Multistrike. Golden: 'Gain 2 Coins' per attack.",
    "counters": [
     "Enemy attacking first and killing the 3/1 (Rage does not protect while defending)"
@@ -2629,7 +2726,7 @@
     "turn": "turns 1-5, sell around Tier 3",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Back row (slot 4-6) - only Kickstart matters, so hide it. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Back row (slot 4-6) - only Kickstart matters, so hide it. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "Roughly +4 coins over 4 turns plus a 5-coin sale = 9 coins from a 3-coin buy. Golden: +2/turn, sells up to 10.",
    "counters": [
     "None (Kickstart can't be stopped)"
@@ -2663,7 +2760,7 @@
     "turn": "turns 2-7",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Position irrelevant - Play happens in Recruit. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Position irrelevant - Play happens in Recruit. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "For a net 2 coins per cycle (3 buy - 1 sell), +X/+X permanently to every Orc, with X growing by 3 each play (+4, +7, +10, +13...).",
    "counters": [
     "Only 6 copies of each unit are in the shop pool (official); if the pool is shared between players in a lobby (unconfirmed), another Thunk player buying Armsbearers would thin it"
@@ -2697,7 +2794,7 @@
     "turn": "Wyrda from Tier 2, Dancing from Tier 3",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Dancing Soothsayer anywhere (Kickstart). Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Dancing Soothsayer anywhere (Kickstart). Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "+1 free Orc per Wyrda play (certain) and, per the literal text, per combat with Dancing Soothsayer - more cards toward goldens.",
    "counters": [
     "Full hand (6 cards) destroys the extra card"
@@ -2718,14 +2815,14 @@
    ],
    "howItWorks": [
     "Triple Trouble: 'Play and Sell: Give an ally +6/+3 and Multistrike.'",
-    "Play it (grant 1), then sell it when you need the slot (grant 2 + 1 coin): two permanent Multistrike/+6/+3 grants for a net 2 coins. Optional, Clan War prep runs / Gauntlet only: the dealer spell Frost Purse (Dec week 1: 'Gain 1 Coin for each unit you sold') adds a coin per sale."
+    "Play it (grant 1), then sell it when you need the slot (grant 2 + 1 coin): two permanent Multistrike/+6/+3 grants for a net 2 coins. Optional, Clan War prep runs / Gauntlet only: the dealer spell Frost Purse (last offered December 2026: 'Gain 1 Coin for each unit you sold') adds a coin per sale."
    ],
    "timing": {
     "shopTier": 4,
     "turn": "turns 6-8",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "No board slot needed after selling. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "No board slot needed after selling. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "Two Multistrikes for 2 coins net.",
    "counters": [
     "Granting a non-attacking unit by mistake"
@@ -2756,7 +2853,7 @@
    ],
    "howItWorks": [
     "Mohawk Jerr: 'After you upgrade the Shop, get 3 Coins next turn.'",
-    "Trophy Necklace (Dec T3 relic): 'After you buy (1) unit get 4 Coins.' Taken on the Tier-3 upgrade turn, it refunds that turn immediately.",
+    "Trophy Necklace (T3 relic, last Dec 2026, not in January): 'After you buy (1) unit get 4 Coins.' Taken on the Tier-3 upgrade turn, it refunds that turn immediately.",
     "Breg Iron-Back: 'When you upgrade the Shop, your next Refresh is free.'"
    ],
    "timing": {
@@ -2764,8 +2861,8 @@
     "turn": "each upgrade turn",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
-   "payoff": "Tier-3 upgrade turn: +4 coins now, +3 next turn, 1 free refresh.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
+   "payoff": "Each upgrade turn: +3 coins next turn and 1 free refresh; +4 coins at Tier 3 in months Trophy Necklace is offered.",
    "counters": [
     "None"
    ],
@@ -2802,7 +2899,7 @@
     "turn": "turns 5+",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "3 coins saved every turn for the rest of the run.",
    "counters": [
     "Early losses where few units attack"
@@ -2840,7 +2937,7 @@
     "turn": "turns 5-8",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "No row planning needed anymore; keep Captain front for Taunt. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "No row planning needed anymore; keep Captain front for Taunt. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "Every Orc WITHOUT native Multistrike now attacks twice with Rage, so their Attack triggers and the attack counts (Taskmaster/Tyrranical/Thyra/Robert Rex) roughly double.",
    "counters": [
     "Taunt-stall and Barrier"
@@ -2868,7 +2965,7 @@
     "turn": "turns 3-5",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "+8/+8 to every Orc + early Tier-3 discover.",
    "counters": [
     "Only 6 copies of each unit in the shop pool (official); copies you sell go back to it. Whether other players draw from the same pool is unconfirmed"
@@ -2900,7 +2997,7 @@
     "turn": "turns 7+",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "+8/+8 permanent per combat to all Orcs; board-wide Rage.",
    "counters": [
     "None"
@@ -2927,7 +3024,7 @@
     "turn": "late",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Back row. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Back row. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "+24/+8 to all allies per Orc attack.",
    "counters": [
     "Back-row snipers"
@@ -2959,7 +3056,7 @@
     "turn": "mid-late",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "Frolicking's +4/+2 becomes +12/+6 per swing for 3 uses.",
    "counters": [
     "None"
@@ -2986,7 +3083,7 @@
     "turn": "late",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "x9 DMG per cycle.",
    "counters": [
     "Taunt chumps",
@@ -3014,7 +3111,7 @@
     "turn": "mid-late",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "Double payout per trigger.",
    "counters": [
     "None"
@@ -3057,7 +3154,7 @@
     "turn": "turns 8+",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Bjorn (12/4) in the back row. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Bjorn (12/4) in the back row. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "Up to 5 doubled Death triggers per combat.",
    "counters": [
     "Bjorn dying first"
@@ -3096,7 +3193,7 @@
     "turn": "turns 5-7",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "Golden Uruk Captain without 3 copies.",
    "counters": [
     "Other Tier 1-3 units on board"
@@ -3128,7 +3225,7 @@
     "turn": "turns 4-7",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "One extra Armsbearer Play.",
    "counters": [
     "None"
@@ -3160,7 +3257,7 @@
     "turn": "turns 8+",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "+6/+6 per turn to all allies.",
    "counters": [
     "None"
@@ -3192,7 +3289,7 @@
     "turn": "late",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "Barrier on a carry.",
    "counters": [
     "Ability damage pops Barrier"
@@ -3224,7 +3321,7 @@
     "turn": "turns 6+",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "+3 coins/turn.",
    "counters": [
     "Slot cost"
@@ -3268,7 +3365,7 @@
     "turn": "Overexcited from Tier 4; Tyrranical at Tier 5",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Overexcited anywhere it survives (back row); Rage allies attack in slot order, so the first two Rage swings of the combat spend its 2 uses. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Overexcited anywhere it survives (back row); Rage allies attack in slot order, so the first two Rage swings of the combat spend its 2 uses. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "2 extra Orc attacks per combat = +24/+8 to every ally with Tyrranical (+48/+16 golden Overexcited: 4 uses).",
    "counters": [
     "Killing Overexcited before the Rage allies swing"
@@ -3302,7 +3399,7 @@
     "turn": "Soothsayer from Tier 3 (start it early so the +2/+2 per turn accumulates), Spook at Tier 5",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Victorious Soothsayer anywhere (Kickstart); Spook in Uruk Captain's row to gain Multistrike. Fill the board with Orcs - each non-Orc is one fewer copy. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Victorious Soothsayer anywhere (Kickstart); Spook in Uruk Captain's row to gain Multistrike. Fill the board with Orcs - each non-Orc is one fewer copy. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "Turn the Soothsayer was bought +0 turns: Spook gains 6 x (+7/+3) = +42/+18 at Kickstart; after 5 turns of improvement (+17/+13 per Orc) it is +102/+78. Combat-only.",
    "counters": [
     "Removal on Spook",
@@ -3333,8 +3430,8 @@
     }
    ],
    "howItWorks": [
-    "Post-Pounded Axer: 'Overwhelm. Ongoing: Give my keywords to the next Orc you summon in combat. (2 left!)'.",
-    "In Uruk Captain's row it also holds Multistrike and Rage from Captain's Kickstart, so the next two summoned Orcs inherit Overwhelm + Multistrike + Rage.",
+    "Post-Pounded Axer: 'Overwhelm. Ongoing: Give my keywords to the next Orc you summon in combat. (3 left!)'.",
+    "In Uruk Captain's row it also holds Multistrike and Rage from Captain's Kickstart, so the next three summoned Orcs inherit Overwhelm + Multistrike + Rage.",
     "Implacable Warchief's summons ('summon a random Orc and give it my DMG, it attacks immediately') then swing twice with Warchief's DMG, spill excess and survive their own swing."
    ],
    "timing": {
@@ -3342,13 +3439,13 @@
     "turn": "Axer from Tier 3, Implacable at Tier 5",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Axer (1/7 body) in Captain's front row; keep 1-2 slots empty. Prankster Clubbers summoned at Kickstart would take the keywords first - do not combine with Charismatic/Baiting Prankster if you want them on Implacable summons. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
-   "payoff": "Two summoned Orcs with Overwhelm + Multistrike + Rage carrying Warchief's DMG (double with golden Implacable).",
+   "positioning": "Axer (1/7 body) in Captain's front row; keep 1-2 slots empty. Prankster Clubbers summoned at Kickstart would take the keywords first - do not combine with Charismatic/Baiting Prankster if you want them on Implacable summons. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
+   "payoff": "Three summoned Orcs with Overwhelm + Multistrike + Rage carrying Warchief's DMG (double with golden Implacable).",
    "counters": [
     "Full board: no summons",
-    "Other summons (Clubbers) consuming the 2 uses"
+    "Other summons (Clubbers) consuming the 3 uses"
    ],
-   "notes": "Golden Post-Pounded Axer: 4 uses. Works with Unshakable Uruk and Studs-Up Twinfang summons too."
+   "notes": "Golden Post-Pounded Axer: 6 uses. Three uses match non-golden Implacable Warchief's three summons. Works with Unshakable Uruk and Studs-Up Twinfang summons too."
   },
   {
    "id": "vindictive-revenger",
@@ -3376,7 +3473,7 @@
     "turn": "turns 8+",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Vindictive (9/4) front so it dies mid-combat when several slots are already empty; Revenger in the back row to see every death. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Vindictive (9/4) front so it dies mid-combat when several slots are already empty; Revenger in the back row to see every death. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "Several new attackers sharing Vindictive's DMG, and each later death is another +4/+2 permanent to all Orcs.",
    "counters": [
     "Vindictive dying first while the board is still full (0 summons)"
@@ -3409,7 +3506,7 @@
     "turn": "Wielder from Tier 2, Captain at Tier 3",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Wielder (3/3) in slot 1 or 3 beside Captain in slot 2. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Wielder (3/3) in slot 1 or 3 beside Captain in slot 2. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "+4/+4 permanent to every Orc per attack cycle (+8/+8 golden).",
    "counters": [
     "Being killed while defending before its first swing"
@@ -3443,7 +3540,7 @@
     "turn": "turns 6-8",
     "stage": "Group Stage"
    },
-   "positioning": "Gold Rush in slot 1 so it swings before the enemy can kill the 3/1 body. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Gold Rush in slot 1 so it swings before the enemy can kill the 3/1 body. Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "+1 coin per extra swing (2 coins per cycle; 4 with golden Gold Rush) plus +3/+3 per turn to every Orc.",
    "counters": [
     "Enemy attacking first and killing the 3/1 Gold Rush"
@@ -3481,7 +3578,7 @@
     "turn": "every turn once you have a carry",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Cast it on the unit that deals the most excess damage (the doubling Kaz or a Tyrant-buffed Orc). Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Cast it on the unit that deals the most excess damage (the doubling Kaz or a Tyrant-buffed Orc). Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "Free Overwhelm each combat; more kills = more Grimgut HP.",
    "counters": [
     "Taunt chumps with high HP absorb the excess"
@@ -3519,7 +3616,7 @@
     "turn": "turns 6+",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Front row: Death Orc in slot 1, Charging Unity in slot 2 (its own Taunt draws hits too). Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; the order in which your own Kickstart/End Turn abilities resolve is NOT confirmed.",
+   "positioning": "Front row: Death Orc in slot 1, Charging Unity in slot 2 (its own Taunt draws hits too). Board = slots 1-3 front, 4-6 back; slot 4 sits behind 1, 5 behind 2, 6 behind 3 (column shielding). The two sides alternate attacks in slot order 1->6; your own Kickstart and End Turn abilities go off in the same 1->6 order (official).",
    "payoff": "A second Death trigger per combat (2 more Clubbers, or another +6 permanent DMG and extra carry attack).",
    "counters": [
     "Enemies that skip Taunt units (Vengeful Shakka steals Taunt)"
@@ -3531,12 +3628,12 @@
   "summary": "Thunk has no coin engine as strong as its stat engines, so 'max profit' means converting coins into PERMANENT Orc stats as cheaply as possible (Armsbearer rebuys, Play units that give free Orcs) and stacking small coin sources that scale with attacks (Certified Gold Rush + Multistrike). Upgrade on the turns its key tiers unlock: Tier 2 (Armsbearer), Tier 3 (Uruk Captain), Tier 4 (Redfang Rager / Frolicking), Tier 5 (Tul'Rag).",
   "loop": [
    "Turn 1 (3 coins): buy Certified Gold Rush (or Coin-Counter Gold Rush if you expect to lose early) - put it in slot 1.",
-   "Turns 2-3: upgrade to Tier 2 as soon as the cost ticks down; take Raider's Lunchbox (Dec T2) - an early loss now discovers a Tier-3 unit.",
+   "Turns 2-3: upgrade to Tier 2 as soon as the cost ticks down; take Warforged Pauldrons (Jan T2), ideally right after a win: 4 Coin Spells instead of 2.",
    "Tier 2: buy every Whetstone Armsbearer you see (each play grows the next by +3/+3 'everywhere'); sell the old copy to make room and rebuy later - net 2 coins (3 buy - 1 sell) per +X/+X to all Orcs.",
-   "Tier 3 upgrade turn: take Trophy Necklace (Dec T3) and immediately buy a unit to get the 4 coins back; Mohawk Jerr adds 3 more next turn.",
+   "Tier 3 upgrade turn: take Warrior’s Mantle (Jan T3) for a free Tier 3 Orc with +6 DMG, which replaces a 3-coin buy; Mohawk Jerr adds 3 coins next turn.",
    "Tier 3-4: Manic Wyrda and Dancing Soothsayer generate free Orcs (card advantage = coins saved) toward golden Uruk Captain / Redfang Rager.",
-   "Tier 4: take Ring of Power (Dec T4) at the upgrade - it then fires on the first Start Turn where total team DMG > 100 (a Golden discover, whose deploy gives another Tier+1 discover).",
-   "Tier 5: Breathstealer (Dec T5) +12/+6 to all units; then roll for Tul'Rag/Kaz/Twinfang/Warchief and the third copies of your goldens."
+   "Tier 4: take Skullsplitter (Jan T4) at the upgrade - your next won combat gives a free Tier 5 Orc before you reach Tier 5.",
+   "Tier 5: Shamanic Potion (Jan T5) pays after 3 turns (an ally gains your strongest different ally's DMG); until then roll for Tul'Rag/Kaz/Twinfang/Warchief and the third copies of your goldens."
   ],
   "bestCoinCards": [
    "Certified Gold Rush",
@@ -3556,9 +3653,9 @@
    "Breg Iron-Back gives a free refresh after each upgrade; Borka Shadowsight (1 gold) refreshes with only your most common faction - use it at Tier 5 hunting the Tul'Rag/Kaz slot.",
    "Freeze a shop holding an Armsbearer or Uruk Captain you can't afford yet; the pool only has 6 copies of each unit.",
    "Don't refresh for Tier-1 units after Tier 3 - Wyrda/Dancing Soothsayer give free Orcs instead.",
-   "In Clan War prep runs / Gauntlet only (dealer spells are not drawn in standard runs), Dec week-1 coin spells Frost Purse ('Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins'), Unyielding Helmet ('Start Turn: Gain Coins equal to your Shop Tier') and Hodler's Fallacy ('Get (1) Coin. This increases each turn, up to a max of 5') may be drawn - Unyielding Helmet is best cast early, Hodler's Fallacy is best held until it reaches 5."
+   "In Clan War prep runs / Gauntlet only (dealer spells are not drawn in standard runs), the coin spells last offered in December 2026, Frost Purse ('Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins'), Unyielding Helmet ('Start Turn: Gain Coins equal to your Shop Tier') and Hodler's Fallacy ('Get (1) Coin. This increases each turn, up to a max of 5') may be drawn when they return - Unyielding Helmet is best cast early, Hodler's Fallacy is best held until it reaches 5."
   ],
-  "upgradeTiming": "Tier 2 on turn 2-3 (Armsbearer is the best early card), Tier 3 by turn 4-5 (Uruk Captain), Tier 4 around turn 6-7 once you have Captain + 2 Armsbearer plays (Redfang Rager, Frolicking, Ring of Power), Tier 5 around turn 8-9. Delay one turn instead if a loss is likely and you hold Raider's Lunchbox - the discover replaces a buy. Mohawk Jerr / Trophy Necklace make the Tier-3 upgrade almost free."
+  "upgradeTiming": "Tier 2 on turn 2-3 (Armsbearer is the best early card), Tier 3 by turn 4-5 (Uruk Captain), Tier 4 around turn 6-7 once you have Captain + 2 Armsbearer plays (Redfang Rager, Frolicking, Skullsplitter), Tier 5 around turn 8-9. If you expect to win the next fight, upgrading to Tier 4 before it lets Skullsplitter count that win. Mohawk Jerr and Warforged Pauldrons make the Tier-3 upgrade almost free."
  },
  "goldenPriorities": [
   {
@@ -3613,9 +3710,9 @@
  "gamePlans": [
   {
    "name": "Rage-Multistrike Tyrant (single-fight burst)",
-   "opener": "Certified Gold Rush slot 1 for coins; Altruistic Toothpicker; level to Tier 2 and play every Whetstone Armsbearer. Raider's Lunchbox at T2.",
-   "midgame": "Tier 3: Uruk Captain (slot 2) with non-Multistrike Orcs in its row (Altruistic Toothpicker, Certified Gold Rush, Duty-Calls Doomcaller); Costume-Winner Soothsayer to double their Attack triggers. Tier 4: Redfang Rager (back-row Rage), Frolicking Double Trouble, Doubling Grimsnout behind the carry. Ring of Power at the Tier-4 upgrade for a golden.",
-   "endgame": "Tier 5: Tyrranical Tul'Rag in slot 5 behind the Taunt Captain; Spook-Officer Warchief (Rage printed, no Multistrike) and Duty-Calls/Altruistic in Captain's row so the row Multistrike is not wasted; Two-Time Kaz and Frolicking Double Trouble (native Multistrike) in the back row. Spook copies every Tyrant buff. Breathstealer gives your strongest Orc Overwhelm. Every Orc swing gives all allies +12/+4.",
+   "opener": "Certified Gold Rush slot 1 for coins; Altruistic Toothpicker; level to Tier 2 and play every Whetstone Armsbearer. Warforged Pauldrons at T2.",
+   "midgame": "Tier 3: Uruk Captain (slot 2) with non-Multistrike Orcs in its row (Altruistic Toothpicker, Certified Gold Rush, Duty-Calls Doomcaller); Costume-Winner Soothsayer to double their Attack triggers. Tier 4: Redfang Rager (back-row Rage), Frolicking Double Trouble, Doubling Grimsnout behind the carry. Skullsplitter at the Tier-4 upgrade: one win gives a Tier 5 Orc.",
+   "endgame": "Tier 5: Tyrranical Tul'Rag in slot 5 behind the Taunt Captain; Spook-Officer Warchief (Rage printed, no Multistrike) and Duty-Calls/Altruistic in Captain's row so the row Multistrike is not wasted; Two-Time Kaz and Frolicking Double Trouble (native Multistrike) in the back row. Spook copies every Tyrant buff. Shamanic Potion later copies your top DMG onto a second attacker. Every Orc swing gives all allies +12/+4.",
    "keyPieces": [
     "Uruk Captain",
     "Tyrranical Tul'Rag",
@@ -3633,10 +3730,10 @@
     "Mohawk Jerr"
    ],
    "relics": [
-    "Raider's Lunchbox",
-    "Trophy Necklace",
-    "Ring of Power",
-    "Breathstealer#Relic_71"
+    "Warforged Pauldrons",
+    "Warrior’s Mantle",
+    "Skullsplitter",
+    "Shamanic Potion"
    ],
    "loadout": [
     {
@@ -3765,7 +3862,7 @@
    "name": "Permanent Orc Snowball (Taskmaster, Final-Stage grinder)",
    "opener": "Coin-Counter Gold Rush in the back row; Altruistic Toothpicker; Tier 2 Armsbearer rebuy loop.",
    "midgame": "Uruk Captain + Sovereign Doomcaller (front row grows +9/+2 each End Turn); Costume-Winner; Tier 4 Redfang Rager, Frolicking, Grimsnout Packleader, Chillin' Orclops. Keep 6 Orcs on board.",
-   "endgame": "Taskmaster Tul'Rag converts every attack into +7/+4 permanent; The Definitive Kaz doubles at End Turn; Implacable Warchief refills. You win long Final-Stage series because every turn adds permanent stats.",
+   "endgame": "Taskmaster Tul'Rag converts every attack into +7/+4 permanent; The Definitive Kaz doubles its DMG and HP at End Turn; Implacable Warchief refills. You win long Final-Stage series because every turn adds permanent stats.",
    "keyPieces": [
     "Whetstone Armsbearer",
     "Redfang Rager",
@@ -3783,10 +3880,10 @@
     "Vroshak"
    ],
    "relics": [
-    "Raider's Lunchbox",
-    "Trophy Necklace",
-    "Ring of Power",
-    "Breathstealer#Relic_71"
+    "Warforged Pauldrons",
+    "Warrior’s Mantle",
+    "Skullsplitter",
+    "Shamanic Potion"
    ],
    "loadout": [
     {
@@ -3867,7 +3964,7 @@
     {
      "card": "The Definitive Kaz",
      "budget": "Kaz Double-Strike",
-     "why": "End Turn double + DMG handoff"
+     "why": "End Turn doubles DMG and HP + DMG handoff"
     },
     {
      "card": "Taskmaster Tul'Rag",
@@ -3933,10 +4030,10 @@
     "Mohawk Jerr"
    ],
    "relics": [
-    "Raider's Lunchbox",
-    "Trophy Necklace",
-    "Ring of Power",
-    "Breathstealer#Relic_71"
+    "Warforged Pauldrons",
+    "Warrior’s Mantle",
+    "Skullsplitter",
+    "Shamanic Potion"
    ],
    "loadout": [
     {

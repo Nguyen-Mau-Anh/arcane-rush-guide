@@ -1,8 +1,8 @@
 {
  "dealer": "gulfang",
  "faction": "Dragon",
- "asOfSeason": 9,
- "summary": "Gulfang's Dragons win by eating their own side. Each Devour moves an ally's stats onto a Dragon and fires 'when an ally is devoured' and 'devoured this turn/game' payoffs: Overcharged Voltara, Guardian Subjugator, Extremely Sore Loser, Ru the Tyrant and Maw Incubator. The second axis is combat summoning: Kickstart and Death summoners (Basilisk Broodmaster, Metalhead Emberclaw, the Noxious Drakes, Lonewing Huffer, Wyrm Reanimator) feed Dragon Jam and 'summoned in combat' payoffs (Bonzo/Tempo Guardian, Thunderstrucked Voltara, Slashy Rong), and High-Pitch Sore Loser turns them into permanent stats; Ru the Smasher instead eats every summon to feed the devour payoffs. A third, smaller axis rewards a lean board: Lonewing Alpha, Voltara the Cyclone and the Drakeheart relic.",
+ "asOfSeason": 10,
+ "summary": "Gulfang's Dragons win by eating their own side. Each Devour moves an ally's stats onto a Dragon and fires 'when an ally is devoured' and 'devoured this turn/game' payoffs: Overcharged Voltara, Guardian Subjugator, Extremely Sore Loser, Ru the Tyrant and Maw Incubator. The second axis is combat summoning: Kickstart and Death summoners (Basilisk Broodmaster, Metalhead Emberclaw, the Noxious Drakes, Lonewing Huffer, Wyrm Reanimator) feed Dragon Jam and 'summoned in combat' payoffs (Bonzo/Tempo Guardian, Thunderstrucked Voltara, Slashy Rong), and High-Pitch Sore Loser turns them into permanent stats; Ru the Smasher instead eats every summon to feed the devour payoffs. A third, smaller axis rewards a lean board: Lonewing Alpha and Voltara the Cyclone. Season 10 adds a fourth: Barrier breaks. Slapshot Wyrm, Blue-Line Guardian and Referee Drake Charmer hand out Barriers, and Superfan Lonewing, Blue-Line Guardian and Frostbreath Ru turn each broken one into permanent stats.",
  "triggers": [
   {
    "trigger": "Devour (shop phase: 'Play: Devour', End Turn self-devour, row devour)",
@@ -201,7 +201,7 @@
     "Maw Incubator",
     "Surprise Egg"
    ],
-   "notes": "Death in combat gives temporary stats. Triggered Demise in the shop (Clan War prep runs / Gauntlet only) gives permanent ones: Wyrm Archon '+5/+5 per Dragon you control', Sunbloom '+6/+6', Snack-Time '+4/+4 everywhere and get a Dragon', Cascading Chaos '+6/+6 and improve this by +4/+4 everywhere'. Repeat Death triggers: Master Drake Charmer Kickstart (1 use; golden has no use limit printed), Wyrm Reanimator 'Attack: Trigger an ally's Death ability' (every attack), Revive (Menacing Little Horn, Starchild Hatchling, Cursed Heartstone, Isla/Kaelus heroes) and the Bjorns. Cascading Chaos and Snack-Time also use the word 'everywhere'. Read literally, the stats they give stay after combat, but this is unconfirmed. Dealer spells here (Triggered Demise, Cursed Heartstone) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+   "notes": "Death in combat gives temporary stats. Triggered Demise in the shop (Clan War prep runs / Gauntlet only) gives permanent ones: Wyrm Archon '+5/+5 per Dragon you control', Sunbloom '+6/+6', Snack-Time '+4/+4 everywhere and get a Dragon', Cascading Chaos '+6/+6 and improve this by +4/+4 everywhere'. Repeat Death triggers: Master Drake Charmer Kickstart (1 use; golden triggers 2 random allies, also 1 use), Wyrm Reanimator 'Attack: Trigger an ally's Death ability' (every attack), Revive (Menacing Little Horn, Starchild Hatchling, Cursed Heartstone, Isla/Kaelus heroes) and the Bjorns. Cascading Chaos and Snack-Time also use the word 'everywhere'. Read literally, the stats they give stay after combat, but this is unconfirmed. Dealer spells here (Triggered Demise, Cursed Heartstone) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
   },
   {
    "trigger": "Play",
@@ -270,7 +270,7 @@
     "Kaelus Fyreheart",
     "Jill Sharpeye"
    ],
-   "notes": "Kickstart runs at the start of combat in slot order 1->6 (official), and its gains are temporary. Hero Kickstarts (Varnak, Augustus, Kaelus, Jill) have no stated position in that order. Order matters. Sunbloom's +6/+6 in slot 1 lands before later summons, but the summoned Dragons arrive afterwards and miss it. Put Broodmaster/Metalhead/Reanimator ahead of nothing that needs them; their summons trigger Bonzo/Tempo/Thunderstrucked whenever they arrive. Vengeful Shakka's 'Death: In combat trigger an ally's Kickstart ability' (1 use) can re-run Wyrm Reanimator or Metalhead. Cool Boots and Temporal Catalyst are dealer spells that are not in the December week-1 pool. Dealer spells here (Cool Boots, Temporal Catalyst) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+   "notes": "Kickstart runs at the start of combat in slot order 1->6 (official), and its gains are temporary. Hero Kickstarts (Varnak, Augustus, Kaelus, Jill) have no stated position in that order. Order matters. Sunbloom's +6/+6 in slot 1 lands before later summons, but the summoned Dragons arrive afterwards and miss it. Put Broodmaster/Metalhead/Reanimator ahead of nothing that needs them; their summons trigger Bonzo/Tempo/Thunderstrucked whenever they arrive. Vengeful Shakka's 'Death: In combat trigger an ally's Kickstart ability' (1 use) can re-run Wyrm Reanimator or Metalhead. Cool Boots and Temporal Catalyst are dealer spells that are not in the January week-1 pool. Dealer spells here (Cool Boots, Temporal Catalyst) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
   },
   {
    "trigger": "End Turn",
@@ -361,6 +361,35 @@
    "notes": "Attack fires just before the unit attacks. Multistrike from Oaken Edge or Jill Sharpeye gives a second Attack trigger. Wyrm Reanimator (trigger an ally's Death ability) and Pyrotechnics Subjugator (devour the ally to my right, re-summon a Dragon copy with the same DMG) are the strong ones. The Subjugators that 'Capture the strongest ally' remove your own best unit to grow. Grand Subjugator gains 'its DMG'; Vigilant gains half. The captured unit returns when the Subjugator dies (Capture: 'When I die, summon it'). Dealer spells here (Oaken Edge) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
   },
   {
+   "trigger": "Barrier breaks",
+   "enablers": [
+    "Slapshot Wyrm",
+    "Rinkside Wyrm",
+    "Blue-Line Guardian",
+    "Referee Drake Charmer",
+    "Linesman Drake Charmer",
+    "Trophy Chaos",
+    "Snarling Basilisk",
+    "Superfan Lonewing",
+    "Netminder Menace",
+    "Shielded Wyrmlings",
+    "Shielding Skyterror",
+    "Grand Subjugator",
+    "Jill Sharpeye",
+    "Dragon-Crest Jersey",
+    "Final Save"
+   ],
+   "payoffs": [
+    "Frostbreath Ru",
+    "Frost-Flick Ru",
+    "Superfan Lonewing",
+    "Blue-Line Guardian",
+    "Linesman Drake Charmer",
+    "Xavrok"
+   ],
+   "notes": "New in Season 10. Barrier ignores the first damage taken, and any damage breaks it (attack, return hit, Cleave splash, ability; community-tested). Frostbreath Ru and Superfan Lonewing must be alive to see the break; Blue-Line Guardian counts last combat's breaks at End Turn. Xavrok pays for Barriers that are still up, so he front-loads the fight while the others pay as they fall. Final Save is a dealer spell (January week 1), drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+  },
+  {
    "trigger": "Hurt",
    "enablers": [
     "Maw",
@@ -423,7 +452,7 @@
     "Voltara the Cyclone",
     "Krilla Sandstorm"
    ],
-   "notes": "Every Devour leaves an empty slot. Lonewing Alpha: 'End Turn: Dragon allies gain +3/+3 for each empty slot.' Voltara the Cyclone's 'Summon an exact copy of me when you have space' needs a free slot. Drakeheart (December T5 relic, Relic_SK_12_2, not the coin relic of the same name) doubles your last unit's stats in combat. The cost: officially 'The player with the most units on the board attacks first', so a lean board usually swings second. Dealer spells here (Staff of Devotion) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+   "notes": "Every Devour leaves an empty slot. Lonewing Alpha: 'End Turn: Dragon allies gain +3/+3 for each empty slot.' Voltara the Cyclone's 'Summon an exact copy of me when you have space' needs a free slot. Drakeheart (T5 relic Relic_SK_12_2, last offered in December and not in the January rotation; not the coin relic of the same name) doubles your last unit's stats in combat. The cost: officially 'The player with the most units on the board attacks first', so a lean board usually swings second. Dealer spells here (Staff of Devotion) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
   },
   {
    "trigger": "Capture",
@@ -444,7 +473,7 @@
     "Gluttonous Maw",
     "Ravenous Ru"
    ],
-   "notes": "Capture: 'Remove a unit. When I die, summon it.' A Maw that captures an enemy removes that enemy from the fight. Maw Incubator's 'Play: Capture a different unit' can take your own fodder. When the Incubator dies, the released unit gets its stats plus a Dragon-wide '+5/+5 for each unit devoured this game'."
+   "notes": "Capture: 'Remove a unit. When I die, summon it.' A Maw that captures an enemy removes that enemy from the fight. Maw Incubator's 'Play: Capture a different unit' can take your own fodder. When the Incubator dies, the released unit gets its stats plus a Dragon-wide '+4/+4 for each unit devoured this game'."
   },
   {
    "trigger": "Lose a combat",
@@ -455,7 +484,7 @@
     "Boss Grolak",
     "Sylvana Accorn"
    ],
-   "notes": "Pay-offs for losing. Hatchling Reflux gives 'a plain copy' of what it devoured each lost combat. Terrifying Orb (December T3 relic) gives one Skyterror. These are weak in Group Stage, where every loss is 0 points."
+   "notes": "Pay-offs for losing. Hatchling Reflux gives 'a plain copy' of what it devoured each lost combat. Terrifying Orb (T3 relic, last offered in December) gives one Skyterror. These are weak in Group Stage, where every loss is 0 points."
   }
  ],
  "combos": [
@@ -788,7 +817,7 @@
     "Lonewing Alpha: 'End Turn: Dragon allies gain +3/+3 for each empty slot on the board.' 3 units on board = 3 empty slots = +9/+9 to every Dragon per turn, permanently.",
     "Row devourers (Engulfing Menace, Salty Sore Loser) empty 2 slots at once and add the eaten stats to one Dragon.",
     "Voltara the Cyclone: 'End Turn: Gain +22/+22 for each unit devoured this turn. Kickstart: Summon an exact copy of me when you have space.' A lean board always has space, so you fight with two giant Voltaras.",
-    "Drakeheart (December T5 relic): 'When you have 1 unit left in combat, double its stats.' A lean board reaches that state quickly."
+    "Drakeheart (T5 relic, last offered in December; not in the January rotation): 'When you have 1 unit left in combat, double its stats.' A lean board reaches that state quickly."
    ],
    "timing": {
     "shopTier": 2,
@@ -1075,7 +1104,7 @@
    "counters": [
     "Low-coin turns: few plays, small payoff"
    ],
-   "notes": "This takes the Guardian slot. You can't also run Guardian Subjugator or Bonzo. Emberclaws (December relic) can re-buy it after it is eaten."
+   "notes": "This takes the Guardian slot. You can't also run Guardian Subjugator or Bonzo. Emberclaws (last offered in December) can re-buy it after it is eaten."
   },
   {
    "id": "wyrm-archon-wide",
@@ -1269,7 +1298,7 @@
    ],
    "howItWorks": [
     "Cascading Chaos: 'Cleave. Death: Give your Dragons +6/+6 and improve this by +4/+4 everywhere.' Each trigger permanently raises the next one.",
-    "Master Drake Charmer ('Kickstart: Trigger a random ally's Death ability', 1 use; golden: 2 random allies, no use count printed) fires it without the Chaos dying. In Clan War prep runs / Gauntlet, the Triggered Demise dealer spell does the same in the shop."
+    "Master Drake Charmer ('Kickstart: Trigger a random ally's Death ability', 1 use; golden: 2 random allies, also 1 use) fires it without the Chaos dying. In Clan War prep runs / Gauntlet, the Triggered Demise dealer spell does the same in the shop."
    ],
    "timing": {
     "shopTier": 4,
@@ -1373,7 +1402,7 @@
     }
    ],
    "howItWorks": [
-    "Maw Incubator: 'Play: Capture a different unit. Death: Give it my stats and give your Dragons +5/+5 for each unit devoured this game.'",
+    "Maw Incubator: 'Play: Capture a different unit. Death: Give it my stats and give your Dragons +4/+4 for each unit devoured this game.'",
     "Capture something useful, such as a grown Wyrm Donor. When the 4/12 Taunt-less Incubator dies, that unit comes back with the Incubator's stats added, and all your Dragons get the devour-count buff for the rest of the fight."
    ],
    "timing": {
@@ -1382,7 +1411,7 @@
     "stage": "Final Stage"
    },
    "positioning": "Incubator in the front so it dies early and the buff lasts most of the fight. Keep a free slot for the released unit.",
-   "payoff": "10 devours this game = +50/+50 to every Dragon mid-combat (golden +100/+100), plus a returning unit.",
+   "payoff": "10 devours this game = +40/+40 to every Dragon mid-combat (golden +80/+80), plus a returning unit.",
    "counters": [
     "Opponents who kill everything else first",
     "Its stats are combat-only"
@@ -1656,7 +1685,7 @@
    "howItWorks": [
     "Ramping Lonewing: 'Play: Give your different Dragons +6/+6. When I am devoured improve this by +2/+2 everywhere.' 'Everywhere' means the improvement also reaches the other copies of the card (shop and hand).",
     "Play it, then let a devourer eat it. The next Ramping Lonewing you buy or get then plays for +8/+8, the one after for +10/+10.",
-    "Emberclaws (December T4 relic, Epic level: one spell 'Get a copy of the last unit that you devoured and give it +10/+10') hands you one extra copy right after the devour, so you don't have to find another copy in the shop."
+    "Emberclaws (T4 relic, last offered in December, Epic level: one spell 'Get a copy of the last unit that you devoured and give it +10/+10') hands you one extra copy right after the devour, so you don't have to find another copy in the shop."
    ],
    "timing": {
     "shopTier": 2,
@@ -2117,13 +2146,13 @@
     }
    ],
    "howItWorks": [
-    "Emberclaws (December rotation, T4, Epic): 'Get a spell: Get a copy of the last unit that you devoured and give it +10/+10.'",
+    "Emberclaws (May, July and December rotations, T4, Epic): 'Get a spell: Get a copy of the last unit that you devoured and give it +10/+10.'",
     "Sacrificial Guardian and Snack-Time are eaten by their own End Turn. If nothing else devours after them (a higher-slot Rong, Slythor's shop devour), they are 'the last unit that you devoured'. Cast the spell and you get the card back with +10/+10, ready to replay its Play.",
     "Official copy terminology: a 'copy' is the base version of the card and is golden if the copied unit was golden. The stats the eaten unit had gained are not copied."
    ],
    "timing": {
     "shopTier": 4,
-    "turn": "Tier 4 upgrade pick (December)",
+    "turn": "Tier 4 upgrade pick (when rotated in)",
     "stage": "Group Stage and Final Stage"
    },
    "positioning": "Cast before your next devour, or 'last devoured' changes. With Slythor, its End Turn shop devour may become the 'last devoured' unit.",
@@ -2131,7 +2160,86 @@
    "counters": [
     "One use"
    ],
-   "notes": "December rotation relic. Community pick for Devour."
+   "notes": "Out of rotation in January (last offered in December). Community pick for Devour."
+  },
+  {
+   "id": "visage-cleave-carry",
+   "name": "Cleaving Visage",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Emberking’s Visage",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Extremely Sore Loser",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Overcharged Voltara",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Emberking’s Visage (January rotation, T4, Epic): 'Give your strongest unit +12/+12. If it was a Dragon, give it Cleave.'",
+    "Gulfang's devour lines build one very large Dragon, so the Cleave lands on the unit that gets most from it. A Flying carry such as Extremely Sore Loser then splashes the back row."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "Tier 4 pick (January)",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Aim for the middle enemy: Cleave hits the units next to the target.",
+   "payoff": "+12/+12 and Cleave on your biggest Dragon.",
+   "counters": [
+    "Capture or destroy on the carry",
+    "Boards of 1-2 units, where Cleave has nothing extra to hit"
+   ],
+   "notes": "January 2027 rotation. It picks your strongest unit for you, so make sure a Dragon is the strongest when you take it. For permanent team stats, swap the Sore Loser version to Bountiful: every Dragon kill gives your units +6/+6."
+  },
+  {
+   "id": "jersey-barrier-breaks",
+   "name": "Jersey Retirement",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Dragon-Crest Jersey",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Frostbreath Ru",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Trophy Chaos",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Dragon-Crest Jersey (January rotation, T5, signature): 'After your units attack (4) times, give a random ally Barrier. (2 left!)'",
+    "Each extra Barrier that breaks is one more Frostbreath Ru trigger, and later triggers are the big ones.",
+    "Trophy Chaos ('Bloodthirst(1): I gain Barrier and attack a random enemy immediately', 2 uses) adds attacks for the counter and Barriers of its own."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5 pick (January)",
+    "stage": "Final Stage"
+   },
+   "positioning": "Frostbreath Ru in the back row.",
+   "payoff": "Up to 2 more breaks. On top of 3 earlier ones they pay +32/+32 and +40/+40 to your units.",
+   "counters": [
+    "Short fights: 4 attacks by your side take a while",
+    "The random ally may already have a Barrier"
+   ],
+   "notes": "January 2027 rotation. The text doesn't say whether the 2 uses refresh each combat; if they don't, rate this lower. Outside Barrier Break the relic is only two blocked hits."
   },
   {
    "id": "drakeheart-last-stand",
@@ -2157,11 +2265,11 @@
     }
    ],
    "howItWorks": [
-    "Drakeheart (December rotation, T5, signature): 'When you have 1 unit left in combat, double its stats.' One-carry Gulfang builds get to the last-unit state often, and then the carry doubles."
+    "Drakeheart (September, October and December rotations, T5, signature): 'When you have 1 unit left in combat, double its stats.' One-carry Gulfang builds get to the last-unit state often, and then the carry doubles."
    ],
    "timing": {
     "shopTier": 5,
-    "turn": "Tier 5 pick (December)",
+    "turn": "Tier 5 pick (when rotated in)",
     "stage": "Final Stage"
    },
    "positioning": "Carry in the back.",
@@ -2169,7 +2277,7 @@
    "counters": [
     "Capture or destroy removes the last unit outright"
    ],
-   "notes": "December rotation. There is a same-name Relic_62 'Drakeheart' (coins per Dragon), so check the in-game text."
+   "notes": "Out of rotation in January (last offered in December). There is a same-name Relic_62 'Drakeheart' (coins per Dragon), so check the in-game text."
   },
   {
    "id": "drakeheart-ruby-income",
@@ -2189,12 +2297,12 @@
     }
    ],
    "howItWorks": [
-    "Drakeheart Ruby (December, T2, Epic): 'After (3) turns increase your maximum Coins by 1. (2 uses left!)' That is +1 maximum coin from turn ~5 and +2 from turn ~8 for the rest of the game.",
+    "Drakeheart Ruby (T2, Epic, last offered in December): 'After (3) turns increase your maximum Coins by 1. (2 uses left!)' That is +1 maximum coin from turn ~5 and +2 from turn ~8 for the rest of the game.",
     "The extra coin pays for more fodder on feast turns."
    ],
    "timing": {
     "shopTier": 2,
-    "turn": "Tier 2 pick (December)",
+    "turn": "Tier 2 pick (when rotated in)",
     "stage": "Group Stage and Final Stage"
    },
    "positioning": "None.",
@@ -2202,7 +2310,7 @@
    "counters": [
     "Slow"
    ],
-   "notes": "December rotation. The best of a weak T2 slate."
+   "notes": "Out of rotation in January (last offered in December; in 5 of the 10 rotations so far)."
   },
   {
    "id": "terrifying-orb-insurance",
@@ -2222,11 +2330,11 @@
     }
    ],
    "howItWorks": [
-    "Terrifying Orb (December, T3): 'The next time you lose combat, get a Skyterror. (1 use left!)' One free Skyterror (Common, 'Death: Give an ally +3/+3') as devour fodder."
+    "Terrifying Orb (T3, last offered in December): 'The next time you lose combat, get a Skyterror. (1 use left!)' One free Skyterror (Common, 'Death: Give an ally +3/+3') as devour fodder."
    ],
    "timing": {
     "shopTier": 3,
-    "turn": "Tier 3 pick (December)",
+    "turn": "Tier 3 pick (when rotated in)",
     "stage": "Group Stage"
    },
    "positioning": "None.",
@@ -2234,7 +2342,7 @@
    "counters": [
     "You stop losing"
    ],
-   "notes": "December rotation. It is the only T3 relic on offer this month."
+   "notes": "Out of rotation in January (last offered in December)."
   },
   {
    "id": "wyrmlords-sigil-payday",
@@ -2265,9 +2373,9 @@
    "positioning": "None.",
    "payoff": "+7 coins once.",
    "counters": [
-    "Not in the December rotation"
+    "Not in the January rotation"
    ],
-   "notes": "Out of rotation in December. A different Relic_44 with the same name needs 3 devours."
+   "notes": "Out of rotation in January. A different Relic_44 with the same name needs 3 devours."
   },
   {
    "id": "draconic-band-count",
@@ -2297,7 +2405,7 @@
    "positioning": "None.",
    "payoff": "15 devours = +60/+60 to every unit at once.",
    "counters": [
-    "Not in the December rotation"
+    "Not in the January rotation"
    ],
    "notes": "Out of rotation."
   },
@@ -2330,7 +2438,7 @@
    "positioning": "None.",
    "payoff": "1 free devour of a shop unit that has been buffed +4/+4.",
    "counters": [
-    "Not in the December rotation"
+    "Not in the January rotation"
    ],
    "notes": "Out of rotation."
   },
@@ -2362,7 +2470,7 @@
    "positioning": "Big unit in front.",
    "payoff": "One stat handoff per combat.",
    "counters": [
-    "Not in the December rotation"
+    "Not in the January rotation"
    ],
    "notes": "Out of rotation."
   },
@@ -2394,7 +2502,7 @@
     }
    ],
    "howItWorks": [
-    "Triggered Demise (December week 1 dealer spell): 'Trigger an ally's Death ability.' Cast in the shop, so the gains are permanent.",
+    "Triggered Demise (dealer spell, in the January week-1 pool): 'Trigger an ally's Death ability.' Cast in the shop, so the gains are permanent.",
     "Wyrm Archon: +5/+5 per Dragon to all your units again. Cascading Chaos: +6/+6 to Dragons and improve its Death by +4/+4 everywhere. Funkadelic: summon 3 Dragons with Death abilities onto the board, as long as you have space."
    ],
    "timing": {
@@ -2407,7 +2515,7 @@
    "counters": [
     "Rotates weekly"
    ],
-   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. In the December week-1 pool (one of 18 equally weighted spells), so you can't plan on seeing it. Rated A rather than S for that reason."
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. In every December pool and the January week-1 pool (one of 18 equally weighted spells), so you can't plan on seeing it. Rated A rather than S for that reason."
   },
   {
    "id": "rebounding-trinket-replay",
@@ -2444,7 +2552,7 @@
    "counters": [
     "Rotates"
    ],
-   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. December week-1 pool. Don't waste it on Shielded Wyrmlings: that card already returns itself to your hand every Start Turn."
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. December week-1 pool; not in the January week-1 pool. Don't waste it on Shielded Wyrmlings: that card already returns itself to your hand every Start Turn."
   },
   {
    "id": "jingle-go-round-metalhead",
@@ -2482,7 +2590,7 @@
    "counters": [
     "Rotates"
    ],
-   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. December week-1 pool."
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. December week-1 pool; not in the January week-1 pool."
   },
   {
    "id": "cursed-heartstone-noxious",
@@ -2515,7 +2623,7 @@
     "Random target",
     "Rotates"
    ],
-   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. December week-1 pool."
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. December week-1 pool; not in the January week-1 pool."
   },
   {
    "id": "staff-of-devotion-transfer",
@@ -2547,7 +2655,7 @@
    "counters": [
     "Random recipient"
    ],
-   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. December week-1 pool."
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. December week-1 pool; not in the January week-1 pool."
   },
   {
    "id": "oaken-edge-cleave",
@@ -2580,7 +2688,7 @@
     "Random",
     "Rotates"
    ],
-   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. December week-1 pool."
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. December week-1 pool; not in the January week-1 pool."
   },
   {
    "id": "nightmare-fuel-chains",
@@ -2610,9 +2718,9 @@
    "positioning": "Keep slots free.",
    "payoff": "Double summons.",
    "counters": [
-    "Not in the December rotation (spells.json lists only Spell_Seasonal_June_w1)"
+    "Not in the January rotation (spells.json lists only Spell_Seasonal_June_w1)"
    ],
-   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Out of rotation in December. Kept for when it returns: it doubles every Death summon, like Double-Trouble Bjorn without the 5-use limit."
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Out of rotation in January week 1. Kept for when it returns: it doubles every Death summon, like Double-Trouble Bjorn without the 5-use limit."
   },
   {
    "id": "hatchling-coin-loop",
@@ -2794,7 +2902,7 @@
    "counters": [
     "Rotates weekly"
    ],
-   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. December week-1 pool."
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. December week-1 pool; not in the January week-1 pool."
   },
   {
    "id": "golden-overcharged",
@@ -3585,7 +3693,7 @@
    "id": "xavrok-barrier-wall",
    "name": "Scale Mail",
    "category": "hero",
-   "rating": "C",
+   "rating": "B",
    "pieces": [
     {
      "type": "hero",
@@ -3599,25 +3707,127 @@
     },
     {
      "type": "unit",
+     "name": "Slapshot Wyrm",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
      "name": "Grand Subjugator",
      "role": "carry"
     }
    ],
    "howItWorks": [
     "Xavrok (passive): 'Your units with Barrier have +3/+3 for each unit with Barrier on the board.'",
-    "Gulfang's printed Barrier units: Snarling Basilisk ('Taunt. Barrier.'), Grand Subjugator ('Barrier.'), Shielded Wyrmlings ('Barrier.', but it returns to hand each Start Turn, so replay it). In Clan War prep runs / Gauntlet, the Safeguard dealer spell (December week 1: 'Give Barrier to a random ally') adds one more."
+    "Gulfang's printed Barrier units: Snarling Basilisk ('Taunt. Barrier.'), Grand Subjugator ('Barrier.'), Shielded Wyrmlings ('Barrier.', but it returns to hand each Start Turn, so replay it). In Clan War prep runs / Gauntlet, the Safeguard dealer spell ('Give Barrier to a random ally', in all four December pools but not January week 1) adds one more. Season 10 adds Slapshot Wyrm ('Kickstart: Give units in my row Barrier'), Blue-Line Guardian (Barrier to the ally in front), Superfan Lonewing and Netminder Menace (both printed)."
    ],
    "timing": {
-    "shopTier": 5,
-    "turn": "Grand Subjugator at Tier 5",
-    "stage": "Group Stage"
+    "shopTier": 4,
+    "turn": "Slapshot Wyrm at Tier 4; Grand Subjugator at Tier 5",
+    "stage": "Group Stage and Final Stage"
    },
    "positioning": "Snarling Basilisk in front as the Taunt.",
-   "payoff": "3 Barrier units = +9/+9 on each of them.",
+   "payoff": "3 Barrier units = +9/+9 on each of them. A full board of 6 Barrier units = +18/+18 each.",
    "counters": [
     "Barrier breaks on the first damage, but the text checks units 'with Barrier', so the bonus may end when the Barrier pops (unconfirmed)"
    ],
-   "notes": "Community planner rates Xavrok tier A in general, but Gulfang has few Barrier units. Take it only as hero slot 5 filler. Snarling and Broodmaster share a slot."
+   "notes": "Community planner rates Xavrok tier A (a vote from before Season 10). He used to lack Barrier units here; the Season 10 Dragons fix that, so he is now the natural hero for the Barrier Break plan and still filler elsewhere. Snarling and Broodmaster share a slot."
+  },
+  {
+   "id": "barrier-break-engine",
+   "name": "Ice Breaker",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Frostbreath Ru",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Slapshot Wyrm",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Blue-Line Guardian",
+     "role": "enabler/payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Snarling Basilisk",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Netminder Menace",
+     "role": "enabler"
+    },
+    {
+     "type": "keyword",
+     "name": "Barrier",
+     "role": "mechanic"
+    }
+   ],
+   "howItWorks": [
+    "Frostbreath Ru: 'When a Barrier breaks give your units +8/+8 permanently and improve this by +8/+8 until next turn.' Break 1 pays +8/+8, break 2 +16/+16, break 3 +24/+24.",
+    "Slapshot Wyrm: 'Kickstart: Give units in my row Barrier. Attack: Give an ally Barrier. (2 left!)' In the back row it covers itself, Ru and Blue-Line Guardian (assuming 'units in my row' includes itself).",
+    "Blue-Line Guardian gives Barrier to the ally in front of it, and its End Turn gives that ally +5/+5 for each Barrier broken last combat. Snarling Basilisk and Netminder Menace bring their own, so all six units can start the fight with a Barrier.",
+    "Any damage breaks a Barrier (community-tested), including the damage your unit takes back when it attacks. You don't need the enemy to target the right unit."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Blue-Line Guardian at Tier 3, Slapshot Wyrm at Tier 4, Frostbreath Ru at Tier 5",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Front: Referee Drake Charmer, Snarling Basilisk, Netminder Menace. Back: Blue-Line Guardian behind the Referee, Slapshot Wyrm, Frostbreath Ru in slot 6.",
+   "payoff": "All permanent: 3 breaks in one combat = +48/+48 to your units, 4 = +80/+80, 6 = +168/+168. Golden Frostbreath doubles every number.",
+   "counters": [
+    "Flying, or anything else that kills Frostbreath Ru (6/9) before the Barriers break",
+    "Capture or destroy on Ru: the payoff stops at once",
+    "Opponents with few, slow attackers break fewer Barriers"
+   ],
+   "notes": "New in Season 10 and untested, so the A is our reading of the text; the planner grades Frostbreath Ru B. Budget: Frost-Flick Ru (+4/+4, improving by +4/+4) and Rinkside Wyrm (1 use on Attack). A Barrier on a unit that already has one is probably wasted (unconfirmed). The text doesn't say whose Barrier, so enemy Barriers may count too (unconfirmed)."
+  },
+  {
+   "id": "referee-blue-line",
+   "name": "Whistle and Blue Line",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Referee Drake Charmer",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Blue-Line Guardian",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Superfan Lonewing",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Referee Drake Charmer: 'Taunt. Ongoing: When I am attacked, give your strongest Dragon ally Barrier and it attacks immediately. (3 left!)' That attack usually takes damage back, which breaks the new Barrier.",
+    "Blue-Line Guardian: 'End Turn: Give the ally in front of me +5/+5 for each Barrier broken last combat.'",
+    "Superfan Lonewing adds +2/+2 permanently to your Dragons for every break it is alive to see."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 4-6",
+    "stage": "Group Stage"
+   },
+   "positioning": "Referee in front as the Taunt, Blue-Line Guardian directly behind the unit you want to grow, Superfan Lonewing in the back row.",
+   "payoff": "Example: 4 breaks (Lonewing's own, the one Blue-Line gives, two from the Referee) = +20/+20 to the unit in front of Blue-Line, plus up to +8/+8 to your Dragons. All permanent.",
+   "counters": [
+    "The Referee (2/7) dies before it has been attacked 3 times",
+    "Cleave hitting the front row"
+   ],
+   "notes": "The Tier 3 start of the Barrier Break plan. Bountiful Sore Loser is a good fourth piece: the Referee's free attacks by your strongest Dragon are extra chances to kill. Linesman Drake Charmer (Epic, 2 uses, random Dragon) is the same slot as the Referee."
   },
   {
    "id": "ancient-subjugator-free-ru",
@@ -3659,12 +3869,12 @@
   }
  ],
  "economy": {
-  "summary": "Official economy: 3 starting coins +1 per turn, units cost 3 and sell for 1, a refresh costs 1, and the upgrade cost drops by 1 each turn you don't upgrade. Gulfang makes 'max profit' mostly through card advantage, not raw coins. Many devourers hand you a replacement Dragon (Offensive/Breakbeat Disco Beast, Rong the Creator, Tyrannical Subjugator, Tragic/Snack-Time Drake Charmer), and Posing Little Horn refills its own slot. Coins come from the Hatchling family (Coin Spells, coins, upgrade discounts), Greedy Noxious Drake's sell, the December relic Drakeheart Ruby (+max coins) and, in Clan War prep runs / Gauntlet only (not standard runs), the December week-1 dealer spells (Unyielding Helmet, Hodler's Fallacy, Frost Purse, Yule Express).",
+  "summary": "Official economy: 3 starting coins +1 per turn, units cost 3 and sell for 1, a refresh costs 1, and the upgrade cost drops by 1 each turn you don't upgrade. Gulfang makes 'max profit' mostly through card advantage, not raw coins. Many devourers hand you a replacement Dragon (Offensive/Breakbeat Disco Beast, Rong the Creator, Tyrannical Subjugator, Tragic/Snack-Time Drake Charmer), and Posing Little Horn refills its own slot. Coins come from the Hatchling family (Coin Spells, coins, upgrade discounts), Greedy Noxious Drake's sell, Drakeheart Ruby (+max coins) in the months it is offered (not January) and, in Clan War prep runs / Gauntlet only (not standard runs), the December dealer spells (Unyielding Helmet, Hodler's Fallacy, Frost Purse, Yule Express; none is in the January week-1 pool).",
   "loop": [
    "Turns 1-2 (Tier 1): buy Metalhead Emberclaw / Basilisk Broodmaster / Posing Little Horn. Freeze pairs you want to triple. Huffing Emberclaw starts banking DMG for later meals.",
-   "Turn 2-3: upgrade to Tier 2 and take Drakeheart Ruby. Hatchling Doubler eats a Tier 1 Dragon for 2 Coin Spells (net ~1 coin). Offensive Disco Beast eats Posing Little Horn: one buy gives you 2 Dragons.",
+   "Turn 2-3: upgrade to Tier 2 and take Dragonknight's Pauldron (January) for two free copies of your best killer. Hatchling Doubler eats a Tier 1 Dragon for 2 Coin Spells (net ~1 coin). Offensive Disco Beast eats Posing Little Horn: one buy gives you 2 Dragons.",
    "Turns 4-6 (Tier 3): Guardian Subjugator or High-Pitch Sore Loser goes down first, then every devour/summon pays. Use Draconis Goldclaw's -4 upgrade on a spare body to reach Tier 4 a turn early.",
-   "Turns 7-8 (Tier 4): Righteous Rong / Wyrm Archon. Take Emberclaws. Start keeping the 'devoured this game' count high for Ru/Extremely Sore Loser.",
+   "Turns 7-8 (Tier 4): Righteous Rong / Wyrm Archon. Take Emberking’s Visage (January) with your biggest Dragon on board. Start keeping the 'devoured this game' count high for Ru/Extremely Sore Loser.",
    "Turns 8+ (Tier 5): Overcharged Voltara or Funkadelic Noxious Drake. Plan one feast turn per Voltara: row devourer + Hatchling + Rong + Slythor, then sell Greedy Noxious Drake last for up to 8 coins."
   ],
   "bestCoinCards": [
@@ -3683,7 +3893,7 @@
    "Don't refresh for fodder when Disco/Rong the Creator/Tyrannical Subjugator are handing you free Dragons. Refresh only for payoffs (Voltara, Guardian Subjugator, Funkadelic).",
    "Slythor's End Turn devours 'a random unit in the shop'. Leave the shop full of high-stat units at End Turn (freeze or don't buy them) so the meal is bigger.",
    "Keep 1 hand slot open: Coin Spells and Disco/Rong cards burn when the hand (6) is full.",
-   "Clan War prep runs / Gauntlet only: the December week-1 dealer spells Unyielding Helmet ('Start Turn: Gain Coins equal to your Shop Tier.'), Hodler's Fallacy ('Get (1) Coin. This increases each turn, up to a max of 5.') and Frost Purse ('Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.') add coins when you draw them. Standard runs never offer dealer spells, so don't build a standard-run economy around them."
+   "Clan War prep runs / Gauntlet only: the December dealer spells (not in the January week-1 pool) Unyielding Helmet ('Start Turn: Gain Coins equal to your Shop Tier.'), Hodler's Fallacy ('Get (1) Coin. This increases each turn, up to a max of 5.') and Frost Purse ('Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.') add coins when you draw them. Standard runs never offer dealer spells, so don't build a standard-run economy around them."
   ],
   "upgradeTiming": "Gulfang's payoffs sit at Tier 3 (Guardian Subjugator, High-Pitch, Bonzo) and Tier 5 (Overcharged Voltara, Funkadelic, Ancestral), so speed matters. Tier 2 on turn 2-3, Tier 3 by turn 5, then use Hatchling (-1/-2 upgrade), Draconis Goldclaw (-4) and Boss Grolak (-1 after a loss) to reach Tier 5 around turn 8. Stay on Tier 4 an extra turn only if you are assembling a golden Guardian Subjugator or Metalhead."
  },
@@ -3731,14 +3941,18 @@
   {
    "name": "Hatchling Doubler",
    "why": "Golden: 'get 4 Coin Spells' per Dragon devoured."
+  },
+  {
+   "name": "Frostbreath Ru",
+   "why": "Golden: '+16/+16 permanently' per broken Barrier, improving by +16/+16 until next turn. 3 breaks = +96/+96. Only for the Barrier Break plan."
   }
  ],
  "gamePlans": [
   {
    "name": "Shop Feast (Overcharged Voltara)",
-   "opener": "Huffing Emberclaw, Posing Little Horn, Snarling Basilisk at Tier 1. Tier 2: Hatchling Doubler eats Dragons for Coin Spells, Offensive Disco Beast eats the Horn. Pick Drakeheart Ruby.",
-   "midgame": "Tier 3: Guardian Subjugator first, then Snack-Time Drake Charmer / Salty Sore Loser. Every devour gives your Dragons +7/+7. Tier 4: Righteous Rong with fodder on its left and Wyrm Archon with a full Dragon board. Take Emberclaws.",
-   "endgame": "Tier 5: Overcharged Voltara in slot 6 (Slythor's mouth). Plan feast turns: Salty (2), Hatchling (1), Rong (1), Slythor (1) = +55/+55 to every unit. Ru the Tyrant + Moonshroud (or the Rebounding Trinket dealer spell in Clan War prep runs / Gauntlet) for 2 Dragons +5/+5 per devour of the game. Inferno Menace in slot 5 next to Voltara is a 2-devour card. Drakeheart (December T5 relic, Relic_SK_12_2) for the Final Stage.",
+   "opener": "Huffing Emberclaw, Posing Little Horn, Snarling Basilisk at Tier 1. Tier 2: Hatchling Doubler eats Dragons for Coin Spells, Offensive Disco Beast eats the Horn. Pick Dragonknight's Pauldron.",
+   "midgame": "Tier 3: Guardian Subjugator first, then Snack-Time Drake Charmer / Salty Sore Loser. Every devour gives your Dragons +7/+7. Tier 4: Righteous Rong with fodder on its left and Wyrm Archon with a full Dragon board. Take Emberking’s Visage on your strongest Dragon.",
+   "endgame": "Tier 5: Overcharged Voltara in slot 6 (Slythor's mouth). Plan feast turns: Salty (2), Hatchling (1), Rong (1), Slythor (1) = +55/+55 to every unit. Ru the Tyrant + Moonshroud (or the Rebounding Trinket dealer spell in Clan War prep runs / Gauntlet) for 2 Dragons +5/+5 per devour of the game. Inferno Menace in slot 5 next to Voltara is a 2-devour card. January's T5 relic, Dragon-Crest Jersey, adds little here.",
    "keyPieces": [
     "Overcharged Voltara",
     "Guardian Subjugator",
@@ -3757,9 +3971,10 @@
     "Varnak Ashbeard"
    ],
    "relics": [
-    "Drakeheart Ruby",
-    "Terrifying Orb",
-    "Emberclaws"
+    "Dragonknight's Pauldron#Relic_SK_12_4",
+    "Emberwing Pendant",
+    "Emberking’s Visage",
+    "Dragon-Crest Jersey"
    ],
    "loadout": [
     {
@@ -3860,7 +4075,7 @@
     {
      "card": "Maw Incubator",
      "budget": "Roosted Maw",
-     "why": "Death: Dragons +5/+5 per devour this game"
+     "why": "Death: Dragons +4/+4 per devour this game"
     }
    ],
    "board": [
@@ -3888,7 +4103,7 @@
    "name": "Death Disco (combat summons)",
    "opener": "Metalhead Emberclaw + Basilisk Broodmaster: 2 combat summons from turn 1. Add Menacing Little Horn and Lonewing Huffer for Death value.",
    "midgame": "Tier 3: High-Pitch Sore Loser turns every combat summon into +4/+4 permanent to allies. Bonzo Guardian makes each summon +10 DMG. Tier 4: Wyrm Reanimator, Slashy Rong, Rampant Chaos.",
-   "endgame": "Tier 5: Funkadelic Noxious Drake with 2 free slots, Thunderstrucked Voltara, Double-Trouble Bjorn if Jingle Jack offers it. Isla Dreadmore gives Funkadelic Revive for a second chain. The December T5 relic Drakeheart (Relic_SK_12_2, doubles your last unit) is the only T5 offer; it is weak on a wide board, so treat the T5 pick as a bonus.",
+   "endgame": "Tier 5: Funkadelic Noxious Drake with 2 free slots, Thunderstrucked Voltara, Double-Trouble Bjorn if Jingle Jack offers it. Isla Dreadmore gives Funkadelic Revive for a second chain. The January T5 relic Dragon-Crest Jersey (a Barrier after every 4 attacks, 2 uses) is a small bonus: the chain makes many attacks quickly.",
    "keyPieces": [
     "Metalhead Emberclaw",
     "Basilisk Broodmaster",
@@ -3907,9 +4122,10 @@
     "Augustus Sunstone"
    ],
    "relics": [
-    "Drakeheart Ruby",
-    "Terrifying Orb",
-    "Emberclaws"
+    "Dragonknight's Pauldron#Relic_SK_12_4",
+    "Emberwing Pendant",
+    "Emberking’s Visage",
+    "Dragon-Crest Jersey"
    ],
    "loadout": [
     {
@@ -4037,7 +4253,7 @@
    "name": "The Lone Wyrm (lean board)",
    "opener": "Huffing Emberclaw, Snarling Basilisk, Menacing Little Horn. Tier 2: Lonewing Alpha (+3/+3 per empty slot).",
    "midgame": "Keep 3-4 units. Extremely Sore Loser as the Flying carry (+7/+7 per Dragon devoured). Inferno Menace/Engulfing devours.",
-   "endgame": "Voltara the Cyclone (exact copy each fight), Ru the Tyrant, Drakeheart (December T5 relic, Relic_SK_12_2) for the last unit.",
+   "endgame": "Voltara the Cyclone (exact copy each fight), Ru the Tyrant. Emberking’s Visage (January T4 relic) gives the carry +12/+12 and Cleave, which helps a small board clear a wide one.",
    "keyPieces": [
     "Lonewing Alpha",
     "Extremely Sore Loser",
@@ -4054,9 +4270,10 @@
     "Varnak Ashbeard"
    ],
    "relics": [
-    "Drakeheart Ruby",
-    "Terrifying Orb",
-    "Emberclaws"
+    "Dragonknight's Pauldron#Relic_SK_12_4",
+    "Emberwing Pendant",
+    "Emberking’s Visage",
+    "Dragon-Crest Jersey"
    ],
    "loadout": [
     {
@@ -4177,6 +4394,156 @@
     },
     {
      "open": "Leave open (feeds Lonewing Alpha)"
+    }
+   ]
+  },
+  {
+   "name": "Barrier Break (Frostbreath Ru)",
+   "opener": "Snarling Basilisk at Tier 1 (Taunt + Barrier). Tier 2: Superfan Lonewing, whose own Barrier and the Basilisk's already give your Dragons +2/+2 per break, permanently. Take Dragonknight's Pauldron.",
+   "midgame": "Tier 3: Blue-Line Guardian behind your best front unit, with Referee Drake Charmer as the Taunt. Tier 4: Slapshot Wyrm for a whole row of Barriers, Netminder Menace in front. Emberking’s Visage goes on your biggest Dragon.",
+   "endgame": "Tier 5: Frostbreath Ru in slot 6, next to Slapshot Wyrm. 3 breaks in a combat give your units +48/+48 permanently, 6 give +168/+168. Dragon-Crest Jersey (January) adds up to 2 more Barriers. If Ru doesn't show up, fall back on Overcharged Voltara or Frost-Flick Ru.",
+   "keyPieces": [
+    "Frostbreath Ru",
+    "Slapshot Wyrm",
+    "Blue-Line Guardian",
+    "Referee Drake Charmer",
+    "Superfan Lonewing",
+    "Snarling Basilisk",
+    "Netminder Menace"
+   ],
+   "heroes": [
+    "Xavrok",
+    "Jill Sharpeye",
+    "Isla Dreadmore",
+    "Kaelus Fyreheart",
+    "Slythor the Feastmaster"
+   ],
+   "relics": [
+    "Dragonknight's Pauldron#Relic_SK_12_4",
+    "Emberwing Pendant",
+    "Emberking’s Visage",
+    "Dragon-Crest Jersey"
+   ],
+   "loadout": [
+    {
+     "card": "Huffing Emberclaw",
+     "budget": "Emberclaw",
+     "why": "Cheap body that gains DMG every turn"
+    },
+    {
+     "card": "Snarling Basilisk",
+     "budget": "Rolling Basilisk",
+     "why": "Taunt + Barrier from Tier 1"
+    },
+    {
+     "card": "Menacing Little Horn",
+     "budget": "Puckish Little Horn",
+     "why": "Revive + DMG handoff"
+    },
+    {
+     "card": "Superfan Lonewing",
+     "budget": "Lonewing",
+     "why": "Barrier; Dragons +2/+2 permanently per break"
+    },
+    {
+     "card": "Starchild Hatchling",
+     "budget": "Hungry Hatchling",
+     "why": "Death: Revive for a Dragon ally, ideally Ru"
+    },
+    {
+     "card": "Shielding Skyterror",
+     "budget": "Skyterror",
+     "why": "Death: Barrier to an ally"
+    },
+    {
+     "card": "Breakbeat Disco Beast",
+     "budget": "Downhill Disco Beast",
+     "why": "Swaps a spare body for a new Dragon"
+    },
+    {
+     "card": "Blue-Line Guardian",
+     "budget": "Guardian",
+     "why": "Barrier in front; +5/+5 per break at End Turn"
+    },
+    {
+     "card": "Shielded Wyrmlings",
+     "budget": "Wyrmlings",
+     "why": "Barrier body that returns to hand"
+    },
+    {
+     "card": "Referee Drake Charmer",
+     "budget": "Linesman Drake Charmer",
+     "why": "Taunt; up to 3 Barriers and free attacks"
+    },
+    {
+     "card": "Bountiful Sore Loser",
+     "budget": "Escalating Sore Loser",
+     "why": "Free attacks that kill give your units +6/+6 permanently"
+    },
+    {
+     "card": "Trophy Chaos",
+     "budget": "Chaos Embodiment",
+     "why": "Barrier + extra attack per enemy death, 2 uses"
+    },
+    {
+     "card": "Netminder Menace",
+     "budget": "Menace",
+     "why": "Barrier + Revive front body"
+    },
+    {
+     "card": "Slapshot Wyrm",
+     "budget": "Rinkside Wyrm",
+     "why": "Barrier to its row, 2 more on Attack"
+    },
+    {
+     "card": "Righteous Rong",
+     "budget": "Rong",
+     "why": "Turns spare bodies into team stats"
+    },
+    {
+     "card": "Tyrannical Subjugator",
+     "budget": "Subjugator",
+     "why": "A Surprise Egg and a Dragon card every turn"
+    },
+    {
+     "card": "Ancestral Noxious Drake",
+     "budget": "Noxious Drake",
+     "why": "Backup carry with an heir on death"
+    },
+    {
+     "card": "Overcharged Voltara",
+     "budget": "Striking Voltara",
+     "why": "Backup scaling if Ru doesn't show up"
+    },
+    {
+     "card": "Frostbreath Ru",
+     "budget": "Frost-Flick Ru",
+     "why": "The payoff: +8/+8 per break, growing"
+    },
+    {
+     "card": "Roosted Maw",
+     "budget": "Maw",
+     "why": "Taunt + capture-kill in front"
+    }
+   ],
+   "board": [
+    {
+     "card": "Referee Drake Charmer"
+    },
+    {
+     "card": "Snarling Basilisk"
+    },
+    {
+     "card": "Netminder Menace"
+    },
+    {
+     "card": "Blue-Line Guardian"
+    },
+    {
+     "card": "Slapshot Wyrm"
+    },
+    {
+     "card": "Frostbreath Ru"
     }
    ]
   }

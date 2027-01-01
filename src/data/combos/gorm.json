@@ -1,7 +1,7 @@
 {
  "dealer": "gorm",
  "faction": "Nord",
- "asOfSeason": 9,
+ "asOfSeason": 10,
  "summary": "Gorm wins by turning two trigger streams into permanent stats for the whole board: Frostbite applications (Kickstart sources such as Battle-scarred Mountaineer, Tucked Yeti Chonker, Hailwing Zenith and the hero Giant Jurgen) cashed in by Glacial Gains: Warcry, Glacial Gains: Icebreaker and Rival Yaketi Yak, and Survive triggers forced on demand by Volley Yeti Huckster, Knee Slide Yeti Huckster and Cold as Ice Queen, cashed in by Rhino Ravager, Riderless Rhino, Peerless Protector and Superfan Mama Yeti. The two axes feed each other, because a Frostbitten enemy has 0 DMG, so the unit that attacks it or is attacked by it survives. Two side axes are Yeti tribal (Charging Mama Yeti, Vengeful Yeti on the Rocks, Scheming Yeti Munchkins) and Death wolves (Hunting Wolf Gang, Touchline Tantrum Glacial Gains). Renowned Glacier Trader and Retired Yaketi Yak bring in the coins.",
  "triggers": [
   {
@@ -61,7 +61,7 @@
     "Glacierbreaker",
     "Arctic Armor"
    ],
-   "notes": "Frostbite (keywords.json): 'This unit's DMG is reduced by it's DMG until it Attacks or takes damage.' In practice the unit sits at 0 DMG until it attacks or is damaged. Warcry and Subzero count 'each time you applied Frostbite this turn' and don't care whose unit it was, so self-Frostbite (Battle-scarred's weakest ally, Chonker and Zenith Frostbiting themselves, Siphoning's strongest ally) counts too. Rival Yaketi Yak, Apex Wolf Gang and the Testudo/Chonker relics care only about enemies or about counts. Yeti Huckster and Surging Yeti Huckster pay only when an ALLY receives Frostbite. All Kickstart Frostbites resolve in slot order 1 to 6 before the first attack, so the counters are already loaded when your first Nord swings. Frostbite drops DMG to 0, so it should count as 'DMG reduced to 0' for Glacial Gains: Icebreaker, Hangry Yeti Huckster and Rhino Juggernaut ('unit with less DMG than me'). None of Gorm's Dec relics counts Frostbite: Icebound Sword last rotated in Nov, and Frosthorn Diadem, Tundra Shield, Auric Sentinel, Frostbane Pauldron, Glacierbreaker and Arctic Armor have not appeared in any 2026 monthly rotation."
+   "notes": "Frostbite (keywords.json): 'This unit's DMG is reduced by it's DMG until it Attacks or takes damage.' In practice the unit sits at 0 DMG until it attacks or is damaged. Warcry and Subzero count 'each time you applied Frostbite this turn' and don't care whose unit it was, so self-Frostbite (Battle-scarred's weakest ally, Chonker and Zenith Frostbiting themselves, Siphoning's strongest ally) counts too. Rival Yaketi Yak, Apex Wolf Gang and the Testudo/Chonker relics care only about enemies or about counts. Yeti Huckster and Surging Yeti Huckster pay only when an ALLY receives Frostbite. All Kickstart Frostbites resolve in slot order 1 to 6 before the first attack, so the counters are already loaded when your first Nord swings. Frostbite drops DMG to 0, so it should count as 'DMG reduced to 0' for Glacial Gains: Icebreaker, Hangry Yeti Huckster and Rhino Juggernaut ('unit with less DMG than me'). None of Gorm's January relics counts Frostbite: Icebound Sword last rotated in Nov 2026, and Frosthorn Diadem, Tundra Shield, Auric Sentinel, Frostbane Pauldron, Glacierbreaker and Arctic Armor have not appeared in any monthly rotation so far."
   },
   {
    "trigger": "Survive",
@@ -151,7 +151,6 @@
     "Winter's Calling",
     "Winter Winds",
     "Winter's Herald",
-    "Winter's Harbinger",
     "Siphoning Yeti on the Rocks",
     "Cael, the Infallible",
     "Enchanted Ice Queen",
@@ -163,9 +162,11 @@
     "Rog The Unaliver",
     "Icebound Sword",
     "Arcane Cube",
-    "Chill Scalemail"
+    "Chill Scalemail",
+    "Hailwing Stormer",
+    "Yeti Munchkin Posse"
    ],
-   "notes": "Kickstart fires at the start of combat in slot order 1 to 6 (the same order as attacks and End Turn). Order matters inside Gorm: Frostbite Kickstarts must come before Reputed or Famed Glacier Trader (they need 'a unit with 0 DMG on the board') and before Rhino Juggernaut (it counts units with less DMG than itself). Volley Yeti Huckster must come before Superfan Mama Yeti so that the same combat's forced Survives are already added to Superfan's stats when it hands them out. Cool Boots (gives one more Kickstart) and Temporal Catalyst (triggers an ally's Kickstart) are dealer spells (Clan War prep runs and Gauntlet only) that are NOT in the Dec week 1 pool. Vengeful Shakka (Jingle Jack) re-fires one ally's Kickstart when it dies in combat."
+   "notes": "Kickstart fires at the start of combat in slot order 1 to 6 (the same order as attacks and End Turn). Order matters inside Gorm: Frostbite Kickstarts must come before Reputed or Famed Glacier Trader (they need 'a unit with 0 DMG on the board') and before Rhino Juggernaut (it counts units with less DMG than itself). Volley Yeti Huckster must come before Superfan Mama Yeti so that the same combat's forced Survives are already added to Superfan's stats when it hands them out. Cool Boots (gives one more Kickstart) and Temporal Catalyst (triggers an ally's Kickstart) are dealer spells (Clan War prep runs and Gauntlet only) that are NOT in the Jan week 1 pool. Vengeful Shakka (Jingle Jack) re-fires one ally's Kickstart when it dies in combat."
   },
   {
    "trigger": "Attack",
@@ -179,8 +180,7 @@
     "Devastating Testudo",
     "Rebounding Testudo",
     "Winter Winds",
-    "Winter's Herald",
-    "Winter's Harbinger"
+    "Winter's Herald"
    ],
    "payoffs": [
     "Glacial Gains: Warcry",
@@ -196,9 +196,10 @@
     "Winter's Herald",
     "Winter's Harbinger",
     "Siphoning Yeti on the Rocks",
-    "Yaketi Yeti Bros"
+    "Yaketi Yeti Bros",
+    "Winter's Calling"
    ],
-   "notes": "'Attack: something happens the moment before this unit attacks.' The Glacial Gains Ongoing versions fire 'When a Nord attacks', so every extra Nord attack is another payout. Extra attacks come from Multistrike (Enraged and Rampaging Yeti on the Rocks, plus the dealer spell Oaken Edge in Clan War prep runs and Gauntlet), Apex Wolf Gang's 'I immediately attack it', and the Kickstart 'Attack the weakest enemy' on Winter Winds, Winter's Herald and Winter's Harbinger. Devastating and Rebounding Testudo make an ENEMY attack (into your ally), which sets up a Survive rather than a Warcry payout. Blade of Fury ('My Attack ability triggers 1 more time'), another dealer spell, is not in the Dec week 1 pool."
+   "notes": "'Attack: something happens the moment before this unit attacks.' The Glacial Gains Ongoing versions fire 'When a Nord attacks', so every extra Nord attack is another payout. Extra attacks come from Multistrike (Enraged and Rampaging Yeti on the Rocks, plus the dealer spell Oaken Edge in Clan War prep runs and Gauntlet), Apex Wolf Gang's 'I immediately attack it', and the Kickstart 'Attack the weakest enemy' on Winter Winds and Winter's Herald. Winter's Harbinger no longer has that free Kickstart attack: it now always attacks the weakest enemy and grows by +5 DMG permanently per weaker unit each time. Winter's Calling now steals its row's DMG on every attack as well as at Kickstart. Devastating and Rebounding Testudo make an ENEMY attack (into your ally), which sets up a Survive rather than a Warcry payout. Blade of Fury ('My Attack ability triggers 1 more time'), another dealer spell, is not in the Jan week 1 pool."
   },
   {
    "trigger": "Death",
@@ -215,7 +216,8 @@
     "Scheming Yeti Munchkins",
     "Campfire Yeti Bros",
     "Super Yeti Bros",
-    "Punishing Testudo"
+    "Punishing Testudo",
+    "Glacial Gains: Permafrost"
    ],
    "payoffs": [
     "Hunting Wolf Gang",
@@ -242,9 +244,10 @@
     "Honed Glacial Trader",
     "Glacier Trader",
     "Seasoned Mountaineer",
-    "Ice Queen"
+    "Ice Queen",
+    "Ascendant Ice Queen"
    ],
-   "notes": "The Taunt units (Hunting Wolf Gang, Scheming Yeti Munchkins, Campfire Yeti Bros, Super Yeti Bros, Punishing, Devastating and Rebounding Testudo) die first and so fire their Death early. Death doublers on the Jingle Jack side: Double-Trouble Bjorn ('Your Death abilities trigger twice in combat. (5 left!)'), Booker Bjorn (the ally in front of it), and Bloodbound Bjorn / Brawny Bjorn, which turn into a copy of a Death unit. Triggered Demise and Cursed Heartstone (Revive) are dealer-spell enablers from the Dec week 1 pool, and Nightmare Fuel and Bad Dream Drum are dealer spells from earlier weeks; all four are drawn only in Clan War prep runs and Gauntlet. The permanent Death payoffs ('permanently' in the text) are the ones that snowball: Hunting, Prowling and Rested Wolf Gang, Touchline Tantrum and Permafrost, and Bus Parker Tetsudo."
+   "notes": "The Taunt units (Hunting Wolf Gang, Scheming Yeti Munchkins, Campfire Yeti Bros, Super Yeti Bros, Punishing, Devastating and Rebounding Testudo, and now Glacial Gains: Permafrost) die first and so fire their Death early. Death doublers on the Jingle Jack side: Double-Trouble Bjorn ('Your Death abilities trigger twice in combat. (5 left!)'), Booker Bjorn (the ally in front of it, 6 uses), and Bloodbound Bjorn / Brawny Bjorn, which turn into a copy of a Death unit. Triggered Demise is a dealer-spell enabler in the Jan week 1 pool, and Cursed Heartstone (Revive), Nightmare Fuel and Bad Dream Drum are dealer spells from earlier weeks; all four are drawn only in Clan War prep runs and Gauntlet. The permanent Death payoffs ('permanently' in the text) are the ones that snowball: Hunting, Prowling and Rested Wolf Gang, Touchline Tantrum and Permafrost, and Bus Parker Tetsudo."
   },
   {
    "trigger": "Hurt",
@@ -288,7 +291,7 @@
     "Juzhang",
     "Hjalmar Snowstride"
    ],
-   "notes": "Play effects resolve in the shop phase, so they are permanent board building. Charging Mama Yeti's Play ('Absorb all different Yetis on the board') sets its End Turn multiplier. Yaketi Yak, Yaketi Yak Snoozer and Hydrated Yaketi Yak turn one 3-coin buy into two bodies. Mighty Protector converts HP into DMG. Triggered Squire (Jingle Jack) and Rebounding Trinket (Dec week 1 dealer spell, Clan War prep runs and Gauntlet only; returns an ally to your hand) let you replay a Play. The Play heroes are Knut (+2 DMG to each unit you play) and Juzhang (End Turn: +1 DMG to your units per unit played this turn)."
+   "notes": "Play effects resolve in the shop phase, so they are permanent board building. Charging Mama Yeti's Play ('Absorb all different Yeti on the board') sets its End Turn multiplier. Yaketi Yak, Yaketi Yak Snoozer and Hydrated Yaketi Yak turn one 3-coin buy into two bodies. Mighty Protector converts HP into DMG. Triggered Squire (Jingle Jack) and Rebounding Trinket (dealer spell, Clan War prep runs and Gauntlet only, last offered Dec week 4; returns an ally to your hand) let you replay a Play. The Play heroes are Knut (+2 DMG to each unit you play) and Juzhang (End Turn: +1 DMG to your units per unit played this turn)."
   },
   {
    "trigger": "Sell",
@@ -310,7 +313,7 @@
     "Dutiful Recruit",
     "Hustling Coinflipper"
    ],
-   "notes": "The official rules say every unit sells for 1 coin. Retired Yaketi Yak ('Sell: Get 2 random Yetis') is the only Gorm Sell card, and it turns 3 coins into 1 coin plus 2 Yetis. The Yetis that Yaketi Yak creates are spare bodies you can sell into Nurturing Mama Yeti ('When you Sell a Yeti split its stats randomly across your units'), the hero Astrid (+1 DMG to your units per sale), Soldout Recruit (+1/+1 to allies per sale) and, in Clan War prep runs and Gauntlet only, the Dec week 1 dealer spell Frost Purse (1 coin per unit sold this turn, up to 12). Gorm's own Common hero Astrid ('When you sell a unit, give ally units +1 DMG') also pays per sale. Don't confuse it with Elyra's Legendary hero of the same name. Retired Yaketi Yak and the other Yaketi Yaks are NOT Yeti-labelled, so selling the Yak itself does not trigger Nurturing Mama Yeti; only the Yetis it hands you do."
+   "notes": "The official rules say every unit sells for 1 coin. Retired Yaketi Yak ('Sell: Get 2 random Yetis') is the only Gorm Sell card, and it turns 3 coins into 1 coin plus 2 Yetis. The Yetis that Yaketi Yak creates are spare bodies you can sell into Nurturing Mama Yeti ('When you Sell a Yeti split its stats randomly across your units'), the hero Astrid (+1 DMG to your units per sale), Soldout Recruit (+1/+1 to allies per sale) and, in Clan War prep runs and Gauntlet only, the dealer spell Frost Purse (1 coin per unit sold this turn, up to 12; last offered Dec week 4). Gorm's own Common hero Astrid ('When you sell a unit, give ally units +1 DMG') also pays per sale. Don't confuse it with Elyra's Legendary hero of the same name. Retired Yaketi Yak and the other Yaketi Yaks are NOT Yeti-labelled, so selling the Yak itself does not trigger Nurturing Mama Yeti; only the Yetis it hands you do."
   },
   {
    "trigger": "End Turn",
@@ -331,7 +334,7 @@
     "Sovereign Shakka",
     "Shakka"
    ],
-   "notes": "End Turn resolves at the end of your shop turn, in slot order. Prowling Wolf Gang gives itself and your units +2/+2 permanently every End Turn (and again on Death). Charging Mama Yeti pays +9/+9 per absorbed Yeti to 'Yetis everywhere' every End Turn. The Dec T2 relic Yeti Fur (Gorm version) gives your units +2/+2 at End Turn for 3 turns. Orwin is the End Turn hero (+1 HP to your units per faction you control)."
+   "notes": "End Turn resolves at the end of your shop turn, in slot order. Prowling Wolf Gang gives itself and your units +2/+2 permanently every End Turn (and again on Death). Charging Mama Yeti pays +9/+9 per absorbed Yeti to 'Yetis everywhere' every End Turn. The T2 relic Yeti Fur (Gorm version, last offered in Dec 2026) gives your units +2/+2 at End Turn for 3 turns. Orwin is the End Turn hero (+1 HP to your units per faction you control)."
   },
   {
    "trigger": "Start Turn",
@@ -345,7 +348,7 @@
     "Unity Unleashed",
     "Keeper of Unity"
    ],
-   "notes": "Winter's Boon is Gorm's only Start Turn unit: 'Start Turn: Transfer half my DMG to different Nords in the shop this game', so the Nords you buy later arrive already buffed. The rest is economy: Valkul Frostmaw gives 0-3 random coins, Unity Unleashed gives 3 coins and Keeper of Unity 1 (both Jingle Jack, Tier 4), and the Dec week 1 dealer spell Unyielding Helmet (Clan War prep runs and Gauntlet only) gives coins equal to your Shop Tier."
+   "notes": "Winter's Boon is Gorm's only Start Turn unit: 'Start Turn: Transfer half my DMG to different Nords in the shop this game', so the Nords you buy later arrive already buffed. The rest is economy: Valkul Frostmaw gives 0-3 random coins, Unity Unleashed gives 3 coins and Keeper of Unity 1 (both Jingle Jack, Tier 4), and the dealer spell Unyielding Helmet (Clan War prep runs and Gauntlet only, last offered Dec week 1) gives coins equal to your Shop Tier."
   },
   {
    "trigger": "DMG reduced to 0",
@@ -359,13 +362,14 @@
     "Viking Crest",
     "Hearthkeeper's Mark",
     "Shamrock Hitman",
-    "Winterbane"
+    "Winterbane",
+    "Hailwing Stormer"
    ],
    "payoffs": [
     "Glacial Gains: Icebreaker",
     "Hangry Yeti Huckster"
    ],
-   "notes": "Glacial Gains: Icebreaker (base) pays out 'When a unit's DMG is reduced to 0', for ANY unit, enemies included. Its golden version narrows this to 'one of your unit's', so on golden only self-Frostbite and drained allies count. Three things reduce DMG to 0: Frostbite ('This unit's DMG is reduced by it's DMG'), Berserk units being hit (their damage comes off DMG first), and Winter's Calling's 'Steal the damage of the units in my row'. A unit that is already at 0 DMG cannot be reduced to 0 again."
+   "notes": "Glacial Gains: Icebreaker pays out 'When a unit's DMG is reduced to 0' (+5/+5, golden +10/+10), for ANY unit, enemies included. The golden now uses the same wording, so it counts enemies too. Three things reduce DMG to 0: Frostbite ('This unit's DMG is reduced by it's DMG'), Berserk units being hit (their damage comes off DMG first), and Winter's Calling's 'Steal the damage of units in my row', now at Kickstart and on every attack. A unit that is already at 0 DMG cannot be reduced to 0 again until it has DMG back."
   },
   {
    "trigger": "Ally Yeti dies / Summon",
@@ -385,7 +389,7 @@
     "Charging Mama Yeti",
     "Jingle-Go-Round"
    ],
-   "notes": "Vengeful Yeti on the Rocks: 'Berserk. Rage. Ongoing: When an ally Yeti dies, restore my DMG to full and gain +15 DMG permanently.' Every cheap Yeti body that dies is +15 DMG for the rest of the run. Scheming Yeti Munchkins ('Death: Summon a different Tier 1-3 Yeti'), Yaketi Yeti Bros ('Attack: Summon a different Yeti to attack first') and the Mama Yeti Munchkin summoners keep supplying bodies. Jingle-Go-Round (Dec week 1 dealer spell, Clan War prep runs and Gauntlet only) gives the first unit you summon each combat DMG equal to your strongest unit."
+   "notes": "Vengeful Yeti on the Rocks: 'Berserk. Rage. Ongoing: When an ally Yeti dies, restore my DMG to full and gain +15 DMG permanently.' Every cheap Yeti body that dies is +15 DMG for the rest of the run. Scheming Yeti Munchkins ('Death: Summon a different Tier 1-3 Yeti'), Yaketi Yeti Bros ('Attack: Summon a different Yeti to attack first') and the Mama Yeti Munchkin summoners keep supplying bodies. Jingle-Go-Round (dealer spell, Clan War prep runs and Gauntlet only, last offered Dec week 4) gives the first unit you summon each combat DMG equal to your strongest unit."
   },
   {
    "trigger": "Shop upgrade",
@@ -394,16 +398,16 @@
     "Eternal Ice"
    ],
    "payoffs": [
-    "Yeti Fur",
-    "Viking Crest",
-    "Hearthkeeper's Mark",
-    "Yak's Saddle",
+    "Fjordwarden's Armor",
+    "Chill Scalemail",
+    "Berserker Armor",
+    "Ice Crown",
     "Dagny",
     "Warmaiden Gertrude",
     "Greedy Fellow",
     "Trustworthy Fellow"
    ],
-   "notes": "Each upgrade to Tier 2-5 offers a relic of that tier. Gorm's Dec offer is one relic per tier: Yeti Fur (T2), Viking Crest (T3), Hearthkeeper's Mark (T4), Yak's Saddle (T5). Viking Crest acts on pick ('Give 3 random allies Berserk and +5 DMG'), so upgrade to T3 on a turn when your best 3 Survive units are the only units on board. Dagny makes the first unit bought after an upgrade free."
+   "notes": "Each upgrade to Tier 2-5 offers a relic of that tier. Gorm's January offer is one relic per tier: Fjordwarden's Armor (T2), Chill Scalemail (T3), Berserker Armor (T4), Ice Crown (T5). Chill Scalemail works on your front-left unit for 3 combats, so have the unit you want to grow in slot 1 when you reach T3. Dagny makes the first unit bought after an upgrade free."
   },
   {
    "trigger": "After (N) turns",
@@ -459,7 +463,7 @@
     }
    ],
    "howItWorks": [
-    "Glacial Gains: Warcry reads 'Ongoing: When a Nord attacks, give your units +3/+3 permanently for each time you applied Frostbite this turn.' The counter includes Frostbite you put on your own units.",
+    "Glacial Gains: Warcry reads 'Ongoing: When a Nord attacks, give your units +3/+3 permanently for every time you applied Frostbite this turn.' The counter includes Frostbite you put on your own units.",
     "All Kickstarts resolve (slot order 1 to 6) before the first attack, so load the counter there: Battle-scarred Mountaineer 'Frostbite a random enemy and your weakest ally' = 2, Tucked Yeti Chonker 'Frostbite 2 enemies and myself' = 3, Hailwing Zenith 'Frostbite 3 random enemy units and myself' = 4, Giant Jurgen 'Kickstart: Apply Frostbite to the lowest HP enemy' = 1. That is 10 before anyone swings.",
     "Every Nord attack then pays +3/+3 x the counter to every unit you have. Apex Wolf Gang ('The first time I see Frostbite placed on an enemy, I immediately attack it') adds a Nord attack during Kickstart.",
     "Frostbites applied during combat (Cael Splitshot, Frosty Testudo, Testudo Deaths) raise the counter further for the later attackers."
@@ -477,7 +481,7 @@
     "A side with more units attacks first, so your Nords may die before swinging",
     "Players who don't use Nords themselves are unaffected by the self-Frostbite downside, but you do pay it: Zenith and Chonker lose their first swing"
    ],
-   "notes": "Golden Warcry only goes from +3/+3 to +4/+4 per Frostbite, so golden it for the doubled base stats and the Discover, not the effect. Budget: Glacial Gains: Subzero (Epic) pays the same per Frostbite but only to the attacking Nord and itself. Battle-scarred beats Eager Mountaineer here because it gives 2 counts (one on your weakest ally) instead of 1."
+   "notes": "Golden Warcry pays +6/+6 per Frostbite, double the normal card, so it is now one of the best Tier 5 goldens in the Freeze plan. Glacial Gains: Icebreaker shares the slot: it pays without any attack, but less when several Nords get to swing. Budget: Glacial Gains: Subzero (Epic) pays the same per Frostbite but only to the attacking Nord and itself. Battle-scarred beats Eager Mountaineer here because it gives 2 counts (one on your weakest ally) instead of 1."
   },
   {
    "id": "volley-ravager-survive-burst",
@@ -529,7 +533,7 @@
     "Boards that one-shot Survive units: each dead Survive ally lowers Ravager's per-trigger value",
     "Getova Here-style row swaps break the column shielding that protects Volley"
    ],
-   "notes": "Ravager and Riderless Rhino share a slot, as do Volley and Knee Slide. Golden Volley triggers everything twice. Golden Ravager pays +8 'for every ally with Survive on the board'. Budget: Knee Slide Yeti Huckster (Epic) fires the same sweep once on Death."
+   "notes": "Ravager and Riderless Rhino share a slot, as do Volley and Knee Slide. Golden Volley triggers everything twice. Golden Ravager pays +12 'for each ally with Survive', double the normal card. Budget: Knee Slide Yeti Huckster (Epic) fires the same sweep once on Death."
   },
   {
    "id": "icebreaker-zero-dmg-engine",
@@ -564,10 +568,10 @@
     }
    ],
    "howItWorks": [
-    "Glacial Gains: Icebreaker: 'Ongoing: When a unit's DMG is reduced to 0, give your units +3/+3 permanently.' The base version counts ANY unit, enemies included.",
-    "Frostbite's keyword text is 'This unit's DMG is reduced by it's DMG until it Attacks or takes damage', so each Frostbite on a unit with DMG above 0 takes it to 0 and should be a trigger. Hailwing Zenith's Kickstart (3 enemies + itself) can give 4 triggers (+12/+12). Battle-scarred Mountaineer gives 2.",
+    "Glacial Gains: Icebreaker: 'Ongoing: When a unit's DMG is reduced to 0, give your units +5/+5 permanently.' It counts ANY unit, enemies included.",
+    "Frostbite's keyword text is 'This unit's DMG is reduced by it's DMG until it Attacks or takes damage', so each Frostbite on a unit with DMG above 0 takes it to 0 and should be a trigger. Hailwing Zenith's Kickstart (3 enemies + itself) can give 4 triggers (+20/+20). Battle-scarred Mountaineer gives 2.",
     "Tiki-taka Yeti Bros ('Kickstart: Give Nords in my row Berserk'): a Berserk unit's damage comes off DMG before HP, so a hit that drains a Berserk Nord to 0 DMG is another trigger, and the unit survives that hit.",
-    "Winter's Calling ('Kickstart: Steal the damage of the units in my row') reduces up to 2 row allies to 0 DMG, which gives 2 more triggers while Calling keeps that DMG."
+    "Winter's Calling ('Kickstart and Attack: Steal the damage of units in my row') reduces up to 2 row allies to 0 DMG, which gives 2 more triggers while Calling keeps that DMG. Icebreaker's +5 DMG gives those allies something to steal again, so each Calling attack can repeat it."
    ],
    "timing": {
     "shopTier": 5,
@@ -575,12 +579,12 @@
     "stage": "Final Stage"
    },
    "positioning": "Icebreaker goes in the back row behind a Taunt. Put Winter's Calling in the same row as low-value DMG units (Survive tanks, Frostbitten units). Put Tiki-taka in the row whose Nords take the most hits (the front row).",
-   "payoff": "+3/+3 permanently to your units per zero-out. 4-8 zero-outs per combat is +12/+12 to +24/+24, and it doesn't need any Nord to attack.",
+   "payoff": "+5/+5 permanently to your units per zero-out. 4-8 zero-outs per combat is +20/+20 to +40/+40, and it doesn't need any Nord to attack.",
    "counters": [
     "Enemy boards with many 0-DMG or already-Frostbitten units give no triggers",
     "Ability damage killing Icebreaker (4/6) early"
    ],
-   "notes": "Golden Icebreaker reads 'When one of your unit's DMG is reduced to 0, give your units +4/+4' and stops counting enemy zero-outs, so the golden is often WORSE. On golden, lean on self-Frostbite (Battle-scarred's weakest ally, Zenith itself, Chonker itself) and Berserk. Treating Frostbite as 'reduced to 0' is our reading of the keyword ('reduced by it's DMG'); check one combat log in your own games."
+   "notes": "Golden Icebreaker pays +10/+10 and counts any unit, enemies included, so it is simply double. We still rate the engine a step below Warcry, which pays more once 3-4 Nords swing; Icebreaker is the better pick when your Nords die early or when attacking is a cost, as against Fiddle's Heckles. Treating Frostbite as 'reduced to 0' is our reading of the keyword ('reduced by it's DMG'); check one combat log in your own games."
   },
   {
    "id": "yeti-absorb-stampede",
@@ -610,7 +614,7 @@
     }
    ],
    "howItWorks": [
-    "Charging Mama Yeti: 'Play: Absorb all different Yetis on the board. End Turn: Give Yetis everywhere +9/+9 for each Yeti I absorbed.' Absorb is 'Remove a unit and gain its stats and keywords'.",
+    "Charging Mama Yeti: 'Play: Absorb all different Yeti on the board. End Turn: Give Yetis everywhere +9/+9 for every Yeti I have absorbed.' Absorb is 'Remove a unit and gain its stats and keywords'.",
     "Before playing it, fill the board with different Yeti-labelled units. Hydrated Yaketi Yak's 'Play: Get a random Yeti and give it +3/+3' makes one buy into a Yeti. Retired Yaketi Yak's Sell gives 2 random Yetis.",
     "Play Charging Mama Yeti: 3 different Yetis absorbed means +27/+27 to every Yeti 'everywhere' at each End Turn for the rest of the run. Mama also takes their stats and keywords (Taunt from Scheming, Berserk/Rage from a Rocks).",
     "Charging Mama absorbs EVERY different Yeti on the board, your carries included. Play it before Vengeful Yeti on the Rocks lands (or accept that Vengeful's stats and keywords go into Mama, but its Ongoing does not, because Absorb only takes 'stats and keywords'). Then rebuild around Mama with Vengeful and new Yetis. They collect +27/+27 every End Turn, and Yetis bought later arrive pre-buffed."
@@ -626,7 +630,7 @@
     "Tempo boards that punish the turn you spend absorbing (the board is briefly thin)",
     "Non-Yeti units in your board don't get the End Turn buff"
    ],
-   "notes": "Only 'different' Yetis are absorbed by the base card. Golden Charging Mama absorbs 'all the Yeti' (duplicates too) but pays +6/+6 each. Yaketi Yak itself is NOT Yeti-labelled. The Yeti slots are Clubber, Munchkin, Drummer, Bros, Huckster, Chonker, Mama and Rocks. Non-Yeti engine pieces (Rhinos, Protectors, Testudos, Glacial Gains, Hailwing) are never absorbed, so they can stay on the board."
+   "notes": "Only 'different' Yetis are absorbed, on the golden too. Golden Charging Mama pays +18/+18 per absorbed Yeti, double the normal card. Yaketi Yak itself is NOT Yeti-labelled. The Yeti slots are Clubber, Munchkin, Drummer, Bros, Huckster, Chonker, Mama and Rocks. Non-Yeti engine pieces (Rhinos, Protectors, Testudos, Glacial Gains, Hailwing) are never absorbed, so they can stay on the board."
   },
   {
    "id": "riderless-rhino-long-game",
@@ -671,7 +675,7 @@
     "Losing it early resets the improvement",
     "Boards that ignore Barrier with multi-hit (Multistrike) or Cleave splash"
    ],
-   "notes": "Same slot as Rhino Ravager. Pick Riderless for long games and boards with few Survive units, Ravager for boards full of Survive units. Golden: '+6/+6 ... Improve this by +4/+4 each turn'."
+   "notes": "Same slot as Rhino Ravager. Pick Riderless for long games and boards with few Survive units, Ravager for boards full of Survive units. Golden: '+6/+6 permanently. Improve this by +6/+6 each turn', so it stays at double the normal card."
   },
   {
    "id": "superfan-survive-counter",
@@ -716,7 +720,7 @@
     "Superfan's gift to allies isn't marked 'permanently', so it is a per-combat buff and dies with the combat",
     "Few Survive allies means few recipients"
    ],
-   "notes": "Golden: 'Give double my stats to allies with Survive' but only +2/+2 per trigger. Mask of Skadi and Expeditioner's Helmet also count Survive abilities triggered, but neither is in the Dec rotation. Budget: Soccer Mom Mama Yeti (Epic) gives its DMG to Survive allies and grows +4 DMG permanently per Survive."
+   "notes": "Golden: 'Give double my stats to allies with Survive', with the same +3/+3 per trigger, so the gift is a clean double. Mask of Skadi and Expeditioner's Helmet also count Survive abilities triggered, but neither is in the January rotation. Budget: Soccer Mom Mama Yeti (Epic) gives its DMG to Survive allies and grows +4 DMG permanently per Survive."
   },
   {
    "id": "death-wolf-pack",
@@ -762,7 +766,48 @@
     "Fewer Nords on board when Touchline dies lowers its payout (it counts 'every Nord on the board')",
     "Splash damage killing Touchline first, while your board is still full, is actually fine. The real counter is a board that kills your Nords first."
    ],
-   "notes": "Permafrost (Legendary): '+6 DMG ... for each Nord on the board, then improve this by +3 DMG'. It starts lower but grows with every death. This mixes well with off-faction units because every payout says 'your units'."
+   "notes": "Glacial Gains: Permafrost (Legendary, same slot) starts lower at +6 DMG per Nord but improves by +6 with every death, so it passes Touchline on its second; see permafrost-taunt-snowball. Golden Touchline pays +20 per Nord. This mixes well with off-faction units because every payout says 'your units'."
+  },
+  {
+   "id": "permafrost-taunt-snowball",
+   "name": "Permafrost Landslide",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Glacial Gains: Permafrost",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Double-Trouble Bjorn",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Hunting Wolf Gang",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Glacial Gains: Permafrost: 'Taunt. Death: Give me and your units +6 DMG permanently for each Nord on the board, then improve this by +6 DMG.' Taunt pulls the first hits onto a 4/6 body, so it tends to die while most of your Nords still stand.",
+    "With 4 Nords on the board the first death pays +24 DMG to every unit, the second +48 and the third +72. We read 'improve this' as lasting between combats, like its other permanent text.",
+    "Double-Trouble Bjorn ('Your Death abilities trigger twice in combat. (5 left!)') fires it twice per combat, so it also improves twice. Hunting Wolf Gang's Death (+3/+3 permanently to your units) is doubled as well and adds the HP that Permafrost doesn't give."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8-10; the earlier it lands, the more deaths it gets",
+    "stage": "Late Group Stage and the Final Stage"
+   },
+   "positioning": "Permafrost in the front row in an exposed slot. Bjorn in the back row behind another body so it outlives the first deaths.",
+   "payoff": "With 4 Nords and Bjorn: +72 DMG permanently to every unit in the first combat (+24, then +48), and more each combat after that.",
+   "counters": [
+    "Opponents who kill your other Nords first lower the count",
+    "DMG only: without HP from Hunting Wolf Gang or Orwin the board stays fragile",
+    "Warcry and Icebreaker share its slot, so you give up the Freeze payoff"
+   ],
+   "notes": "Touchline Tantrum Glacial Gains (Epic, +10 DMG per Nord, no Taunt, no growth) is the budget version. It pays more on the first death only. Golden Permafrost: +12 DMG per Nord, improving by +12."
   },
   {
    "id": "apex-wolf-first-frost",
@@ -1133,13 +1178,13 @@
    "counters": [
     "Enemies that don't kill it (Frostbite-heavy mirror) delay the sweep"
    ],
-   "notes": "Same slot as Volley Yeti Huckster. In Clan War prep runs and Gauntlet only, the dealer spell Triggered Demise (Dec week 1) can fire Knee Slide's Death in the shop; see triggered-demise-knee-slide-shop."
+   "notes": "Same slot as Volley Yeti Huckster. In Clan War prep runs and Gauntlet only, the dealer spell Triggered Demise (Jan week 1) can fire Knee Slide's Death in the shop; see triggered-demise-knee-slide-shop."
   },
   {
    "id": "juggernaut-frozen-field",
    "name": "Juggernaut on Thin Ice",
    "category": "pair",
-   "rating": "B",
+   "rating": "A",
    "pieces": [
     {
      "type": "unit",
@@ -1158,7 +1203,7 @@
     }
    ],
    "howItWorks": [
-    "Rhino Juggernaut: 'Kickstart and Attack: Give your Nord units +2/+1 permanently for every unit with less DMG than me.' 'Every unit' includes enemies.",
+    "Rhino Juggernaut: 'Kickstart and Attack: Give your Nord units +4/+2 permanently for every unit with less DMG than me.' 'Every unit' includes enemies.",
     "Frostbitten units have 0 DMG. Put the Frostbite Kickstarters in EARLIER slots than Juggernaut, so up to 6 units already sit at 0 when its Kickstart counts.",
     "Its Attack trigger counts again later, when enemies that took damage have lost Frostbite but earlier-damaged Berserk units may still be low."
    ],
@@ -1168,11 +1213,11 @@
     "stage": "Final Stage"
    },
    "positioning": "Juggernaut in slot 6 (last Kickstart), with Frostbiters in slots 1-5.",
-   "payoff": "With 8 units below its DMG: +16/+8 permanently to every Nord per trigger, at least twice per combat.",
+   "payoff": "With 8 units below its DMG: +32/+16 permanently to every Nord per trigger, and again on each of its attacks.",
    "counters": [
-    "Juggernaut's base DMG is only 2, so without its own buffs few units have less DMG"
+    "Juggernaut's base DMG is only 2, so before its first payout only Frostbitten and 0-1 DMG units count"
    ],
-   "notes": "Juggernaut buffs only 'your Nord units'. Golden: +2/+2 per unit. Rhino Vanguard is the simpler budget Rhino ('+2/+2 permanently. Improve this by +2/+2 each turn')."
+   "notes": "Juggernaut buffs only 'your Nord units'. Golden: +8/+4 per unit. With the doubled numbers it is the best Rhino for the Freeze plan; Ravager and Riderless still win on a Survive board. Rhino Vanguard is the simpler budget Rhino ('+2/+2 permanently. Improve this by +2/+2 each turn')."
   },
   {
    "id": "yaketi-bros-vengeful",
@@ -1336,7 +1381,7 @@
    "howItWorks": [
     "Tiki-taka Yeti Bros: 'Kickstart: Give Nords in my row Berserk.' Golden: 'Give Nords Berserk' (all of them).",
     "With Berserk, damage comes off DMG before HP, so Survive units in that row live through hits they would otherwise die to, and Peerless Protector's 'Survive: Give +4/+4 permanently to different allies' fires more often.",
-    "Glacial Gains: Icebreaker ('When a unit's DMG is reduced to 0, give your units +3/+3 permanently'): a Berserk Nord that soaks a hit down to 0 DMG is a zero-out, so the Berserk drain pays the whole board. Golden Icebreaker counts only 'one of your unit's', which this still satisfies."
+    "Glacial Gains: Icebreaker ('When a unit's DMG is reduced to 0, give your units +5/+5 permanently'): a Berserk Nord that soaks a hit down to 0 DMG is a zero-out, so the Berserk drain pays the whole board."
    ],
    "timing": {
     "shopTier": 3,
@@ -1354,7 +1399,7 @@
    "id": "winters-calling-row-drain",
    "name": "Winter's Calling Siphon",
    "category": "pair",
-   "rating": "C",
+   "rating": "B",
    "pieces": [
     {
      "type": "unit",
@@ -1368,8 +1413,8 @@
     }
    ],
    "howItWorks": [
-    "Winter's Calling: 'Berserk. Kickstart: Steal the damage of the units in my row.' The two row neighbours go to 0 DMG and Calling gains their DMG for the combat.",
-    "Each neighbour reduced to 0 is a Glacial Gains: Icebreaker trigger (+3/+3 to your units permanently)."
+    "Winter's Calling: 'Berserk. Kickstart and Attack: Steal the damage of units in my row.' The two row neighbours go to 0 DMG and Calling gains their DMG.",
+    "Each neighbour reduced to 0 is a Glacial Gains: Icebreaker trigger (+5/+5 to your units permanently). That buff gives the neighbours DMG again, so Calling's next attack can steal it and trigger Icebreaker twice more."
    ],
    "timing": {
     "shopTier": 5,
@@ -1377,11 +1422,51 @@
     "stage": "Final Stage"
    },
    "positioning": "Put Calling beside units whose attacks you don't need (Survive tanks such as Cold as Ice Queen, Rhinos with 2 base DMG).",
-   "payoff": "2 Icebreaker triggers (+6/+6 board-wide permanently) and one big Berserk attacker.",
+   "payoff": "2 Icebreaker triggers at Kickstart (+10/+10 board-wide permanently), up to 2 more on each Calling attack, and one big Berserk attacker that refills the DMG it soaks with.",
    "counters": [
     "It drains your own attackers, so it is bad next to real damage dealers"
    ],
-   "notes": "The Winter Winds slot is Gorm's weakest. This is its most synergistic use. Festive-Feast Winter Winds (18 Dec 2026) is the Survive-line alternative."
+   "notes": "Stronger now that Calling also steals on Attack. Golden Calling also gives itself the same amount of DMG on top of the steal. Festive-Feast Winter Winds (18 Dec 2026) is the Survive-line alternative."
+  },
+  {
+   "id": "harbinger-weakest-hunter",
+   "name": "Harbinger Hunts the Weak",
+   "category": "pair",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Winter's Harbinger",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Rhino Ravager",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Hailwing Zenith",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Winter's Harbinger: 'Berserk. Ongoing: I always attack the weakest enemy. Attack: Permanently gain +5 DMG for each unit weaker than me.' The gain stays for the run.",
+    "Rhino Ravager's Kickstart and Survive payouts (+6 DMG permanently per Survive ally) lift Harbinger above the enemy board, so more units count as weaker.",
+    "Hailwing Zenith's Kickstart Frostbites 3 enemies. 'Weaker' isn't defined on the card: if it goes by DMG, those enemies always count."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8-10",
+    "stage": "Final Stage"
+   },
+   "positioning": "An early slot, so it attacks while most units are still alive to be counted. Berserk means it can stand in front.",
+   "payoff": "With 6 weaker units on the board: +30 DMG permanently per attack (+60 golden). Berserk turns that DMG into a buffer against return hits.",
+   "counters": [
+    "Frostbite or anything else that drains its DMG before it swings",
+    "One unit holds all the gain, so a single removal effect undoes it"
+   ],
+   "notes": "It is a single carry, so it stays below the board-wide payoffs. It no longer makes a free attack at Kickstart; Winter's Herald (Epic) still does, but its DMG gain isn't permanent. Shares the Winter Winds slot with Winter's Calling and Festive-Feast Winter Winds."
   },
   {
    "id": "giant-jurgen-free-frost",
@@ -1407,7 +1492,7 @@
    ],
    "howItWorks": [
     "Giant Jurgen (passive, cost 0): 'Kickstart: Apply Frostbite to the lowest HP enemy.' That is 1 Frostbite every combat from turn 1, using no board slot.",
-    "It feeds Rival Yaketi Yak (+3/+3 per enemy Frostbite), triggers Apex Wolf Gang's free attack and adds 1 to Warcry's counter. It is a zero-out for base Glacial Gains: Icebreaker only (golden Icebreaker counts your own units only)."
+    "It feeds Rival Yaketi Yak (+3/+3 per enemy Frostbite), triggers Apex Wolf Gang's free attack and adds 1 to Warcry's counter. It is also a zero-out for Glacial Gains: Icebreaker (+5/+5, golden +10/+10)."
    ],
    "timing": {
     "shopTier": 1,
@@ -1546,7 +1631,7 @@
    ],
    "howItWorks": [
     "Freydis Goldhair: 'Get 2 exact copies of an ally unit. (Once per game).'",
-    "EXACT copies keep the permanent buffs and Riderless Rhino's improved value. Together with the original that is 3, which merges into a golden right away ('+6/+6 permanently. Improve this by +4/+4 each turn').",
+    "EXACT copies keep the permanent buffs and Riderless Rhino's improved value. Together with the original that is 3, which merges into a golden right away ('+6/+6 permanently. Improve this by +6/+6 each turn').",
     "You also get the golden-deploy Discover (shop tier +1)."
    ],
    "timing": {
@@ -1580,7 +1665,7 @@
    ],
    "howItWorks": [
     "Shamrock Hitman: 'Kickstart: Apply Frostbite to the strongest unit of both sides.' That is 2 Frostbites per combat, and it shuts off the enemy carry's first swing.",
-    "Both count for Warcry/Subzero, and both are Icebreaker zero-outs (base Icebreaker counts the enemy too).",
+    "Both count for Warcry/Subzero, and both are Icebreaker zero-outs (+10/+10 to your units).",
     "Your own strongest unit loses its first swing unless it takes damage first, for example a Yeti Chonker ping or an enemy hit on a Berserk unit."
    ],
    "timing": {
@@ -1712,7 +1797,7 @@
    "id": "viking-crest-berserk-survivors",
    "name": "Viking Crest Berserkers",
    "category": "relic",
-   "rating": "A",
+   "rating": "B",
    "pieces": [
     {
      "type": "relic",
@@ -1731,7 +1816,7 @@
     }
    ],
    "howItWorks": [
-    "Viking Crest (Tier 3, IN the Dec rotation at level 5/EPIC): 'Give 3 random allies Berserk and +5 DMG.'",
+    "Viking Crest (Tier 3, NOT in the January rotation; last offered Dec 2026 at level 5/EPIC): 'Give 3 random allies Berserk and +5 DMG.'",
     "Berserk ('Your damage is reduced before your HP') lets Survive units live through hits, so each one survives more often. It also creates Icebreaker and Hangry zero-outs.",
     "It is random, so upgrade to Tier 3 on a turn when only your 3 best Survive units are on board (sell or hold the rest in hand)."
    ],
@@ -1745,13 +1830,13 @@
    "counters": [
     "Berserk drains the units' attack DMG as they soak"
    ],
-   "notes": "Rotation: Relic_Seasonal_Dec (also May, July, Sep and Nov 2026). Community lines list it in all three Gorm styles."
+   "notes": "Rotations so far: May, July, Sep, Nov and Dec 2026. Not offered in January 2027, when Chill Scalemail is the Tier 3 relic. Community lines list it in all three Gorm styles. Rated B only because it isn't offered in January; when it rotates back it is an A."
   },
   {
    "id": "hearthkeeper-mark-tank",
    "name": "Hearthkeeper Bulwark",
    "category": "relic",
-   "rating": "A",
+   "rating": "B",
    "pieces": [
     {
      "type": "relic",
@@ -1770,7 +1855,7 @@
     }
    ],
    "howItWorks": [
-    "Hearthkeeper's Mark (Tier 4, IN the Dec rotation at level 5/EPIC): 'Get Spell: Give your units +7 HP. Give Berserk to a random Nord ally.'",
+    "Hearthkeeper's Mark (Tier 4, NOT in the January rotation; last offered Dec 2026 at level 5/EPIC): 'Get Spell: Give your units +7 HP. Give Berserk to a random Nord ally.'",
     "It is a spell, so cast it on the turn it is most valuable: right after Mighty Protector sets your carry to 1 HP, or when the board is full (+7 HP x 6 units).",
     "More HP means more Survives. The Berserk goes to a random Nord."
    ],
@@ -1784,7 +1869,7 @@
    "counters": [
     "It takes a hand slot until cast"
    ],
-   "notes": "Rotation: Relic_Seasonal_Oct and Relic_Seasonal_Dec."
+   "notes": "Rotations so far: Oct and Dec 2026. Not offered in January 2027, when Berserker Armor is the Tier 4 relic. Rated B only because it isn't offered in January; when it rotates back it is an A."
   },
   {
    "id": "yeti-fur-end-turn",
@@ -1805,7 +1890,7 @@
     }
    ],
    "howItWorks": [
-    "Yeti Fur (Gorm signature version, Tier 2, IN the Dec rotation): 'End Turn: Give your units +2/+2. (3 uses left!)'",
+    "Yeti Fur (Gorm signature version, Tier 2, NOT in the January rotation; last offered Dec 2026): 'End Turn: Give your units +2/+2. (3 uses left!)'",
     "Take it with a full board so all 3 End Turns reach 6 units.",
     "It stacks with Prowling Wolf Gang's 'End Turn and Death: Give me and your units +2/+2 permanently', which makes +4/+4 per End Turn for 3 turns."
    ],
@@ -1819,7 +1904,128 @@
    "counters": [
     "Small boards waste it"
    ],
-   "notes": "Rotation: Relic_Seasonal_Aug, Oct and Dec. A different relic also named Yeti Fur (+1 to +4 HP) rotated in April, so check the text in game."
+   "notes": "Rotations so far: Aug, Oct and Dec 2026. Not offered in January 2027. A different relic also named Yeti Fur (+1 to +4 HP) rotated in April, so check the text in game."
+  },
+  {
+   "id": "chill-scalemail-front-left",
+   "name": "Scalemail Front Man",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Chill Scalemail",
+     "role": "protection",
+     "id": "Relic_SK_8_4"
+    },
+    {
+     "type": "unit",
+     "name": "Peerless Protector",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Cold as Ice Queen",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Chill Scalemail (Gorm signature version, Tier 3, IN the January 2027 rotation at EPIC): 'Kickstart: Give your front-left unit Berserk until next turn and +4/+4 permanently. (3 uses left!)'",
+    "Front-left is slot 1. Keep the same unit there for 3 combats and it ends up with +12/+12.",
+    "Berserk takes hits off DMG before HP, so a Survive unit in slot 1 lives through more attacks. Cold as Ice Queen has Barrier and Taunt but no Berserk, so it gets full use of the relic. Peerless Protector already has Berserk, so it gains only the +4/+4, but it passes each Survive on as +4/+4 permanently to other allies."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "the Tier 3 upgrade (turns 4-5)",
+    "stage": "Group Stage"
+   },
+   "positioning": "The unit you want to keep goes in slot 1 from the turn you take the relic.",
+   "payoff": "+12/+12 permanently on one unit over 3 combats, plus Berserk in each of them.",
+   "counters": [
+    "If you sell or replace the slot 1 unit, the stats go with it"
+   ],
+   "notes": "Rotation: Relic_Seasonal_Jan. An older relic with the same name was offered in June 2026, so check the text. Viking Crest covers 3 units and is the stronger Tier 3 relic when it returns."
+  },
+  {
+   "id": "berserker-armor-rage-attacker",
+   "name": "Raging Survivor",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Berserker Armor",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Volley Yeti Huckster",
+     "role": "carry"
+    },
+    {
+     "type": "keyword",
+     "name": "Rage",
+     "role": "protection"
+    }
+   ],
+   "howItWorks": [
+    "Berserker Armor (Tier 4, IN the January 2027 rotation at EPIC): 'Get a spell: Discover a unit, give it Rage. (1 use left!)'",
+    "Rage means the unit's HP can't drop below 1 while it attacks, so it always lives through its own swings, and a unit that survives an attack fires Survive.",
+    "Volley Yeti Huckster (8/4) is the best hit: it is fragile, its Attack fires every Survive ability on the board, and its own Survive gives it +3/+3 permanently."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "the Tier 4 upgrade (turns 6-7)",
+    "stage": "Group Stage"
+   },
+   "positioning": "Rage only helps while attacking, so a fragile unit still belongs behind a Taunt.",
+   "payoff": "A free Discover, and a Survive attacker that can't die on its own attack.",
+   "counters": [
+    "The Discover may not offer a Survive unit",
+    "Rage does nothing when the enemy attacks it"
+   ],
+   "notes": "Rotations so far: Apr and July 2026 and January 2027."
+  },
+  {
+   "id": "ice-crown-survive-spells",
+   "name": "Ice Crown Keywords",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Ice Crown",
+     "role": "payoff",
+     "id": "Relic_SK_8_3"
+    },
+    {
+     "type": "unit",
+     "name": "Peerless Protector",
+     "role": "carry"
+    },
+    {
+     "type": "unit",
+     "name": "Cold as Ice Queen",
+     "role": "protection"
+    }
+   ],
+   "howItWorks": [
+    "Ice Crown (Gorm signature version, Tier 5, IN the January 2027 rotation at EPIC): 'After your units survive damage (3) times, get 3 random Keyword Spells. (1 use left!)'",
+    "Berserk and Barrier units such as Peerless Protector and Cold as Ice Queen live through several hits per combat, so 3 survivals usually take one or two combats.",
+    "Put the keywords on your engine pieces."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "the Tier 5 upgrade",
+    "stage": "Final Stage"
+   },
+   "positioning": "Not relevant.",
+   "payoff": "3 random Keyword Spells, once per run.",
+   "counters": [
+    "Random keywords, and only one payout",
+    "'Survive damage' most likely needs a real hit, so Volley Yeti Huckster's forced triggers may not count, and a hit Barrier ignores may not either"
+   ],
+   "notes": "Rotation: Relic_Seasonal_Jan. Unlike Yak's Saddle it also works in the Group Stage."
   },
   {
    "id": "yaks-saddle-final-insurance",
@@ -1844,7 +2050,7 @@
     }
    ],
    "howItWorks": [
-    "Yak's Saddle (Tier 5, IN the Dec rotation at level 5/EPIC): 'When you lose a heart, get an exact copy of one of your units. (1 use left!)'",
+    "Yak's Saddle (Tier 5, NOT in the January rotation; last offered Dec 2026 at level 5/EPIC): 'When you lose a heart, get an exact copy of one of your units. (1 use left!)'",
     "Hearts exist only in the Final Stage, so it is dead in the Group Stage.",
     "An exact copy of Volley Yeti Huckster or Rhino Ravager is the 2nd copy toward a golden. One Sentinel Bjorn plain copy completes the triple."
    ],
@@ -1858,7 +2064,7 @@
    "counters": [
     "Does nothing if you never lose a heart, or in the Group Stage"
    ],
-   "notes": "Rotation: Relic_Seasonal_1 (Apr), July, Sep and Dec. Other dealers' Tier 5 relics that help right away may be the better pick if you are ahead."
+   "notes": "Rotations so far: Apr, July, Sep and Dec 2026. Not offered in January 2027. Other dealers' Tier 5 relics that help right away may be the better pick if you are ahead."
   },
   {
    "id": "icebound-sword-kickstart-frost",
@@ -1878,7 +2084,7 @@
     }
    ],
    "howItWorks": [
-    "Icebound Sword (Tier 4, NOT in the Dec rotation; last offered Nov 2026, level 5 EPIC): 'Kickstart: Give Frostbite to your weakest unit and a random enemy.'",
+    "Icebound Sword (Tier 4, NOT in the January rotation; last offered Nov 2026, level 5 EPIC): 'Kickstart: Give Frostbite to your weakest unit and a random enemy.'",
     "That is 2 Frostbites every combat, with no use limit at EPIC, for Warcry, Icebreaker, and Rival Yak (the enemy one)."
    ],
    "timing": {
@@ -1891,7 +2097,7 @@
    "counters": [
     "None beyond losing your weakest unit's first swing"
    ],
-   "notes": "Rotations so far: May, Aug and Nov 2026. Watch for it to return. Frosthorn Diadem, Glacierbreaker and Arctic Armor are Frostbite-count relics that have not been in any 2026 monthly rotation. Rated B only because it isn't offered in Dec; when it rotates back it is an A-level Freeze relic."
+   "notes": "Rotations so far: May, Aug and Nov 2026. Watch for it to return. Frosthorn Diadem, Glacierbreaker and Arctic Armor are Frostbite-count relics that have not been in any monthly rotation so far. Rated B only because it isn't offered in January; when it rotates back it is an A-level Freeze relic."
   },
   {
    "id": "spoil-of-war-fast-t5",
@@ -1916,7 +2122,7 @@
     }
    ],
    "howItWorks": [
-    "Spoil of War (Tier 3, NOT in the Dec rotation; offered Apr, Aug and Oct): 'Upgrading your Shop this game costs 3 less.' (level 5 EPIC)",
+    "Spoil of War (Tier 3, NOT in the January rotation; offered Apr, Aug and Oct 2026): 'Upgrading your Shop this game costs 3 less.' (level 5 EPIC)",
     "Gorm's best payoffs (Warcry, Zenith, the Mamas) are Tier 5. Saving 3 coins on each upgrade (T3 to T4 and T4 to T5) brings them online about 1-2 turns earlier."
    ],
    "timing": {
@@ -1929,7 +2135,7 @@
    "counters": [
     "No board impact"
    ],
-   "notes": "In Dec, Viking Crest fills the Tier 3 relic choice instead."
+   "notes": "In January, Chill Scalemail fills the Tier 3 relic choice instead."
   },
   {
    "id": "glacier-treasure-triples",
@@ -1949,7 +2155,7 @@
     }
    ],
    "howItWorks": [
-    "Glacier Treasure (Tier 5, NOT in the Dec rotation; offered May, Aug and Oct): 'Get a plain copy of the next unit you buy. (2 uses left!)' (level 5 EPIC)",
+    "Glacier Treasure (Tier 5, NOT in the January rotation; offered May, Aug and Oct 2026): 'Get a plain copy of the next unit you buy. (2 uses left!)' (level 5 EPIC)",
     "Each purchase counts double for tripling. Buy your engine piece and you are 2/3 of the way to a golden."
    ],
    "timing": {
@@ -1992,7 +2198,7 @@
     }
    ],
    "howItWorks": [
-    "Triggered Demise (RARE dealer spell, in the Dec week 1 Clan War/Gauntlet spell pool; not drawn in standard runs): 'Trigger an ally's Death ability.'",
+    "Triggered Demise (RARE dealer spell, in the Jan week 1 Clan War/Gauntlet spell pool; not drawn in standard runs): 'Trigger an ally's Death ability.'",
     "Target Knee Slide Yeti Huckster, whose Death reads 'Trigger all Survive abilities of your units' (with no 'in combat' limit), so every Survive fires in the shop.",
     "The permanent Survives are then banked: Riderless Rhino (+X/+X permanently to your units), Peerless Protector (+4/+4 permanently to different allies), Rhino Ravager (+6 DMG permanently per Survive ally), Rampaging Yeti on the Rocks (+6/+6 permanently)."
    ],
@@ -2026,7 +2232,7 @@
     }
    ],
    "howItWorks": [
-    "Triggered Demise (dealer spell, in the Dec week 1 Clan War/Gauntlet spell pool; not drawn in standard runs): 'Trigger an ally's Death ability.'",
+    "Triggered Demise (dealer spell, in the Jan week 1 Clan War/Gauntlet spell pool; not drawn in standard runs): 'Trigger an ally's Death ability.'",
     "Touchline Tantrum Glacial Gains: 'Death: Give me and your units +10 DMG permanently for every Nord on the board.' Cast it with a full Nord board.",
     "Hunting Wolf Gang (+3/+3 permanently) is the early-game target if Touchline isn't there yet."
    ],
@@ -2040,13 +2246,13 @@
    "counters": [
     "Spell rotation"
    ],
-   "notes": "Permafrost also improves itself by +3 each time it fires."
+   "notes": "With Glacial Gains: Permafrost instead, 6 Nords give +36 DMG on the first cast, and it improves itself by +6 each time it fires."
   },
   {
    "id": "oaken-edge-volley",
    "name": "Double Volley",
    "category": "spell",
-   "rating": "A",
+   "rating": "B",
    "pieces": [
     {
      "type": "spell",
@@ -2065,7 +2271,7 @@
     }
    ],
    "howItWorks": [
-    "Oaken Edge (RARE dealer spell, in the Dec week 1 Clan War/Gauntlet spell pool; not drawn in standard runs): 'Give Multistrike to a random ally.' Multistrike: 'This unit attacks twice.'",
+    "Oaken Edge (RARE dealer spell, NOT in the Jan week 1 Clan War/Gauntlet spell pool, last offered Dec week 4; not drawn in standard runs): 'Give Multistrike to a random ally.' Multistrike: 'This unit attacks twice.'",
     "On Volley Yeti Huckster, each attack fires 'Attack: Trigger all Survive abilities of your units', so that is one more full Survive sweep per combat.",
     "On any Nord it is one more Nord attack, which is one more Warcry payout."
    ],
@@ -2079,7 +2285,7 @@
    "counters": [
     "Random target"
    ],
-   "notes": "Blade of Fury (another dealer spell, 'My Attack ability triggers 1 more time', last seen in Nov week 4) is the targeted version when it rotates back."
+   "notes": "Blade of Fury (another dealer spell, 'My Attack ability triggers 1 more time', last seen in Nov week 4) is the targeted version when it rotates back. Rated B only because it isn't in the Jan week 1 pool; in a week where it appears it is an A."
   },
   {
    "id": "safeguard-barrier-survive",
@@ -2104,7 +2310,7 @@
     }
    ],
    "howItWorks": [
-    "Safeguard (EPIC dealer spell, in the Dec week 1 Clan War/Gauntlet spell pool; not drawn in standard runs): 'Give Barrier to a random ally.' Barrier: 'The first time this unit takes damage, ignore it.'",
+    "Safeguard (EPIC dealer spell, NOT in the Jan week 1 Clan War/Gauntlet spell pool, last offered Dec week 4; not drawn in standard runs): 'Give Barrier to a random ally.' Barrier: 'The first time this unit takes damage, ignore it.'",
     "A Survive unit with Barrier is certain to survive its first hit, so its Survive fires."
    ],
    "timing": {
@@ -2142,7 +2348,7 @@
     }
    ],
    "howItWorks": [
-    "Cursed Heartstone (EPIC dealer spell, in the Dec week 1 Clan War/Gauntlet spell pool; not drawn in standard runs): 'Give Revive to a random ally.' Revive: 'Resurrects with 1 HP the first time it dies.'",
+    "Cursed Heartstone (EPIC dealer spell, NOT in the Jan week 1 Clan War/Gauntlet spell pool, last offered Dec week 2; not drawn in standard runs): 'Give Revive to a random ally.' Revive: 'Resurrects with 1 HP the first time it dies.'",
     "A Revived Death unit dies twice, so Hunting Wolf Gang gives +3/+3 permanently twice, and Knee Slide sweeps Survive twice."
    ],
    "timing": {
@@ -2155,7 +2361,7 @@
    "counters": [
     "Random target"
    ],
-   "notes": "Dealer spell: Dec week 1 Clan War/Gauntlet pool only."
+   "notes": "Dealer spell for Clan War/Gauntlet, not in the Jan week 1 pool."
   },
   {
    "id": "rebounding-trinket-replay",
@@ -2180,7 +2386,7 @@
     }
    ],
    "howItWorks": [
-    "Rebounding Trinket (RARE dealer spell, in the Dec week 1 Clan War/Gauntlet spell pool; not drawn in standard runs): 'Return an ally to your hand.'",
+    "Rebounding Trinket (RARE dealer spell, NOT in the Jan week 1 Clan War/Gauntlet spell pool, last offered Dec week 4; not drawn in standard runs): 'Return an ally to your hand.'",
     "Replaying gives the Play again: Hydrated Yaketi Yak 'Get a random Yeti and give it +3/+3', Mighty Protector turns HP into DMG on another ally, and Charging Mama Yeti absorbs again."
    ],
    "timing": {
@@ -2218,7 +2424,7 @@
     }
    ],
    "howItWorks": [
-    "Cool Boots (LEGENDARY dealer spell, Clan War prep runs and Gauntlet only; NOT in Dec week 1; last seen Nov week 2): 'Give an ally: \"Ongoing: I trigger my Kickstart ability 1 more time.\"'",
+    "Cool Boots (LEGENDARY dealer spell, Clan War prep runs and Gauntlet only; NOT in Jan week 1; last seen Nov week 2): 'Give an ally: \"Ongoing: I trigger my Kickstart ability 1 more time.\"'",
     "On Hailwing Zenith that is 4 more Frostbites at Kickstart (+4 Warcry counts). On Volley it is one more full Survive sweep. On Rhino Ravager it is one more +6-per-Survive-ally payout."
    ],
    "timing": {
@@ -2231,7 +2437,7 @@
    "counters": [
     "Rotation"
    ],
-   "notes": "Temporal Catalyst (another dealer spell, 'Trigger an ally's Kickstart abilities', last seen Nov week 4) is a weaker single-use relative. Rated B only because it isn't in the Dec week 1 pool; in a week where it appears it is A."
+   "notes": "Temporal Catalyst (another dealer spell, 'Trigger an ally's Kickstart abilities', last seen Nov week 4) is a weaker single-use relative. Rated B only because it isn't in the Jan week 1 pool; in a week where it appears it is A."
   },
   {
    "id": "jingle-go-round-summons",
@@ -2256,7 +2462,7 @@
     }
    ],
    "howItWorks": [
-    "Jingle-Go-Round (LEGENDARY dealer spell, in the Dec week 1 Clan War/Gauntlet spell pool; not drawn in standard runs): 'The first (1) unit you summon each combat gains DMG equal to your strongest unit.'",
+    "Jingle-Go-Round (LEGENDARY dealer spell, NOT in the Jan week 1 Clan War/Gauntlet spell pool, last offered Dec week 4; not drawn in standard runs): 'The first (1) unit you summon each combat gains DMG equal to your strongest unit.'",
     "Yaketi Yeti Bros: 'Attack: Summon a different Yeti to attack first.' Its first attack summons a Yeti that attacks right away, carrying DMG equal to your strongest unit (usually Vengeful Yeti on the Rocks).",
     "When that Yeti dies, Vengeful Yeti on the Rocks restores its DMG to full and gains +15 DMG permanently, so your strongest unit gets stronger for next combat's summon too.",
     "Without Bros, Scheming Yeti Munchkins' Death summon or Teaching Mama's Munchkin is the first summon; it gets the DMG but attacks only in its slot's turn."
@@ -2272,7 +2478,7 @@
     "A full board blocks the summon",
     "No summons means nothing happens"
    ],
-   "notes": "Dealer spell: Dec week 1 Clan War/Gauntlet pool only. Golden Yaketi Yeti Bros summons 2 Yetis, but Jingle-Go-Round buffs only the first."
+   "notes": "Dealer spell for Clan War/Gauntlet, not in the Jan week 1 pool. Golden Yaketi Yeti Bros summons 2 Yetis, but Jingle-Go-Round buffs only the first."
   },
   {
    "id": "renowned-trader-coin-engine",
@@ -2362,7 +2568,7 @@
    "howItWorks": [
     "Retired Yaketi Yak (Tier 2): 'Sell: Get 2 random Yetis.' Buy for 3, sell for 1, and get 2 units that would cost 6.",
     "Keep the Yetis you want. Sell the rest for 1 coin each. With Nurturing Mama Yeti, each Yeti sold has 'its stats split randomly across your units'.",
-    "Gorm's Common hero Astrid ('When you sell a unit, give ally units +1 DMG') turns every sale into stats. In Clan War prep runs and Gauntlet only, the dealer spell Frost Purse (Dec week 1: 'Gain 1 Coin for each unit you sold ... up to 12') also turns sales into coins. Techno Viking ('After you sell 4 units in a turn, the next Refresh makes a random Shop unit Golden. (Once per turn)') turns a 4-sale turn into a golden shop unit."
+    "Gorm's Common hero Astrid ('When you sell a unit, give ally units +1 DMG') turns every sale into stats. In Clan War prep runs and Gauntlet only, the dealer spell Frost Purse (last offered Dec week 4: 'Gain 1 Coin for each unit you sold ... up to 12') also turns sales into coins. Techno Viking ('After you sell 4 units in a turn, the next Refresh makes a random Shop unit Golden. (Once per turn)') turns a 4-sale turn into a golden shop unit."
    ],
    "timing": {
     "shopTier": 2,
@@ -2494,7 +2700,7 @@
     }
    ],
    "howItWorks": [
-    "Staff of Devotion (dealer spell, in the Dec week 1 Clan War/Gauntlet spell pool; not drawn in standard runs): 'Sacrifice a unit, then give its stats to a random ally.'",
+    "Staff of Devotion (dealer spell, NOT in the Jan week 1 Clan War/Gauntlet spell pool, last offered Dec week 4; not drawn in standard runs): 'Sacrifice a unit, then give its stats to a random ally.'",
     "Frost Purse (dealer spell, same pool): 'Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.'",
     "Sacrifice a spare Yeti from Retired Yaketi Yak (its stats move to an ally), sell the other spares, then cast Frost Purse."
    ],
@@ -2508,7 +2714,7 @@
    "counters": [
     "It needs both spells drawn in the same Clan War prep run or Gauntlet"
    ],
-   "notes": "Both are dealer spells in the Dec week 1 pool, so this is a Clan War prep run / Gauntlet line only. Spells rotate weekly."
+   "notes": "Both are dealer spells last offered in Dec week 4 and not in the Jan week 1 pool, so this waits for them to return, and only in Clan War prep runs and Gauntlet. Spells rotate weekly."
   },
   {
    "id": "golden-volley-double-chain",
@@ -2811,7 +3017,7 @@
     }
    ],
    "howItWorks": [
-    "Booker Bjorn (Jingle Jack Tier 5, Epic): 'Ongoing: The ally in front of me triggers its Death abilities twice in combat. (5 left!)'",
+    "Booker Bjorn (Jingle Jack Tier 5, Epic): 'Ongoing: The ally in front of me triggers its Death abilities twice in combat (6 left!).'",
     "Put Hunting Wolf Gang (or Touchline Tantrum, or Knee Slide) in slot 1 and Booker in slot 4 behind it. The column makes 'in front of me' certain."
    ],
    "timing": {
@@ -2911,7 +3117,7 @@
    ],
    "howItWorks": [
     "Triggered Squire (Jingle Jack Tier 3): 'Play: Choose a different ally to trigger its Play ability. (1 left!)'",
-    "After rebuilding a board of new different Yetis, re-run Charging Mama Yeti's 'Absorb all different Yetis on the board' to raise its absorbed count again. On Hydrated Yaketi Yak it gives another +3/+3 Yeti."
+    "After rebuilding a board of new different Yetis, re-run Charging Mama Yeti's 'Absorb all different Yeti on the board' to raise its absorbed count again. On Hydrated Yaketi Yak it gives another +3/+3 Yeti."
    ],
    "timing": {
     "shopTier": 5,
@@ -2955,7 +3161,7 @@
    "howItWorks": [
     "Bus Parker Tetsudo: 'Ongoing: When a Nord would take damage, I take it instead. Death: Give your units +2/+2 permanently.' While it lives, your other Nords take no damage at all.",
     "Survive is 'When you survive an attack (either you attack an enemy or an enemy attacks you)', so every attack your Nords make or receive is survived, and every Survive ability on the board fires naturally.",
-    "Stack HP on Bus Parker so it lasts: Elite Protector ('Berserk. Survive: Give +5 HP permanently to different allies'), the Dec Tier 4 relic Hearthkeeper's Mark (spell: '+7 HP' to your units) and Orwin. Riderless Rhino's growing 'Give your units +3/+3 permanently' then fires on every Nord exchange.",
+    "Stack HP on Bus Parker so it lasts: Elite Protector ('Berserk. Survive: Give +5 HP permanently to different allies'), Orwin, and the Tier 4 relic Hearthkeeper's Mark when it rotates back (spell: '+7 HP' to your units). Riderless Rhino's growing 'Give your units +3/+3 permanently' then fires on every Nord exchange.",
     "When Bus Parker finally dies, its Death gives your units +2/+2 permanently."
    ],
    "timing": {
@@ -2995,7 +3201,7 @@
    ],
    "howItWorks": [
     "Siphoning Yeti on the Rocks: 'Berserk. Kickstart and Attack: Give me the DMG of the strongest ally, then Frostbite it. (3 left!)' Each trigger copies your strongest ally's DMG and then Frostbites that ally.",
-    "That ally's DMG goes to 0, which is a Glacial Gains: Icebreaker trigger (+3/+3 permanently to your units). Because it is YOUR unit, it still counts for golden Icebreaker ('When one of your unit's DMG is reduced to 0'), which ignores enemy zero-outs.",
+    "That ally's DMG goes to 0, which is a Glacial Gains: Icebreaker trigger (+5/+5 permanently to your units, +10/+10 golden).",
     "Surging Yeti Huckster ('The first 2 times I see an ally receive Frostbite, deal half my DMG to an enemy') turns the same self-Frostbite into 4 free damage per trigger (8/4 body), and each Frostbite also counts for Warcry."
    ],
    "timing": {
@@ -3004,7 +3210,7 @@
     "stage": "Final Stage"
    },
    "positioning": "Siphoning in an early slot so its Kickstart steals before attacks. The strongest ally should be a tank whose first swing you can spare (Riderless Rhino, Cold as Ice Queen), since it loses that swing.",
-   "payoff": "Up to 3 self zero-outs per combat (Kickstart plus 2 Attacks): +9/+9 permanently to your units with base Icebreaker, +12/+12 with golden, plus Siphoning gaining your carry's DMG each time.",
+   "payoff": "Up to 3 self zero-outs per combat (Kickstart plus 2 Attacks): +15/+15 permanently to your units with Icebreaker, +30/+30 with golden, plus Siphoning gaining your carry's DMG each time.",
    "counters": [
     "It Frostbites your strongest ally, so a single-carry board loses its best swing",
     "Killing Siphoning (11/7) before its Attack triggers"
@@ -3074,9 +3280,9 @@
     }
    ],
    "howItWorks": [
-    "Tucked Yeti Chonker's Kickstart Frostbites 2 enemies (and itself), so enemies with Frostbite exist before the first attack.",
-    "Hailwing Stormer: 'Attack: Deal half my DMG randomly split across enemy units with Frostbite, then Frostbite them and myself.' The damage clears their Frostbite and the ability puts it right back, so each Stormer attack is (Frostbitten enemies + 1) new Frostbite applications.",
-    "Stormer's attack is also a Nord attack for Warcry ('When a Nord attacks, give your units +3/+3 permanently for each time you applied Frostbite this turn'), and the re-applied Frostbites raise the count for every later Nord attack."
+    "Hailwing Stormer now has its own 'Kickstart: Frostbite an enemy', so it always has a target. Tucked Yeti Chonker's Kickstart Frostbites 2 more enemies (and itself).",
+    "Then 'Attack: Deal half my DMG randomly split across enemy units with Frostbite, then Frostbite them and myself.' The damage clears their Frostbite and the ability puts it right back, so each Stormer attack is (Frostbitten enemies + 1) new Frostbite applications.",
+    "Stormer's attack is also a Nord attack for Warcry ('When a Nord attacks, give your units +3/+3 permanently for every time you applied Frostbite this turn'), and the re-applied Frostbites raise the count for every later Nord attack."
    ],
    "timing": {
     "shopTier": 5,
@@ -3084,12 +3290,12 @@
     "stage": "Final Stage"
    },
    "positioning": "Tucked Chonker anywhere (Kickstart). Stormer in an early attack slot (1-3) so its refreeze lands before your other Nords swing. Warcry in the back behind a Taunt.",
-   "payoff": "With 2 Frostbitten enemies: 3 more Warcry counts per Stormer attack, about +9/+9 more per later Nord attack. The re-Frostbitten enemies stay at 0 DMG.",
+   "payoff": "1 count at Kickstart, then with 3 Frostbitten enemies 4 more Warcry counts on a Stormer attack, about +12/+12 more per later Nord attack. The re-Frostbitten enemies stay at 0 DMG.",
    "counters": [
-    "No Frostbitten enemies when it attacks means only its self-Frostbite",
+    "Splash or ability damage that clears the Frostbite before it attacks leaves only its self-Frostbite",
     "Stormer Frostbites itself, so its own next attack hits for 0 unless it is damaged first"
    ],
-   "notes": "Stormer shares the Hailwing slot with Zenith, so this is the Freeze line when you didn't find Zenith. Golden Stormer deals its full DMG instead of half."
+   "notes": "Stormer shares the Hailwing slot with Zenith, so this is the Freeze line when you didn't find Zenith, which still loads more before the first attack. It also suits Glacial Gains: Icebreaker in the same slot as Warcry: damage gives the enemy its DMG back and the new Frostbite takes it to 0 again, which by our reading is another +5/+5. Golden Stormer Frostbites 2 enemies at Kickstart and deals its full DMG instead of half."
   },
   {
    "id": "juzhang-yak-plays",
@@ -3272,10 +3478,10 @@
   "summary": "Gorm has no big Sell engine, but it can build a steady coin surplus. Renowned Glacier Trader pays 1 coin every combat with no condition. Retired Yaketi Yak turns 3 coins into 1 coin plus 2 Yetis. The Yaketi Yak Play versions make 2 bodies per buy. Bjorn Icebreaker saves a coin every turn. Spend the surplus on reaching Tier 4 quickly (Volley, Ravager, Riderless and Tucked Chonker are all Tier 4) and then Tier 5 (Warcry, Zenith, the Mamas, Vengeful).",
   "loop": [
    "Turn 1 (3 coins): buy Renowned Glacier Trader (or Battle-scarred/Eager Mountaineer). Kickstart coins begin.",
-   "Turns 2-3: upgrade to Tier 2 (cost drops by 1 each turn you wait). Take Yeti Fur with a full board. Buy Hunting Wolf Gang, Cold as Ice Queen, Rival Yaketi Yak or Apex Wolf Gang.",
+   "Turns 2-3: upgrade to Tier 2 (cost drops by 1 each turn you wait). Take Fjordwarden's Armor for an extra +8 HP body. Buy Hunting Wolf Gang, Cold as Ice Queen, Rival Yaketi Yak or Apex Wolf Gang.",
    "Turns 3-5: buy Retired Yaketi Yak, sell it for 2 Yetis, keep the useful Yetis and sell the rest. Bjorn Icebreaker discounts the first buy each turn.",
-   "Turn 4-5: upgrade to Tier 3 on a turn with only your 3 best Survive units on board, so Viking Crest's 3 random Berserk +5 DMG land on them.",
-   "Turns 6-7: upgrade to Tier 4 (Hearthkeeper's Mark spell), then hunt Volley Yeti Huckster plus Rhino Ravager or Riderless Rhino. Sell Renowned Trader once its slot is worth more than 1 coin a turn.",
+   "Turn 4-5: upgrade to Tier 3 and take Chill Scalemail, with the Survive unit you want to grow in slot 1 for the next 3 combats.",
+   "Turns 6-7: upgrade to Tier 4 (Berserker Armor: Discover a unit and give it Rage), then hunt Volley Yeti Huckster plus Rhino Ravager or Riderless Rhino. Sell Renowned Trader once its slot is worth more than 1 coin a turn.",
    "Turns 8-10: Tier 5 for Warcry, Hailwing Zenith, Superfan or Charging Mama, and Vengeful. Use Sentinel Bjorn or Freydis on the best Tier 4 piece for a golden plus a Tier 5 Discover."
   ],
   "bestCoinCards": [
@@ -3296,9 +3502,9 @@
    "Hustling Coinflipper (Jingle Jack Tier 1) makes the next Refresh after a sale cost 1 less, which pairs with the Retired Yak sell loop.",
    "Vidarr (1 coin) refreshes with units not on your board, and Icebreaker Gyorekes (1 coin) refreshes with units of a chosen unit's faction. Use them to dig for a missing Nord engine piece.",
    "Don't refresh for Tier 1-2 bodies after turn 5. Every coin should go toward the Tier 4 cores.",
-   "Clan War prep runs and Gauntlet only: the Dec week 1 dealer spells Frost Purse ('Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.'), Hodler's Fallacy ('Get (1) Coin. This increases each turn, up to a max of 5.') and Unyielding Helmet ('Start Turn: Gain Coins equal to your Shop Tier.') add value when drawn. Standard runs don't draw dealer spells, so the loop above doesn't count on them."
+   "Clan War prep runs and Gauntlet only: the dealer spells Frost Purse ('Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.'), Hodler's Fallacy ('Get (1) Coin. This increases each turn, up to a max of 5.') and Unyielding Helmet ('Start Turn: Gain Coins equal to your Shop Tier.') add value when they are in the pool (none is in Jan week 1). Standard runs don't draw dealer spells, so the loop above doesn't count on them."
   ],
-  "upgradeTiming": "Tier 2 on turn 2-3 (Yeti Fur wants a full board, and the Tier 2 Wolf Gang/Ice Queen/Yak slots are strong). Tier 3 on turn 4-5, timed for Viking Crest. Tier 4 as soon as you can afford it after that, because the Survive engine (Volley Yeti Huckster plus a Rhino) and Tucked Yeti Chonker live there and Hearthkeeper's Mark is the Tier 4 relic. Tier 5 for Warcry, Zenith, the Mamas and Vengeful once the Tier 4 engine is assembled. In the Group Stage a loss only costs points, so an aggressive greedy upgrade there is cheaper than in the Final Stage, where hearts are on the line."
+  "upgradeTiming": "Tier 2 on turn 2-3 (the Tier 2 Wolf Gang/Ice Queen/Yak slots are strong, and Fjordwarden's Armor adds a body). Tier 3 on turn 4-5 for Chill Scalemail. Tier 4 as soon as you can afford it after that, because the Survive engine (Volley Yeti Huckster plus a Rhino) and Tucked Yeti Chonker live there and Berserker Armor is the Tier 4 relic. Tier 5 for Warcry, Zenith, the Mamas and Vengeful once the Tier 4 engine is assembled. In the Group Stage a loss only costs points, so an aggressive greedy upgrade there is cheaper than in the Final Stage, where hearts are on the line."
  },
  "goldenPriorities": [
   {
@@ -3307,11 +3513,19 @@
   },
   {
    "name": "Rhino Ravager",
-   "why": "Golden: 'Give your units +8 DMG permanently for every ally with Survive on the board' (up from +6). With 5 Survive allies, +40 per trigger."
+   "why": "Golden: 'Give your units +12 DMG permanently for each ally with Survive' (up from +6). With 5 Survive allies, +60 per trigger."
   },
   {
    "name": "Riderless Rhino",
-   "why": "Golden: 'Survive: Give your units +6/+6 permanently. Improve this by +4/+4 each turn.' It starts double and grows faster."
+   "why": "Golden: 'Survive: Give your units +6/+6 permanently. Improve this by +6/+6 each turn.' It starts double and stays double."
+  },
+  {
+   "name": "Glacial Gains: Warcry",
+   "why": "Golden: '+6/+6 permanently for every time you applied Frostbite this turn', double the normal card on every Nord attack."
+  },
+  {
+   "name": "Glacial Gains: Icebreaker",
+   "why": "Golden: 'When a unit's DMG is reduced to 0, give your units +10/+10 permanently.' It counts enemies too, so 5 Kickstart zero-outs are +50/+50."
   },
   {
    "name": "Hailwing Zenith",
@@ -3357,9 +3571,9 @@
  "gamePlans": [
   {
    "name": "Freeze Warcry",
-   "opener": "Turns 1-3: Battle-scarred Mountaineer or Eager Mountaineer, Renowned Glacier Trader, then Rival Yaketi Yak and Apex Wolf Gang at Tier 2. Giant Jurgen's free Kickstart Frostbite grows Rival Yak from the first combat. Take Yeti Fur at Tier 2.",
-   "midgame": "Tier 3: Frosty Testudo and Tiki-taka Yeti Bros. Take Viking Crest. Tier 4: Tucked Yeti Chonker (3 Frostbites + 1 forced Survive), Cael Splitshot and Volley Yeti Huckster (which fires Frosty Testudo's double Frostbite). Rhino Juggernaut goes last in slot order to count the frozen units.",
-   "endgame": "Tier 5: Glacial Gains: Warcry in the back behind a Taunt, plus Hailwing Zenith. Kickstart loads about 10 Frostbites, and each Nord attack is +30/+30 to every unit permanently. Golden Zenith (Americ for a turn, or a real triple) freezes the whole enemy board.",
+   "opener": "Turns 1-3: Battle-scarred Mountaineer or Eager Mountaineer, Renowned Glacier Trader, then Rival Yaketi Yak and Apex Wolf Gang at Tier 2. Giant Jurgen's free Kickstart Frostbite grows Rival Yak from the first combat. Take Fjordwarden's Armor at Tier 2.",
+   "midgame": "Tier 3: Frosty Testudo and Tiki-taka Yeti Bros. Take Chill Scalemail. Tier 4: Tucked Yeti Chonker (3 Frostbites + 1 forced Survive), Cael Splitshot and Volley Yeti Huckster (which fires Frosty Testudo's double Frostbite). Rhino Juggernaut goes last in slot order and pays your Nords +4/+2 permanently per frozen unit, so it takes over from Rival Yak as the scaler.",
+   "endgame": "Tier 5: Glacial Gains: Warcry in the back behind a Taunt, plus Hailwing Zenith. Kickstart loads about 10 Frostbites, and each Nord attack is +30/+30 to every unit permanently. Golden Zenith (Americ for a turn, or a real triple) freezes the whole enemy board. If you find Glacial Gains: Icebreaker in your collection before Warcry, it works with the same Frostbiters (+5/+5 per zero-out).",
    "keyPieces": [
     "Glacial Gains: Warcry",
     "Hailwing Zenith",
@@ -3368,7 +3582,7 @@
     "Rival Yaketi Yak",
     "Apex Wolf Gang",
     "Frosty Testudo",
-    "Volley Yeti Huckster"
+    "Rhino Juggernaut"
    ],
    "heroes": [
     "Giant Jurgen",
@@ -3378,11 +3592,10 @@
     "Sentinel Bjorn"
    ],
    "relics": [
-    "Yeti Fur#Relic_SK_8_1",
-    "Viking Crest",
-    "Hearthkeeper's Mark",
-    "Yak's Saddle",
-    "Icebound Sword"
+    "Fjordwarden's Armor",
+    "Chill Scalemail#Relic_SK_8_4",
+    "Berserker Armor",
+    "Ice Crown#Relic_SK_8_3"
    ],
    "loadout": [
     {
@@ -3418,7 +3631,7 @@
     {
      "card": "Ascendant Ice Queen",
      "budget": "Enchanted Ice Queen",
-     "why": "Barrier + Berserk body with a Kickstart Frostbite."
+     "why": "Barrier + Berserk body that Frostbites the unit in front of it at Kickstart and again on Death."
     },
     {
      "card": "Yeti Drum Solo",
@@ -3443,7 +3656,7 @@
     {
      "card": "Rhino Juggernaut",
      "budget": "Rhino Vanguard",
-     "why": "Counts every 0-DMG Frostbitten unit: +2/+1 to Nords per unit."
+     "why": "Counts every 0-DMG Frostbitten unit: +4/+2 permanently to Nords per unit."
     },
     {
      "card": "Volley Yeti Huckster",
@@ -3463,7 +3676,7 @@
     {
      "card": "Winter's Harbinger",
      "budget": "Winter's Herald",
-     "why": "Filler slot. Kickstart attack on the weakest enemy is an extra Nord attack for Warcry."
+     "why": "Berserk attacker that always hits the weakest enemy and gains +5 DMG permanently per weaker unit."
     },
     {
      "card": "Glacial Gains: Warcry",
@@ -3488,29 +3701,29 @@
    ],
    "board": [
     {
-     "card": "Rival Yaketi Yak"
-    },
-    {
      "card": "Tucked Yeti Chonker"
     },
     {
      "card": "Frosty Testudo"
     },
     {
-     "card": "Battle-scarred Mountaineer"
-    },
-    {
      "card": "Hailwing Zenith"
     },
     {
+     "card": "Battle-scarred Mountaineer"
+    },
+    {
      "card": "Glacial Gains: Warcry"
+    },
+    {
+     "card": "Rhino Juggernaut"
     }
    ]
   },
   {
    "name": "Survive Rhino Chain",
-   "opener": "Turns 1-3: Master Mountaineer and Reformed Yeti Clubber (cheap Survive bodies), Renowned Glacier Trader, then Hunting Wolf Gang and Cold as Ice Queen at Tier 2 (Barrier + Taunt front line). Take Yeti Fur.",
-   "midgame": "Tier 3: Peerless Protector and Devastating Testudo, Tiki-taka for Berserk. Take Viking Crest with only Survive units on board. Tier 4 is the real turn: Volley Yeti Huckster plus Rhino Ravager, and Tucked Yeti Chonker for a forced Kickstart Survive. Fill every slot with Survive-keyword units, because Ravager pays per Survive ally.",
+   "opener": "Turns 1-3: Master Mountaineer and Reformed Yeti Clubber (cheap Survive bodies), Renowned Glacier Trader, then Hunting Wolf Gang and Cold as Ice Queen at Tier 2 (Barrier + Taunt front line). Take Fjordwarden's Armor.",
+   "midgame": "Tier 3: Peerless Protector and Devastating Testudo, Tiki-taka for Berserk. Take Chill Scalemail with a Survive unit in slot 1. Tier 4 is the real turn: Volley Yeti Huckster plus Rhino Ravager, and Tucked Yeti Chonker for a forced Kickstart Survive. Fill every slot with Survive-keyword units, because Ravager pays per Survive ally.",
    "endgame": "Superfan Mama Yeti behind Volley in slot order, Rampaging Yeti on the Rocks as the carry, Hailwing Ascendant as a Berserk Survive attacker. Use Sentinel Bjorn or Freydis to golden Volley. Expect +60 DMG or more to every unit before the first attack.",
    "keyPieces": [
     "Volley Yeti Huckster",
@@ -3530,10 +3743,10 @@
     "Americ Fatebringer"
    ],
    "relics": [
-    "Yeti Fur#Relic_SK_8_1",
-    "Viking Crest",
-    "Hearthkeeper's Mark",
-    "Yak's Saddle"
+    "Fjordwarden's Armor",
+    "Chill Scalemail#Relic_SK_8_4",
+    "Berserker Armor",
+    "Ice Crown#Relic_SK_8_3"
    ],
    "loadout": [
     {
@@ -3617,7 +3830,7 @@
     {
      "card": "Glacial Gains: Permafrost",
      "budget": "Touchline Tantrum Glacial Gains",
-     "why": "Death payout with a full Nord board."
+     "why": "Taunt that dies early: +6 DMG permanently per Nord, improving by +6 each death."
     },
     {
      "card": "Hailwing Ascendant",
@@ -3660,7 +3873,7 @@
    "name": "Yeti Stampede",
    "opener": "Turns 1-3: Honed Glacial Trader and Eager Mountaineer, then Hunting Wolf Gang and Hydrated Yaketi Yak (each buy gives a +3/+3 Yeti). Scheming Yeti Munchkins as the Tier 2 Taunt.",
    "midgame": "Tier 3: Yaketi Yeti Bros (summons a Yeti to attack first) and Mighty Protector. Tier 4: Frozen Yeti Chonker next to the Munchkin in the same row (each attack is a Hurt: +8 DMG to Yetis everywhere), Riderless Rhino, Yeti Huckster Unleashed.",
-   "endgame": "Tier 5: put 3 different spare Yetis on the board (NOT Vengeful, which Mama would absorb) and play Charging Mama Yeti, which then gives +27/+27 to Yetis everywhere every End Turn. Vengeful Yeti on the Rocks in the back grows +15 DMG permanently per Yeti death. Touchline Tantrum adds a +10 DMG per Nord Death payout.",
+   "endgame": "Tier 5: put 3 different spare Yetis on the board (NOT Vengeful, which Mama would absorb) and play Charging Mama Yeti, which then gives +27/+27 to Yetis everywhere every End Turn. Vengeful Yeti on the Rocks in the back grows +15 DMG permanently per Yeti death. Glacial Gains: Permafrost (Taunt) dies while your board is still full of Nords: +6 DMG permanently per Nord, and +6 more per Nord with each later death.",
    "keyPieces": [
     "Charging Mama Yeti",
     "Vengeful Yeti on the Rocks",
@@ -3677,10 +3890,10 @@
     "Freydis Goldhair"
    ],
    "relics": [
-    "Yeti Fur#Relic_SK_8_1",
-    "Viking Crest",
-    "Hearthkeeper's Mark",
-    "Yak's Saddle"
+    "Fjordwarden's Armor",
+    "Chill Scalemail#Relic_SK_8_4",
+    "Berserker Armor",
+    "Ice Crown#Relic_SK_8_3"
    ],
    "loadout": [
     {
@@ -3762,9 +3975,9 @@
      "why": "Filler: Start Turn moves DMG into Nords in the shop."
     },
     {
-     "card": "Touchline Tantrum Glacial Gains",
-     "budget": "Glacial Gains",
-     "why": "Death: +10 DMG permanently per Nord."
+     "card": "Glacial Gains: Permafrost",
+     "budget": "Touchline Tantrum Glacial Gains",
+     "why": "Taunt. Death: +6 DMG permanently per Nord to me and your units, improving by +6 each time."
     },
     {
      "card": "Hailwing Ascendant",
@@ -3799,18 +4012,18 @@
      "card": "Vengeful Yeti on the Rocks"
     },
     {
-     "card": "Touchline Tantrum Glacial Gains"
+     "card": "Glacial Gains: Permafrost"
     }
    ]
   },
   {
    "name": "Death Wolves (mixed-faction)",
    "opener": "Turns 1-3: Seasoned Mountaineer or Glacier Trader as Death bodies, Hunting Wolf Gang as early as possible (triple it if you see copies). Retired Yaketi Yak for value. This plan is for runs where Gorm is a secondary faction: every payout says 'your units', so off-faction units grow too.",
-   "midgame": "Tier 3: Super Yeti Bros (Taunt) and Rebounding Testudo (Taunt; Death Frostbites its killer, which then attacks your strongest ally for 0, a free Survive). Skip Bus Parker Tetsudo here: it takes all damage aimed at your Nords, so your Death Nords stop dying until it falls. Tier 4: Knee Slide Yeti Huckster (Death fires every Survive) and Riderless Rhino. Optional, Clan War prep runs and Gauntlet only: if you draw the dealer spell Triggered Demise, use it in the shop on Knee Slide or Touchline.",
-   "endgame": "Tier 5: Touchline Tantrum Glacial Gains in the back with Double-Trouble Bjorn or Booker Bjorn doubling the Death payouts (+10 DMG per Nord x2). Winter's Calling drains low-value neighbours into one Berserk hitter.",
+   "midgame": "Tier 3: Super Yeti Bros (Taunt) and Rebounding Testudo (Taunt; Death Frostbites its killer, which then attacks your strongest ally for 0, a free Survive). Skip Bus Parker Tetsudo here: it takes all damage aimed at your Nords, so your Death Nords stop dying until it falls. Tier 4: Knee Slide Yeti Huckster (Death fires every Survive) and Riderless Rhino. Optional, Clan War prep runs and Gauntlet only: if you draw the dealer spell Triggered Demise, use it in the shop on Knee Slide or Permafrost.",
+   "endgame": "Tier 5: Glacial Gains: Permafrost in front with Double-Trouble Bjorn in the back doubling the Death payouts (the second trigger should already pay the improved amount). Glacial Gains: Permafrost is the better Glacial Gains for a long run: as a Taunt it dies early, while many Nords still stand, and its payout improves by +6 per Nord each time. Touchline Tantrum (Epic, +10 DMG per Nord) is the budget version. Winter's Calling drains low-value neighbours into one Berserk hitter.",
    "keyPieces": [
     "Hunting Wolf Gang",
-    "Touchline Tantrum Glacial Gains",
+    "Glacial Gains: Permafrost",
     "Knee Slide Yeti Huckster",
     "Super Yeti Bros",
     "Rebounding Testudo",
@@ -3825,10 +4038,10 @@
     "Juzhang"
    ],
    "relics": [
-    "Yeti Fur#Relic_SK_8_1",
-    "Viking Crest",
-    "Hearthkeeper's Mark",
-    "Yak's Saddle"
+    "Fjordwarden's Armor",
+    "Chill Scalemail#Relic_SK_8_4",
+    "Berserker Armor",
+    "Ice Crown#Relic_SK_8_3"
    ],
    "loadout": [
     {
@@ -3858,7 +4071,7 @@
     {
      "card": "Yeti Munchkin Posse",
      "budget": "Yeti Munchkin",
-     "why": "Death: +2/+2 permanently and a keyword to an ally."
+     "why": "Kickstart and Death: +2/+2 permanently and a keyword to an ally."
     },
     {
      "card": "Cold as Ice Queen",
@@ -3906,12 +4119,12 @@
     {
      "card": "Winter's Calling",
      "budget": "Winter Winds",
-     "why": "Drains low-value row allies into one Berserk hitter."
+     "why": "Drains low-value row allies into one Berserk hitter, now on every attack."
     },
     {
-     "card": "Touchline Tantrum Glacial Gains",
-     "budget": "Glacial Gains",
-     "why": "Death: +10 DMG permanently per Nord to me and your units."
+     "card": "Glacial Gains: Permafrost",
+     "budget": "Touchline Tantrum Glacial Gains",
+     "why": "Taunt. Death: +6 DMG permanently per Nord to me and your units, improving by +6 each time."
     },
     {
      "card": "Hailwing Ascendant",
@@ -3930,7 +4143,7 @@
    ],
    "board": [
     {
-     "card": "Super Yeti Bros"
+     "card": "Glacial Gains: Permafrost"
     },
     {
      "card": "Rebounding Testudo"
@@ -3939,7 +4152,7 @@
      "card": "Hunting Wolf Gang"
     },
     {
-     "card": "Touchline Tantrum Glacial Gains"
+     "card": "Super Yeti Bros"
     },
     {
      "card": "Double-Trouble Bjorn"

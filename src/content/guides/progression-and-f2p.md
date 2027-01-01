@@ -32,7 +32,7 @@ A Dealer's 20 slots are fixed. What you collect are **versions** of each slot.
 
 **What stays the same across a slot.** Every version of a slot has the same **shop tier**, and almost always the same **base DMG/HP**: in 12 of the 280 slots one or more versions have different base stats (for example [[unit:Shay the Vanguard]] is 2/9 where the other Shay versions are 9/2). A Golden copy has double stats in every case but one in the official data ([[unit:Junkpiled Sapper]], listed at 3/4 golden). Otherwise versions differ in **name, rarity and effect**. For example, every version of [[unit:Gold Rush]] is a Tier 1, 3/1 unit, but the effects range from "Sell: Gain 1 Coin next turn" to [[unit:Certified Gold Rush]]'s "Rage. Attack: Gain 1 Coin next turn".
 
-**Typical rarity by version number** (counts across all 1,581 shop cards):
+**Typical rarity by version number** (counts across all 1,601 shop cards):
 
 | Version | Most common rarity | Count |
 |---|---|---|
@@ -40,9 +40,9 @@ A Dealer's 20 slots are fixed. What you collect are **versions** of each slot.
 | 2 | Rare | 144 of 280 |
 | 3 | Epic | 155 of 280 |
 | 4–5 | Legendary | 513 of 554 |
-| 6–9 | Event and season cards | 188, mostly Epic or Legendary |
+| 6–9 | Event and season cards | 208, mostly Epic or Legendary |
 
-**Rarity across all shop cards:** 795 Legendary, 352 Epic, 280 Rare and 154 Common. Half of the shop is Legendary.
+**Rarity across all shop cards:** 809 Legendary, 358 Epic, 280 Rare and 154 Common. Half of the shop is Legendary.
 
 **Equipping.** **CARD QUICK EQUIP**, on each Dealer's UNITS screen, equips your rarest owned card in every slot. On a rarity tie it keeps the card already equipped (official FAQ). Rarest isn't always best for your build, so look over the result.
 
@@ -107,7 +107,7 @@ A few players report numbers that conflict with this. One French App Store revie
 - **New Dealers:** the plan is one new Dealer, with a new faction and 80+ cards, per quarter. So far there have been two: Fiddle (Goblin, 80 shop cards on 1 Jun 2026) and Elyra (Arcanist, 100 shop cards on 1 Nov 2026).
 - **Relics and spells:** relics change monthly, 4 per faction Dealer. The 18-spell Dealer Spell pool (Clan War and Gauntlet only) "changes each season" (official codex); the rotation data shows one pool per month in April and May 2026 and a new one every week from June.
 
-The current season is **Season 9 (December 2026)**. See [Patch History](./patch-history) for every season.
+The current season is **Season 10 (January 2027)**. See [Patch History](./patch-history) for every season.
 
 ---
 

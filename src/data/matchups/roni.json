@@ -5,7 +5,7 @@
       "opponent": "thunk",
       "score": 0,
       "verdict": "Even",
-      "why": "Thunk wins on attack count. Uruk Captain gives the Orcs in its row Multistrike and Rage, Tyrranical Tul'Rag gives all allies +12/+4 'when an Orc attacks', and Two-Time Kaz doubles its DMG on every swing. Barrier walls are Thunk's listed weakness, and Roni has many: Parched Deer, Oakheart Warden/Stalwart, Peak Caedrel, Elusive Caedrel and Glorious Enchanter's 'Barrier until next turn'. Each Orc swing that lands on a Barrier does no damage, and Oakheart Warden ('Attack: Give 2 different allies Barrier') puts shields back up. Two things cut the other way. Tyrranical's +12/+4 pays on the attack itself, even when the hit is blocked. And the Dec T5 relic Breathstealer gives Overwhelm to Thunk's strongest Orc, so excess damage spills onto one random enemy, often Roni's 7/2 Archers or 8/4 Aeris in the back. Both decks bank permanent stats: Roni in the Recruit Phase (Unifying, Faelan Twinspell, Recurring Archivist), Thunk through Whetstone Armsbearer, Redfang Rager and Taskmaster Tul'Rag. Tyrranical's burst lasts only for the combat, so a bigger permanent base board usually decides it.",
+      "why": "Thunk wins on attack count. Uruk Captain gives the Orcs in its row Multistrike and Rage, Tyrranical Tul'Rag gives all allies +12/+4 'when an Orc attacks', and Two-Time Kaz doubles its DMG on every swing. Barrier walls are Thunk's listed weakness, and Roni has many: Parched Deer, Oakheart Warden/Stalwart, Peak Caedrel, Elusive Caedrel and Glorious Enchanter's 'Barrier until next turn'. Each Orc swing that lands on a Barrier does no damage, and Oakheart Warden ('Attack: Give 2 different allies Barrier') puts shields back up. Two things cut the other way. Tyrranical's +12/+4 pays on the attack itself, even when the hit is blocked. And Overwhelm on the Axers or Overwhelming Kaz means excess damage spills onto one random enemy, often Roni's 7/2 Archers or 8/4 Aeris in the back. Both decks bank permanent stats: Roni in the Recruit Phase (Unifying, Faelan Twinspell, Recurring Archivist), Thunk through Whetstone Armsbearer, Redfang Rager and Taskmaster Tul'Rag. Tyrranical's burst lasts only for the combat, so a bigger permanent base board usually decides it.",
       "howToWin": [
         "Group Stage: Windstrike Grandmaster's row (+4/+4 and Multistrike at Kickstart) beats Thunk's weak turns 1-4, before Uruk Captain (T3) and big Whetstone Armsbearer stacks arrive.",
         "Stack Barrier before Thunk reaches Tier 5. Oakheart Warden re-shields 2 allies every time it attacks, and Glorious Enchanter's Combo puts Barrier on your carry each turn.",
@@ -13,8 +13,8 @@
         "From Tier 4, put permanent stats first: Unifying Swordmaster left of Recaller Lyrielle, Recurring Archivist, Faelan Twinspell. Thunk's Tyrranical numbers reset every combat."
       ],
       "positioning": "Fill all three front slots with Barrier bodies (Oakheart Warden, Parched Deer, Peak Caedrel) so every back-row column is shielded. An empty front slot leaves the 7/2 or 8/4 Ranged unit behind it open to Multistrike swings and Overwhelm spill. Keep the carry behind the Oakheart Warden column so the Warden's re-shields stay close to it.",
-      "threats": ["Tyrranical Tul'Rag", "Uruk Captain", "Two-Time Kaz", "Breathstealer", "Whetstone Armsbearer", "Redfang Rager", "Taskmaster Tul'Rag"],
-      "tech": ["Oakheart Warden", "Oakheart Stalwart", "Glorious Enchanter", "Aeris Stormsplitter", "Kaeltharion", "Sylvan Kettlebell", "Safeguard (dealer spell: Clan War prep runs / Gauntlet only)"]
+      "threats": ["Tyrranical Tul'Rag", "Uruk Captain", "Two-Time Kaz", "Whetstone Armsbearer", "Redfang Rager", "Taskmaster Tul'Rag"],
+      "tech": ["Oakheart Warden", "Oakheart Stalwart", "Glorious Enchanter", "Aeris Stormsplitter", "Kaeltharion", "Safeguard (dealer spell: Clan War prep runs / Gauntlet only)"]
     },
     {
       "opponent": "jingle_jack",
@@ -128,7 +128,7 @@
       "why": "Xochi's early 2/3-4/3 bodies lose to a Windstrike Grandmaster row (+4/+4 and Multistrike). Its Blood Bond side is weak into Barrier: Huitzilopochtli Paragon's 'Death: Deal my DMG to enemies with Blood Bond' is ability damage, which Roni's Barriers absorb once. Roni's Ranged carries hit Xochi's 15/15-25/25 Paragons and Guardians without taking damage back. Late, though, Xochi scales team-wide with no cap. Crimson Tonalli (Taunt, Kickstart +10/+10 per sacrifice this game), Tonatiuh Paragon and the Ritual(1) Cascade through Floating Ghost Stepper all run in the shop or at Kickstart, where Roni cannot interfere. Group Stage edge goes to Roni, and the Final Stage is a pure scaling race.",
       "howToWin": [
         "Punish Xochi's slow start with Grandmaster and take Group Stage points before Paragon bodies arrive.",
-        "Keep Barrier on the carry (Glorious Enchanter's Combo, Sylvan Kettlebell) to blank Blood Bond death damage.",
+        "Keep Barrier on the carry (Glorious Enchanter's Combo, the Sacred Incense relic) to blank Blood Bond death damage.",
         "Use Ranged carries (Faelan Twinspell, Archers, Lord Astral de Eion) so attacks into 25/25 Paragons don't bleed your HP.",
         "Give a Ranged carry Flying with Aerion Cloudscale to reach Floating Ghost Stepper (2/3) or Playday Oracle in the back row. They run the Ritual cascade and Paragon generation."
       ],
@@ -144,12 +144,12 @@
       "howToWin": [
         "Take Group Stage rounds before Gulfang's Tier 5 feast turns (turn 8+).",
         "Quickshot Archer on board against summon builds. Its 5 Ranged shots hit Broodmaster's 1/3 Taunt summon and Noxious Drake's summons as they enter.",
-        "Against a lean Flying carry, give the back row its own Barrier (Peak Caedrel, Glorious Enchanter's Combo, Sylvan Kettlebell) so Flying swings are absorbed.",
+        "Against a lean Flying carry, give the back row its own Barrier (Peak Caedrel, Glorious Enchanter's Combo) so Flying swings are absorbed.",
         "Out-bank with Recurring Archivist and Faelan Twinspell. Gulfang's growth depends on devour fodder each turn, and yours doesn't."
       ],
       "positioning": "Flying aims at the back row, so don't leave the back row without Barrier. Put Peak Caedrel (Barrier, grows on Elf attacks) in the back and Oakheart Warden in front, re-shielding 2 allies per attack.",
       "threats": ["Overcharged Voltara", "Funkadelic Noxious Drake", "Guardian Subjugator", "Lonewing Alpha", "Bountiful Sore Loser", "Basilisk Broodmaster"],
-      "tech": ["Quickshot Archer", "Oakheart Warden", "Peak Caedrel", "Glorious Enchanter", "Windstrike Grandmaster", "Sylvan Kettlebell"]
+      "tech": ["Quickshot Archer", "Oakheart Warden", "Peak Caedrel", "Glorious Enchanter", "Windstrike Grandmaster"]
     },
     {
       "opponent": "mortimer",
@@ -185,16 +185,16 @@
       "opponent": "elyra",
       "score": 0,
       "verdict": "Even",
-      "why": "Both decks are slow spell-or-play-count engines that bank permanent stats in the Recruit Phase. Elyra has Harmonic Astrolabe (End Turn +10/+10 to its units, repeated per unique Focus Spell cast). Roni has Unifying, Faelan Twinspell and Recurring Archivist. Both are choked by the 6-card hand limit. Elyra spikes at Tier 4 (Astrolabe) at the same time as Unifying, and Roni has more early pressure through Grandmaster. In combat, Elyra's Piercing ('deals its damage to enemies in its target's column') hits Roni's front Barrier unit and the back-row carry behind it in one swing, so column shielding does not protect Roni's Ranged back row. Overseer Strix's single-target nuke can also burst a carry. Elyra's own payoffs (Spellweaver Beatrix 4/4, Spellwhip 4/1) are fragile back-row bodies. Even.",
+      "why": "Both decks are slow spell-or-play-count engines that bank permanent stats in the Recruit Phase. Elyra has Harmonic Astrolabe (End Turn +12/+12 to its units, repeated per unique Focus Spell cast). Roni has Unifying, Faelan Twinspell and Recurring Archivist. Both are choked by the 6-card hand limit. Elyra spikes at Tier 4 (Astrolabe) at the same time as Unifying, and Roni has more early pressure through Grandmaster. In combat, Elyra's Piercing ('deals its damage to enemies in its target's column') hits Roni's front Barrier unit and the back-row carry behind it in one swing, so column shielding does not protect Roni's Ranged back row. Overseer Strix's single-target nuke can also burst a carry. Elyra's own payoffs (Spellweaver Beatrix 4/4, Spellwhip 4/1) are fragile back-row bodies. Even.",
       "howToWin": [
         "Take early rounds with Grandmaster. Elyra is weak before Tier 4.",
-        "Give back-row carries their own Barrier (Glorious Enchanter's Combo, Sylvan Kettlebell, Faelan Twinspell's Barrier), since Piercing reaches them through the front unit.",
+        "Give back-row carries their own Barrier (Glorious Enchanter's Combo, Faelan Twinspell's Barrier), since Piercing reaches them through the front unit.",
         "Give a Ranged carry Flying with Aerion Cloudscale to kill Spellweaver Beatrix or Harmonic Astrolabe in the back row.",
         "Keep your hand lean (6 cards) so Recaller and Start Turn returns don't burn cards. Elyra is under the same squeeze."
       ],
       "positioning": "Piercing hits a whole column. Put Barrier on both the front and back unit of the column that holds your carry, and spread key pieces across columns rather than stacking two carries in one.",
       "threats": ["Harmonic Astrolabe", "Spellweaver Beatrix", "Moonlit Strix", "Titanic Talos", "Overseer Strix", "Starbound Zephyr", "Recursive Fizzlewick"],
-      "tech": ["Aerion Cloudscale", "Glorious Enchanter", "Sylvan Kettlebell", "Windstrike Grandmaster", "Unifying Swordmaster", "Oakheart Stalwart"]
+      "tech": ["Aerion Cloudscale", "Glorious Enchanter", "Windstrike Grandmaster", "Unifying Swordmaster", "Oakheart Stalwart"]
     }
   ],
   "pairings": [

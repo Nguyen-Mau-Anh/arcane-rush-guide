@@ -1,7 +1,7 @@
 {
  "dealer": "roni",
  "faction": "Elf",
- "asOfSeason": 9,
+ "asOfSeason": 10,
  "summary": "Roni (Elf) wins in the Recruit Phase by playing many units in the right order. Combo units fire on every play of their Tier or higher, Unifying Swordmaster forces every Combo at once, and self-returning units (Willows, Weavers, Archmage Caedrel, Recaller Lyrielle, Echo Weaver's Recalls) give free replays each turn. Its three scaling axes are Combo counters (Triumphant/Recurring Archivist, Faelan Twinspell), Elves-played counters (Chaining Archivist, Resplendant Weaver) and 'this game' shop buffs (Flexing Archivist, Melody the Scion), with Windstrike Grandmaster's Multistrike row as the tempo plan.",
  "triggers": [
   {
@@ -417,7 +417,7 @@
     "Aranel Whisperwood",
     "Sunlit Archer"
    ],
-   "notes": "Verdant Hand (Dec) gives +2/+2 to each unit added to your hand; Recall = 'Return an Elf to your hand.' Dealer spells in this row (Spyglass, Arcane Contract) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+   "notes": "Verdant Hand (relic, last offered December 2026) gives +2/+2 to each unit added to your hand; Recall = 'Return an Elf to your hand.' Dealer spells in this row (Spyglass, Arcane Contract) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
   },
   {
    "trigger": "Refresh",
@@ -435,7 +435,7 @@
     "Emerald Charm",
     "Archbishop Mathurin"
    ],
-   "notes": "Free refreshes advance Commander Lucius's 5-refresh counter; Emerald Charm's 2 uses fire on your next refreshes."
+   "notes": "Free refreshes advance Commander Lucius's 5-refresh counter; in months it is offered (last December 2026), Emerald Charm's 2 uses fire on your next refreshes."
   },
   {
    "trigger": "Golden",
@@ -473,7 +473,7 @@
    "payoffs": [
     "Conquest Hammer"
    ],
-   "notes": "Conquest Hammer (Dec w1) counts combats won this game - Roni's Tier 2 Multistrike tempo plan feeds it. Draws do not count as wins by the wording. Dealer spells in this row (Conquest Hammer) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+   "notes": "Conquest Hammer (last offered December 2026) counts combats won this game - Roni's Tier 2 Multistrike tempo plan feeds it. Draws do not count as wins by the wording. Dealer spells in this row (Conquest Hammer) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
   }
  ],
  "combos": [
@@ -1454,7 +1454,7 @@
    ],
    "howItWorks": [
     "Everglow Guardian: 'Death: Give +5 DMG and Ranged to an ally Elf for every Combo triggered this turn, it attacks immediately.'",
-    "Official Game Terminology: 'this turn' counts only the current phase - so in combat the counter is normally 0. Triggered Demise ('Trigger an ally's Death ability', Dec w1) fires it in the Recruit Phase after your Combos, where the gain is permanent."
+    "Official Game Terminology: 'this turn' counts only the current phase - so in combat the counter is normally 0. Triggered Demise ('Trigger an ally's Death ability', January week 1) fires it in the Recruit Phase after your Combos, where the gain is permanent."
    ],
    "timing": {
     "shopTier": 4,
@@ -1877,7 +1877,7 @@
     }
    ],
    "howItWorks": [
-    "Verdant Hand (CURRENT Dec rotation, the Relic_SK_2_3 version, Shop Tier 2): 'When a unit is added to your hand, give it +2/+2.'",
+    "Verdant Hand (the Relic_SK_2_3 version, Shop Tier 2): 'When a unit is added to your hand, give it +2/+2.'",
     "The replay engines add units to your hand every turn: Wistful Willow / Archmage Caedrel / Resplendant Weaver 'Start Turn: Return me to your hand', Recaller Lyrielle returns the Elf on its left, Echo Weaver's Recall spells return an Elf.",
     "Units you 'get' are also added: Alchemists, Stags, Exuberant Willow, Melody's Final Song, Everglow Radiant's Faekin Ambassador, and, in Clan War prep runs / Gauntlet only, the dealer spells Spyglass / Arcane Contract."
    ],
@@ -1891,7 +1891,7 @@
    "counters": [
     "Nothing interacts with it directly; the cost is passing on other Tier 2 relics"
    ],
-   "notes": "Whether 'return to hand' counts as 'added to your hand' is not stated in the data - the wording suggests yes; test it once. 'Get' and Discover effects certainly count. Watch out: relics.json has a second 'Verdant Hand' (Relic_S5_3, June rotation: 'At the start of your turn give units in the Shop +2/+2') that is a Shop Buff relic instead. Arcanerushed names Verdant Hand as the Combo-line relic. Rated A rather than S because the return-to-hand reading is untested; the 'get'/Discover part alone is still good."
+   "notes": "Not in the January rotation (last December 2026). Whether 'return to hand' counts as 'added to your hand' is not stated in the data - the wording suggests yes; test it once. 'Get' and Discover effects certainly count. Watch out: relics.json has a second 'Verdant Hand' (Relic_S5_3, June rotation: 'At the start of your turn give units in the Shop +2/+2') that is a Shop Buff relic instead. Arcanerushed names Verdant Hand as the Combo-line relic. Rated A rather than S because the return-to-hand reading is untested; the 'get'/Discover part alone is still good."
   },
   {
    "id": "relic-sylvan-binding",
@@ -1916,7 +1916,7 @@
     }
    ],
    "howItWorks": [
-    "Sylvan Binding (CURRENT Dec rotation at its EPIC level, Shop Tier 3): 'Get an extra copy of the next unit you buy. (1 use left!)'",
+    "Sylvan Binding (EPIC level, Shop Tier 3): 'Get an extra copy of the next unit you buy. (1 use left!)'",
     "It applies to the next unit you buy, not the next Tier 3: hold your buys until a key piece shows up (Glorious Enchanter / Master Tactician at Tier 3, or wait a turn for Unifying Swordmaster at Tier 4).",
     "Two copies = two thirds of a golden (3 copies merge into a golden; deploying a golden gives a Discover of shop tier +1)."
    ],
@@ -1930,7 +1930,7 @@
    "counters": [
     "Pool luck (6 copies of each unit in the shop pool, official)"
    ],
-   "notes": "In the Dec rotation. The LEGENDARY/ANCIENT levels restrict the copy to 'a unit of your Shop Tier'; the EPIC level in rotation has no tier restriction."
+   "notes": "Not in the January rotation (last December 2026). The LEGENDARY/ANCIENT levels restrict the copy to 'a unit of your Shop Tier'; the EPIC level has no tier restriction."
   },
   {
    "id": "relic-emerald-charm",
@@ -1961,7 +1961,7 @@
     }
    ],
    "howItWorks": [
-    "Emerald Charm (CURRENT Dec rotation at EPIC, Shop Tier 4): 'Your next Shop refresh includes 2 Tier 5 Elves. (2 uses left!)'",
+    "Emerald Charm (EPIC, Shop Tier 4): 'Your next Shop refresh includes 2 Tier 5 Elves. (2 uses left!)'",
     "Roni's whole payoff layer is Tier 5 (Faelan, Archivist, Caedrel, Weaver, Stag); this shows you 4 of them across two refreshes while you are still on Tier 4.",
     "In the Shop Buff plan those Tier 5 Elves also arrive carrying every 'Elves in the Shop ... this game' buff you have stacked.",
     "The Archivist slot holds ONE version: Triumphant Archivist ('Kickstart: Gain +12/+12 for each Combo triggered this game') or, in the Shop Buff plan, Flexing Archivist ('Ongoing: When you trigger a Combo ability, give Elves in the Shop +6/+4 this game')."
@@ -1976,7 +1976,7 @@
    "counters": [
     "Still 3 coins per buy - keep 6 coins for the refresh turns"
    ],
-   "notes": "In the Dec rotation. Arcanerushed names it as the Shop Buff relic."
+   "notes": "Not in the January rotation (last December 2026). Arcanerushed names it as the Shop Buff relic."
   },
   {
    "id": "relic-sylvan-kettlebell",
@@ -2001,7 +2001,7 @@
     }
    ],
    "howItWorks": [
-    "Sylvan Kettlebell (CURRENT Dec rotation, Shop Tier 5): 'After (2) turns, get a spell: Give an ally Barrier and +5 DMG. (2 uses left!)'",
+    "Sylvan Kettlebell (Shop Tier 5): 'After (2) turns, get a spell: Give an ally Barrier and +5 DMG. (2 uses left!)'",
     "Put both spells on the carry that must survive the first hit (Peak Caedrel / Faelan Twinspell)."
    ],
    "timing": {
@@ -2014,7 +2014,7 @@
    "counters": [
     "Slow; weaker than most Tier 5 relics from your other two factions"
    ],
-   "notes": "In the Dec rotation. Take it only if your other dealers' Tier 5 relics are worse."
+   "notes": "Not in the January rotation (last December 2026). Take it only if your other dealers' Tier 5 relics are worse."
   },
   {
    "id": "relic-lifesprig-mass-replay",
@@ -2052,7 +2052,7 @@
    "counters": [
     "Hand overflow: a full hand destroys extra cards - cast it with the hand empty"
    ],
-   "notes": "NOT in the Dec rotation (rotations [] in relics.json); listed for when it returns."
+   "notes": "NOT in the January rotation (rotations [] in relics.json); listed for when it returns."
   },
   {
    "id": "relic-winged-blade",
@@ -2090,7 +2090,7 @@
    "counters": [
     "Random target"
    ],
-   "notes": "Rotated in May, July, Aug, Sep and Nov 2026 - not Dec."
+   "notes": "Rotated in May, July, Aug, Sep and Nov 2026 - not in January."
   },
   {
    "id": "relic-lifeforce-seeker",
@@ -2128,13 +2128,13 @@
    "counters": [
     "One use"
    ],
-   "notes": "June rotation only, not Dec."
+   "notes": "June rotation only, not in January."
   },
   {
    "id": "relic-moon-dew",
    "name": "Dewfall Upgrade",
    "category": "relic",
-   "rating": "B",
+   "rating": "A",
    "pieces": [
     {
      "type": "relic",
@@ -2153,8 +2153,8 @@
     }
    ],
    "howItWorks": [
-    "Moon Dew (EPIC): 'When you play a unit, reduce the cost of upgrading the Shop by 2 Coins. (4 uses left!)'",
-    "Willow/Weaver replays are free plays, so the 4 uses cost nothing."
+    "Moon Dew (EPIC, January rotation, Shop Tier 3): 'When you play a unit, reduce the cost of upgrading the Shop by 2 Coins. (4 uses left!)'",
+    "Willow/Weaver replays are free plays, so the 4 uses cost nothing. Recaller Lyrielle's returned Elf counts too."
    ],
    "timing": {
     "shopTier": 3,
@@ -2166,7 +2166,44 @@
    "counters": [
     "None"
    ],
-   "notes": "Not in a 2026 rotation per relics.json."
+   "notes": "In the January 2027 rotation (Relic_Seasonal_Jan), and it was in no 2026 rotation. Rated A here because Roni replays units for free, so the 4 uses can be spent in a turn or two, just before the Tier 4 upgrade. Save no uses for later: the discount matters most early."
+  },
+  {
+   "id": "relic-petal-crest-carry",
+   "name": "Petal Shot",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Petal Crest",
+     "id": "Relic_SK_2_5"
+    },
+    {
+     "type": "unit",
+     "name": "Faelan Twinspell"
+    },
+    {
+     "type": "unit",
+     "name": "Windstrike Grandmaster"
+    }
+   ],
+   "howItWorks": [
+    "Petal Crest (January rotation, Shop Tier 5): 'The first unit you buy each turn gains Ranged and +8/+4. If it already has Ranged, give it Barrier instead. (2 uses left!)'",
+    "Buy the attacker first each turn. A Ranged unit takes no damage back, and in Grandmaster's row it also gets Multistrike.",
+    "On Faelan Twinspell, lasting Ranged means its Combo roll of 'Ranged or Barrier' no longer has to cover Ranged."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Tier 5 upgrade and the next two turns you buy",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Put the bought attacker in the back row, next to Grandmaster.",
+   "payoff": "2 Ranged attackers with +8/+4 each.",
+   "counters": [
+    "Buying a filler first wastes a use"
+   ],
+   "notes": "In the January 2027 rotation (Relic_Seasonal_Jan). The older Petal Crest (Relic_S8_48) gives Barrier and +5/+5 instead."
   },
   {
    "id": "spell-rebounding-trinket",
@@ -2186,7 +2223,7 @@
     }
    ],
    "howItWorks": [
-    "Rebounding Trinket (Dec w1 rotation): 'Return an ally to your hand.'",
+    "Rebounding Trinket (last offered December 2026): 'Return an ally to your hand.'",
     "Return Unifying Swordmaster (all Combos again, +3/+3 per Combo) or Chaining Archivist (row +8/+8 per Elf played)."
    ],
    "timing": {
@@ -2224,8 +2261,8 @@
     }
    ],
    "howItWorks": [
-    "Spyglass (Dec w1): 'Get a unit of your shop tier.' At Tier 5 that is a free Tier 5 unit - playing it fires every Combo on the board, Faelan Twinspell included.",
-    "Arcane Contract (Dec w1): 'Get a unit of your most common faction.' A free Elf - one more Elf played for Weaver/Archivist counters."
+    "Spyglass (last offered December 2026): 'Get a unit of your shop tier.' At Tier 5 that is a free Tier 5 unit - playing it fires every Combo on the board, Faelan Twinspell included.",
+    "Arcane Contract (last offered December 2026): 'Get a unit of your most common faction.' A free Elf - one more Elf played for Weaver/Archivist counters."
    ],
    "timing": {
     "shopTier": 5,
@@ -2237,7 +2274,7 @@
    "counters": [
     "Rotates weekly"
    ],
-   "notes": "Both in Dec w1. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
+   "notes": "Not in the January 2027 week-1 pool (last offered December 2026). Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
   },
   {
    "id": "spell-jingle-sunlit",
@@ -2257,7 +2294,7 @@
     }
    ],
    "howItWorks": [
-    "Jingle-Go-Round (Dec w1): 'The first (1) unit you summon each combat gains DMG equal to your strongest unit.'",
+    "Jingle-Go-Round (last offered December 2026): 'The first (1) unit you summon each combat gains DMG equal to your strongest unit.'",
     "Sunlit Archer is summoned from hand in combat ('summon me when you have space'), so it is that first summon."
    ],
    "timing": {
@@ -2270,7 +2307,7 @@
    "counters": [
     "No space opens (no ally dies); summon-blockers"
    ],
-   "notes": "Dec w1. Only the first summon each combat gets it - Sunlit is usually the only summon Roni makes. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
+   "notes": "Not in the January 2027 week-1 pool (last offered December 2026). Only the first summon each combat gets it - Sunlit is usually the only summon Roni makes. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
   },
   {
    "id": "spell-unyielding-helmet",
@@ -2290,9 +2327,9 @@
     }
    ],
    "howItWorks": [
-    "Unyielding Helmet (Dec w1): 'Start Turn: Gain Coins equal to your Shop Tier.' The text has no use counter, so it reads as a lasting Start Turn income that grows as you upgrade (test that it persists after the first turn).",
-    "Hodler's Fallacy (Dec w1): 'Get (1) Coin. This increases each turn, up to a max of 5.' Hold it until it reads 5, then cash it on the Tier 4 or Tier 5 upgrade turn.",
-    "Roni turns coins into buys of NEW pieces (replays are already free), so extra coins go straight into Tier 5 Elves and Emerald Charm refreshes."
+    "Unyielding Helmet (last offered December 2026): 'Start Turn: Gain Coins equal to your Shop Tier.' The text has no use counter, so it reads as a lasting Start Turn income that grows as you upgrade (test that it persists after the first turn).",
+    "Hodler's Fallacy (last offered December 2026): 'Get (1) Coin. This increases each turn, up to a max of 5.' Hold it until it reads 5, then cash it on the Tier 4 or Tier 5 upgrade turn.",
+    "Roni turns coins into buys of NEW pieces (replays are already free), so extra coins go straight into Tier 5 Elves and refreshes."
    ],
    "timing": {
     "shopTier": 3,
@@ -2304,7 +2341,7 @@
    "counters": [
     "Rotates weekly; Hodler's Fallacy takes a hand slot while it grows"
    ],
-   "notes": "Both in Dec w1. Ranked above most Tier 5 relics for 'max profit'. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
+   "notes": "Not in the January 2027 week-1 pool (last offered December 2026). Ranked above most Tier 5 relics for 'max profit'. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
   },
   {
    "id": "spell-triggered-demise-rancorous",
@@ -2324,7 +2361,7 @@
     }
    ],
    "howItWorks": [
-    "Triggered Demise (Dec w1): 'Trigger an ally's Death ability.' The ally does not die, so it can fire again in combat.",
+    "Triggered Demise (January week 1): 'Trigger an ally's Death ability.' The ally does not die, so it can fire again in combat.",
     "Rancorous Swordmaster: 'Taunt. Death: Give Elves in the Shop +6/+6 this game.' Triggered in Recruit it buffs every later shop Elf, and it still dies first in combat (Taunt) for a second +6/+6.",
     "Alternative target: Windstrike Boon ('Play and Death: Give an ally and units in the Shop +3 HP this game')."
    ],
@@ -2338,7 +2375,7 @@
    "counters": [
     "Rotates weekly"
    ],
-   "notes": "Dec w1. Shop Buff plan only: Rancorous shares the Swordmaster slot with Unifying. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
+   "notes": "In the January 2027 week-1 pool. Shop Buff plan only: Rancorous shares the Swordmaster slot with Unifying. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
   },
   {
    "id": "spell-cool-boots-triumphant",
@@ -2369,9 +2406,9 @@
    "positioning": "On the Archivist.",
    "payoff": "Doubles Triumphant's per-combat gain.",
    "counters": [
-    "NOT in Dec w1 (last seen Nov w1-w2)"
+    "NOT in the January week-1 pool (last seen Nov w1-w2)"
    ],
-   "notes": "Watch for it in later December weeks. Rated A, not S, because it is out of rotation in Dec w1 and only doubles one Kickstart. Kickstart gains are combat-only, so the doubled gain is re-earned every combat, never banked. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
+   "notes": "Watch for it in later weeks. Rated A, not S, because it is out of rotation in January week 1 and only doubles one Kickstart. Kickstart gains are combat-only, so the doubled gain is re-earned every combat, never banked. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
   },
   {
    "id": "spell-frost-purse-sells",
@@ -2401,7 +2438,7 @@
     }
    ],
    "howItWorks": [
-    "Frost Purse (Dec w1): 'Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.'",
+    "Frost Purse (last offered December 2026): 'Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.'",
     "Roni has many Sell payoffs you want to sell anyway: Master/Selfless Tactician (stat dump), Blissful Soulseeker (returns an ally), Superman/Muscle-Up Caedrel (refresh with 3 Elves), Exuberant Willow, Primed/Parting Soulseeker.",
     "Cast it last, after the sells, on the turn you cash out several Sell units."
    ],
@@ -2415,7 +2452,7 @@
    "counters": [
     "Rotates weekly; counts this turn only"
    ],
-   "notes": "Dec w1. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
+   "notes": "Not in the January 2027 week-1 pool (last offered December 2026). Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
   },
   {
    "id": "spell-oaken-edge-safeguard",
@@ -2445,7 +2482,7 @@
     }
    ],
    "howItWorks": [
-    "Oaken Edge (Dec w1): 'Give Multistrike to a random ally.' Safeguard: 'Give Barrier to a random ally.' Cursed Heartstone: 'Give Revive to a random ally.'",
+    "Oaken Edge (last offered December 2026): 'Give Multistrike to a random ally.' Safeguard: 'Give Barrier to a random ally.' Cursed Heartstone: 'Give Revive to a random ally.'",
     "All random: cast them when your board is just the carry plus 1-2 units, or before you play the rest of the board, so the carry is the likely target."
    ],
    "timing": {
@@ -2458,7 +2495,7 @@
    "counters": [
     "Random target"
    ],
-   "notes": "Dec w1. Multistrike on a Ranged Faelan Twinspell is the best hit. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
+   "notes": "Not in the January 2027 week-1 pool (last offered December 2026). Multistrike on a Ranged Faelan Twinspell is the best hit. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
   },
   {
    "id": "spell-evergleam-echo",
@@ -2494,9 +2531,9 @@
    "positioning": "On Echo Weaver.",
    "payoff": "2 extra Recalls each turn = 2 extra replays (Unifying, Chaining, a Tier 5 Elf) - if you have hand space.",
    "counters": [
-    "Not in Dec w1 (rotations [] in spells.json); hand space"
+    "Not in January week 1 (last offered December week 4); hand space"
    ],
-   "notes": "List it for when it appears. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
+   "notes": "Watch for it to return. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
   },
   {
    "id": "spell-forceful-replay",
@@ -2531,7 +2568,7 @@
    "positioning": "None.",
    "payoff": "One extra Play payoff without using hand space.",
    "counters": [
-    "Not in Dec w1 (seen Apr, May, Aug w1)"
+    "Not in January week 1 (seen Apr, May, Aug w1)"
    ],
    "notes": "Because the unit is not played, it does not count as an Elf played or fire Combo-on-play. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
   },
@@ -2639,7 +2676,7 @@
    "counters": [
     "Holding a weak 2/2 for several turns"
    ],
-   "notes": "Golden: '2 different Tier (1) Elves'. Pairs with Verdant Hand (+2/+2 on the Elf you get) and, in Clan War prep runs / Gauntlet only, the dealer spell Frost Purse (+1 coin)."
+   "notes": "Golden: '2 different Tier (1) Elves'. Pairs with Verdant Hand (+2/+2 on the Elf you get; last offered Dec 2026) and, in Clan War prep runs / Gauntlet only, the dealer spell Frost Purse (+1 coin)."
   },
   {
    "id": "econ-verdant-scout",
@@ -2769,7 +2806,7 @@
    ],
    "howItWorks": [
     "Roni's engines key off Tier: a Combo unit only fires on plays of at least its Tier, and Unifying (Tier 4) and every scaling payoff (Tier 5) come late.",
-    "Aemon Mysticheart ('Shop upgrades cost 1 less. Start Turn: Upgrade the Shop instantly if its upgrade cost is less than your unit count') and Moon Dew ('When you play a unit, reduce the cost of upgrading the Shop by 2 Coins') turn free replays into cheaper upgrades.",
+    "Aemon Mysticheart ('Shop upgrades cost 1 less. Start Turn: Upgrade the Shop instantly if its upgrade cost is less than your unit count') and Moon Dew (January's Tier 3 relic: 'When you play a unit, reduce the cost of upgrading the Shop by 2 Coins') turn free replays into cheaper upgrades.",
     "Spend turns 1-3 on Tier 1-2 tempo (Windstrike Grandmaster, Deer, Willow), then push upgrades whenever the board can draw the round."
    ],
    "timing": {
@@ -2836,7 +2873,7 @@
    ],
    "howItWorks": [
     "Golden Unifying Swordmaster: 'Play: Trigger your units' Combo abilities and give your units +6/+6 for each Combo triggered.'",
-    "Sylvan Binding (Tier 3 pick) copies 'the next unit you buy' - to use it on Unifying you must buy nothing between taking it and seeing Unifying at Tier 4. Usually it is better spent on Glorious Enchanter / Master Tactician, and Unifying is gold'ed by plain pool luck."
+    "Sylvan Binding (Tier 3 relic, last offered December 2026, not in January) copies 'the next unit you buy' - to use it on Unifying you must buy nothing between taking it and seeing Unifying at Tier 4. Usually it is better spent on Glorious Enchanter / Master Tactician, and Unifying is gold'ed by plain pool luck."
    ],
    "timing": {
     "shopTier": 4,
@@ -3077,7 +3114,7 @@
    ],
    "howItWorks": [
     "Prodigal Son (Jingle Jack, Tier 2): 'Play: Transform a unit into another of the same faction from 1 Tier higher and return it to your hand.'",
-    "Turn a spent Deer into a Tier 2 Elf, or a Tier 4 Elf into a Tier 5 one; it lands in hand (Verdant Hand +2/+2) and the replay is a higher-Tier Combo trigger."
+    "Turn a spent Deer into a Tier 2 Elf, or a Tier 4 Elf into a Tier 5 one; it lands in hand (+2/+2 in months Verdant Hand is offered) and the replay is a higher-Tier Combo trigger."
    ],
    "timing": {
     "shopTier": 2,
@@ -3252,7 +3289,7 @@
    "howItWorks": [
     "Blooming Melody (Tier 4): 'Start Turn: Return an ally Elf to your hand and give it +6/+6.'",
     "Sunlit Archer (Tier 3): 'While in your hand at the start of combat, summon me when you have space and gain +5 DMG permanently.' Leave it in hand after Melody returns it - do not replay it.",
-    "With a full board the Archer arrives when the first ally dies and keeps +5 DMG permanently; Verdant Hand (Dec) adds +2/+2 each time it is added to your hand (if return counts as 'added')."
+    "With a full board the Archer arrives when the first ally dies and keeps +5 DMG permanently; in months it is offered (last Dec 2026), Verdant Hand adds +2/+2 each time it is added to your hand (if return counts as 'added')."
    ],
    "timing": {
     "shopTier": 4,
@@ -3320,7 +3357,7 @@
     }
    ],
    "howItWorks": [
-    "Yule Express (Dec w1): 'Fill your hand with a random assortment of your most common faction's Spells (Brews, Treasures, Focus Spells, or Augments), or Coin Spells.' Elves have none of the four listed spell families, so for a Roni board the wording leaves Coin Spells.",
+    "Yule Express (last offered December 2026): 'Fill your hand with a random assortment of your most common faction's Spells (Brews, Treasures, Focus Spells, or Augments), or Coin Spells.' Elves have none of the four listed spell families, so for a Roni board the wording leaves Coin Spells.",
     "Roni's hand is busy with Start Turn returns: replay Willow / Weavers / Archmage Caedrel first, THEN cast Yule Express so the empty hand fills with coin."
    ],
    "timing": {
@@ -3334,7 +3371,7 @@
     "Rotates weekly",
     "Unused Coin Spells block the hand slots your replays need next Start Turn"
    ],
-   "notes": "Dec w1. If your most common faction is a partner dealer that has Brews/Treasures/Focus Spells/Augments, you get those instead. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
+   "notes": "Not in the January 2027 week-1 pool (last offered December 2026). If your most common faction is a partner dealer that has Brews/Treasures/Focus Spells/Augments, you get those instead. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
   },
   {
    "id": "spell-conquest-hammer-volley",
@@ -3359,7 +3396,7 @@
     }
    ],
    "howItWorks": [
-    "Conquest Hammer (Dec w1): 'Give your units +2/+2 for each combat you won this game.' Cast in Recruit, so the gain is permanent.",
+    "Conquest Hammer (last offered December 2026): 'Give your units +2/+2 for each combat you won this game.' Cast in Recruit, so the gain is permanent.",
     "Windstrike Grandmaster's Tier 2 Multistrike row is Roni's best way to win early rounds - every win adds +2/+2 to the Hammer.",
     "Symbiotic Caedrel ('When a different ally gains stats, give me +3/+3') turns the group buff into +3/+3 per other ally on top."
    ],
@@ -3374,7 +3411,7 @@
     "Rotates weekly",
     "Lost early rounds shrink it"
    ],
-   "notes": "Dec w1. Holding it costs a hand slot - Roni's tightest resource. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
+   "notes": "Not in the January 2027 week-1 pool (last offered December 2026). Holding it costs a hand slot - Roni's tightest resource. Dealer spell: drawn only in Clan War prep runs and Gauntlet (official: 'You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total'), never in standard runs."
   },
   {
    "id": "neutral-death-metal-warhorse",
@@ -3453,9 +3490,9 @@
   "summary": "Roni earns most of its value from FREE PLAYS rather than coins: units that return to hand every Start Turn (Willows, Spell/Resplendant/Fortifying Weaver, Archmage Caedrel) and returners (Recaller Lyrielle, Echo Weaver Recalls, Blissful Soulseeker) replay for 0 coins, and each replay is a Play, a Combo trigger and an 'Elf played'. Spend coins on new pieces and upgrades; spend replays on payoffs.",
   "loop": [
    "Turn 1-2 (Tier 1): buy a Deer (Combo starter) and Wistful Willow or a Scout; Exuberant Willow if you want a later free Elf.",
-   "Turn 2-4 (Tier 2): Windstrike Grandmaster for tempo; Recaller Lyrielle with a Scout on its left = free refresh/discount every turn; take Verdant Hand at the Tier 2 upgrade.",
-   "Turn 4-6 (Tier 3): Glorious Enchanter / Master Tactician grow on every Tier 3+ play; take Sylvan Binding and spend it on the next key buy.",
-   "Tier 4: Unifying Swordmaster, then move it to the left of Recaller Lyrielle; take Emerald Charm and spend both refreshes on finding Tier 5 Elves.",
+   "Turn 2-4 (Tier 2): Windstrike Grandmaster for tempo; Recaller Lyrielle with a Scout on its left = free refresh/discount every turn; take Sacred Incense (Kickstart Barrier on your strongest unit, 3 uses) at the Tier 2 upgrade.",
+   "Turn 4-6 (Tier 3): Glorious Enchanter / Master Tactician grow on every Tier 3+ play; take Moon Dew and let free replays (Willow, Lyrielle's target) cut up to 8 Coins off the next upgrades.",
+   "Tier 4: Unifying Swordmaster, then move it to the left of Recaller Lyrielle; take Verdant Oracle (+3/+3 to your units and a Barrier) and push on to Tier 5 with any Moon Dew discount left.",
    "Tier 5: free Tier 5 plays every turn (Spell/Echo Weaver, Archmage Caedrel); sell Tacticians / Superman Caedrel on cash-out turns (in Clan War prep runs / Gauntlet, the dealer spell Frost Purse doubles those coins)."
   ],
   "bestCoinCards": [
@@ -3476,8 +3513,8 @@
    "Refresh = 1 coin; Forlorn Scout and Sylvan Scout refresh for free on Play, Superman/Muscle-Up Caedrel on Sell - put the Scout to the left of Recaller Lyrielle to get it every turn.",
    "Freeze after a big shop-buff turn (Flowing Everglow, Flexing Archivist): 'this turn' / 'until next turn' buffs are lost if the units leave.",
    "With Commander Lucius, count free refreshes toward the 5 before you spend coins on rolls.",
-   "Emerald Charm's 2 uses fire on your next refreshes - keep coins to buy the Tier 5 Elves it shows.",
-   "In Clan War prep runs / Gauntlet only (dealer spells are not drawn in standard runs), the Dec week-1 coin spells Unyielding Helmet ('Start Turn: Gain Coins equal to your Shop Tier'), Hodler's Fallacy ('Get (1) Coin. This increases each turn, up to a max of 5'), Frost Purse (+1 Coin per unit sold, +2 per unit sacrificed, up to 12) and Yule Express (fills your hand with Coin Spells on an Elf board) add income."
+   "In months Emerald Charm is offered (last December 2026), its 2 uses fire on your next refreshes - keep coins to buy the Tier 5 Elves it shows.",
+   "In Clan War prep runs / Gauntlet only (dealer spells are not drawn in standard runs), the coin spells last offered in December 2026 (not in the January week-1 pool), Unyielding Helmet ('Start Turn: Gain Coins equal to your Shop Tier'), Hodler's Fallacy ('Get (1) Coin. This increases each turn, up to a max of 5'), Frost Purse (+1 Coin per unit sold, +2 per unit sacrificed, up to 12) and Yule Express (fills your hand with Coin Spells on an Elf board) add income."
   ],
   "upgradeTiming": "Stay on Tier 2 only as long as Windstrike Grandmaster carries the board (about turns 2-4), then upgrade steadily: Tier 4 (Unifying) is when the engine starts and Tier 5 (free Tier 5 plays, Archivists, Faelan) is when it scales. Upgrade on turns your board can still draw; Group Stage losses cost only points, Final Stage losses cost Hearts. Aemon Mysticheart and Moon Dew make free replays pay for upgrades."
  },
@@ -3522,8 +3559,8 @@
  "gamePlans": [
   {
    "name": "Recall Chain (Combo / Triumphant)",
-   "opener": "Tier 1-2: Parched Deer (every play fires its Combo, banked by Triumphant later), Wistful Willow, Forlorn Scout to the left of Recaller Lyrielle for a free refresh every turn; Windstrike Grandmaster for tempo. Take Verdant Hand at Tier 2.",
-   "midgame": "Tier 3: Glorious Enchanter + Master Tactician (they grow on every Tier 3+ play); Sylvan Binding on the first of them. Tier 4: Unifying Swordmaster goes to the left of Recaller Lyrielle (replayed every turn); Emerald Charm to find Faelan Twinspell / Triumphant Archivist / Echo Weaver.",
+   "opener": "Tier 1-2: Parched Deer (every play fires its Combo, banked by Triumphant later), Wistful Willow, Forlorn Scout to the left of Recaller Lyrielle for a free refresh every turn; Windstrike Grandmaster for tempo. Take Sacred Incense at Tier 2.",
+   "midgame": "Tier 3: Glorious Enchanter + Master Tactician (they grow on every Tier 3+ play); Moon Dew here, so every replay cuts the Tier 4 upgrade. Tier 4: Unifying Swordmaster goes to the left of Recaller Lyrielle (replayed every turn); then reach Tier 5 for Faelan Twinspell / Triumphant Archivist / Echo Weaver.",
    "endgame": "Board: Unifying Swordmaster, Recaller Lyrielle, Glorious Enchanter (front); Faelan Twinspell, Triumphant Archivist, Echo Weaver (back). Each turn: replay Unifying (all Combos), Recall Echo Weaver and replay it (Tier 5 play, all Combos again), then buys. Lord Astral gives Triumphant Ranged. Sell Master Tactician into Faelan when you need the slot.",
    "keyPieces": [
     "Unifying Swordmaster",
@@ -3542,10 +3579,10 @@
     "Gravemist Lana"
    ],
    "relics": [
-    "Verdant Hand#Relic_SK_2_3",
-    "Sylvan Binding",
-    "Emerald Charm",
-    "Sylvan Kettlebell"
+    "Sacred Incense",
+    "Moon Dew",
+    "Verdant Oracle#Relic_SK_2_6",
+    "Petal Crest#Relic_SK_2_5"
    ],
    "loadout": [
     {
@@ -3672,7 +3709,7 @@
   },
   {
    "name": "Evergreen Replay (Elves played)",
-   "opener": "Wistful Willow + Parched Deer turn 1; Recaller Lyrielle with Willow or a Scout on its left; Windstrike Grandmaster. Verdant Hand at Tier 2 - every return is +2/+2.",
+   "opener": "Wistful Willow + Parched Deer turn 1; Recaller Lyrielle with Willow or a Scout on its left; Windstrike Grandmaster. Sacred Incense at Tier 2, Moon Dew at Tier 3 - every replay then cuts an upgrade.",
    "midgame": "Tier 3-4: Glorious Enchanter, Stoic Aeris (+2/+1 to units per Elf played), Everglow Radiant (Faekin Ambassador = extra Elf play). Count Elf plays every turn: replays first, buys next.",
    "endgame": "Board: Chaining Archivist left of Recaller Lyrielle + one big body in that row; Resplendant Weaver, Archmage Caedrel, Stoic Aeris in the other row. Each turn: replay Willow, Weaver, Caedrel and buys, Chaining Archivist LAST. Gravemist Lana's ability becomes nearly free from the replays.",
    "keyPieces": [
@@ -3691,10 +3728,10 @@
     "Lord Astral de Eion"
    ],
    "relics": [
-    "Verdant Hand#Relic_SK_2_3",
-    "Sylvan Binding",
-    "Emerald Charm",
-    "Sylvan Kettlebell"
+    "Sacred Incense",
+    "Moon Dew",
+    "Verdant Oracle#Relic_SK_2_6",
+    "Petal Crest#Relic_SK_2_5"
    ],
    "loadout": [
     {
@@ -3822,7 +3859,7 @@
    "name": "Evergreen Market (Shop Buff)",
    "opener": "Parched Deer and Sylvan Scout; Aerobic Soulseeker ('End Turn: Give me and units in the Shop +2/+1 this game') from Tier 2; Exuberant Willow for a later free Elf.",
    "midgame": "Master Enchanter (Tier 3) and Melody the Scion / Flowing Everglow (Tier 4): fire their Combos, freeze, buy the buffed Elves next turn. Unifying Swordmaster to the left of Recaller Lyrielle fires every shop-buff Combo at once.",
-   "endgame": "Flexing Archivist (+6/+4 to shop Elves per Combo, this game) and Superman Caedrel: grow Caedrel, sell it for 3 Ranged shop Elves carrying all buffs plus half its stats, and buy them. Emerald Charm finds the Tier 5 Elves.",
+   "endgame": "Flexing Archivist (+6/+4 to shop Elves per Combo, this game) and Superman Caedrel: grow Caedrel, sell it for 3 Ranged shop Elves carrying all buffs plus half its stats, and buy them. Petal Crest (Jan T5) adds Ranged and +8/+4 to your first buy each turn, or Barrier if Caedrel already made it Ranged.",
    "keyPieces": [
     "Flexing Archivist",
     "Melody the Scion",
@@ -3840,10 +3877,10 @@
     "Sylvia"
    ],
    "relics": [
-    "Verdant Hand#Relic_SK_2_3",
-    "Sylvan Binding",
-    "Emerald Charm",
-    "Sylvan Kettlebell"
+    "Sacred Incense",
+    "Moon Dew",
+    "Verdant Oracle#Relic_SK_2_6",
+    "Petal Crest#Relic_SK_2_5"
    ],
    "loadout": [
     {
@@ -3988,10 +4025,10 @@
     "Elyssa"
    ],
    "relics": [
-    "Verdant Hand#Relic_SK_2_3",
-    "Sylvan Binding",
-    "Emerald Charm",
-    "Sylvan Kettlebell"
+    "Sacred Incense",
+    "Moon Dew",
+    "Verdant Oracle#Relic_SK_2_6",
+    "Petal Crest#Relic_SK_2_5"
    ],
    "loadout": [
     {

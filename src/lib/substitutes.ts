@@ -63,6 +63,7 @@ const JOBS: [label: string, re: RegExp][] = [
   ['summons bodies', /\bsummons? (a|an|\d|it|its|the|from)/i],
   ['captures units', /\bcapture\b/i],
   ['holds the front with Taunt', /(^|\. ?)taunt\b/i],
+  ['pays off broken Barriers', /barrier(s)? (breaks?|broken)/i],
   ['gives Barrier', /(give|gain)[^.]*barrier/i],
   ['soaks a hit with Barrier', /(^|\. ?)barrier\./i],
   ['gives or has Multistrike', /multistrike/i],

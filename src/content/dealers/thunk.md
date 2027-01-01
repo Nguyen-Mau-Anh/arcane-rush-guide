@@ -6,7 +6,7 @@ order: 1
 
 [[dealer:thunk]] is the Orc dealer (shopkeeper SK_1). Like every faction dealer, he has 20 unit slots: 3 at Tier 1, 4 each at Tiers 2–4 and 5 at Tier 5. Each slot holds 5–8 card versions, and you equip one version per slot. There are 117 collectible Orc cards and 38 Thunk heroes.
 
-> **How to read this page.** Stats, tiers, rarities and relic text come from the official wiki data. Card effect text comes from the community planner at arcanerushed.app, last synced to app 2.11.10 on 2026-10-01, so a later balance patch may have changed some numbers. "Community tier" means the planner's card or hero grade. It is opinion, not official.
+> **How to read this page.** Stats, tiers, rarities and relic text come from the official wiki data. Card effect text comes from the community planner at arcanerushed.app, last refreshed on 2027-01-01 (Season 10), so a later balance patch may change some numbers. "Community tier" means the planner's card or hero grade, mostly voted before Season 10. It is opinion, not official.
 
 ## Identity & how this faction wins
 
@@ -61,7 +61,7 @@ Stats are the base DMG/HP of the slot. Every version in a slot shares them, and 
 | Slot | Unit (pick) | Stats | Why it matters |
 |---|---|---|---|
 | Uruk | [[unit:Uruk Captain]] (alts: [[unit:Uruk Tosser]], [[unit:Unshakable Uruk]]) | 6/3 | Taunt. "Kickstart: give Orc allies in my row Multistrike and Rage." Golden, it gives them to *all* Orc allies. This is the core of the Rage line. Community tier S. |
-| Axer | [[unit:Chopping Axer]] (alts: [[unit:Raging Axer]], [[unit:Post-Pounded Axer]]) | 1/7 | Overwhelm attackers. Chopping Axer passes a keyword on permanently. Raging Axer gains +6 DMG permanently per attack, which makes it a self-scaling closer. |
+| Axer | [[unit:Chopping Axer]] (alts: [[unit:Raging Axer]], [[unit:Post-Pounded Axer]]) | 1/7 | Overwhelm attackers. Chopping Axer passes a keyword on permanently. Raging Axer gains +6 DMG permanently per attack, which makes it a self-scaling closer. Post-Pounded gives its keywords to the next 3 Orcs you summon in combat (6 golden), for the summon line. |
 | Doomcaller | [[unit:Duty-Calls Doomcaller]] (alt: [[unit:Merciless Doomcaller]]) | 5/2 | Duty-Calls: "Attack: give your Orcs +3/+3 permanently and trigger an ally's Slay." Merciless is the summon-line pick (Death: summon an Orc with Rage and half its stats). Both are community tier A. |
 | Soothsayer | [[unit:Costume-Winner Soothsayer]] (alts: [[unit:Ghost-Bride Soothsayer]], [[unit:Dancing Soothsayer]]) | 4/4 | Costume-Winner makes **all** Attack and Slay abilities trigger twice (3 uses). Ghost-Bride does the same for the ally in front of it only. Dancing Soothsayer is a key card in the community Summon line. |
 
@@ -72,16 +72,16 @@ Stats are the base DMG/HP of the slot. Every version in a slot shares them, and 
 | Redfang | [[unit:Redfang Rager]] (alt: [[unit:Last-Stand Redfang]]) | 4/8 | Taunt. "Kickstart: give your Orcs +4/+4 permanently and give Orc allies in my row Rage." Permanent stats every combat. Community tier S. Last-Stand Redfang buffs *all* allies and copies a Death ability for the summon line. |
 | Double Trouble | [[unit:Frolicking Double Trouble]] (alts: [[unit:Flexing Double Trouble]], [[unit:Escaping Double Trouble]]) | 3/7 | Frolicking has Multistrike and "Attack: give your Orcs +4/+2 permanently", so the buff fires twice every time it attacks. Community tier S. |
 | Grimsnout | [[unit:Grimsnout Packleader]] (alts: [[unit:Grimsnout Revenger]], [[unit:Doubling Grimsnout]], [[unit:Trophy-Toasting Grimsnout]]) | 7/5 | Packleader: "End Turn: your Orcs gain +2/+2 for each Orc on the board". A full Orc board makes it huge. Doubling Grimsnout doubles the stats of the Orc in front of it at Kickstart. |
-| Orclops | [[unit:Chillin' Orclops]] | 6/6 | "Kickstart: give Orc allies +5/+3 permanently for each Attack or Slay ability triggered last turn." It pays you for the previous fight's swings. Community tier A. |
+| Orclops | [[unit:Chillin' Orclops]] | 6/6 | "Kickstart: give Orc allies +5/+3 permanently for each Attack or Slay ability triggered last turn." It pays you for the previous fight's swings. Community tier A. [[unit:Siphoning Orclops]] is the burst alternative: "Attack: gain the stats of the strongest ally" (3 uses), DMG and HP, for that combat only. |
 
 ### Tier 5
 
 | Slot | Unit (pick) | Stats | Why it matters |
 |---|---|---|---|
 | Tul'Rag | [[unit:Tyrranical Tul'Rag]] **or** [[unit:Taskmaster Tul'Rag]] | 7/9 | These two share a slot, so you can't run both. Tyrranical: "When an Orc attacks, give all allies +12/+4" (combat only; community tier S). Taskmaster: "End Turn: give your Orcs +7/+4 for each attack your units made last combat" (permanent; key card in both community lines). |
-| Kaz | [[unit:The Definitive Kaz]] (alt: [[unit:Two-Time Kaz]]) | 12/5 | Definitive Kaz doubles its own DMG at End Turn and passes its DMG to an Orc when it dies. Two-Time Kaz has Multistrike and doubles its DMG on each attack, which makes it the classic Rage-line carry. |
+| Kaz | [[unit:The Definitive Kaz]] (alt: [[unit:Two-Time Kaz]]) | 12/5 | Definitive Kaz doubles its own DMG and HP at End Turn (until next turn) and passes its DMG to an Orc when it dies. The doubled HP makes it much harder to kill than the other Kaz versions. Community tier S. Two-Time Kaz has Multistrike and doubles its DMG on each attack, which makes it the classic Rage-line carry. |
 | Warchief | [[unit:Implacable Warchief]] (alt: [[unit:Vindictive Warchief]]) | 9/4 | Implacable: "When an Orc ally dies, summon a random Orc with my DMG that attacks immediately" (3 uses). Strong in both lines. Community tier S. |
-| Twinfang | [[unit:Studs-Up Twinfang]] (alts: [[unit:Twinfang Alpha]], [[unit:Twinfang Avengers]]) | 11/7 | Avenge payoffs. Studs-Up summons a Drakosh that attacks immediately (Avenge(4) and Death). Alpha doubles its DMG after 5 allies die. |
+| Twinfang | [[unit:Studs-Up Twinfang]] (alts: [[unit:Twinfang Alpha]], [[unit:Twinfang Avengers]], [[unit:Twinfang Vanguard]]) | 11/7 | Avenge payoffs. Studs-Up summons a Drakosh that attacks immediately (Avenge(4) and Death). Alpha doubles its DMG after 5 allies die. Vanguard makes your strongest Orc attack after every 2 ally deaths, so it suits a Kaz board with Clubbers to lose. |
 | Drakosh | [[unit:Surging Drakosh]] (alts: [[unit:Drakosh the Conduit]], [[unit:Drenchlord Drakosh]]) | 8/10 | Surging splits its DMG across enemies on Attack, which also strips Barriers. Conduit feeds half its DMG to each Raging Orc that attacks. |
 
 ## Engines & build lines
@@ -145,31 +145,34 @@ Notes:
 
 ## Relics worth taking
 
-Relic purchase and upgrade progression was removed in the Overhaul, and relics now rotate (official Overhaul FAQ). In the official wiki data each faction dealer offers 4 relics per monthly rotation, all at EPIC level, and you pick a relic of the new tier each time you upgrade the shop (official Beginner Guide). **Thunk's December 2026 rotation:**
+Relic purchase and upgrade progression was removed in the Overhaul, and relics now rotate (official Overhaul FAQ). In the official wiki data each faction dealer offers 4 relics per monthly rotation, all at EPIC level, and you pick a relic of the new tier each time you upgrade the shop (official Beginner Guide). **Thunk's January 2027 rotation (Season 10, 1 January to 1 February):**
 
 | Shop tier | Relic | Effect (official) | Verdict |
 |---|---|---|---|
-| 2 | [[relic:Raider's Lunchbox]] | After you lose 1 combat, discover a Tier 3 unit (1 use). | A Group Stage cushion: the loss you were going to take buys you an early Tier 3 discover, which may offer an Uruk or Axer. |
-| 3 | [[relic:Trophy Necklace]] | After you buy 1 unit, get 4 Coins (1 use). | Pure economy, and the only economy relic in this rotation. Community player Vyper's tips favour economy relics whenever the match allows. |
-| 4 | [[relic:Ring of Power]] | Start Turn: if total team DMG is above 100, discover a Golden unit (1 use). | Thunk reaches 100 total DMG easily by mid-game, so this is usually a free Golden. |
-| 5 | [[relic:Breathstealer#Relic_71]] (Relic_71) | Give your units +12/+6. Give Overwhelm to your strongest Orc. | An immediate board buff plus Overwhelm on the carry. Strong at T5. |
+| 2 | [[relic:Warforged Pauldrons]] | Give an ally +3/+3 and get 2 Coin Spells. If you won the last combat, get 4 Coin Spells instead. | Economy plus a small buff. Upgrade right after a win to get the 4 Coin Spells. They take hand space, so cast them straight away. |
+| 3 | [[relic:Warrior’s Mantle]] | Get a Tier 3 Orc and give it +6 DMG. | A free body at once. The Orc is random, but all four Tier 3 slots matter to Thunk and one of them is Uruk. |
+| 4 | [[relic:Skullsplitter]] | After you win 1 combat, get a Tier 5 Orc (1 use). | The best of the four in our view: one win puts a Tier 5 Orc in your hand while you are still on Tier 4. |
+| 5 | [[relic:Shamanic Potion]] | After 3 turns, get a spell: choose an ally, it gains the DMG of your strongest different ally (1 use). | Slow, but it builds a second carry. Put it on an Orc with Multistrike or Overwhelm. It adds DMG only, no HP. |
+
+Compared with December, this set gives cards and coins and no board-wide buff, so Overwhelm now has to come from the Axers, Overwhelming Kaz, Twinfang Alpha (after 5 ally deaths) or [[hero:Khurn Poison-Blade]].
 
 Other Thunk relics have appeared in earlier rotations and may return:
 
+- December 2026: [[relic:Raider's Lunchbox]] (T2: discover a Tier 3 unit after a loss), [[relic:Trophy Necklace]] (T3: 4 Coins after your next buy), [[relic:Ring of Power]] (T4: discover a Golden unit once total team DMG is above 100) and [[relic:Breathstealer#Relic_71]] (T5: +12/+6 to your units and Overwhelm on your strongest Orc).
 - [[relic:Battle Shield]] (T2: Multistrike and +2/+2 to an ally when you upgrade).
 - [[relic:Blazed Helm]] (T5: Kickstart Rage on your front-left unit).
 - [[relic:Brutal Charm]] (T3: +12/+12 after 4 kills).
 - [[relic:Ornate Spearhead]] (T4: after you buy 3 units, discover a T5 unit of your most common faction).
 - [[relic:Savage Jersey]], the signature relic (T5: Kickstart gives your back-right unit a random ally's Death ability).
 
-Two different Thunk relics are named "Breathstealer": the T5 board buff above and a T4 signature relic (Relic_SK_1_2) that gives a spell granting Overwhelm.
+Two different Thunk relics are named "Breathstealer": the December T5 board buff above and a T4 signature relic (Relic_SK_1_2) that gives a spell granting Overwhelm.
 
 ## Spells
 
 Thunk has no dealer-specific spell list.
 
 - **Dealer Spells** come from one global pool of 18 that changes each season (weekly from June 2026). They are used in Clan War and Gauntlet (official keyword entry). In Clan War Prep Runs you get one spell draw every other turn.
-- All 167 dealer spells have effect text on our [Spells](/spells) page, transcribed from the official card art (card-art transcription).
+- All 173 dealer spells have effect text on our [Spells](/spells) page, transcribed from the official card art (card-art transcription).
 - In a normal run, Thunk's in-run spells come from relics, such as Breathstealer's Overwhelm spell or [[relic:Apex Cleaver]]'s "+12/+8 and Rage if it's an Orc" spell when they rotate in.
 - Neutral keyword sources can patch Thunk's gaps: [[unit:Doubletime Battle Caster]] makes a Taunt keyword spell, and [[unit:Aegis Battle Caster]] gives a unit a random keyword. For Barrier specifically, look to the neutrals listed under Pairing.
 
@@ -210,7 +213,7 @@ The board is two rows of three. Slots 1–3 are the front row and 4–6 the back
 
 What that means for Thunk:
 
-- **Group Stage:** you can afford greed, such as an early upgrade or an economy relic. [[relic:Raider's Lunchbox]] even rewards a loss.
+- **Group Stage:** you can afford greed, such as an early upgrade. Note that this month's T2 and T4 relics pay for wins, not losses: [[relic:Warforged Pauldrons]] doubles its Coin Spells and [[relic:Skullsplitter]] needs one won combat.
 - **Final Stage:** a draw is as good as a win. A Thunk board that trades everything at once (Rage carry plus Warchief summons) can turn a lost fight into a draw, so keep [[hero:Old Zirguk]]-style insurance and a second carry.
 
 ## Pairing & Jingle Jack runs

@@ -24,7 +24,7 @@ Undead treat their own deaths as a resource. Four mechanics stack:
 - Take On The Moon rated Mortimer "unplayable" in August 2026.
 - Vyper's balance video on 2026-10-16 is titled "Undead Are Back". That came after the Zombie package arrived.
 - An App Store reviewer (29 Oct 2026) and Play Store reviewers named Undead, and Zombie lineups in particular, as the faction to beat.
-- A balance update on 2026-11-30 changed Undead. The individual changes have not been collected, and our effect text predates the update (community data synced 2026-10-01), so every Undead card page on this site carries a "Check in game" note. This is a separate, later change from the October "Undead Are Back" video.
+- A balance update on 2026-11-30 changed Undead. The individual changes have not been collected, and most of our effect text may predate the update (community data labelled 2026-10-01, pulled again on 2027-01-01), so every Undead card page on this site carries a "Check in game" note. This is a separate, later change from the October "Undead Are Back" video.
 
 ## Core keywords
 
@@ -143,7 +143,7 @@ These are arcanerushed.app's five Mortimer play styles, merged into four. Slot c
   - [[unit:Soul Reap Seti]] to double the stats of Cursed summons
   - [[unit:Masquerading Spiders]]
   - [[unit:Bloodlust Mary]]
-  - The [[relic:Midnight Snack]] relic (see Relics)
+  - The [[relic:Jinxed Juju#Relic_SK_16_5]] relic in January, [[relic:Midnight Snack]] in months that offer it (see Relics)
 - **Why it works (my analysis):** Infesting Spider Mama tries to summon 8 Spiders, far more than the board can hold. Read literally, Spider Queen Syphi's "summon a unit while your board is full" text then fires many times in one death. Test the exact count in game.
 - ⚠ Spider Queen Syphi and Zombie Shelob Syphi share a slot. Doyenne Ghoulish also fits this line but takes Madame Ghoulish's slot.
 
@@ -202,31 +202,39 @@ Exactly 5 heroes must be equipped per dealer, and a run only offers heroes from 
 
 ## Relics worth taking
 
-Relics rotate with each monthly season (official FAQ: seasonal rotation). In December 2026 Mortimer offers 4 relics, all at EPIC level. Each time you upgrade your shop to a new tier you may pick an equipped relic of that tier (official beginner guide).
+Relics rotate with each monthly season (official FAQ: seasonal rotation). In January 2027 Mortimer offers 4 relics, all at EPIC level. Each time you upgrade your shop to a new tier you may pick an equipped relic of that tier (official beginner guide).
 
-**Current rotation (December 2026):**
+**Current rotation (January 2027, 1 January to 1 February):**
 
 | Shop tier | Relic | Official text | Take it when |
 |---|---|---|---|
-| 2 | [[relic:Metal Spikewheel]] | After you spend (18) Coins, Discover a unit of your Tier (2 uses). | A neutral tempo pick. Take it unless another active dealer offers better. |
-| 3 | [[relic:Revival Scroll]] | After (3) allies die, get a spell: give an ally Revive (1 use). | Almost always. You hit 3 deaths in the first combat, and the Revive goes on Madame Ghoulish or an Infesting Spider Mama. |
-| 4 | [[relic:Voidbound Blade]] | Kickstart: Trigger the Death ability of a random ally. (Epic level, the one offered in December) | The best Mortimer relic: a free Death trigger every combat. It is best with few Death units, so the random pick lands on your best one. |
-| 5 | [[relic:Midnight Snack]] | Avenge(6): summon a copy of a random unit you summoned this combat (1 use). | Overflow and Zombie lines. A copy of a summon that was buffed on arrival (for example by Deathly Invoker) is the best case (my analysis). |
+| 2 | [[relic:Witch Broom]] | When you upgrade the Shop, the first unit you buy is free and you get 1 Coin Spell. | Almost always. Taken at Tier 2, it can pay on the upgrades to Tiers 3, 4 and 5 (the text has no use limit). |
+| 3 | [[relic:Rejuvenate Elixir#Relic_S8_4]] | Give 2 random allies Revive and +3/+3. | Good on a small board of Death units, where the random picks can't miss. Two Revives, but you don't choose the targets. |
+| 4 | [[relic:Soul Gem#Relic_SK_16_6]] | Start Turn: get a plain copy of the last ally that died last combat (2 uses). | Two free cards. With token boards the last death is often a token, so it is better in lines with few summons. |
+| 5 | [[relic:Jinxed Juju#Relic_SK_16_5]] | Give the first two units you summon in combat +12/+12 and Taunt. | Any line with Kickstart summons ([[unit:Zombie Mary]], [[unit:Bloodless Mary]], [[unit:Syphi]]): the buff lands before the first attack. |
+
+**Two relics are called Jinxed Juju.** January's is the new signature relic (`Relic_SK_16_5`), which buffs your first two combat *summons*. The older [[relic:Jinxed Juju#Relic_72]] (`Relic_72`) gives the *Cursed units on your board* +12/+12 and Taunt at Epic level, and has never been in a recorded rotation. Rejuvenate Elixir and Soul Gem have name twins too: January's are `Relic_S8_4` and `Relic_SK_16_6`.
+
+My view: this is a weaker relic month for Mortimer than December. Nothing here replaces the free Death trigger from Voidbound Blade.
 
 **Earlier Mortimer relics** (useful when they rotate back):
 
+- [[relic:Voidbound Blade]] (T4; last in December): Kickstart triggers the Death ability of a random ally. The best Mortimer relic when offered.
+- [[relic:Revival Scroll]] (T3; last in December): after 3 allies die, get a spell that gives an ally Revive.
+- [[relic:Midnight Snack]] (T5; last in December): Avenge(6): summon a copy of a random unit you summoned this combat.
+- [[relic:Metal Spikewheel]] (T2; last in December): after you spend 18 Coins, Discover a unit of your Tier (2 uses).
 - [[relic:Phantom Flyer]] (T5): Kickstart triggers a random unit's Death ability.
 - [[relic:Deadly Elixir#Relic_SK_16_2]] (T2): units with Death gain +2 DMG permanently when they die.
-- [[relic:Rejuvenate Elixir#Relic_SK_16_1]] (T3): 2 random allies get Revive.
+- [[relic:Rejuvenate Elixir#Relic_SK_16_1]] (T3, August; the signature version): 2 random allies get Revive, without the +3/+3 of January's version.
 - [[relic:Cake On The Moon]] (T3): Bloodthirst(2) gives your units +1/+1 permanently.
 - [[relic:Undying Tincture]] (T5): after 10 allies die, Discover a Golden unit.
 - [[relic:Death Gratuity]] (T3): Coins for allies that died last combat.
 
-arcanerushed suggests Voidbound Blade, Midnight Snack and Revival Scroll for every Mortimer line.
+arcanerushed suggests Voidbound Blade, Midnight Snack and Revival Scroll for every Mortimer line; none of the three is offered in January.
 
 ## Spells
 
-- **Mortimer has no dealer spells of his own.** The official Spells entry: "Spells are used in both Clan War and Gauntlet. All players share a pool of 18 spells, which changes each season." The official Clan War guide: "You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total." So dealer spells are **not part of standard ranked runs**; they only appear in Clan War Prep Runs and Gauntlet. The wiki's rotation data swaps the set of 18 weekly. For Clan War Prep Runs and Gauntlet, all four December pools include [[spell:Triggered Demise]] ("Trigger an ally's Death ability."), and weeks 1 and 2 also had [[spell:Cursed Heartstone]] ("Give Revive to a random ally."). That text is a card-art transcription. Both work on any Death board, Undead included.
+- **Mortimer has no dealer spells of his own.** The official Spells entry: "Spells are used in both Clan War and Gauntlet. All players share a pool of 18 spells, which changes each season." The official Clan War guide: "You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total." So dealer spells are **not part of standard ranked runs**; they only appear in Clan War Prep Runs and Gauntlet. The wiki's rotation data swaps the set of 18 weekly. For Clan War Prep Runs and Gauntlet, all four December pools and the first January pool include [[spell:Triggered Demise]] ("Trigger an ally's Death ability."). [[spell:Cursed Heartstone]] ("Give Revive to a random ally.") was in December weeks 1 and 2 but is not in January's first pool. That text is a card-art transcription. Both work on any Death board, Undead included.
 - **In-run spells Mortimer produces** (these appear in every mode, standard runs included):
   - Coin Spells from [[unit:Zombie Taxman]].
   - Revive spells from [[relic:Revival Scroll]], [[relic:Mini-Scythe]] and [[relic:Ghostflame Lantern]].
@@ -256,7 +264,7 @@ The board has two rows of three. Slots 1–3 are in front and 4–6 behind, and 
 
 - Commit to one line based on what the shop offers. Review-Bombed Summoner and Hatchling-Phobia carry Cursed boards; Zombie Mary and Zombie Summoner carry Zombie boards.
 - Deathly Invoker is the strongest Tier 4 pick for any summon board.
-- Take Revival Scroll at Tier 3 and Voidbound Blade at Tier 4.
+- January relics: Rejuvenate Elixir at Tier 3 with your best Death units on board, and Soul Gem at Tier 4.
 
 ### Late (Tier 5)
 
@@ -274,12 +282,12 @@ Each run activates 3 of your 7 faction dealers plus [[dealer:jingle_jack]], so U
 
 - **Jingle Jack (always active):**
   - [[unit:Double-Trouble Bjorn]] (community S): "Your Death abilities trigger twice in combat (5 left!)". It doubles five Mortimer Death triggers. Vyper's October balance video mentions a Bjorn nerf, so check the current text.
-  - [[unit:Booker Bjorn]] doubles only the ally in front of it. Put Madame Ghoulish there.
+  - [[unit:Booker Bjorn]] doubles only the ally in front of it (6 uses; golden: your whole front row, 12 uses). Put Madame Ghoulish there.
   - [[unit:Shay Everlight]] (Death: allies get a random keyword).
   - [[unit:Deadly Joke]] is a scam answer to big enemies.
 - **Strong partners:**
   - [[dealer:gulfang]]: [[unit:Wyrm Reanimator]] triggers an ally's Death ability when it attacks, and Noxious Drakes add more Death summons.
-  - [[dealer:fiddle]]: [[unit:Spring-Loaded Pranksters]] triggers an ally's Death ability when it attacks, and the [[relic:Makeshift Spork#Relic_SK_4_1]] that rotates with Fiddle in December makes your first refresh each turn show only Death units, Undead included.
+  - [[dealer:fiddle]]: [[unit:Spring-Loaded Pranksters]] triggers an ally's Death ability when it attacks, and one of Fiddle's two Makeshift Spork relics ([[relic:Makeshift Spork#Relic_SK_4_1]], last offered in December; January's is the other one) makes your first refresh each turn show only Death units, Undead included.
   - [[dealer:thunk]]: [[unit:Last-Stand Redfang]] borrows an ally's Death ability.
 - **Faction density:** many payoffs say "Undead" (Benevolent Fishman, Deathly Invoker, Madame Ghoulish) or "Cursed". Off-faction units don't get those buffs. Summon lines dilute least, because every token Mortimer summons is Undead.
 

@@ -35,7 +35,7 @@
       "opponent": "roni",
       "score": 0,
       "verdict": "Even",
-      "why": "Both decks bank permanent stats in the Recruit Phase (Roni through Combo: Faelan Twinspell +7/+5, Recurring Archivist +6/+4 to allies per Combo; Xochi through Sacrifice and Ritual), so neither can stop the other's engine. Roni's Windstrike Grandmaster gives it real Tier 2 pressure, and its 18 Barrier cards each blank the first hit. That hurts Xochi, which has no Cleave, Overwhelm or pings to strip Barrier cheaply. Xochi's answer is Blood Bond. Barrier is removed by any damage, and Blood Bond passes damage a bonded unit takes on to another bonded unit, which pops that unit's Barrier. Xolotl Guardian's Attack deals half its DMG to a bonded enemy before the swing lands. Roni has few Taunts (6 cards) and its back-row Ranged carries can't be reached, but they also can't stop Crimson Tonalli's Kickstart lump. Roni's 6-card hand limit chokes its replays the same way Offerings and Paragons clog Xochi's.",
+      "why": "Both decks bank permanent stats in the Recruit Phase (Roni through Combo: Faelan Twinspell +7/+5, Recurring Archivist +6/+4 to allies per Combo; Xochi through Sacrifice and Ritual), so neither can stop the other's engine. Roni's Windstrike Grandmaster gives it real Tier 2 pressure, and its 18 Barrier cards each blank the first hit. That hurts Xochi, which has no Cleave, Overwhelm or pings to strip Barrier cheaply. Xochi's answer is Blood Bond. Barrier is removed by any damage, and Blood Bond passes damage a bonded unit takes on to another bonded unit, which pops that unit's Barrier. Xolotl Guardian's Attack bonds an enemy and deals a quarter of its DMG to it before the swing lands, which is small but enough to pop a Barrier. Roni has few Taunts (6 cards) and its back-row Ranged carries can't be reached, but they also can't stop Crimson Tonalli's Kickstart lump. Roni's 6-card hand limit chokes its replays the same way Offerings and Paragons clog Xochi's.",
       "howToWin": [
         "Hold the early line with Ritual(1) bodies plus Swung Drummer sells. Roni's Grandmaster row (+4/+4 and Multistrike) is its only real early threat.",
         "From Tier 4, convert sacrifices into Crimson Tonalli stacks and 25/25 Guardians. Roni's Barrier-heavy front absorbs one hit per unit, so you need more bodies than usual: Sunspear Warden, Altar of Divinity and Gold-Sleigh Sunspear Paragons.",
@@ -94,14 +94,14 @@
       "opponent": "barmund",
       "score": 0,
       "verdict": "Even",
-      "why": "This is a pure scaling race. Barmund's Cheers engine (Cheerer's Union +5/+5 to your units per Cheers, Toastmaster Thorim doubling hand Brews, Gunnar Copperhammer's End Turn Brews) and Xochi's Sacrifice and Ritual engine both run in the Recruit Phase, and neither deck can disrupt the other in combat. Both start their engines at Tier 4 (turns 6-7). Barmund's economy is stronger (Strongarm Flexer refreshes, Grand Heist Grifter steals the whole Shop). Its walls carry Barrier (Grand Vaultkeeper Taunt, Skab's Shield gives the front-left ally Barrier), and AWOL Warcrier and Dromlim Smash have Overwhelm. Xochi's edge is Crimson Tonalli: at Kickstart it adds +10/+10 to every unit per unit sacrificed this game (golden +20/+20), a lump that Barmund's per-turn growth has to match every combat.",
+      "why": "This is a pure scaling race. Barmund's Cheers engine (Cheerer's Union +5/+5 to your units per Cheers, Toastmaster Thorim doubling hand Brews, Gunnar Copperhammer's End Turn Brews) and Xochi's Sacrifice and Ritual engine both run in the Recruit Phase, and neither deck can disrupt the other in combat. Both start their engines at Tier 4 (turns 6-7). Barmund's economy is stronger (Strongarm Flexer refreshes, Grand Heist Grifter steals the whole Shop). Its walls carry Barrier (Grand Vaultkeeper Taunt, Skab's Shield gives the front-left ally Barrier in months that offer it), and AWOL Warcrier and Dromlim Smash have Overwhelm. Xochi's edge is Crimson Tonalli: at Kickstart it adds +10/+10 to every unit per unit sacrificed this game (golden +20/+20), a lump that Barmund's per-turn growth has to match every combat.",
       "howToWin": [
         "Count sacrifices from turn 1: Devoted Spear Thrower, Blood-Pledge Spear Thrower and Mazatl Sprite are cheap counter fuel. Crimson Tonalli's value is the whole game's total.",
-        "Take Imperial Urn at Tier 3 and Fortune Blade at Tier 5. Every sacrifice or sell becomes stats and coins, which keeps your Shop pace close to Barmund's Heist economy.",
+        "Take Imperial Urn at Tier 3: every sacrifice or sell becomes stats. Fortune Blade, which added Coins on top, is not in the January rotation, so Barmund's Heist economy has the edge in Shop pace this month.",
         "Aim for golden Crimson Tonalli or golden Sacrificial Chalchi. Barmund aims for golden Cheerer's Union, and the first golden payoff usually decides this race.",
         "Bring Blood Bond so damage spreads onto a second bonded unit and can pop its Barrier: Huitzilopochtli Paragon or Xolotl Guardian."
       ],
-      "positioning": "Skab's Shield (Dec relic, level 5) gives Barrier to Barmund's front-left ally, so expect slot 1 to absorb your first hit. Put your earliest strong attacker where it doesn't waste the first swing on that Barrier. AWOL and Smash Overwhelm spill onto random units, so keep your fragile engine units (Floating Ghost Stepper 2/3) off the final board once their job is done.",
+      "positioning": "Skab's Shield (last offered in December, not in the January rotation) gives Barrier to Barmund's front-left ally, so expect slot 1 to absorb your first hit. Put your earliest strong attacker where it doesn't waste the first swing on that Barrier. AWOL and Smash Overwhelm spill onto random units, so keep your fragile engine units (Floating Ghost Stepper 2/3) off the final board once their job is done.",
       "threats": [
         "Cheerer's Union (golden = +10/+10 per Cheers)",
         "Toastmaster Thorim",
@@ -116,7 +116,6 @@
         "Sacrificial Chalchi",
         "Bloodthirsty Ruler",
         "Imperial Urn",
-        "Fortune Blade",
         "Huitzilopochtli Paragon",
         "Xolotl Guardian"
       ]
@@ -125,7 +124,7 @@
       "opponent": "gorm",
       "score": -1,
       "verdict": "Unfavored",
-      "why": "Frostbite punishes a tall board. 'This unit's DMG is reduced by its DMG until it Attacks or takes damage': Hailwing Zenith's Kickstart Frostbites 3 random enemy units and Battle-scarred Mountaineer one more. On a 6-unit Xochi board that wastes half your first swings, and those swings carry all your Crimson Tonalli damage. Glacial Gains: Icebreaker then gives Gorm +3/+3 permanently every time one of your units hits 0 DMG. Glacial Gains: Warcry (same slot) cashes in Frostbites per Nord attack instead. Gorm's Survive line (Volley Yeti Huckster plus Rhino Ravager: +6 DMG permanently per Survive ally on every trigger) makes huge permanent DMG, and Cold as Ice Queen adds a Barrier Taunt. Its payoffs (Volley 8/4, Warcry 4/6) sit in the back row, where Xochi's only reach is Blood Bond. Xochi's own engine is untouchable, so Final-Stage stat totals keep it close.",
+      "why": "Frostbite punishes a tall board. 'This unit's DMG is reduced by its DMG until it Attacks or takes damage': Hailwing Zenith's Kickstart Frostbites 3 random enemy units and Battle-scarred Mountaineer one more. On a 6-unit Xochi board that wastes half your first swings, and those swings carry all your Crimson Tonalli damage. Glacial Gains: Icebreaker then gives Gorm +5/+5 permanently every time one of your units hits 0 DMG. Glacial Gains: Warcry (same slot) cashes in Frostbites per Nord attack instead. Gorm's Survive line (Volley Yeti Huckster plus Rhino Ravager: +6 DMG permanently per Survive ally on every trigger) makes huge permanent DMG, and Cold as Ice Queen adds a Barrier Taunt. Its payoffs (Volley 8/4, Warcry 4/6) sit in the back row, where Xochi's only reach is Blood Bond. Xochi's own engine is untouchable, so Final-Stage stat totals keep it close.",
       "howToWin": [
         "Win on bodies, not on single swings. More units means more of your attackers escape Zenith's 3 random Frostbites: use Paragons from Gold-Sleigh Sunspear or Pa-Rum-Pum Drummer, Guardians from Sunspear Warden or Altar of Divinity.",
         "A Frostbitten unit thaws when it takes damage. Taunt on Crimson Tonalli or Metztli Paragon draws their swings, and the Taunt unit thaws after the first hit.",
@@ -135,7 +134,7 @@
       "positioning": "Your Kickstart buffer Crimson Tonalli should not be your only big attacker. Spread DMG across slots 1-3. Metztli Paragon's Mend clears negative status once it drops below half HP, so it is a good Taunt anchor in front. Gorm's Ranged units (5 cards) take no return damage from your Taunt, so don't over-invest HP in a Taunt that can't hit back.",
       "threats": [
         "Hailwing Zenith (Kickstart: Frostbite 3 random enemies)",
-        "Glacial Gains: Icebreaker (+3/+3 permanent per DMG reduced to 0)",
+        "Glacial Gains: Icebreaker (+5/+5 permanent per DMG reduced to 0)",
         "Glacial Gains: Warcry",
         "Volley Yeti Huckster + Rhino Ravager",
         "Cold as Ice Queen (Barrier, Taunt)",
@@ -355,16 +354,16 @@
       "opponent": "elyra",
       "score": 0,
       "verdict": "Even",
-      "why": "Both are slow late-game engines that spike at Tier 4. Elyra's comes from Harmonic Astrolabe (End Turn: +10/+10 to your units, repeated per unique Focus Spell cast), Xochi's from Crimson Tonalli, Gloating Weaver and Paragons. Elyra is weaker before Tier 4 than Xochi's Ritual(1) cascade, so Xochi usually takes more early Group rounds. Late, Starbound Zephyr's Focus recast on Recursive Fizzlewick grows one unit by hundreds a turn, and Xochi has no destroy, transform or Capture to answer a single carry. Elyra's Piercing (10 cards, such as Moonlit Strix and Titanic Talos) hits the whole column of its target, including your back row. Its Taunts (Monolithic Talos with +20 HP and Mend from its Focus, Archmagus Fizzlewick) stall your swings. The 6-card hand limit chokes both decks (Focus spells for them, Offerings and Paragons for you).",
+      "why": "Both are slow late-game engines that spike at Tier 4. Elyra's comes from Harmonic Astrolabe (End Turn: +12/+12 to your units, repeated per unique Focus Spell cast), Xochi's from Crimson Tonalli, Gloating Weaver and Paragons. Elyra is weaker before Tier 4 than Xochi's Ritual(1) cascade, so Xochi usually takes more early Group rounds. Late, Starbound Zephyr's Focus recast on Recursive Fizzlewick grows one unit by hundreds a turn, and Xochi has no destroy, transform or Capture to answer a single carry. Elyra's Piercing (8 cards have or grant it, such as Moonlit Strix and Titanic Talos) hits the whole column of its target, including your back row. Its Taunts (Monolithic Talos with +20 HP and Mend from its Focus, Archmagus Fizzlewick) stall your swings. The 6-card hand limit chokes both decks (Focus spells for them, Offerings and Paragons for you).",
       "howToWin": [
         "Use your earlier tempo: Ritual(1) bodies, Swung Drummer sells and Eclipse Manifest beat Elyra's weak Tier 1-3 boards.",
         "From Tier 4, don't let Offering Spells and Paragons clog your hand. Play or use them every turn so you don't overflow, just as Elyra has to.",
-        "Answer the single Fizzlewick or Zephyr carry with Blood Bond: Xolotl Guardian's Attack bonds an enemy and deals half its DMG to it, and Huitzilopochtli Paragon's Death hits every bonded enemy.",
+        "Answer the single Fizzlewick or Zephyr carry with Blood Bond: Xolotl Guardian's Attack bonds an enemy and deals a quarter of its DMG to it, and Huitzilopochtli Paragon's Death hits every bonded enemy.",
         "Match their per-turn growth with Beach Bod Chalchi and Bloodthirsty Ruler in the Final Stage."
       ],
       "positioning": "Piercing hits the target's whole column. Put a cheap body behind your Taunt unit (the most-hit column), not your Playday Oracle pair. Keep the Oracle pair behind a non-Taunt front unit. Elyra's Spellweaver Beatrix (4/4) and the Focus-count units are fragile, but you can't reach the back row, so race the front.",
       "threats": [
-        "Harmonic Astrolabe (+10/+10 per unique Focus cast)",
+        "Harmonic Astrolabe (+12/+12 per unique Focus cast)",
         "Spellweaver Beatrix + Attack-Mode Talos (Multistrike Focus)",
         "Recursive Fizzlewick + Starbound Zephyr",
         "Moonlit Strix (Piercing, Channel(1): +12/+6 permanent)",
@@ -482,7 +481,7 @@
     {
       "partner": "tuck",
       "rating": "B",
-      "why": "Both December Xochi relics pay on sells as well as sacrifices: Imperial Urn ('When you sacrifice or sell a unit, give other units +2/+2') and Fortune Blade ('The first 2 times you sacrifice or sell a unit each turn, get a Coin'). Tuck's sell axis replaces each sold Pirate with a new one, and Admiral Booty Bill's permanent +3/+3 per Plunder goes to all your units, Aztecs included.",
+      "why": "Two Xochi relics pay on sells as well as sacrifices: Imperial Urn ('When you sacrifice or sell a unit, give other units +2/+2', in the January rotation) and Fortune Blade ('The first 2 times you sacrifice or sell a unit each turn, get a Coin', last offered in December). Tuck's sell axis replaces each sold Pirate with a new one, and Admiral Booty Bill's permanent +3/+3 per Plunder goes to all your units, Aztecs included.",
       "crossCombos": [
         {
           "name": "Pirate Sell Parade",
@@ -510,8 +509,8 @@
           ],
           "howItWorks": [
             "Keep Lily-Livered Lockbeak on board ('When you sell a Pirate, give allies +3/+2').",
-            "Sell Blacklisted Bounty Board ('Sell: Get a Pirate'): Lockbeak gives allies +3/+2, Imperial Urn gives your other units +2/+2, and Fortune Blade gives a Coin (first 2 sacrifices or sells each turn).",
-            "Replay the free Pirate and repeat with the next Sell unit. Every sale is about +5/+4 to the board and the first two also pay a Coin back."
+            "Sell Blacklisted Bounty Board ('Sell: Get a Pirate'): Lockbeak gives allies +3/+2, Imperial Urn gives your other units +2/+2, and, in months that offer it (not January), Fortune Blade gives a Coin (first 2 sacrifices or sells each turn).",
+            "Replay the free Pirate and repeat with the next Sell unit. Every sale is about +5/+4 to the board, and with Fortune Blade the first two also pay a Coin back."
           ]
         },
         {

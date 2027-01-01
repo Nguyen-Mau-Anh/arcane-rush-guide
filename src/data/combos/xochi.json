@@ -1,8 +1,8 @@
 {
  "dealer": "xochi",
  "faction": "Aztec",
- "asOfSeason": 9,
- "summary": "Xochi wins with countdowns. Sacrifice removes a unit AND lowers every Ritual you own by 1, so each sacrifice fires all your Ritual(1) units and feeds counters like Crimson Tonalli (+10/+10 to your units per unit sacrificed this game). There are three combo lines: the Ritual(1) Cascade/Offering Battery (Floating Ghost Stepper, Exorcist, Bloodblade), the Sacrifice-and-Paragon engine (Playday Oracle + Pa-Rum-Pum Drummer, Gloating Weaver + Altar of Quetzal for instant Guardians), and the Shop-pump engine (Exorcist/Flexing Cuicapicqui pump the Shop, Seeker/Starbound/Xolotl cash it in). In December 2026 all four rotation relics (Marching Beat, Imperial Urn, Ancient Crest, Fortune Blade) pay off sacrifice or Ritual play.",
+ "asOfSeason": 10,
+ "summary": "Xochi wins with countdowns. Sacrifice removes a unit AND lowers every Ritual you own by 1, so each sacrifice fires all your Ritual(1) units and feeds counters like Crimson Tonalli (+10/+10 to your units per unit sacrificed this game). There are three combo lines: the Ritual(1) Cascade/Offering Battery (Floating Ghost Stepper, Exorcist, Bloodblade), the Sacrifice-and-Paragon engine (Playday Oracle + Pa-Rum-Pum Drummer, Gloating Weaver + Altar of Quetzal for instant Guardians), and the Shop-pump engine (Exorcist/Flexing Cuicapicqui pump the Shop, Seeker/Starbound/Xolotl cash it in). The January 2027 relics lean towards the Shop-pump engine: Ritual Dagger (Shop units +3/+3) and Radiant Idol (keywords on your first refresh), with Imperial Urn still paying for every sacrifice or sell and Skypiercer adding Blood Bond.",
  "triggers": [
   {
    "trigger": "Ritual (reduced)",
@@ -70,7 +70,7 @@
     "Primordial Host",
     "Acolmiztli Prowler"
    ],
-   "notes": "Ritual(1) units (fire on every single reduction): Flowing Ameyalli, Papalotl Skedaddler, Acolmiztli Prowler/Vanguard/Warcry, Gift-Knitting Bloodblade, Spiteful/Binder/Mirrored Lady Tonalli, Drummer Offering, Pa-Rum-Pum Drummer, Primordial Host/Exorcist. Ritual(2)+ need accelerators. Radiant Idol (Relic_S9_56, never in a recorded rotation) and Destroyer's Mace pay per Ritual trigger but are not in the December rotation. Evergleam is in no recorded rotation. Dealer spells here (Evergleam) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+   "notes": "Ritual(1) units (fire on every single reduction): Flowing Ameyalli, Papalotl Skedaddler, Acolmiztli Prowler/Vanguard/Warcry, Gift-Knitting Bloodblade, Spiteful/Binder/Mirrored Lady Tonalli, Drummer Offering, Pa-Rum-Pum Drummer, Primordial Host/Exorcist. Ritual(2)+ need accelerators. The Radiant Idol that pays per Ritual trigger is Relic_S9_56, never in a recorded rotation; January's Radiant Idol is the other one (Relic_SK_14_2, Shop keywords). Destroyer's Mace also pays per Ritual trigger but is not in the January rotation. Evergleam was in the December pools (weeks 2 to 4) but is not in January week 1. Dealer spells here (Evergleam) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
   },
   {
    "trigger": "Sacrifice",
@@ -191,7 +191,7 @@
     "Blood-Pledge Spear Thrower",
     "Kukulkan Guardian"
    ],
-   "notes": "Forceful Replay is not in the December pool. Rebounding Trinket and Triggered Squire are available. Dealer spells here (Rebounding Trinket, Forceful Replay) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+   "notes": "Forceful Replay and Rebounding Trinket are not in the January week-1 spell pool. Triggered Squire (neutral unit) does the same job in every mode. Dealer spells here (Rebounding Trinket, Forceful Replay) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
   },
   {
    "trigger": "Play an Aztec (Ongoing counters)",
@@ -246,7 +246,7 @@
     "Ritual Mask",
     "Shapphire Necklace"
    ],
-   "notes": "A sale returns 1 Coin (rules). Imperial Urn and Fortune Blade (Dec) treat sells like sacrifices. Ritual Mask and Shapphire Necklace are not in the December rotation. Dealer spells here (Frost Purse) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+   "notes": "A sale returns 1 Coin (rules). Imperial Urn (January) and Fortune Blade (last offered in December) treat sells like sacrifices. Ritual Mask and Shapphire Necklace are not in the January rotation. Dealer spells here (Frost Purse) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
   },
   {
    "trigger": "Start Turn",
@@ -308,7 +308,7 @@
     "Sacred Mauler",
     "Tizoc the Conqueror"
    ],
-   "notes": "The sacrifice-count Kickstarts (Crimson Tonalli, Cosmic Ruler, Tezcatlipoca Guardian) are the finishers. Cool Boots and Temporal Catalyst (repeat/trigger a Kickstart) were in November rotations, not December. Sacred Mauler's plain copies and Tizoc's Neutral summon are not confirmed to re-fire Aztec Kickstarts. Dealer spells here (Cool Boots, Temporal Catalyst) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+   "notes": "The sacrifice-count Kickstarts (Crimson Tonalli, Cosmic Ruler, Tezcatlipoca Guardian) are the finishers. Cool Boots and Temporal Catalyst (repeat/trigger a Kickstart) were in November rotations, not December or January week 1. Sacred Mauler's plain copies and Tizoc's Neutral summon are not confirmed to re-fire Aztec Kickstarts. Dealer spells here (Cool Boots, Temporal Catalyst) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
   },
   {
    "trigger": "Death",
@@ -329,7 +329,7 @@
     "Huitzilopochtli Paragon",
     "Metztli Paragon"
    ],
-   "notes": "Sacrifice is worded 'Remove a unit' (keyword), not 'destroy' or 'die', so assume Death abilities do NOT fire on sacrifice (not confirmed in game). Death payoffs fire in combat, or in the shop phase via the Triggered Demise dealer spell (Dec w1, Clan War prep runs / Gauntlet only). Dealer spells here (Triggered Demise) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+   "notes": "Sacrifice is worded 'Remove a unit' (keyword), not 'destroy' or 'die', so assume Death abilities do NOT fire on sacrifice (not confirmed in game). Death payoffs fire in combat, or in the shop phase via the Triggered Demise dealer spell (January week 1, Clan War prep runs / Gauntlet only). Dealer spells here (Triggered Demise) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
   },
   {
    "trigger": "Attack",
@@ -511,7 +511,7 @@
     "Cleave and Flying, which reach back-row Ghost Stepper/Chalchi",
     "Losing the Floating Ghost Stepper (2/3 base body) in combat if it isn't shielded"
    ],
-   "notes": "Golden Flowing Ameyalli becomes Ritual(2) +8/+8, so it no longer fires on every sacrifice. Hold it as a non-golden if the cascade is your plan. Budget swaps: Channeling Ghost Stepper (its row only) for Floating, Acolmiztli Prowler (Ritual(1) +2 DMG) for Bloodblade, Primordial Host (+1/+1 Shop, +3/+3 front row) for Exorcist. Other Ritual(1) bodies that also fire on every sacrifice: Pa-Rum-Pum Drummer (+4/+4 self), Mirrored Lady Tonalli (+3/+3 self), Binder Lady Tonalli (+2/+3), Acolmiztli Warcry (allies +3 DMG), Papalotl Skedaddler (+1/+1), Primordial Host. Count reductions, not cards: the board has only 6 slots."
+   "notes": "Golden Flowing Ameyalli stays Ritual(1) and gives itself +6/+6, so tripling it is fine. Budget swaps: Channeling Ghost Stepper (its row only) for Floating, Acolmiztli Prowler (Ritual(1) +2 DMG) for Bloodblade, Primordial Host (+1/+1 Shop, +3/+3 front row) for Exorcist. Other Ritual(1) bodies that also fire on every sacrifice: Pa-Rum-Pum Drummer (+4/+4 self), Mirrored Lady Tonalli (+3/+3 self), Binder Lady Tonalli (+2/+3), Acolmiztli Warcry (allies +3 DMG), Papalotl Skedaddler (+1/+1), Primordial Host. Count reductions, not cards: the board has only 6 slots."
   },
   {
    "id": "offering-into-ritual-one",
@@ -720,7 +720,7 @@
     }
    ],
    "howItWorks": [
-    "Accelerators: Primordial Vengeance 'Start Turn: Reduce your units' Rituals by 2'. Zealous Spear Thrower 'Start Turn: Reduce 2 allies' Ritual by 1'. Marching Beat 'Start Turn: Reduce a random ally's Ritual by 1'. Every Sacrifice also lowers all of them by 1.",
+    "Accelerators: Primordial Vengeance 'Start Turn: Reduce your units' Rituals by 2'. Zealous Spear Thrower 'Start Turn: Reduce 2 allies' Ritual by 1'. Marching Beat (not in the January rotation) 'Start Turn: Reduce a random ally's Ritual by 1'. Every Sacrifice also lowers all of them by 1.",
     "Payoffs on each reduction: Astral Ghost Stepper '+3/+3 to me'. Ceremonial Chalchi 'give different allies +3/+3'. Lady Tonalli's Bond 'End Turn: Gain +3/+3 for each time an ally's Ritual was reduced this turn'.",
     "Reduction payoffs count per Ritual ALLY that gets reduced. None of the three payoffs has a Ritual itself, so the Ritual bodies must be other units (Flowing Ameyalli, Gift-Knitting Bloodblade, Pa-Rum-Pum Drummer...). With 3 Ritual allies, one Sacrifice is 3 reductions, so Ceremonial Chalchi gives its different allies +9/+9."
    ],
@@ -845,7 +845,7 @@
     "Taunt walls, which make you hit one target",
     "Barrier on enemy units, which absorbs the first copied hit"
    ],
-   "notes": "Not a primary plan. It uses slots (Acolmiztli, Tonalli) that the Ritual(1) and Crimson lines want. Huitzilopochtli comes only from Paragon generators, so you can't count on it. Skypiercer is not in the December rotation (it was in November)."
+   "notes": "Not a primary plan. It uses slots (Acolmiztli, Tonalli) that the Ritual(1) and Crimson lines want. Huitzilopochtli comes only from Paragon generators, so you can't count on it. Skypiercer is in the January rotation (Tier 4, Epic), so this is the month to try it. Xolotl Guardian also bonds an enemy on each attack, but the extra hit is now only a quarter of its DMG."
   },
   {
    "id": "gloating-quetzal",
@@ -1053,7 +1053,7 @@
    "counters": [
     "Needs copies in the Shop; 6 copies in the pool"
    ],
-   "notes": "Golden Swung Drummer: '+8/+8 and reduce all Rituals by 1'. With Imperial Urn (Dec) each sale adds +2/+2 to your other units, and with Fortune Blade it gives a Coin. Budget: Bounding Drummer (+3/+3, reduces 2 allies' Rituals; card text truncated in our data)."
+   "notes": "Golden Swung Drummer: '+8/+8 and reduce all Rituals by 1'. With Imperial Urn (January) each sale adds +2/+2 to your other units. Fortune Blade (last offered in December) adds a Coin. Budget: Bounding Drummer (+3/+3, reduces 2 allies' Rituals; card text truncated in our data)."
   },
   {
    "id": "blood-pledge-weaver",
@@ -1546,7 +1546,7 @@
    "howItWorks": [
     "Chimalma: 'After you sell a unit, gain 2 Coins next turn. (3 left!)'.",
     "Swung Drummer and Papalotl Coinbearer already want to be sold. With Chimalma a Swung Drummer sale nets +1 now and +2 next turn, so the team buff pays for itself.",
-    "Imperial Urn and Fortune Blade (Dec) also trigger on sells."
+    "Imperial Urn (January) and Fortune Blade (last offered in December) also trigger on sells."
    ],
    "timing": {
     "shopTier": 2,
@@ -1612,7 +1612,7 @@
    ],
    "howItWorks": [
     "Tizoc the Conqueror: 'Kickstart: When you have space, summon a random Neutral unit from your current Shop Tier and trigger its Play, Death or Kickstart ability.'",
-    "Jingle-Go-Round (Dec spell): 'The first (1) unit you summon each combat gains DMG equal to your strongest unit.' Tizoc's summon is the first summon of combat."
+    "Jingle-Go-Round (December dealer spell, not in January week 1): 'The first (1) unit you summon each combat gains DMG equal to your strongest unit.' Tizoc's summon is the first summon of combat."
    ],
    "timing": {
     "shopTier": 4,
@@ -1720,7 +1720,7 @@
     }
    ],
    "howItWorks": [
-    "Marching Beat (Tier 2, DEC 2026 rotation): 'Start Turn: Reduce a random ally's Ritual by 1.'",
+    "Marching Beat (Tier 2, December 2026 rotation): 'Start Turn: Reduce a random ally's Ritual by 1.'",
     "On a Ritual(1) unit that is a second fire per turn. On anything else it shortens the countdown, and it counts as a reduction for Astral Ghost Stepper ('When an ally's Ritual is reduced, give me +3/+3')."
    ],
    "timing": {
@@ -1733,7 +1733,7 @@
    "counters": [
     "Random target"
    ],
-   "notes": "In rotation for December 2026 only. Best Tier 2 pick this month."
+   "notes": "Out of rotation in January (only ever offered in December 2026). Until it returns, Zealous Spear Thrower is the steady accelerator."
   },
   {
    "id": "relic-imperial-urn",
@@ -1763,7 +1763,7 @@
     }
    ],
    "howItWorks": [
-    "Imperial Urn (Tier 3, DEC rotation): 'When you sacrifice or sell a unit, give other units +2/+2.'",
+    "Imperial Urn (Tier 3, December and January rotations): 'When you sacrifice or sell a unit, give other units +2/+2.'",
     "Every Xochi action counts: Playday Oracle's Start Turn sacrifice, Swung Drummer's sale, Devoted Spear Thrower's self-sacrifice, Mazatl and Wind Splitter plays, and ordinary sells."
    ],
    "timing": {
@@ -1776,7 +1776,7 @@
    "counters": [
     "None structural"
    ],
-   "notes": "December 2026 only. With Flexing Cuicapicqui, Shop wipes may also count. Caveat: the Sacrifice keyword ('Remove a unit and reduce your units' Rituals by 1') does not separate board and Shop units, and 'a unit is sacrificed' / 'units you sacrificed' are worded more broadly than 'ally'. Whether sacrificing units in the Shop counts for these payoffs has not been tested. Test it in one game before you build around it."
+   "notes": "In the January 2027 rotation (also December). With Flexing Cuicapicqui, Shop wipes may also count. Caveat: the Sacrifice keyword ('Remove a unit and reduce your units' Rituals by 1') does not separate board and Shop units, and 'a unit is sacrificed' / 'units you sacrificed' are worded more broadly than 'ally'. Whether sacrificing units in the Shop counts for these payoffs has not been tested. Test it in one game before you build around it."
   },
   {
    "id": "relic-ancient-crest",
@@ -1801,7 +1801,7 @@
     }
    ],
    "howItWorks": [
-    "Ancient Crest (Tier 4, DEC rotation; Epic level 5 text): 'Once per turn, when you sacrifice a unit get a plain copy of it. (2 uses left!)'",
+    "Ancient Crest (Tier 4, last offered in December; Epic level 5 text): 'Once per turn, when you sacrifice a unit get a plain copy of it. (2 uses left!)'",
     "Sacrifice Gold-Sleigh Sunspear (Play: sacrifice me, discover a Paragon) and you get a plain copy. Replay it next turn for a second Paragon.",
     "Same with Pa-Rum-Pum Drummer: each copy is another 'When I am sacrificed, discover a Paragon'."
    ],
@@ -1815,7 +1815,7 @@
    "counters": [
     "Plain copies lose buffs, so use it on generators, not on grown carries"
    ],
-   "notes": "December 2026 (also Aug/Oct). Lower relic levels are worse (Basic: 'get a unit'; Rare: 1 use)."
+   "notes": "Out of rotation in January (offered in August, October and December 2026). Lower relic levels are worse (Basic: 'get a unit'; Rare: 1 use)."
   },
   {
    "id": "relic-fortune-blade",
@@ -1840,7 +1840,7 @@
     }
    ],
    "howItWorks": [
-    "Fortune Blade (Tier 5, DEC rotation): 'The first 2 times you sacrifice or sell a unit each turn, get a Coin.'",
+    "Fortune Blade (Tier 5, last offered in December): 'The first 2 times you sacrifice or sell a unit each turn, get a Coin.'",
     "Playday Oracle's Start Turn sacrifice gives the first Coin automatically. One sell or Mazatl/Spear Thrower sacrifice gives the second."
    ],
    "timing": {
@@ -1853,7 +1853,7 @@
    "counters": [
     "Arrives late (Tier 5)"
    ],
-   "notes": "December 2026 only. Take it over a late Tier 5 unit pick if your engine already runs."
+   "notes": "Out of rotation in January (only ever offered in December 2026). When it returns, take it over a late Tier 5 unit pick if your engine already runs."
   },
   {
    "id": "relic-ritual-dagger-shop",
@@ -1884,7 +1884,7 @@
    ],
    "timing": {
     "shopTier": 2,
-    "turn": "if offered",
+    "turn": "pick on reaching Tier 2 (January)",
     "stage": "Group Stage"
    },
    "positioning": "Not needed.",
@@ -1892,7 +1892,48 @@
    "counters": [
     "Two relics share the name; Relic_S9_50 has level-based text"
    ],
-   "notes": "NOT in the December 2026 rotation (last seen September)."
+   "notes": "In the January 2027 rotation (Tier 2, Epic). With Radiant Idol at Tier 5 it makes January a Shop-engine month."
+  },
+  {
+   "id": "relic-radiant-idol-shop",
+   "name": "Idol Window",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Radiant Idol",
+     "role": "keywords",
+     "id": "Relic_SK_14_2"
+    },
+    {
+     "type": "unit",
+     "name": "Mazatl Seeker",
+     "role": "cash-in"
+    },
+    {
+     "type": "unit",
+     "name": "Starbound Ruler",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Radiant Idol (signature Relic_SK_14_2, Tier 5, January rotation): 'The first time you Refresh the Shop each turn, give its units a random keyword.'",
+    "Your first refresh each turn becomes a choice of units that already carry a keyword. Buy the one that fits, or let Mazatl Seeker ('Play: Sacrifice a unit to steal a unit from the shop and give it +3/+3') take it.",
+    "If a copy of your carry, such as Starbound Ruler, turns up with a strong keyword, that is the one to grow."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "pick on reaching Tier 5 (January)",
+    "stage": "Final Stage"
+   },
+   "positioning": "Depends on the keyword: Taunt in front, Flying or Multistrike on your biggest body.",
+   "payoff": "One free random keyword on every unit in your first refresh, every turn.",
+   "counters": [
+    "The keyword is random",
+    "It arrives late, when you buy fewer units"
+   ],
+   "notes": "January 2027 rotation (also August, September and November). Refresh once before you buy. Duping Wind Splitter moves stats, not keywords, so it doesn't use this. A different Radiant Idol (Relic_S9_56) pays Coins for Play and Ritual triggers; don't mix them up."
   },
   {
    "id": "relic-destroyers-mace",
@@ -1930,7 +1971,7 @@
    "counters": [
     "Blessing Spell effect text is unverified in our data"
    ],
-   "notes": "NOT in the December 2026 rotation (last seen October)."
+   "notes": "NOT in the January 2027 rotation (last seen October)."
   },
   {
    "id": "spell-staff-of-devotion",
@@ -1955,7 +1996,7 @@
     }
    ],
    "howItWorks": [
-    "Staff of Devotion (Dec w1 pool): 'Sacrifice a unit, then give its stats to a random ally.' It is a sacrifice that keeps the stats.",
+    "Staff of Devotion (December pools): 'Sacrifice a unit, then give its stats to a random ally.' It is a sacrifice that keeps the stats.",
     "On Snowball-Fight Ruler you get a Paragon with half its stats AND its full stats go to a random ally. On Gift-Knitting Bloodblade ('When you sacrifice this unit, give half its stats to the strongest different ally') the stats move twice.",
     "Like any sacrifice, it lowers all your Rituals by 1 (Ritual(1) Cascade) and adds 1 to the counters."
    ],
@@ -1969,7 +2010,7 @@
    "counters": [
     "The receiving ally is random"
    ],
-   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Dealer spells rotate weekly. Staff of Devotion is in Spell_Seasonal_Dec_w1 (to 2026-12-11)."
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Dealer spells rotate weekly. Staff of Devotion was in all four December pools but is not in January week 1."
   },
   {
    "id": "spell-frost-purse",
@@ -1994,7 +2035,7 @@
     }
    ],
    "howItWorks": [
-    "Frost Purse (Dec w1): 'Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.'",
+    "Frost Purse (December): 'Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.'",
     "Cast it after a sacrifice-heavy turn: Mazatl Sprite + Playday Oracle + Devoted Spear Thrower = 3 sacrifices = 6 Coins. If Flexing's Shop wipes count, one ally sacrifice with a full 3-unit Shop is 4 sacrifices = 8 Coins; refresh and sacrifice a second ally to reach the 12-Coin cap."
    ],
    "timing": {
@@ -2007,7 +2048,7 @@
    "counters": [
     "Wasted on a quiet turn. Hold it"
    ],
-   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Rotates weekly (Dec w1). Caveat: the Sacrifice keyword ('Remove a unit and reduce your units' Rituals by 1') does not separate board and Shop units, and 'a unit is sacrificed' / 'units you sacrificed' are worded more broadly than 'ally'. Whether sacrificing units in the Shop counts for these payoffs has not been tested. Test it in one game before you build around it."
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Rotates weekly (in the December pools, not in January week 1). Caveat: the Sacrifice keyword ('Remove a unit and reduce your units' Rituals by 1') does not separate board and Shop units, and 'a unit is sacrificed' / 'units you sacrificed' are worded more broadly than 'ally'. Whether sacrificing units in the Shop counts for these payoffs has not been tested. Test it in one game before you build around it."
   },
   {
    "id": "spell-rebounding-altar",
@@ -2032,7 +2073,7 @@
     }
    ],
    "howItWorks": [
-    "Rebounding Trinket (Dec w1): 'Return an ally to your hand.'",
+    "Rebounding Trinket (December): 'Return an ally to your hand.'",
     "Replay Altar of Divinity ('Play: Discover a Guardian') for a second Guardian, or Gloating Weaver to double-trigger and sacrifice another Ritual ally.",
     "The replay also counts as playing an Aztec (Celestial/Momentous Weaver, Coyotl and Sunspear Rising counters)."
    ],
@@ -2046,7 +2087,7 @@
    "counters": [
     "Costs a board tempo play"
    ],
-   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Rotates weekly (Dec w1). Altar of Divinity and Altar of Quetzal share the Altar slot."
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Rotates weekly (in the December pools, not in January week 1). Altar of Divinity and Altar of Quetzal share the Altar slot."
   },
   {
    "id": "spell-triggered-demise-etching",
@@ -2071,7 +2112,7 @@
     }
    ],
    "howItWorks": [
-    "Triggered Demise (Dec w1): 'Trigger an ally's Death ability.'",
+    "Triggered Demise (in the January week-1 pool): 'Trigger an ally's Death ability.'",
     "Tribal Etching: 'Taunt. Death: Get 2 Offering Spells' gives 2 Offerings in the shop phase (golden: 4), which fire 2 Ritual(1) units.",
     "Kukulkan Guardian: 'Death: Summon an exact copy of different strongest Aztec you sacrificed this game and give it Cursed', which brings back your biggest sacrificed Aztec as a body."
    ],
@@ -2085,7 +2126,7 @@
    "counters": [
     "Death text on Crimson Tonalli / Acolmiztli only bonds enemies, which does nothing outside combat"
    ],
-   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Rotates weekly (Dec w1). Tribal Etching takes the Drummer slot."
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Rotates weekly (in every December pool and January week 1). Tribal Etching takes the Drummer slot."
   },
   {
    "id": "spell-jingle-go-round-summons",
@@ -2110,7 +2151,7 @@
     }
    ],
    "howItWorks": [
-    "Jingle-Go-Round (Dec w1): 'The first (1) unit you summon each combat gains DMG equal to your strongest unit.'",
+    "Jingle-Go-Round (December): 'The first (1) unit you summon each combat gains DMG equal to your strongest unit.'",
     "Gravebound Wind Splitter: 'Attack: Summon a copy of a different non-Guardian Aztec or Neutral you sacrificed this game and give it my DMG.' The first such summon also gets your strongest unit's DMG.",
     "Captured units released by a Cuicapicqui are also summons."
    ],
@@ -2124,7 +2165,7 @@
    "counters": [
     "No summons = no value"
    ],
-   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Rotates weekly (Dec w1)."
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Rotates weekly (in the December pools, not in January week 1)."
   },
   {
    "id": "spell-yule-tezozomoc",
@@ -2144,7 +2185,7 @@
     }
    ],
    "howItWorks": [
-    "Yule Express (Dec w1): 'Fill your hand with a random assortment of your most common faction's Spells (Brews, Treasures, Focus Spells, or Augments), or Coin Spells.'",
+    "Yule Express (December): 'Fill your hand with a random assortment of your most common faction's Spells (Brews, Treasures, Focus Spells, or Augments), or Coin Spells.'",
     "Aztec Offering/Blessing spells are not among the listed types, so for Xochi expect mostly Coin Spells. Either way the hand ends up full: 6 cards for Elder Tezozomoc's Kickstart (+Shop Tier stats per card)."
    ],
    "timing": {
@@ -2157,7 +2198,7 @@
    "counters": [
     "Overflow destroyed"
    ],
-   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Rotates weekly (Dec w1)."
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Rotates weekly (in the December pools, not in January week 1)."
   },
   {
    "id": "spell-guardian-front-tools",
@@ -2182,8 +2223,8 @@
     }
    ],
    "howItWorks": [
-    "Shieldbasher's Tactics (Dec w1): 'Give your front row units First Strike.' First Strike skips the return hit only when the attack kills its target (rules.json community), so 25/25+ Guardians in front take no return damage from the units they kill.",
-    "Oaken Edge: 'Give Multistrike to a random ally.' On Xolotl Guardian ('Attack: Give an enemy Blood Bond, then deal half my DMG to it') that is two Attack triggers."
+    "Shieldbasher's Tactics (December): 'Give your front row units First Strike.' First Strike skips the return hit only when the attack kills its target (rules.json community), so 25/25+ Guardians in front take no return damage from the units they kill.",
+    "Oaken Edge: 'Give Multistrike to a random ally.' On Xolotl Guardian ('Attack: Give an enemy Blood Bond, then deal quarter my DMG to it') that is two Attack triggers."
    ],
    "timing": {
     "shopTier": 5,
@@ -2195,7 +2236,7 @@
    "counters": [
     "Oaken Edge picks a random ally"
    ],
-   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Both rotate weekly (Dec w1)."
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Both rotate weekly (seen in December, not in January week 1)."
   },
   {
    "id": "spell-evergleam-vengeance",
@@ -2228,7 +2269,7 @@
    "counters": [
     "Not in rotation"
    ],
-   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. NOT in any recorded rotation (0 rotations in spells.json), so it is not available in December 2026. Listed only for when it appears."
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Not in January week 1 (last seen in December 2026, weeks 2 to 4). Listed for when it returns."
   },
   {
    "id": "eco-coinbearer",
@@ -2262,7 +2303,7 @@
    "counters": [
     "Uses cap at 3"
    ],
-   "notes": "Golden Coinbearer loses the Play clause ('Ritual(2) and Sell: Get 2 Coins'). Budget: Trusty Papalotl (Ritual(2), 3 uses)."
+   "notes": "Golden Coinbearer keeps all three triggers and pays 2 Coins each ('Play, Ritual(2) and Sell: Get 2 Coins next turn. (3 left!)'). Budget: Trusty Papalotl (Ritual(2), 3 uses)."
   },
   {
    "id": "eco-yacatecuhtli-payday",
@@ -2341,7 +2382,7 @@
    "id": "eco-net-two-sacrifice",
    "name": "Two-Coin Sacrifice",
    "category": "economy",
-   "rating": "A",
+   "rating": "B",
    "pieces": [
     {
      "type": "unit",
@@ -2373,38 +2414,40 @@
    "counters": [
     "Copies limited to 6 in pool"
    ],
-   "notes": "Blood-Pledge Spear Thrower (Legendary) is the upgrade: same coin, plus '+2/+2 for each Aztec on the board' to an ally."
+   "notes": "Blood-Pledge Spear Thrower (Legendary) is the upgrade: same coin, plus '+2/+2 for each Aztec on the board' to an ally. Imperial Urn is in the January rotation; Fortune Blade is not, so in January the net cost stays at 2 Coins per sacrifice."
   },
   {
    "id": "eco-upgrade-timing",
    "name": "Relic-Paced Upgrades",
    "category": "economy",
-   "rating": "A",
+   "rating": "B",
    "pieces": [
     {
      "type": "relic",
-     "name": "Marching Beat",
-     "role": "Tier 2 relic"
+     "name": "Ritual Dagger",
+     "role": "Tier 2",
+     "id": "Relic_SK_14_1"
     },
     {
      "type": "relic",
      "name": "Imperial Urn",
-     "role": "Tier 3 relic"
+     "role": "Tier 3"
     },
     {
      "type": "relic",
-     "name": "Ancient Crest",
-     "role": "Tier 4 relic"
+     "name": "Skypiercer",
+     "role": "Tier 4"
     },
     {
      "type": "relic",
-     "name": "Fortune Blade",
-     "role": "Tier 5 relic"
+     "name": "Radiant Idol",
+     "role": "Tier 5",
+     "id": "Relic_SK_14_2"
     }
    ],
    "howItWorks": [
-    "Reaching Tier N gives a relic of that tier. In December all four Xochi relics feed the engine, so each upgrade is worth more than the units it unlocks.",
-    "Tier 2 early (Marching Beat starts accelerating at once). Tier 3 when Swung Drummer/Lurking Wind Splitter are affordable (Imperial Urn pays per sacrifice/sell). Tier 4 for Gloating Weaver/Crimson Tonalli/Ancient Crest. Tier 5 for Altar of Quetzal/Playday Oracle/Fortune Blade."
+    "Reaching Tier N gives a relic of that tier. In January the Tier 2 and 5 relics feed the Shop engine, and Imperial Urn helps every line, so reach Tier 3 quickly.",
+    "Tier 2 early (Ritual Dagger makes every later buy +3/+3). Tier 3 when Swung Drummer/Lurking Wind Splitter are affordable (Imperial Urn pays per sacrifice/sell). Tier 4 for Gloating Weaver/Crimson Tonalli; its relic, Skypiercer, only helps in combat. Tier 5 for Altar of Quetzal/Playday Oracle/Radiant Idol."
    ],
    "timing": {
     "shopTier": 2,
@@ -2412,7 +2455,7 @@
     "stage": "Group Stage"
    },
    "positioning": "Not needed.",
-   "payoff": "All four December relics online by about turn 9.",
+   "payoff": "All four January relics online by about turn 9, with Imperial Urn paying from about turn 5.",
    "counters": [
     "Falling behind on board in Group rounds 1-2 against fast lobbies"
    ],
@@ -2564,57 +2607,6 @@
     "Wasted on Altar of Quetzal (only 2 uses)"
    ],
    "notes": "Other good targets: Primordial Exorcist (4 x Shop +2/+2 this game, front +5/+5) or Swinging Soldier."
-  },
-  {
-   "id": "golden-traps",
-   "name": "Golden Traps",
-   "category": "golden",
-   "rating": "C",
-   "pieces": [
-    {
-     "type": "unit",
-     "name": "Acolmiztli Warcry",
-     "role": "trap"
-    },
-    {
-     "type": "unit",
-     "name": "Flowing Ameyalli",
-     "role": "trap"
-    },
-    {
-     "type": "unit",
-     "name": "Papalotl Coinbearer",
-     "role": "trap"
-    },
-    {
-     "type": "unit",
-     "name": "Celestial Weaver",
-     "role": "trap"
-    },
-    {
-     "type": "unit",
-     "name": "Acolmiztli Bloodblade",
-     "role": "trap (same Acolmiztli slot as Warcry: applies if you equip it instead)",
-     "alternative": true
-    }
-   ],
-   "howItWorks": [
-    "Some golden effects are worse for your plan. Acolmiztli Warcry goes from 'Ritual(1): Give allies +3 DMG' to golden 'Ritual(1): Gain +6 DMG' (self only).",
-    "Flowing Ameyalli goes from Ritual(1) +3/+3 to golden Ritual(2) +8/+8, so it stops firing on every sacrifice.",
-    "Papalotl Coinbearer's golden drops the Play coin. Celestial Weaver's golden Ritual becomes 'Ritual(3): Gain 2 random keywords' instead of giving an ally a keyword.",
-    "If you equip Acolmiztli Bloodblade in that slot instead of Warcry: 'End Turn: Gain +2/+2' becomes golden 'End Turn: Gain +4 HP' (no more DMG growth), though its Kickstart goes from 2 to 3 bonded enemies."
-   ],
-   "timing": {
-    "shopTier": 1,
-    "turn": "whenever a third copy shows up",
-    "stage": "both"
-   },
-   "positioning": "Not needed.",
-   "payoff": "Avoids losing value. Triple these only for the Discover reward.",
-   "counters": [
-    "None"
-   ],
-   "notes": "Mazatl Sprite has no golden effect in our data ('None'). Check the golden card in game before tripling it."
   },
   {
    "id": "neutral-triggered-squire",
@@ -2863,7 +2855,7 @@
    ],
    "howItWorks": [
     "Gloating Weaver: 'Play: Trigger an ally's Ritual ability 2 times, then Sacrifice it.' On Altar of Quetzal ('Ritual(7): Discover a Guardian. (2 left!)') that is 2 Guardian Discovers at once.",
-    "The Weaver then Sacrifices the Altar. Ancient Crest (Tier 4, DEC rotation, Epic text): 'Once per turn, when you sacrifice a unit get a plain copy of it. (2 uses left!)' gives you a plain Altar of Quetzal back in hand.",
+    "The Weaver then Sacrifices the Altar. Ancient Crest (Tier 4, last offered in December, Epic text): 'Once per turn, when you sacrifice a unit get a plain copy of it. (2 uses left!)' gives you a plain Altar of Quetzal back in hand.",
     "Replay the copy: its Ritual(7) counts down again, and every sacrifice lowers it by 1 (Sacrifice keyword), so a sacrifice-heavy board fires it again within a few turns."
    ],
    "timing": {
@@ -2877,7 +2869,7 @@
     "Slow second half: the copy still needs its countdown",
     "Hand space: Guardians and the copy go to hand (6-card limit)"
    ],
-   "notes": "December 2026 rotation (Ancient Crest also appeared in Aug/Oct). That a plain copy restarts the '(2 left!)' counter is an assumption from 'plain' (base card); check in game."
+   "notes": "Ancient Crest is out of rotation in January (offered in August, October and December 2026). That a plain copy restarts the '(2 left!)' counter is an assumption from 'plain' (base card); check in game."
   },
   {
    "id": "warden-sacrifice-guardian",
@@ -2979,7 +2971,7 @@
    "counters": [
     "DMG only, no HP: weak against Blood Bond splash and Cleave"
    ],
-   "notes": "Do NOT triple it: golden Warcry is 'Ritual(1): Gain +6 DMG' (self only). It shares the Acolmiztli slot with Gift-Knitting Bloodblade; pick Warcry for aggressive boards, Bloodblade for the cascade."
+   "notes": "Golden Warcry doubles cleanly: 'Ritual(1): Give allies +6 DMG', and its Death bonds 3 enemies. It shares the Acolmiztli slot with Gift-Knitting Bloodblade; pick Warcry for aggressive boards, Bloodblade for the cascade."
   },
   {
    "id": "bloodthirsty-ruler-quadratic",
@@ -3132,13 +3124,13 @@
   }
  ],
  "economy": {
-  "summary": "Xochi's money comes from sacrifices and sells, not interest. Papalotl coins early, Devoted/Blood-Pledge Spear Thrower refunds, the December relics (Imperial Urn, Fortune Blade) that pay on every sacrifice or sell, and burst payouts from Yacatecuhtli Paragon (plus the Frost Purse dealer spell in Clan War prep runs / Gauntlet) on a big sacrifice turn. Refresh discounts (Candy-Cane Soldier, Ancestral Sunspear) let you keep turning the Shop over.",
+  "summary": "Xochi's money comes from sacrifices and sells, not interest. Papalotl coins early, Devoted/Blood-Pledge Spear Thrower refunds, Imperial Urn (January) for stats on every sacrifice or sell, Fortune Blade for Coins in months that offer it (not January), and burst payouts from Yacatecuhtli Paragon (plus the Frost Purse dealer spell in Clan War prep runs / Gauntlet) on a big sacrifice turn. Refresh discounts (Candy-Cane Soldier, Ancestral Sunspear) let you keep turning the Shop over.",
   "loop": [
    "Turns 1-3: buy Papalotl Coinbearer (Play coin) and a Tier 1 Ritual body. Sell Tier 1 fodder rather than refreshing blind.",
-   "Upgrade to Tier 2 early and take Marching Beat. Devoted Spear Thrower = sacrifice for 2 coins net.",
+   "Upgrade to Tier 2 early and take Ritual Dagger. Devoted Spear Thrower = sacrifice for 2 coins net.",
    "Tier 3: Imperial Urn. Buy and sell every Swung Drummer you see (team buff + Ritual cascade).",
-   "Tier 4: Ancient Crest on Gold-Sleigh Sunspear / Pa-Rum-Pum Drummer for free Paragons.",
-   "Tier 5: Fortune Blade + Playday Oracle = 1 free Coin each Start Turn. Save Yacatecuhtli (and Frost Purse in Clan War prep runs / Gauntlet) for the biggest sacrifice turn.",
+   "Tier 4: Gold-Sleigh Sunspear and Pa-Rum-Pum Drummer for Paragons. Skypiercer is the January relic here; it gives no economy.",
+   "Tier 5: Radiant Idol makes your first refresh each turn worth more. (When Fortune Blade is in rotation, Playday Oracle turns it into 1 free Coin each Start Turn.) Save Yacatecuhtli (and Frost Purse in Clan War prep runs / Gauntlet) for the biggest sacrifice turn.",
    "Buy what you want from the Shop BEFORE any ally sacrifice if Flexing Cuicapicqui is on board."
   ],
   "bestCoinCards": [
@@ -3157,9 +3149,9 @@
    "Ancestral Sunspear: refresh 1 cheaper each Start Turn and sacrifices a Shop unit.",
    "When the Shop carries 'this game' buffs (Exorcist, Flexing, Earnest Squire, Ritual Dagger), refreshing is how you find a pumped unit worth buying. Freeze if you can't afford it.",
    "Don't refresh for Altar of Quetzal after turn 10 unless you have Gloating Weaver: Ritual(7) won't fire in time without it.",
-   "Clan War prep runs / Gauntlet only: the December week-1 dealer spells Frost Purse ('Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.'), Hodler's Fallacy ('Get (1) Coin. This increases each turn, up to a max of 5.') and Unyielding Helmet ('Start Turn: Gain Coins equal to your Shop Tier.') add coins when you draw them. Standard runs never offer dealer spells, so don't build a standard-run economy around them."
+   "Clan War prep runs / Gauntlet only: the December dealer spells (none is in January week 1) Frost Purse ('Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.'), Hodler's Fallacy ('Get (1) Coin. This increases each turn, up to a max of 5.') and Unyielding Helmet ('Start Turn: Gain Coins equal to your Shop Tier.') add coins when you draw them. Standard runs never offer dealer spells, so don't build a standard-run economy around them."
   ],
-  "upgradeTiming": "Upgrade on relic tiers. December's Xochi relics are all engine pieces: Tier 2 ~turn 3 (Marching Beat), Tier 3 ~turn 5 (Imperial Urn), Tier 4 ~turn 7 (Ancient Crest, Gloating Weaver, Crimson Tonalli), Tier 5 ~turn 9 (Fortune Blade, Altar of Quetzal, Playday Oracle). Delay one turn only to finish a triple. The upgrade cost drops by 1 for each turn you wait."
+  "upgradeTiming": "Upgrade on relic tiers. January's relics: Tier 2 ~turn 3 (Ritual Dagger), Tier 3 ~turn 5 (Imperial Urn), Tier 4 ~turn 7 (Skypiercer, plus Gloating Weaver and Crimson Tonalli), Tier 5 ~turn 9 (Radiant Idol, Altar of Quetzal, Playday Oracle). Delay one turn only to finish a triple. The upgrade cost drops by 1 for each turn you wait."
  },
  "goldenPriorities": [
   {
@@ -3214,9 +3206,9 @@
  "gamePlans": [
   {
    "name": "Blood Price (Sacrifice + Paragon Factory)",
-   "opener": "Tier 1: Papalotl Coinbearer for coins, Flowing Ameyalli as the first Ritual(1) body, Coyotl Fetcher for an Offering. Upgrade to Tier 2 around turn 3 and take Marching Beat. Mazatl Sprite eats spare Tier 1s card-neutrally. Devoted/Blood-Pledge Spear Thrower start the sacrifice counter.",
-   "midgame": "Tier 3: Imperial Urn. Floating Ghost Stepper + Gift-Knitting Bloodblade make every sacrifice a team buff. Lurking Wind Splitter on fodder. Tier 4: Crimson Tonalli as soon as you see it, Gold-Sleigh Sunspear with Ancient Crest for 2 Paragons. Aim for 5+ sacrifices by turn 7.",
-   "endgame": "Tier 5: Playday Oracle with Pa-Rum-Pum Drummer to its right (a Paragon and a sacrifice every Start Turn), Sacrificial Chalchi, Starbound Ruler. Take Fortune Blade. Final 6: slots 1-2 your biggest bodies (Starbound Ruler, best Paragon/Guardian), slot 3 Crimson Tonalli (Taunt), back row Playday Oracle + Pa-Rum-Pum Drummer side by side and Sacrificial Chalchi. Sell or sacrifice the early Ritual(1) bodies to make room; the extra Paragons/Guardians replace them.",
+   "opener": "Tier 1: Papalotl Coinbearer for coins, Flowing Ameyalli as the first Ritual(1) body, Coyotl Fetcher for an Offering. Upgrade to Tier 2 around turn 3 and take Ritual Dagger. Mazatl Sprite eats spare Tier 1s card-neutrally. Devoted/Blood-Pledge Spear Thrower start the sacrifice counter.",
+   "midgame": "Tier 3: Imperial Urn. Floating Ghost Stepper + Gift-Knitting Bloodblade make every sacrifice a team buff. Lurking Wind Splitter on fodder. Tier 4: Crimson Tonalli as soon as you see it, Gold-Sleigh Sunspear for a Paragon. Aim for 5+ sacrifices by turn 7.",
+   "endgame": "Tier 5: Playday Oracle with Pa-Rum-Pum Drummer to its right (a Paragon and a sacrifice every Start Turn), Sacrificial Chalchi, Starbound Ruler. Radiant Idol is the January relic. Final 6: slots 1-2 your biggest bodies (Starbound Ruler, best Paragon/Guardian), slot 3 Crimson Tonalli (Taunt), back row Playday Oracle + Pa-Rum-Pum Drummer side by side and Sacrificial Chalchi. Sell or sacrifice the early Ritual(1) bodies to make room; the extra Paragons/Guardians replace them.",
    "keyPieces": [
     "Crimson Tonalli",
     "Playday Oracle",
@@ -3235,10 +3227,10 @@
     "Chimalma"
    ],
    "relics": [
-    "Marching Beat",
+    "Ritual Dagger#Relic_SK_14_1",
     "Imperial Urn",
-    "Ancient Crest",
-    "Fortune Blade"
+    "Skypiercer",
+    "Radiant Idol#Relic_SK_14_2"
    ],
    "loadout": [
     {
@@ -3308,7 +3300,7 @@
     {
      "card": "Gold-Sleigh Sunspear",
      "budget": "Gift-Bearing Sunspear",
-     "why": "Tier 4 Paragon discover; repeat with Ancient Crest."
+     "why": "Tier 4 Paragon discover (repeatable with Ancient Crest when it is in rotation)."
     },
     {
      "card": "Celestial Weaver",
@@ -3363,7 +3355,7 @@
   },
   {
    "name": "Ritual Clock (Accelerate and Guardians)",
-   "opener": "Flowing Ameyalli + Papalotl Coinbearer + Coyotl Fetcher. Tier 2: Marching Beat, Zealous Spear Thrower (2 reductions per Start Turn) and Floating Ghost Stepper.",
+   "opener": "Flowing Ameyalli + Papalotl Coinbearer + Coyotl Fetcher. Tier 2: Ritual Dagger (January has no Ritual relic), Zealous Spear Thrower (2 reductions per Start Turn) and Floating Ghost Stepper.",
    "midgame": "Gift-Knitting Bloodblade, Eclipse Manifest, Swung Drummer sells. Imperial Urn at Tier 3. Lady Tonalli's Bond at Tier 4 (+3/+3 per reduction each End Turn). Gloating Weaver on Eclipse Manifest for +10/+10 to allies.",
    "endgame": "Tier 5: Altar of Quetzal + Gloating Weaver = 2 Guardians at once. Primordial Vengeance (-2 to all Rituals each Start Turn) and Surging Tide Oracle (2 Offerings/turn). Final 6: 2-3 Guardians in front, back row Primordial Vengeance, Lady Tonalli's Bond (or Floating Ghost Stepper) and one Ritual(1) body; Slammin' Chalchi only if you still have a slot.",
    "keyPieces": [
@@ -3384,10 +3376,10 @@
     "Paladin Galathil"
    ],
    "relics": [
-    "Marching Beat",
+    "Ritual Dagger#Relic_SK_14_1",
     "Imperial Urn",
-    "Ancient Crest",
-    "Fortune Blade"
+    "Skypiercer",
+    "Radiant Idol#Relic_SK_14_2"
    ],
    "loadout": [
     {
@@ -3512,9 +3504,9 @@
   },
   {
    "name": "Shop Feast (Pump the Shop, then eat it)",
-   "opener": "Papalotl Skedaddler (Sell: gives its stats to a Shop unit), Flowing Ameyalli, Lunging Spear Thrower for Offerings. Look for Earnest Squire (neutral) at Tier 3.",
+   "opener": "Papalotl Skedaddler (Sell: gives its stats to a Shop unit), Flowing Ameyalli, Lunging Spear Thrower for Offerings. Take Ritual Dagger at Tier 2. Look for Earnest Squire (neutral) at Tier 3.",
    "midgame": "Gift-Knitting Bloodblade ('everywhere' also grows Shop copies), Duping Wind Splitter to convert Shop stats into an ally, Candy-Cane Soldier for free refreshes, Imperial Urn. Tier 4: Flexing Cuicapicqui + Mazatl Seeker. Buy before you sacrifice.",
-   "endgame": "Primordial Exorcist + Tide Bender (2 Offerings/turn into Exorcist, which pumps the Shop every turn). Starbound Ruler eats the Flexing wipes. Altar of Divinity discovers Xolotl Guardian, whose Ritual(2) absorbs half the pumped Shop. Sacrificial Chalchi for team stats.",
+   "endgame": "Primordial Exorcist + Tide Bender (2 Offerings/turn into Exorcist, which pumps the Shop every turn). Starbound Ruler eats the Flexing wipes. Altar of Divinity discovers Xolotl Guardian, whose Ritual(2) absorbs half the pumped Shop. Radiant Idol (January) puts a random keyword on everything in your first refresh. Sacrificial Chalchi for team stats.",
    "keyPieces": [
     "Primordial Exorcist",
     "Flexing Cuicapicqui",
@@ -3532,10 +3524,10 @@
     "Chimalma"
    ],
    "relics": [
-    "Marching Beat",
+    "Ritual Dagger#Relic_SK_14_1",
     "Imperial Urn",
-    "Ancient Crest",
-    "Fortune Blade"
+    "Skypiercer",
+    "Radiant Idol#Relic_SK_14_2"
    ],
    "loadout": [
     {

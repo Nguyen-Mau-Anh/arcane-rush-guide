@@ -1,7 +1,7 @@
 {
   "dealer": "gorm",
-  "asOfSeason": "Season 9 (Dec 2026)",
-  "summary": "Gorm's two main engines handle enemy boards differently. The Survive engine (Volley Yeti Huckster, Rhino Ravager or Riderless Rhino, Cold as Ice Queen, Peerless Protector) forces its own triggers at Kickstart, so the enemy's Taunt, Barrier or Stealth can't stop it. The Freeze engine (Hailwing Zenith, Tucked Yeti Chonker, Battle-scarred Mountaineer, Giant Jurgen into Glacial Gains: Warcry or Icebreaker) blanks the first swing of each Frostbitten enemy. Frostbite isn't damage, so it lands through Barrier, but it ends as soon as the unit attacks or takes damage. That makes it weak against Multistrike, against self-damage and against units summoned after Kickstart. Gorm has no Flying, and its only Cleave is Cael Splitshot and Rampaging Yeti on the Rocks (after a Survive). Its back-row payoffs (Volley 8/4, Warcry 4/6) depend on column shielding. Its worst matchups are therefore boards that cash in on Gorm's own attacks (Fiddle's Heckles) and boards that hit through columns (Elyra's Piercing). Its best are big-body or low-reach boards with few attackers (Xochi, Tuck) and Cursed swarms whose weak swings become Survive triggers (Mortimer).",
+  "asOfSeason": "Season 10 (Jan 2027)",
+  "summary": "Gorm's two main engines handle enemy boards differently. The Survive engine (Volley Yeti Huckster, Rhino Ravager or Riderless Rhino, Cold as Ice Queen, Peerless Protector) forces its own triggers at Kickstart, so the enemy's Taunt, Barrier or Stealth can't stop it. The Freeze engine (Hailwing Zenith, Tucked Yeti Chonker, Battle-scarred Mountaineer, Giant Jurgen into Glacial Gains: Warcry, Icebreaker or Rhino Juggernaut) blanks the first swing of each Frostbitten enemy. Frostbite isn't damage, so it lands through Barrier, but it ends as soon as the unit attacks or takes damage. That makes it weak against Multistrike, against self-damage and against units summoned after Kickstart. Gorm has no Flying, and its only Cleave is Cael Splitshot and Rampaging Yeti on the Rocks (after a Survive). Its back-row payoffs (Volley 8/4, Warcry 4/6) depend on column shielding. Its worst matchups are therefore boards that cash in on Gorm's own attacks (Fiddle's Heckles) and boards that hit through columns (Elyra's Piercing). Its best are big-body or low-reach boards with few attackers (Xochi, Tuck) and Cursed swarms whose weak swings become Survive triggers (Mortimer).",
   "vs": [
     {
       "opponent": "thunk",
@@ -32,8 +32,7 @@
         "Hailwing Zenith",
         "Shamrock Hitman",
         "Bus Parker Tetsudo",
-        "Protective Yeti Chonker",
-        "Hearthkeeper's Mark"
+        "Protective Yeti Chonker"
       ]
     },
     {
@@ -42,7 +41,7 @@
       "verdict": "Even",
       "why": "Roni scales in the Recruit Phase (Unifying Swordmaster, Recurring Archivist, Faelan Twinspell), so Gorm's in-combat Frostbite can't touch its growth. Its combat side is fragile, though. Its many Barriers break on the first damage of any kind, so Cael Splitshot's Cleave, Rampaging Yeti on the Rocks' Cleave and Huckster ability damage strip several of them. Frostbite isn't damage and lands through Barrier. Windstrike Grandmaster's Tier 2 Multistrike row is Roni's only early pressure, and a Kickstart Frostbite blanks one of those swings. Roni's Ranged carries take no return damage, but a Gorm defender that lives through the hit still triggers Survive. Quickshot Archer attacks every enemy unit summoned in combat, so Gorm's summon pieces (Scheming Yeti Munchkins' Death, Yaketi Yeti Bros, Mama Yeti No-Hands) feed it. Both peak at Tier 5.",
       "howToWin": [
-        "Take Group rounds 2-5 before Roni's Tier 4-5 Recall chain is online: Hunting Wolf Gang, Apex Wolf Gang plus Eager Mountaineer, and Yeti Fur at the Tier 2 upgrade.",
+        "Take Group rounds 2-5 before Roni's Tier 4-5 Recall chain is online: Hunting Wolf Gang, Apex Wolf Gang plus Eager Mountaineer, and Fjordwarden's Armor at the Tier 2 upgrade.",
         "Go for the self-forced Survive line (Volley Yeti Huckster, Rhino Ravager, Cold as Ice Queen, Peerless Protector). It doesn't need Roni to attack into you.",
         "Bring Cleave to break Barrier walls (Oakheart Warden, Faelan Twinspell's Barrier): Cael Splitshot, plus Rampaging Yeti on the Rocks once a Survive gives it Cleave.",
         "Skip summon-based Yeti lines (Yaketi Yeti Bros, Mama Yeti No-Hands) while Quickshot Archer is on their board."
@@ -101,14 +100,14 @@
       "opponent": "barmund",
       "score": 0,
       "verdict": "Even",
-      "why": "Barmund scales almost entirely in the Recruit Phase (Cheerer's Union +5/+5 per Cheers, Toastmaster Thorim, Grand Vaultkeeper, Dromlim Smash). In combat its only disruption is Overwhelm on AWOL Warcrier and Dromlim Smash. A Kickstart Frostbite on one of those carries zeroes its first swing, and with it the spill. Its Barrier wall (Skab's Shield gives all allies Barrier at Kickstart, plus Vaultkeeper Taunts) neither blocks Frostbite nor slows Gorm's self-forced Survive sweep. Both are slow and peak at Tier 5. Golden Cheerer's Union can grow faster per turn than Gorm, while Warcry and Ravager bank permanent stats during the fight. Tempo and slot contention decide it.",
+      "why": "Barmund scales almost entirely in the Recruit Phase (Cheerer's Union +5/+5 per Cheers, Toastmaster Thorim, Grand Vaultkeeper, Dromlim Smash). In combat its only disruption is Overwhelm on AWOL Warcrier and Dromlim Smash. A Kickstart Frostbite on one of those carries zeroes its first swing, and with it the spill. Its Barrier wall (Skab's Shield, not in the January rotation, gives its front-left ally Barrier at Kickstart, plus Vaultkeeper Taunts) neither blocks Frostbite nor slows Gorm's self-forced Survive sweep. Both are slow and peak at Tier 5. Golden Cheerer's Union can grow faster per turn than Gorm, while Warcry and Ravager bank permanent stats during the fight. Tempo and slot contention decide it.",
       "howToWin": [
-        "Barmund's T1-T2 board is weak and its engine starts with the Tier 4 Unions (turns 6-7). Bank Group Stage wins early with Wolf Gangs, Yeti Fur and Renowned Glacier Trader coins.",
+        "Barmund's T1-T2 board is weak and its engine starts with the Tier 4 Unions (turns 6-7). Bank Group Stage wins early with Wolf Gangs, Fjordwarden's Armor and Renowned Glacier Trader coins.",
         "Use Shamrock Hitman (strongest unit on each side) or Hailwing Zenith to Frostbite AWOL Warcrier or Dromlim Smash so its first Overwhelm swing deals 0.",
         "Use Cleave (Rampaging Yeti on the Rocks, Cael Splitshot) to strip Skab's Shield Barriers three at a time.",
         "In the Final Stage, aim for 4+ Nord attacks per combat under Warcry. Each pays +3/+3 x Frostbites this turn to all your units permanently, which keeps pace with Union turns."
       ],
-      "positioning": "Overwhelm spill hits a random enemy, so the back row isn't safe. Keep Bus Parker Tetsudo on board to redirect damage aimed at Nords, or put Hearthkeeper's Mark HP on Volley and Warcry. Put Taunts in front so Warcrier swings into Barrier or Taunt bodies first.",
+      "positioning": "Overwhelm spill hits a random enemy, so the back row isn't safe. Keep Bus Parker Tetsudo on board to redirect damage aimed at Nords, or put extra HP (Peerless Protector, Elite Protector) on Volley and Warcry. Put Taunts in front so Warcrier swings into Barrier or Taunt bodies first.",
       "threats": [
         "AWOL Warcrier",
         "Dromlim Smash",
@@ -161,7 +160,7 @@
       "opponent": "tuck",
       "score": 1,
       "verdict": "Favored",
-      "why": "Gorm wins the race. Tuck's engine is Tier 5 (Admiral Booty Bill, Bodacious Booty, Seraphine Bloodwind) and spikes on turns 8-10. Gorm's Survive engine is Tier 4 (turns 6-8) and puts board-wide permanent DMG on every unit at Kickstart. Tuck's Bounty axis needs Gorm units to take damage or die (Bloodhound Bounty Hunter on first damage, Bounties dropping Treasures on death). Gorm's Barrier and Berserk front (Ravager, Riderless, Cold as Ice Queen, Peerless Protector, Hearthkeeper's Mark +12 HP) loses fewer bodies, and Frostbitten Pirates swing for 0 once. Tuck's combat axis (Staycation Leviathan's Kickstart Treasures, Sun-Kissed Seraphine) doesn't threaten Gorm's back row, because Tuck has little reach (only Sunken Tidal's Cleave). Gorm can't reach Tuck's back row either, and Plunder growth is shop-phase and permanent. So the edge is mainly in the Group Stage, and a long Final Stage narrows it.",
+      "why": "Gorm wins the race. Tuck's engine is Tier 5 (Admiral Booty Bill, Bodacious Booty, Seraphine Bloodwind) and spikes on turns 8-10. Gorm's Survive engine is Tier 4 (turns 6-8) and puts board-wide permanent DMG on every unit at Kickstart. Tuck's Bounty axis needs Gorm units to take damage or die (Bloodhound Bounty Hunter on first damage, Bounties dropping Treasures on death). Gorm's Barrier and Berserk front (Ravager, Riderless, Cold as Ice Queen, Peerless Protector, HP buffs) loses fewer bodies, and Frostbitten Pirates swing for 0 once. Tuck's combat axis (Staycation Leviathan's Kickstart Treasures, Sun-Kissed Seraphine) doesn't threaten Gorm's back row, because Tuck has little reach (only Sunken Tidal's Cleave). Gorm can't reach Tuck's back row either, and Plunder growth is shop-phase and permanent. So the edge is mainly in the Group Stage, and a long Final Stage narrows it.",
       "howToWin": [
         "Be at Tier 4 with Volley Yeti Huckster plus Rhino Ravager by turn 6-7, then win the Group rounds before Admiral Booty Bill lands.",
         "Frostbite their big front Pirates at Kickstart (Hailwing Zenith, Tucked Yeti Chonker) so the first swings deal 0 and your Survive units live.",
@@ -184,8 +183,7 @@
         "Rhino Ravager",
         "Riderless Rhino",
         "Hailwing Zenith",
-        "Getova Here",
-        "Hearthkeeper's Mark"
+        "Getova Here"
       ]
     },
     {
@@ -254,7 +252,7 @@
       "howToWin": [
         "Win Group rounds 3-5 with the Tier 4 Survive sweep while Xochi's sacrifice counters are still low.",
         "Frostbite the Paragon or Guardian bodies at Kickstart. Golden Hailwing Zenith ('Frostbite all enemy units and myself') blanks the whole first wave.",
-        "Run Icebreaker or Warcry. Big 25-DMG bodies hit by Frostbite are each a zero-out trigger for Glacial Gains: Icebreaker, and Warcry counts every Frostbite.",
+        "Run Icebreaker or Warcry. Big 25-DMG bodies hit by Frostbite are each a zero-out trigger for Glacial Gains: Icebreaker (+5/+5 to your units permanently), and Warcry counts every Frostbite.",
         "Don't stall into the late Final Stage without a scaler. Starbound Ruler and Beach Bod Chalchi keep growing."
       ],
       "positioning": "Xochi has no back-row reach, so use the default shell: Taunts in slots 1-2, Volley in slot 5, Warcry or Icebreaker in slot 4 or 6. Keep Barrier bodies on the Blood Bond side so the shared damage hits Barrier first.",
@@ -316,7 +314,7 @@
         "Clear spider and Risen tokens with Rampaging Yeti on the Rocks (Multistrike, plus Cleave after a Survive) to break Mortimer's Taunt chain.",
         "Use Getova Here to bring Zombie Shelob Syphi and the Riptide banks into your front-row attackers."
       ],
-      "positioning": "Ungoliant-Phobia's ping strips Barriers, so give Volley (8/4) real HP behind Cold as Ice Queen: Hearthkeeper's Mark +12 HP, Elite Protector or Peerless Protector buffs. Put high-HP Survive units in front so Madame Ghoulish's 10-DMG Cursed swing doesn't one-shot them.",
+      "positioning": "Ungoliant-Phobia's ping strips Barriers, so give Volley (8/4) real HP behind Cold as Ice Queen: Elite Protector or Peerless Protector buffs, or Hearthkeeper's Mark (+7 HP) when it rotates back. Put high-HP Survive units in front so Madame Ghoulish's 10-DMG Cursed swing doesn't one-shot them.",
       "threats": [
         "Madame Ghoulish",
         "Zombie Shelob Syphi",
@@ -332,18 +330,17 @@
         "Volley Yeti Huckster",
         "Rampaging Yeti on the Rocks",
         "Bicycle Kick Yeti Chonker",
-        "Getova Here",
-        "Hearthkeeper's Mark"
+        "Getova Here"
       ]
     },
     {
       "opponent": "fiddle",
       "score": -1,
       "verdict": "Unfavored",
-      "why": "Gorm is unfavored. Heckle reads 'Before an enemy attacks X times, do something', so every Gorm swing fires each Fiddle Heckle(1) unit before the hit lands: Delirious Duo (+6/+3 to Fiddle's units permanently), After-You Straggler (+3/+1 to allies permanently), Nasty Heckler (2 allies +2 DMG permanently), and Chant-Charged Outrider adds +7/+1 to Fiddle's units for every Heckle triggered, while Rampant-Ref Dodo re-triggers the other Heckles. Most of Gorm's payoffs need attacks: Glacial Gains: Warcry triggers 'When a Nord attacks', Volley Yeti Huckster's Attack half needs a swing, and the Multistrike versions (Enraged Yeti on the Rocks, Rampaging Yeti on the Rocks) attack twice, so each of them Heckles twice. Gorm's main defensive tool, Frostbite ('DMG is reduced ... until it Attacks or takes damage'), only blanks swings. It does not stop Heckle, Death or Kickstart effects, and that is where Fiddle's damage comes from: Dangler pings (Scorching Dangler, Dangler Surprise), Tumbler Trap's Death (2 DMG), Toxic Trap's Death (5 DMG, then Poisoned) and Megashroom Poisoned. Frostbite is also wasted on 0-DMG Tumbler Traps, and Traps summoned mid-combat (Junkpiled Sapper's Attack, Euphoric Sapper's Death) dodge Kickstart Frostbite. Gorm's counterplay is real but not enough to swing it. The Kickstart halves of Volley Yeti Huckster and Rhino Ravager, plus Tucked Yeti Chonker's forced Survive, scale without attacking. Glacial Gains: Warcry with 2-3 Frostbites a turn pays +6-9/+6-9 per Nord attack, which roughly matches one Delirious Duo Heckle. That keeps it at -1, not -2.",
+      "why": "Gorm is unfavored. Heckle reads 'Before an enemy attacks X times, do something', so every Gorm swing fires each Fiddle Heckle(1) unit before the hit lands: Delirious Duo (+6/+3 to Fiddle's units permanently), After-You Straggler (+3/+1 to allies permanently), Nasty Heckler (2 allies +2 DMG permanently), and Chant-Charged Outrider adds +7/+1 to Fiddle's units for every Heckle triggered, while Rampant-Ref Dodo re-triggers the other Heckles. Most of Gorm's payoffs need attacks: Glacial Gains: Warcry triggers 'When a Nord attacks', Volley Yeti Huckster's Attack half needs a swing, and the Multistrike versions (Enraged Yeti on the Rocks, Rampaging Yeti on the Rocks) attack twice, so each of them Heckles twice. Gorm's main defensive tool, Frostbite ('DMG is reduced ... until it Attacks or takes damage'), only blanks swings. It does not stop Heckle, Death or Kickstart effects, and that is where Fiddle's damage comes from: Dangler pings (Scorching Dangler, Dangler Surprise), Tumbler Trap's Death (2 DMG), Toxic Trap's Death (5 DMG, then Poisoned) and Megashroom Poisoned. Frostbite is also wasted on 0-DMG Tumbler Traps, and Traps summoned mid-combat (Junkpiled Sapper's Attack, Euphoric Sapper's Death) dodge Kickstart Frostbite. Gorm's counterplay is real but not enough to swing it. The Kickstart halves of Volley Yeti Huckster and Rhino Ravager, plus Tucked Yeti Chonker's forced Survive, scale without attacking. Glacial Gains: Warcry with 2-3 Frostbites a turn pays +6-9/+6-9 per Nord attack, which roughly matches one Delirious Duo Heckle. Glacial Gains: Icebreaker is a second way around Heckles: +5/+5 permanently to your units per unit taken to 0 DMG, with no attack needed (0-DMG Traps give nothing). That keeps it at -1, not -2.",
       "howToWin": [
         "Scale before combat swings start. Rhino Ravager's Kickstart (+6 DMG to your units permanently per ally with Survive), Volley Yeti Huckster's Kickstart (trigger all your Survive abilities) and Tucked Yeti Chonker's Kickstart (trigger an ally's Survive, then Frostbite 2 enemies) all resolve without attacking, so they don't feed Heckles.",
-        "Stack Frostbites before your Nords swing so Glacial Gains: Warcry pays +3/+3 per Frostbite on each Nord attack. With 2-3 Frostbites that's +6-9/+6-9 per swing, which keeps pace with Delirious Duo's +6/+3 per Heckle.",
+        "Stack Frostbites before your Nords swing so Glacial Gains: Warcry pays +3/+3 per Frostbite on each Nord attack. With 2-3 Frostbites that's +6-9/+6-9 per swing, which keeps pace with Delirious Duo's +6/+3 per Heckle. Or run Glacial Gains: Icebreaker in that slot, which pays at Kickstart without a single swing.",
         "Aim Frostbite at Fiddle's damage dealers (Rampant-Ref Dodo, Chant-Charged Outrider, Delirious Duo), never at 0-DMG Tumbler Traps. It won't stop their Heckles, but it blanks their swings.",
         "In Clan War prep runs and Gauntlet, don't cast the dealer spell Oaken Edge ('Give Multistrike to a random ally'). Every extra swing is another Heckle for Fiddle.",
         "Press during Group rounds 2-4, before Fiddle reaches Tier 5 (Rampant-Ref Dodo, Chant-Charged Outrider, Overhead Outrider) and Heckle scaling snowballs."
@@ -368,17 +365,18 @@
         "Tucked Yeti Chonker",
         "Glacial Gains: Warcry",
         "Cael Splitshot",
-        "Getova Here"
+        "Getova Here",
+        "Glacial Gains: Icebreaker"
       ]
     },
     {
       "opponent": "elyra",
       "score": -1,
       "verdict": "Unfavored",
-      "why": "Elyra's Piercing units (Moonlit Strix, Titanic Talos, Ominous Talos, and Lightweaver Ambrose with Multistrike and 'Attack: Double my DMG') deal their damage to every enemy in the target's column. Gorm's whole layout puts Volley Yeti Huckster (8/4) or Warcry (4/6) behind a Taunt in the same column, so a Piercing hit on Cold as Ice Queen in slot 2 also hits slot 5. Elyra's scaling is shop-phase (Harmonic Astrolabe's End Turn, Recursive Fizzlewick's recasts), which Frostbite can't touch. Spellweaver Beatrix pays at Kickstart and on Attack, and Frostbite doesn't stop Attack triggers. Elyra spikes at Tier 4 like Gorm and ends among the strongest late. Gorm's outs: Frostbite on a single carry (Starbound Zephyr line, Shamrock Hitman), and Bus Parker Tetsudo absorbing the damage Piercing deals to Nords.",
+      "why": "Elyra's Piercing units (Moonlit Strix, Titanic Talos and Ominous Talos) deal their damage to every enemy in the target's column, and Lightweaver Ambrose (Multistrike, 'Attack: Double my DMG', no longer Piercing) is a heavy single hitter. Gorm's whole layout puts Volley Yeti Huckster (8/4) or Warcry (4/6) behind a Taunt in the same column, so a Piercing hit on Cold as Ice Queen in slot 2 also hits slot 5. Elyra's scaling is shop-phase (Harmonic Astrolabe's End Turn, Recursive Fizzlewick's recasts), which Frostbite can't touch. Spellweaver Beatrix pays at Kickstart and on Attack, and Frostbite doesn't stop Attack triggers. Elyra spikes at Tier 4 like Gorm and ends among the strongest late. Gorm's outs: Frostbite on a single carry (Starbound Zephyr line, Shamrock Hitman), and Bus Parker Tetsudo absorbing the damage Piercing deals to Nords.",
       "howToWin": [
         "Pressure Group rounds 2-5. Elyra is weak before Tier 4 (Harmonic Astrolabe), and Gorm's T1-T3 Wolf Gang and Ice Queen board can take those rounds.",
-        "Against Piercing, run Bus Parker Tetsudo ('When a Nord would take damage, I take it instead') with HP from Elite Protector or Hearthkeeper's Mark, so one big unit takes the column hits.",
+        "Against Piercing, run Bus Parker Tetsudo ('When a Nord would take damage, I take it instead') with HP from Elite Protector or Orwin, so one big unit takes the column hits.",
         "Use Shamrock Hitman on Lightweaver Ambrose or the Zephyr-fed carry to blank its first swing.",
         "Spread the stats board-wide (Ravager, Riderless), so even when Piercing kills the Volley column the rest of the board keeps the permanent gains."
       ],
@@ -397,7 +395,6 @@
         "Bus Parker Tetsudo",
         "Elite Protector",
         "Shamrock Hitman",
-        "Hearthkeeper's Mark",
         "Riderless Rhino",
         "Getova Here"
       ]
@@ -465,11 +462,11 @@
             }
           ],
           "howItWorks": [
-            "Voidbound Blade (Mortimer Tier 4 relic). The December rotation offers its Epic level (Relic_S8_5_lvl5): 'Kickstart: Trigger the Death ability of a random ally.' The 2- and 3-ally texts belong to the Legendary and Ancient levels, which this rotation doesn't offer.",
+            "Voidbound Blade (Mortimer Tier 4 relic). It is not in the January 2027 rotation; December 2026 last offered its Epic level (Relic_S8_5_lvl5): 'Kickstart: Trigger the Death ability of a random ally.' The 2- and 3-ally texts belong to the Legendary and Ancient levels, which that rotation didn't offer.",
             "Fill the board with Nords whose Death abilities pay permanently: Touchline Tantrum Glacial Gains (+10 DMG per Nord on the board), Hunting Wolf Gang (+3/+3 to me and your units) and Knee Slide Yeti Huckster (Survive sweep).",
             "At Kickstart every Nord is still alive, so if the Blade picks Touchline it counts the maximum: 6 Nords means +60 DMG permanently to every unit.",
             "With Shaman Pyra ('The first ally's Death ability to trigger in combat triggers an extra time'), the Blade's trigger fires twice. It picks one random ally, so the more Death-ability allies on the board, the fewer whiffs.",
-            "The cost: Voidbound Blade takes the Tier 4 relic pick instead of Hearthkeeper's Mark."
+            "The cost: Voidbound Blade takes the Tier 4 relic pick instead of Gorm's own."
           ]
         }
       ]
@@ -563,8 +560,8 @@
     },
     {
       "partner": "barmund",
-      "rating": "B",
-      "why": "Barmund's Units are Dwarf-locked, but its Dec Tier 5 relic Skab's Shield gives every ally Barrier at Kickstart. Barrier ignores the first damage of any kind, so each Gorm Survive unit is guaranteed to survive its first exchange, attacking or defending. It is a real alternative to Yak's Saddle, which does nothing in the Group Stage.",
+      "rating": "C",
+      "why": "Barmund's Units are Dwarf-locked, but its Tier 5 relic Skab's Shield (last offered in December 2026, not in the January 2027 rotation) gives your front-left ally Barrier at Kickstart at the Epic level that rotation offered. Barrier ignores the first damage of any kind, so a Gorm Survive unit in slot 1 is guaranteed to survive its first exchange, attacking or defending. It covers one unit only; Barrier for every ally is the Ancient level, which the rotation didn't offer.",
       "crossCombos": [
         {
           "name": "Shielded Survive Lock",
@@ -579,10 +576,6 @@
             },
             {
               "type": "unit",
-              "name": "Riderless Rhino"
-            },
-            {
-              "type": "unit",
               "name": "Peerless Protector"
             },
             {
@@ -591,10 +584,10 @@
             }
           ],
           "howItWorks": [
-            "Skab's Shield: 'Kickstart: Give your allies Barrier.'",
-            "Survive reads 'When you survive an attack (either you attack an enemy or an enemy attacks you)'. With Barrier on, the first hit each unit takes, attack or return damage, is ignored, so that exchange is always survived.",
-            "Volley Yeti Huckster (8/4) survives its first swing and the first hit aimed at it, so it gets more 'Attack: Trigger all Survive abilities' sweeps before it dies.",
-            "Riderless Rhino and Peerless Protector bank their permanent Survive payoffs on every survived exchange."
+            "Skab's Shield (Epic): 'Kickstart: Give your front-left ally Barrier.' Only slot 1 gets it, so choose one Survive unit without Barrier of its own.",
+            "Survive reads 'When you survive an attack (either you attack an enemy or an enemy attacks you)'. With Barrier on, the first hit the slot 1 unit takes, attack or return damage, is ignored, so that exchange is always survived.",
+            "Volley Yeti Huckster (8/4) in slot 1 survives the first hit it takes, so it can get more 'Attack: Trigger all Survive abilities' sweeps before it dies.",
+            "Peerless Protector is the sturdier slot 1 choice: it banks its permanent Survive payoff on every survived exchange."
           ]
         }
       ]
@@ -713,7 +706,7 @@
             "Quadrislash Abomination: 'Kickstart: Double your strongest unit's DMG, it attacks immediately.'",
             "When Volley Yeti Huckster is your strongest unit (8 base DMG plus its own +3/+3 per Survive), that extra attack fires 'Attack: Trigger all Survive abilities of your units' once more.",
             "Any Nord making that attack also pays Glacial Gains: Warcry's +3/+3 per Frostbite this turn to all your units.",
-            "Volley is 8/4, and the hero doesn't name a target, so the return hit can kill it. This is safest once Volley has Barrier (in Clan War prep runs and Gauntlet, the dealer spell Safeguard) or extra HP (Hearthkeeper's Mark)."
+            "Volley is 8/4, and the hero doesn't name a target, so the return hit can kill it. This is safest once Volley has Barrier (in Clan War prep runs and Gauntlet, the dealer spell Safeguard) or extra HP (Peerless Protector, Orwin)."
           ]
         }
       ]

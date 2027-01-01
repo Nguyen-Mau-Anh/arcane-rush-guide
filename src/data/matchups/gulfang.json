@@ -185,7 +185,7 @@
       "opponent": "elyra",
       "score": 1,
       "verdict": "Favored",
-      "why": "Both decks are slow until Tier 4. Harmonic Astrolabe's End Turn gains can't be stopped in combat, but Elyra's combat payout and carries are reachable. Spellweaver Beatrix is 4/4 with 'Kickstart and Attack: Give your units +6/+6 permanently for each Focus Spell cast this turn', and it pays on every swing only while alive in the back row. Gulfang's Flying and Cleave reach it. Elyra's single-carry lines (Starbound Zephyr casts recast on Recursive Fizzlewick) are open to Capture, and Elyra has no Capture or destroy of its own. Its Taunt (Archmagus Fizzlewick, Monolithic Talos) doesn't stop Surging Chaos, which ignores keywords. Elyra's threat is Piercing: Lightweaver Ambrose ('Multistrike. Piercing. Attack: Double my DMG') hits a whole column. Favored.",
+      "why": "Both decks are slow until Tier 4. Harmonic Astrolabe's End Turn gains can't be stopped in combat, but Elyra's combat payout and carries are reachable. Spellweaver Beatrix is 4/4 with 'Kickstart and Attack: Give your units +6/+6 permanently for each Focus Spell cast this turn', and it pays on every swing only while alive in the back row. Gulfang's Flying and Cleave reach it. Elyra's single-carry lines (Starbound Zephyr casts recast on Recursive Fizzlewick) are open to Capture, and Elyra has no Capture or destroy of its own. Its Taunt (Archmagus Fizzlewick, Monolithic Talos) doesn't stop Surging Chaos, which ignores keywords. Elyra's threats are Lightweaver Ambrose ('Multistrike. Attack: Double my DMG'; it no longer has Piercing) and Piercing from Titanic Talos, which hits a whole column. Favored.",
       "howToWin": [
         "Kill Spellweaver Beatrix before it attacks, with Flying (Extremely Sore Loser, Engulfing Menace, Pyrotechnics Subjugator). Its Attack payout is permanent and repeats each swing.",
         "Put a Maw opposite the stacked carry (Recursive Fizzlewick or Archmagus Fizzlewick). Capture removes it for as long as Maw lives.",
@@ -201,7 +201,7 @@
     {
       "partner": "mortimer",
       "rating": "S",
-      "why": "Mortimer's summon payoffs count ANY unit you summon, not just Undead. Doyenne Ghoulish: 'When you summon a unit in combat, give it +8/+8'. Ascended Syphi: '+5/+5 for each unit you summoned in combat this game'. Its December Tier 4 relic Voidbound Blade (Epic level in the December rotation) reads 'Kickstart: Trigger the Death ability of a random ally.' Gulfang's Kickstart and Death summoners feed all three. Mortimer's Undead-only payoffs (Madame Ghoulish 'your Undead', Deathly Invoker 'an Undead', Spider Queen Syphi) do NOT help Dragons, so leave them out.",
+      "why": "Mortimer's summon payoffs count ANY unit you summon, not just Undead. Doyenne Ghoulish: 'When you summon a unit in combat, give it +8/+8'. Ascended Syphi: '+5/+5 for each unit you summoned in combat this game'. Its January Tier 5 relic Jinxed Juju (the signature one, Relic_SK_16_5) gives the first two units you summon in combat +12/+12 and Taunt, whatever their faction. Gulfang's Kickstart and Death summoners feed all three. Voidbound Blade, the Death-trigger relic used below, was last offered in December and is not in the January rotation. Mortimer's Undead-only payoffs (Madame Ghoulish 'your Undead', Deathly Invoker 'an Undead', Spider Queen Syphi) do NOT help Dragons, so leave them out.",
       "crossCombos": [
         {
           "name": "Voidbound Disco",
@@ -214,7 +214,7 @@
             {"type": "keyword", "name": "Death"}
           ],
           "howItWorks": [
-            "Take Voidbound Blade as your Tier 4 relic (December rotation, Epic level): 'Kickstart: Trigger the Death ability of a random ally.'",
+            "In a month that offers it (last in December, not in January), take Voidbound Blade as your Tier 4 relic (Epic level): 'Kickstart: Trigger the Death ability of a random ally.'",
             "When it picks Funkadelic Noxious Drake while it is still alive: 'Death: Summon 3 different Dragons with a Death ability. They attack immediately.' Funkadelic still dies later and fires its Death again.",
             "Lonewing Huffer ('Death: Summon a Tier 1 Dragon (increases Tier every turn)') is another good pick. Run mostly Death units so the random pick lands on one.",
             "Summons need empty slots, so keep the board at 3-4 units.",
@@ -257,7 +257,7 @@
     {
       "partner": "saya",
       "rating": "A",
-      "why": "Saya pays for Ninjas summoned in combat (Shuriken Savant, Saya's Fist, Nightclaw Posse), and Gulfang has cards that summon copies of other units. Ravenous Ru summons a copy of the ally it captured, and Gluttonous Wyrmlings summons a plain copy of the last unit it devoured. A copied Saya Ninja is a Ninja summoned in combat, so its Ambush fires and the Saya payoffs count it. In the other direction, Saya's December Tier 5 relic Oni Spirit turns one of your Dragons into a mid-combat summon for Gulfang's 'Dragon summoned in combat' payoffs.",
+      "why": "Saya pays for Ninjas summoned in combat (Shuriken Savant, Saya's Fist, Nightclaw Posse), and Gulfang has cards that summon copies of other units. Ravenous Ru summons a copy of the ally it captured, and Gluttonous Wyrmlings summons a plain copy of the last unit it devoured. A copied Saya Ninja is a Ninja summoned in combat, so its Ambush fires and the Saya payoffs count it. In the other direction, one of Saya's two Oni Spirit relics (Relic_SK_7_1, last offered in December; January's Oni Spirit is a different relic that summons a copy of a unit in your hand) turns one of your Dragons into a mid-combat summon for Gulfang's 'Dragon summoned in combat' payoffs.",
       "crossCombos": [
         {
           "name": "Hostage Shuriken",
@@ -286,7 +286,7 @@
             {"type": "keyword", "name": "Capture"}
           ],
           "howItWorks": [
-            "Oni Spirit (Tier 5 relic): 'Kickstart: Your front-left unit captures the ally to its right.' Put Snarling Basilisk (Taunt, Barrier) in slot 1 and a Dragon in slot 2.",
+            "Oni Spirit (Relic_SK_7_1, Tier 5; not in the January rotation): 'Kickstart: Your front-left unit captures the ally to its right.' Put Snarling Basilisk (Taunt, Barrier) in slot 1 and a Dragon in slot 2.",
             "Capture: 'Remove a unit. When I die, summon it.' When the Basilisk falls, the Dragon re-enters as a Dragon summoned in combat.",
             "Bonzo Guardian gives it +10 DMG, Thunderstrucked Voltara ('When an ally Dragon is summoned in combat, give it half my DMG') adds half of Voltara's DMG, and both count it toward Dragon Jam.",
             "High-Pitch Sore Loser counts it at End Turn: +4/+4 permanently to your allies."
@@ -313,7 +313,7 @@
     {
       "partner": "roni",
       "rating": "A",
-      "why": "Combo fires when you play any unit of at least the Combo unit's Tier, whatever its faction (community-confirmed). Gulfang's Play-devour chain plays many units and keeps handing you more (Snack-Time Drake Charmer and Offensive Disco Beast each 'get a Dragon'). Windstrike Grandmaster's Kickstart goes to 'the allies in my row', so Dragons get its Multistrike too, which feeds Gulfang's kill payoffs. Roni's December Tier 2 relic Verdant Hand adds +2/+2 to every card those devourers hand you.",
+      "why": "Combo fires when you play any unit of at least the Combo unit's Tier, whatever its faction (community-confirmed). Gulfang's Play-devour chain plays many units and keeps handing you more (Snack-Time Drake Charmer and Offensive Disco Beast each 'get a Dragon'). Windstrike Grandmaster's Kickstart goes to 'the allies in my row', so Dragons get its Multistrike too, which feeds Gulfang's kill payoffs. Roni's Tier 2 relic Verdant Hand (last offered in December, not in January) adds +2/+2 to every card those devourers hand you.",
       "crossCombos": [
         {
           "name": "Windstrike Chaos",
@@ -344,7 +344,7 @@
           "howItWorks": [
             "Glorious Enchanter (Tier 3): 'Combo: Give an ally stats equal to its Tier permanently and Barrier until next turn.' It fires for every Tier 3+ unit you play: Snack-Time Drake Charmer, Salty Sore Loser, the Menaces, Ru.",
             "Snack-Time Drake Charmer: 'Play and Death: Give Dragons everywhere +4/+4 and get a different Dragon.' Offensive Disco Beast: 'Play: Devour an ally to get a Dragon.' Each play hands you another card to play, and so another Combo. Disco Beast is Tier 2, so it only triggers Tier 1-2 Combo units itself.",
-            "Verdant Hand: 'When a unit is added to your hand, give it +2/+2' for each Dragon these hand you.",
+            "Verdant Hand (not in the January rotation): 'When a unit is added to your hand, give it +2/+2' for each Dragon these hand you.",
             "Recurring Archivist: 'End Turn: Give allies +6/+4 for each Combo triggered this turn', permanent and for every ally, Dragons included."
           ]
         }
@@ -353,7 +353,7 @@
     {
       "partner": "brimlet",
       "rating": "B",
-      "why": "Gulfang's 'trigger an ally's Death ability' cards (Wyrm Reanimator's Attack, Master Drake Charmer's Kickstart) work on any ally. That lets them fire Maestro Soulflame's hand discard mid-combat, which sets off Ankle-Breaker Bullish's '+10/+10' to all your units, Dragons included. Brimlet's December Tier 3 relic Minion Spawner gives a unit 'from your most common faction', so on a Dragon-heavy board it hands you free devour fodder. Brimlet's Demon-only cards (Mild Gorgon Zola's discards, Trivela) don't interact.",
+      "why": "Gulfang's 'trigger an ally's Death ability' cards (Wyrm Reanimator's Attack, Master Drake Charmer's Kickstart) work on any ally. That lets them fire Maestro Soulflame's hand discard mid-combat, which sets off Ankle-Breaker Bullish's '+10/+10' to all your units, Dragons included. Brimlet's Tier 3 relic Minion Spawner (last offered in December, not in January) gives a unit 'from your most common faction', so on a Dragon-heavy board it hands you free devour fodder. Brimlet's Demon-only cards (Mild Gorgon Zola's discards, Trivela) don't interact.",
       "crossCombos": [
         {
           "name": "Reanimated Encore",
@@ -380,8 +380,8 @@
             {"type": "unit", "name": "Overcharged Voltara"}
           ],
           "howItWorks": [
-            "Minion Spawner: 'End Turn: Get a unit of your Shop Tier from your most common faction. (4 uses left!)' On a Dragon-majority board, that is a free Dragon each turn.",
-            "Play it next turn and have Hatchling Doubler devour it: 'If it was a Dragon, get 2 Coin Spells.'",
+            "Minion Spawner (Epic level; not in the January rotation): 'Start Turn: Get a Tier 2-3 unit from your most common faction. (3 uses left!)' On a Dragon-majority board, that is a free Dragon on each of 3 turns.",
+            "Play it and have Hatchling Doubler devour it: 'If it was a Dragon, get 2 Coin Spells.'",
             "Guardian Subjugator gives your Dragons +7/+7 per ally devoured, and Overcharged Voltara gives your units +11/+11 at End Turn per unit devoured this turn. A free body becomes stats and coins."
           ]
         }
@@ -390,7 +390,7 @@
     {
       "partner": "fiddle",
       "rating": "B",
-      "why": "Fiddle's own relay (Requiem, Holy Diver Straggler) is Goblin-only, but two of its December relics aren't. Naughty Spanker destroys your front-left unit at Kickstart and summons a copy, which is a Death trigger plus a combat summon. Makeshift Spork makes your first refresh each turn show only Death-ability units, and that is most of Gulfang's summon line.",
+      "why": "Fiddle's own relay (Requiem, Holy Diver Straggler) is Goblin-only, but two of its relics aren't. Both were last offered in December; January's relics with the same names do other things. Naughty Spanker (Relic_SK_4_4) destroys your front-left unit at Kickstart and summons a copy, which is a Death trigger plus a combat summon. Makeshift Spork (Relic_SK_4_1) makes your first refresh each turn show only Death-ability units, and that is most of Gulfang's summon line.",
       "crossCombos": [
         {
           "name": "Spanked Funk",

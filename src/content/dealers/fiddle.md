@@ -1,6 +1,6 @@
 ---
 title: Fiddle — Goblin guide
-summary: How Fiddle's Goblins win with Trap walls, Heckle scaling, Poisoned recoil and Requiem chains, which card to equip in each of the 20 slots, and how to position the front-left slot for the Naughty Spanker relic.
+summary: How Fiddle's Goblins win with Trap walls, Heckle scaling, Poisoned recoil and Requiem chains, which card to equip in each of the 20 slots, and which January 2027 relics to take.
 order: 13
 ---
 
@@ -74,7 +74,7 @@ Stats are the slot's base DMG/HP, doubled when golden. "Comm." is the arcanerush
 
 | Unit | Stats | Comm. | Why it matters |
 |---|---|---|---|
-| [[unit:Prize-Winning Shroomer]] | 4/2 | A | Taunt. Death: summon a Toxic Trap with Taunt and half its DMG. Golden adds Revive. Vyper names it the first Goblin to make golden, and it is the Naughty Spanker target. |
+| [[unit:Prize-Winning Shroomer]] | 4/2 | A | Taunt. Death: summon a Toxic Trap with Taunt and half its DMG. Golden adds Revive. Vyper names it the first Goblin to make golden, and it is the target for the Kickstart version of Naughty Spanker when that relic is in rotation. |
 | [[unit:Euphoric Sapper]] | 3/2 | A | Death: summon a Tumbler Trap with Taunt and Revive. |
 | [[unit:Groupie Sapper]] | 3/2 | A | Requiem. Death: your units get +4/+4, and a quarter of its DMG is split across Goblins. |
 | [[unit:Holy Diver Straggler]] | 3/4 | A | Requiem. Death: Goblins everywhere get +6 DMG. Requiem hands that Death ability to another Goblin, so the buff fires again when that Goblin dies. |
@@ -124,7 +124,7 @@ arcanerushed.app lists three Fiddle play styles: Traps, Poison and Heckle. Requi
   - [[unit:Apex Dodo]]
 - **Supporting cards:**
   - [[unit:Unbothered Dodo]] or [[unit:Prundling Pranksters]] if you lack Apex Dodo
-  - [[relic:Naughty Spanker#Relic_SK_4_4]] (Kickstart version, see Relics)
+  - [[relic:Naughty Spanker#Relic_SK_4_4]] (Kickstart version, last offered December 2026; see Relics)
 - **Why it works:** Traps die in one hit, but Revive, Taunt and Death re-summons mean the enemy spends attacks on bodies worth nothing. Apex Dodo turns one of those bodies into a real threat.
 - ⚠ Apex Dodo and Unbothered Dodo take the Dodo slot, which also holds Rampant-Ref Dodo.
 
@@ -193,37 +193,38 @@ Both hand out Taunt or Revive, which suits a Trap wall (my analysis; both are gr
 
 Fiddle's relics are all dealer-exclusive (`Relic_SK_4_*`). Three names are each used by two different relics: **Naughty Spanker**, **Makeshift Spork** and **Stinky Sock**. Read the text, not just the name.
 
-**Current rotation (December 2026):**
+**Current rotation (January 2027, Season 10, 1 January to 1 February):**
 
 | Shop tier | Relic | Official text | Take it when |
 |---|---|---|---|
-| 2 | [[relic:Makeshift Spork#Relic_SK_4_1]] | Your first Refresh each turn only contains units with Death abilities. | Trap, Requiem and Death lines. It also finds Death units from your other active dealers. |
-| 3 | [[relic:Training Cap]] | Get a spell: "At the start of your turn, get a plain copy of the first ally that died last combat" (1 use). | Your first death is usually a Trap summoner such as Smug Rigger, so this feeds you extra copies for golden. |
-| 4 | [[relic:Vyper Shroom]] | Kickstart: give Barrier and Stealth to your back-right unit. | Protects your slot-6 carry (Outrider, Glowcap Gourmand, Dangler Surprise). |
-| 5 | [[relic:Naughty Spanker#Relic_SK_4_4]] | Kickstart: destroy your front-left unit and summon a copy of it when you have space. | Put a Death unit in slot 1. arcanerushed's setup is a **golden Prize-Winning Shroomer**: it dies, summons its Reviving Taunt Toxic Trap, and comes back. |
+| 2 | [[relic:Makeshift Spork#Relic_SK_4_8]] | Get a spell: "Reduce the cost to upgrade the Shop by 1 for each ally that died last combat." | Any Trap build. Traps and their re-summons die every fight, so one cast can pay for most of an upgrade. Cast it on the turn you upgrade, after a fight where many allies died. |
+| 3 | [[relic:Stinky Sock#Relic_SK_4_2]] | After 3 turns, Discover a Tier 5 Goblin (2 uses). | Every build, if you take it early: you choose from Tier 5 Goblins such as your Dodo (Apex or Rampant-Ref) or Overhead Outrider even if you haven't upgraded to Tier 5 yet. |
+| 4 | [[relic:Tricksta Vuvuzela]] | Kickstart: give an ally Revive. | Boards full of Death or Taunt units. You don't choose the ally, so it is best when every body is worth reviving. |
+| 5 | [[relic:Naughty Spanker#Relic_SK_4_10]] | Start Turn: get a random Golden unit with a Death ability (1 use). | Trap and Requiem lines. A free Golden body, though the unit is random. |
 
-> **Naughty Spanker caution:** in official terminology a "copy" (unlike an "exact copy") is the base version of the card, golden if the original was golden. So it should not keep stats gained during the run. Never put a stat-stacked carry in slot 1 with this relic.
+The Kickstart relics that protected or recycled one slot (Vyper Shroom, the other Naughty Spanker) are gone this month, so a back-row Duo or Outrider needs HP and a Taunt in front of it.
+
+> **Caution for the Kickstart Naughty Spanker (December 2026, not available now):** it destroys your front-left unit and summons a copy. In official terminology a "copy" (unlike an "exact copy") is the base version of the card, golden if the original was golden. So it should not keep stats gained during the run. Never put a stat-stacked carry in slot 1 with this relic.
 
 **Earlier Fiddle relics:**
 
-- The other [[relic:Naughty Spanker#Relic_SK_4_10]] (Start Turn: get a random golden Death unit, 1 use).
-- [[relic:Tricksta Vuvuzela]] (Kickstart: give an ally Revive).
+- December 2026: [[relic:Makeshift Spork#Relic_SK_4_1]] (T2: your first Refresh each turn shows only Death units), [[relic:Training Cap]] (T3: a plain copy of the first ally that died, 1 use), [[relic:Vyper Shroom]] (T4: Kickstart Barrier and Stealth on your back-right unit) and [[relic:Naughty Spanker#Relic_SK_4_4]] (T5: Kickstart destroys your front-left unit and summons a copy; arcanerushed's setup is a **golden Prize-Winning Shroomer** in slot 1).
 - [[relic:Gobbo's No.1 Fan]] (Kickstart: a random back-row enemy attacks immediately. That is an extra enemy attack, which should also count toward Heckle; untested, my analysis).
-- Stinky Sock has two versions: [[relic:Stinky Sock#Relic_SK_4_2|the June one]] discovers a Tier 5 Goblin after 3 turns; [[relic:Stinky Sock#Relic_SK_4_9|the September to November one]] gives a unit of your Shop Tier on your first sell each turn.
+- Stinky Sock has two versions: [[relic:Stinky Sock#Relic_SK_4_2|the June and January one]] discovers a Tier 5 Goblin after 3 turns; [[relic:Stinky Sock#Relic_SK_4_9|the September to November one]] gives a unit of your Shop Tier on your first sell each turn.
 
 ## Spells
 
-- **Fiddle has no dealer spells.** The official Spells entry: "Spells are used in both Clan War and Gauntlet. All players share a pool of 18 spells, which changes each season." The official Clan War guide: "You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total." So dealer spells are **not part of standard ranked runs**; they only appear in Clan War Prep Runs and Gauntlet. The official rotation data shows the pool has changed weekly since June 2026. All 167 dealer spells have effect text on our [Spells](/spells) page, transcribed from the official card art (card-art transcription).
-- **In-run spells** (these appear in every mode, standard runs included): Training Cap's copy spell and the Discover spell you get for playing a golden unit (official beginner guide).
+- **Fiddle has no dealer spells.** The official Spells entry: "Spells are used in both Clan War and Gauntlet. All players share a pool of 18 spells, which changes each season." The official Clan War guide: "You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total." So dealer spells are **not part of standard ranked runs**; they only appear in Clan War Prep Runs and Gauntlet. The official rotation data shows the pool has changed weekly since June 2026. All 173 dealer spells have effect text on our [Spells](/spells) page, transcribed from the official card art (card-art transcription).
+- **In-run spells** (these appear in every mode, standard runs included): January's Makeshift Spork upgrade-discount spell and the Discover spell you get for playing a golden unit (official beginner guide).
 
 ## Positioning
 
 The board has two rows: slots 1–3 in front, 4–6 behind. Slot 1 shields slot 4, slot 2 shields 5, and slot 3 shields 6. Attacks, Kickstarts and End Turns run in slot order 1→6.
 
 - **Traps and Trap summoners go in the front row.** Traps only do their job when attacked. Smug Rigger and Taunt Shroomers belong in slots 1–3.
-- **Slot 1 is the Naughty Spanker slot.** Put the Death unit you want destroyed and copied there.
+- **Slot 1 is the Naughty Spanker slot** in months the Kickstart version is offered (not January 2027). Put the Death unit you want destroyed and copied there.
 - **Apex Dodo ordering (my analysis).** Its buff goes to the next Goblin summoned **after** its Kickstart, and Kickstarts resolve 1→6. If Dodo sits behind your Kickstart summoners, their Traps arrive before its Kickstart fires, and the buff goes to the next Trap from a later summon or death.
-- **Debuffers and scalers go behind the wall.** Dangler Surprise, Glowcap Gourmand and the Outriders want slots 4–6. Vyper Shroom protects slot 6.
+- **Debuffers and scalers go behind the wall.** Dangler Surprise, Glowcap Gourmand and the Outriders want slots 4–6. In months it is offered, Vyper Shroom protects slot 6.
 - **Leave space** for Over-Cranked Trickster and Spring-Loaded Pranksters, which summon only "when you have space".
 
 ## Game plan
@@ -245,7 +246,7 @@ The board has two rows: slots 1–3 in front, 4–6 behind. Slot 1 shields slot 
 ### Late (Tier 5)
 
 - Get the one Dodo you equipped, then an Outrider or Megashroom Meltdown.
-- Take Naughty Spanker at Tier 5 only if a golden Shroomer, or another strong Death unit, can sit in slot 1.
+- January's Naughty Spanker hands you a random Golden Death unit at the next Start Turn. Keep a hand slot free for it.
 
 ### Group Stage vs Final Stage
 
@@ -255,9 +256,9 @@ The board has two rows: slots 1–3 in front, 4–6 behind. Slot 1 shields slot 
 ## Pairing & Jingle Jack runs
 
 - **Jingle Jack:**
-  - [[unit:Double-Trouble Bjorn]] doubles every Trap and Goblin Death trigger (5 uses). Check its current text after Vyper's October note about a Bjorn nerf.
+  - [[unit:Double-Trouble Bjorn]] doubles every Trap and Goblin Death trigger (5 uses). [[unit:Booker Bjorn]] has 6 uses (12 golden) but covers only the ally in front of it, or the whole front row when golden.
   - [[unit:Shay Everlight]] and [[unit:Shay the Warden]] (Barrier to your Taunt units, which helps Taunt Traps) are good neutral picks.
-- **[[dealer:mortimer]]:** both factions are full of Death units. Makeshift Spork finds Undead too, and Spring-Loaded Pranksters can trigger an Undead's Death. Goblin-only effects (Requiem, "Goblins everywhere") ignore Undead, though.
+- **[[dealer:mortimer]]:** both factions are full of Death units. Cursed units die after attacking, which cuts more off your upgrade cost with January's Makeshift Spork. Spring-Loaded Pranksters can trigger an Undead's Death. Goblin-only effects (Requiem, "Goblins everywhere") ignore Undead, though.
 - **[[dealer:gulfang]]:** Death-summon Dragons and [[unit:Wyrm Reanimator]] (triggers an ally's Death on attack) fit the Death-trigger theme.
 - **Goblin density matters for:** [[unit:Distracted Dodo]] (scales per Goblin ally), Requiem (same faction), and anything that says "Goblins everywhere". Heckle and Trap effects that say "your units" or "allies" work with any faction.
 
@@ -272,7 +273,7 @@ The board has two rows: slots 1–3 in front, 4–6 behind. Slot 1 shields slot 
 ## Common mistakes
 
 - **Equipping by rarity.** The Dodo slot has three Legendaries: [[unit:Apex Dodo]] and [[unit:Rampant-Ref Dodo]] (both S) and [[unit:Unbothered Dodo]] (B). Card Quick Equip keeps whichever was already equipped. Pick to match your line.
-- **Carries in Naughty Spanker's slot 1.** The copy loses all the stats it gained.
+- **Carries in slot 1 with the Kickstart Naughty Spanker** (not offered in January). The copy loses all the stats it gained.
 - **Traps in the back row.** Shielded Traps never get attacked and do nothing.
 - **Forgetting that Doggos aren't Goblins.** Hero Doggos don't receive Apex Dodo's buff and don't feed Requiem.
 - **Filling the board** so that "when you have space" summons fizzle.

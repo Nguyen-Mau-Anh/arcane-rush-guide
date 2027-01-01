@@ -6,7 +6,7 @@ order: 2
 
 [[dealer:roni]] is the Elf dealer (shopkeeper SK_2). He has 20 unit slots: 3 at Tier 1, 4 each at Tiers 2–4 and 5 at Tier 5. Each slot holds 5–8 card versions, and you equip one version per slot. There are 112 collectible Elf cards and 39 Roni heroes.
 
-> **How to read this page.** Stats, tiers, rarities and relic text come from the official wiki data. Card effect text comes from the community planner at arcanerushed.app, last synced to app 2.11.10 on 2026-10-01. "Community tier" is the planner's grade for a card or hero. It is opinion, not official.
+> **How to read this page.** Stats, tiers, rarities and relic text come from the official wiki data. Card effect text comes from the community planner at arcanerushed.app, last refreshed on 2027-01-01 (Season 10). "Community tier" is the planner's grade for a card or hero, mostly voted before Season 10. It is opinion, not official.
 
 ## Identity & how this faction wins
 
@@ -92,14 +92,14 @@ Each slot equips one version, so you build a line before the run by choosing whi
 - **Also named by arcanerushed:** [[unit:Aeris Stormsplitter]], [[unit:Melody the Scion]], [[unit:Master Enchanter]].
 - **Glue:** [[unit:Glorious Enchanter]] and a cheap Combo starter: [[unit:Parched Deer]] or [[unit:Deerest]].
 - **Turn pattern:** play the lowest-Tier Combo unit first, then each higher-Tier card. Finish with [[unit:Unifying Swordmaster]], which fires every Combo on the board once more.
-- **Community-named hero and relic:** heroes [[hero:Elara Gladewood]], [[hero:Lyra Fawnwood]], [[hero:Commander Lucius]], [[hero:Aemon Mysticheart]] and [[hero:Gravemist Lana]]; relic Verdant Hand.
+- **Community-named hero and relic:** heroes [[hero:Elara Gladewood]], [[hero:Lyra Fawnwood]], [[hero:Commander Lucius]], [[hero:Aemon Mysticheart]] and [[hero:Gravemist Lana]]; relic Verdant Hand (not offered in January 2027).
 
 ### 2. Shop Buff (community "Shop Buff" line)
 
 - **Core:** [[unit:Flexing Archivist]], [[unit:Flowing Everglow]], [[unit:Melody the Scion]], [[unit:Master Enchanter]], [[unit:Aerobic Soulseeker]].
 - **Also named by arcanerushed:** [[unit:Faelan Twinspell]], [[unit:Master Tactician]], [[unit:Aeris Stormsplitter]].
 - **Turn pattern:** fire your shop-buff effects, then **freeze** the shop and buy the buffed Elves next turn. Their stats come with them. Effects that say "this game" keep applying to every Elf the shop shows afterwards.
-- **Community-named heroes and relic:** heroes [[hero:Commander Lucius]], [[hero:Aemon Mysticheart]], [[hero:Sylvia]], [[hero:Lord Astral de Eion]] and [[hero:Elyssa]]; relic [[relic:Emerald Charm]].
+- **Community-named heroes and relic:** heroes [[hero:Commander Lucius]], [[hero:Aemon Mysticheart]], [[hero:Sylvia]], [[hero:Lord Astral de Eion]] and [[hero:Elyssa]]; relic [[relic:Emerald Charm]] (not offered in January 2027).
 
 ### 3. Replay / bounce (analysis)
 
@@ -125,20 +125,21 @@ You must equip exactly 5 heroes per dealer, and a run offers only heroes from it
 
 ## Relics worth taking
 
-Relics rotate (official Overhaul FAQ). In the official wiki data each faction dealer offers 4 relics per monthly rotation, all at EPIC level, and you pick a relic of the new tier each time you upgrade the shop (official Beginner Guide). **Roni's December 2026 rotation:**
+Relics rotate (official Overhaul FAQ). In the official wiki data each faction dealer offers 4 relics per monthly rotation, all at EPIC level, and you pick a relic of the new tier each time you upgrade the shop (official Beginner Guide). **Roni's January 2027 rotation (Season 10, 1 January to 1 February):**
 
 | Shop tier | Relic | Effect (official) | Verdict |
 |---|---|---|---|
-| 2 | Verdant Hand (Relic_SK_2_3) | When a unit is added to your hand, give it +2/+2. | Very strong in the replay line *if* returning a unit counts as "added to your hand". That isn't confirmed, so test it. It boosts every Discover and "get" effect either way. The community names Verdant Hand as the Combo line relic. |
-| 3 | [[relic:Sylvan Binding]] | Get an extra copy of the next unit you buy (1 use). | Turns one purchase into two. Use it on a Combo payoff, or to get closer to a Golden. |
-| 4 | [[relic:Emerald Charm]] | Your next shop refresh includes 2 Tier 5 Elves (2 uses). | It finds Archivist, Faelan or Caedrel. It is the community's Shop Buff relic. |
-| 5 | [[relic:Sylvan Kettlebell]] | After 2 turns, get a spell: give an ally Barrier and +5 DMG (2 uses). | A slow, minor upgrade. Take it when the T5 alternatives from your other factions are weaker. |
+| 2 | [[relic:Sacred Incense]] | Kickstart: give your strongest unit Barrier (3 uses). | Simple protection for your carry during the Group Stage. The text doesn't say whether the 3 uses come back, so plan on three fights. |
+| 3 | [[relic:Moon Dew]] | When you play a unit, reduce the cost of upgrading the Shop by 2 Coins (4 uses). | The pick of the set for us. Free replays ([[unit:Wistful Willow]], [[unit:Recaller Lyrielle]]'s target) count as plays, so up to 8 Coins off upgrades for nothing. Roni's payoffs sit at Tiers 4 and 5, so this is exactly what it wants. |
+| 4 | [[relic:Verdant Oracle#Relic_SK_2_6]] | Give your units +3/+3. Give Barrier to a random ally. | New this season. An instant, modest buff; take it with a full board. |
+| 5 | [[relic:Petal Crest#Relic_SK_2_5]] | The first unit you buy each turn gains Ranged and +8/+4. If it already has Ranged, it gets Barrier instead (2 uses). | New this season. Make your first buy of the turn a real attacker: Ranged means it takes no damage back. Don't waste it on a filler buy. |
 
-Note on names: there are two relics called "Verdant Hand". The December one is the signature relic Relic_SK_2_3. An older Relic_S5_3 buffs shop units at Start Turn. Both are Roni relics, so the name alone doesn't say which one is meant.
+Note on names: there are two relics called "Verdant Hand". The December 2026 one is the signature relic Relic_SK_2_3. An older Relic_S5_3 buffs shop units at Start Turn. Both are Roni relics, so the name alone doesn't say which one is meant.
 
 Earlier Roni rotations included:
 
-- [[relic:Winged Blade]] (T4: Kickstart Ranged on a random ally). It appeared in 5 of 9 months.
+- December 2026: [[relic:Verdant Hand#Relic_SK_2_3]] (T2: units added to your hand get +2/+2, the community's Combo-line relic), [[relic:Sylvan Binding]] (T3: an extra copy of your next buy), [[relic:Emerald Charm]] (T4: your next 2 refreshes include 2 Tier 5 Elves each, the community's Shop Buff relic) and [[relic:Sylvan Kettlebell]] (T5: a Barrier and +5 DMG spell, twice).
+- [[relic:Winged Blade]] (T4: Kickstart Ranged on a random ally). It appeared in 5 of the 9 months from April to December 2026.
 - [[relic:Mystic Branch]] (T2: a spell that gives a random ally Barrier and +3/+3).
 - [[relic:Emerald Saber]] (T3: shop units +3/+2 for the rest of the game, good for Shop Buff).
 - [[relic:Lucky Coin]] (T3: gain 4 Coins).
@@ -147,7 +148,7 @@ Earlier Roni rotations included:
 
 Roni has no dealer-specific spell list.
 
-- **Dealer Spells** come from a pool of 18 shared by all players and are used in Clan War and Gauntlet (official Spells entry). The official Spells entry says the pool "changes each season"; the official rotation data shows it has changed weekly since June 2026. All 167 dealer spells have effect text on our [Spells](/spells) page, transcribed from the official card art (card-art transcription).
+- **Dealer Spells** come from a pool of 18 shared by all players and are used in Clan War and Gauntlet (official Spells entry). The official Spells entry says the pool "changes each season"; the official rotation data shows it has changed weekly since June 2026. All 173 dealer spells have effect text on our [Spells](/spells) page, transcribed from the official card art (card-art transcription).
 - **Recall spells** are Roni's own in-run spell, made by [[unit:Echo Weaver]] and [[unit:Recalling Everglow]] (golden versions make Golden Recalls). Recall reads "Return an Elf to your hand" (transcribed from the official card art; no tooltip text exists in the wiki data).
 - **Spells and Combo:** the official keyword text says Combo fires when you play a *unit* of at least its Tier. The community planner says "any card". Whether a spell (Recall, Coin, keyword spells) sets off a Combo is not confirmed, so test it before you rely on it.
 

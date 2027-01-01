@@ -76,12 +76,13 @@ The more you upgrade, the more low-tier units dilute each refresh. Several heroe
 | [[hero:Baron Thraal]] | Brimlet | After you play 3 units, your next Shop upgrade costs 3 less |
 | [[hero:Gemlord Ondars]] | Mimi | Start the game at Shop Tier 2 |
 | [[hero:Rorik Goldvein]] | Fiddle | Goldens need only 2 copies, **but** playing a Golden no longer gives a Triple Reward and upgrades cost 1 more |
-| [[relic:Heavy Wheel]] | Mimi relic, T2 | At the start of your turn, reduce the upgrade cost by 1 (5 uses) |
-| [[relic:Headhunter's Medal]] | Tuck relic, T3 | When you upgrade the Shop, gain 3 Coins |
+| [[relic:Moon Dew]] | Roni relic, T3 (January 2027 rotation) | When you play a unit, reduce the upgrade cost by 2 (4 uses) |
+| [[relic:Heavy Wheel]] | Mimi relic, T2 (not in January 2027) | At the start of your turn, reduce the upgrade cost by 1 (5 uses) |
+| [[relic:Headhunter's Medal]] | Tuck relic, T3 (not in January 2027) | When you upgrade the Shop, gain 3 Coins |
 
 ### Upgrades also give relics
 
-Each time you reach a new shop tier (2, 3, 4 or 5), you pick a relic of that tier (Beginner Guide). That makes the upgrade itself worth more than just better units, especially at Tier 2, where many economy relics sit. Examples are [[relic:Tiger Claw]] ("After (2) turns get 5 Coins") and [[relic:Drakeheart Ruby]]. See [Heroes, relics and spells](./heroes-relics-spells).
+Each time you reach a new shop tier (2, 3, 4 or 5), you pick a relic of that tier (Beginner Guide). That makes the upgrade itself worth more than just better units, especially at Tier 2, where many economy relics sit. January 2027 examples are [[relic:Warforged Pauldrons]] (2 Coin Spells, 4 if you won the last combat) and [[relic:Sinister Charm]] (2 Coin Spells). See [Heroes, relics and spells](./heroes-relics-spells).
 
 ## Refreshing (rolling)
 
@@ -99,7 +100,7 @@ Cards that improve refreshes:
 - [[hero:Wartime Recruiter]] (Barmund): the first refresh each turn contains units with a Play ability, and they cost 1 less.
 - [[relic:Bamboo Gear]] (Saya): the next 2 refreshes include 3 Ninjas.
 - [[relic:Emerald Charm]] (Roni): the next refresh includes 2 Tier 5 Elves.
-- [[relic:Makeshift Spork#Relic_SK_4_1]] (Fiddle): the first refresh each turn shows only units with Death abilities.
+- [[relic:Makeshift Spork#Relic_SK_4_1]] (Fiddle): the first refresh each turn shows only units with Death abilities. (These three relics are out of the January 2027 rotation.)
 
 **The pool works for you.** Every copy you own is one copy the shop can't offer you. Holding pieces you don't need makes your other targets slightly more likely, but it also takes up hand space. This follows from the official 6-copy rule. The official text never says whether the pool is shared between the players in a lobby. Matchmaking is asynchronous (you fight recorded teams), so don't assume opponents are buying your copies: only if the pool is shared (unconfirmed) could another player take a copy you want. See [Unknowns](/guides/unknowns).
 

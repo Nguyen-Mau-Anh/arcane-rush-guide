@@ -7,7 +7,7 @@
       "verdict": "Even",
       "why": "Both decks ramp to Tier 5, but they scale on different axes. Thunk scales on attack count: Uruk Captain's Kickstart gives its row Multistrike and Rage, Tyrranical Tul'Rag gives all allies +12/+4 every time an Orc attacks, and Two-Time Kaz doubles its DMG on each swing. Each extra Orc swing into Ruthless or Intimidating Bounty Hunter sets a Bounty on the attacker first ('Before I am attacked, set a Bounty on my attacker'). That feeds Zahara Trueshot (+2/+2 permanently to your units per Bounty), Ezra Dead-Eye (+4/+1 permanently) and Booty Hunter. No Orc prints Barrier, so Scalawag Buccaneer's +4 bonus damage and Zahara's area hits land in full. Against that, Farshot Volley ('Attack: Deal 6 DMG to units in the back row') and Overwhelm spill from the Axers and Overwhelming Kaz reach your fragile back-row engines (Big Kahuna/Tsunami Titan 9/3, Admiral Booty Bill 4/7). Whetstone Armsbearer also gives Thunk the earlier Group Stage pressure. Net: even.",
       "howToWin": [
-        "Group rounds 1-3: Whetstone Armsbearer boards come early. Play Hoarding Scavenger's 2 Treasures into Muscular Sinbad, hold the front with Cursed Bounty Board (Taunt) and upgrade on time to take Treasure Map at Tier 2.",
+        "Group rounds 1-3: Whetstone Armsbearer boards come early. Play Hoarding Scavenger's 2 Treasures into Muscular Sinbad, hold the front with Cursed Bounty Board (Taunt) and upgrade on time to take Rocco's Dagger at Tier 2 (two Pirate plays give Pirates +4/+4 everywhere).",
         "Make Ruthless Bounty Hunter (Taunt, 2/6) your front Taunt. Multistrike Orcs must hit Taunt first, and each swing at it marks the attacker, so their extra attacks turn into Trueshot and Ezra Dead-Eye permanent stats.",
         "Choose permanent stats over temporary ones. Tyrranical's +12/+4 per Orc attack is a combat-only burst, so you win the long Final Stage series by banking Admiral Booty Bill (+3/+3 to all per Plunder trigger) and Sun-Kissed Seraphine (+4/+4 per combat open) every turn.",
         "Spike at Tier 5 with Bill plus Bodacious Booty and Lunging Leviathan buy-play-sell turns. Thunk's Tul'Rag also peaks at Tier 5, so do not skip the upgrade for one more Tier 4 roll."
@@ -68,7 +68,7 @@
       "why": "A neutral-heavy board has no faction engine. Its scaling is Sovereign Shakka's End Turn +4/+4 per faction and Warhorses, on fragile Tier-5 bodies (Double-Trouble Bjorn 12/4, Shay the Warden 9/2, Shay Everlight 9/2). Tuck's Bill and Sun-Kissed board-wide permanent growth outscales it from Tier 5. Its real tools are removal and disruption. Deadly Joke destroys the enemy that killed it. Vengeful Shakka steals Taunt from all enemy units at Kickstart, which strips Cursed Bounty Board and Ruthless Bounty Hunter. Getova Here swaps your rows. Tuck spreads stats to every unit (Bill, Marauding Pilot, golden Astute Dynamax), so losing one body to Deadly Joke costs less than it would a single-carry deck.",
       "howToWin": [
         "Spread stats instead of stacking one carry. Bill (+3/+3 to all per Plunder trigger) and Marauding Pilot (+3/+3 permanently to your units) make a Deadly Joke trade a 1-for-1 that does not lose the fight.",
-        "Neutral boards are weak early, so match them with Treasure economy (Maxed-Out Carp Diem, Headhunter's Medal) and get to Tier 5 first.",
+        "Neutral boards are weak early, so match them with Treasure economy (Maxed-Out Carp Diem, Ocean Star) and get to Tier 5 first.",
         "Kill the fragile Tier 5 neutrals from the back row. Seismic Titan splits its DMG across back-row enemies, and Zahara Deadshot hits every Bountied enemy.",
         "If Vengeful Shakka shows up, do not rely on Taunt alone. Keep high-HP bodies in front of Bill's column."
       ],
@@ -156,7 +156,7 @@
       "opponent": "saya",
       "score": 1,
       "verdict": "Favored",
-      "why": "Saya's Summon Storm floods small Ninjas into combat (Waylayer Lotus 3/1, Straw Hat Outcast 1/2, Purr-fect Phantom). That gives Tuck's Bounty line a lot of targets. A Bounty makes the unit drop a Treasure on death. In combat, Tubular Turncoat turns each Treasure you get into an opened Baewatch Treasure, and Sun-Kissed Seraphine gives +4/+4 permanently per open. Zahara Deadshot and Niceshot deal ability damage to every Bountied enemy. Ability damage ignores Stealth (community rule), and it reaches Saya's back-row payoffs (Shuriken Savant 8/4, Iron-Grip Ambushido 5/4). Saya still snowballs permanently from each summon, and the Kunoichi Twinblade hand carry can burst, so this is favoured, not a lock.",
+      "why": "Saya's Summon Storm floods small Ninjas into combat (Waylayer Lotus 3/1, Straw Hat Outcast 1/2, Purr-fect Phantom). That gives Tuck's Bounty line a lot of targets. A Bounty makes the unit drop a Treasure on death. In combat, Tubular Turncoat turns each Treasure you get into an opened Baewatch Treasure, and Sun-Kissed Seraphine gives +4/+4 permanently per open. Zahara Deadshot deals ability damage to every Bountied enemy (Niceshot to 3 random ones). Ability damage ignores Stealth (community rule), and it reaches Saya's back-row payoffs (Shuriken Savant 8/4, Iron-Grip Ambushido 5/4). Saya still snowballs permanently from each summon, and the Kunoichi Twinblade hand carry can burst, so this is favoured, not a lock.",
       "howToWin": [
         "Build Bounty plus Sun-Kissed. Ruthless or Intimidating Bounty Hunter marks every Ambush unit that attacks it, Bloodhound Bounty Hunter marks enemies as they take damage, and Zahara Trueshot gives +2/+2 to your units per Bounty.",
         "Pick your Zahara for the slot (Trueshot and Deadshot are versions of the same unit slot). Deadshot is the better pick here: its Attack and Death hits go to every Bountied Ninja at once, so swarms die together and drop Treasures together.",
@@ -189,7 +189,7 @@
       "verdict": "Even",
       "why": "Both are slow decks that win the Final Stage. Brimlet has the higher permanent ceiling (Mild Gorgon Zola +6/+6 to its units per discard, Balrock 3 discards per End Turn). It also has destroy tech: Terrorizer Lucifair destroys its weakest ally to destroy a random enemy, which can hit Admiral Booty Bill. The combat-discard burst (MVP Lucifair, Ankle-Breaker Bullish +10/+10 to its units) is temporary and needs free board slots. Tuck's board-wide stats survive a random destroy better than a single-carry deck would. Both are weak before turn 7, so Group tempo decides who gets to the Final Stage healthier.",
       "howToWin": [
-        "Win the slow early game. Tuck's Tier 1-2 Treasure tempo (Hoarding Scavenger, Sinbad, Treasure Map) beats Brimlet's fodder boards before Tier 5.",
+        "Win the slow early game. Tuck's Tier 1-2 Treasure tempo (Hoarding Scavenger, Sinbad, Rocco's Dagger) beats Brimlet's fodder boards before Tier 5.",
         "Spread stats with Bill and Marauding Pilot so a random Lucifair destroy does not decide the fight. In Clan War prep runs and Gauntlet, the dealer spell Cursed Heartstone (Revive on a random ally) can also save Bill.",
         "Kill Mild Gorgon Zola or Fangirl Gorgon Zola. Brimlet depends on that one carry, so Deadly Joke (neutral: 'Destroy the enemy that killed me') and Zahara Deadshot are your tools.",
         "Get to Lunging Leviathan buy-play-sell turns quickly. Each one is 6 Treasures, and with four Plunder(1) units and Bill that is about +72/+72 board-wide."
@@ -367,7 +367,7 @@
       "opponent": "elyra",
       "score": -1,
       "verdict": "Unfavored",
-      "why": "Both decks peak late, but Elyra spikes a tier earlier. Harmonic Astrolabe (Tier 4) gives End Turn +10/+10 to its units, repeated per unique Focus Spell, before Tuck's Tier 5 core lands. Elyra's Piercing attackers (Moonlit Strix, Titanic and Ominous Talos, Lightweaver Ambrose with Multistrike and DMG doubling) hit the whole target column. Bill and Sun-Kissed in the back row get hit whenever the unit in front of them is targeted. In Tuck's favour, Elyra's payoffs are low-HP back-row pieces (Spellweaver Beatrix 4/4), and its single-carry lines (Recursive Fizzlewick, Starbound Zephyr) fall to removal. Unfavoured.",
+      "why": "Both decks peak late, but Elyra spikes a tier earlier. Harmonic Astrolabe (Tier 4) gives End Turn +12/+12 to its units, repeated per unique Focus Spell, before Tuck's Tier 5 core lands. Elyra's Piercing attackers (Moonlit Strix, Titanic and Ominous Talos) hit the whole target column. Bill and Sun-Kissed in the back row get hit whenever the unit in front of them is targeted. In Tuck's favour, Elyra's payoffs are low-HP back-row pieces (Spellweaver Beatrix 4/4), and its single-carry lines (Recursive Fizzlewick, Starbound Zephyr) fall to removal. Unfavoured.",
       "howToWin": [
         "Elyra is weak before Tier 4, so take Group points on turns 1-5.",
         "Get golden Astute Dynamax (your units +6/+6 per Plunder(1)) and Marauding Pilot online in the Tier 4 window to keep pace with Astrolabe.",
@@ -497,7 +497,7 @@
             "Play Lunging Leviathan (Tier 5). 'Play: Get 3 Treasures' feeds Plunder and Admiral Booty Bill (+3/+3 to your units per ally Plunder trigger).",
             "Lunging is Tier 5, so the play fires Faelan Twinspell's Combo ('Give me +7/+5 permanently and Ranged or Barrier until next turn').",
             "Recurring Archivist: 'End Turn: Give allies +6/+4 for each Combo triggered this turn.' The Pirate play counts as a Combo for that tally, and 'allies' includes your Pirates.",
-            "Sell Lunging for 3 more Treasures ('Sell: Get 3 Treasures'). In Clan War prep runs and Gauntlet only, if you draw the dealer spell Rebounding Trinket (Dec week 1: 'Return an ally to your hand'), return Lunging and replay it for another Combo and 3 more Treasures."
+            "Sell Lunging for 3 more Treasures ('Sell: Get 3 Treasures'). In Clan War prep runs and Gauntlet only, if you draw the dealer spell Rebounding Trinket (last offered December 2026: 'Return an ally to your hand'), return Lunging and replay it for another Combo and 3 more Treasures."
           ]
         },
         {
@@ -591,7 +591,7 @@
     {
       "partner": "xochi",
       "rating": "B",
-      "why": "Xochi's Dec Tier 3 relic Imperial Urn pays on every sell, and Tuck's churn line sells Pirates every turn (Blacklisted Bounty Board, Lunging Leviathan, Tidal Flash-Sale). In Clan War prep runs and Gauntlet, the dealer spell Frost Purse also counts both sells and sacrifices.",
+      "why": "Xochi's January Tier 3 relic Imperial Urn pays on every sell, and Tuck's churn line sells Pirates every turn (Blacklisted Bounty Board, Lunging Leviathan, Tidal Flash-Sale). In Clan War prep runs and Gauntlet, the dealer spell Frost Purse also counts both sells and sacrifices.",
       "crossCombos": [
         {
           "name": "Urn Sell Churn",
@@ -614,10 +614,10 @@
             }
           ],
           "howItWorks": [
-            "Imperial Urn (Xochi, Tier 3): 'When you sacrifice or sell a unit, give other units +2/+2.' It competes with Headhunter's Medal for the Tier 3 relic pick.",
+            "Imperial Urn (Xochi, Tier 3): 'When you sacrifice or sell a unit, give other units +2/+2.' It competes with Captain’s Log for the Tier 3 relic pick.",
             "Blacklisted Bounty Board: 'Sell: Get a Pirate.' Each sale pays Urn and replaces itself with a new Pirate to sell later.",
             "Lily-Livered Lockbeak: 'When you sell a Pirate, give allies +3/+2.' Each Pirate sale is +3/+2 (Lockbeak) plus +2/+2 (Urn) to the board.",
-            "Lunging Leviathan buy-play-sell: 3 Treasures on Play, 3 on Sell, and the sale also pays Urn and Lockbeak. In Clan War prep runs and Gauntlet only, the dealer spell Frost Purse (Dec week 1): 'Gain 1 Coin for each unit you sold ... this turn, up to 12 Coins' refunds the churn turn."
+            "Lunging Leviathan buy-play-sell: 3 Treasures on Play, 3 on Sell, and the sale also pays Urn and Lockbeak. In Clan War prep runs and Gauntlet only, the dealer spell Frost Purse (last offered December 2026): 'Gain 1 Coin for each unit you sold ... this turn, up to 12 Coins' refunds the churn turn."
           ]
         }
       ]

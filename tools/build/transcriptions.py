@@ -110,12 +110,16 @@ for u in units:
     if src == "bookmap":
         u["effectAsOf"] = {"source": BOOK.get("source", "community planner bookmap"),
                            "appVersion": BOOK.get("appVersion"), "syncedAt": BOOK.get("syncedAt")}
+        if (u.get("releasedAt") or "") > (BOOK.get("syncedAt") or "9999"):
+            # the planner added this card after the sync date it reports, so that date would be wrong here
+            u["effectAsOf"] = {"source": u["effectAsOf"]["source"]}
     elif src == TX:
         u["effectAsOf"] = {"source": "official wiki card art", "patch": WIKI_PATCH}
     elif src:
         u["effectAsOf"] = {"source": src}
     u["statsAsOf"] = {"source": "official wiki", "patch": WIKI_PATCH}
-    if u.get("race") in BALANCE_2026_11_30 and u.get("effect"):
+    # cards released after the update can't predate it
+    if u.get("race") in BALANCE_2026_11_30 and u.get("effect") and (u.get("releasedAt") or "") < "2026-12-01":
         u["recheck"] = {"since": "2026-11-30",
                         "note": f"The 30 Nov 2026 balance update changed {u['race']} cards; this text and these stats "
                                 f"predate it. Check the card in game."}

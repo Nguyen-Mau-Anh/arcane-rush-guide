@@ -1,8 +1,8 @@
 {
  "dealer": "tuck",
  "faction": "Pirate",
- "asOfSeason": 9,
- "summary": "Tuck wins by turning Treasures into Plunder triggers that Admiral Booty Bill converts into permanent board-wide stats (+3/+3 to all units per ally Plunder trigger, about +12/+12 per Treasure with four Plunder(1) units). The other two axes are combat Treasure opens (Staycation Leviathan + Sun-Kissed Seraphine + Bodacious Booty, the Baewatch line) and Bounty placement (Bloodhound Bounty Hunter / Cursed Bounty Board into Zahara Trueshot and Ezra Dead-Eye). A sell-churn Mutiny line feeds Coins and Lockbeak buffs. The Dec 2026 relics (Treasure Map, Headhunter's Medal, Prohibited Rum, Mining Keepsake) back all three axes.",
+ "asOfSeason": 10,
+ "summary": "Tuck wins by turning Treasures into Plunder triggers that Admiral Booty Bill converts into permanent board-wide stats (+3/+3 to all units per ally Plunder trigger, about +12/+12 per Treasure with four Plunder(1) units). The other two axes are combat Treasure opens (Staycation Leviathan + Sun-Kissed Seraphine + Bodacious Booty, the Baewatch line) and Bounty placement (Bloodhound Bounty Hunter / Cursed Bounty Board into Zahara Trueshot and Ezra Dead-Eye). A sell-churn Mutiny line feeds Coins and Lockbeak buffs. The January 2027 relics (Rocco's Dagger, Captain’s Log, Ocean Star, Corsair's Tricorne) favour Treasure opens and plain Pirate stats.",
  "triggers": [
   {
    "trigger": "Plunder (Treasure played)",
@@ -65,7 +65,7 @@
     "Sunken Tidal",
     "Plundered Booty"
    ],
-   "notes": "Plunder(X) fires 'after X Treasures have been played' and keeps counting. Plunder(1) units fire on every Treasure, and each fire is an 'ally's Plunder ability triggered' for the Booty Bill line. Units with '(N left!)' stop after N fires. Plunder reads 'after X Treasures have been played'. Cards that OPEN a Treasure resolve it at once; the community planner (arcanerushed) treats opened Treasures as advancing Plunder. That isn't printed on any card, so check it once in game. Baewatch Treasures (Treasure Map Dec version, Prohibited Rum Dec version, Radical Scavenger, Peeping Dynamax, Staycation Leviathan, Big Kahuna Titan, Tubular Turncoat) only advance the Plunder of Baewatch Pirates; Bodacious Booty is Tuck's only Baewatch Plunder unit. Yule Express, Triggered Demise and Rebounding Trinket are dealer spells, drawn only in Clan War prep runs and Gauntlet (not in standard runs)."
+   "notes": "Plunder(X) fires 'after X Treasures have been played' and keeps counting. Plunder(1) units fire on every Treasure, and each fire is an 'ally's Plunder ability triggered' for the Booty Bill line. Units with '(N left!)' stop after N fires. Plunder reads 'after X Treasures have been played'. Cards that OPEN a Treasure resolve it at once; the community planner (arcanerushed) treats opened Treasures as advancing Plunder. That isn't printed on any card, so check it once in game. Baewatch Treasures (the signature Treasure Map and Prohibited Rum relics, last offered December 2026, Radical Scavenger, Peeping Dynamax, Staycation Leviathan, Big Kahuna Titan, Tubular Turncoat) only advance the Plunder of Baewatch Pirates; Bodacious Booty is Tuck's only Baewatch Plunder unit. Yule Express, Triggered Demise and Rebounding Trinket are dealer spells, drawn only in Clan War prep runs and Gauntlet (not in standard runs)."
   },
   {
    "trigger": "Treasure opened in combat",
@@ -245,7 +245,7 @@
     "Restless Tax Collector",
     "Bonnie \"Maid\" Riley"
    ],
-   "notes": "Kickstart = 'Something happens at the start of Combat.' The order Kickstarts resolve in is not printed or community-confirmed (attacks go in slot order 1 to 6, so slot order is the likely rule); check it in game before relying on 'first Kickstart'. Mining Keepsake (Tuck's Dec T5 offer, level 7, filed under Barmund in the data) repeats the first Kickstart each combat once you have triggered 8 Kickstarts. Twofold Pilot doubles a front-row Pirate's combat trigger once (twice golden). Cool Boots and Temporal Catalyst are dealer spells, drawn only in Clan War prep runs and Gauntlet (not in standard runs)."
+   "notes": "Kickstart = 'Something happens at the start of Combat.' Kickstarts resolve in slot order 1 to 6 (official beginner guide). Mining Keepsake (Tuck's December 2026 T5 offer, level 7, not in January, filed under Barmund in the data) repeats the first Kickstart each combat once you have triggered 8 Kickstarts. Twofold Pilot doubles a front-row Pirate's combat trigger once (twice golden). Cool Boots and Temporal Catalyst are dealer spells, drawn only in Clan War prep runs and Gauntlet (not in standard runs)."
   },
   {
    "trigger": "Attack",
@@ -773,7 +773,7 @@
     }
    ],
    "howItWorks": [
-    "Midas-Touched Booty: 'Kickstart and Attack: Gain +3/+3 for each Treasure you opened this game.' The count never resets, so it grows every fight.",
+    "Midas-Touched Booty: 'Kickstart and Attack: Gain +4/+4 for each Treasure you opened this game.' The count never resets, so it grows every fight.",
     "Zahara Quickshot: 'Kickstart: Deal 2 DMG for every Treasure opened this game to a random enemy.'",
     "Openers raise the game-long counter: Chortling Buccaneer 'Kickstart: Open a Treasure', Ferocious Leviathan 'Kickstart and Death: Open 2 Treasures', Casual Ezra 'Attack: Open a Treasure', Lavish Turncoat 'Start Turn and Play: Open a Treasure'."
    ],
@@ -783,7 +783,7 @@
     "stage": "Final Stage"
    },
    "positioning": "Top row = slots 1-3 (front), bottom = 4-6 (back); shielding is per column (1 covers 4, 2 covers 5, 3 covers 6). Kickstarts fire in slot order 1->6: openers (Chortling, Ferocious) in lower slot numbers than Midas/Quickshot so this combat's opens are counted first.",
-   "payoff": "With 20 Treasures opened: Midas gains +60/+60 at Kickstart AND on each attack. Quickshot hits one enemy for 40.",
+   "payoff": "With 20 Treasures opened: Midas gains +80/+80 at Kickstart AND on each attack (golden: +160/+160). Quickshot hits one enemy for 40.",
    "counters": [
     "Only one big body. Damage-split or Taunt walls blunt it."
    ],
@@ -821,7 +821,7 @@
    "counters": [
     "Back-row reach on Bill."
    ],
-   "notes": "This is the one Plunder pair that is safe with Baewatch-only sources (Treasure Map Dec version, Prohibited Rum, Radical Scavenger)."
+   "notes": "This is the one Plunder pair that is safe with Baewatch-only sources (signature Treasure Map, Prohibited Rum, Radical Scavenger)."
   },
   {
    "id": "golden-astute-bill",
@@ -1016,7 +1016,7 @@
     },
     {
      "type": "unit",
-     "name": "Zahara Niceshot",
+     "name": "Zahara Deadshot",
      "role": "payoff"
     },
     {
@@ -1028,19 +1028,19 @@
    "howItWorks": [
     "Scalawag Buccaneer: 'Attack: Set a Bounty on my target. Ongoing: Your Pirates deal 4 extra damage with attacks to enemies with Bounty.'",
     "Bloodhound Bounty Hunter marks enemies as they take damage.",
-    "Zahara Niceshot: 'Attack: Deal my DMG to all enemies with a Bounty.' Each Niceshot attack hits the whole marked board."
+    "Zahara Deadshot: 'Attack and Death: Deal my DMG to all enemies with a Bounty.' Each attack hits the whole marked board, and so does its death."
    ],
    "timing": {
     "shopTier": 5,
     "turn": "turn 8+",
     "stage": "Final Stage"
    },
-   "positioning": "Scalawag slot 1 (attacks first, marks early). Niceshot (9/6) back row, buffed by Plunder payoffs.",
-   "payoff": "Niceshot's full DMG to every Bountied enemy per attack. With Multistrike from Sunken/Foundering Tidal, twice.",
+   "positioning": "Scalawag slot 1 (attacks first, marks early). Deadshot (9/6) back row, buffed by Plunder payoffs.",
+   "payoff": "Deadshot's full DMG to every Bountied enemy per attack, and once more when it dies. With Multistrike from Sunken/Foundering Tidal, twice per turn.",
    "counters": [
     "Barrier soaks the first hit of the area damage."
    ],
-   "notes": "Niceshot replaces Trueshot (same Zahara slot). Golden Niceshot deals double DMG. Zahara Deadshot (Legendary) does it on Attack AND Death. Scalawag's +4 applies to 'attacks' only; Niceshot's 'Deal my DMG' is ability damage and gets no bonus from it."
+   "notes": "Deadshot replaces Trueshot (same Zahara slot). Golden Deadshot deals double DMG. Budget: Zahara Niceshot (Epic) hits 3 random Bountied enemies on Attack, and all of them only when golden. Scalawag's +4 applies to 'attacks' only; Deadshot's 'Deal my DMG' is ability damage and gets no bonus from it."
   },
   {
    "id": "tubular-sunkissed",
@@ -1415,7 +1415,7 @@
    ],
    "howItWorks": [
     "Sunken Tidal: 'Plunder(3): Give an ally Cleave or Multistrike and +4/+4 until next turn.' Multistrike: 'This unit attacks twice.'",
-    "Attack-trigger Pirates get a second Attack trigger: Casual Ezra opens 2 Treasures, Niceshot hits all Bountied enemies twice."
+    "Attack-trigger Pirates get a second Attack trigger: Casual Ezra opens 2 Treasures, Niceshot hits 3 random Bountied enemies twice."
    ],
    "timing": {
     "shopTier": 5,
@@ -1494,7 +1494,7 @@
    "counters": [
     "Tempo loss if sold too early."
    ],
-   "notes": "Golden: 'Get 2 Pirates and give them my stats'. Both new Pirates copy all its stats."
+   "notes": "Golden: 'Get 2 Pirates and split my stats across units on your board', so all of its stats go to the board instead of half. The new Pirates arrive at base stats."
   },
   {
    "id": "candy-cache-transfer",
@@ -1563,7 +1563,7 @@
    ],
    "howItWorks": [
     "Frostgild: 'End Turn: Give your ally units +6/+6 if you have a Golden unit on the board.'",
-    "Golden sources inside one run: your own triples, Castigating Noble (Jingle Jack T3) 'Play: Make a random Tier 1-3 ally Golden', Plundered Booty 'Plunder(3): Make a different ally Golden until next turn' (it is Golden at the End Turn check of the turn it fires), and, in Clan War prep runs and Gauntlet only, the Dec w1 dealer spell Anvil of Fates.",
+    "Golden sources inside one run: your own triples, Castigating Noble (Jingle Jack T3) 'Play: Make a random Tier 1-3 ally Golden', Plundered Booty 'Plunder(3): Make a different ally Golden until next turn' (it is Golden at the End Turn check of the turn it fires), and, in Clan War prep runs and Gauntlet only, the dealer spell Anvil of Fates (last offered December 2026).",
     "The same Golden unit also powers Venture Penny ('End Turn: Give me and an ally +2/+2. Repeat for every Golden unit on the board') and Lavish Turncoat ('Start Turn and Play: Open a Treasure. Repeat for each Golden ally').",
     "Lieutenant Sam ('Discover a Golden unit', once) is the other way to get an early Golden, but Sam is a different hero: equip both in your 5 Tuck slots and take whichever the run offers."
    ],
@@ -1648,8 +1648,8 @@
    ],
    "howItWorks": [
     "Captain Brownbeard: 'When you upgrade the Shop, your next 2 Refreshes are free.'",
-    "Headhunter's Medal (Dec offer = EPIC level, picked when you reach T3): 'When you upgrade the Shop, gain 3 Coins.'",
-    "An upgrade turn costs less than it looks: 3 Coins back and 2 free rolls to find Admiral Booty Bill or Plunder(1) units."
+    "Headhunter's Medal (T3 relic, EPIC level, last offered December 2026, not in January): 'When you upgrade the Shop, gain 3 Coins.'",
+    "An upgrade turn costs less than it looks: 2 free rolls (plus 3 Coins in months the Medal is offered) to find Admiral Booty Bill or Plunder(1) units."
    ],
    "timing": {
     "shopTier": 4,
@@ -1657,7 +1657,7 @@
     "stage": "Group Stage"
    },
    "positioning": "N/A.",
-   "payoff": "Per upgrade: 2 free Refreshes (2 Coins) + 3 Coins = 5 Coins of value.",
+   "payoff": "Per upgrade: 2 free Refreshes (2 Coins of value); 5 Coins of value with Headhunter's Medal.",
    "counters": [
     "None. Pure economy."
    ],
@@ -1763,7 +1763,7 @@
    ],
    "howItWorks": [
     "Gideon: 'Kickstart: Summon a 1/1 plain copy of a random ally unit and give it Taunt.' That's a free Taunt soak every fight.",
-    "Optional, Clan War prep runs and Gauntlet only: the dealer spell Jingle-Go-Round (Dec w1): 'The first (1) unit you summon each combat gains DMG equal to your strongest unit.' The Taunt copy hits as hard as your best unit.",
+    "Optional, Clan War prep runs and Gauntlet only: the dealer spell Jingle-Go-Round (last offered December 2026): 'The first (1) unit you summon each combat gains DMG equal to your strongest unit.' The Taunt copy hits as hard as your best unit.",
     "If the plain copy is of Admiral Booty Bill and keeps its Ongoing text, every Plunder triggered in combat pays twice. Not documented, so treat it as a bonus."
    ],
    "timing": {
@@ -1972,7 +1972,7 @@
     }
    ],
    "howItWorks": [
-    "Treasure Map (Tuck signature version, Dec T2 rotation): 'Get a Baewatch Treasure. At the start of your turn get a Baewatch Treasure.'",
+    "Treasure Map (Tuck signature version): 'Get a Baewatch Treasure. At the start of your turn get a Baewatch Treasure.'",
     "Baewatch Treasures only advance Baewatch Pirates' Plunder: Bodacious Booty is the one that does, and each of its triggers fires Admiral Bill."
    ],
    "timing": {
@@ -1985,7 +1985,7 @@
    "counters": [
     "Before T5 the Baewatch Treasures only give their own effect (Baewatch Treasure texts are not in the data) and advance no Plunder, because Tuck's other Plunder units are not Baewatch Pirates."
    ],
-   "notes": "ROTATION: current (Dec 2026, Relic_SK_9_1). The other relic named Treasure Map (Jul/Nov) gives 4 normal Treasures at EPIC, usable by all Plunder units."
+   "notes": "ROTATION: NOT current (last Dec 2026, Relic_SK_9_1). The other relic named Treasure Map (Jul/Nov) gives 4 normal Treasures at EPIC, usable by all Plunder units."
   },
   {
    "id": "relic-headhunter-medal-tempo",
@@ -2006,7 +2006,7 @@
     }
    ],
    "howItWorks": [
-    "Headhunter's Medal: the Dec 2026 offer is the EPIC (level 5) version, 'When you upgrade the Shop, gain 3 Coins.'",
+    "Headhunter's Medal: the offered version is EPIC (level 5), 'When you upgrade the Shop, gain 3 Coins.'",
     "Taken at T3, it pays on T4 and T5 upgrades. That's 6 Coins (EPIC) that go toward reaching Admiral Booty Bill sooner."
    ],
    "timing": {
@@ -2015,11 +2015,11 @@
     "stage": "Group Stage"
    },
    "positioning": "N/A.",
-   "payoff": "+6 Coins over the run (T3->T4 and T4->T5 upgrades) at the EPIC level offered in Dec.",
+   "payoff": "+6 Coins over the run (T3->T4 and T4->T5 upgrades) at the EPIC level.",
    "counters": [
     "None."
    ],
-   "notes": "ROTATION: current (Dec 2026)."
+   "notes": "ROTATION: NOT current (last Dec 2026)."
   },
   {
    "id": "relic-prohibited-rum-neutral-sells",
@@ -2045,7 +2045,7 @@
     }
    ],
    "howItWorks": [
-    "Prohibited Rum (Tuck signature version, Dec T4): 'Get 2 Baewatch Treasures for each Neutral you sell this turn. (4 left this turn!)'.",
+    "Prohibited Rum (Tuck signature version, T4): 'Get 2 Baewatch Treasures for each Neutral you sell this turn. (4 left this turn!)'.",
     "Ruh-Roh Dogsitter (Jingle Jack T1): 'Play: Get a Triggered Doggo that sells for 2 Coins.' Sell the Dogsitter (Neutral) and the Doggo (Neutral): 2 Neutral sales, 3 Coins back on a 3-Coin buy.",
     "The Baewatch Treasures feed Bodacious Booty's Plunder(1) and through it Admiral Booty Bill."
    ],
@@ -2059,7 +2059,7 @@
    "counters": [
     "Jingle Jack neutrals must show up in the shop. Hand space."
    ],
-   "notes": "ROTATION: current (Dec 2026, Relic_SK_9_3). The other Prohibited Rum (S9_29) reads 'When you add a unit or spell, gain 2 Coins next turn. (4 uses left!)'."
+   "notes": "ROTATION: NOT current (last Dec 2026, Relic_SK_9_3). The other Prohibited Rum (S9_29) reads 'When you add a unit or spell, gain 2 Coins next turn. (4 uses left!)'."
   },
   {
    "id": "relic-mining-keepsake-staycation",
@@ -2089,7 +2089,7 @@
     }
    ],
    "howItWorks": [
-    "Mining Keepsake is Tuck's Dec T5 relic at level 7: 'After you trigger Kickstart (8) times, gain: The first time you trigger Kickstart in combat it triggers again.'",
+    "Mining Keepsake was Tuck's T5 relic in December 2026, at level 7: 'After you trigger Kickstart (8) times, gain: The first time you trigger Kickstart in combat it triggers again.'",
     "Mining Keepsake repeats 'the first time you trigger Kickstart in combat'. The order Kickstarts resolve in is not printed or community-confirmed (attacks go in slot order 1 to 6, so slot order is the likely rule); check it in game before relying on 'first Kickstart'. Put Staycation Leviathan in slot 1 and keep lower-value Kickstart units out of earlier slots: 8 Baewatch Treasures instead of 4.",
     "To reach 8 Kickstarts fast, field cheap Kickstart Pirates early: Chortling Buccaneer (T1, opens a Treasure), Marooned Bounty Board (T2, 'Kickstart: Set a Bounty on 1 random enemy')."
    ],
@@ -2103,7 +2103,7 @@
    "counters": [
     "Without a high-value Kickstart in slot 1 it's a weak T5 pick."
    ],
-   "notes": "ROTATION: current (Dec 2026). The data files list the relic under Barmund (Relic_S6_44), so it isn't a validated piece here; Tuck's Dec slot is the level-7 version."
+   "notes": "ROTATION: NOT current (last Dec 2026). The data files list the relic under Barmund (Relic_S6_44), so it isn't a validated piece here; Tuck's December slot was the level-7 version. Without it, Twofold Pilot still doubles a front-row Staycation once."
   },
   {
    "id": "relic-golden-hook-keywords",
@@ -2286,6 +2286,117 @@
    "notes": "ROTATION: NOT current (Oct)."
   },
   {
+   "id": "relic-corsairs-tricorne-golden",
+   "name": "Tricorne Golden Haul",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Corsair's Tricorne",
+     "id": "Relic_S2_10"
+    },
+    {
+     "type": "unit",
+     "name": "Staycation Leviathan"
+    },
+    {
+     "type": "unit",
+     "name": "Tsunami Titan"
+    },
+    {
+     "type": "hero",
+     "name": "Frostgild"
+    }
+   ],
+   "howItWorks": [
+    "Corsair's Tricorne (Jan T5): 'Open (12) Treasures to get a Golden Pirate. (1 use left!)'.",
+    "Staycation Leviathan opens 4 Baewatch Treasures at Kickstart (8 golden) and Tsunami Titan up to 4 normal ones per fight, so two fights can reach 12. Lavish Turncoat adds one each Start Turn.",
+    "The Golden Pirate also turns on Frostgild: +6/+6 to your allies every End Turn."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "pick at T5 (turns 8-9); pays 2-3 turns later",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Openers in front of payoffs; Tsunami needs Pirates that attack.",
+   "payoff": "One Golden Pirate after about 2 fights, without finding three copies.",
+   "counters": [
+    "Short fights: Tsunami opens fewer Treasures",
+    "The Pirate is random"
+   ],
+   "notes": "ROTATION: current (Jan 2027). The text says 'Open'; whether Treasures played from hand count is not printed, so plan on opener cards."
+  },
+  {
+   "id": "relic-captains-log-doubles",
+   "name": "Double Entry",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Captain’s Log",
+     "id": "Relic_SK_9_9"
+    },
+    {
+     "type": "unit",
+     "name": "Lavish Turncoat"
+    },
+    {
+     "type": "unit",
+     "name": "Menacing Carp Diem"
+    }
+   ],
+   "howItWorks": [
+    "Captain’s Log (Jan T3, signature version): 'When you open a Treasure or cast a Spell, double its effect. (5 uses left!)'",
+    "Menacing Carp Diem gives Coin Spells, so a use can double a Coin Spell instead of a small Treasure.",
+    "Lavish Turncoat opens a Treasure at Start Turn and on Play; each open takes a use."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "pick at T3; Lavish from T4",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "N/A.",
+   "payoff": "Five doubled Treasures or Spells.",
+   "counters": [
+    "Combat openers (Chortling Buccaneer, Staycation) burn the uses on Treasures you did not choose"
+   ],
+   "notes": "ROTATION: current (Jan 2027). Doubling the effect is not a second open or a second Plunder trigger by the text, so it does not pay Admiral Booty Bill twice. The older Captain’s Log (Relic_S2_6) only doubles Treasures."
+  },
+  {
+   "id": "relic-roccos-dagger-pirates",
+   "name": "Dagger Drill",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Rocco's Dagger",
+     "id": "Relic_S9_26"
+    },
+    {
+     "type": "unit",
+     "name": "Hoarding Scavenger"
+    }
+   ],
+   "howItWorks": [
+    "Rocco's Dagger (Jan T2): 'When you play a unit, give units of same faction to it +2/+2 everywhere. (2 uses left!)'",
+    "Play two cheap Pirates right after the upgrade. Hoarding Scavenger is ideal because it also pays 2 Treasures on Play."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "T2 upgrade turn and the next one",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "N/A.",
+   "payoff": "+4/+4 on every Pirate everywhere for the rest of the run.",
+   "counters": [
+    "Playing a Neutral or off-faction unit first wastes a use"
+   ],
+   "notes": "ROTATION: current (Jan 2027). The September version (Relic_SK_9_5) had 3 uses."
+  },
+  {
    "id": "spell-yule-express-plunder",
    "name": "Yule Express Haul",
    "category": "spell",
@@ -2313,7 +2424,7 @@
     }
    ],
    "howItWorks": [
-    "Yule Express (Dec w1): 'Fill your hand with a random assortment of your most common faction's Spells (Brews, Treasures, Focus Spells, or Augments), or Coin Spells.'",
+    "Yule Express (last offered December 2026): 'Fill your hand with a random assortment of your most common faction's Spells (Brews, Treasures, Focus Spells, or Augments), or Coin Spells.'",
     "With Pirates as your most common faction this fills your hand with Treasures and Coin Spells.",
     "Play them all with Bill + Plunder(1) units on board: each Treasure = +3/+3 per Plunder ally to every unit."
    ],
@@ -2327,7 +2438,7 @@
    "counters": [
     "The mix is random; some cards are Coin Spells."
    ],
-   "notes": "ROTATION (dealer spell, Clan War prep runs and Gauntlet only): Dec week 1. Spells rotate weekly. Empty your hand before casting it."
+   "notes": "ROTATION (dealer spell, Clan War prep runs and Gauntlet only): not in the January 2027 week-1 pool (last offered December 2026). Spells rotate weekly. Empty your hand before casting it."
   },
   {
    "id": "spell-triggered-demise-shop-death",
@@ -2352,7 +2463,7 @@
     }
    ],
    "howItWorks": [
-    "Triggered Demise (Dec w1): 'Trigger an ally's Death ability.' The unit survives.",
+    "Triggered Demise (January week 1): 'Trigger an ally's Death ability.' The unit survives.",
     "Targets: Ferocious Leviathan / Leviathan (open 2 Treasures), Peeping Dynamax ('Get 2 Baewatch Treasures'), Cunning Deckhand Wrangler ('Get a random Pirate'), Intimidating Bounty Hunter ('Get a Treasure')."
    ],
    "timing": {
@@ -2365,7 +2476,7 @@
    "counters": [
     "Bounty Board Deaths do nothing in the shop (no enemies)."
    ],
-   "notes": "ROTATION (dealer spell, Clan War prep runs and Gauntlet only): Dec week 1 (also many earlier weeks)."
+   "notes": "ROTATION (dealer spell, Clan War prep runs and Gauntlet only): in the January 2027 week-1 pool."
   },
   {
    "id": "spell-rebounding-trinket-replay",
@@ -2390,7 +2501,7 @@
     }
    ],
    "howItWorks": [
-    "Rebounding Trinket (Dec w1): 'Return an ally to your hand.'",
+    "Rebounding Trinket (last offered December 2026): 'Return an ally to your hand.'",
     "Replay a Play-generator: Lunging Leviathan 'Play: Get 3 Treasures' again, or Hoarding Scavenger 'Play: Get 2 Treasures'. Lavish Turncoat's Play open and Broker Booty Bill's shop buff also work."
    ],
    "timing": {
@@ -2403,7 +2514,7 @@
    "counters": [
     "Uses a turn's tempo."
    ],
-   "notes": "ROTATION (dealer spell, Clan War prep runs and Gauntlet only): Dec week 1."
+   "notes": "ROTATION (dealer spell, Clan War prep runs and Gauntlet only): not in the January 2027 week-1 pool (last offered December 2026)."
   },
   {
    "id": "spell-oaken-edge-attackers",
@@ -2428,8 +2539,8 @@
     }
    ],
    "howItWorks": [
-    "Oaken Edge (Dec w1): 'Give Multistrike to a random ally.'",
-    "A second attack doubles Attack triggers: Midas-Touched Booty gains +3/+3 per Treasure opened on each attack, Niceshot hits all Bountied enemies again, Casual Ezra opens another Treasure."
+    "Oaken Edge (last offered December 2026): 'Give Multistrike to a random ally.'",
+    "A second attack doubles Attack triggers: Midas-Touched Booty gains +4/+4 per Treasure opened on each attack, Niceshot hits 3 random Bountied enemies again, Casual Ezra opens another Treasure."
    ],
    "timing": {
     "shopTier": 5,
@@ -2441,7 +2552,7 @@
    "counters": [
     "Random target."
    ],
-   "notes": "ROTATION (dealer spell, Clan War prep runs and Gauntlet only): Dec week 1. Off-rotation upgrade: Blade of Fury ('My Attack ability triggers 1 more time')."
+   "notes": "ROTATION (dealer spell, Clan War prep runs and Gauntlet only): not in the January 2027 week-1 pool (last offered December 2026). Off-rotation upgrade: Blade of Fury ('My Attack ability triggers 1 more time')."
   },
   {
    "id": "spell-anvil-frostgild",
@@ -2466,7 +2577,7 @@
     }
    ],
    "howItWorks": [
-    "Anvil of Fates (Dec w1): 'The next time you would lose a heart, prevent it and make a random ally Golden next turn.'",
+    "Anvil of Fates (last offered December 2026): 'The next time you would lose a heart, prevent it and make a random ally Golden next turn.'",
     "That saves a Final Stage heart, and the Golden ally switches on Frostgild (+6/+6 every End Turn) and adds a Lavish Turncoat repeat."
    ],
    "timing": {
@@ -2479,7 +2590,7 @@
    "counters": [
     "Group Stage losses don't cost hearts, so it waits for the Final."
    ],
-   "notes": "ROTATION (dealer spell, Clan War prep runs and Gauntlet only): Dec week 1. Tuck's Last Shot ('prevent it and get 3 Coins') is the economy twin in the same week."
+   "notes": "ROTATION (dealer spell, Clan War prep runs and Gauntlet only): not in the January 2027 week-1 pool (last offered December 2026). Tuck's Last Shot ('prevent it and get 3 Coins') is the economy twin, and it is in the January week-1 pool."
   },
   {
    "id": "spell-frost-purse-churn",
@@ -2504,7 +2615,7 @@
     }
    ],
    "howItWorks": [
-    "Frost Purse (Dec w1): 'Gain 1 Coin for each unit you sold ... this turn, up to 12 Coins.'",
+    "Frost Purse (last offered December 2026): 'Gain 1 Coin for each unit you sold ... this turn, up to 12 Coins.'",
     "Cast it at the end of a Mutiny churn turn where Blacklisted and Flash-Sale have generated extra Pirates to sell."
    ],
    "timing": {
@@ -2517,7 +2628,7 @@
    "counters": [
     "Needs many sales in one turn."
    ],
-   "notes": "ROTATION (dealer spell, Clan War prep runs and Gauntlet only): Dec week 1."
+   "notes": "ROTATION (dealer spell, Clan War prep runs and Gauntlet only): not in the January 2027 week-1 pool (last offered December 2026)."
   },
   {
    "id": "spell-coin-spells-penny",
@@ -2555,7 +2666,7 @@
    "counters": [
     "None."
    ],
-   "notes": "ROTATION (dealer spell, Clan War prep runs and Gauntlet only): both Dec week 1."
+   "notes": "ROTATION (dealer spell, Clan War prep runs and Gauntlet only): not in the January 2027 week-1 pool (last offered December 2026)."
   },
   {
    "id": "spell-jingle-go-round-gideon",
@@ -2588,7 +2699,7 @@
    "counters": [
     "The 1/1 body dies to any hit."
    ],
-   "notes": "ROTATION (dealer spell, Clan War prep runs and Gauntlet only): Dec week 1."
+   "notes": "ROTATION (dealer spell, Clan War prep runs and Gauntlet only): not in the January 2027 week-1 pool (last offered December 2026)."
   },
   {
    "id": "spell-cursed-heartstone-bill",
@@ -2626,7 +2737,7 @@
    "counters": [
     "Random targets."
    ],
-   "notes": "ROTATION (dealer spell, Clan War prep runs and Gauntlet only): both Dec week 1."
+   "notes": "ROTATION (dealer spell, Clan War prep runs and Gauntlet only): not in the January 2027 week-1 pool (last offered December 2026)."
   },
   {
    "id": "spell-off-rotation-cool-boots",
@@ -2790,8 +2901,8 @@
     }
    ],
    "howItWorks": [
-    "Every relic comes from upgrading (T2 Treasure Map, T3 Headhunter's Medal, T4 Prohibited Rum, T5 Mining Keepsake in Dec).",
-    "Headhunter's Medal refunds 3 per later upgrade, and Brownbeard adds 2 free rolls.",
+    "Every relic comes from upgrading (T2 Rocco's Dagger, T3 Captain’s Log, T4 Ocean Star, T5 Corsair's Tricorne in January).",
+    "Brownbeard adds 2 free rolls per upgrade, and Ocean Star's 2 stolen units replace a turn of buying after the T4 upgrade. In months Headhunter's Medal is offered, it refunds 3 Coins per later upgrade.",
     "Cutthroat Deckhand Wrangler ('Plunder(2): Get a Pirate. (2 left!)') gives free Pirates, so you can upgrade instead of buying."
    ],
    "timing": {
@@ -2950,7 +3061,7 @@
    "positioning": "Slot 1.",
    "payoff": "+32/+32 to every unit per combat, plus 8 Bodacious/Bill triggers.",
    "counters": [
-    "3 copies of a T5 Legendary is hard. Prohibited Rum/Discovers help."
+    "3 copies of a T5 Legendary is hard. Corsair's Tricorne (a Golden Pirate after 12 opens) and Discovers help."
    ],
    "notes": "Golden Sun-Kissed (+8/+8 per open) multiplies again."
   },
@@ -3164,7 +3275,7 @@
    ],
    "howItWorks": [
     "Ruh-Roh Dogsitter: 'Play: Get a Triggered Doggo that sells for 2 Coins.'",
-    "Two Neutral sales (Dogsitter + Doggo) pay 3 Coins back and, with Prohibited Rum, 2 Baewatch Treasures each."
+    "Two Neutral sales (Dogsitter + Doggo) pay 3 Coins back and, in months Prohibited Rum is offered (last Dec 2026), 2 Baewatch Treasures each."
    ],
    "timing": {
     "shopTier": 5,
@@ -3559,7 +3670,7 @@
     }
    ],
    "howItWorks": [
-    "Tuck's Last Shot (Dec w1): 'The next time you would lose a heart, prevent it and get 3 Coins.'",
+    "Tuck's Last Shot (January week 1): 'The next time you would lose a heart, prevent it and get 3 Coins.'",
     "Final Stage hearts are the only thing that ends a Tuck run while the Plunder engine is still assembling; this buys one more turn and 3 Coins toward Bill, Lunging Leviathan or a Yule Express turn."
    ],
    "timing": {
@@ -3572,17 +3683,17 @@
    "counters": [
     "Does nothing in the Group Stage (no hearts there)."
    ],
-   "notes": "ROTATION (dealer spell, Clan War prep runs and Gauntlet only): Dec week 1. Anvil of Fates is the Golden-ally twin in the same week."
+   "notes": "ROTATION (dealer spell, Clan War prep runs and Gauntlet only): in the January 2027 week-1 pool. Anvil of Fates is the Golden-ally twin (last offered December 2026)."
   }
  ],
  "economy": {
-  "summary": "Tuck's profit comes from (1) Treasures that pay Coins and stats through Plunder (Carp Diem line), (2) Pirates that pay on Sell (Turncoat line, Jeweler) or replace themselves (Blacklisted Bounty Board, Tidal Flash-Sale, Pumpkin-Slasher Ezra), and (3) the Dec relic ladder: Headhunter's Medal refunds 3 Coins per upgrade, and Captain Brownbeard turns each upgrade into 2 free rolls. Every relic comes on an upgrade, so upgrading steadily is how Tuck makes the most profit.",
+  "summary": "Tuck's profit comes from (1) Treasures that pay Coins and stats through Plunder (Carp Diem line), (2) Pirates that pay on Sell (Turncoat line, Jeweler) or replace themselves (Blacklisted Bounty Board, Tidal Flash-Sale, Pumpkin-Slasher Ezra), and (3) the relic ladder: in January, Ocean Star steals 2 units and Corsair's Tricorne pays a Golden Pirate, and Captain Brownbeard turns each upgrade into 2 free rolls. Every relic comes on an upgrade, so upgrading steadily is how Tuck makes the most profit.",
   "loop": [
-   "T1 (turns 1-2): buy Hoarding Scavenger, play its 2 Treasures immediately, sell it once the slot is needed (+1 Coin). Upgrade to T2 by turn 3 to take Treasure Map (Dec): a Baewatch Treasure every Start Turn.",
+   "T1 (turns 1-2): buy Hoarding Scavenger, play its 2 Treasures immediately, sell it once the slot is needed (+1 Coin). Upgrade to T2 by turn 3 to take Rocco's Dagger: your next 2 Pirate plays each give Pirates +2/+2 everywhere.",
    "T2: Maxed-Out Carp Diem turns every 2 Treasures into a Coin (2 uses). Prodigal Penny turns each gain into +2/+2. Cursed Bounty Board + Ezra Dead-Eye hold the board.",
-   "T3: take Headhunter's Medal. Every later upgrade refunds 3 Coins (+2 free refreshes if Captain Brownbeard is your hero). Cutthroat Deckhand Wrangler and Blacklisted Bounty Board give free Pirates to sell (1 Coin each, plus Lockbeak/Mutiny triggers).",
-   "T4: Turncoat Corsair = fight with it, sell for 1 + 3 next turn. Prohibited Rum (Dec) + Ruh-Roh Dogsitter = Coin-neutral Baewatch Treasures.",
-   "T5: Lunging Leviathan buy-play-sell = 6 Treasures for 2 net Coins every turn it is offered. In Clan War prep runs and Gauntlet only, the dealer spells Unyielding Helmet / Hodler's Fallacy (Dec w1) add flat Coins."
+   "T3: take Captain’s Log and spend its 5 doubles on Treasures or Coin Spells you choose. Later upgrades give 2 free refreshes if Captain Brownbeard is your hero. Cutthroat Deckhand Wrangler and Blacklisted Bounty Board give free Pirates to sell (1 Coin each, plus Lockbeak/Mutiny triggers).",
+   "T4: Turncoat Corsair = fight with it, sell for 1 + 3 next turn. Ocean Star (Jan) = 2 free units from a shop you like.",
+   "T5: Lunging Leviathan buy-play-sell = 6 Treasures for 2 net Coins every turn it is offered. In Clan War prep runs and Gauntlet only, the dealer spells Unyielding Helmet / Hodler's Fallacy (last offered December 2026) add flat Coins when they return."
   ],
   "bestCoinCards": [
    "Maxed-Out Carp Diem",
@@ -3604,9 +3715,9 @@
    "Hustling Coinflipper (Jingle Jack): 'After you sell a unit, your next Refresh costs 1 less.' Pairs with sell churn.",
    "Broker Booty Bill / Pie-rates Booty buffs last only 'until next turn'. Buy the buffed Pirates the same turn; do not count on a frozen shop keeping a buff that lasts 'until next turn'.",
    "Off-rotation relics Candy Apple (first Refresh free), Captain Shark and Admiral Parrot (next refresh costs 0) are refresh savers when they return.",
-   "Clan War prep runs and Gauntlet only: the Dec week 1 dealer spells Unyielding Helmet ('Start Turn: Gain Coins equal to your Shop Tier.'), Hodler's Fallacy ('Get (1) Coin. This increases each turn, up to a max of 5.'), Frost Purse ('Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.') and Tuck's Last Shot ('The next time you would lose a heart, prevent it and get 3 Coins.') add value when drawn. Standard runs don't draw dealer spells, so the loop above doesn't count on them."
+   "Clan War prep runs and Gauntlet only: the dealer spells Unyielding Helmet ('Start Turn: Gain Coins equal to your Shop Tier.'), Hodler's Fallacy ('Get (1) Coin. This increases each turn, up to a max of 5.'), Frost Purse ('Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.') and Tuck's Last Shot ('The next time you would lose a heart, prevent it and get 3 Coins.') add value when drawn. Only Tuck's Last Shot is in the January week-1 pool. Standard runs don't draw dealer spells, so the loop above doesn't count on them."
   ],
-  "upgradeTiming": "Upgrade to T2 on turn 2-3 (Treasure Map comes with it), to T3 on turn 4-5 (Headhunter's Medal; Astute Dynamax and Bounty Hunter unlock), to T4 on turn 6-7 (Headhunter pays 3, Brownbeard 2 free rolls, Prohibited Rum), to T5 on turn 8-9 (Admiral Booty Bill, Staycation, Sun-Kissed, Mining Keepsake). Tuck's T1-T2 cards are weak, so take a few Group Stage losses rather than delaying T5. The engine snowballs in the Final Stage where only losses cost hearts."
+  "upgradeTiming": "Upgrade to T2 on turn 2-3 (Rocco's Dagger comes with it), to T3 on turn 4-5 (Captain’s Log; Astute Dynamax and Bounty Hunter unlock), to T4 on turn 6-7 (Brownbeard 2 free rolls, Ocean Star), to T5 on turn 8-9 (Admiral Booty Bill, Staycation, Sun-Kissed, Corsair's Tricorne). Tuck's T1-T2 cards are weak, so take a few Group Stage losses rather than delaying T5. The engine snowballs in the Final Stage where only losses cost hearts."
  },
  "goldenPriorities": [
   {
@@ -3657,8 +3768,8 @@
  "gamePlans": [
   {
    "name": "Admiral's Plunder (Treasure chain)",
-   "opener": "T1 Hoarding Scavenger + Muscular Sinbad. Play every Treasure the turn you get it. T2 upgrade for Treasure Map (Baewatch every Start Turn). Add Cursed Bounty Board as the Taunt front. (Heroes listed = the 5 to equip on Tuck, in priority order; you play whichever one the run offers. Relics: Treasure Map and Prohibited Rum mean the Dec 2026 Baewatch versions.)",
-   "midgame": "T3: Astute Dynamax (aim for golden), Maxed-Out Carp Diem for Coins, Headhunter's Medal. T4: Marauding Pilot and Lavish Turncoat (opens a Treasure every Start Turn). Frostgild + any golden for +6/+6 per turn.",
+   "opener": "T1 Hoarding Scavenger + Muscular Sinbad. Play every Treasure the turn you get it. T2 upgrade for Rocco's Dagger, then play two Pirates. Add Cursed Bounty Board as the Taunt front. (Heroes listed = the 5 to equip on Tuck, in priority order; you play whichever one the run offers. Relics: the January 2027 set.)",
+   "midgame": "T3: Astute Dynamax (aim for golden), Maxed-Out Carp Diem for Coins, Captain’s Log for doubled Treasures. T4: Marauding Pilot and Lavish Turncoat (opens a Treasure every Start Turn). Frostgild + any golden for +6/+6 per turn.",
    "endgame": "T5: Admiral Booty Bill first, then Bodacious Booty and Seraphine Bloodwind. Each Treasure = +12/+12 to every unit. Lunging Leviathan buy-play-sell every time it shows up. Optional, Clan War prep runs and Gauntlet only: cast the dealer spell Yule Express when you draw it.",
    "keyPieces": [
     "Admiral Booty Bill",
@@ -3679,9 +3790,10 @@
     "Captain Slow"
    ],
    "relics": [
-    "Treasure Map#Relic_SK_9_1",
-    "Headhunter's Medal",
-    "Prohibited Rum#Relic_SK_9_3"
+    "Rocco's Dagger#Relic_S9_26",
+    "Captain’s Log#Relic_SK_9_9",
+    "Ocean Star",
+    "Corsair's Tricorne"
    ],
    "loadout": [
     {
@@ -3805,9 +3917,9 @@
   },
   {
    "name": "Baewatch Beach Bomb (combat opens)",
-   "opener": "Chortling Buccaneer and Radical Scavenger, Cursed Bounty Board. T2 Treasure Map. Marooned Bounty Board and Chortling build Kickstart count toward Mining Keepsake. (Heroes listed = the 5 to equip on Tuck, in priority order; you play whichever one the run offers. Relics: Treasure Map and Prohibited Rum mean the Dec 2026 Baewatch versions.)",
+   "opener": "Chortling Buccaneer and Radical Scavenger, Cursed Bounty Board. T2 Rocco's Dagger. Marooned Bounty Board adds an early Kickstart Bounty. (Heroes listed = the 5 to equip on Tuck, in priority order; you play whichever one the run offers. Relics: the January 2027 set.)",
    "midgame": "T3-T4: Astute Dynamax for early scaling, Tubular Turncoat and Big Kahuna Titan, Twofold Pilot. Get Bodacious online as soon as T5 opens.",
-   "endgame": "Staycation Leviathan in slot 1 + Sun-Kissed Seraphine + Bodacious Booty + Admiral Booty Bill: +28/+28 to every unit per combat (Sun-Kissed 16 + Bill 12). Twofold Pilot (front-row Staycation) or Mining Keepsake (if Staycation is your first Kickstart) can double it. Gideon, if he is your hero, adds a Taunt decoy.",
+   "endgame": "Staycation Leviathan in slot 1 + Sun-Kissed Seraphine + Bodacious Booty + Admiral Booty Bill: +28/+28 to every unit per combat (Sun-Kissed 16 + Bill 12). Twofold Pilot (front-row Staycation) can double it, and Staycation's 4 opens per fight charge Corsair's Tricorne (12 opens = a Golden Pirate). Gideon, if he is your hero, adds a Taunt decoy.",
    "keyPieces": [
     "Staycation Leviathan",
     "Sun-Kissed Seraphine",
@@ -3825,15 +3937,16 @@
     "Bonnie \"Maid\" Riley"
    ],
    "relics": [
-    "Treasure Map#Relic_SK_9_1",
-    "Headhunter's Medal",
-    "Prohibited Rum#Relic_SK_9_3"
+    "Rocco's Dagger#Relic_S9_26",
+    "Captain’s Log#Relic_SK_9_9",
+    "Ocean Star",
+    "Corsair's Tricorne"
    ],
    "loadout": [
     {
      "card": "Chortling Buccaneer",
      "budget": "Buccaneer",
-     "why": "Kickstart opener for Sun-Kissed and the Keepsake count"
+     "why": "Kickstart opener for Sun-Kissed and the Tricorne count"
     },
     {
      "card": "Radical Scavenger",
@@ -3851,7 +3964,7 @@
     {
      "card": "Marooned Bounty Board",
      "budget": "Bounty Board",
-     "why": "Kickstart Bounty; adds Kickstart count"
+     "why": "Kickstart Bounty"
     },
     {
      "card": "Maxed-Out Carp Diem",
@@ -3951,7 +4064,7 @@
   },
   {
    "name": "Bounty Blanket (Trueshot)",
-   "opener": "Scalawag/Brineblade Buccaneer + Cursed Bounty Board + Ezra Dead-Eye (+4/+1 per Bounty). Cutlass Crowe or Restless Tax Collector from turn 1. (Heroes listed = the 5 to equip on Tuck, in priority order; you play whichever one the run offers. Relics: Treasure Map and Prohibited Rum mean the Dec 2026 Baewatch versions.)",
+   "opener": "Scalawag/Brineblade Buccaneer + Cursed Bounty Board + Ezra Dead-Eye (+4/+1 per Bounty). Cutlass Crowe or Restless Tax Collector from turn 1. (Heroes listed = the 5 to equip on Tuck, in priority order; you play whichever one the run offers. Relics: the January 2027 set.)",
    "midgame": "T3: Bloodhound Bounty Hunter (marks damaged enemies), Lookout Dynamax, Seeker Lockbeak. T4: Marauding Pilot / Lavish Turncoat, Seismic Titan for back-row splash damage that marks the back row.",
    "endgame": "T5: Zahara Trueshot (+2/+2 to all per Bounty), Booty Hunter, Cthul-Boo Leviathan (2 Bounties per Pirate sold this turn), Admiral Booty Bill to turn Bounty drops into Plunder.",
    "keyPieces": [
@@ -3971,9 +4084,10 @@
     "Cutlass Crowe"
    ],
    "relics": [
-    "Treasure Map#Relic_SK_9_1",
-    "Headhunter's Medal",
-    "Prohibited Rum#Relic_SK_9_3"
+    "Rocco's Dagger#Relic_S9_26",
+    "Captain’s Log#Relic_SK_9_9",
+    "Ocean Star",
+    "Corsair's Tricorne"
    ],
    "loadout": [
     {
@@ -4098,7 +4212,7 @@
   },
   {
    "name": "Mutiny Market (sell churn)",
-   "opener": "Abyssal Scavenger, Hoarding Scavenger sells, Blacklisted Bounty Board (sell → new Pirate). Keep Coins flowing with Carp Diem. (Heroes listed = the 5 to equip on Tuck, in priority order; you play whichever one the run offers. Relics: Treasure Map and Prohibited Rum mean the Dec 2026 Baewatch versions.)",
+   "opener": "Abyssal Scavenger, Hoarding Scavenger sells, Blacklisted Bounty Board (sell → new Pirate). Keep Coins flowing with Carp Diem. (Heroes listed = the 5 to equip on Tuck, in priority order; you play whichever one the run offers. Relics: the January 2027 set.)",
    "midgame": "T3: Lily-Livered Lockbeak + Sugar-Blast Bounty Hunter (Mutiny(2) units +4/+4 and a Treasure), Pumpkin-Slasher Ezra for replacement Pirates. T4: Tidal Flash-Sale and Jeweler/Turncoat Smuggler, Ghost's Fiddler Hook rolls.",
    "endgame": "T5: Cthul-Boo Leviathan (Bounties scale with sells this turn) + Zahara Trueshot, Pie-rates Booty, Admiral Booty Bill. Optional, Clan War prep runs and Gauntlet only: the dealer spell Frost Purse on the big churn turn.",
    "keyPieces": [
@@ -4117,9 +4231,10 @@
     "High Guardian Liora"
    ],
    "relics": [
-    "Treasure Map#Relic_SK_9_1",
-    "Headhunter's Medal",
-    "Prohibited Rum#Relic_SK_9_3"
+    "Rocco's Dagger#Relic_S9_26",
+    "Captain’s Log#Relic_SK_9_9",
+    "Ocean Star",
+    "Corsair's Tricorne"
    ],
    "loadout": [
     {

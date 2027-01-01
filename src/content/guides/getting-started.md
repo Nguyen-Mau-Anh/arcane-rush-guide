@@ -96,7 +96,7 @@ What follows from these odds:
 
 ## Heroes in one paragraph
 
-Heroes are Dealer-specific, and **exactly 5 must be equipped on each Dealer** (Overhaul FAQ). Equip 5 on every Dealer in your lineup, because any 3 of them can come up. The official data holds 546 heroes: 114 Common, 200 Rare, 153 Epic and 79 Legendary. Heroes come mainly from Hero Packs opened with Hero Tokens, plus reward tracks. Hero choice is mostly about economy (cheaper buys, refreshes or upgrades) or a board-wide effect that matches your Dealer's plan. Details and community picks are in [Heroes, relics and spells](./heroes-relics-spells).
+Heroes are Dealer-specific, and **exactly 5 must be equipped on each Dealer** (Overhaul FAQ). Equip 5 on every Dealer in your lineup, because any 3 of them can come up. The official data holds 547 heroes: 114 Common, 200 Rare, 153 Epic and 80 Legendary. Heroes come mainly from Hero Packs opened with Hero Tokens, plus reward tracks. Hero choice is mostly about economy (cheaper buys, refreshes or upgrades) or a board-wide effect that matches your Dealer's plan. Details and community picks are in [Heroes, relics and spells](./heroes-relics-spells).
 
 ## Words the game uses precisely
 

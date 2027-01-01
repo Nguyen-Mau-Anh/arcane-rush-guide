@@ -31,7 +31,7 @@ Status labels: **Unknown** (no source at all), **Unconfirmed** (a community or o
 
 ## Cards with missing text or art
 
-All 167 Dealer Spells, all 19 Modules, all 9 MegaMods, the 7 Paragons, 4 Guardians, 4 Traps and every Treasure except one now have text on this site, transcribed from the official card art. What is still missing:
+All 173 Dealer Spells, all 19 Modules, all 9 MegaMods, the 7 Paragons, 4 Guardians, 4 Traps and every Treasure except one now have text on this site, transcribed from the official card art. What is still missing:
 
 | Card | Status | What we know |
 |---|---|---|
@@ -43,7 +43,8 @@ All 167 Dealer Spells, all 19 Modules, all 9 MegaMods, the 7 Paragons, 4 Guardia
 | Toxic Trap (`Trap_2_2`) | Data gap | A Tier 2 Toxic Trap record with a "Trap" tag and no art or text. The Tier 3 Toxic Trap has full text. |
 | Doggo token records | Data gap | 13 extra "Doggo" item records (aunt, baby, brother ... some marked playtest) with no art or text. Probably unused. |
 | "Double Strike" on [[unit:Saya's Chosen]] | Contradiction | The official data tags it Double Strike, but its text says Multistrike and there is no Double Strike keyword. |
-| Card text after 30 Nov 2026 | Data gap | Official @ArcaneRushh post: a balance update on 30 Nov 2026 changed Arcanist, Demon, Ninja, Aztec, Dragon and Undead cards. The individual changes have not been collected. Our unit effect text comes from community data synced on 1 Oct 2026 (app 2.11.10) and stats from the official wiki (patch 2.8.2), so every card of those six factions shows a "Check in game" note. |
+| Three Elyra Focus Spell cards | Contradiction | The spell cards of [[unit:Starbound Zephyr]], [[unit:Astral Zephyr]] and [[unit:Grimoire Conjurer]] still show older text on the official art (for example +12/+12 for Starbound) than the units that make them (+9/+9). Our guides use the unit text, which is newer. |
+| Card text after 30 Nov 2026 | Data gap | Official @ArcaneRushh post: a balance update on 30 Nov 2026 changed Arcanist, Demon, Ninja, Aztec, Dragon and Undead cards. The individual changes have not been collected. Our unit effect text comes from community data synced on 1 Oct 2026 (app 2.11.10) and stats from the official wiki (patch 2.8.2), so every card of those six factions released before December 2026 shows a "Check in game" note. On 1 January 2027 the community text was corrected for many of these cards and now matches the official card art where we compared the two. |
 | The Bjorn nerf | Unconfirmed | Vyper's 16 Oct 2026 balance video mentions a nerf to a "Bjorn" card without naming which one. |
 
 ## Modes and progression

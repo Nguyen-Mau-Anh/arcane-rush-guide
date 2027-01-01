@@ -1,7 +1,7 @@
 {
  "dealer": "brimlet",
  "faction": "Demon",
- "asOfSeason": 9,
+ "asOfSeason": 10,
  "summary": "Brimlet wins by discarding: Demons that return an exact copy of themselves when discarded are infinite fodder, and every discard pays out on Mild Gorgon Zola (+6/+6 to your units), the 'discarded this game' scalers (Cleaving Cerberus, Fragrant Gorgon Zola) and the hand-growers. The three axes are shop-phase discards for permanent stats (Mild Gorgon Zola + Balrock the Fallen), combat discards that fire Ankle-Breaker Bullish's +10/+10 repeatedly (MVP Lucifair, Tourney Host, Maestro Soulflame), and hand buffing a single Demon for Fangirl Gorgon Zola to summon.",
  "triggers": [
   {
@@ -251,7 +251,7 @@
     "Hellspawn",
     "Soulflame"
    ],
-   "notes": "Hell Bloom versions re-trigger Play abilities of Demon allies (Echoing: a different Demon ally; Domino: any ally after 2 Demon plays). Soulflame/Resurgence/Eternal Invoker/Boundless Hellspawn return units to hand so their Play can be cast again. Every play also counts for Baron Thraal (3 plays), Human-Bat-Demon (2 plays), Book of Doom/Mystical Vial uses, and Trivela Chainbreaker (+4/+4 in hand per Demon played). Off-rotation tools in this row: Forceful Replay (spell, not December week 1); Mystic Horns and Chaos Attunement (relics with no 2026 monthly rotation so far). Ripple Hell Bloom ('The next different Play ability you trigger triggers twice') doubles one Late-Registered/Soulkeeper/Bounder Play. Dealer spells here (Rebounding Trinket, Forceful Replay) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+   "notes": "Hell Bloom versions re-trigger Play abilities of Demon allies (Echoing: a different Demon ally; Domino: any ally after 2 Demon plays). Soulflame/Resurgence/Eternal Invoker/Boundless Hellspawn return units to hand so their Play can be cast again. Every play also counts for Baron Thraal (3 plays), Human-Bat-Demon (2 plays), Book of Doom/Mystical Vial uses, and Trivela Chainbreaker (+4/+4 in hand per Demon played). Off-rotation tools in this row: Forceful Replay (spell, not January week 1); Book of Doom and Mystical Vial (relics, not in the January rotation); Mystic Horns and Chaos Attunement (relics with no monthly rotation so far). Ripple Hell Bloom ('The next different Play ability you trigger triggers twice') doubles one Late-Registered/Soulkeeper/Bounder Play. Dealer spells here (Rebounding Trinket, Forceful Replay) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
   },
   {
    "trigger": "End Turn",
@@ -276,7 +276,7 @@
     "Mugbit",
     "Selene Mystbane"
    ],
-   "notes": "Brimlet's repeatable discard engines live here. Korth Bludeye's 'Start Turn: Trigger an End Turn ability' doubles one of them (it does not say which, so the more End Turn units you run the less control you have). Fading discards also happen at end of turn. (Minion Spawner is NOT an End Turn card this month: its December rotation level (Epic) reads 'Start Turn: Get a Tier 2-3 unit from your most common faction'; only its other levels say End Turn.)"
+   "notes": "Brimlet's repeatable discard engines live here. Korth Bludeye's 'Start Turn: Trigger an End Turn ability' doubles one of them (it does not say which, so the more End Turn units you run the less control you have). Fading discards also happen at end of turn. (Minion Spawner, out of the January rotation, is NOT an End Turn card at Epic level, where it reads 'Start Turn: Get a Tier 2-3 unit from your most common faction'; only its other levels say End Turn.)"
   },
   {
    "trigger": "Start Turn",
@@ -296,7 +296,7 @@
     "Unyielding Helmet",
     "Minion Spawner"
    ],
-   "notes": "Eternal Invoker and Boundless Hellspawn return themselves to hand; Soulflame Resurgence returns the back-right Demon (slot 6); Soulflame Manipulator removes the Demon to its right for a plain copy. These are the 'replay a Play ability every turn' tools. Morning Devilkin is the recurring income (plus the Unyielding Helmet dealer spell in Clan War prep runs / Gauntlet). Minion Spawner (December rotation, Epic level): 'Start Turn: Get a Tier 2-3 unit from your most common faction. (3 uses left!)' - with Demons as your most common faction that is 3 free Demons (Auric Mimic triggers, discard fodder). Dealer spells here (Unyielding Helmet) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+   "notes": "Eternal Invoker and Boundless Hellspawn return themselves to hand; Soulflame Resurgence returns the back-right Demon (slot 6); Soulflame Manipulator removes the Demon to its right for a plain copy. These are the 'replay a Play ability every turn' tools. Morning Devilkin is the recurring income (plus the Unyielding Helmet dealer spell in Clan War prep runs / Gauntlet). Minion Spawner (Epic level, last offered in December 2026, not in January): 'Start Turn: Get a Tier 2-3 unit from your most common faction. (3 uses left!)' - with Demons as your most common faction that is 3 free Demons (Auric Mimic triggers, discard fodder). Dealer spells here (Unyielding Helmet) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
   },
   {
    "trigger": "Sell",
@@ -363,7 +363,7 @@
     "Tormin Icegaze",
     "Dreadlord Azrath"
    ],
-   "notes": "MVP Lucifair is the opening combat discard (whole hand). The order in which several Kickstarts resolve is not documented in the data (community rules only fix the ATTACK order, slots 1-6), so do not rely on MVP's discards being counted by Fragrant Gorgon Zola/Cerberus in the same combat - they are certainly counted from the next combat on ('this game'). Lucifair versions are tech: Terrorizer/Eveningstar trade an ally for a random enemy, Calculated transforms an enemy into a Sturdy Mimic that keeps its stats and keywords (it loses its own abilities), Doppelganger copies the opposite enemy's stats. Cool Boots and Temporal Catalyst are OFF-ROTATION dealer spells (not in December week 1). Dealer spells here (Cool Boots, Temporal Catalyst) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+   "notes": "MVP Lucifair is the opening combat discard (whole hand). Kickstarts go off in slot order 1-6 (official), so put MVP in a lower slot than Fragrant Gorgon Zola/Cerberus to have its discards counted in the same combat. Lucifair versions are tech: Terrorizer/Eveningstar trade an ally for a random enemy, Calculated transforms an enemy into a Sturdy Mimic that keeps its stats and keywords (it loses its own abilities), Doppelganger copies the opposite enemy's stats. Cool Boots and Temporal Catalyst are OFF-ROTATION dealer spells (not in January week 1). Dealer spells here (Cool Boots, Temporal Catalyst) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
   },
   {
    "trigger": "Attack",
@@ -377,7 +377,7 @@
     "Tourney Host Hell Bloom",
     "Mascot Hell Bloom"
    ],
-   "notes": "Attack fires the moment before this unit attacks, i.e. once per attack. Tourney Host discards 2 per attack, Mascot 1, Fangirl summons the highest-DMG Demon from hand. Multistrike (Oaken Edge, random ally) or Blade of Fury (+1 trigger) multiply them. Blade of Fury is off-rotation (not December week 1); Oaken Edge IS in December week 1 but targets a random ally. All-Seer's Codex (Brimlet Tier 5 relic, last rotated in August; 'Kickstart: Your front-left unit attacks immediately. If it's a Demon, give it Flying.') gives slot-1 Fangirl/Tourney Host an extra Attack trigger when it rotates back. Dealer spells here (Oaken Edge, Blade of Fury) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
+   "notes": "Attack fires the moment before this unit attacks, i.e. once per attack. Tourney Host discards 2 per attack, Mascot 1, Fangirl summons the highest-DMG Demon from hand. Multistrike (Oaken Edge, random ally) or Blade of Fury (+1 trigger) multiply them. Both are off-rotation (not January week 1), and Oaken Edge targets a random ally. All-Seer's Codex (Brimlet Tier 5 relic, last rotated in August; 'Kickstart: Your front-left unit attacks immediately. If it's a Demon, give it Flying.') gives slot-1 Fangirl/Tourney Host an extra Attack trigger when it rotates back. Dealer spells here (Oaken Edge, Blade of Fury) are only drawn in Clan War prep runs and Gauntlet, not in standard runs."
   },
   {
    "trigger": "Avenge",
@@ -732,7 +732,7 @@
     "Late-Registered Demonologist: 'Play: Discard a unit to get a Demon and give allies +3/+3.' Its Play is the best re-trigger target: discard + new Demon + board buff.",
     "Echoing Hell Bloom: 'Play: Trigger the Play ability of a different Demon ally and reduce the cost of the next Refresh by 1.'",
     "Unbothered Soulflame: 'End Turn: Discard a Demon to trigger the Play ability of the Demon to my left.' → a second Late-Registered trigger every End Turn.",
-    "Eternal Invoker: 'Play: Discard a unit to get a Demon. Start Turn: Return me to your hand.' replays itself every turn for another discard + Demon.",
+    "Eternal Invoker: 'Play: Discard a unit to get a Demon. (1 left!) Start Turn: Return me to your hand.' replays itself every turn for another discard + Demon. The Play now has one use, so aim Echoing Hell Bloom at Late-Registered instead: a re-trigger on a used Invoker should do nothing.",
     "Every Demon gained feeds Auric Mimic (+2/+2 permanently and Barrier)."
    ],
    "timing": {
@@ -783,7 +783,7 @@
    "howItWorks": [
     "Fragrant Gorgon Zola: 'Kickstart: Give your Demons +4/+4 for each unit you discarded this game.' Cleaving Cerberus: 'Cleave. Has +2/+2 for each unit you discarded this game.'",
     "'This game' never resets, so every Fading loop, Balrock the Fallen (3/turn) and MVP Lucifair's whole-hand Kickstart discard compounds for the rest of the run.",
-    "Kickstart resolution order between MVP Lucifair and Fragrant is not documented; MVP's discards are guaranteed to count from the NEXT combat on (the counter is 'this game'), so treat same-combat counting as a bonus."
+    "Kickstarts go off in slot order 1-6 (official), so MVP Lucifair in a lower slot than Fragrant discards first and Fragrant counts those discards in the same combat."
    ],
    "timing": {
     "shopTier": 5,
@@ -1270,7 +1270,7 @@
     }
    ],
    "howItWorks": [
-    "Eternal Invoker: 'Play: Discard a unit to get a Demon. Start Turn: Return me to your hand.' — a free discard + Demon every turn, forever.",
+    "Eternal Invoker: 'Play: Discard a unit to get a Demon. (1 left!) Start Turn: Return me to your hand.' — a free discard + Demon every turn, if the use comes back with it.",
     "Each replay: Auric Mimic +2/+2 permanently, a Play for Baron Thraal / Human-Bat-Demon, and a discard for Mild/Cerberus."
    ],
    "timing": {
@@ -1283,7 +1283,7 @@
    "counters": [
     "Wastes a Book of Doom use (Tier 2 play)"
    ],
-   "notes": "Golden: 2 Demons. Same slot as Generous Invoker (economy) — choose."
+   "notes": "Golden: 2 Demons. The card doesn't say whether '(1 left!)' resets when Invoker returns to your hand. We assume it does, because the Start Turn return would be pointless otherwise; check it on your first replay. Same slot as Generous Invoker (economy) — choose."
   },
   {
    "id": "terrorizer-sacrificed",
@@ -1946,7 +1946,7 @@
     }
    ],
    "howItWorks": [
-    "Book of Doom (Tier 4, Epic level in the rotation): 'When you play a unit, give units of same faction to it everywhere stats equal to its Tier. (3 uses left!)'",
+    "Book of Doom (Tier 4, Epic level): 'When you play a unit, give units of same faction to it everywhere stats equal to its Tier. (3 uses left!)'",
     "Uses are spent by ANY play, so after picking it at the Tier 4 upgrade make your next 3 plays Tier 4 Demons (Master Doomsayer, Cleaving Cerberus, Chainbreakers = +4/+4 to every Demon everywhere each); at Tier 5 Balrock the Fallen's End Turn Tier 4-5 Demon keeps the plays high-tier - including Demons in hand for Fangirl."
    ],
    "timing": {
@@ -1960,7 +1960,7 @@
     "Burning uses on Graham/Eternal Invoker (Tier 1-2) plays",
     "Mixed boards — only the played unit's faction gets it"
    ],
-   "notes": "In the CURRENT December 2026 relic rotation (Relic_Seasonal_Dec) for Brimlet. Rotations: June, December."
+   "notes": "NOT in the January 2027 rotation, when Voidcaller’s Sigil is the Tier 4 relic. Rotations so far: June, December 2026."
   },
   {
    "id": "relic-devils-gauntlet-triple",
@@ -2000,7 +2000,7 @@
     "Text does not say which card is copied when several are in hand — keep the hand thin",
     "Full hand destroys the copy"
    ],
-   "notes": "In the CURRENT December 2026 relic rotation (Relic_Seasonal_Dec) for Brimlet. NAME CLASH: Brimlet's signature relic Relic_SK_5_2 is also called Devil's Gauntlet ('Start Turn: Discard the strongest unit in your hand to give its stats to a random ally', 2 uses; October rotation) — a free shop discard of a pumped hand Demon."
+   "notes": "NOT in the January 2027 rotation (last offered December 2026), when Archdemon's Ruby is the Tier 5 relic. NAME CLASH: Brimlet's signature relic Relic_SK_5_2 is also called Devil's Gauntlet ('Start Turn: Discard the strongest unit in your hand to give its stats to a random ally', 2 uses; October rotation) — a free shop discard of a pumped hand Demon."
   },
   {
    "id": "relic-minion-spawner-fodder",
@@ -2038,7 +2038,7 @@
    "counters": [
     "If another faction is most common, the units won't be Demons"
    ],
-   "notes": "In the CURRENT December 2026 relic rotation (Relic_Seasonal_Dec) for Brimlet. Rotations: Season 1, September, December."
+   "notes": "NOT in the January 2027 rotation, when Infernal Codex is the Tier 3 relic. Rotations so far: April, September, December 2026."
   },
   {
    "id": "relic-bad-omen-tempo",
@@ -2071,7 +2071,7 @@
    "counters": [
     "Falls off late"
    ],
-   "notes": "In the CURRENT December 2026 relic rotation (Relic_Seasonal_Dec) for Brimlet. The only Dec Tier 2 option for Brimlet; take it for tempo."
+   "notes": "NOT in the January 2027 rotation (last offered December 2026), when Sinister Charm is the Tier 2 relic."
   },
   {
    "id": "relic-fiendish-soulstone",
@@ -2109,13 +2109,13 @@
    "counters": [
     "Casting order matters: the last discarded unit must be the one you want"
    ],
-   "notes": "NOT in December 2026 rotation (seen May, July, October) — plan for it when it returns."
+   "notes": "NOT in the January 2027 rotation (seen May, July, October 2026) — plan for it when it returns."
   },
   {
    "id": "relic-voidcaller-sigil-econ",
    "name": "Void Payday",
    "category": "relic",
-   "rating": "B",
+   "rating": "A",
    "pieces": [
     {
      "type": "relic",
@@ -2152,7 +2152,120 @@
    "counters": [
     "One use"
    ],
-   "notes": "Has not appeared in any 2026 monthly rotation (rotations list empty) — only relevant if it is ever rotated in."
+   "notes": "In the CURRENT January 2027 relic rotation (Relic_Seasonal_Jan) for Brimlet, its first monthly rotation so far."
+  },
+  {
+   "id": "relic-archdemons-ruby-dig",
+   "name": "Ruby Dig",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Archdemon's Ruby",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Mild Gorgon Zola",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Balrock the Fallen",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Archdemon's Ruby (Tier 5, Epic): 'After (1) turn, discover a Tier 4-5 unit. (3 uses left!)'",
+    "Three Discovers over three turns, just as you start looking for Mild Gorgon Zola and Balrock the Fallen. Misses are still high-tier discard fodder.",
+    "Each Discover needs a hand slot. Keep one free or the card is lost."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "the Tier 5 upgrade and the 3 turns after",
+    "stage": "Final Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "3 chosen Tier 4-5 units without paying for them or for refreshes.",
+   "counters": [
+    "The Discover isn't limited to Demons, so some offers come from your other factions",
+    "A full hand destroys the card"
+   ],
+   "notes": "In the CURRENT January 2027 relic rotation (Relic_Seasonal_Jan) for Brimlet, its first monthly rotation so far. The strongest of the four January relics for Brimlet, in our view."
+  },
+  {
+   "id": "relic-infernal-codex-returners",
+   "name": "Codex Returners",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Infernal Codex",
+     "role": "payoff",
+     "id": "Relic_SK_5_3"
+    },
+    {
+     "type": "unit",
+     "name": "Compounding Devilkin",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Expressive Imp Poster",
+     "role": "enabler"
+    }
+   ],
+   "howItWorks": [
+    "Infernal Codex (Brimlet signature version, Tier 3, Epic): 'When any card is added to your hand by an ability, give your units +3/+3. (2 uses left!)'",
+    "Brimlet adds cards to hand constantly: a discarded Compounding Devilkin returns an exact copy, and every 'get a Demon' counts. Both uses normally go off within a turn.",
+    "Fill the board before you take it, because both uses are spent so quickly."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "the Tier 3 upgrade (turns 4-5)",
+    "stage": "Group Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "+6/+6 to every unit on board when both uses land.",
+   "counters": [
+    "Any added card spends a use, Coin Spells included, so it can fire on a half-empty board"
+   ],
+   "notes": "In the CURRENT January 2027 relic rotation (Relic_Seasonal_Jan) for Brimlet. NAME CLASH: an older relic called Infernal Codex counts only units added to hand and has not been in a monthly rotation."
+  },
+  {
+   "id": "relic-sinister-charm-coins",
+   "name": "Charm Coins",
+   "category": "relic",
+   "rating": "C",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Sinister Charm",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Auric Mimic",
+     "role": "carry"
+    }
+   ],
+   "howItWorks": [
+    "Sinister Charm (Tier 2, Epic): 'Get 2 Coin Spells and give two allies +2/+2.'",
+    "Keep the Coin Spells for the turn when they complete a buy or an upgrade. With only Auric Mimic and one other unit on board, you choose who gets the stats."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turn 2-3",
+    "stage": "Group Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "2 Coin Spells and +4/+4 in total early stats.",
+   "counters": [
+    "Coin Spells take hand slots, which Brimlet needs for discard fodder"
+   ],
+   "notes": "In the CURRENT January 2027 relic rotation (Relic_Seasonal_Jan) for Brimlet. Also offered in September 2026."
   },
   {
    "id": "relic-abyssal-edge",
@@ -2185,7 +2298,7 @@
    "counters": [
     "Hand space (3 units at once)"
    ],
-   "notes": "NOT in December rotation (September only so far)."
+   "notes": "NOT in the January 2027 rotation (September 2026 only so far)."
   },
   {
    "id": "relic-mystical-vial",
@@ -2218,7 +2331,7 @@
    "counters": [
     "Non-Demon plays waste uses"
    ],
-   "notes": "NOT in December rotation (Season 1, August, November)."
+   "notes": "NOT in the January 2027 rotation (April, August, November 2026)."
   },
   {
    "id": "spell-triggered-demise-maestro",
@@ -2256,7 +2369,7 @@
    "counters": [
     "Ankle-Breaker's +10/+10 doesn't fire (not in combat)"
    ],
-   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. December week-1 dealer spell (spells rotate weekly; dealer spells are used in Clan War and Gauntlet)."
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. In the January week-1 pool (spells rotate weekly; dealer spells are used in Clan War and Gauntlet)."
   },
   {
    "id": "spell-cursed-heartstone-maestro",
@@ -2289,7 +2402,7 @@
    "counters": [
     "Random target"
    ],
-   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. December week-1 spell. Safeguard (Barrier to a random ally) is the defensive alternative."
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Not in January week 1 (last offered December week 2). Safeguard (Barrier to a random ally) is the defensive alternative."
   },
   {
    "id": "spell-jingle-go-round-fangirl",
@@ -2322,7 +2435,7 @@
    "counters": [
     "Jumpscare Crawler or an MVP-driven Ankle-Breaker summon would claim 'first' instead"
    ],
-   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. December week-1 Legendary spell."
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Legendary; not in January week 1 (last offered December week 4)."
   },
   {
    "id": "spell-rebounding-trinket-soulkeeper",
@@ -2354,7 +2467,7 @@
    "counters": [
     "Need cards in hand again for the second discard"
    ],
-   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. December week-1 spell; Forceful Replay ('Trigger an ally's Play ability', off-rotation) does the same without the replay."
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Not in January week 1 (last offered December week 4). Forceful Replay ('Trigger an ally's Play ability', off-rotation) does the same without the replay."
   },
   {
    "id": "spell-oaken-edge-tourney",
@@ -2386,7 +2499,7 @@
    "counters": [
     "Random target"
    ],
-   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. December week-1 spell. Blade of Fury ('My Attack ability triggers 1 more time', chosen ally) is the reliable version when rotated in."
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Not in January week 1 (last offered December week 4). Blade of Fury ('My Attack ability triggers 1 more time', chosen ally) is the reliable version when rotated in."
   },
   {
    "id": "spell-yule-express-greedy",
@@ -2425,7 +2538,7 @@
     "Spells clog hand slots needed for unit fodder",
     "Admiral Riptide counts units only"
    ],
-   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. December week-1 spell."
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Not in January week 1 (last offered December week 3)."
   },
   {
    "id": "spell-staff-frost-purse",
@@ -2463,7 +2576,7 @@
    "counters": [
     "Two spell slots"
    ],
-   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Both December week-1 spells."
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Neither is in January week 1 (both last offered December week 4)."
   },
   {
    "id": "spell-unyielding-helmet",
@@ -2496,7 +2609,7 @@
    "counters": [
     "None — pure value"
    ],
-   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. December week-1 Legendary spell."
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Legendary; not in January week 1 (last offered December week 1)."
   },
   {
    "id": "spell-cool-boots-mvp",
@@ -2528,7 +2641,7 @@
    "counters": [
     "Not in current rotation"
    ],
-   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Off-rotation (not in December week 1). Temporal Catalyst ('Trigger an ally's Kickstart abilities', also off-rotation) cast in the shop phase would fire MVP's absorb outside combat - stats gained in the shop are normally permanent, but the data does not confirm it for this case."
+   "notes": "Clan War prep runs and Gauntlet only: dealer spells are not drawn in standard runs. Off-rotation (not in January week 1). Temporal Catalyst ('Trigger an ally's Kickstart abilities', also off-rotation) cast in the shop phase would fire MVP's absorb outside combat - stats gained in the shop are normally permanent, but the data does not confirm it for this case."
   },
   {
    "id": "econ-compounding-bank",
@@ -2839,7 +2952,7 @@
     }
    ],
    "howItWorks": [
-    "Golden: 'Taunt. Death: Give all units in your hand +4/+4 and improve this by +3/+1 then discard them (twice).'"
+    "Golden: 'Taunt. Death: Give all units in your hand +4/+4 and improve this by +2/+1 then discard them (twice).'"
    ],
    "timing": {
     "shopTier": 5,
@@ -3250,9 +3363,9 @@
    "Human-Bat-Demon: play a Graham and an Eternal Invoker before refreshing so the refresh is free.",
    "Echoing Hell Bloom reduces the next refresh by 1 (2 golden) — play it before rerolling.",
    "Bargain-Hunter Balrock turns every 2 refreshes into a discard-for-Demon (2 uses, 4 golden) for refresh-heavy turns.",
-   "Clan War prep runs / Gauntlet only: the December week-1 dealer spells Unyielding Helmet ('Start Turn: Gain Coins equal to your Shop Tier.'), Frost Purse ('Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.'), Hodler's Fallacy ('Get (1) Coin. This increases each turn, up to a max of 5.') and Yule Express add coins when you draw them. Standard runs never offer dealer spells, so don't build a standard-run economy around them."
+   "Clan War prep runs / Gauntlet only: the dealer spells Unyielding Helmet ('Start Turn: Gain Coins equal to your Shop Tier.'), Frost Purse ('Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.'), Hodler's Fallacy ('Get (1) Coin. This increases each turn, up to a max of 5.') and Yule Express add coins when they are in the pool (none is in January week 1). Standard runs never offer dealer spells, so don't build a standard-run economy around them."
   ],
-  "upgradeTiming": "Curve-upgrade aggressively: upgrade cost drops by 1 every turn you don't upgrade (official), and Baron Thraal (-3 after 3 plays) / Batibat the Butcher (-1) make Brimlet one of the fastest climbers. Target Tier 3 by turns 4-5 (Ankle-Breaker, Late-Registered Demonologist, Tourney Host), Tier 4 by 6-7 (pick Book of Doom, then make the next 3 plays high-tier), Tier 5 by 8-9 (Mild Gorgon Zola + Balrock the Fallen). Keep a Fading looper seeded from turn 1 so discard counters are already high when Tier 5 arrives."
+  "upgradeTiming": "Curve-upgrade aggressively: upgrade cost drops by 1 every turn you don't upgrade (official), and Baron Thraal (-3 after 3 plays) / Batibat the Butcher (-1) make Brimlet one of the fastest climbers. Target Tier 3 by turns 4-5 (Ankle-Breaker, Late-Registered Demonologist, Tourney Host), Tier 4 by 6-7 (pick Voidcaller’s Sigil and discard 4 units for 6 Coins), Tier 5 by 8-9 (Mild Gorgon Zola + Balrock the Fallen). Keep a Fading looper seeded from turn 1 so discard counters are already high when Tier 5 arrives."
  },
  "goldenPriorities": [
   {
@@ -3273,7 +3386,7 @@
   },
   {
    "name": "Maestro Soulflame",
-   "why": "'...improve this by +3/+1 then discard them (twice).' Two combat discard waves per death."
+   "why": "'...improve this by +2/+1 then discard them (twice).' Two combat discard waves per death."
   },
   {
    "name": "Hardented Wrath",
@@ -3299,9 +3412,9 @@
  "gamePlans": [
   {
    "name": "Mild Cheese Factory (Shop Discard)",
-   "opener": "T1: Compounding Devilkin + Auric Mimic; Jumpscare Crawler if seen. T2: Expressive Imp Poster or Eternal Invoker + Hollowed Graham-Master. Take Bad Omen at Tier 2 on Auric Mimic.",
-   "midgame": "T3: Late-Registered Demonologist + Echoing Hell Bloom; Minion Spawner at Tier 3 for Demon fodder; Bird-Scarer/Trivela as returning fodder. T4: Master Doomsayer, Cleaving Cerberus, Trivela Chainbreaker; pick Book of Doom and spend its 3 uses on Tier 4-5 Demons.",
-   "endgame": "T5: Mild Gorgon Zola + Balrock the Fallen + Hardented Wrath; Unbothered Soulflame right of Late-Registered. Every End Turn = 4-6 discards = +24/+24 to +36/+36 board-wide permanently. Devil's Gauntlet toward golden Mild. Alternative Gorgon Zola pick when you have a huge Trivela in hand: Sharp Gorgon Zola (End Turn: discard the strongest hand Demon, half its stats to allies until next turn).",
+   "opener": "T1: Compounding Devilkin + Auric Mimic; Jumpscare Crawler if seen. T2: Expressive Imp Poster or Eternal Invoker + Hollowed Graham-Master. Take Sinister Charm at Tier 2 (2 Coin Spells).",
+   "midgame": "T3: Late-Registered Demonologist + Echoing Hell Bloom; Infernal Codex at Tier 3 (+3/+3 to your units on each of the next 2 cards an ability adds to your hand, so take it with a full board); Bird-Scarer/Trivela as returning fodder. T4: Master Doomsayer, Cleaving Cerberus, Trivela Chainbreaker; pick Voidcaller’s Sigil and let one End Turn of Fading cards plus Expressive Imp Poster reach its 4 discards for 6 Coins.",
+   "endgame": "T5: Mild Gorgon Zola + Balrock the Fallen + Hardented Wrath; Unbothered Soulflame right of Late-Registered. Every End Turn = 4-6 discards = +24/+24 to +36/+36 board-wide permanently. Archdemon's Ruby (Discover a Tier 4-5 unit, 3 times) digs for Mild or Balrock. Alternative Gorgon Zola pick when you have a huge Trivela in hand: Sharp Gorgon Zola (End Turn: discard the strongest hand Demon, half its stats to allies until next turn).",
    "keyPieces": [
     "Mild Gorgon Zola",
     "Balrock the Fallen",
@@ -3320,10 +3433,10 @@
     "Korth Bludeye"
    ],
    "relics": [
-    "Bad Omen",
-    "Minion Spawner",
-    "Book of Doom",
-    "Devil's Gauntlet#Relic_S6_53"
+    "Sinister Charm",
+    "Infernal Codex#Relic_SK_5_3",
+    "Voidcaller’s Sigil",
+    "Archdemon's Ruby"
    ],
    "loadout": [
     {
@@ -3470,10 +3583,10 @@
     "Dreadlord Azrath"
    ],
    "relics": [
-    "Bad Omen",
-    "Minion Spawner",
-    "Book of Doom",
-    "Devil's Gauntlet#Relic_S6_53"
+    "Sinister Charm",
+    "Infernal Codex#Relic_SK_5_3",
+    "Voidcaller’s Sigil",
+    "Archdemon's Ruby"
    ],
    "loadout": [
     {
@@ -3601,7 +3714,7 @@
   {
    "name": "Bench Press Fangirl (Hand Buff)",
    "opener": "T1: Comrade Mimic + Compounding Devilkin. T2: Boundless Hellspawn (hold, discard later), Greedy Imp Poster, Eternal Invoker.",
-   "midgame": "T3: Bullish Phenom + Late-Registered Demonologist. T4: Trivela Chainbreaker in hand (never play it), Sweeper Hellspawn, Progressive Doomsayer, Cleaving Cerberus. Book of Doom on Tier 4-5 Demon plays pumps the hand too.",
+   "midgame": "T3: Bullish Phenom + Late-Registered Demonologist. T4: Trivela Chainbreaker in hand (never play it), Sweeper Hellspawn, Progressive Doomsayer, Cleaving Cerberus. Voidcaller’s Sigil pays 6 Coins after 4 discards.",
    "endgame": "T5: Fangirl Gorgon Zola in slot 1, Soulkeeper Balrock in slot 6 with Soulflame Resurgence to replay it every turn; Fangirl summons the pumped Trivela (6/5 base, +4/+4 per Demon played or discarded while it is in hand) to attack first. Terrorizer Lucifair frees a slot at Kickstart.",
    "keyPieces": [
     "Fangirl Gorgon Zola",
@@ -3620,10 +3733,10 @@
     "Mugbit"
    ],
    "relics": [
-    "Bad Omen",
-    "Minion Spawner",
-    "Book of Doom",
-    "Devil's Gauntlet#Relic_S6_53"
+    "Sinister Charm",
+    "Infernal Codex#Relic_SK_5_3",
+    "Voidcaller’s Sigil",
+    "Archdemon's Ruby"
    ],
    "loadout": [
     {

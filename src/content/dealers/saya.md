@@ -4,7 +4,7 @@ summary: How Saya's Ninjas win by summoning units mid-combat, with Ambush entrie
 order: 6
 ---
 
-> **Data notes.** Unit names, tiers, rarities, stats and hero texts come from the official wiki. Unit effect text and every "community tier" come from the community planner at arcanerushed.app, last synced 2026-10-01 against app 2.11.10. Gear Games announced a balance update on **30 Nov 2026** that touched Ninjas, and its individual changes have not been collected yet, so some numbers below may be out of date. Relic rotations are official and current for **December 2026**.
+> **Data notes.** Unit names, tiers, rarities, stats and hero texts come from the official wiki. Unit effect text and every "community tier" come from the community planner at arcanerushed.app, checked against the data of 1 January 2027. Community grades are still votes from before Season 10. Gear Games announced a balance update on **30 Nov 2026** that touched Ninjas without a list of changes we could collect, so if a number here differs from your card, trust the card. Relic rotations are official and current for **January 2027** (Season 10).
 
 ## Identity & how this faction wins
 
@@ -26,7 +26,7 @@ Community view: arcanerushed lists four Saya play styles: **Ambush**, **Hand Buf
 | [[kw:Stealth]] | Can't be targeted until it attacks. | Protects carries such as Saya's Disciple. Community note: it doesn't block splash, spill or ability damage. |
 | [[kw:First Strike]] | Hits before taking damage when attacking. | Lets a carry take no return damage when it kills. Handed out by Scarlet, Waylayer and Ambushido cards. |
 | [[kw:Revive]] | Comes back with 1 HP the first time it dies. | On [[unit:Kunoichi Twinblade]] and [[unit:Gym-Rat Shuriken]]; Ambushido Echo and Shadybunny Haretrigger grant it. |
-| [[kw:Capture]] | Remove a unit; summon it when the capturer dies. | The Dec relic [[relic:Oni Spirit#Relic_SK_7_1]] and the Gainsville Tekkos use it to cause a delayed in-combat summon. |
+| [[kw:Capture]] | Remove a unit; summon it when the capturer dies. | The Gainsville Tekkos, and the relic [[relic:Oni Spirit#Relic_SK_7_1]] when it is in rotation, use it to cause a delayed in-combat summon. |
 | [[kw:Avenge (X)]] | Fires after X allies die. | Pouncing Nightclaw, Tekko Phantom, Shadybunny Haretrigger. |
 | [[kw:Slay (X)]] | Fires after this unit kills X enemies. | The Saya's Disciple family. |
 
@@ -95,7 +95,7 @@ All versions in a slot share the slot's tier and base stats. You equip one versi
 ### 3. Ambush stacking (Raijin / Ambush)
 
 - **Core:** [[unit:Whirling Raijin]] + [[unit:Iron-Grip Ambushido]] + [[unit:Shinobro Alliance]] + Ambush units in hand.
-- **Support:** [[unit:Raijin Thunder]] (Ambush and Death: Ninjas everywhere +4/+4 until next turn, improving by +3/+2 each time), [[unit:Front-loaded Shadybunny]] (Kickstart: destroys the Ninja to its left, gives half its DMG to your units, and replaces it with a [[unit:Personal Trainer]] token when you have space), [[unit:Zen Protocol]], [[unit:Saya's Deep-Squat Disciple]].
+- **Support:** [[unit:Raijin Thunder]] (Ambush and Death: Ninjas everywhere +2/+2 until next turn, improving by +2/+2 each time; a slow starter now, so a filler pick behind Whirling Raijin), [[unit:Front-loaded Shadybunny]] (Kickstart: destroys the Ninja to its left, gives half its DMG to your units, and replaces it with a [[unit:Personal Trainer]] token when you have space), [[unit:Zen Protocol]], [[unit:Saya's Deep-Squat Disciple]].
 - **How it works:** Whirling Raijin counts Ambush units in hand *and* on board, and Iron-Grip repeats its buff once per Ambush triggered this combat. arcanerushed's "Raijin" line pairs Whirling Raijin with Front-loaded Shadybunny, Shuriken Savant, Saya's Fist and Nightclaw Posse.
 
 ### 4. Hand Buff
@@ -119,37 +119,39 @@ Official hero texts; community tiers from arcanerushed.
 
 ## Relics worth taking
 
-**December 2026** rotation for Saya:
+**January 2027** rotation for Saya (Season 10, 1 January to 1 February):
 
 | Tier | Relic | Effect (EPIC level) | Verdict |
 |---|---|---|---|
-| T2 | [[relic:Tiger Claw]] | After 2 turns, get 5 coins (1 use). | A tempo relic: 5 coins buys a unit plus two refreshes, or goes toward the T3 upgrade. |
-| T3 | [[relic:Bamboo Gear]] | Your next 2 shop refreshes include 3 Ninjas. | Finds the S-tier T3 Shinobro and Ambushido cards. |
-| T4 | [[relic:Fury Strike Gloves]] | Get a spell: Discover a unit and give it Multistrike (1 use). | Board-buff line pick on arcanerushed. Multistrike means the unit attacks twice, so on an Attack-trigger unit such as [[unit:Whirling Raijin]] the Attack buff fires twice. |
-| T5 | [[relic:Oni Spirit#Relic_SK_7_1]] (Saya signature version) | Kickstart: your front-left unit Captures the ally to its right. | When slot 1 dies, the captured slot-2 unit is summoned mid-combat and its Ambush fires. Put an Ambush payoff in slot 2. Another relic named Oni Spirit (summons a plain copy of a unit in hand) rotated in June and November. |
+| T2 | [[relic:Scrolling Jutsu#Relic_SK_7_4]] (Saya signature version) | After 1 turn, return a card to your hand and give it +3/+3 (2 uses). | Replays a Play ability for free: [[unit:She-nobi Elite]] early, [[unit:Shinobro Alliance]] if a use is left at T3. Leave a hand slot open. |
+| T3 | [[relic:Weekly Wages]] | After 1 turn, get 2 coins (3 uses). | 6 coins over 3 turns, for refreshes toward the S-tier T3 cards or the T4 upgrade. |
+| T4 | [[relic:No Mercy]] | Get a spell: Discover a unit and give it First Strike (1 use). | A free Discover. First Strike suits a unit that attacks for a lot of DMG. |
+| T5 | [[relic:Oni Spirit#Relic_S8_32]] | Kickstart: when you have space, summon a plain copy of a unit in your hand. | Our pick of the set. One extra in-combat summon every fight, so the copy's Ambush fires: a [[unit:Kunoichi Twinblade]] copy counts your whole hand. Keep a slot open at combat start. |
 
-Earlier rotations also offered [[relic:Temple Bell]], [[relic:No Mercy]], [[relic:Ronin Blade]], [[relic:Warlord Crown]], [[relic:Keychain Kunai#Relic_SK_7_3]] and [[relic:Geisha Fan#Relic_SK_7_2]].
+**Name collision:** two relics are called Oni Spirit. January has the hand-copy version above. The signature version [[relic:Oni Spirit#Relic_SK_7_1]] (your front-left unit Captures the ally to its right) left with December.
+
+Earlier rotations also offered [[relic:Tiger Claw]] (5 coins after 2 turns), [[relic:Bamboo Gear]] (your next 2 refreshes include 3 Ninjas), [[relic:Fury Strike Gloves]] (Discover a unit with Multistrike), [[relic:Temple Bell]], [[relic:Ronin Blade]], [[relic:Warlord Crown]], [[relic:Keychain Kunai#Relic_SK_7_3]] and [[relic:Geisha Fan#Relic_SK_7_2]].
 
 ## Spells
 
-Spells belong to no dealer, and dealer spells are not part of standard runs. The official wiki says: "Spells are used in both Clan War and Gauntlet. All players share a pool of 18 spells, which changes each season." The official Clan War guide adds: "You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total." The official rotation data has changed the pool weekly since June 2026. The spell combos on the Combos page (badged "Clan War & Gauntlet only") are for those modes; the in-run spells Saya does see in every mode are card-generated ones such as Discover spells and relic spells. Their text is on the [Spells](/spells) page, transcribed from the official card art; this guide doesn't rate individual spells because the pool changes every week. What matters for Saya is **hand space**: Clan War spell draws (up to 6 per prep run), Discover spells from Golden units and relic spells like [[relic:Fury Strike Gloves]] all take one of your 6 hand slots, which Saya needs for units. Cast spells quickly and don't let them sit in hand.
+Spells belong to no dealer, and dealer spells are not part of standard runs. The official wiki says: "Spells are used in both Clan War and Gauntlet. All players share a pool of 18 spells, which changes each season." The official Clan War guide adds: "You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total." The official rotation data has changed the pool weekly since June 2026. The spell combos on the Combos page (badged "Clan War & Gauntlet only") are for those modes; the in-run spells Saya does see in every mode are card-generated ones such as Discover spells and relic spells. Their text is on the [Spells](/spells) page, transcribed from the official card art; this guide doesn't rate individual spells because the pool changes every week. What matters for Saya is **hand space**: Clan War spell draws (up to 6 per prep run), Discover spells from Golden units and relic spells like the one from [[relic:No Mercy]] all take one of your 6 hand slots, which Saya needs for units. Cast spells quickly and don't let them sit in hand.
 
 ## Positioning
 
 - **Slot 6 (back-right):** your carry when you run [[hero:Rin Shadowstrike]].
 - **Front row:** one durable Taunt unit. [[unit:Kabukingpin]] (Taunt; its Death summons) and [[unit:Nightclaw Posse]] (5/8 Taunt) are ideal because they are useful when they die.
-- **Slots 1–2 with Oni Spirit:** slot 1 is the capturer and should die at a useful time; slot 2 should be the unit you want summoned (an Ambush payoff).
+- **An open slot with Oni Spirit (January version):** it only summons the hand copy when you have space at Kickstart, so run 5 units. With the capture version, when it returns, slot 1 is the capturer and slot 2 the Ambush unit you want summoned.
 - **Front-loaded / Flex-Appeal Shadybunny:** destroys the Ninja directly to its left. Place a cheap or expendable Ninja there.
 - **Leave room for summons.** Several cards only summon "when you have space". A full 6-unit board attacks first, but your Ambush units can only enter once a slot frees up. Death-summoners such as Waylayer and Straw Hat create that space when they die.
 - **Stealth carries** are safest behind a living front unit. Stealth doesn't protect against splash or ability damage.
 
 ## Game plan
 
-**Early (T1–T2).** [[unit:Waylayer Lotus]], [[unit:She-nobi Elite]] and [[unit:Straw Hat Outcast]] give early summons and stats. Keep 1–2 units in hand from the start so Phantom-type pullers have targets. [[relic:Tiger Claw]] pays for the T3 upgrade.
+**Early (T1–T2).** [[unit:Waylayer Lotus]], [[unit:She-nobi Elite]] and [[unit:Straw Hat Outcast]] give early summons and stats. Keep 1–2 units in hand from the start so Phantom-type pullers have targets. [[relic:Scrolling Jutsu#Relic_SK_7_4]] hands a Play unit back to you twice.
 
-**Mid (T3–T4).** Pick up the S-tier T3s ([[unit:Shinobro Alliance]], [[unit:Iron-Grip Ambushido]]) and at least one T4 summon payoff (Savant, Sensei/Mentor Oni-chan or Whirling Raijin). Decide whether you are a hand-carry build (stack hand DMG) or a summon-count build (stack summon sources).
+**Mid (T3–T4).** Pick up the S-tier T3s ([[unit:Shinobro Alliance]], [[unit:Iron-Grip Ambushido]]) and at least one T4 summon payoff (Savant, Sensei/Mentor Oni-chan or Whirling Raijin). [[relic:Weekly Wages]] helps pay for it. Decide whether you are a hand-carry build (stack hand DMG) or a summon-count build (stack summon sources).
 
-**Late (T5).** Twinblade, Posse or Pouncing Nightclaw finish the build. Golden Posse doubles its own per-summon payout (+16/+16 to your units and +8/+8 in hand per Ninja summoned).
+**Late (T5).** Twinblade, Posse or Pouncing Nightclaw finish the build. Golden Posse doubles its own per-summon payout (+16/+16 to your units and +8/+8 in hand per Ninja summoned). Golden [[unit:Shuriken Savant]] (+12/+12 per Ninja summoned) and golden [[unit:Sensei Oni-chan]] (+10/+10, improving by +10/+10) are full doubles as well.
 
 **Group Stage vs Final Stage.** In the Group Stage, early fights are cheap losses, so you can afford to keep units in hand rather than on board while the engine comes together. In the Final Stage each loss costs a heart. Don't leave the board thin while you stockpile, and add a Taunt front unit before chasing more hand value.
 

@@ -1,6 +1,6 @@
 ---
 title: Deckbuilding and Loadouts
-summary: Choosing your 7 faction Dealers (plus Jingle Jack), how card versions and the collection work, building a 20-unit loadout and 5 heroes per Dealer, and a reasoned read on Dealer strength in Season 9.
+summary: Choosing your 7 faction Dealers (plus Jingle Jack), how card versions and the collection work, building a 20-unit loadout and 5 heroes per Dealer, and a reasoned read on Dealer strength in Season 10.
 order: 6
 ---
 
@@ -25,7 +25,7 @@ Any one Dealer has a 3/7 chance (about 43%) of being in a given run. A specific 
 1. **Collection depth.** Do you own the strong versions of its key units? In the community planner's grades, all 51 S-grade shop cards are Legendary, and 143 of the 158 A-grades are too. Commons are almost all graded D. A Dealer where you own only Commons and Rares will be weaker than its reputation.
 2. **Hero depth.** You need 5 heroes on it, ideally one economy hero and one that drives its plan. See [Heroes, relics and spells](./heroes-relics-spells).
 3. **A plan you can find.** Some Dealers need a specific pair of cards. The community notes that [[dealer:xochi]] does little without a shop buffer such as [[unit:Primordial Exorcist]] and a Guardian Ritual to absorb the buffed units. Others, like [[dealer:thunk]], are built from many interchangeable attack-trigger units and are more forgiving.
-4. **This month's relics.** Relics rotate monthly, 4 per Dealer. A Dealer whose Tier 2 or Tier 3 relic is economy ([[relic:Tiger Claw]], [[relic:Heavy Wheel]], [[relic:Drakeheart Ruby]], [[relic:Trophy Necklace]]) makes every run that draws it smoother.
+4. **This month's relics.** Relics rotate monthly, 4 per Dealer. A Dealer whose Tier 2 or Tier 3 relic is economy (in January 2027: [[relic:Warforged Pauldrons]], [[relic:Sinister Charm]], [[relic:Witch Broom]], [[relic:Moon Dew]], [[relic:Weekly Wages]]) makes every run that draws it smoother.
 5. **Neutral synergy.** [[dealer:jingle_jack]] is always present. Its top cards reward mixed factions, such as [[unit:Sovereign Shakka]] and [[unit:Thrashing Death Metal]], or Death chains, such as [[unit:Double-Trouble Bjorn]]. Dealers with Death-heavy plans ([[dealer:mortimer]], [[dealer:gulfang]], [[dealer:fiddle]]) get extra value from the Neutral pool.
 
 ## Card versions and your collection
@@ -65,7 +65,7 @@ From the Overhaul FAQ:
 - Drop rates are listed in each pack's PACK INFO popup.
 - On the official wiki, Featured Units have a 50% chance to appear when you pull from that pack.
 
-Event packs bundle new cards for a few Dealers each. The current one is **Jingle Bell Brawl**, with 32 cards: 22 for [[dealer:xochi]] and [[dealer:mimi]] on 1 December, then 10 for [[dealer:gorm]], [[dealer:elyra]] and [[dealer:jingle_jack]] on 18 December. See the Packs page.
+Event packs bundle new cards for a few Dealers each. The current one is **Power Play**, with 20 cards released on 1 January 2027: 10 for [[dealer:gulfang]] and 10 for [[dealer:elyra]]. See the Packs page.
 
 A free-to-play rule of thumb that follows from the lineup rules: upgrades to [[dealer:jingle_jack]]'s cards pay off in every run, while an upgrade for one faction Dealer only shows up in about 43% of runs.
 
@@ -82,9 +82,9 @@ For each Dealer:
 5. **Check it against the Neutral pool.** Know which [[dealer:jingle_jack]] cards fit your plan, because you will see them every run.
 6. **Revisit monthly.** Relics rotate, and new card versions arrive about twice a month. The FAQ plans roughly 12 cards every 2 weeks.
 
-## Dealer strength in Season 9 (opinion)
+## Dealer strength in Season 10 (opinion)
 
-> **This is community opinion plus our own reasoning, not an official ranking.** The community card and hero grades come from arcanerushed.app and were synced against app version 2.11.10 on 2026-10-01, so Season 9 balance changes may be missing. Creator tier lists are dated, and the Take On The Moon list from August 2026 is low confidence. The full method, with card-depth scores, is on [Meta & Tier Lists](./meta-and-tier-lists). The tiers below match that page.
+> **This is community opinion plus our own reasoning, not an official ranking.** The community card grades come from arcanerushed.app. Its hero votes are blank for Season 10 so far, so the hero tiers here are the last ones from before the season. Creator tier lists are dated, and the Take On The Moon list from August 2026 is low confidence. The full method, with card-depth scores, is on [Meta & Tier Lists](./meta-and-tier-lists). The tiers below match that page.
 
 | Tier | Dealers | What that means for your lineup |
 |---|---|---|

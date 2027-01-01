@@ -11,9 +11,9 @@
         "Tier 4: put Delirious Duo in the back row behind a living column. A Captain row with Multistrike adds 3 or more extra swings per fight, and each one gives your board another +6/+3 permanently.",
         "Tier 5: Rampant-Ref Dodo plus Overhead Outrider. Against Thunk, 12 or more Heckles per combat is normal, so Overhead alone gives +108/+12 or more to every unit at End Turn.",
         "Poison Siphon on the carry: Frothing Guzzler Poisons 'the strongest enemy' (usually the stacked Kaz or Tul'Rag), and Glowcap Cherisher hands half its permanent Armsbearer/Taskmaster stacks to the ally on its left every Start Turn.",
-        "Take Vyper Shroom at Tier 4 so the back-right unit (Duo) starts each fight with Barrier against Farshot Volley's back-row hit."
+        "Give the back-right Duo extra HP early: Farshot Volley hits the whole back row, and January has no relic that shields slot 6."
       ],
-      "positioning": "Delirious Duo goes in slot 6, which Vyper Shroom gives Barrier and Stealth. Rampant-Ref Dodo goes in slot 4 or 5. Put Taunt Shroomers in front to soak the Multistrike Rage swings. Farshot Volley hits the whole back row, so give your back-row Heckle units HP, not DMG. Overhead Outrider can go anywhere, because End Turn fires in the Recruit Phase.",
+      "positioning": "Delirious Duo goes in slot 6, behind a Taunt. Rampant-Ref Dodo goes in slot 4 or 5. Put Taunt Shroomers in front to soak the Multistrike Rage swings. Farshot Volley hits the whole back row, so give your back-row Heckle units HP, not DMG. Overhead Outrider can go anywhere, because End Turn fires in the Recruit Phase.",
       "threats": [
         "Whetstone Armsbearer",
         "Farshot Volley",
@@ -28,8 +28,7 @@
         "Overhead Outrider",
         "After-You Straggler",
         "Frothing Guzzler",
-        "Glowcap Cherisher",
-        "Vyper Shroom"
+        "Glowcap Cherisher"
       ]
     },
     {
@@ -73,7 +72,7 @@
         "Let a cheap unit (a Trap, Nasty Heckler) take the Deadly Joke kill, never Halfback Glowcap or an Apex-boosted carry.",
         "Win with the Heckle storm and End Turn payouts (Overhead Outrider), which Jack's Kickstart tricks cannot undo, not with Poison Siphon."
       ],
-      "positioning": "Expect the rows to swap. Put a Taunt body in each row, and put Delirious Duo where it survives in front for a turn (3/8 base plus permanent stacks). Vyper Shroom's back-right Barrier is applied at Kickstart; its order against Getova's swap is not confirmed, so don't rely on it here.",
+      "positioning": "Expect the rows to swap. Put a Taunt body in each row, and put Delirious Duo where it survives in front for a turn (3/8 base plus permanent stacks).",
       "threats": [
         "Getova Here",
         "Vengeful Shakka",
@@ -95,29 +94,27 @@
       "opponent": "barmund",
       "score": 0,
       "verdict": "Even",
-      "why": "Both dealers are late, permanent scalers that barely touch each other's engine. Barmund's growth happens in the Recruit Phase (Cheerer's Union: 'When you trigger a Cheers ability, give your units +5/+5'; Toastmaster Thorim), which Fiddle cannot disrupt. Fiddle's Heckles fire on every Barmund attack, and Barmund has almost no back-row reach: its only spill is Overwhelm on AWOL Warcrier and Dromlim Smash, where excess damage hits one random enemy. On Barmund's side, Barrier Rock Bouncers and Skab's Shield blank the first Trap and Dangler pings. Its stats are spread board-wide, so Poison Siphon takes half of only one unit. Its Taunt walls (Grand Vaultkeeper) are where Poisoned pays off: 'After this unit is damaged, it takes DMG equal to the total DMG it received this combat', which roughly doubles damage into high-HP walls.",
+      "why": "Both dealers are late, permanent scalers that barely touch each other's engine. Barmund's growth happens in the Recruit Phase (Cheerer's Union: 'When you trigger a Cheers ability, give your units +5/+5'; Toastmaster Thorim), which Fiddle cannot disrupt. Fiddle's Heckles fire on every Barmund attack, and Barmund has almost no back-row reach: its only spill is Overwhelm (AWOL Warcrier, Dromlim Smash, and Dwarves that get it from AWOL's Cheers or the January relic Machinarium Codex), where excess damage hits one random enemy. On Barmund's side, Barrier Rock Bouncers and Skab Copperhide blank the first Trap and Dangler pings. Its stats are spread board-wide, so Poison Siphon takes half of only one unit. Its Taunt walls (Grand Vaultkeeper) are where Poisoned pays off: 'After this unit is damaged, it takes DMG equal to the total DMG it received this combat', which roughly doubles damage into high-HP walls.",
       "howToWin": [
         "Barmund is weak on Tier 1-2 boards too. Take Group Stage wins with a Tier 3 Trap wall (Smug Rigger, Euphoric Sapper, Prize-Winning Shroomer) and Crash-Course Outrider before the Tier 4 Unions land.",
         "Late game, match Barmund's Union growth with Delirious Duo, Rampant-Ref Dodo and Overhead Outrider. Golden Duo (+12/+6 per Heckle) is the priority.",
         "Barbarian Jordani: 'Enemy units swap rows. Your units deal double damage to enemies in the back row.' Taunt walls swapped to the back still draw your attacks but take double damage.",
         "Megashroom Meltdown ('Heckle(1): Give Poisoned to 2 enemies and give your Goblins +2/+2 permanently') Poisons the big Taunt walls so every later hit counts twice."
       ],
-      "positioning": "Overwhelm spill lands on a random enemy, so the back row isn't safe. Give Delirious Duo HP and Vyper Shroom's Barrier (slot 6). Keep 1-HP Traps away from the column in front of your carries: when they die, the carry behind them is exposed.",
+      "positioning": "Overwhelm spill lands on a random enemy, so the back row isn't safe. Give Delirious Duo HP and keep it in slot 6. Keep 1-HP Traps away from the column in front of your carries: when they die, the carry behind them is exposed.",
       "threats": [
         "Cheerer's Union",
         "Toastmaster Thorim",
         "AWOL Warcrier",
         "Dromlim Smash",
-        "Grand Vaultkeeper",
-        "Skab's Shield"
+        "Grand Vaultkeeper"
       ],
       "tech": [
         "Barbarian Jordani",
         "Megashroom Meltdown",
         "Delirious Duo",
         "Overhead Outrider",
-        "Crash-Course Outrider",
-        "Vyper Shroom"
+        "Crash-Course Outrider"
       ]
     },
     {
@@ -188,10 +185,10 @@
       "howToWin": [
         "Barbarian Jordani swaps Bill, Sun-Kissed Seraphine and the Titans to the front, and your units deal double damage to whatever Tuck had in front.",
         "Against Bounty lines, cut the cheapest Trap makers and rely on Heckle payoffs (Delirious Duo, Overhead Outrider) and Taunt Shroomers, so you hand out fewer Treasure-dropping deaths.",
-        "Seismic Titan's back-row split and Zahara Quickshot's ping are both random. Give Duo HP and the Vyper Shroom Barrier.",
+        "Seismic Titan's back-row split and Zahara Quickshot's ping are both random. Give Duo enough HP to survive one of them.",
         "Every Pirate swing (and Sunken Tidal's Multistrike) is still a Heckle, so Rampant-Ref Dodo plus Overhead keep pace in the Final Stage."
       ],
-      "positioning": "Duo in slot 6 with Vyper Shroom. Taunt Shroomers in front so Tuck's attacks go into bodies that hit back. Leave Apex Dodo's Revive Trap as the first summon (Apex Dodo in an earlier slot than Smug Rigger).",
+      "positioning": "Duo in slot 6. Taunt Shroomers in front so Tuck's attacks go into bodies that hit back. Leave Apex Dodo's Revive Trap as the first summon (Apex Dodo in an earlier slot than Smug Rigger).",
       "threats": [
         "Admiral Booty Bill",
         "Staycation Leviathan",
@@ -204,7 +201,6 @@
         "Barbarian Jordani",
         "Delirious Duo",
         "Overhead Outrider",
-        "Vyper Shroom",
         "Apex Dodo",
         "Grooming Shroomer"
       ]
@@ -302,11 +298,11 @@
       "why": "Gulfang hits every Fiddle weakness. Flying (Extremely Sore Loser, Engulfing Menace, Pyrotechnics Subjugator) aims at the back-row Heckle units. Cleave (Rampant Chaos, Cascading Chaos) clears 1-HP Trap rows. Maw ('Kickstart: Capture the enemy opposite to me. Hurt: Deal 20 DMG to the captured unit') removes a Fiddle unit before it can Heckle. Bountiful Sore Loser ('Give your units +6/+6 permanently each time a Dragon ally kills an enemy') turns your cheap Traps into free permanent stats. Gulfang's lean board (Lonewing Alpha, Voltara the Cyclone) attacks only a few times, so it barely feeds Heckle. Fiddle's outs: that lone giant carry is Poison Siphon's best target, and the combat-summon line (Funkadelic Noxious Drake's summons 'attack immediately') adds extra Heckles.",
       "howToWin": [
         "Against the lean board, Frothing Guzzler plus Glowcap Reverie or Glowcap Cherisher copies half of the Voltara or Sore Loser carry every Start Turn. That is the best way to keep up with its devour growth.",
-        "Against Flying, Vyper Shroom ('Give Barrier and Stealth to your back-right unit') protects Duo in slot 6. A Stealth unit cannot be attacked directly while a non-Stealth ally stands. Clean-Sheet Fumigator ('Heckle(1): Gain Barrier and force the attack to target me. (2 left!)') pulls the first two swings onto itself.",
+        "Flying can hit Duo in slot 6, so give it HP before this fight (in months it is offered, last December 2026, the Vyper Shroom relic's Barrier and Stealth protect that slot). Clean-Sheet Fumigator ('Heckle(1): Gain Barrier and force the attack to target me. (2 left!)') pulls the first two swings onto itself.",
         "Cut cheap 1-HP Traps against Bountiful Sore Loser and Cleave Chaos. Use Taunt Shroomers and Protective Pranksters instead.",
         "Take early Group Stage points. Gulfang is slow before Tier 5 too, but its Final Stage boards beat Fiddle's."
       ],
-      "positioning": "Maw takes the unit directly opposite it, so put a cheap body (Smug Rigger, Nasty Heckler) in the front slot facing their Maw, never Delirious Duo. Slot 6 with Vyper Shroom is your safest Heckle slot against Flying.",
+      "positioning": "Maw takes the unit directly opposite it, so put a cheap body (Smug Rigger, Nasty Heckler) in the front slot facing their Maw, never Delirious Duo. Flying can reach the back row, so keep the Duo's HP high.",
       "threats": [
         "Maw",
         "Bountiful Sore Loser",
@@ -320,7 +316,6 @@
         "Frothing Guzzler",
         "Glowcap Reverie",
         "Glowcap Cherisher",
-        "Vyper Shroom",
         "Clean-Sheet Fumigator",
         "Protective Pranksters"
       ]
@@ -358,13 +353,13 @@
       "opponent": "elyra",
       "score": 0,
       "verdict": "Even",
-      "why": "Elyra grows in the Recruit Phase (Harmonic Astrolabe: 'End Turn: Give your units +10/+10. Repeat for each unique Focus Spell you cast this turn'), which Fiddle can't touch. In combat, Piercing ('deals its damage to enemies in its target's column') on Moonlit Strix, Ominous Talos, Titanic Talos and Lightweaver Ambrose hits the back-row unit behind whatever it attacks, so the column shield doesn't protect Delirious Duo. Fiddle's answers: Piercing swings are still attacks, so they Heckle (Lightweaver Ambrose's Multistrike gives two). Elyra's Starbound Recursion line (Recursive Fizzlewick: 'Recast the last Focus Spell you cast this turn on to me 3 times') piles hundreds of stats onto one unit, and that unit is 'the strongest enemy' for Frothing Guzzler and Glowcap Reverie. Elyra's payoff Spellweaver Beatrix is 4/4 base, in range of random pings.",
+      "why": "Elyra grows in the Recruit Phase (Harmonic Astrolabe: 'End Turn: Give your units +12/+12. Repeat for each unique Focus Spell you cast this turn'), which Fiddle can't touch. In combat, Piercing ('deals its damage to enemies in its target's column') on Moonlit Strix, Ominous Talos and Titanic Talos hits the back-row unit behind whatever it attacks, so the column shield doesn't protect Delirious Duo. Fiddle's answers: Piercing swings are still attacks, so they Heckle (Lightweaver Ambrose's Multistrike gives two). Elyra's Starbound Recursion line (Recursive Fizzlewick: 'Recast the last Focus Spell you cast this turn on to me 3 times') piles hundreds of stats onto one unit, and that unit is 'the strongest enemy' for Frothing Guzzler and Glowcap Reverie. Elyra's payoff Spellweaver Beatrix is 4/4 base, in range of random pings.",
       "howToWin": [
         "Poison Siphon on the Fizzlewick or Zephyr carry: Frothing Guzzler at Kickstart, then Glowcap Reverie or Glowcap Cherisher every Start Turn.",
         "Barbarian Jordani swaps Spellweaver Beatrix and other back-row payoffs to the front, and your units deal double damage to the Talos and Strix bodies swapped to the back.",
         "Heckle storm for the Final Stage. Elyra's Multistrike (Attack-Mode Talos's Focus Spell) and Ambrose swings each add Heckles."
       ],
-      "positioning": "Piercing follows Taunt. A Taunt unit pulls the Piercing attack, and the hit then runs down that column, so never put Delirious Duo behind a Taunt Shroomer. Put Duo behind a non-Taunt front unit, and the Taunt in a column whose back slot is empty or holds a cheap unit. Vyper Shroom's Barrier soaks the first column hit. Stealth likely won't stop column damage, the same way it doesn't stop Cleave splash.",
+      "positioning": "Piercing follows Taunt. A Taunt unit pulls the Piercing attack, and the hit then runs down that column, so never put Delirious Duo behind a Taunt Shroomer. Put Duo behind a non-Taunt front unit, and the Taunt in a column whose back slot is empty or holds a cheap unit.",
       "threats": [
         "Lightweaver Ambrose",
         "Moonlit Strix",
@@ -378,7 +373,6 @@
         "Glowcap Reverie",
         "Glowcap Cherisher",
         "Barbarian Jordani",
-        "Vyper Shroom",
         "Delirious Duo",
         "Dangler Surprise"
       ]
@@ -550,7 +544,7 @@
     {
       "partner": "tuck",
       "rating": "B",
-      "why": "Tuck's Bounty payoffs fire 'the first time any enemy takes damage', and Fiddle deals damage from many small random sources (Trap deaths, Dangler pings, Frothing Guzzler's Kickstart hit). Fiddle's Dec T5 relic Naughty Spanker fires a Tuck Death ability at Kickstart.",
+      "why": "Tuck's Bounty payoffs fire 'the first time any enemy takes damage', and Fiddle deals damage from many small random sources (Trap deaths, Dangler pings, Frothing Guzzler's Kickstart hit). The Kickstart version of Fiddle's Naughty Spanker relic (last offered December 2026) fires a Tuck Death ability at Kickstart.",
       "crossCombos": [
         {
           "name": "Ping the Bounty Board",
@@ -601,7 +595,7 @@
             }
           ],
           "howItWorks": [
-            "Naughty Spanker (Fiddle Tier 5, Dec rotation): 'Kickstart: Destroy your front left unit and summon a copy of it when you have space.'",
+            "Naughty Spanker (Fiddle Tier 5, Kickstart version, last offered December 2026): 'Kickstart: Destroy your front left unit and summon a copy of it when you have space.'",
             "Put Cursed Bounty Board ('Taunt. Death: Set a Bounty on 2 random enemies') in slot 1. It dies at Kickstart and Bounties 2 enemies before anyone attacks.",
             "Zahara Trueshot gives your units +2/+2 permanently per Bounty (+4/+4 here). The copy comes back with Taunt and the same Death, so it can Bounty 2 more when it dies later."
           ]
@@ -611,7 +605,7 @@
     {
       "partner": "thunk",
       "rating": "B",
-      "why": "Thunk's Avenge units count any ally death, and Fiddle's Traps die all the time. Naughty Spanker fires a Thunk Death ability at Kickstart. The payoffs only buff Orcs, so this pairing works with an Orc-heavy board fed by Fiddle Traps.",
+      "why": "Thunk's Avenge units count any ally death, and Fiddle's Traps die all the time. The Kickstart Naughty Spanker relic (last offered December 2026) fires a Thunk Death ability at Kickstart. The payoffs only buff Orcs, so this pairing works with an Orc-heavy board fed by Fiddle Traps.",
       "crossCombos": [
         {
           "name": "Trap Graveyard",
@@ -654,7 +648,7 @@
             }
           ],
           "howItWorks": [
-            "Naughty Spanker: 'Kickstart: Destroy your front left unit and summon a copy of it when you have space.'",
+            "Naughty Spanker (Kickstart version, last offered December 2026): 'Kickstart: Destroy your front left unit and summon a copy of it when you have space.'",
             "Whetstone Warrior in slot 1 ('Kickstart and Death: Give your Orcs +2/+2 permanently') dies at Kickstart, so its Death gives your Orcs +2/+2 permanently before the first attack. The copy comes back in the freed slot with the same Death ability."
           ]
         }

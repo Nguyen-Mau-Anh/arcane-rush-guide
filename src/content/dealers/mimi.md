@@ -32,7 +32,7 @@ Community view (arcanerushed, summarised in our words): build a Linked chain of 
 | [[kw:Link]] | When a Gnome ally takes damage, Linked allies split it | Tank sharing; [[unit:Watts the Freak]] pays off Linked deaths |
 | [[kw:Augment]] | Discover a Module to attach to a Gnome | Granted by Play/Start Turn effects and by the [[spell:Augment Spell#Spell_Augment]] |
 | [[kw:Module]] | This unit can be attached to a Gnome | The 19 Modules, from [[unit:Aegis Emitter]] (T1, Taunt) to [[unit:X-TRA Life]] (T5, Revive) |
-| [[kw:MegaMods]] | Can be attached to a Gnome; does **not** count as a Module | The new Season 9 line; uses the [[spell:Mega-Augment Spell]] |
+| [[kw:MegaMods]] | Can be attached to a Gnome; does **not** count as a Module | The line added in Season 9; uses the [[spell:Mega-Augment Spell]] |
 | [[kw:Death]] | Triggers when this unit dies | 32 Mimi cards; the source of most permanent stats |
 | [[kw:Ongoing]] | Active while on the board | Module and death counters (Wrenching Outmaneuver, Junkyard Assembly) |
 | [[kw:Kickstart]] | Start of combat | Module cash-outs such as [[unit:Bro Over 9000]] |
@@ -138,7 +138,7 @@ Each table picks out the standout versions, so one slot can appear more than onc
 | [[unit:Bro Over 9000]] | 9/9 | **S** | Kickstart: each unit gets +4/+4, repeated once per Module it has. The Module finisher |
 | [[unit:Botsitter Legion]] | 5/2 | A | Death: Gnomes +5 DMG and summons 3 Buddy Bots when there is space |
 | [[unit:Botsitter Gamba]] | 5/2 | B | Link. Death: Gnomes +4/+4 and a Module, permanently. Central to arcanerushed's Mimi summary |
-| [[unit:Johnny Octane]] | 6/7 | A | End Turn: Gnomes +6/+6 per Module your units received last turn |
+| [[unit:Johnny Octane]] | 6/7 | A | End Turn: Gnomes +4/+4 (golden +8/+8) per Module your units received last turn. Whether Modules received in combat count isn't printed, so read its counter. For Modules that stay on the board, [[unit:Johnny Jenkins]] (same slot: +3/+3 per Module on the board) soon pays more |
 | [[unit:Patented Barnaby]] | 9/5 | A | Death: hands out a Module for each time it gained stats this combat (up to 10) |
 | [[unit:Replica Funicycle]] | 8/6 | B | Copies every Module a Gnome in its row gains (10 uses). Golden copies from any row |
 | [[unit:Do-U-Even-Lift Bro 9000]] | 9/9 | B | Kickstart: pulls half the Modules of its row-mates onto itself, and spreads them again on Death |
@@ -189,7 +189,7 @@ The Jingle Bell Brawl pack (released 2026-12-01) added a MegaMod version of seve
 - [[unit:Ho-Ho-Bro 9000]]
 - [[unit:Barnaby Festivolt]]
 
-The official MegaMods keyword says they do **not** count as Modules, so Module payoffs ignore them. Treat this as a separate line. December's [[relic:Polar Express]] supports it with a Mega-Augment Spell and +2/+2 to MegaMods everywhere. [[unit:Ho-Ho-Bro 9000]] (Kickstart: +10/+10 to your units per MegaMod gained this game) is the scaling finisher. Its community tier is only C so far, which may simply reflect how new it is.
+The official MegaMods keyword says they do **not** count as Modules, so Module payoffs ignore them. Treat this as a separate line. [[relic:Polar Express]] supports it with a Mega-Augment Spell and +2/+2 to MegaMods everywhere, but that relic was last offered in December 2026 and no January relic helps MegaMods, so the line starts a little slower this month. [[unit:Ho-Ho-Bro 9000]] (Kickstart: +10/+10 to your units per MegaMod gained this game) is the scaling finisher. Its community tier is only C so far, which may simply reflect how new it is.
 
 Since the December 2026 change, a **golden** [[unit:Snow Day Botsitter]] gives a Golden Mega-Augment Spell every Start Turn (it used to be a normal one) on top of 2 Modules per MegaMod holder. That makes it one of the better triples in this line.
 
@@ -219,17 +219,18 @@ Other Mimi heroes such as [[hero:Lord Quauh]] (C), [[hero:Brother Laz]] (C) and 
 
 Under the overhaul, relics rotate (official FAQ: on a seasonal basis, possibly with mid-season updates). In the official rotation data Mimi's set has changed every month so far, always one relic per shop tier.
 
-**December 2026 (current rotation):**
+**January 2027 (Season 10, current rotation, 1 January to 1 February):**
 
 | Tier | Relic | Effect (official, Epic) | Verdict |
 |---|---|---|---|
-| 2 | [[relic:Heavy Wheel]] | Start of turn: Shop upgrade cost −1 (5 uses) | Pure tempo toward Tier 4–5 |
-| 3 | [[relic:Polar Express]] | Get a Mega-Augment Spell; your MegaMods everywhere +2/+2 | The MegaMod line's starter. arcanerushed lists it under its Link play style |
-| 4 | [[relic:Snowcap Pine]] | Next time you summon a unit in combat, get a unit of the same faction and Tier (2 uses) | Two free cards from Death summons or Tink |
-| 5 | [[relic:Genius Dumbbell]] | Give Barrier to the first ally that loses Barrier each combat | Re-arms one Barrier per fight. Strong on Scuttler: Fortify Mode and Aegis Wall-o-matic |
+| 2 | [[relic:Vortex Gear#Relic_SK_15_8]] | After 1 turn, get a plain copy of a random unit in your Shop (2 uses) | New this season. Two free units, and a good way to finish a triple: freeze a shop that shows units you already own |
+| 3 | [[relic:Power Core]] | When you buy a Gnome, give it a random Module (4 uses) | The Modules line's best relic this month in our view: 4 free Modules, each of which counts for [[unit:Johnny Octane]] and may also trigger [[unit:Wrenching Outmaneuver]] (the text doesn't settle whether a relic's Module is one "you give") |
+| 4 | [[relic:Lazer Pistol]] | When you sell a unit, give the next unit you play 2 random keywords (3 uses) | Sell a token, then play your real attacker. The keywords are random |
+| 5 | [[relic:Special Gizmo]] | Next turn, your first 2 refreshes are free and contain 3 units of your most common faction (2 uses) | Digs for Bro Over 9000 or the last copy of a triple |
 
 **Notable relics from earlier rotations:**
 
+- December 2026: [[relic:Heavy Wheel]] (T2: upgrade cost −1 each turn, 5 uses), [[relic:Polar Express]] (T3: Mega-Augment Spell and MegaMods +2/+2 everywhere), [[relic:Snowcap Pine]] (T4: your next combat summon gives a unit of the same faction and Tier, 2 uses) and [[relic:Genius Dumbbell]] (T5: re-arms the first Barrier lost each combat).
 - [[relic:Cold Fusion#Relic_SK_15_2]] (Mimi signature, T4; August, October, November): Start Turn: get an Augment Spell, or a Coin Spell if you have no Gnomes. A different relic shares this name: `Relic_S8_37`, "Tier 5 units cost 2 less".
 - [[relic:Cybernetic Core]] (T5; July, August, November): Kickstart: your back-right ally gets Link and Barrier.
 - [[relic:Upgrade Wrench]] (T2; September, October): an Augment Spell and +4/+4 to an ally.
@@ -245,7 +246,7 @@ Mimi's own spells are generated by his cards:
 
 All three take hand space (6-card hand, overflow destroyed). Play them the turn you get them unless you are holding them for a [[unit:Wrenching Outmaneuver]] or [[unit:Johnny Octane]] turn.
 
-The separate **Dealer Spells** pool is official, shared by all players and used only in **Clan War and Gauntlet**. It has 18 spells and, per the official keyword page, changes each season; the rotation data shows weekly changes since June 2026. The December 2026 pools include [[spell:Yule Express]] (fills your hand with your most common faction's spells, which for Mimi means Augments, or Coin Spells; weeks 1 to 3 only), [[spell:Frost Purse]] and [[spell:Shieldbasher's Tactics]] ("Give your front row units First Strike."). Spell text is a card-art transcription; all of them are on the [Spells](/spells) page.
+The separate **Dealer Spells** pool is official, shared by all players and used only in **Clan War and Gauntlet**. It has 18 spells and, per the official keyword page, changes each season; the rotation data shows weekly changes since June 2026. The December 2026 pools included [[spell:Yule Express]] (fills your hand with your most common faction's spells, which for Mimi means Augments, or Coin Spells; weeks 1 to 3 only), [[spell:Frost Purse]] and [[spell:Shieldbasher's Tactics]] ("Give your front row units First Strike."); none of the three is in the January 2027 week-1 pool, which does have [[spell:Triggered Demise]]. Spell text is a card-art transcription; all of them are on the [Spells](/spells) page.
 
 ## Positioning
 
@@ -277,12 +278,12 @@ Official rules: attacks, Kickstarts and End Turns all go in slot order 1→6, an
 
 - Modules line: [[unit:Bro Over 9000]] is the main finisher. It multiplies by Modules on *each* unit, so spread Modules across the board instead of stacking one unit.
 - Death line: [[unit:Botsitter Legion]] or [[unit:Botsitter Gamba]].
-- Add [[unit:Johnny Octane]] in either line if you are Augmenting every turn.
+- Add [[unit:Johnny Octane]] in either line if you are Augmenting every turn, or [[unit:Johnny Jenkins]] if your Modules stay on the board and pile up.
 
 **Group Stage vs Final Stage.**
 
 - Group Stage scoring is official (win 3, draw 1, loss 0, top 4 of 8 advance). Mimi's permanent death buffs reward fighting through early losses.
-- In the Final Stage, draws keep your Hearts, and Link plus Barrier/Revive tanks are good at dragging fights out. Prioritise [[relic:Genius Dumbbell]] and Aegis Wall-o-matic over raw attack late.
+- In the Final Stage, draws keep your Hearts, and Link plus Barrier/Revive tanks are good at dragging fights out. Prioritise Aegis Wall-o-matic and [[unit:Scuttler: Fortify Mode]] over raw attack late.
 
 ## Pairing & Jingle Jack runs
 
@@ -299,7 +300,7 @@ Three of your seven factions are active each run, alongside Jingle Jack (officia
   - Vyper's October 2026 balance video mentions a nerf to a Bjorn card. Re-check Bjorn's current text in game.
 - **Analysis (from card text, not tested):** these partner factions fit Mimi.
   - Death-heavy factions (Mortimer's Undead, per the community summary) also benefit from Bjorn.
-  - Factions that summon in combat feed [[hero:Victory Bot]] and [[relic:Snowcap Pine]].
+  - Factions that summon in combat feed [[hero:Victory Bot]] (and [[relic:Snowcap Pine]] in months it is offered).
   - Mimi has little shop-phase card draw, so a partner with economy helps more than another combat faction.
 
 ## Counters & weaknesses

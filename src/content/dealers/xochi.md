@@ -4,14 +4,14 @@ summary: How Xochi's Aztecs speed up Ritual countdowns, feed Sacrifice counters 
 order: 10
 ---
 
-[[dealer:xochi]] is the Aztec dealer (official id `SK_14`). He has the second-largest pool of the 14 dealers (after Gulfang's 124): 123 cards over 20 unit slots (3 / 4 / 4 / 4 / 5 by tier) and 39 heroes. His attachments are big units that his cards fetch for you:
+[[dealer:xochi]] is the Aztec dealer (official id `SK_14`). He has the second-largest pool of the 14 dealers (after Gulfang's 134): 123 cards over 20 unit slots (3 / 4 / 4 / 4 / 5 by tier) and 39 heroes. His attachments are big units that his cards fetch for you:
 
 - **4 Guardians**, all Tier 5 Legendary 25/25: [[unit:Kukulkan Guardian]], [[unit:Ocelotl Guardian]], [[unit:Xolotl Guardian]], [[unit:Tezcatlipoca Guardian]].
 - **7 Paragons**, all Legendary: three 15/15s at Tiers 2–4 (for example [[unit:Ehecatl Paragon]] at Tier 3) and four 25/25s at Tier 5. They were released on 2026-12-01 (the start of Season 9) together with the "Jingle Bell Brawl" pack, whose Xochi cards create them.
 
 Card stats are official (wiki). Effect text and "CT" (community tier) come from arcanerushed.app and are community data.
 
-**Balance note:** the official 30 Nov 2026 balance update changed Aztec cards. Our effect text comes from community data synced on 1 Oct 2026 (app 2.11.10) and our stats from the official wiki (patch 2.8.2), so both predate it, and every Aztec card page on this site carries a "Check in game" note. The individual changes have not been collected yet ([Unknowns](/guides/unknowns)).
+**Balance note:** the official 30 Nov 2026 balance update changed Aztec cards. Our effect text comes from community data labelled 1 Oct 2026 (app 2.11.10) and our stats from the official wiki (patch 2.8.2), so much of it may predate the update, and every Aztec card page on this site carries a "Check in game" note. The individual changes have not been collected yet ([Unknowns](/guides/unknowns)). The text was pulled again on 1 January 2027, which corrected six golden cards and [[unit:Xolotl Guardian]].
 
 ## Identity & how this faction wins
 
@@ -56,8 +56,8 @@ Each table picks out the standout versions, so one slot can appear more than onc
 | Unit | Stats | CT | Why it matters |
 |---|---|---|---|
 | [[unit:Coyotl Fetcher]] | 3/3 | C | Play and Death: an Offering Spell each. Early Sacrifice fuel |
-| [[unit:Papalotl Coinbearer]] | 3/2 | C | Play, Ritual(2) and Sell all give a Coin next turn. Economy |
-| [[unit:Flowing Ameyalli]] | 2/4 | C | Ritual(1): +3/+3 to itself every turn. arcanerushed lists it in the Ritual line |
+| [[unit:Papalotl Coinbearer]] | 3/2 | C | Play, Ritual(2) and Sell all give a Coin next turn (golden: 2 Coins each time, 3 uses in total). Economy |
+| [[unit:Flowing Ameyalli]] | 2/4 | C | Ritual(1): +3/+3 to itself every turn (golden +6/+6, still Ritual(1)). arcanerushed lists it in the Ritual line |
 
 ### Tier 2
 
@@ -87,7 +87,7 @@ Each table picks out the standout versions, so one slot can appear more than onc
 | [[unit:Crimson Tonalli]] | 6/5 | **S** | Taunt. Kickstart: your units +10/+10 per unit sacrificed this game. The Sacrifice finisher (Fire & Blood pack) |
 | [[unit:Lady Tonalli's Bond]] | 6/5 | B | End Turn: +3/+3 for each time an ally's Ritual was reduced this turn |
 | [[unit:Flexing Cuicapicqui]] | 7/3 | B | When an ally is sacrificed, Shop units get +4/+4 this game and the whole current Shop is sacrificed |
-| [[unit:Momentous Weaver]] / [[unit:Celestial Weaver]] | 5/7 | B | Each Aztec you play gives your units +4/+4 |
+| [[unit:Momentous Weaver]] / [[unit:Celestial Weaver]] | 5/7 | B | Each Aztec you play gives your units +4/+4 (golden +8/+8). Celestial also has Ritual(2): an ally gets a random keyword (golden: 2 keywords) |
 | [[unit:Sunspear Warden]] | 4/6 | C | Get a Guardian when an ally is sacrificed (1 use; 2 golden) |
 | [[unit:Gold-Sleigh Sunspear]] | 4/6 | C | Play: Sacrifice itself to Discover a Paragon carrying half its stats |
 
@@ -134,7 +134,7 @@ arcanerushed lists two play styles, Rituals and Sacrifice. Their card lists over
   - Self-sacrificing cards: [[unit:Blood-Pledge Spear Thrower]], [[unit:Devoted Spear Thrower]], [[unit:Thumping Drummer]], [[unit:Drummer Offering]]
   - [[unit:Primordial Unity]], which sacrifices the first unit you play each turn and absorbs it
 - **Payoffs:** [[unit:Crimson Tonalli]], [[unit:Sacrificial Chalchi]], [[unit:Beach Bod Chalchi]], [[unit:Supreme Ruler]], [[unit:Starbound Ruler]].
-- **Relic:** [[relic:Ancient Crest]] (December) hands back a plain copy of a sacrificed unit once per turn (2 uses), so you lose no cards.
+- **Relic:** [[relic:Imperial Urn]] (January) gives your other units +2/+2 for every sacrifice or sell. [[relic:Ancient Crest]], which hands back a plain copy of a sacrificed unit, is out of rotation in January.
 
 ### 3. Shop engine (buff the Shop, then take it)
 
@@ -143,7 +143,7 @@ Several Aztec cards act on units **in the Shop**:
 - **Buff the Shop:**
   - [[unit:Primordial Exorcist]] and [[unit:Primordial Host]]
   - [[unit:Flexing Cuicapicqui]] and [[unit:Festive Cuicapicqui]]
-  - The signature relic `Relic_SK_14_1`, also named [[relic:Ritual Dagger#Relic_SK_14_1]]: Shop units +3/+3 this game
+  - The signature relic `Relic_SK_14_1`, also named [[relic:Ritual Dagger#Relic_SK_14_1]]: Shop units +3/+3 this game (in the January rotation, Tier 2)
 - **Sacrifice Shop units:** the Sunspear family, [[unit:Tide Bender]], and [[unit:Candy-Cane Soldier]] / [[unit:Sled-Ride Soldier]] (these replace non-Aztec Shop units with Aztecs).
 - **Convert Shop stats:**
   - [[unit:Duping Wind Splitter]]: Shop unit's stats go to an ally.
@@ -154,7 +154,7 @@ Shop units buffed "this game" keep the buff, so every unit you then buy arrives 
 
 **Open question:** we have no official confirmation whether sacrificing a Shop unit counts toward "units you sacrificed this game" counters. Crimson Tonalli and Sacrificial Chalchi say "unit", not "ally", which suggests it might. Test it in game before relying on it.
 
-### 4. Paragons (Season 9)
+### 4. Paragons (added in Season 9)
 
 The December 2026 pack added Paragon generators:
 
@@ -180,10 +180,10 @@ Paragon and Guardian text below is a card-art transcription (the official wiki p
 |---|---|---|---|
 | [[unit:Kukulkan Guardian]] | 5 | 25/25 | Play: Sacrifice a unit. Death: Summon an exact copy of different strongest Aztec you sacrificed this game and give it Cursed. |
 | [[unit:Ocelotl Guardian]] | 5 | 25/25 | Kickstart: Equalize my DMG to the different strongest ally. Death: Split half of my DMG between your different Aztecs. |
-| [[unit:Xolotl Guardian]] | 5 | 25/25 | Ritual(2): Absorb the units in the Shop, keep half of their stats and Refresh it. Attack: Give an enemy Blood Bond, then deal half my DMG to it. |
+| [[unit:Xolotl Guardian]] | 5 | 25/25 | Ritual(2): Absorb the units in the Shop, keep half of their stats and Refresh it. Attack: Give an enemy Blood Bond, then deal quarter my DMG to it. (Golden: two enemies, still a quarter each) |
 | [[unit:Tezcatlipoca Guardian]] | 5 | 25/25 | Kickstart: Gain half the stats of all units you sacrificed this game. |
 
-What stands out (our analysis): [[unit:Tonatiuh Paragon]] grows with every sacrifice and buffs Aztecs everywhere, so it rewards the Sacrifice plan most. [[unit:Yacatecuhtli Paragon]] is an economy piece that pays Coins for a big sacrifice turn (the cap dropped from 10 to 7 Coins in December 2026). [[unit:Ehecatl Paragon]] now speeds up only the ally to its left, so put your best Ritual unit there. [[unit:Matlalcueitl Paragon]] now passes on only half of the sacrificed unit's stats, so don't feed it a carry. [[unit:Xipe Totec Paragon]] converts off-faction units you play into Aztecs, which helps when your shop shows other factions.
+What stands out (our analysis): [[unit:Tonatiuh Paragon]] grows with every sacrifice and buffs Aztecs everywhere, so it rewards the Sacrifice plan most. [[unit:Yacatecuhtli Paragon]] is an economy piece that pays Coins for a big sacrifice turn (the cap dropped from 10 to 7 Coins in December 2026). [[unit:Ehecatl Paragon]] now speeds up only the ally to its left, so put your best Ritual unit there. [[unit:Matlalcueitl Paragon]] now passes on only half of the sacrificed unit's stats, so don't feed it a carry. [[unit:Xipe Totec Paragon]] converts off-faction units you play into Aztecs, which helps when your shop shows other factions. [[unit:Xolotl Guardian]] is worth taking for its Shop absorb, not its attack: the Attack damage is now only a quarter of its DMG (it was half), so a 25-DMG body deals about 6 extra damage per swing.
 
 ## Best heroes
 
@@ -203,28 +203,30 @@ The Golden Sentinel's numeric community score is low (3) even though its tier is
 
 Relics rotate (official FAQ: on a seasonal basis, possibly with mid-season updates). In the official rotation data Xochi's set has changed every month so far, always one relic per shop tier.
 
-**December 2026 (current rotation).** Three of the four are Xochi signature relics.
+**January 2027 (current rotation, 1 January to 1 February).** Three of the four are Xochi signature relics.
 
-| Tier | Relic | Effect (official, Epic) | Verdict |
+| Tier | Relic | Effect (Epic) | Verdict (our opinion) |
 |---|---|---|---|
-| 2 | [[relic:Marching Beat]] | Start Turn: reduce a random ally's Ritual by 1 | Permanent Ritual acceleration for the whole run |
-| 3 | [[relic:Imperial Urn]] | When you sacrifice **or sell** a unit, give other units +2/+2 | Works with every Sacrifice and with Swung Drummer sells |
-| 4 | [[relic:Ancient Crest]] | Once per turn, sacrificing a unit returns a plain copy (2 uses) | Free fodder, and plain copies of Paragon generators |
-| 5 | [[relic:Fortune Blade]] | The first 2 sacrifices or sells each turn give a Coin | Late economy that fires on both sacrifices and sells |
+| 2 | [[relic:Ritual Dagger#Relic_SK_14_1]] | Shop units get +3/+3 this game | Every unit you buy or steal from then on is bigger. Best with the Shop engine, fine in any line |
+| 3 | [[relic:Imperial Urn]] | When you sacrifice **or sell** a unit, give other units +2/+2 | The best of the month. Works with every Sacrifice and with Swung Drummer sells |
+| 4 | [[relic:Skypiercer]] | Kickstart: 2 random enemies get Blood Bond | Combat help only. Good with [[unit:Huitzilopochtli Paragon]], weak for the sacrifice counters |
+| 5 | [[relic:Radiant Idol#Relic_SK_14_2]] | Your first Refresh each turn gives the Shop's units a random keyword | Free keywords on everything you buy or steal late |
 
-arcanerushed lists all four in both of its play styles.
+Compared with December, the Shop engine gains (Dagger, Idol) and the Ritual engine loses its Tier 2 accelerator, [[relic:Marching Beat]].
 
 **From earlier rotations:**
 
-- [[relic:Skypiercer]] (T4; appeared in 4 of 9 rotations): Kickstart: 2 random enemies get Blood Bond.
+- [[relic:Marching Beat]] (signature, T2; December): Start Turn: reduce a random ally's Ritual by 1.
+- [[relic:Ancient Crest]] (T4; August, October, December): once per turn, sacrificing a unit returns a plain copy (2 uses).
+- [[relic:Fortune Blade]] (signature, T5; December): the first 2 sacrifices or sells each turn give a Coin.
 - [[relic:Sun Medallion]] (T3): the first Aztec each turn costs 1 less.
-- [[relic:Radiant Idol#Relic_SK_14_2]] (signature, T5): your first Refresh each turn gives the Shop's units a random keyword. A different relic, `Relic_S9_56`, shares the name and pays 2 Coins per Play or Ritual trigger.
-- [[relic:Ritual Dagger#Relic_SK_14_1]]: two relics share this name too. The signature one gives Shop units +3/+3 this game. The other, `Relic_S9_50`, gives the next 3 units you buy +2/+2.
+
+**Name twins:** January's Radiant Idol and Ritual Dagger are the signature versions (`Relic_SK_14_2` and `Relic_SK_14_1`). A different [[relic:Radiant Idol#Relic_S9_56]] pays Coins when you trigger a Play or Ritual ability, and a different [[relic:Ritual Dagger#Relic_S9_50]] gives the next 3 units you buy +2/+2.
 
 ## Spells
 
 - **Generated:** [[spell:Offering Spell]] from the Coyotl and Spear Thrower families, and [[spell:Blessing Spell]] from Wind Splitter and relics. Both take a hand slot (6-card limit, overflow destroyed). Use Offerings promptly so they don't clog the hand.
-- **Dealer Spells (Clan War and Gauntlet only):** an official shared pool of 18 (official Spells entry). The official Spells entry says the pool "changes each season"; the official rotation data shows it has changed weekly since June 2026. All four December 2026 pools include [[spell:Staff of Devotion]] ("Sacrifice a unit, then give its stats to a random ally.") and week 1 also had [[spell:Chieftain's Seat]] ("Give Rage to units in the current Shop."). That text is a card-art transcription; Staff of Devotion is a sacrifice, so it advances Xochi's Sacrifice counters.
+- **Dealer Spells (Clan War and Gauntlet only):** an official shared pool of 18 (official Spells entry). The official Spells entry says the pool "changes each season"; the official rotation data shows it has changed weekly since June 2026. All four December 2026 pools included [[spell:Staff of Devotion]] ("Sacrifice a unit, then give its stats to a random ally.") and week 1 also had [[spell:Chieftain's Seat]] ("Give Rage to units in the current Shop."). That text is a card-art transcription; Staff of Devotion is a sacrifice, so it advances Xochi's Sacrifice counters. Neither is in the first January 2027 pool.
 
 ## Positioning
 

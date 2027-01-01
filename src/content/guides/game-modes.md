@@ -136,10 +136,10 @@ Clan War is a recurring clan-vs-clan event. Clans fight for **War Medals**, whic
 - **Spend all 6 War Energy and all 3 Prep Runs.** Participation rewards require both, and a player with no Prep Run is removed from the war entirely.
 - **Coordinate attacks.** The official guide recommends strong players take the strongest enemy defenses, while weaker players finish damaged or weaker teams. Since damage carries over, a damaged team is cheap Victory Score for the next attacker.
 - **Don't count summon kills.** Only original defense units give Initial Unit Score. Against summon-heavy defenses (Gulfang, Mortimer Zombies, Fiddle Traps), plan for the Victory Score from a full wipe.
-- **Know the spell pool.** All players share a pool of 18 Dealer Spells, which the official codex says "changes each season". The official rotation data also shows a new set of 18 every week since June 2026. The latest published pool, 25 December 2026 to 1 January 2027 (Season 9, week 4), holds:
-  - **Legendary:** [[spell:Jingle-Go-Round]], [[spell:Shieldbasher's Tactics]], [[spell:Yuletide Chime]], [[spell:Evergleam]], [[spell:Winter Trove]], [[spell:Twinned Tricorn]], [[spell:Golden Scarab]], [[spell:First Round Keg]], [[spell:Free Drink]]
-  - **Epic:** [[spell:Staff of Devotion]], [[spell:Thrashy Jacket]], [[spell:Frost Purse]], [[spell:Safeguard]], [[spell:Blasted Barrel]]
-  - **Rare:** [[spell:Oaken Edge]], [[spell:Triggered Demise]], [[spell:Conquest Hammer]], [[spell:Rebounding Trinket]]
+- **Know the spell pool.** All players share a pool of 18 Dealer Spells, which the official codex says "changes each season". The official rotation data also shows a new set of 18 every week since June 2026. The latest published pool, 1 to 8 January 2027 (Season 10, week 1), holds:
+  - **Legendary:** [[spell:Decayed Source]], [[spell:Final Save]], [[spell:Binding Chest]], [[spell:Jaguar's Aegis]]
+  - **Epic:** [[spell:Epic Bracer]], [[spell:Fresh Twig]], [[spell:Puck Stack]], [[spell:Fiddle's Price]], [[spell:Tuck's Last Shot]], [[spell:Inventor's Insight]], [[spell:Spiked Bludgeon]]
+  - **Rare:** [[spell:Momentum Mallet#Dealer_Spell_13]], [[spell:Captain's Boon#Dealer_Spell_14]], [[spell:Dealer's Pendant]], [[spell:Triggered Demise]], [[spell:Arcane Carver]], [[spell:Genie's Sleight]], [[spell:Beginner's Luck]]
 
   The official wiki shows spell text only on the card images. Every name above links to its text, transcribed from that art (card-art transcription), and the full list is on the [Spells](/spells) page.
 
@@ -199,7 +199,7 @@ Community videos show the mode live by June 2025.
 - Official Overhaul FAQ (Clan War lineup, Gauntlet redesign, season reset, Divisions): https://wiki.arcanerush.geargames.com/guide/overhaul-faq
 - Official Gauntlet page (placeholder): https://wiki.arcanerush.geargames.com/guide/gauntlet
 - Official Spells codex: https://wiki.arcanerush.geargames.com/tips&tricks/keywords/Spells
-- Official spell rotation data (`Spell_Seasonal_Dec_w4`, wiki data block `_D4`): https://wiki.arcanerush.geargames.com
+- Official spell rotation data (`Spell_Seasonal_Jan_w1`, wiki data block `_D4`): https://wiki.arcanerush.geargames.com
 - Official overhaul announcement: https://x.com/ArcaneRushh/status/2043556704516989115
 - Official X profile (roadmap post, search snippet): https://x.com/ArcaneRushh
 - App Store listing ("Arena champion"): https://apps.apple.com/us/app/arcane-rush-auto-battler/id6448436365

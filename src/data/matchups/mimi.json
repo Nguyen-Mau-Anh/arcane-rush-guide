@@ -5,16 +5,16 @@
       "opponent": "thunk",
       "score": -1,
       "verdict": "Unfavored",
-      "why": "Thunk scales earlier. Whetstone Armsbearer ('Play: Give your Orcs +4/+4 permanently and increase this by +3/+3 everywhere') starts stacking at Tier 2, and Uruk Captain ('Taunt. Kickstart: Give Orc allies in my row Multistrike and Rage') arrives at Tier 3. Mimi's payoffs (Wrenching Outmaneuver, Watts the Freak, Timely Deliverer) are Tier 3-4 Ongoing or Death pieces that need several fights to pay, so Thunk usually banks the early Group Stage wins. In combat, Rage keeps an attacking Orc at 1 HP or more, so Mimi's return damage rarely kills an attacker. Double-Nocked Farshot ('Multistrike. Kickstart and Attack: Deal 5 DMG to the enemy with the lowest HP') pings Mimi's 1-HP tokens and pops Barriers anywhere on the board. Mimi does have real answers. Link splits a single huge hit (Two-Time Kaz: 'Multistrike. Attack: Double my DMG') across Linked bodies, and each Linked death is '+3/+3 permanently' to your Gnomes with Watts the Freak. A Barrier soaks the first swing of a Multistrike attacker, because Multistrike picks a new target for its second attack. Late on, both decks bank permanent stats, but Thunk's Overwhelm spill (Overwhelming Kaz, the Breathstealer Overwhelm spell) keeps stripping Barriers.",
+      "why": "Thunk scales earlier. Whetstone Armsbearer ('Play: Give your Orcs +4/+4 permanently and increase this by +3/+3 everywhere') starts stacking at Tier 2, and Uruk Captain ('Taunt. Kickstart: Give Orc allies in my row Multistrike and Rage') arrives at Tier 3. Mimi's payoffs (Wrenching Outmaneuver, Watts the Freak, Timely Deliverer) are Tier 3-4 Ongoing or Death pieces that need several fights to pay, so Thunk usually banks the early Group Stage wins. In combat, Rage keeps an attacking Orc at 1 HP or more, so Mimi's return damage rarely kills an attacker. Double-Nocked Farshot ('Multistrike. Kickstart and Attack: Deal 5 DMG to the enemy with the lowest HP') pings Mimi's 1-HP tokens and pops Barriers anywhere on the board. Mimi does have real answers. Link splits a single huge hit (Two-Time Kaz: 'Multistrike. Attack: Double my DMG') across Linked bodies, and each Linked death is '+3/+3 permanently' to your Gnomes with Watts the Freak. A Barrier soaks the first swing of a Multistrike attacker, because Multistrike picks a new target for its second attack. Late on, both decks bank permanent stats, but Thunk's Overwhelm spill (Overwhelming Kaz, the Axers) keeps stripping Barriers.",
       "howToWin": [
         "Don't greed through turns 1-4 with an empty board. Doodling Auto Bot, Captain Sparks McFly ('Kickstart: Give me a Module', +5/+5 permanently per Module) and Madcap Earthshaker ('Play: ... If they are Gnomes, give them +6/+6 instead') keep you close while Thunk's Armsbearer stacks are still small.",
         "Make Aegis Wall-o-matic ('Link. Barrier. Revive.') your first Tier 2 priority. Link moves Thunk's big single hits onto Linked bodies, and Barrier plus Revive soak two more.",
-        "Spike at Tier 4 with Timely Deliverer on a full Gnome board (+2/+2 permanently, repeated for each Gnome ally) or Watts the Freak. Pick Genius Dumbbell at Tier 5 so the first Barrier lost each combat comes back.",
+        "Spike at Tier 4 with Timely Deliverer on a full Gnome board (+2/+2 permanently, repeated for each Gnome ally) or Watts the Freak. Field two or more Barrier bodies late, because Multistrike pops the first one and then lands a real hit.",
         "Save the Bro Over 9000 or Ho-Ho-Bro 9000 Kickstart burst for the Final Stage. Mimi's in-combat permanent gains (Just-in-Time Deliverer, Master Outmaneuver counting last combat's deaths) still grow in lost fights, so long series favour you more than single Group rounds."
       ],
       "positioning": "Put the highest-HP Gnomes (Collab Lass 3/6, an Outmaneuver 6/5, Handy 4/5) in front so Rage attackers can't one-shot the shield of a back-row column. Keep Watts the Freak and Wrenching Outmaneuver in slots 4-6 behind living front units. Spread Barrier units (Aegis Wall-o-matic, Scuttler: Fortify Mode, Bro 9000 MK-3) across different columns, so each Multistrike attacker runs into a Barrier on one of its two target picks.",
-      "threats": ["Whetstone Armsbearer", "Uruk Captain", "Tyrranical Tul'Rag", "Two-Time Kaz", "Double-Nocked Farshot", "Overwhelming Kaz", "Breathstealer"],
-      "tech": ["Aegis Wall-o-matic", "Watts the Freak", "Madcap Earthshaker", "Genius Dumbbell", "Gemlord Ondars", "General Doggo", "Safeguard (dealer spell: Clan War prep runs / Gauntlet only)"]
+      "threats": ["Whetstone Armsbearer", "Uruk Captain", "Tyrranical Tul'Rag", "Two-Time Kaz", "Double-Nocked Farshot", "Overwhelming Kaz"],
+      "tech": ["Aegis Wall-o-matic", "Watts the Freak", "Madcap Earthshaker", "Gemlord Ondars", "General Doggo", "Safeguard (dealer spell: Clan War prep runs / Gauntlet only)"]
     },
     {
       "opponent": "roni",
@@ -25,11 +25,11 @@
         "Respect the Windstrike Grandmaster row ('Kickstart: Give the allies in my row +4/+4 and Multistrike') in Group rounds 1-3. Match it with Madcap Earthshaker tempo and an early Aegis Wall-o-matic, not pure economy.",
         "Against a scouted Quickshot Archer, lead with shop-phase Module growth (Scrapped Madcap, Collab Lass, Wrenching Outmaneuver) rather than combat summons. Its 5 charges are spent on whatever you summon first.",
         "Roni's late board is buff-dense, so finish with board-wide Kickstart bursts (Bro Over 9000: '+4/+4, repeat for each Module it has', Ho-Ho-Bro 9000: '+10/+10 for each MegaMod your units gained this game'). Don't rely on random pings, which Roni's Barriers absorb.",
-        "Take Genius Dumbbell ('Give Barrier to the first ally that loses Barrier each combat'). Roni's Ranged attackers take no return damage, so blanking their hits matters more than trading back."
+        "Field several Barriers (Aegis Wall-o-matic, Scuttler: Fortify Mode, Johnny Ripsauce). Roni's Ranged attackers take no return damage, so blanking their hits matters more than trading back."
       ],
       "positioning": "Keep Watts the Freak, Wrenching Outmaneuver and Junkyard Assembly in the back row behind Barrier or Link bodies. Roni's carries are Ranged but not Flying, so column shielding holds. Put Cuddly Tink or Botsitter Legion where their summons refill the front row, so Quickshot Archer's shots land on tokens instead of payoffs.",
       "threats": ["Windstrike Grandmaster", "Quickshot Archer", "Unifying Swordmaster", "Faelan Twinspell", "Recurring Archivist", "Sharpshooter Aeris", "Oakheart Warden"],
-      "tech": ["Aegis Wall-o-matic", "Wrenching Outmaneuver", "Collab Lass", "Bro Over 9000", "Ho-Ho-Bro 9000", "Genius Dumbbell", "Watts the Freak"]
+      "tech": ["Aegis Wall-o-matic", "Wrenching Outmaneuver", "Collab Lass", "Bro Over 9000", "Ho-Ho-Bro 9000", "Watts the Freak"]
     },
     {
       "opponent": "jingle_jack",
@@ -50,22 +50,22 @@
       "opponent": "barmund",
       "score": 0,
       "verdict": "Even",
-      "why": "Two slow, greedy board-wide scalers. Barmund grows entirely in the Recruit Phase (Cheerer's Union 'When you trigger a Cheers ability, give your units +5/+5', and End Turn Brews from Grand Vaultkeeper and Gunnar Copperhammer), and Mimi can't interfere with that. Mimi grows in combat too, so it gains even in fights it loses. In combat Barmund has Overwhelm: AWOL Warcrier ('Overwhelm. Cheers: Give a Dwarf ally Overwhelm and +15 DMG until next turn') and Dromlim Smash. Overwhelm spills excess damage onto a random enemy, which pops back-row Barriers and kills tokens. Barmund's Taunt and Barrier walls (Grand Vaultkeeper's Taunt, Ruffled Rock Bouncer's Barrier, Skab's Shield) absorb Mimi's random Scuttler Death pings. Neither side has early pressure, so the matchup is decided by whose Tier 5 lands first: Toastmaster Thorim and Brew-Mammy Boima, or Wrenching Outmaneuver into Bro Over 9000.",
+      "why": "Two slow, greedy board-wide scalers. Barmund grows entirely in the Recruit Phase (Cheerer's Union 'When you trigger a Cheers ability, give your units +5/+5', and End Turn Brews from Grand Vaultkeeper and Gunnar Copperhammer), and Mimi can't interfere with that. Mimi grows in combat too, so it gains even in fights it loses. In combat Barmund has Overwhelm: AWOL Warcrier ('Overwhelm. Cheers: Give a Dwarf ally Overwhelm and +15 DMG until next turn') and Dromlim Smash. Overwhelm spills excess damage onto a random enemy, which pops back-row Barriers and kills tokens. Barmund's Taunt and Barrier walls (Grand Vaultkeeper's Taunt, Ruffled Rock Bouncer's Barrier, Skab Copperhide) absorb Mimi's random Scuttler Death pings. Neither side has early pressure, so the matchup is decided by whose Tier 5 lands first: Toastmaster Thorim and Brew-Mammy Boima, or Wrenching Outmaneuver into Bro Over 9000.",
       "howToWin": [
-        "Barmund's board is weak on Tier 1-2. Take those rounds with Madcap Earthshaker and Doodling Auto Bot, and use Heavy Wheel (Dec Tier 2 relic) to reach Tier 4 Wrenching Outmaneuver on curve.",
+        "Barmund's board is weak on Tier 1-2. Take those rounds with Madcap Earthshaker and Doodling Auto Bot, and use Vortex Gear (Jan Tier 2 relic) for free bodies so you can afford to reach Tier 4 Wrenching Outmaneuver on curve.",
         "Bank Modules every turn (Scrapped Madcap End Turn, Collab Lass at 2 a turn, Captain Sparks McFly per Kickstart). Mimi needs its permanent total to keep pace with Cheerer's Union.",
         "Fight Overwhelm with Link. Spill that lands on a non-Linked Gnome (Watts, Wrenching) is split among your Linked allies, so keep 2-3 Linked bodies (Aegis Wall-o-matic, Optimized Scuttler, Buddy Bots) alive.",
         "Close with the Kickstart burst (Bro Over 9000 or Ho-Ho-Bro 9000) before AWOL Warcrier's Overwhelm swing lands."
       ],
       "positioning": "Overwhelm spill hits a random enemy, so the back row is not safe from it. Protect the back-row payoffs with Link and Barrier rather than placement. Put the Taunt-less Linked chain in front so Barmund's normal attacks hit Link bodies first.",
       "threats": ["Cheerer's Union", "AWOL Warcrier", "Dromlim Smash", "Toastmaster Thorim", "Brew-Mammy Boima", "Gunnar Copperhammer", "Grand Vaultkeeper"],
-      "tech": ["Heavy Wheel", "Wrenching Outmaneuver", "Aegis Wall-o-matic", "Bro Over 9000", "Ho-Ho-Bro 9000", "Genius Dumbbell", "Johnny Octane"]
+      "tech": ["Wrenching Outmaneuver", "Aegis Wall-o-matic", "Bro Over 9000", "Ho-Ho-Bro 9000", "Johnny Octane"]
     },
     {
       "opponent": "gorm",
       "score": -1,
       "verdict": "Unfavored",
-      "why": "Gorm's Survive fires 'when you survive an attack (either you attack an enemy or an enemy attacks you)'. Mimi's board makes many low-DMG attacks (Buddy Bots 1/1, Tink and Scuttler bodies 2/2) that bounce off Cold as Ice Queen ('Barrier. Taunt. Survive: Trigger a different ally's Survive ability') and Rhino Ravager (Barrier). Every survived hit is another Survive trigger, and Rhino Ravager gives 'your units +6 DMG permanently for each ally with Survive' each time. Rampaging Yeti on the Rocks ('Multistrike. Survive: Gain +6/+6 permanently and Cleave') ends up cleaving through Linked rows. Kickstart Frostbite (Hailwing Zenith, Battle-scarred Mountaineer) lowers Mimi's DMG to 0, which also feeds Glacial Gains: Icebreaker ('When a unit's DMG is reduced to 0, give your units +3/+3 permanently'). Mimi's edges: its own growth is Kickstart, Death and Ongoing based, so Frostbite doesn't stop it. Gorm's payoffs Volley Yeti Huckster (8/4) and Glacial Gains: Warcry (4/6) are fragile back-row bodies within reach of Scuttler Death pings.",
+      "why": "Gorm's Survive fires 'when you survive an attack (either you attack an enemy or an enemy attacks you)'. Mimi's board makes many low-DMG attacks (Buddy Bots 1/1, Tink and Scuttler bodies 2/2) that bounce off Cold as Ice Queen ('Barrier. Taunt. Survive: Trigger a different ally's Survive ability') and Rhino Ravager (Barrier). Every survived hit is another Survive trigger, and Rhino Ravager gives 'your units +6 DMG permanently for each ally with Survive' each time. Rampaging Yeti on the Rocks ('Multistrike. Survive: Gain +6/+6 permanently and Cleave') ends up cleaving through Linked rows. Kickstart Frostbite (Hailwing Zenith, Battle-scarred Mountaineer) lowers Mimi's DMG to 0, which also feeds Glacial Gains: Icebreaker ('When a unit's DMG is reduced to 0, give your units +5/+5 permanently'). Mimi's edges: its own growth is Kickstart, Death and Ongoing based, so Frostbite doesn't stop it. Gorm's payoffs Volley Yeti Huckster (8/4) and Glacial Gains: Warcry (4/6) are fragile back-row bodies within reach of Scuttler Death pings.",
       "howToWin": [
         "Hit Gorm before Tier 4. Its early game is modest (Renowned Glacier Trader coins, Wolf Gang stats), and Volley plus Ravager is the turn 6-8 spike.",
         "Prefer few, big attackers over a token swarm. The Module line (Captain Sparks McFly, Bro Over 9000's Kickstart '+4/+4, repeat for each Module it has') kills Survive units instead of feeding them.",
@@ -95,7 +95,7 @@
       "opponent": "tuck",
       "score": -1,
       "verdict": "Unfavored",
-      "why": "Tuck's Bounty line has a mechanical hook on Mimi's Link swarm. Bloodhound Bounty Hunter: 'The first time any enemy takes damage, set a Bounty on it'. Link splits damage across many Linked Gnomes, so a Linked board gets Bountied very quickly. Zahara Niceshot and Zahara Deadshot then 'Deal my DMG to all enemies with a Bounty', hitting the whole chain at once. Bounty also reads 'This unit drops a Treasure upon death', so Mimi's stream of Buddy Bot deaths fuels Tuck's Plunder engine (Admiral Booty Bill: '+3/+3 permanently' to Tuck's units per Plunder). Tuck's main growth is shop-phase and permanent, so Mimi can't slow it. Mimi's edges: Tuck is weak on Tier 1-3, and its engine pieces sit in the back row with low HP (Admiral Booty Bill 4/7, Big Kahuna Titan 9/3), within reach of Scuttler Death pings and General Doggo.",
+      "why": "Tuck's Bounty line has a mechanical hook on Mimi's Link swarm. Bloodhound Bounty Hunter: 'The first time any enemy takes damage, set a Bounty on it'. Link splits damage across many Linked Gnomes, so a Linked board gets Bountied very quickly. Zahara Deadshot then deals its DMG 'to all enemies with a Bounty', hitting the whole chain at once; Zahara Niceshot hits 3 random Bountied enemies (all when golden). Bounty also reads 'This unit drops a Treasure upon death', so Mimi's stream of Buddy Bot deaths fuels Tuck's Plunder engine (Admiral Booty Bill: '+3/+3 permanently' to Tuck's units per Plunder). Tuck's main growth is shop-phase and permanent, so Mimi can't slow it. Mimi's edges: Tuck is weak on Tier 1-3, and its engine pieces sit in the back row with low HP (Admiral Booty Bill 4/7, Big Kahuna Titan 9/3), within reach of Scuttler Death pings and General Doggo.",
       "howToWin": [
         "Win the early Group rounds. Tuck spikes at Tier 5 around turns 8-10, so Madcap Earthshaker and Captain Sparks McFly tempo plus an early Tier 4 is your window.",
         "Against a Bloodhound or Zahara board, run the Module line (Wrenching Outmaneuver, Collab Lass, Bro Over 9000) instead of the Buddy Bot death swarm. Fewer bodies taking damage means fewer Bounties and fewer Treasures for Tuck.",
@@ -104,7 +104,7 @@
       ],
       "positioning": "Bounty sweeps are ability damage and ignore rows, so placement doesn't protect against them. Keep high-HP Gnomes (Johnny 6/7, Funicycle 8/6, Bro 9/9) as the bodies most likely to be hit, and limit Linked 1-HP tokens on board.",
       "threats": ["Bloodhound Bounty Hunter", "Zahara Deadshot", "Zahara Niceshot", "Admiral Booty Bill", "Staycation Leviathan", "Sun-Kissed Seraphine", "Big Kahuna Titan"],
-      "tech": ["Wrenching Outmaneuver", "Collab Lass", "Bro Over 9000", "Optimized Scuttler", "General Doggo", "Madcap Earthshaker", "Heavy Wheel"]
+      "tech": ["Wrenching Outmaneuver", "Collab Lass", "Bro Over 9000", "Optimized Scuttler", "General Doggo", "Madcap Earthshaker"]
     },
     {
       "opponent": "brimlet",
@@ -115,11 +115,11 @@
         "Brimlet is slow before turns 7-8. Take Group Stage points with Gnome tempo, because its Final Stage ceiling is higher than yours.",
         "Spread value: run two of Wrenching Outmaneuver, Watts the Freak and Timely Deliverer so a random Lucifair hit can't erase the board.",
         "Kill Cleaving Cerberus first in combat if you can. Bro Over 9000's Kickstart gives every unit '+4/+4, repeat for each Module' so your attackers can trade with it.",
-        "Snowcap Pine (Dec Tier 4 relic: 'The next time you summon a unit in combat get a unit of the same faction and Tier') turns your first token summon into card advantage for the long game."
+        "Power Core (Jan Tier 3 relic: 'When you buy a Gnome give it a random Module', 4 uses) gives free Modules that keep growing the board for the long game."
       ],
       "positioning": "Against Cleaving Cerberus, alternate high-HP Gnomes and 1-HP Linked tokens across the front row, so a Cleave that kills the target doesn't also wipe its neighbours. Keep the front row full so the back-row payoffs keep their column shield.",
       "threats": ["Cleaving Cerberus", "Mild Gorgon Zola", "MVP Lucifair", "Ankle-Breaker Bullish", "Calculated Lucifair", "Terrorizer Lucifair", "Fangirl Gorgon Zola"],
-      "tech": ["General Doggo", "Optimized Scuttler", "Wrenching Outmaneuver", "Timely Deliverer", "Bro Over 9000", "Snowcap Pine", "Aegis Wall-o-matic"]
+      "tech": ["General Doggo", "Optimized Scuttler", "Wrenching Outmaneuver", "Timely Deliverer", "Bro Over 9000", "Aegis Wall-o-matic"]
     },
     {
       "opponent": "xochi",
@@ -129,12 +129,12 @@
       "howToWin": [
         "Xochi's early bodies are 2/3 to 4/3. Contest Group rounds 1-3 with Madcap Earthshaker and Captain Sparks McFly.",
         "Let Link absorb the big Guardian and Paragon hits. Damage to a Gnome is split among Linked allies, and each Linked death is '+3/+3 permanently' with Watts the Freak.",
-        "Huitzilopochtli Paragon's Death hits every Blood Bonded unit for its DMG. When it's about to die, a Barrier or Revive on your key units (Genius Dumbbell; Cursed Heartstone in Clan War prep runs / Gauntlet) saves them.",
+        "Huitzilopochtli Paragon's Death hits every Blood Bonded unit for its DMG. When it's about to die, a Barrier or Revive on your key units (Aegis Wall-o-matic has both) saves them.",
         "Out-scale Crimson Tonalli's sacrifice counter with permanent Module growth (Wrenching Outmaneuver, Johnny Octane) and a Ho-Ho-Bro 9000 Kickstart."
       ],
       "positioning": "Standard layout works: durable Linked Gnomes in front and Ongoing payoffs in slots 4-6. Xochi's units can't reach the back row while the front column unit lives. Blood Bond ignores rows, so don't stack every key payoff on one turn when you see Acolmiztli.",
       "threats": ["Huitzilopochtli Paragon", "Acolmiztli Bloodblade", "Crimson Tonalli", "Playday Oracle", "Beach Bod Chalchi", "Tezcatlipoca Guardian"],
-      "tech": ["Watts the Freak", "Aegis Wall-o-matic", "Genius Dumbbell", "Cursed Heartstone (dealer spell: Clan War prep runs / Gauntlet only)", "Wrenching Outmaneuver", "Ho-Ho-Bro 9000", "Optimized Scuttler"]
+      "tech": ["Watts the Freak", "Aegis Wall-o-matic", "Cursed Heartstone (dealer spell: Clan War prep runs / Gauntlet only)", "Wrenching Outmaneuver", "Ho-Ho-Bro 9000", "Optimized Scuttler"]
     },
     {
       "opponent": "gulfang",
@@ -149,22 +149,22 @@
       ],
       "positioning": "Put a Taunt body in the back row or front. Taunt ignores back-row shielding, so even a back-row Taunt draws Flying attackers. Never line three Linked 1-HP tokens up in one row against Cleave. Keep Watts the Freak in the column that has your highest-HP front unit.",
       "threats": ["Engulfing Menace", "Extremely Sore Loser", "Rampant Chaos", "Bountiful Sore Loser", "Insatiable Maw", "Overcharged Voltara", "Funkadelic Noxious Drake"],
-      "tech": ["General Doggo", "Honest Fellow", "Charging Unity", "Aegis Wall-o-matic", "Wrenching Outmaneuver", "Bro Over 9000", "Genius Dumbbell"]
+      "tech": ["General Doggo", "Honest Fellow", "Charging Unity", "Aegis Wall-o-matic", "Wrenching Outmaneuver", "Bro Over 9000"]
     },
     {
       "opponent": "mortimer",
       "score": 0,
       "verdict": "Even",
-      "why": "Two death engines that mostly ignore each other. Mortimer's Ungoliant-Phobia ('Cursed. Attack and Death: Deal 1 DMG to all units') pops every Barrier on the board and chips Linked tokens. But each Linked death pays Watts the Freak '+3/+3 permanently', and each Buddy Bot death gives 'your units +2 DMG', so the pings feed Mimi too. Mimi's Barriers (Aegis Wall-o-matic, Scuttler: Fortify Mode, Bro 9000 MK-3, Johnny Ripsauce, Genius Dumbbell) waste Mortimer's 1-HP Cursed swings. The Cursed attacker still dies, though, which feeds Mortimer's own Death payoffs. Mortimer's banks (Zombie Shelob Syphi building its row's permanent stats) sit in the back row behind Taunt bodies (Review-Bombed Summoner's Taunt, spider tokens), and Mimi has no reliable back-row reach beyond random Scuttler pings. Both scale late and permanently.",
+      "why": "Two death engines that mostly ignore each other. Mortimer's Ungoliant-Phobia ('Cursed. Attack and Death: Deal 1 DMG to all units') pops every Barrier on the board and chips Linked tokens. But each Linked death pays Watts the Freak '+3/+3 permanently', and each Buddy Bot death gives 'your units +2 DMG', so the pings feed Mimi too. Mimi's Barriers (Aegis Wall-o-matic, Scuttler: Fortify Mode, Bro 9000 MK-3, Johnny Ripsauce) waste Mortimer's 1-HP Cursed swings. The Cursed attacker still dies, though, which feeds Mortimer's own Death payoffs. Mortimer's banks (Zombie Shelob Syphi building its row's permanent stats) sit in the back row behind Taunt bodies (Review-Bombed Summoner's Taunt, spider tokens), and Mimi has no reliable back-row reach beyond random Scuttler pings. Both scale late and permanently.",
       "howToWin": [
         "Mortimer is tempo-light early. Take Group rounds with Gnome tempo, since a quick loss stalls Mortimer's death counters.",
-        "Keep Genius Dumbbell and at least two Barrier bodies. Each Barrier blanks a Cursed swing, and Ungoliant's ping can only strip one layer at a time.",
+        "Keep at least two Barrier bodies. Each Barrier blanks a Cursed swing, and Ungoliant's ping can only strip one layer at a time.",
         "Use Mortimer's pings as fuel. Watts the Freak plus Linked Buddy Bots turns their board-wide damage into your permanent stats.",
         "Finish with Ho-Ho-Bro 9000 or Bro Over 9000 Kickstart bursts, which scale past Mortimer's Taunt tokens in one swing each."
       ],
       "positioning": "Mortimer's attackers hit the Taunt-less front row first, so put Barrier bodies in front and Watts the Freak behind. Leave a slot open for Botsitter Legion's Buddy Bots, because Mortimer's pings kill several tokens at once and Legion refills them 'when you have space'.",
       "threats": ["Ungoliant-Phobia", "Zombie Shelob Syphi", "Madame Ghoulish", "Infesting Spider Mama", "Review-Bombed Summoner", "Doyenne Ghoulish"],
-      "tech": ["Watts the Freak", "Genius Dumbbell", "Aegis Wall-o-matic", "Scuttler: Fortify Mode", "Botsitter Legion", "Ho-Ho-Bro 9000", "Bro Over 9000"]
+      "tech": ["Watts the Freak", "Aegis Wall-o-matic", "Scuttler: Fortify Mode", "Botsitter Legion", "Ho-Ho-Bro 9000", "Bro Over 9000"]
     },
     {
       "opponent": "fiddle",
@@ -174,27 +174,27 @@
       "howToWin": [
         "Fiddle scales slowly against fast tempo. Push hard in Group rounds 1-4 before Delirious Duo (Tier 4) and Rampant-Ref Dodo (Tier 5) arrive.",
         "Switch to the Module line: fewer, bigger attackers (Captain Sparks McFly, Bro Over 9000, Johnny Octane), so each of your attacks matters more and Heckles fewer times.",
-        "Keep Barriers up with Genius Dumbbell and Aegis Wall-o-matic. Barrier ignores the first damage, including Toxic Trap's 5-DMG Death ping.",
+        "Keep Barriers up with Aegis Wall-o-matic and Scuttler: Fortify Mode. Barrier ignores the first damage, including Toxic Trap's 5-DMG Death ping.",
         "General Doggo's Avenge(4) transform can remove Delirious Duo or Rampant-Ref Dodo, Fiddle's whole Heckle engine."
       ],
       "positioning": "Put your biggest attacker in slot 1 so the first swings kill rather than chip. Each attack also sets off Heckles, so dealing more damage per attack is how you win. Keep Watts the Freak and Wrenching Outmaneuver behind Barrier bodies. Fiddle's Taunt Traps soak your attacks, not your back row.",
       "threats": ["Delirious Duo", "Rampant-Ref Dodo", "Overhead Outrider", "After-You Straggler", "Nasty Heckler", "Apex Dodo", "Toxic Trap"],
-      "tech": ["Bro Over 9000", "Captain Sparks McFly", "Johnny Octane", "Genius Dumbbell", "Aegis Wall-o-matic", "General Doggo", "Wrenching Outmaneuver"]
+      "tech": ["Bro Over 9000", "Captain Sparks McFly", "Johnny Octane", "Aegis Wall-o-matic", "General Doggo", "Wrenching Outmaneuver"]
     },
     {
       "opponent": "elyra",
       "score": 0,
       "verdict": "Even",
-      "why": "Elyra's main growth happens in the Recruit Phase (Harmonic Astrolabe 'End Turn: Give your units +10/+10. Repeat for each unique Focus Spell you cast this turn'; Recursive Fizzlewick's recasts), and Mimi can't stop it. Elyra's Piercing attackers deal damage 'to enemies in its target's column': Moonlit Strix, and Lightweaver Ambrose ('Multistrike. Piercing. Attack: Double my DMG'). Piercing reaches Watts the Freak or Wrenching Outmaneuver behind their shield unit. On the other hand, Elyra's single-carry lines are exactly what Link handles best. A huge hit on a Gnome is split among Linked allies, each Linked death pays Watts the Freak, and General Doggo can turn a Fizzlewick carry into a 1/1 Buddy Bot. Elyra's back-row payoffs are low HP (Spellweaver Beatrix 4/4), within reach of Mimi's Scuttler Death pings. Both decks are weak before Tier 4 and peak late.",
+      "why": "Elyra's main growth happens in the Recruit Phase (Harmonic Astrolabe 'End Turn: Give your units +12/+12. Repeat for each unique Focus Spell you cast this turn'; Recursive Fizzlewick's recasts), and Mimi can't stop it. Elyra's Piercing attackers deal damage 'to enemies in its target's column': Moonlit Strix, Titanic and Ominous Talos, and any unit given Piercing by a Focus Spell, such as Lightweaver Ambrose ('Multistrike. Attack: Double my DMG'). Piercing reaches Watts the Freak or Wrenching Outmaneuver behind their shield unit. On the other hand, Elyra's single-carry lines are exactly what Link handles best. A huge hit on a Gnome is split among Linked allies, each Linked death pays Watts the Freak, and General Doggo can turn a Fizzlewick carry into a 1/1 Buddy Bot. Elyra's back-row payoffs are low HP (Spellweaver Beatrix 4/4), within reach of Mimi's Scuttler Death pings. Both decks are weak before Tier 4 and peak late.",
       "howToWin": [
-        "Elyra is weak before Tier 4. Take Group points with Earthshaker and Sparks tempo, and use Heavy Wheel to hit your own Tier 4 on curve.",
+        "Elyra is weak before Tier 4. Take Group points with Earthshaker and Sparks tempo, and use Vortex Gear's free units to hit your own Tier 4 on curve.",
         "Keep 2-3 Linked bodies alive so Piercing damage to a back-row payoff is split rather than landing in full.",
         "Pick General Doggo against Recursive Fizzlewick or Starbound Zephyr carries. Its Avenge(4) transform is random, so it's best when Elyra's board is lean.",
         "Match Elyra's Astrolabe turns with permanent Module growth (Wrenching Outmaneuver, Johnny Octane, Grit & Grind Outmaneuver into Johnny Jenkins). Then cash out with Bro Over 9000."
       ],
       "positioning": "Piercing hits front and back of one column, so don't put Watts the Freak and another fragile payoff in the same column. Pair each fragile back-row payoff with a high-HP or Barrier front unit (Aegis Wall-o-matic, Bro 9000 MK-3).",
       "threats": ["Harmonic Astrolabe", "Recursive Fizzlewick", "Lightweaver Ambrose", "Moonlit Strix", "Spellweaver Beatrix", "Titanic Talos", "Monolithic Talos"],
-      "tech": ["General Doggo", "Aegis Wall-o-matic", "Watts the Freak", "Optimized Scuttler", "Wrenching Outmaneuver", "Heavy Wheel", "Bro 9000 MK-3"]
+      "tech": ["General Doggo", "Aegis Wall-o-matic", "Watts the Freak", "Optimized Scuttler", "Wrenching Outmaneuver", "Bro 9000 MK-3"]
     }
   ],
   "pairings": [

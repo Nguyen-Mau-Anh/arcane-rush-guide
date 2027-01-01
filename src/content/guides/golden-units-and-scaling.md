@@ -22,9 +22,9 @@ In game this reward is called the **Triple Reward**. That is the name of the con
 
 ### How golden abilities change
 
-The official wiki shows golden text only inside card images. The community planner has golden text for 1,532 of the 1,581 shop cards. A quick count of that text, made before the 10 cards of 18 December 2026:
+The official wiki shows golden text only inside card images. The community planner has golden text for 1,552 of the 1,601 shop cards. A quick count of that text, made on 1 January 2027:
 
-- about a third (527) are **the same sentence with every number doubled**,
+- about a third (552) are **the same sentence with every number doubled**,
 - about half (794) **change the wording**,
 - the rest (about 13%) keep the wording but double only some numbers (use counters such as "(3 left!)" usually stay the same) or raise them by less than double.
 
@@ -36,7 +36,7 @@ The wording changes fall into four kinds:
 | Wider reach | [[unit:Uruk Captain]]: Orc allies **in my row** → **all** Orc allies get Multistrike and Rage |
 | More triggers | [[unit:Double-Trouble Bjorn]]: Death abilities trigger **twice** → **three times** |
 | More targets | [[unit:The Definitive Kaz]]: Death gives its DMG to **a random** Orc ally → **2 random** Orc allies |
-| Smaller-than-double gains | [[unit:Glacial Gains: Warcry]]: +3/+3 → **+4/+4** per Frostbite. [[unit:Spellweaver Beatrix]]: +6/+6 → **+8/+8** |
+| Smaller-than-double gains | [[unit:Primordial Vengeance]]: Start Turn reduces your Rituals by 2 → **3** |
 
 So a golden "wider reach" or "more triggers" card can be worth far more than its doubled stats. Check the golden text on each card's page before you decide whether a triple is worth chasing.
 
@@ -56,9 +56,11 @@ The pool holds **6 copies** of each unit (official), so one triple uses half of 
 | [[hero:Lucira the Enchanter]] / [[hero:Vesper the Silent]] | Brimlet / Mimi | Active (1 coin each): at Kickstart, make your front-left / back-right unit Golden (Lucira's lasts until next turn) |
 | [[hero:Oni-man]] | Saya | Active (1 coin): make a Shop unit Golden until next turn, with no Triple Reward |
 | [[hero:Drunk Scout]] | Barmund | When you reach Shop Tier 4, get 2 Triple Rewards |
-| [[relic:Sylvan Binding]] | Roni relic, T3 | Get an extra copy of the next unit you buy |
-| [[relic:Ring of Power]] | Thunk relic, T4 | Start Turn: if total team DMG is above 100, discover a Golden unit |
-| [[relic:Devil's Gauntlet#Relic_S6_53]] | Brimlet relic, T5 | After (2) turns, get an extra plain copy of a card in your hand |
+| [[relic:Naughty Spanker#Relic_SK_4_10]] | Fiddle relic, T5 (January 2027) | Start Turn: get a random Golden unit with a Death ability (1 use) |
+| [[relic:Corsair's Tricorne]] | Tuck relic, T5 (January 2027) | Open 12 Treasures to get a Golden Pirate (1 use) |
+| [[relic:Sylvan Binding]] | Roni relic, T3 (not in January 2027) | Get an extra copy of the next unit you buy |
+| [[relic:Ring of Power]] | Thunk relic, T4 (not in January 2027) | Start Turn: if total team DMG is above 100, discover a Golden unit |
+| [[relic:Devil's Gauntlet#Relic_S6_53]] | Brimlet relic, T5 (not in January 2027) | After (2) turns, get an extra plain copy of a card in your hand |
 
 Heroes that **pay off** Goldens:
 

@@ -1,6 +1,6 @@
 {
   "dealer": "saya",
-  "asOfSeason": "Season 9 (December 2026, Relic_Seasonal_Dec / Spell_Seasonal_Dec_w1)",
+  "asOfSeason": "Season 10 (January 2027, Relic_Seasonal_Jan / Spell_Seasonal_Jan_w1)",
   "notes": "Scores are from Saya's side (+ = Saya favored) at equal skill and similar tempo, judged against each opponent's main engines. Saya's core assumed here: Summon Storm (Waylayer Lotus, Straw Hat Outcast, Purr-fect Phantom into Shuriken Savant, Saya's Fist, Nightclaw Posse, Iron-Grip Ambushido) and the Twinblade hand carry (Kunoichi Twinblade in hand, copied by Scarlet Ruse and Kabukingpin). Several 'tech' cards are alternative versions of the same unit slot (Straw Hat Ronin shares the Straw Hat slot with Straw Hat Outcast; Tekko Master shares the Tekko slot with Tekko Reaper and Drop-Set Tekko; Tempest Oni-chan shares the Oni-chan slot with Sensei/Mentor Oni-chan). You equip one version per slot before the run, so treat those as loadout choices, not mid-run swaps. In-combat gains are temporary unless the card says 'permanently'.",
   "vs": [
     {
@@ -9,14 +9,14 @@
       "verdict": "Even",
       "why": "Thunk scales on attack count. Uruk Captain gives the Orcs in its row Multistrike and Rage, Tyrranical Tul'Rag gives all allies +12/+4 per Orc attack (combat only), Taskmaster Tul'Rag pays +7/+4 to Orcs per attack at End Turn, and Whetstone Armsbearer stacks permanent Orc stats from Tier 2. Saya scales on summon count, and Thunk has nothing that stops a summon: no Capture of enemy units, no Flying, no row swap. Its reach is Overwhelm spill (the Axers, Overwhelming Kaz) and Farshot pings on the lowest-HP enemy. Those pings and the Multistrike swings mostly kill 1-HP Waylayer Lotus and Straw Hat Outcast bodies, whose Death abilities summon Ambush Ninjas, and every summon pays Shuriken Savant (+6/+6 to allies permanently). Thunk is ahead in Group rounds 1-3 (Armsbearer at T2, Captain at T3) before Saya's Tier 4 spike. Late, both bank permanent stats (Armsbearer and Taskmaster against Savant, Posse and Iron-Grip), so it is even at similar tempo.",
       "howToWin": [
-        "Limit the early bleed: She-nobi Elite (Play and Ambush: your units +3/+3) and Waylayer Lotus on turns 2-3, plus Tiger Claw for the Tier 3 and 4 upgrades, so Armsbearer's early lead costs as few Group points as possible.",
+        "Limit the early bleed: She-nobi Elite (Play and Ambush: your units +3/+3) and Waylayer Lotus on turns 2-3, plus Weekly Wages (2 Coins a turn for 3 turns from Tier 3) for the Tier 4 upgrade, so Armsbearer's early lead costs as few Group points as possible.",
         "Make Shuriken Savant your first Tier 4 buy and fight with 4+ summons (Lotus's Kickstart and Death, Straw Hat Outcast, Purr-fect Phantom from hand). Each summon gives +6/+6 permanently to your allies. That outgrows Tyrranical Tul'Rag's +12/+4, which lasts only for that combat.",
         "Let Farshot's 'enemy with the lowest HP' pings hit your 1-HP Death summoners. They die into a summon, which is better than losing a payoff.",
         "For the Final Stage add Nightclaw Posse (End Turn: +8/+8 to your units per Ninja summoned last combat) to keep pace with Taskmaster Tul'Rag and Armsbearer rebuys."
       ],
       "positioning": "Kabukingpin (Taunt) in the front row soaks Two-Time Kaz and the Captain row's Multistrike swings, and its Death summons a copy from hand. Put Shuriken Savant and Iron-Grip in back slots that are NOT in the Taunt unit's column. Overwhelm spill lands on a random enemy anyway, so position for the normal swings. Keep one slot free at combat start for Waylayer Lotus's Kickstart summon and Purr-fect Phantom.",
       "threats": ["Two-Time Kaz", "Tyrranical Tul'Rag", "Uruk Captain", "Whetstone Armsbearer", "Taskmaster Tul'Rag", "Overwhelming Kaz", "Raging Axer", "Double-Nocked Farshot", "Mad Monk Morgaz"],
-      "tech": ["Shuriken Savant", "Kabukingpin", "Nightclaw Posse", "Iron-Grip Ambushido", "She-nobi Elite", "Yaguchi Oota", "Tiger Claw"]
+      "tech": ["Shuriken Savant", "Kabukingpin", "Nightclaw Posse", "Iron-Grip Ambushido", "She-nobi Elite", "Yaguchi Oota", "Weekly Wages"]
     },
     {
       "opponent": "roni",
@@ -62,7 +62,7 @@
       ],
       "positioning": "Overwhelm spill hits a random enemy, so position for the normal swings: Kabukingpin or Nightclaw Posse (Taunt) in front, Savant and Iron-Grip in the back row, and one slot free for the Kickstart summons.",
       "threats": ["Cheerer's Union", "Toastmaster Thorim", "AWOL Warcrier", "Dromlim Smash", "Grand Vaultkeeper", "Brew-Mammy Boima", "Ruffled Rock Bouncer"],
-      "tech": ["Shuriken Savant", "Iron-Grip Ambushido", "Nightclaw Posse", "Straw Hat Ronin", "Shinobro Alliance", "Tiger Claw"]
+      "tech": ["Shuriken Savant", "Iron-Grip Ambushido", "Nightclaw Posse", "Straw Hat Ronin", "Shinobro Alliance", "Weekly Wages"]
     },
     {
       "opponent": "gorm",
@@ -107,7 +107,7 @@
       ],
       "positioning": "Lucifair picks a random enemy, so more cheap Death summoners on the board at combat start means a lower chance the destroy lands on a payoff. Against Cleaving Cerberus, don't line up Savant, Iron-Grip and Fist next to each other in one row. Leave a free slot for Purr-fect Phantom and Lotus.",
       "threats": ["Terrorizer Lucifair", "Calculated Lucifair", "Cleaving Cerberus", "Eternal Wrath", "Mild Gorgon Zola", "MVP Lucifair", "Ankle-Breaker Bullish", "Maestro Soulflame"],
-      "tech": ["Kunoichi Twinblade", "Scarlet Ruse", "Kabukingpin", "Nightclaw Posse", "Saya's Fist", "Shuriken Savant", "Tiger Claw"]
+      "tech": ["Kunoichi Twinblade", "Scarlet Ruse", "Kabukingpin", "Nightclaw Posse", "Saya's Fist", "Shuriken Savant", "Weekly Wages"]
     },
     {
       "opponent": "mimi",
@@ -187,7 +187,7 @@
       "opponent": "elyra",
       "score": 0,
       "verdict": "Even",
-      "why": "Elyra scales in the Recruit Phase through Focus-spell casts (Harmonic Astrolabe: End Turn +10/+10 to your units, repeated per unique Focus Spell; Spellweaver Beatrix; Recursive Fizzlewick with Starbound Zephyr growing one carry by hundreds). Saya can't interfere with that, and Elyra can't interfere with Saya's summons. Elyra's combat threat to Saya is Piercing: 'When attacking, this unit deals its damage to enemies in its target's column'. Lightweaver Ambrose (Multistrike, Piercing, doubles its DMG on Attack), Moonlit Strix and Titanic Talos's Focus hit the unit behind the one they attack, so a back-row payoff behind its Taunt column takes every hit. Elyra has Taunt walls too (Archmagus Fizzlewick, Monolithic Talos, whose Focus gives a unit +20 HP and Mend). Both spike at Tier 4 (Astrolabe vs Savant). Saya's early board is better than Elyra's pre-Tier 4 board, and Elyra's single-carry ceiling is higher late. Even.",
+      "why": "Elyra scales in the Recruit Phase through Focus-spell casts (Harmonic Astrolabe: End Turn +12/+12 to your units, repeated per unique Focus Spell; Spellweaver Beatrix; Recursive Fizzlewick with Starbound Zephyr growing one carry by hundreds). Saya can't interfere with that, and Elyra can't interfere with Saya's summons. Elyra's combat threat to Saya is Piercing: 'When attacking, this unit deals its damage to enemies in its target's column'. Moonlit Strix, Ominous Talos and Titanic Talos's Focus hit the unit behind the one they attack (Lightweaver Ambrose, with Multistrike and doubled DMG on Attack, no longer has Piercing), so a back-row payoff behind its Taunt column takes every hit. Elyra has Taunt walls too (Archmagus Fizzlewick, Monolithic Talos, whose Focus gives a unit +20 HP and Mend). Both spike at Tier 4 (Astrolabe vs Savant). Saya's early board is better than Elyra's pre-Tier 4 board, and Elyra's single-carry ceiling is higher late. Even.",
       "howToWin": [
         "Use the early edge: She-nobi Elite and Waylayer Lotus win turns 2-5 while Elyra is still collecting Focus units.",
         "Against one giant Fizzlewick or Ambrose carry, go wide: every summon is another body it has to kill, and Lady Snowshade gives each summon Taunt so the carry wastes swings while Savant and Posse grow your whole board.",
@@ -395,7 +395,7 @@
             "Triumphant Cuicapicqui: 'Play: Capture a different unit. Ritual(3): Give it and myself a random keyword and +4/+4.' Chief Cuicapicqui (Epic, same unit slot, so equip one or the other) reads the same without the keyword. Capture: 'Remove a unit. When I die, summon it.'",
             "Capture Shinobro Alliance ('Play and Ambush: Give your units in hand and on board +2/+2 permanently and improve this by +2/+2 everywhere'). When the 7/3 Cuicapicqui dies in combat, Alliance is summoned: its Ambush fires, and Shuriken Savant gives allies +6/+6 permanently for the Ninja summon.",
             "The Ritual(3) keeps growing the captured unit while it waits.",
-            "Untested: whether the capture is restored for the next fight after a release (Xochi's notes say only that captured units return when the Cuicapicqui dies). Saya's own Oni Spirit relic and Drop-Set Tekko re-capture every fight, so treat this as a bonus line."
+            "Untested: whether the capture is restored for the next fight after a release (Xochi's notes say only that captured units return when the Cuicapicqui dies). Saya's own capture Oni Spirit relic (not in the January rotation) and Drop-Set Tekko re-capture every fight, so treat this as a bonus line."
           ]
         }
       ]

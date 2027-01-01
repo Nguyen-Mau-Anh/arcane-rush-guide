@@ -93,7 +93,7 @@
       "opponent": "barmund",
       "score": 0,
       "verdict": "Even",
-      "why": "Two slow, greedy Recruit-Phase engines with unbounded ceilings. Cheerer's Union gives +5/+5 to all per Cheers, and Toastmaster Thorim plays every Brew twice. Brimlet's Mild Gorgon Zola gives +6/+6 to all per discard (+12/+12 golden). Neither deck has early pressure, so it usually comes down to who assembles the Tier 4-5 core first. In combat, Barmund brings Overwhelm (AWOL Warcrier, Dromlim Smash), which spills onto Brimlet's back-row Ongoing payoffs. Skab's Shield gives all their allies Barrier at Kickstart. Brimlet's Cleave (Cleaving Cerberus, Eternal Wrath) strips up to three Barriers per swing, and its Kickstart removal can hit a Cheers carry. The removal does not touch stats Barmund already banked board-wide.",
+      "why": "Two slow, greedy Recruit-Phase engines with unbounded ceilings. Cheerer's Union gives +5/+5 to all per Cheers, and Toastmaster Thorim plays every Brew twice. Brimlet's Mild Gorgon Zola gives +6/+6 to all per discard (+12/+12 golden). Neither deck has early pressure, so it usually comes down to who assembles the Tier 4-5 core first. In combat, Barmund brings Overwhelm (AWOL Warcrier, Dromlim Smash), which spills onto Brimlet's back-row Ongoing payoffs. Skab's Shield (not in the January rotation) gives their front-left ally Barrier at Kickstart. Brimlet's Cleave (Cleaving Cerberus, Eternal Wrath) strips up to three Barriers per swing, and its Kickstart removal can hit a Cheers carry. The removal does not touch stats Barmund already banked board-wide.",
       "howToWin": [
         "Race the engine: Book of Doom at Tier 4 and Devil's Gauntlet at Tier 5 toward golden Mild Gorgon Zola. A golden Mild matches golden Cheerer's Union in scaling.",
         "Keep the End Turn discards maxed every turn (Balrock the Fallen, Expressive Imp Poster, Compounding Devilkin Fading). Barmund grows every turn too, so a skipped discard turn is lost ground.",
@@ -106,7 +106,7 @@
         "Toastmaster Thorim (Brews played twice)",
         "AWOL Warcrier (Overwhelm, +15 DMG)",
         "Dromlim Smash (Overwhelm, End Turn growth)",
-        "Skab's Shield (Barrier on all allies at Kickstart)"
+        "Skab's Shield (Barrier on the front-left ally at Kickstart)"
       ],
       "tech": [
         "Mild Gorgon Zola (per-discard board stats)",
@@ -204,12 +204,12 @@
       "opponent": "mimi",
       "score": 1,
       "verdict": "Favored",
-      "why": "Mimi's own counters list reads like Brimlet's tech list. Mimi is weak to Cleave and ability damage that wipe 1-HP Linked tokens and strip Barriers, and to removal before Kickstart. Brimlet has Cleave (Cleaving Cerberus; Eternal Wrath gives your Demons Cleave), Death ability damage (Joyride Cerberus, 3 DMG per Demon discarded this game) and Kickstart removal (Terrorizer Lucifair, Calculated Lucifair). Mimi's biggest swings are Kickstart finishers: Bro Over 9000 (+4/+4 per Module per unit) and Ho-Ho-Bro 9000 (+10/+10 per MegaMod). Those reset after the fight, while Mild Gorgon Zola's discards are permanent. Mimi is just as slow early as Brimlet.",
+      "why": "Mimi's own counters list reads like Brimlet's tech list. Mimi is weak to Cleave and ability damage that wipe 1-HP Linked tokens and strip Barriers, and to removal before Kickstart. Brimlet has Cleave (Cleaving Cerberus; Eternal Wrath gives your Demons Cleave), Death ability damage (Joyride Cerberus, 2 DMG per Demon discarded this game) and Kickstart removal (Terrorizer Lucifair, Calculated Lucifair). Mimi's biggest swings are Kickstart finishers: Bro Over 9000 (+4/+4 per Module per unit) and Ho-Ho-Bro 9000 (+10/+10 per MegaMod). Those reset after the fight, while Mild Gorgon Zola's discards are permanent. Mimi is just as slow early as Brimlet.",
       "howToWin": [
         "Scale through the shop. Mimi has no way to interact with your Recruit-Phase discards.",
         "Bring Cleave into the Link swarm. Linked allies split damage, so each Cleave swing spreads damage across several 1-HP tokens and Barrier tanks at once.",
         "Kickstart removal on Bro Over 9000 or Ho-Ho-Bro 9000 cuts the combat spike. Calculated Lucifair keeps the unit's stats and keywords but removes its printed ability. Kickstart order is not stated on the cards, so treat it as a bonus.",
-        "Joyride Cerberus late (after 20+ Demon discards that is 60+ DMG to an enemy) kills Watts the Freak (6/2) or Wrenching Outmaneuver (6/5) outright."
+        "Joyride Cerberus late (after 20+ Demon discards that is 40+ DMG to an enemy) kills Watts the Freak (6/2) or Wrenching Outmaneuver (6/5) outright."
       ],
       "positioning": "Mimi's damage is mostly stat bulk, not reach, so your standard layout works: Maestro Soulflame (Taunt) in front, Mild Gorgon Zola behind a high-HP column guard. Cleave hits the TARGET's row neighbours, so it does the most against their full front row of Linked tokens.",
       "threats": [
@@ -299,7 +299,7 @@
         "Doyenne Ghoulish (+8/+8 per summon)",
         "Madame Ghoulish (+10/+10 to Undead per death)",
         "Infesting Spider Mama (8 Cursed Spiders)",
-        "Voidbound Blade (December rotation, Epic level: 'Kickstart: Trigger the Death ability of a random ally.')"
+        "Voidbound Blade (not in the January rotation; Epic level, last offered December 2026: 'Kickstart: Trigger the Death ability of a random ally.')"
       ],
       "tech": [
         "Auric Mimic (repeatable Barrier)",
@@ -341,7 +341,7 @@
       "opponent": "elyra",
       "score": 0,
       "verdict": "Even",
-      "why": "This is a mirror of slow Recruit-Phase scalers. Elyra turns spell casts into board-wide permanent stats: Harmonic Astrolabe gives +10/+10 to all units per unique Focus Spell cast each End Turn, Spellweaver Beatrix gives +6/+6 per cast on Kickstart and Attack. Brimlet turns discards into stats through Mild Gorgon Zola. Both decks are weak before Tier 4 and both choke on the 6-card hand cap. Elyra's real combat edge is Piercing: Moonlit Strix and Titanic Talos hit the whole column of their target, so the back-row Mild Gorgon Zola takes damage whenever its column guard is attacked. Brimlet's edge is removal on Elyra's single-carry lines. Recursive Fizzlewick recasts the last Focus Spell on itself 3 times, so one unit holds everything, and Kickstart Lucifairs or Calculated Lucifair can remove or neuter it.",
+      "why": "This is a mirror of slow Recruit-Phase scalers. Elyra turns spell casts into board-wide permanent stats: Harmonic Astrolabe gives +12/+12 to all units per unique Focus Spell cast each End Turn, Spellweaver Beatrix gives +6/+6 per cast on Kickstart and Attack. Brimlet turns discards into stats through Mild Gorgon Zola. Both decks are weak before Tier 4 and both choke on the 6-card hand cap. Elyra's real combat edge is Piercing: Moonlit Strix and Titanic Talos hit the whole column of their target, so the back-row Mild Gorgon Zola takes damage whenever its column guard is attacked. Brimlet's edge is removal on Elyra's single-carry lines. Recursive Fizzlewick recasts the last Focus Spell on itself 3 times, so one unit holds everything, and Kickstart Lucifairs or Calculated Lucifair can remove or neuter it.",
       "howToWin": [
         "Race to Tier 5. Whoever sets up Mild Gorgon Zola or Harmonic Astrolabe first usually wins the Final Stage.",
         "If Elyra runs the Starbound Zephyr + Recursive Fizzlewick single-carry line, plan Lucifair removal. Calculated Lucifair keeps the carry's stats and keywords but strips its ability.",
@@ -350,7 +350,7 @@
       ],
       "positioning": "Piercing hits every enemy in the target's column, so a hit on Mild Gorgon Zola's column guard also hits Mild. Give Mild a Barrier with Hardented Wrath, and put Maestro Soulflame's Taunt in a different column so it pulls the Piercing attacks away from Mild's column.",
       "threats": [
-        "Harmonic Astrolabe (+10/+10 per unique Focus cast)",
+        "Harmonic Astrolabe (+12/+12 per unique Focus cast)",
         "Spellweaver Beatrix (+6/+6 per cast, Kickstart and Attack)",
         "Moonlit Strix (Piercing, +12/+6 per Channel)",
         "Titanic Talos (Piercing, Kickstart DMG doubling)",
@@ -437,7 +437,7 @@
     {
       "partner": "mortimer",
       "rating": "A",
-      "why": "Mortimer's December relics and Doyenne Ghoulish multiply Brimlet's combat-discard axis. Voidbound Blade (December rotation, Epic level: 'Kickstart: Trigger the Death ability of a random ally.') fires a random ally's Death at Kickstart, Revival Scroll hands out Revive, and both create extra Maestro Soulflame whole-hand discards in combat. Each of those discards fires Ankle-Breaker Bullish's +10/+10. Doyenne Ghoulish pays +8/+8 on every unit summoned in combat, or permanently to itself when there is no space, and Brimlet summons constantly.",
+      "why": "Mortimer's Death and Revive relics and Doyenne Ghoulish multiply Brimlet's combat-discard axis. Voidbound Blade (not in the January rotation; Epic level, last offered December 2026: 'Kickstart: Trigger the Death ability of a random ally.') fires a random ally's Death at Kickstart, Revival Scroll (also last offered in December) hands out Revive, and in January 2027 Mortimer's Tier 3 relic Rejuvenate Elixir does that job ('Give 2 random allies Revive and +3/+3'). They create extra Maestro Soulflame whole-hand discards in combat. Each of those discards fires Ankle-Breaker Bullish's +10/+10. Doyenne Ghoulish pays +8/+8 on every unit summoned in combat, or permanently to itself when there is no space, and Brimlet summons constantly.",
       "crossCombos": [
         {
           "name": "Void Requiem",
@@ -456,7 +456,7 @@
             }
           ],
           "howItWorks": [
-            "Voidbound Blade (December rotation, Epic level): 'Kickstart: Trigger the Death ability of a random ally.' Fewer units on board means a better chance it picks Maestro Soulflame.",
+            "Voidbound Blade (not in the January 2027 rotation; Epic level, last offered December 2026): 'Kickstart: Trigger the Death ability of a random ally.' Fewer units on board means a better chance it picks Maestro Soulflame.",
             "If it does, Maestro's Death gives all units in your hand +4/+4, improves itself by +2/+1, then discards them, all at Kickstart, which is in combat.",
             "Ankle-Breaker Bullish in hand: 'Discarded: If it was in combat, give your units +10/+10 and summon me, then get an exact copy of this.' The copy is back in hand for the next discard.",
             "When Maestro (Taunt) actually dies later, its Death discards the hand again, and Ankle-Breaker fires a second time."
@@ -483,7 +483,7 @@
             }
           ],
           "howItWorks": [
-            "Revival Scroll: 'Get 3 spells: Give an ally Revive.' Cast one on Maestro Soulflame.",
+            "Revival Scroll (Epic level, last offered December 2026): 'After (3) allies die. Get a Spell: Give an ally Revive. (1 use left!)' Cast it on Maestro Soulflame. In January 2027 Rejuvenate Elixir ('Give 2 random allies Revive and +3/+3') is the version on offer, but it picks at random, so have few units on board when you take it.",
             "Maestro has Taunt, so it takes hits early. It dies, discards your hand (Ankle-Breaker: +10/+10 to your units; Starboy Wrath: gives its stats to a random Demon ally when discarded in combat), and both return as exact copies.",
             "Revive brings Maestro back with 1 HP. Its second death discards the hand again for a second +10/+10 wave."
           ]

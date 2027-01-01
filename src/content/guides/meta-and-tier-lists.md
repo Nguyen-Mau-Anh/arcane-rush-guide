@@ -1,13 +1,13 @@
 ---
 title: Meta & Tier Lists
-summary: A Season 9 (December 2026) dealer tier list, the community's top heroes for every dealer, and the strongest units, all derived from community votes and grades and annotated with our own reasoning.
+summary: A Season 10 (January 2027) dealer tier list, the community's top heroes for every dealer, and the strongest units, all derived from community votes and grades and annotated with our own reasoning.
 order: 12
 ---
 
-> **As of Season 9 (December 2026; started 1 Dec 2026, rotation `Relic_Seasonal_Dec`).**
+> **As of Season 10 (January 2027; started 1 Jan 2027, rotation `Relic_Seasonal_Jan`).**
 > Everything on this page is **community-derived opinion**, not official data. Gear Games publishes no tier lists.
-> - **Hero tiers (S–D):** from the community tool [arcanerushed.app](https://arcanerushed.app), which says players who own each hero vote on its tier every season. Its data is labelled Season 9.
-> - **Card grades (S–D):** the same tool's internal grades. They cover every shop card up to the 18 Dec 2026 release, but the arcanerushbook catalogue the tool maps from reports a **1 Oct 2026** sync (arcanerushbook v2.11.10), so some later balance changes may be missing.
+> - **Hero tiers (S–D):** from the community tool [arcanerushed.app](https://arcanerushed.app), which says players who own each hero vote on its tier every season. On 1 January 2027 it had no Season 10 votes yet, so the hero tiers here are the last ones from before the season.
+> - **Card grades (S–D):** the same tool's internal grades. They cover every shop card up to the 1 Jan 2027 release. Grades of existing cards did not move with the January changes, so they may lag behind recent buffs and nerfs.
 > - **Dealer tiers:** our own reading of the two sources above plus creator commentary. The method is explained below.
 
 ## How we built the dealer tier list
@@ -21,22 +21,22 @@ The community grades individual cards, not Dealers. To rank Dealers we used thes
 
 Card depth assumes you own the best version of every slot. If you don't, see [Progression & Free-to-Play](./progression-and-f2p) for the Dealers whose cheaper versions still grade well.
 
-## Dealer tier list (Season 9)
+## Dealer tier list (Season 10)
 
 | Tier | Dealer | Card depth (avg, 0–4) | S/A slots (of 20) | S/A heroes | Notes |
 |---|---|---|---|---|---|
 | **1** | [[dealer:thunk]] | 3.05 | 15 (7 S) | 1 (S: Grimgut Skullcleaver) | Deepest card pool of any Dealer, with 7 S-graded slots. Two of them are cheap early spikes: Whetstone Armsbearer (T2) and Uruk Captain (T3). |
 | **1** | [[dealer:saya]] | 2.90 | 14 (4 S) | 4 | Strong across the board, with four A-voted heroes (only Tuck has more S/A heroes). Rated "META" in August. |
-| **1** | [[dealer:elyra]] | 2.80 | 13 (3 S) | 3 | Newest Dealer (Season 8). A creator said Arcanists turned the meta upside down. |
+| **1** | [[dealer:elyra]] | 2.80 | 13 (3 S) | 3 | Newest Dealer (Season 8). A creator said Arcanists turned the meta upside down. January nerfed some single-carry cards (Starbound Zephyr, Seeker Ambrose) and added 10 cards graded B–C. |
 | **2** | [[dealer:roni]] | 2.70 | 10 (6 S) | 1 | Excellent at Tier 5 Legendaries, but the cheaper versions grade poorly. Rated "unplayable" in August, which contradicts the card grades. |
-| **2** | [[dealer:gulfang]] | 2.65 | 11 (2 S) | 3 | The most strong Epic versions of any Dealer. Rated "META" in August. |
-| **2** | [[dealer:gorm]] | 2.60 | 10 (5 S) | 2 | Survive and Frostbite packages are graded S, plus four strong Epics. |
+| **2** | [[dealer:gulfang]] | 2.65 | 11 (2 S) | 3 | The most strong Epic versions of any Dealer. Rated "META" in August. January added 10 Barrier cards: Blue-Line Guardian is graded A, the rest B–D. |
+| **2** | [[dealer:gorm]] | 2.60 | 10 (5 S) | 2 | Survive and Frostbite packages are graded S, plus four strong Epics. **Watch:** January buffed eight of its cards, and the grades don't reflect that yet. |
 | **2** | [[dealer:brimlet]] | 2.50 | 11 (3 S) | 3 | A solid discard engine. Three A-rated tempo and economy heroes. |
 | **2** | [[dealer:fiddle]] | 2.45 | 11 (1 S) | 3 | Rated "META" in August, and players repeatedly name Goblins as oppressive. The card grades may undersell its Trap line. |
 | **3** | [[dealer:mortimer]] | 2.35 | 5 (3 S) | 4 (S: Viktor Soul) | **Watch:** a creator's 16 Oct balance video is titled "Undead Are Back", players complain about Zombie lineups, and the official 30 Nov 2026 balance update changed Undead again (details not collected). Grades synced on 1 Oct predate both. |
-| **3** | [[dealer:mimi]] | 2.25 | 10 (1 S) | 4 | Its 10 new Season 9 cards (1 Dec) grade mostly C–D so far. The new MegaMod tokens aren't graded. |
+| **3** | [[dealer:mimi]] | 2.25 | 10 (1 S) | 4 | Its 10 Season 9 cards (1 Dec) grade mostly C–D so far. The new MegaMod tokens aren't graded. |
 | **3** | [[dealer:barmund]] | 2.15 | 6 (2 S) | 2 (S: Yuri Doomhammer) | Brew lines rely on a few Legendaries: Toastmaster Thorim and the Brews Lee versions. |
-| **4** | [[dealer:xochi]] | 2.00 | 5 (2 S) | 3 (S: The Golden Sentinel) | Thin card depth, but one of the strongest heroes. The 12 new Season 9 cards grade mostly C–D, and the new Paragons aren't graded. |
+| **4** | [[dealer:xochi]] | 2.00 | 5 (2 S) | 3 (S: The Golden Sentinel) | Thin card depth, but one of the strongest heroes. The 12 Season 9 cards grade mostly C–D, and the new Paragons aren't graded. |
 | **4** | [[dealer:tuck]] | 1.90 | 6 (1 S) | **7** (S: Frostgild) | The weakest card depth, but the best hero pool in the game. A Tuck run lives or dies by its hero and by Goldens. |
 | — | [[dealer:jingle_jack]] | 1.95 | 4 (4 S) | none (Neutral) | Not ranked: he is in every lineup and every run, so his four S-graded Tier 5s are on offer in every game. |
 
@@ -44,7 +44,7 @@ Card depth assumes you own the best version of every slot. If you don't, see [Pr
 
 - **Tier 1 Dealers are safe in any draw.** Thunk, Saya and Elyra have strong options in most slots, so a weak shop still gives you something good.
 - **Tier 2 Dealers carry one strong plan.** Roni's Combo, Gulfang's Devour and Death-summon, and Fiddle's Traps are each strong when the core shows up and weaker when it doesn't.
-- **Tiers 3–4 are not "unplayable".** The Tier 4 Dealers own two of the five S-voted heroes (Frostgild and The Golden Sentinel). A good hero pick can carry a thin card pool. Mortimer's October changes may not be fully reflected in the grades, and Mimi and Xochi have brand-new Season 9 cards with early grades.
+- **Tiers 3–4 are not "unplayable".** The Tier 4 Dealers own two of the five S-voted heroes (Frostgild and The Golden Sentinel). A good hero pick can carry a thin card pool. Mortimer's October changes may not be fully reflected in the grades, and Mimi and Xochi got new cards in December whose grades are still early.
 - **For a 7-Dealer lineup**, pick Dealers you own well first and this list second. Any Dealer you equip comes up in 3 of 7 runs.
 
 ## Top heroes per Dealer (community votes)
@@ -118,7 +118,7 @@ Our analysis of the effect text:
 | Take On The Moon, 8 Aug 2026 | META: Goblins (Fiddle), Ninjas (Saya), Dragons (Gulfang). Playable: Brimlet, Gorm, Thunk | 50/50: Tuck, Barmund, Mimi, Xochi. Unplayable: Jingle Jack, Roni, Mortimer | Before Elyra, before the October Undead changes and before the 30 Nov 2026 balance update. It also names a "Vaelor" Dealer, which doesn't exist in official data. |
 | Take On The Moon, 18 Nov 2026 | Says Season 8 Arcanists "turned the meta upside down" | — | The video description gives no ranks. |
 | Vyper, 16 Oct 2026 | Balance video titled "Undead Are Back" | — | Supports moving Mortimer up from the August list. |
-| Official @ArcaneRushh post, 30 Nov 2026 | Balance update to Arcanist, Demon, Ninja, Aztec, Dragon and Undead | — | Seen through a search snippet; the individual changes are not in our data, so card pages of those factions carry a "Check in game" note. Every grade on this page predates it. |
+| Official @ArcaneRushh post, 30 Nov 2026 | Balance update to Arcanist, Demon, Ninja, Aztec, Dragon and Undead | — | Seen through a search snippet; the individual changes are not in our data, so the pages of those factions' older cards carry a "Check in game" note. Most grades on this page predate it. |
 | Store reviews (Jul–Nov 2026) | Players repeatedly call Goblins, Dwarves (Baewatch) and Zombie Undead oppressive | — | Individual complaints, not data. |
 
 Where our list disagrees with August's "unplayable" calls for Roni and Mortimer, the newer card grades and the October balance changes are the reason.
@@ -127,7 +127,7 @@ Where our list disagrees with August's "unplayable" calls for Roni and Mortimer,
 
 ## Sources
 
-- Community hero votes, card grades and dealer notes (Season 9 data; arcanerushbook catalogue sync 2026-10-01, v2.11.10): https://arcanerushed.app
+- Community hero votes, card grades and dealer notes (card grades read on 1 January 2027; hero votes from before Season 10): https://arcanerushed.app
 - Community collection tracker used by the planner: https://arcanerushbook.vercel.app
 - Official season and rotation timing, hero rarity and ability text, card tiers (wiki data blocks `_K4`, `_JK`, `_He`): https://wiki.arcanerush.geargames.com
 - Take On The Moon tier list, Aug 2026: https://www.youtube.com/watch?v=itTfHsxVgJs

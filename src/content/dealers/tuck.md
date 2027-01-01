@@ -4,7 +4,7 @@ summary: How Tuck's Pirates turn Treasures, Bounties and Plunder counters into p
 order: 7
 ---
 
-> **Data notes.** Unit names, tiers, rarities, stats, hero texts and keyword definitions come from the official wiki. Unit effect text and every "community tier" come from the community planner at arcanerushed.app, last synced 2026-10-01 against app 2.11.10. Relic rotations are official and current for **December 2026**.
+> **Data notes.** Unit names, tiers, rarities, stats, hero texts and keyword definitions come from the official wiki. Unit effect text and every "community tier" come from the community planner at arcanerushed.app, last refreshed on 2027-01-01 (Season 10); the grades are mostly votes from before Season 10. Relic rotations are official and current for **January 2027**.
 
 ## Identity & how this faction wins
 
@@ -29,7 +29,7 @@ Community view: arcanerushed lists two Tuck play styles, **Open Treasures** and 
 | [[kw:Bounty]] | The unit drops a Treasure when it dies. | Bounty payoffs pay when a Bounty is *set*, and the drop adds a Treasure on top. |
 | [[kw:Mutiny (X)]] | Fires after X Pirates are sold. | The Festival Of Frights sell line. |
 | [[kw:Bloodthirst (X)]] | Fires after X enemies die in combat. | Among Pirates, only on [[unit:Cthul-Boo Leviathan]] (some Mortimer Undead use it too). |
-| [[kw:Kickstart]] | Fires at the start of combat, in slot order. | Many combat Treasure openers; also what the Dec T5 relic [[relic:Mining Keepsake]] counts. |
+| [[kw:Kickstart]] | Fires at the start of combat, in slot order. | Many combat Treasure openers; also what the [[relic:Mining Keepsake]] relic (last offered in December) counts. |
 
 ### Treasure cards
 
@@ -70,7 +70,7 @@ What the tables tell you (our analysis):
 
 - Ordinary Treasures are small and permanent: +2 DMG, +2 HP, +1/+1 to Pirates, a Coin, a free refresh. Their real value is the Plunder tick each one gives. [[unit:Captain's Hook]] and [[unit:Tortuga's Finest]] also add cards, so they are the best ones to hold for a turn with hand space.
 - Baewatch Treasures are big but temporary. [[unit:Golden Sundae]] and [[unit:Banana Split]] spike one fight. [[unit:Mango Cream]] and [[unit:Slushy]] feed the Plunder engine again (Mango Cream opens more Treasures on death; Slushy fires a Plunder ability directly).
-- [[relic:Treasure Map#Relic_SK_9_1]] and [[relic:Prohibited Rum#Relic_SK_9_3]] hand out *Baewatch* Treasures, so they need Baewatch Pirates on board to pay off.
+- [[relic:Treasure Map#Relic_SK_9_1]] and [[relic:Prohibited Rum#Relic_SK_9_3]] (both last offered in December 2026) hand out *Baewatch* Treasures, so they need Baewatch Pirates on board to pay off.
 
 ## Key units by tier
 
@@ -115,7 +115,7 @@ All versions in a slot share the slot's tier and base stats. You equip one versi
 
 | Slot (stats) | Version(s) to equip | Community tier | Why it matters |
 |---|---|---|---|
-| Booty (8/5) | [[unit:Bodacious Booty]] or [[unit:Midas-Touched Booty]] | A / C | Bodacious: Plunder(1) +3/+3 permanently, and it copies any Treasure effect another ally receives. Midas grows +3/+3 per Treasure opened this game, at Kickstart and on Attack. |
+| Booty (8/5) | [[unit:Bodacious Booty]] or [[unit:Midas-Touched Booty]] | A / C | Bodacious: Plunder(1) +3/+3 permanently, and it copies any Treasure effect another ally receives. Midas grows +4/+4 (golden +8/+8) per Treasure opened this game, at Kickstart and again on each Attack. |
 | Booty Bill (4/7) | [[unit:Admiral Booty Bill]] | **S** | +3/+3 permanently to your units per ally Plunder trigger. The engine. |
 | Zahara (9/6) | [[unit:Zahara Trueshot]] | A | Each Bounty placed gives a Pirate a random keyword and your units +2/+2 permanently. |
 | Leviathan (10/6) | [[unit:Staycation Leviathan]] or [[unit:Ferocious Leviathan]] | B / C | Staycation opens 4 Baewatch Treasures at Kickstart (8 golden). Ferocious opens 2 at Kickstart and 2 on Death. |
@@ -137,7 +137,7 @@ All versions in a slot share the slot's tier and base stats. You equip one versi
 ### 3. Bounties
 
 - **Core:** [[unit:Zahara Trueshot]] + [[unit:Bloodhound Bounty Hunter]] or [[unit:Cursed Bounty Board]] + [[unit:Ezra Dead-Eye]] / [[unit:Booty Hunter]] + [[unit:Lookout Dynamax]].
-- **How it works:** Bounty payoffs fire when a Bounty is *set*, so wide Bounty sources (Bloodhound marks every damaged enemy, Cthul-Boo marks 2 enemies at Kickstart and repeats that for each Pirate sold this turn) trigger Zahara Trueshot many times. Bountied enemies also drop Treasures when they die, which feeds line 1. [[unit:Zahara Niceshot]] and [[unit:Zahara Deadshot]] punish a fully marked enemy board.
+- **How it works:** Bounty payoffs fire when a Bounty is *set*, so wide Bounty sources (Bloodhound marks every damaged enemy, Cthul-Boo marks 2 enemies at Kickstart and repeats that for each Pirate sold this turn) trigger Zahara Trueshot many times. Bountied enemies also drop Treasures when they die, which feeds line 1. [[unit:Zahara Deadshot]] punishes a fully marked enemy board: Attack and Death deal its DMG to *all* Bountied enemies. [[unit:Zahara Niceshot]] hits only 3 random Bountied enemies until it is golden, so it is the budget version.
 - Older Warlockmomo advice (pre-overhaul): Bounty cards do well against summon-heavy boards, because more enemy bodies mean more Bounties.
 
 ### 4. Sell / Mutiny churn (this guide's analysis)
@@ -160,25 +160,27 @@ Official hero texts; community tiers from arcanerushed.
 | 3 | [[hero:Captain Brownbeard]] | A | Each shop upgrade makes your next 2 refreshes free. Good for finding Bill and the Plunder(1) units. |
 | 4 | [[hero:Gideon]] | A | Kickstart: summons a 1/1 Taunt copy of a random ally. An extra body for board-wide buffs, and a free Taunt. |
 | 5 | [[hero:Fisherman John]] | A (Common) | +1 coin the first time you play a Golden unit each turn. |
-| Watch | [[hero:Doctor Endus]] | A | 0-cost active: until next turn, the chosen ally's Death creates one Triggered Doggo per shop tier you have reached, and its DMG is divided at random across those Doggos. It is the only Season 10 hero id (Commander_S10_1), so it may be a preview that isn't live yet. |
+| Watch | [[hero:Doctor Endus]] | A | 0-cost active: until next turn, the chosen ally's Death creates one Triggered Doggo per shop tier you have reached, and its DMG is divided at random across those Doggos. We can't confirm from the data that it is obtainable, so check your collection. |
 | Line pick | [[hero:Cutlass Crowe]], [[hero:Bonnie "Maid" Riley]] | C | arcanerushed's suggested heroes for both lines: a Kickstart Bounty, and Multistrike on your left-most unit. |
 
 ## Relics worth taking
 
-**December 2026** rotation for Tuck:
+**January 2027** rotation for Tuck (Season 10, 1 January to 1 February):
 
 | Tier | Relic | Effect (EPIC level) | Verdict |
 |---|---|---|---|
-| T2 | [[relic:Treasure Map#Relic_SK_9_1]] (Tuck signature version) | Get a Baewatch Treasure, then one more at the start of each turn. | A Treasure every turn, but a *Baewatch* one (see the caveat above). Best with the Baewatch Pirates (Bodacious Booty, Sun-Kissed Seraphine, Staycation Leviathan). The other relic named Treasure Map gives 4 normal Treasures. |
-| T3 | [[relic:Headhunter's Medal]] | +3 coins each time you upgrade the shop. | Plain economy. Vyper's tip 7 is to take economy relics whenever you can. |
-| T4 | [[relic:Prohibited Rum#Relic_SK_9_3]] | Get 2 Baewatch Treasures per Neutral you sell this turn (4 per turn). | Pairs with cheap Jingle Jack neutrals; listed in both community lines. Watch your hand space. |
-| T5 | [[relic:Mining Keepsake]] | After 8 Kickstarts, your first Kickstart each combat triggers again. | Put your best Kickstart Pirate (Staycation Leviathan, Chortling Buccaneer) first in slot order. |
+| T2 | [[relic:Rocco's Dagger#Relic_S9_26]] | When you play a unit, give units of the same faction +2/+2 everywhere (2 uses). | Play two Pirates and every Pirate you own or buy later is +4/+4 up. Don't spend a use on an off-faction body. |
+| T3 | [[relic:Captain’s Log#Relic_SK_9_9]] | When you open a Treasure or cast a Spell, double its effect (5 uses). | New this season. Five doubled Treasures or Coin Spells. Combat openers spend the uses on random Treasures, so spend them in the shop if you hold something good. |
+| T4 | [[relic:Ocean Star]] | Get a spell: steal 2 random units from the Shop. | Two free units, worth 6 coins at normal price. Hold it for a shop you like; you need two free hand slots. |
+| T5 | [[relic:Corsair's Tricorne]] | Open 12 Treasures to get a Golden Pirate (1 use). | The pick for the combat-Treasure line: Staycation Leviathan opens 4 per fight and Tsunami Titan up to 4 more, so it can pay in two fights. The Golden also switches on [[hero:Frostgild]]. |
 
-Earlier rotations also offered [[relic:Golden Hook]], [[relic:Captain Shark]], [[relic:Candy Apple]] (first refresh each turn free), [[relic:Hell's Bells]] (selling gives +4/+2 to your units) and [[relic:Rocco's Dagger#Relic_SK_9_5]].
+This set has no steady Baewatch Treasure source, so the Baewatch pieces lean on their own openers this month. December's four were [[relic:Treasure Map#Relic_SK_9_1]], [[relic:Headhunter's Medal]], [[relic:Prohibited Rum#Relic_SK_9_3]] and [[relic:Mining Keepsake]].
+
+Earlier rotations also offered [[relic:Golden Hook]], [[relic:Captain Shark]], [[relic:Candy Apple]] (first refresh each turn free), [[relic:Hell's Bells]] (selling gives +4/+2 to your units) and a 3-use version of [[relic:Rocco's Dagger#Relic_SK_9_5]].
 
 ## Spells
 
-Spells belong to no dealer, and dealer spells are not part of standard runs. The official wiki says: "Spells are used in both Clan War and Gauntlet. All players share a pool of 18 spells, which changes each season." The official Clan War guide adds: "You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total." The official rotation data has changed that pool weekly since June 2026. The spell combos on the Combos page (badged "Clan War & Gauntlet only") are for those modes, and the standard-run game plans here don't depend on them. The pools for weeks 1 to 3 of December 2026 include an EPIC spell named [[spell:Tuck's Last Shot]]. Its card-art text reads "The next time you would lose a heart, prevent it and get 3 Coins." Despite the name, it is a dealer spell like the others, so you only draw it in Clan War prep runs and Gauntlet; it is a one-time save in a fight that would cost you a heart.
+Spells belong to no dealer, and dealer spells are not part of standard runs. The official wiki says: "Spells are used in both Clan War and Gauntlet. All players share a pool of 18 spells, which changes each season." The official Clan War guide adds: "You can use Dealer Spells during Prep Runs; 1 Spell draw every other turn for up to 6 Spells total." The official rotation data has changed that pool weekly since June 2026. The spell combos on the Combos page (badged "Clan War & Gauntlet only") are for those modes, and the standard-run game plans here don't depend on them. The January 2027 week-1 pool (like weeks 1 to 3 of December) includes an EPIC spell named [[spell:Tuck's Last Shot]]. Its card-art text reads "The next time you would lose a heart, prevent it and get 3 Coins." Despite the name, it is a dealer spell like the others, so you only draw it in Clan War prep runs and Gauntlet; it is a one-time save in a fight that would cost you a heart.
 
 Inside a run Tuck produces **Coin Spells** ([[unit:Menacing Carp Diem]], [[relic:Buccaneer’s Grip]]) and many Treasures. Both take hand slots, and the hand holds 6 cards; anything you receive while it is full is destroyed. [[unit:Peeping Dynamax]] is the only card that opens its Treasures automatically when your hand is full. Play Treasures the turn you get them.
 
@@ -194,7 +196,7 @@ Inside a run Tuck produces **Coin Spells** ([[unit:Menacing Carp Diem]], [[relic
 
 **Early (T1–T2).** Treasure makers and Bounty setters. Hoarding or Abyssal Scavenger and a Carp Diem give economy. [[hero:Captain Brownbeard]] or [[hero:Fisherman John]] smooth the start. Don't over-collect Treasures in hand; play them.
 
-**Mid (T3–T4).** Add Plunder(1) units and a T4 payoff ([[unit:Marauding Pilot]] or [[unit:Lavish Turncoat]]). Aim for a Golden unit if you have Frostgild. Take Headhunter's Medal for upgrade tempo.
+**Mid (T3–T4).** Add Plunder(1) units and a T4 payoff ([[unit:Marauding Pilot]] or [[unit:Lavish Turncoat]]). Aim for a Golden unit if you have Frostgild. Take Captain’s Log and spend its doubles on your best Treasures.
 
 **Late (T5).** [[unit:Admiral Booty Bill]] first, then Sun-Kissed Seraphine or Zahara Trueshot, depending on whether you have more combat openers or more Bounty setters.
 
@@ -203,7 +205,7 @@ Inside a run Tuck produces **Coin Spells** ([[unit:Menacing Carp Diem]], [[relic
 ## Pairing & Jingle Jack runs
 
 - **Board-wide payoffs work for any faction:** Bill, Marauding Pilot, Sun-Kissed Seraphine and Zahara Trueshot buff *your units*, not only Pirates. Many smaller Pirate buffs (Lockbeak, Seraphine the Generous, Surging Titan) are Pirate-only.
-- **Jingle Jack is a real partner:** [[relic:Prohibited Rum#Relic_SK_9_3]] pays per *Neutral* sold, so buying and selling cheap neutrals becomes Treasure income. [[unit:Thrashing Death Metal]] (sell for a Warhorse per faction on board) also likes a sell-heavy turn. [[unit:Double-Trouble Bjorn]] doubles Death effects such as Ferocious Leviathan and Cursed Bounty Board, though a balance video says some Bjorn card was nerfed.
+- **Jingle Jack is a real partner:** in months when [[relic:Prohibited Rum#Relic_SK_9_3]] is offered (not January), it pays per *Neutral* sold, so buying and selling cheap neutrals becomes Treasure income. [[unit:Thrashing Death Metal]] (sell for a Warhorse per faction on board) also likes a sell-heavy turn. [[unit:Double-Trouble Bjorn]] doubles Death effects such as Ferocious Leviathan and Cursed Bounty Board, though a balance video says some Bjorn card was nerfed.
 - **Hand-space clash with Saya:** [[dealer:saya]] also wants your 6 hand slots. With both active, prefer Tuck cards that *open* over cards that *get*.
 - **Golden-friendly partners:** any faction whose units you triple quickly turns on Frostgild.
 

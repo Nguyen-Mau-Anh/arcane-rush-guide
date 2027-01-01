@@ -17,10 +17,10 @@ The official guides don't say how many heroes you are offered at the start of a 
 
 ### What the data shows
 
-The official wiki data lists **546 heroes**:
+The official wiki data lists **547 heroes**:
 
-- **By rarity:** 114 Common, 200 Rare, 153 Epic and 79 Legendary.
-- **By type:** 406 **Passive**, which work automatically, and 140 **Active**, which you trigger.
+- **By rarity:** 114 Common, 200 Rare, 153 Epic and 80 Legendary.
+- **By type:** 407 **Passive**, which work automatically, and 140 **Active**, which you trigger.
 - **Active costs:** an Active hero costs 0 to 8 coins per use, and 60 of them are free. Many free Actives are once per game, like [[hero:Lieutenant Sam]] ("Discover a Golden unit. (1 left this game!)"). Others grow more expensive with use, like [[hero:Black Lotus Yumi]].
 - **Per Dealer:** each of the 13 faction Dealers has 31 to 44 heroes, always including exactly 5 Commons.
 - **Unassigned:** 49 Common heroes are not listed for any Dealer on the official wiki, for example [[hero:Finnian Wavepiercer]]. Whether they can still appear in a run is unknown.
@@ -117,43 +117,44 @@ The **Overhaul FAQ** removed buying and upgrading relics. Relics now **rotate by
 - **Possibly outdated text.** The Beginner Guide still says relics unlock "when reaching Silver IV with Fiddle" and "can be equipped on each one of your factions". This reads like pre-overhaul wording and doesn't match the seasonal rotation data, so check it in game.
 - **Legacy levels.** The old relic levels (Scrap, Basic, Common, Rare, Epic, Legendary, Ancient) are still in the data but no longer used.
 
-### This season's relics (December 2026, Season 9)
+### This season's relics (January 2027, Season 10)
 
 | Dealer | Tier 2 | Tier 3 | Tier 4 | Tier 5 |
 |---|---|---|---|---|
-| [[dealer:thunk]] | [[relic:Raider's Lunchbox]] | [[relic:Trophy Necklace]] | [[relic:Ring of Power]] | [[relic:Breathstealer#Relic_71]] |
-| [[dealer:roni]] | [[relic:Verdant Hand#Relic_SK_2_3]] | [[relic:Sylvan Binding]] | [[relic:Emerald Charm]] | [[relic:Sylvan Kettlebell]] |
-| [[dealer:barmund]] | [[relic:Mithril Mead#Relic_SK_10_1]] | [[relic:Goldstem]] | [[relic:Strongarm's Anvil]] | [[relic:Skab's Shield]] |
-| [[dealer:gorm]] | [[relic:Yeti Fur#Relic_SK_8_1]] | [[relic:Viking Crest]] | [[relic:Hearthkeeper's Mark]] | [[relic:Yak's Saddle]] |
-| [[dealer:saya]] | [[relic:Tiger Claw]] | [[relic:Bamboo Gear]] | [[relic:Fury Strike Gloves]] | [[relic:Oni Spirit#Relic_SK_7_1]] |
-| [[dealer:tuck]] | [[relic:Treasure Map#Relic_SK_9_1]] | [[relic:Headhunter's Medal]] | [[relic:Prohibited Rum#Relic_SK_9_3]] | [[relic:Mining Keepsake]] |
-| [[dealer:brimlet]] | [[relic:Bad Omen]] | [[relic:Minion Spawner]] | [[relic:Book of Doom]] | [[relic:Devil's Gauntlet#Relic_S6_53]] |
-| [[dealer:mimi]] | [[relic:Heavy Wheel]] | [[relic:Polar Express]] | [[relic:Snowcap Pine]] | [[relic:Genius Dumbbell]] |
-| [[dealer:xochi]] | [[relic:Marching Beat]] | [[relic:Imperial Urn]] | [[relic:Ancient Crest]] | [[relic:Fortune Blade]] |
-| [[dealer:gulfang]] | [[relic:Drakeheart Ruby]] | [[relic:Terrifying Orb]] | [[relic:Emberclaws]] | [[relic:Drakeheart#Relic_SK_12_2]] |
-| [[dealer:mortimer]] | [[relic:Metal Spikewheel]] | [[relic:Revival Scroll]] | [[relic:Voidbound Blade]] | [[relic:Midnight Snack]] |
-| [[dealer:fiddle]] | [[relic:Makeshift Spork#Relic_SK_4_1]] | [[relic:Training Cap]] | [[relic:Vyper Shroom]] | [[relic:Naughty Spanker#Relic_SK_4_4]] |
-| [[dealer:elyra]] | [[relic:Beatrix's Decree]] | [[relic:Phantom Quill]] | [[relic:Tome of Wisdom]] | [[relic:Rune Pouch]] |
+| [[dealer:thunk]] | [[relic:Warforged Pauldrons]] | [[relic:Warrior’s Mantle]] | [[relic:Skullsplitter]] | [[relic:Shamanic Potion]] |
+| [[dealer:roni]] | [[relic:Sacred Incense]] | [[relic:Moon Dew]] | [[relic:Verdant Oracle#Relic_SK_2_6]] | [[relic:Petal Crest#Relic_SK_2_5]] |
+| [[dealer:barmund]] | [[relic:Mithril Mead#Relic_3]] | [[relic:Explorer's Lantern]] | [[relic:Machinarium Codex]] | [[relic:Bracer of Midas]] |
+| [[dealer:gorm]] | [[relic:Fjordwarden's Armor]] | [[relic:Chill Scalemail#Relic_SK_8_4]] | [[relic:Berserker Armor]] | [[relic:Ice Crown#Relic_SK_8_3]] |
+| [[dealer:saya]] | [[relic:Scrolling Jutsu#Relic_SK_7_4]] | [[relic:Weekly Wages]] | [[relic:No Mercy]] | [[relic:Oni Spirit#Relic_S8_32]] |
+| [[dealer:tuck]] | [[relic:Rocco's Dagger#Relic_S9_26]] | [[relic:Captain’s Log#Relic_SK_9_9]] | [[relic:Ocean Star]] | [[relic:Corsair's Tricorne]] |
+| [[dealer:brimlet]] | [[relic:Sinister Charm]] | [[relic:Infernal Codex#Relic_SK_5_3]] | [[relic:Voidcaller’s Sigil]] | [[relic:Archdemon's Ruby]] |
+| [[dealer:mimi]] | [[relic:Vortex Gear#Relic_SK_15_8]] | [[relic:Power Core]] | [[relic:Lazer Pistol]] | [[relic:Special Gizmo]] |
+| [[dealer:xochi]] | [[relic:Ritual Dagger#Relic_SK_14_1]] | [[relic:Imperial Urn]] | [[relic:Skypiercer]] | [[relic:Radiant Idol#Relic_SK_14_2]] |
+| [[dealer:gulfang]] | [[relic:Dragonknight's Pauldron#Relic_SK_12_4]] | [[relic:Emberwing Pendant]] | [[relic:Emberking’s Visage]] | [[relic:Dragon-Crest Jersey]] |
+| [[dealer:mortimer]] | [[relic:Witch Broom]] | [[relic:Rejuvenate Elixir#Relic_S8_4]] | [[relic:Soul Gem#Relic_SK_16_6]] | [[relic:Jinxed Juju#Relic_SK_16_5]] |
+| [[dealer:fiddle]] | [[relic:Makeshift Spork#Relic_SK_4_8]] | [[relic:Stinky Sock#Relic_SK_4_2]] | [[relic:Tricksta Vuvuzela]] | [[relic:Naughty Spanker#Relic_SK_4_10]] |
+| [[dealer:elyra]] | [[relic:Iridescent Skates]] | [[relic:Lucky Helmet]] | [[relic:Number-One Hand]] | [[relic:Owl-Crest Jersey]] |
 
-Two quirks of the official data: [[relic:Mining Keepsake]] is a Dwarf relic but sits in Tuck's December rotation, and it is the only entry in this table taken from a legacy level other than lvl5 (lvl7, still labelled Epic). Several names ([[relic:Drakeheart#Relic_SK_12_2]], [[relic:Naughty Spanker#Relic_SK_4_4]], [[relic:Oni Spirit#Relic_SK_7_1]], [[relic:Prohibited Rum#Relic_SK_9_3]], [[relic:Makeshift Spork#Relic_SK_4_1]], [[relic:Devil's Gauntlet#Relic_S6_53]], [[relic:Breathstealer#Relic_71]]) belong to two different relics; the table means the version in this month's rotation.
+Many of these names belong to two or more different relics (an older one and a newer signature relic). The table links the version in this month's rotation, so check the text if you remember the name doing something else. [[relic:Jinxed Juju#Relic_SK_16_5]], for example, now gives your first two summons +12/+12 and Taunt; [[relic:Jinxed Juju#Relic_72|the older one]] buffed Cursed units.
 
 The rotation changes every month. Each relic's page shows its full rotation history.
 
 ### How to choose a relic
 
 1. **Early tiers: economy first.** An early coin or discount compounds over the whole run. This rotation has these economy relics:
-   - [[relic:Tiger Claw]]: 5 coins after 2 turns.
-   - [[relic:Trophy Necklace]]: 4 coins after your next buy.
-   - [[relic:Headhunter's Medal]]: 3 coins on each upgrade.
-   - [[relic:Heavy Wheel]]: upgrades 1 cheaper each turn, 5 uses.
-   - [[relic:Drakeheart Ruby]]: maximum coins +1.
-   - [[relic:Fortune Blade]]: coins on the first 2 sacrifices or sells each turn.
-   - [[relic:Metal Spikewheel]]: a Discover after spending 18 coins.
-2. **Tier 4–5: take the one that wins fights.** Late relics should either finish your plan or protect your last unit:
-   - Plan finishers: [[relic:Breathstealer#Relic_71]] ("Give your units +12/+6. Give Overwhelm to your strongest Orc.") and [[relic:Voidbound Blade]] (a random ally's Death ability at Kickstart).
-   - Last-unit protection: [[relic:Drakeheart#Relic_SK_12_2]] ("When you have 1 unit left in combat, double its stats.").
-3. **Check the board condition.** Many relics name a slot or a faction: [[relic:Naughty Spanker#Relic_SK_4_4]] uses the front-left unit, [[relic:Vyper Shroom]] the back-right one, and [[relic:Emerald Charm]] needs Elves. A relic is only as good as your board's fit for it.
-4. **A relic doesn't have to match its Dealer.** [[relic:Drakeheart#Relic_SK_12_2]] and [[relic:Skab's Shield]] work on any board.
+   - [[relic:Warforged Pauldrons]] (T2): 2 Coin Spells, or 4 if you won the last combat.
+   - [[relic:Sinister Charm]] (T2): 2 Coin Spells.
+   - [[relic:Makeshift Spork#Relic_SK_4_8]] (T2): a spell that cuts the upgrade cost by 1 for each ally that died last combat.
+   - [[relic:Witch Broom]] (T2): on each shop upgrade, a free first unit and a Coin Spell.
+   - [[relic:Weekly Wages]] (T3): 2 coins a turn, 3 times.
+   - [[relic:Moon Dew]] (T3): each unit you play cuts the upgrade cost by 2, 4 times.
+   - [[relic:Voidcaller’s Sigil]] (T4): 6 coins after 4 discards.
+   - [[relic:Bracer of Midas]] (T5): maximum coins +1, 3 times.
+2. **Tier 4–5: take the one that wins fights.** Late relics should either finish your plan or protect a key unit:
+   - Plan finishers: [[relic:Emberking’s Visage]] (strongest unit +12/+12, and Cleave if it is a Dragon), [[relic:Shamanic Potion]] (one ally gains the DMG of your strongest other ally) and [[relic:Number-One Hand]] (your allies get a random keyword every End Turn).
+   - Protection: [[relic:Tricksta Vuvuzela]] (Revive for an ally at Kickstart) and [[relic:Dragon-Crest Jersey]] (Barrier for a random ally after 4 attacks, twice).
+3. **Check the board condition.** Many relics name a slot or a faction: [[relic:Chill Scalemail#Relic_SK_8_4]] uses the front-left unit, and [[relic:Machinarium Codex]] needs a Dwarf for its Overwhelm. A relic is only as good as your board's fit for it.
+4. **A relic doesn't have to match its Dealer.** [[relic:Tricksta Vuvuzela]], [[relic:Number-One Hand]] and [[relic:Dragon-Crest Jersey]] work on any board.
 
 ## Spells
 
@@ -161,7 +162,7 @@ There are two different kinds of spell in ARCANE RUSH, and they appear in differ
 
 | Kind | Where it comes from | Modes |
 |---|---|---|
-| **Dealer Spells** (167 in the data, e.g. [[spell:Anvil of Fates]], [[spell:Triggered Demise]]) | Spell draws from the shared 18-spell pool | **Clan War Prep Runs and Gauntlet only** |
+| **Dealer Spells** (173 in the data, e.g. [[spell:Anvil of Fates]], [[spell:Triggered Demise]]) | Spell draws from the shared 18-spell pool | **Clan War Prep Runs and Gauntlet only** |
 | **Spells that cards create** ([[spell:Coin Spell]], [[spell:Brew]], Treasures, Focus Spells, [[spell:Offering Spell]], [[spell:Triple Reward]], relic spells) | Your units, heroes and relics | Every mode, standard ranked runs included |
 
 ### Which modes use Dealer Spells
@@ -187,19 +188,19 @@ The official text says the shared 18-spell pool "changes each season", and a sea
 
 Both fit together. The Overhaul FAQ says: "Spells and Relics will rotate on a seasonal basis. We plan to experiment with the volume of this seasonal content and may even implement mid-season updates to keep the metagame evolving and fresh." The weekly rotations match those mid-season updates (our reading). So there is always one pool of 18 shared by all players, it is replaced every season, and since June it is also replaced about once a week within the season. Check the current week's pool before each Clan War or Gauntlet session.
 
-- **Rarity mix.** Every rotation is made of Rare, Epic and Legendary spells (most often 7/7/4: 15 of the 30 rotations; the latest is 4/5/9), and every spell has the same draw weight.
+- **Rarity mix.** Every rotation is made of Rare, Epic and Legendary spells (most often 7/7/4: 16 of the 31 rotations, including the latest), and every spell has the same draw weight.
 - **No more owning spells.** Buying and upgrading spells was removed in the overhaul (Overhaul FAQ).
 - **Hand space.** Spells share your 6-card hand, so in a Prep Run keep room for your draws.
 
 ### This week's Dealer Spell pool (Clan War and Gauntlet)
 
-The latest published pool (rotation Spell_Seasonal_Dec_w4, 25 December 2026 to 1 January 2027, 02:00 UTC) is below. The January pools aren't in the data yet; [Seasons](/seasons) lists every published rotation.
+The latest published pool (rotation Spell_Seasonal_Jan_w1, 1 to 8 January 2027) is below. Later January pools aren't in the data yet; [Seasons](/seasons) lists every published rotation.
 
 | Rarity | Spells |
 |---|---|
-| Legendary | [[spell:Jingle-Go-Round]], [[spell:Shieldbasher's Tactics]], [[spell:Yuletide Chime]], [[spell:Evergleam]], [[spell:Winter Trove]], [[spell:Twinned Tricorn]], [[spell:Golden Scarab]], [[spell:First Round Keg]], [[spell:Free Drink]] |
-| Epic | [[spell:Staff of Devotion]], [[spell:Thrashy Jacket]], [[spell:Frost Purse]], [[spell:Safeguard]], [[spell:Blasted Barrel]] |
-| Rare | [[spell:Oaken Edge]], [[spell:Triggered Demise]], [[spell:Conquest Hammer]], [[spell:Rebounding Trinket]] |
+| Legendary | [[spell:Decayed Source]], [[spell:Final Save]], [[spell:Binding Chest]], [[spell:Jaguar's Aegis]] |
+| Epic | [[spell:Epic Bracer]], [[spell:Fresh Twig]], [[spell:Puck Stack]], [[spell:Fiddle's Price]], [[spell:Tuck's Last Shot]], [[spell:Inventor's Insight]], [[spell:Spiked Bludgeon]] |
+| Rare | [[spell:Momentum Mallet#Dealer_Spell_13]], [[spell:Captain's Boon#Dealer_Spell_14]], [[spell:Dealer's Pendant]], [[spell:Triggered Demise]], [[spell:Arcane Carver]], [[spell:Genie's Sleight]], [[spell:Beginner's Luck]] |
 
 The official wiki draws Dealer Spell effects only inside the card image. Each spell's page on this site shows that card art with a text transcription of it; if the two ever disagree, trust the card art.
 

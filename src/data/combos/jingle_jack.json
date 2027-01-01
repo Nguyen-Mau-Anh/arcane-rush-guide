@@ -1,7 +1,7 @@
 {
  "dealer": "jingle_jack",
  "faction": "Neutral",
- "asOfSeason": 9,
+ "asOfSeason": 10,
  "summary": "Jingle Jack is in every run and wins as the glue for whatever 3 factions you draw. He counts factions (Sovereign Shakka, Thrashing Death Metal and Warhorses, Honest Fellow), doubles Death triggers (Double-Trouble Bjorn with Shay Everlight and Death Metal Pays) and prints economy (Unity Unleashed, Progressive Hoarder, Doggo/Warhorse sell loops). He has no heroes or relics of his own; his hero and relic combos come from the faction dealers you draw.",
  "triggers": [
   {
@@ -150,7 +150,7 @@
     "Naughty Spanker",
     "The Elementalist"
    ],
-   "notes": "Kickstart = start of combat. Attack order is slot 1 to 6 (community); that Kickstarts resolve in the same order is assumed, not confirmed. Vengeful Shakka's Death re-triggers an ally's Kickstart in combat; Mining Keepsake (Dec, via Tuck) repeats the first Kickstart."
+   "notes": "Kickstart = start of combat. Attacks and Kickstarts both resolve in slot order 1 to 6 (official beginner guide). Vengeful Shakka's Death re-triggers an ally's Kickstart in combat; Mining Keepsake (via Tuck, last offered December 2026) repeats the first Kickstart."
   },
   {
    "trigger": "End Turn",
@@ -213,7 +213,7 @@
     "Snowcap Pine",
     "Midnight Snack"
    ],
-   "notes": "Summons need a free slot; a summoned unit takes over a dead unit's place in attack order. Snowcap Pine (Mimi, Dec): next combat summon gets a unit of the same faction and Tier; Midnight Snack (Mortimer, Dec): Avenge(6) re-summons a copy. Dealer spells in this row (Jingle-Go-Round) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
+   "notes": "Summons need a free slot; a summoned unit takes over a dead unit's place in attack order. Snowcap Pine (Mimi, last Dec 2026): next combat summon gets a unit of the same faction and Tier; Midnight Snack (Mortimer, last Dec 2026): Avenge(6) re-summons a copy. Dealer spells in this row (Jingle-Go-Round) are drawn only in Clan War prep runs and Gauntlet, not in standard runs."
   },
   {
    "trigger": "Shop Upgrade",
@@ -469,7 +469,7 @@
     "Opponents that end the fight before your units die",
     "The \"(5 left!)\" counter: Bjorn only doubles 5 triggers"
    ],
-   "notes": "Hand cap 6: the cards from Death Metal Pays and Graveshift go to your hand, so start combat with free hand space. Booker Bjorn is the budget version but doubles only \"the ally in front of me\"."
+   "notes": "Hand cap 6: the cards from Death Metal Pays and Graveshift go to your hand, so start combat with free hand space. Booker Bjorn is the budget version: 6 uses, but it doubles only \"the ally in front of me\". Golden Booker covers the whole front row with 12 uses."
   },
   {
    "id": "vengeful-rekick",
@@ -811,7 +811,7 @@
     }
    ],
    "howItWorks": [
-    "Booker Bjorn: \"Ongoing: The ally in front of me triggers its Death abilities twice in combat. (5 left!)\"",
+    "Booker Bjorn: \"Ongoing: The ally in front of me triggers its Death abilities twice in combat (6 left!).\"",
     "Put Shay Everlight in front of it: \"Death: Give allies a random keyword\" fires twice, so 2 keywords per ally."
    ],
    "timing": {
@@ -820,7 +820,7 @@
     "stage": "Group Stage and Final Stage"
    },
    "positioning": "Same column: Shay Everlight in slot 1/2/3, Booker directly behind in slot 4/5/6 (\"in front of me\"; front slot shields back slot per community rule).",
-   "payoff": "Same result as Double-Trouble Bjorn for Shay alone. Golden Booker: \"Allies in the front row trigger their Death abilities twice\".",
+   "payoff": "Same result as Double-Trouble Bjorn for Shay alone. Golden Booker: \"Allies in the front row trigger their Death abilities twice in combat (12 left!)\", so Shay, Death Metal Pays and a third Death unit in front are all doubled.",
    "counters": [
     "When Shay dies the column opens and Booker (4 HP) is exposed"
    ],
@@ -964,7 +964,7 @@
     "Destroy effects",
     "Losing the fight before allies die"
    ],
-   "notes": "Drakeheart (Gulfang relic, Dec rotation): \"When you have 1 unit left in combat, double its stats.\""
+   "notes": "Drakeheart (Gulfang relic, last offered December 2026): \"When you have 1 unit left in combat, double its stats.\""
   },
   {
    "id": "bloodbound-copy",
@@ -1728,13 +1728,13 @@
     }
    ],
    "howItWorks": [
-    "Voidbound Blade (Mortimer T4; the Dec rotation offers the Epic level, Relic_S8_5_lvl5): \"Kickstart: Trigger the Death ability of a random ally.\"",
+    "Voidbound Blade (Mortimer T4, Epic level, Relic_S8_5_lvl5): \"Kickstart: Trigger the Death ability of a random ally.\"",
     "Keep only coin Death units on board: Death Metal Pays (\"Death: Get a Warhorse that sells for 4 coins\") or Progressive Hoarder (\"Death: Improve my Sell ability by 1 Coin\").",
     "Kickstart is in combat, so Double-Trouble Bjorn doubles it: 2 Warhorses worth 8 Coins, or +2 Coins on Hoarder's sell value, before anyone dies."
    ],
    "timing": {
     "shopTier": 4,
-    "turn": "pick at the Tier 4 upgrade (Dec rotation, Mortimer)",
+    "turn": "pick at the Tier 4 upgrade (Mortimer, in months it is offered)",
     "stage": "Group Stage and Final Stage"
    },
    "positioning": "Not position-dependent; limit which allies have Death abilities to steer the random pick.",
@@ -1743,7 +1743,7 @@
     "Random target if many Death units",
     "Mortimer not drawn"
    ],
-   "notes": "Rotation: relics rotate monthly; Voidbound Blade is offered by Mortimer in Relic_Seasonal_Dec at its Epic level 5, Relic_S8_5_lvl5 (\"Kickstart: Trigger the Death ability of a random ally.\", no use limit). Rated A, not S: it needs Mortimer drawn, a Tier 5 Death Metal Pays, and the target is random. Bjorn's \"(5 left!)\" counter is shared with real deaths."
+   "notes": "Rotation: not in January 2027 (last December 2026). The relic has no use limit. Rated A, not S: it needs Mortimer drawn, a Tier 5 Death Metal Pays, and the target is random. Bjorn's \"(5 left!)\" counter is shared with real deaths."
   },
   {
    "id": "relic-spanker-shay",
@@ -1772,12 +1772,12 @@
     }
    ],
    "howItWorks": [
-    "Naughty Spanker (Fiddle T5, Dec rotation): \"Kickstart: Destroy your front left unit and summon a copy of it when you have space.\"",
+    "Naughty Spanker (Fiddle T5, Kickstart version): \"Kickstart: Destroy your front left unit and summon a copy of it when you have space.\"",
     "Put Shay Everlight front-left: its Death fires at Kickstart (allies gain a random keyword, x2 with Bjorn) and the copy returns with Taunt, ready to die again later."
    ],
    "timing": {
     "shopTier": 5,
-    "turn": "Tier 5 upgrade (Dec rotation, Fiddle)",
+    "turn": "Tier 5 upgrade (Fiddle, in months it is offered)",
     "stage": "Group Stage and Final Stage"
    },
    "positioning": "Shay Everlight in slot 1 (front-left).",
@@ -1785,7 +1785,7 @@
    "counters": [
     "Board full = no copy"
    ],
-   "notes": "Rotation: Relic_Seasonal_Dec. Death Metal Pays front-left is the coin version (Warhorse that sells for 4)."
+   "notes": "Rotation: not in January 2027 (last December 2026). January's Naughty Spanker is a different relic (one random Golden Death unit at Start Turn). Death Metal Pays front-left is the coin version (Warhorse that sells for 4)."
   },
   {
    "id": "relic-urn-stampede",
@@ -1818,7 +1818,7 @@
     }
    ],
    "howItWorks": [
-    "Imperial Urn (Xochi T3, Dec rotation): \"When you sacrifice or sell a unit, give other units +2/+2.\"",
+    "Imperial Urn (Xochi T3, January rotation): \"When you sacrifice or sell a unit, give other units +2/+2.\"",
     "Each Doggo, Warhorse or Trader you sell is +2/+2 to every other unit. Thrashing alone generates 4 sales per cycle."
    ],
    "timing": {
@@ -1831,7 +1831,7 @@
    "counters": [
     "Xochi not drawn"
    ],
-   "notes": "Rotation: Relic_Seasonal_Dec. Fortune Blade (Xochi T5): \"The first 2 times you sacrifice or sell a unit each turn, get a Coin.\""
+   "notes": "Rotation: Relic_Seasonal_Jan (also December). Fortune Blade (Xochi T5, last offered December 2026): \"The first 2 times you sacrifice or sell a unit each turn, get a Coin.\""
   },
   {
    "id": "relic-spork-dig",
@@ -1865,7 +1865,7 @@
     }
    ],
    "howItWorks": [
-    "Makeshift Spork (Fiddle T2, Dec rotation): \"Your first Refresh each turn only contain units with Death abilities.\"",
+    "Makeshift Spork (Fiddle T2, Death-refresh version): \"Your first Refresh each turn only contain units with Death abilities.\"",
     "Jack's Death pool covers every Tier: Loving/K-9 Dogsitter, Loaded/Shrewd Coinflipper, Bulk Trader/Progressive Hoarder, Graveshift Lora Craft, the Jokes, Bjorn, Vengeful Shakka, Shay Everlight, Heavy Death Metal/Death Metal Pays. The refresh finds triples of them."
    ],
    "timing": {
@@ -1878,7 +1878,7 @@
    "counters": [
     "Double-Trouble Bjorn itself is Ongoing, not Death, so Spork doesn't find it"
    ],
-   "notes": "Rotation: Relic_Seasonal_Dec."
+   "notes": "Rotation: not in January 2027 (last December 2026). January's Makeshift Spork (Relic_SK_4_8) is a different relic that makes upgrades cheaper."
   },
   {
    "id": "relic-rum-neutrals",
@@ -1907,7 +1907,7 @@
     }
    ],
    "howItWorks": [
-    "Prohibited Rum (Tuck T4, Dec rotation): \"Get 2 Baewatch Treasures for each Neutral you sell this turn. (4 left this turn!)\"",
+    "Prohibited Rum (Tuck T4): \"Get 2 Baewatch Treasures for each Neutral you sell this turn. (4 left this turn!)\"",
     "Two Neutral sales per turn (Doggos, Warhorses) max it out: 4 Baewatch Treasures."
    ],
    "timing": {
@@ -1920,7 +1920,7 @@
    "counters": [
     "No Baewatch Pirates on board = dead relic"
    ],
-   "notes": "Rotation: Relic_Seasonal_Dec; only for Tuck runs that field Baewatch Pirates."
+   "notes": "Rotation: not in January 2027 (last December 2026). Only for Tuck runs that field Baewatch Pirates."
   },
   {
    "id": "relic-medal-fellow",
@@ -1943,7 +1943,7 @@
     }
    ],
    "howItWorks": [
-    "Headhunter's Medal (Tuck T3, Dec rotation): \"When you upgrade the Shop, gain 3 Coins.\"",
+    "Headhunter's Medal (Tuck T3): \"When you upgrade the Shop, gain 3 Coins.\"",
     "Trustworthy Fellow: \"Ongoing: Gain +2/+2 and give an ally a random keyword each time you upgrade the Shop.\" Upgrades now pay you and grow the Fellow."
    ],
    "timing": {
@@ -1956,7 +1956,7 @@
    "counters": [
     "Only 2 upgrades left after you pick it"
    ],
-   "notes": "Dec rotation offers Headhunter's Medal at level 5 (text above). Greedy Fellow is the same slot (pick one). The two cards do not interact; they just both profit from the same upgrade turns."
+   "notes": "Rotation: not in January 2027 (last December 2026). Offered at level 5 (text above). Greedy Fellow is the same slot (pick one). The two cards do not interact; they just both profit from the same upgrade turns."
   },
   {
    "id": "relic-keepsake-getova",
@@ -1985,7 +1985,7 @@
     }
    ],
    "howItWorks": [
-    "Mining Keepsake (Tier 5, offered by Tuck in Relic_Seasonal_Dec): \"After you trigger Kickstart (8) times, gain: The first time you trigger Kickstart in combat it triggers again.\"",
+    "Mining Keepsake (Tier 5, offered by Tuck in December 2026): \"After you trigger Kickstart (8) times, gain: The first time you trigger Kickstart in combat it triggers again.\"",
     "Jack's Kickstart bodies (Honest Fellow, Getova, Shay, Dogsitter) reach 8 triggers in 2-3 fights. Then put Getova the Mighty in slot 1 so it is the first Kickstart and fires twice."
    ],
    "timing": {
@@ -1993,12 +1993,12 @@
     "turn": "Tier 5 upgrade",
     "stage": "Group Stage and Final Stage"
    },
-   "positioning": "Getova the Mighty in slot 1. Attack order is slot 1 to 6 (community rule); that Kickstarts also resolve in slot order is an assumption, not confirmed.",
+   "positioning": "Getova the Mighty in slot 1. Attacks and Kickstarts both go in slot order 1 to 6 (official).",
    "payoff": "A second \"Allies gain my DMG\" pulse every combat.",
    "counters": [
     "Charge-up of 8 Kickstarts first"
    ],
-   "notes": "Data lists Mining Keepsake as a Barmund relic but the Dec rotation offers it through Tuck, at level 7 (the text quoted above; lower levels have a use counter instead of the 8-Kickstart charge-up)."
+   "notes": "Rotation: not in January 2027 (last December 2026). Data lists Mining Keepsake as a Barmund relic but December 2026 offered it through Tuck, at level 7 (the text quoted above; lower levels have a use counter instead of the 8-Kickstart charge-up)."
   },
   {
    "id": "relic-training-cap",
@@ -2034,7 +2034,7 @@
    "counters": [
     "One use only"
    ],
-   "notes": "Rotation: Relic_Seasonal_Dec."
+   "notes": "Rotation: not in January 2027 (last December 2026)."
   },
   {
    "id": "relic-dumbbell-warden",
@@ -2075,7 +2075,125 @@
    "counters": [
     "Cleave/Overwhelm strip several Barriers at once"
    ],
-   "notes": "Rotation: Relic_Seasonal_Dec."
+   "notes": "Rotation: not in January 2027 (last December 2026)."
+  },
+  {
+   "id": "relic-soul-gem-deaths",
+   "name": "Relic: Soul Gem Encore",
+   "category": "cross-faction",
+   "rating": "B",
+   "partners": [
+    "mortimer"
+   ],
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Soul Gem",
+     "id": "Relic_SK_16_6"
+    },
+    {
+     "type": "unit",
+     "name": "Death Metal Pays"
+    },
+    {
+     "type": "unit",
+     "name": "Shay Everlight"
+    }
+   ],
+   "howItWorks": [
+    "Soul Gem (Mortimer T4, January version): \"Start Turn: Get a plain copy of the last ally that died last combat. (2 uses left!)\"",
+    "Any ally counts, so keep your best Death unit as the last to fall: a copy of Death Metal Pays or Shay Everlight is a step toward its golden."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "pick at the Tier 4 upgrade (Mortimer); pays the next 2 turns",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "The unit you want copied should die last: back row, no Taunt.",
+   "payoff": "2 free plain copies, up to Tier 5 units while you are on Tier 4-5.",
+   "counters": [
+    "You only control the last death roughly",
+    "Mortimer not drawn"
+   ],
+   "notes": "Rotation: Relic_Seasonal_Jan. The older Soul Gem (Relic_S8_6) copies only Undead."
+  },
+  {
+   "id": "relic-vuvuzela-everlight",
+   "name": "Relic: Vuvuzela Second Act",
+   "category": "cross-faction",
+   "rating": "B",
+   "partners": [
+    "fiddle"
+   ],
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Tricksta Vuvuzela"
+    },
+    {
+     "type": "unit",
+     "name": "Shay Everlight"
+    },
+    {
+     "type": "unit",
+     "name": "Double-Trouble Bjorn"
+    }
+   ],
+   "howItWorks": [
+    "Tricksta Vuvuzela (Fiddle T4, January rotation): \"Kickstart: Give an ally Revive.\"",
+    "On Shay Everlight, Revive means two deaths: \"Death: Give allies a random keyword\" fires twice, or four times with Bjorn."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "pick at the Tier 4 upgrade (Fiddle); best at Tier 5",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Shay in front (Taunt). Bjorn in the back row.",
+   "payoff": "One extra Death trigger per combat on the ally it picks.",
+   "counters": [
+    "The ally is not chosen by you",
+    "Fiddle not drawn"
+   ],
+   "notes": "Rotation: Relic_Seasonal_Jan."
+  },
+  {
+   "id": "relic-lazer-pistol-doggo",
+   "name": "Relic: Lazer Pistol Doggo Swap",
+   "category": "cross-faction",
+   "rating": "B",
+   "partners": [
+    "mimi"
+   ],
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Lazer Pistol"
+    },
+    {
+     "type": "unit",
+     "name": "Ruh-Roh Dogsitter"
+    },
+    {
+     "type": "unit",
+     "name": "Triggered Doggo"
+    }
+   ],
+   "howItWorks": [
+    "Lazer Pistol (Mimi T4, January rotation): \"When you sell a unit, give the next unit you play 2 random keywords. (3 uses left!)\"",
+    "Ruh-Roh Dogsitter gives a Triggered Doggo that sells for 2 Coins: sell the Doggo, then play your real unit."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "pick at the Tier 4 upgrade (Mimi)",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Recruit-Phase only.",
+   "payoff": "Up to 3 units with 2 random keywords each, paid for with tokens.",
+   "counters": [
+    "Random keywords",
+    "Playing another token next wastes the use"
+   ],
+   "notes": "Rotation: Relic_Seasonal_Jan."
   },
   {
    "id": "spell-jingle-dogsitter",
@@ -2113,7 +2231,7 @@
    "counters": [
     "Cleave or a single hit kills the 1 HP Doggo"
    ],
-   "notes": "Dealer Spells are used in Clan War and Gauntlet (official) and rotate weekly; this is the Spell_Seasonal_Dec_w1 pool (1-11 Dec 2026). K-9 Dogsitter, Plagiarized Joke and Not-Yet-Adventurous Couple's capture also summon."
+   "notes": "Dealer Spells are used in Clan War and Gauntlet (official) and rotate weekly; not in the January 2027 week-1 pool (last offered December 2026). K-9 Dogsitter, Plagiarized Joke and Not-Yet-Adventurous Couple's capture also summon."
   },
   {
    "id": "spell-frost-purse-loop",
@@ -2156,7 +2274,7 @@
    "counters": [
     "Casting it before your sales (counter starts at 0)"
    ],
-   "notes": "Dealer Spells are used in Clan War and Gauntlet (official) and rotate weekly; this is the Spell_Seasonal_Dec_w1 pool (1-11 Dec 2026)."
+   "notes": "Dealer Spells are used in Clan War and Gauntlet (official) and rotate weekly; not in the January 2027 week-1 pool (last offered December 2026)."
   },
   {
    "id": "spell-trinket-noble",
@@ -2189,7 +2307,7 @@
    "counters": [
     "Random target"
    ],
-   "notes": "Dealer Spells are used in Clan War and Gauntlet (official) and rotate weekly; this is the Spell_Seasonal_Dec_w1 pool (1-11 Dec 2026). Also replays Death Metal (Warhorse), Misadventurous Couple (allies +3/+3) or Ruh-Roh Dogsitter."
+   "notes": "Dealer Spells are used in Clan War and Gauntlet (official) and rotate weekly; not in the January 2027 week-1 pool (last offered December 2026). Also replays Death Metal (Warhorse), Misadventurous Couple (allies +3/+3) or Ruh-Roh Dogsitter."
   },
   {
    "id": "spell-demise-pays",
@@ -2227,7 +2345,7 @@
    "counters": [
     "Bjorn's doubling is \"in combat\" only, so a shop-phase cast fires once"
    ],
-   "notes": "Dealer Spells are used in Clan War and Gauntlet (official) and rotate weekly; this is the Spell_Seasonal_Dec_w1 pool (1-11 Dec 2026). On Shay Everlight it gives allies a random keyword outside combat."
+   "notes": "Dealer Spells are used in Clan War and Gauntlet (official) and rotate weekly; in the January 2027 week-1 pool. On Shay Everlight it gives allies a random keyword outside combat."
   },
   {
    "id": "spell-helmet-unity",
@@ -2266,7 +2384,7 @@
    "counters": [
     "Too greedy if your board is losing hearts"
    ],
-   "notes": "Dealer Spells are used in Clan War and Gauntlet (official) and rotate weekly; this is the Spell_Seasonal_Dec_w1 pool (1-11 Dec 2026)."
+   "notes": "Dealer Spells are used in Clan War and Gauntlet (official) and rotate weekly; not in the January 2027 week-1 pool (last offered December 2026)."
   },
   {
    "id": "spell-heart-insurance",
@@ -2304,7 +2422,7 @@
    "counters": [
     "Group Stage losses cost points, not hearts, so the spells only matter in the Final Stage"
    ],
-   "notes": "Dealer Spells are used in Clan War and Gauntlet (official) and rotate weekly; this is the Spell_Seasonal_Dec_w1 pool (1-11 Dec 2026)."
+   "notes": "Dealer Spells are used in Clan War and Gauntlet (official) and rotate weekly; Tuck's Last Shot: January 2027 week-1 pool; Anvil of Fates: last offered December 2026."
   },
   {
    "id": "spell-shieldbasher-wall",
@@ -2342,7 +2460,7 @@
    "counters": [
     "First Strike does nothing while defending"
    ],
-   "notes": "Dealer Spells are used in Clan War and Gauntlet (official) and rotate weekly; this is the Spell_Seasonal_Dec_w1 pool (1-11 Dec 2026)."
+   "notes": "Dealer Spells are used in Clan War and Gauntlet (official) and rotate weekly; not in the January 2027 week-1 pool (last offered December 2026)."
   },
   {
    "id": "spell-chieftain-squire",
@@ -2375,7 +2493,7 @@
    "counters": [
     "Only the current shop"
    ],
-   "notes": "Dealer Spells are used in Clan War and Gauntlet (official) and rotate weekly; this is the Spell_Seasonal_Dec_w1 pool (1-11 Dec 2026). Needs the Common Squire equipped in the Squire slot."
+   "notes": "Dealer Spells are used in Clan War and Gauntlet (official) and rotate weekly; not in the January 2027 week-1 pool (last offered December 2026). Needs the Common Squire equipped in the Squire slot."
   },
   {
    "id": "eco-unity-bank",
@@ -3110,7 +3228,7 @@
    "counters": [
     "Hand full (6 cards): the returned card is destroyed"
    ],
-   "notes": "Dealer Spells are used in Clan War and Gauntlet (official) and rotate weekly; Rebounding Trinket is in the Spell_Seasonal_Dec_w1 pool (1-11 Dec 2026)."
+   "notes": "Dealer Spells are used in Clan War and Gauntlet (official) and rotate weekly; not in the January 2027 week-1 pool (last offered December 2026)."
   },
   {
    "id": "spell-heartstone-revive",
@@ -3154,7 +3272,7 @@
     "Random target",
     "Charging Unity gives Revive to a chosen neighbour reliably"
    ],
-   "notes": "Dealer Spells are used in Clan War and Gauntlet (official) and rotate weekly; Cursed Heartstone is in the Spell_Seasonal_Dec_w1 pool (1-11 Dec 2026). Whether the Revive lasts past one combat is not stated."
+   "notes": "Dealer Spells are used in Clan War and Gauntlet (official) and rotate weekly; not in the January 2027 week-1 pool (last offered December 2026). Whether the Revive lasts past one combat is not stated."
   },
   {
    "id": "spell-staff-purse",
@@ -3188,11 +3306,11 @@
     "stage": "Group Stage and Final Stage"
    },
    "positioning": "Not board-dependent; the stats go to a random ally.",
-   "payoff": "+2 Coins on Frost Purse (vs +1 for selling it) plus the token's stats on a random ally. With Imperial Urn (Xochi, Dec) the sacrifice also gives other units +2/+2.",
+   "payoff": "+2 Coins on Frost Purse (vs +1 for selling it) plus the token's stats on a random ally. With Imperial Urn (Xochi, January) the sacrifice also gives other units +2/+2.",
    "counters": [
     "Needs both spells in the same turn"
    ],
-   "notes": "Dealer Spells are used in Clan War and Gauntlet (official) and rotate weekly; both are in the Spell_Seasonal_Dec_w1 pool (1-11 Dec 2026). A sacrifice is not a sale, so Sell payoffs (Soldout Recruit) do not fire."
+   "notes": "Dealer Spells are used in Clan War and Gauntlet (official) and rotate weekly; not in the January 2027 week-1 pool (last offered December 2026). A sacrifice is not a sale, so Sell payoffs (Soldout Recruit) do not fire."
   },
   {
    "id": "vengeful-warden",
@@ -3220,7 +3338,7 @@
     "turn": "turns 9+",
     "stage": "Group Stage and Final Stage"
    },
-   "positioning": "Shakka in a lower slot than the Warden (assumes Kickstarts resolve in slot order, not confirmed). Warden (9/2) in the back row of a covered column.",
+   "positioning": "Shakka in a lower slot than the Warden (Kickstarts go off in slot order 1 to 6, official). Warden (9/2) in the back row of a covered column.",
    "payoff": "Enemy loses all Taunt; your Shakka and every Taunt ally start with Barrier.",
    "counters": [
     "Taunt-less enemies",
@@ -3260,7 +3378,7 @@
     "Trojan never dies (units stay captured)",
     "Whether captured units return to your board after combat is not stated"
    ],
-   "notes": "Speculative: test before relying on it. Jingle-Go-Round is an optional dealer spell (Clan War prep runs / Gauntlet only) that rotates weekly (Spell_Seasonal_Dec_w1)."
+   "notes": "Speculative: test before relying on it. Jingle-Go-Round is an optional dealer spell (Clan War prep runs / Gauntlet only) that rotates weekly (last offered December 2026)."
   },
   {
    "id": "golden-first-sight",
@@ -3314,7 +3432,7 @@
    "Grumpy Noble removes Tier 1 units from your first (8) refreshes per turn.",
    "Gilded Gifter sales refresh for free and steal a unit.",
    "Gilded Backyard-Breeder: every 5 refreshes finds a Golden Triggered Doggo (Discover on play).",
-   "In Clan War prep runs / Gauntlet only (dealer spells are not drawn in standard runs), the Dec week-1 coin spells Unyielding Helmet ('Start Turn: Gain Coins equal to your Shop Tier'), Frost Purse (+1 Coin per unit sold, +2 per unit sacrificed, up to 12) and Hodler's Fallacy ('Get (1) Coin. This increases each turn, up to a max of 5') add income."
+   "In Clan War prep runs / Gauntlet only (dealer spells are not drawn in standard runs), the coin spells last offered in December 2026 (not in the January week-1 pool), Unyielding Helmet ('Start Turn: Gain Coins equal to your Shop Tier'), Frost Purse (+1 Coin per unit sold, +2 per unit sacrificed, up to 12) and Hodler's Fallacy ('Get (1) Coin. This increases each turn, up to a max of 5') add income."
   ],
   "upgradeTiming": "Upgrade on curve to Tier 4 for Unity Unleashed (around turn 6-7), then save for Tier 5 (Bjorn, Shakka, Shay, Death Metal). Trustworthy/Greedy Fellow grow on each upgrade; Shrewd Coinflipper only cuts the upgrade cost if it dies with no ally left."
  },
@@ -3501,7 +3619,7 @@
   {
    "name": "Death Doubler",
    "opener": "Loving Dogsitter, Shrewd Coinflipper, Progressive Hoarder (front, dies every fight).",
-   "midgame": "Graveshift Lora Craft, Plagiarized Joke, Charging Unity; with Mortimer drawn take Voidbound Blade at Tier 4 and Viktor Soul.",
+   "midgame": "Graveshift Lora Craft, Plagiarized Joke, Charging Unity; with Mortimer drawn take Soul Gem at Tier 4 (a plain copy of the last ally that died, twice) and Viktor Soul.",
    "endgame": "Double-Trouble Bjorn (Reversing Squire it to 9/17) with Shay Everlight, Death Metal Pays and Vengeful Shakka.",
    "keyPieces": [
     "Double-Trouble Bjorn",

@@ -1,8 +1,8 @@
 {
  "dealer": "fiddle",
  "faction": "Goblin",
- "asOfSeason": 9,
- "summary": "Fiddle's Goblins win by making the enemy's own attacks pay for them: Taunt and Revive Traps stretch every fight, each enemy swing fires every living Heckle unit (Delirious Duo, Rampant-Ref Dodo, Hecklers, Stragglers) for PERMANENT stats, and Overhead/Crash-Course Outriders cash the Heckle count or the Goblin death count in at End Turn. The four combo axes are Heckle scaling, the Apex Dodo Reviving Trap wall, the Requiem/Death relay (Holy Diver, Groupie Sapper, Fumigator got Rhythm!, Naughty Spanker) and Poison stat-theft (Frothing Guzzler into Glowcap Cherisher/Reverie).",
+ "asOfSeason": 10,
+ "summary": "Fiddle's Goblins win by making the enemy's own attacks pay for them: Taunt and Revive Traps stretch every fight, each enemy swing fires every living Heckle unit (Delirious Duo, Rampant-Ref Dodo, Hecklers, Stragglers) for PERMANENT stats, and Overhead/Crash-Course Outriders cash the Heckle count or the Goblin death count in at End Turn. The four combo axes are Heckle scaling, the Apex Dodo Reviving Trap wall, the Requiem/Death relay (Holy Diver, Groupie Sapper, Fumigator got Rhythm!) and Poison stat-theft (Frothing Guzzler into Glowcap Cherisher/Reverie).",
  "triggers": [
   {
    "trigger": "Heckle",
@@ -59,7 +59,7 @@
     "Clean-Sheet Fumigator",
     "Turf-Tampering Rigger"
    ],
-   "notes": "Heckle(X) = 'Before an enemy attacks X times, do something.' Every living Heckle unit fires per enemy attack (Megashroom Mayhem's 'the attacking enemy' and Clean-Sheet Fumigator's 'force the attack to target me' show it is ANY enemy attack, not only attacks on that unit). Enablers either make the enemy attack more (Taunt/Revive bodies that stretch the fight, Booby Trap's forced attack; Gobbo's No.1 Fan is off-rotation in Dec) or trigger Heckles directly (Absolute Stinker 'Attack and Death: Trigger a Heckle ability', Flagrant/Rampant-Ref Dodo). Ritualist Riona only enables Heckle through Absolute Stinker (an extra Kickstart attack + Cursed death). Oaken Edge was removed: Multistrike on your unit gives no enemy attacks (it only helps via Absolute Stinker, see spell-oaken-stinker)."
+   "notes": "Heckle(X) = 'Before an enemy attacks X times, do something.' Every living Heckle unit fires per enemy attack (Megashroom Mayhem's 'the attacking enemy' and Clean-Sheet Fumigator's 'force the attack to target me' show it is ANY enemy attack, not only attacks on that unit). Enablers either make the enemy attack more (Taunt/Revive bodies that stretch the fight, Booby Trap's forced attack; Gobbo's No.1 Fan is off-rotation in January) or trigger Heckles directly (Absolute Stinker 'Attack and Death: Trigger a Heckle ability', Flagrant/Rampant-Ref Dodo). Ritualist Riona only enables Heckle through Absolute Stinker (an extra Kickstart attack + Cursed death). Oaken Edge was removed: Multistrike on your unit gives no enemy attacks (it only helps via Absolute Stinker, see spell-oaken-stinker)."
   },
   {
    "trigger": "Kickstart",
@@ -88,7 +88,7 @@
     "Borka Whitefang",
     "Naughty Spanker"
    ],
-   "notes": "Kickstarts resolve in slot order 1->6 (official rules: 'Attack order; Kickstart trigger order; End Turn trigger order'). Put Apex Dodo in an earlier slot than the Kickstart summoners. Enablers GIVE or re-fire Kickstarts: Vengeful Shakka 'Death: In combat trigger an ally's Kickstart ability. (1 left!)', Ritualist Riona and Buffy Spectralis grant a Kickstart until next turn. Naughty Spanker (Dec relic) and Vyper Shroom are Kickstart effects themselves."
+   "notes": "Kickstarts resolve in slot order 1->6 (official rules: 'Attack order; Kickstart trigger order; End Turn trigger order'). Put Apex Dodo in an earlier slot than the Kickstart summoners. Enablers GIVE or re-fire Kickstarts: Vengeful Shakka 'Death: In combat trigger an ally's Kickstart ability. (1 left!)', Ritualist Riona and Buffy Spectralis grant a Kickstart until next turn. The Tricksta Vuvuzela relic (January) is a Kickstart effect itself, as are Vyper Shroom and the Kickstart Naughty Spanker in months they are offered (last December 2026)."
   },
   {
    "trigger": "Death",
@@ -317,7 +317,7 @@
     "Glowcap Cherisher",
     "Rokka"
    ],
-   "notes": "Start Turn is Recruit Phase, so stats gained are permanent. Glowcaps read enemies 'that received Poisoned last combat' - Frothing/Wobbly Guzzler make that the strongest enemy. In Clan War Prep Runs / Gauntlet only, the Unyielding Helmet dealer spell (Dec_w1) is the coin payoff."
+   "notes": "Start Turn is Recruit Phase, so stats gained are permanent. Glowcaps read enemies 'that received Poisoned last combat' - Frothing/Wobbly Guzzler make that the strongest enemy. In Clan War Prep Runs / Gauntlet only, the Unyielding Helmet dealer spell (last offered December 2026) is the coin payoff."
   },
   {
    "trigger": "Ongoing",
@@ -330,7 +330,7 @@
     "Turf-Tampering Rigger",
     "Batter-Bruised Sweeper"
    ],
-   "notes": "Ongoing abilities work only while the unit is on the board: protect these in the back row or with Vyper Shroom (slot 6). Chant-Charged/Bone-Rattling/Gourmand gains are combat-only; Turf-Tampering's counter and Sweeper's +10 DMG are kept."
+   "notes": "Ongoing abilities work only while the unit is on the board: protect these in the back row. Chant-Charged/Bone-Rattling/Gourmand gains are combat-only; Turf-Tampering's counter and Sweeper's +10 DMG are kept."
   },
   {
    "trigger": "Play",
@@ -341,7 +341,7 @@
     "Gummed-Up Haggler",
     "Caged Haggler"
    ],
-   "notes": "Fiddle's only Play cards are the Haggler slot (tempo/economy). In Clan War Prep Runs / Gauntlet only, the Rebounding Trinket dealer spell (Dec_w1) returns a Haggler to hand to replay it."
+   "notes": "Fiddle's only Play cards are the Haggler slot (tempo/economy). In Clan War Prep Runs / Gauntlet only, the Rebounding Trinket dealer spell (last offered December 2026) returns a Haggler to hand to replay it."
   },
   {
    "trigger": "Sell",
@@ -350,7 +350,7 @@
     "Turf-Tampering Rigger",
     "Hedging Straggler"
    ],
-   "notes": "Base sell = 1 Coin. Turf-Tampering Rigger adds up to +4 (golden +8) from ally Heckles; Hedging Straggler converts banked Heckle stats into a transfer. In Clan War Prep Runs / Gauntlet only, the Frost Purse dealer spell (Dec_w1) adds 1 Coin per sell / 2 per sacrifice (Staff of Devotion)."
+   "notes": "Base sell = 1 Coin. Turf-Tampering Rigger adds up to +4 (golden +8) from ally Heckles; Hedging Straggler converts banked Heckle stats into a transfer. In Clan War Prep Runs / Gauntlet only, the Frost Purse dealer spell (last offered December 2026) adds 1 Coin per sell / 2 per sacrifice (Staff of Devotion)."
   },
   {
    "trigger": "Refresh / Golden",
@@ -457,7 +457,7 @@
     "turn": "Heckle units from turn 2-4 (Tier 1-3); Duo at Tier 4; Dodo/Outrider turns 8+",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Front: Taunt bodies (Euphoric Sapper slot 1, Grooming Shroomer slot 2, Nasty Heckler slot 3). Back: Rampant-Ref Dodo slot 4, Overhead Outrider slot 5, Delirious Duo slot 6 (Vyper Shroom target). Heckle needs the Heckle unit ALIVE when the enemy swings, so the Duo gets the Barrier+Stealth slot; Overhead Outrider is End Turn (Recruit Phase) and reads 'last combat', so it does not need to survive and can even fill a front slot. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "positioning": "Front: Taunt bodies (Euphoric Sapper slot 1, Grooming Shroomer slot 2, Nasty Heckler slot 3). Back: Rampant-Ref Dodo slot 4, Overhead Outrider slot 5, Delirious Duo slot 6. Heckle needs the Heckle unit ALIVE when the enemy swings, so the Duo gets the back-right slot behind a Taunt (Vyper Shroom adds Barrier+Stealth there in months it is offered); Overhead Outrider is End Turn (Recruit Phase) and reads 'last combat', so it does not need to survive and can even fill a front slot. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
    "payoff": "Per enemy attack (Duo + Straggler + Heckler alive): +6/+3 to every unit, +3/+1 more to allies, +2 DMG to 2 allies, all permanent. First 3 attacks double that and add +8/+4 permanent (Rampant-Ref). Example: 4 Heckle(1) units alive for 5 enemy attacks = 20 triggers + up to 9 Rampant re-triggers = 29 Heckles -> Overhead Outrider +261/+29 to every unit at End Turn.",
    "counters": [
     "Kickstart/ability burst or Flying back-row hitters that kill the Duo/Dodo before the enemy attacks",
@@ -521,7 +521,7 @@
     "turn": "turns 8-11",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Outrider in slot 6 (shielded by slot 3; Vyper Shroom gives it Barrier and Stealth). Spring-Loaded Trickster in the front row so its Booby Trap lands in a free slot at Kickstart; leave one slot empty for it. Absolute Stinker in slot 1 so it attacks first. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "positioning": "Outrider in slot 6 (shielded by slot 3). Spring-Loaded Trickster in the front row so its Booby Trap lands in a free slot at Kickstart; leave one slot empty for it. Absolute Stinker in slot 1 so it attacks first. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
    "payoff": "+7/+1 to every unit per Heckle (combat-long). 4 Heckle units x 1 Booby Trap forced attack = +28/+4 before the first normal attack; Rampant-Ref's 3 cascades with 3 other Heckle units add 9 more triggers = +63/+9.",
    "counters": [
     "Killing the Outrider (it only works while on board)",
@@ -1308,7 +1308,7 @@
    "counters": [
     "'Random ally' can hit a Trap-summoner you will replace - sell when only carries are on board"
    ],
-   "notes": "In Clan War Prep Runs / Gauntlet only, the Staff of Devotion dealer spell (Dec_w1) is the alternative cash-out: Sacrifice the Straggler instead of selling it ('give its stats to a random ally' too), and the Frost Purse dealer spell pays 2 Coins per sacrifice instead of 1 per sell."
+   "notes": "In Clan War Prep Runs / Gauntlet only, the Staff of Devotion dealer spell (last offered December 2026) is the alternative cash-out: Sacrifice the Straggler instead of selling it ('give its stats to a random ally' too), and the Frost Purse dealer spell pays 2 Coins per sacrifice instead of 1 per sell."
   },
   {
    "id": "punting-flinger",
@@ -1483,7 +1483,7 @@
    "counters": [
     "Taunt-less boards are fine; counter is enemy Barrier soaking the Kickstart attack"
    ],
-   "notes": "Combine with Training Cap: Riona's target dies first, so it becomes the 'first ally that died' to copy."
+   "notes": "Combine with Training Cap (relic, last Dec 2026): Riona's target dies first, so it becomes the 'first ally that died' to copy."
   },
   {
    "id": "hero-jordani-wall",
@@ -1760,7 +1760,7 @@
     }
    ],
    "howItWorks": [
-    "Naughty Spanker (Dec, T5): 'Kickstart: Destroy your front left unit and summon a copy of it when you have space.'",
+    "Naughty Spanker (T5, Kickstart version): 'Kickstart: Destroy your front left unit and summon a copy of it when you have space.'",
     "Golden Prize-Winning Shroomer in slot 1: 'Death: Summon a Toxic Trap, then give it Revive, Taunt and half my DMG.' Then the copy (golden, because a 'copy' keeps golden) comes back with Taunt and the same Death."
    ],
    "timing": {
@@ -1773,7 +1773,7 @@
    "counters": [
     "Full board (copy needs space)"
    ],
-   "notes": "Rotation: Relic_Seasonal_Dec (Relic_SK_4_4). Rated A not S: a 'copy' is the base card (rules: 'Copy: Means it gives a base version of the card and can be golden'), so the returning Shroomer has base 8/4 golden stats and its Toxic Trap gets only half of that. so stats gained during the run are lost - never put a stat-stacked carry in slot 1. The other Naughty Spanker (Sep/Nov) gives a golden Death unit instead."
+   "notes": "Rotation: not in January 2027 (last December 2026). (Relic_SK_4_4.) Rated A not S: a 'copy' is the base card (rules: 'Copy: Means it gives a base version of the card and can be golden'), so the returning Shroomer has base 8/4 golden stats and its Toxic Trap gets only half of that. Stats gained during the run are lost - never put a stat-stacked carry in slot 1. January offers the other Naughty Spanker (Relic_SK_4_10), which gives a golden Death unit instead."
   },
   {
    "id": "relic-spanker-holy-diver",
@@ -1812,7 +1812,7 @@
    "counters": [
     "Same as above"
    ],
-   "notes": "Rotation: Relic_Seasonal_Dec."
+   "notes": "Rotation: not in January 2027 (last December 2026)."
   },
   {
    "id": "relic-vyper-outrider",
@@ -1832,7 +1832,7 @@
     }
    ],
    "howItWorks": [
-    "Vyper Shroom (Dec, T4): 'Kickstart: Give Barrier and Stealth to your back-right unit.'",
+    "Vyper Shroom (T4): 'Kickstart: Give Barrier and Stealth to your back-right unit.'",
     "Slot 6 Chant-Charged Outrider cannot be targeted until it attacks and ignores the first damage - it stays alive to collect +7/+1 per Heckle."
    ],
    "timing": {
@@ -1845,7 +1845,7 @@
    "counters": [
     "Stealth does not stop ability damage, Cleave splash or Overwhelm spill"
    ],
-   "notes": "Rotation: Relic_Seasonal_Dec (Relic_SK_4_3). Also good on Delirious Duo or Halfback Glowcap. Do NOT waste it on End Turn Outriders (Overhead/Crash-Course/Mayday/Foolhardy): they pay out in the Recruit Phase whether or not they survived."
+   "notes": "Rotation: not in January 2027 (last December 2026). Also good on Delirious Duo or Halfback Glowcap. Do NOT waste it on End Turn Outriders (Overhead/Crash-Course/Mayday/Foolhardy): they pay out in the Recruit Phase whether or not they survived."
   },
   {
    "id": "relic-spork-death",
@@ -1871,7 +1871,7 @@
     }
    ],
    "howItWorks": [
-    "Makeshift Spork (Dec, T2): 'Your first Refresh each turn only contain units with Death abilities.'",
+    "Makeshift Spork (T2, Death-refresh version): 'Your first Refresh each turn only contain units with Death abilities.'",
     "Fiddle's Death slots: Stinker, Scavenger, Dangler (Cornered/Surprise), Straggler (Frontman/Holy Diver), Sapper (Manic/Euphoric/Groupie), Shroomer, Dodo, Trickster Joyride, Pranksters, Fumigator, Megashroom, Convoy - one refresh finds goldens for the Death line."
    ],
    "timing": {
@@ -1884,7 +1884,7 @@
    "counters": [
     "Heckle builds don't want it (few Heckle units have Death)"
    ],
-   "notes": "Rotation: Relic_Seasonal_Dec (Relic_SK_4_1). The other Makeshift Spork (Aug/Oct: 'Reduce the cost to upgrade the Shop by 1 for each ally that died last combat') is off-rotation; with Traps it would be a free upgrade most turns."
+   "notes": "Rotation: not in January 2027 (last December 2026). January offers the other Makeshift Spork (Relic_SK_4_8), which makes an upgrade cheaper per dead ally."
   },
   {
    "id": "relic-training-cap-riona",
@@ -1909,7 +1909,7 @@
     }
    ],
    "howItWorks": [
-    "Training Cap (Dec, T3): 'Get a spell: \"At the start of your turn, get a plain copy of the first ally that died last combat.\" (1 use left!)'",
+    "Training Cap (T3): 'Get a spell: \"At the start of your turn, get a plain copy of the first ally that died last combat.\" (1 use left!)'",
     "Riona's Cursed unit dies right after its Kickstart attack - make it the unit you want copied (the 3rd copy for a golden)."
    ],
    "timing": {
@@ -1922,7 +1922,7 @@
    "counters": [
     "A Trap dying first (Kickstart Traps) - the copy could be a Trap"
    ],
-   "notes": "Rotation: Relic_Seasonal_Dec (Relic_SK_4_6). 1 use."
+   "notes": "Rotation: not in January 2027 (last December 2026). 1 use."
   },
   {
    "id": "relic-fan-heckle",
@@ -1955,13 +1955,13 @@
    "counters": [
     "Enemy back row empty"
    ],
-   "notes": "Off-rotation (July/Aug only) - not available in Dec."
+   "notes": "Off-rotation (July/Aug only) - not available in January."
   },
   {
    "id": "relic-vuvuzela-death",
    "name": "Vuvuzela Revive",
    "category": "relic",
-   "rating": "C",
+   "rating": "B",
    "pieces": [
     {
      "type": "relic",
@@ -1988,7 +1988,81 @@
    "counters": [
     "Random target"
    ],
-   "notes": "Off-rotation (Jul/Sep/Nov) - not in Dec."
+   "notes": "Rotation: Relic_Seasonal_Jan (also Jul/Sep/Nov). Rated B because every seat in a Trap or Requiem board has a Death or a Taunt worth repeating; on a Heckle board it still adds another body for the enemy to swing at."
+  },
+  {
+   "id": "relic-spork-upgrade-traps",
+   "name": "Funeral Discount",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Makeshift Spork",
+     "id": "Relic_SK_4_8"
+    },
+    {
+     "type": "unit",
+     "name": "Smug Rigger"
+    },
+    {
+     "type": "unit",
+     "name": "Scheming Scavenger"
+    }
+   ],
+   "howItWorks": [
+    "Makeshift Spork (Jan, T2): 'Get a spell: \"Reduce the cost to upgrade the Shop by 1 for each ally that died last combat. (Died: 0)\"'",
+    "Smug Rigger's Trap has Revive and Scheming Scavenger leaves 2 Tumbler Traps when it dies, so a small board can lose 5 or more allies in one fight.",
+    "Hold the spell until the turn you want to upgrade, and read its '(Died: N)' counter first."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "take at Tier 2; cast on the Tier 3 or Tier 4 upgrade turn",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "Trap makers in front so everything dies. Leave a free slot for summons.",
+   "payoff": "1 Coin off one upgrade per dead ally: 4-6 Coins is our estimate with Traps.",
+   "counters": [
+    "One spell, so one upgrade",
+    "It takes a hand slot while you wait"
+   ],
+   "notes": "Rotation: Relic_Seasonal_Jan. Whether summoned Traps count is not stated; the text says 'each ally that died', so they should."
+  },
+  {
+   "id": "relic-stinky-sock-tier5",
+   "name": "Sock Drawer Dodo",
+   "category": "relic",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Stinky Sock",
+     "id": "Relic_SK_4_2"
+    },
+    {
+     "type": "unit",
+     "name": "Apex Dodo"
+    },
+    {
+     "type": "unit",
+     "name": "Overhead Outrider"
+    }
+   ],
+   "howItWorks": [
+    "Stinky Sock (Jan, T3): 'After (3) turns Discover a Tier 5 Goblin (2 uses left).'",
+    "Your equipped Tier 5 Goblins are the finishers of every plan: a Dodo, an Outrider, a Megashroom. You pick from the Discover, so you can build toward the one you need."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "take at Tier 3 (turns 5-6); first Discover 3 turns later",
+    "stage": "Group Stage / Final Stage"
+   },
+   "positioning": "N/A.",
+   "payoff": "2 chosen Tier 5 Goblins, the first at about the time you could first afford Tier 5, without paying for that upgrade.",
+   "counters": [
+    "Slow: a late Tier 3 upgrade may see only one Discover"
+   ],
+   "notes": "Rotation: Relic_Seasonal_Jan. The other Stinky Sock (Relic_SK_4_9) gives a unit when you sell."
   },
   {
    "id": "spell-demise-holy-diver",
@@ -2008,7 +2082,7 @@
     }
    ],
    "howItWorks": [
-    "Triggered Demise (Dec_w1, Rare): 'Trigger an ally's Death ability.'",
+    "Triggered Demise (January week 1, Rare): 'Trigger an ally's Death ability.'",
     "Cast in the Recruit Phase on Holy Diver: 'Give Goblins everywhere +6 DMG' - Recruit Phase gains are permanent (official)."
    ],
    "timing": {
@@ -2053,7 +2127,7 @@
    "counters": [
     "Full board/hand"
    ],
-   "notes": "Dec_w1 rotation. Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
+   "notes": "In the January 2027 week-1 pool. Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
   },
   {
    "id": "spell-jingle-apex",
@@ -2078,7 +2152,7 @@
     }
    ],
    "howItWorks": [
-    "Jingle-Go-Round (Dec_w1, Legendary): 'The first (1) unit you summon each combat gains DMG equal to your strongest unit.'",
+    "Jingle-Go-Round (last offered December 2026, Legendary): 'The first (1) unit you summon each combat gains DMG equal to your strongest unit.'",
     "Same first summon as Apex Dodo's target: Smug Rigger's Reviving Tumbler Trap gets your strongest unit's DMG + double Dodo DMG."
    ],
    "timing": {
@@ -2111,7 +2185,7 @@
     }
    ],
    "howItWorks": [
-    "Cursed Heartstone (Dec_w1): 'Give Revive to a random ally.'",
+    "Cursed Heartstone (last offered December 2026): 'Give Revive to a random ally.'",
     "Cast when the Shroomer (or another Death unit) is your only/most valuable target: two deaths = two Toxic Traps."
    ],
    "timing": {
@@ -2124,7 +2198,7 @@
    "counters": [
     "Random target on wide boards"
    ],
-   "notes": "Safeguard (Dec_w1: Barrier to random ally) is the Heckle-line version - Barrier on a Heckle scaler. Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
+   "notes": "Safeguard (last offered December 2026: Barrier to random ally) is the Heckle-line version - Barrier on a Heckle scaler. Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
   },
   {
    "id": "spell-oaken-stinker",
@@ -2149,7 +2223,7 @@
     }
    ],
    "howItWorks": [
-    "Oaken Edge (Dec_w1): 'Give Multistrike to a random ally.'",
+    "Oaken Edge (last offered December 2026): 'Give Multistrike to a random ally.'",
     "Multistrike Absolute Stinker attacks twice = 2 'Attack: Trigger a Heckle ability'."
    ],
    "timing": {
@@ -2162,7 +2236,7 @@
    "counters": [
     "Random target"
    ],
-   "notes": "Dec_w1 rotation. Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
+   "notes": "Not in the January 2027 week-1 pool (last offered December 2026). Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
   },
   {
    "id": "spell-staff-transfer",
@@ -2187,7 +2261,7 @@
     }
    ],
    "howItWorks": [
-    "Staff of Devotion (Dec_w1): 'Sacrifice a unit, then give its stats to a random ally.'",
+    "Staff of Devotion (last offered December 2026): 'Sacrifice a unit, then give its stats to a random ally.'",
     "Sacrifice a stat-banked Hedging Straggler or Jeering Heckler; Frost Purse then pays 2 Coins per sacrifice."
    ],
    "timing": {
@@ -2200,7 +2274,7 @@
    "counters": [
     "Random ally"
    ],
-   "notes": "Dec_w1 rotation. Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
+   "notes": "Not in the January 2027 week-1 pool (last offered December 2026). Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
   },
   {
    "id": "eco-convoy-cards",
@@ -2320,7 +2394,7 @@
    ],
    "howItWorks": [
     "Gummed-Up Haggler: 'Play: Give +1/+1 to the next unit you buy. It costs 1 less.'",
-    "Rebounding Trinket (Dec_w1): 'Return an ally to your hand.' - replay it for another discount."
+    "Rebounding Trinket (last offered December 2026): 'Return an ally to your hand.' - replay it for another discount."
    ],
    "timing": {
     "shopTier": 2,
@@ -2357,7 +2431,7 @@
     }
    ],
    "howItWorks": [
-    "Frost Purse (Dec_w1): 'Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.'",
+    "Frost Purse (last offered December 2026): 'Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.'",
     "On a pivot turn sell Turf-Tampering Rigger (+4 extra), Hedging Straggler (stats to an ally), spare Convoy cards, then cast."
    ],
    "timing": {
@@ -2370,7 +2444,7 @@
    "counters": [
     "Spell rotates"
    ],
-   "notes": "Dec_w1 rotation. Yule Express (Dec_w1) fills your hand with Coin Spells for a faction without Brews/Treasures/Focus/Augments - Goblins have none of those (our reading). Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
+   "notes": "Not in the January 2027 week-1 pool (last offered December 2026). Yule Express (last offered December 2026) fills your hand with Coin Spells for a faction without Brews/Treasures/Focus/Augments - Goblins have none of those (our reading). Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
   },
   {
    "id": "golden-rampant-ref",
@@ -2635,7 +2709,7 @@
     "turn": "golden Duo turn 8+ (Tier 4); Overhead Outrider at Tier 5",
     "stage": "Group Stage / Final Stage"
    },
-   "positioning": "Duo in slot 6 behind a Taunt unit in slot 3 (Vyper Shroom target); Overhead Outrider anywhere - it pays at End Turn from 'last combat'. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
+   "positioning": "Duo in slot 6 behind a Taunt unit in slot 3; Overhead Outrider anywhere - it pays at End Turn from 'last combat'. Board = 6 slots: 1-3 front, 4-6 back; slot 1 shields 4, 2 shields 5, 3 shields 6 (column shielding). Attacks, Kickstarts and End Turns resolve in slot order 1->6 (official). Taunt in the back row is still targetable.",
    "payoff": "6 enemy attacks = +72/+36 permanent to every unit per combat.",
    "counters": [
     "Flying / back-row damage"
@@ -2710,7 +2784,7 @@
     }
    ],
    "howItWorks": [
-    "Booker Bjorn: 'Ongoing: The ally in front of me triggers its Death abilities twice in combat. (5 left!)' Golden: 'Allies in the front row trigger their Death abilities twice in combat.'",
+    "Booker Bjorn: 'Ongoing: The ally in front of me triggers its Death abilities twice in combat (6 left!).' Golden: 'Allies in the front row trigger their Death abilities twice in combat (12 left!).'",
     "Slot 1 Prize-Winning Shroomer / slot 4 Booker: 2 Taunt Toxic Traps per death. Or Ruinous Convoy in front: 2 summons and 2 cards."
    ],
    "timing": {
@@ -3000,7 +3074,7 @@
    ],
    "howItWorks": [
     "Count Orin: 'After the first time you buy a unit this turn, your next Refresh costs 0.'",
-    "Makeshift Spork (Dec, T2): 'Your first Refresh each turn only contain units with Death abilities.'",
+    "Makeshift Spork (T2, Death-refresh version): 'Your first Refresh each turn only contain units with Death abilities.'",
     "Buy first, then make the free refresh: it is both your first refresh (Death units only) and costs 0 - a free targeted dig for Shroomer/Scavenger/Holy Diver copies every turn."
    ],
    "timing": {
@@ -3013,7 +3087,7 @@
    "counters": [
     "Heckle builds (few Death units) waste the filtered roll"
    ],
-   "notes": "Hero slot pick for Trap/Requiem lineups. Makeshift Spork version with this text is the Dec rotation one (Relic_Seasonal_Dec)."
+   "notes": "Hero slot pick for Trap/Requiem lineups. The Death-refresh Makeshift Spork (Relic_SK_4_1) is not in the January rotation (last Dec 2026). Without it, Orin still gives a free refresh each turn, just not a filtered one."
   },
   {
    "id": "neutral-bloodbound-diver",
@@ -3055,9 +3129,9 @@
   "summary": "Fiddle's 'max profit' is card advantage and Coins from things that happen anyway: Heckles (Tap-In Scavenger, Turf-Tampering Rigger), Goblin deaths (Ruinous/Wheezing Convoy cards, Zephytos Stormscale) and cheap goldens (Rorik Goldvein + Arcane Alchemist). Every unit costs 3 and sells for 1, a refresh costs 1, so a free card is worth 3 Coins and a +2 Coin turn is two extra refreshes.",
   "loop": [
    "Turn 1 (3 Coins): buy Smug Rigger or Nasty Heckler (Tier 1 engine piece); Turf-Tampering Rigger instead if you plan a Heckle economy start.",
-   "Turns 2-3: upgrade to Tier 2 when the cost falls; take Makeshift Spork (Dec T2) for Death lines. Buy Tap-In Scavenger or a Haggler (Gummed-Up/Desperate Haggler refunds 1 Coin).",
+   "Turns 2-3: upgrade to Tier 2 when the cost falls; take Makeshift Spork (Jan T2): its spell cuts 1 Coin off an upgrade per ally that died last combat. Buy Tap-In Scavenger or a Haggler (Gummed-Up/Desperate Haggler refunds 1 Coin).",
    "Turns 3-5: sell Turf-Tampering Rigger once it shows +4 (5 Coins back), rebuy a fresh copy if the Heckle engine continues; Tap-In Scavenger pays +2 next turn.",
-   "Tier 3 (turns 5-6): Training Cap (Dec T3) for a free copy toward a golden; Prize-Winning Shroomer / Holy Diver / Hedging Straggler.",
+   "Tier 3 (turns 5-6): Stinky Sock (Jan T3) to Discover a Tier 5 Goblin after 3 turns, twice; Prize-Winning Shroomer / Holy Diver / Hedging Straggler.",
    "Tier 4: Ruinous Convoy in slot 1 every fight = a free Death-Goblin card per combat; in Clan War Prep Runs / Gauntlet, the Triggered Demise dealer spell on it in the shop = another.",
    "Tier 4->5 pivot turn: sell the economy units (Turf Rigger, Tap-In, Hedging Straggler for its stats, spare Convoy cards), cast the Frost Purse dealer spell if you drew it (Clan War Prep Runs / Gauntlet only), buy the Tier-5 Dodo/Outrider.",
    "Late: Arcane Alchemist refills Coins on the first golden you play each turn ('1 left this turn!') (Rorik makes them from 2 copies) - play goldens before refreshing."
@@ -3072,13 +3146,13 @@
    "Caged Haggler"
   ],
   "refreshTips": [
-   "Makeshift Spork (Dec T2): your first refresh each turn shows only Death units - in Trap/Requiem builds always make that first 1-Coin refresh.",
+   "In months the Death-refresh Makeshift Spork is offered (last Dec 2026), your first refresh each turn shows only Death units - in Trap/Requiem builds always make that first 1-Coin refresh.",
    "Count Orin: after your first buy each turn, the next refresh is free - buy first, then roll.",
    "Freeze a shop with a second copy of Smug Rigger / Delirious Duo / Rampant-Ref Dodo when running Rorik Goldvein (2 copies = golden).",
-   "Heckle units are scattered across 9 slots; in a Heckle build do not roll for Death-only shops (skip Makeshift Spork, take Training Cap/Vyper Shroom).",
-   "Clan War Prep Runs / Gauntlet only: the Spyglass / Arcane Contract dealer spells (Dec_w1) give a unit of your shop tier / most common faction - effectively a free buy toward goldens."
+   "Heckle units are scattered across 9 slots; in a Heckle build do not roll for Death-only shops.",
+   "Clan War Prep Runs / Gauntlet only: the Spyglass / Arcane Contract dealer spells (last offered December 2026) give a unit of your shop tier / most common faction - effectively a free buy toward goldens."
   ],
-  "upgradeTiming": "Tier 2 by turn 2-3 (Stinker/Scavenger/Haggler + a Dec T2 relic); Tier 3 by turn 5 (Shroomer/Straggler/Sapper are the core bodies of every plan); Tier 4 when you can buy Delirious Duo or Ruinous Convoy the same turn (turn 7); Tier 5 once the Heckle or Trap front is stable (turn 8-9) - the Dodo and Outrider are the finishers. With Rorik Goldvein upgrades cost 1 more: delay each upgrade one turn and spend the Coins on 2-copy goldens instead."
+  "upgradeTiming": "Tier 2 by turn 2-3 (Stinker/Scavenger/Haggler + Makeshift Spork, whose discount is best cast right after a fight with many deaths); Tier 3 by turn 5 (Shroomer/Straggler/Sapper are the core bodies of every plan); Tier 4 when you can buy Delirious Duo or Ruinous Convoy the same turn (turn 7); Tier 5 once the Heckle or Trap front is stable (turn 8-9) - the Dodo and Outrider are the finishers. With Rorik Goldvein upgrades cost 1 more: delay each upgrade one turn and spend the Coins on 2-copy goldens instead."
  },
  "goldenPriorities": [
   {
@@ -3095,7 +3169,7 @@
   },
   {
    "name": "Prize-Winning Shroomer",
-   "why": "'Taunt. Death: Summon a Toxic Trap, then give it Revive, Taunt and half my DMG.' - the Toxic Trap gains Revive; the Naughty Spanker slot-1 target."
+   "why": "'Taunt. Death: Summon a Toxic Trap, then give it Revive, Taunt and half my DMG.' - the Toxic Trap gains Revive, so each Shroomer death leaves a body that dies twice."
   },
   {
    "name": "Absolute Stinker",
@@ -3126,8 +3200,8 @@
   {
    "name": "Heckle Storm (Rampant-Ref + Overhead)",
    "opener": "Nasty Heckler or Tossed Heckler turn 1; Absolute Stinker and a Revive body (Smug Rigger) plus Tap-In Scavenger for coins at Tier 2. Riona every turn on Absolute Stinker. Accept early losses - Heckle stats are permanent.",
-   "midgame": "Tier 3: After-You Straggler (allies +3/+1 permanently per enemy attack), Grooming Shroomer for Taunt, Euphoric Sapper. Tier 4: Delirious Duo in slot 5 behind the Taunt; Halfback Glowcap. Training Cap (T3) / Vyper Shroom (T4).",
-   "endgame": "Tier 5: Rampant-Ref Dodo slot 4, Delirious Duo slot 6 (Vyper Shroom), Overhead Outrider anywhere (End Turn, no need to survive), Megashroom Meltdown or Protective Pranksters as the Taunt front. Golden Duo/Dodo via Rorik. Overhead alone pays +9/+1 per Heckle last combat, so 10+ Heckles is already +90/+10 to every unit per turn.",
+   "midgame": "Tier 3: After-You Straggler (allies +3/+1 permanently per enemy attack), Grooming Shroomer for Taunt, Euphoric Sapper. Tier 4: Delirious Duo in slot 5 behind the Taunt; Halfback Glowcap. Stinky Sock (T3) / Tricksta Vuvuzela (T4).",
+   "endgame": "Tier 5: Rampant-Ref Dodo slot 4, Delirious Duo slot 6, Overhead Outrider anywhere (End Turn, no need to survive), Protective Pranksters as the Taunt front with Megashroom Meltdown (4/12, no Taunt) beside it. Golden Duo/Dodo via Rorik. Overhead alone pays +9/+1 per Heckle last combat, so 10+ Heckles is already +90/+10 to every unit per turn.",
    "keyPieces": [
     "Delirious Duo",
     "Rampant-Ref Dodo",
@@ -3146,10 +3220,10 @@
     "Arcane Alchemist"
    ],
    "relics": [
-    "Makeshift Spork#Relic_SK_4_1",
-    "Training Cap",
-    "Vyper Shroom",
-    "Naughty Spanker#Relic_SK_4_4"
+    "Makeshift Spork#Relic_SK_4_8",
+    "Stinky Sock#Relic_SK_4_2",
+    "Tricksta Vuvuzela",
+    "Naughty Spanker#Relic_SK_4_10"
    ],
    "loadout": [
     {
@@ -3274,9 +3348,9 @@
   },
   {
    "name": "Apex Trap Wall",
-   "opener": "Smug Rigger turn 1 (golden it early with Rorik), Scheming Scavenger and Absolute Stinker/Boot-Slinging Stinker at Tier 2, Makeshift Spork (Dec T2) to dig Death units.",
+   "opener": "Smug Rigger turn 1 (golden it early with Rorik), Scheming Scavenger and Absolute Stinker/Boot-Slinging Stinker at Tier 2, Makeshift Spork (Jan T2) for a cheap upgrade after the Traps die.",
    "midgame": "Tier 3: Prize-Winning Shroomer (golden first), Euphoric Sapper, Bone-Rattling Madcap behind the Traps. Tier 4: Fumbling Duo (Death allies +8 DMG permanently per Heckle), Ruinous Convoy, Trickster Joyride.",
-   "endgame": "Tier 5: Apex Dodo slot 4 with Smug Rigger slot 5 (Baiting Rigger is as good here: Apex already gives Revive) (or Fumigator got Rhythm! in front for an immediate-attack summon), Crash-Course Outrider in the front row (its own death counts; End Turn pays regardless), Naughty Spanker on golden Shroomer in slot 1. In Clan War Prep Runs / Gauntlet, add the Jingle-Go-Round dealer spell if you draw it.",
+   "endgame": "Tier 5: Apex Dodo slot 4 with Smug Rigger slot 5 (Baiting Rigger is as good here: Apex already gives Revive) (or Fumigator got Rhythm! in front for an immediate-attack summon), Crash-Course Outrider in the front row (its own death counts; End Turn pays regardless), golden Shroomer in slot 1, and Naughty Spanker (Jan T5) for a free Golden Death unit. In Clan War Prep Runs / Gauntlet, add the Jingle-Go-Round dealer spell if you draw it.",
    "keyPieces": [
     "Apex Dodo",
     "Smug Rigger",
@@ -3295,10 +3369,10 @@
     "Arcane Alchemist"
    ],
    "relics": [
-    "Makeshift Spork#Relic_SK_4_1",
-    "Training Cap",
-    "Vyper Shroom",
-    "Naughty Spanker#Relic_SK_4_4"
+    "Makeshift Spork#Relic_SK_4_8",
+    "Stinky Sock#Relic_SK_4_2",
+    "Tricksta Vuvuzela",
+    "Naughty Spanker#Relic_SK_4_10"
    ],
    "loadout": [
     {
@@ -3353,7 +3427,7 @@
     {
      "card": "Prize-Winning Shroomer",
      "budget": "Grooming Shroomer",
-     "why": "Taunt + Toxic Trap with half its DMG; Spanker target"
+     "why": "Taunt + Toxic Trap with half its DMG"
     },
     {
      "card": "Apex Dodo",
@@ -3424,9 +3498,9 @@
   },
   {
    "name": "Requiem Relay",
-   "opener": "Smug Rigger / Nasty Heckler, Second-Hand or Absolute Stinker, Scheming Scavenger. Makeshift Spork at Tier 2.",
+   "opener": "Smug Rigger / Nasty Heckler, Second-Hand or Absolute Stinker, Scheming Scavenger. Makeshift Spork at Tier 2 (upgrade discount per dead ally).",
    "midgame": "Tier 3: Holy Diver Straggler + Groupie Sapper in the front row, Bone-Rattling Madcap behind. In Clan War Prep Runs / Gauntlet only, the Triggered Demise dealer spell on Holy Diver in the shop is permanent +6 DMG to Goblins. Tier 4: Fumbling Duo, Ruinous Convoy, Up-to-Eleven Duo alternative.",
-   "endgame": "Tier 5: Fumigator got Rhythm!, Foolhardy Outrider, Spring-Loaded Pranksters (Attack: trigger an ally's Death), Encore Megashroom. Naughty Spanker on Holy Diver. Keep the board Goblin-only.",
+   "endgame": "Tier 5: Fumigator got Rhythm!, Foolhardy Outrider, Spring-Loaded Pranksters (Attack: trigger an ally's Death), Encore Megashroom. Naughty Spanker (Jan T5) gives a free Golden Death unit. Keep the board Goblin-only.",
    "keyPieces": [
     "Holy Diver Straggler",
     "Groupie Sapper",
@@ -3444,10 +3518,10 @@
     "Zephytos Stormscale"
    ],
    "relics": [
-    "Makeshift Spork#Relic_SK_4_1",
-    "Training Cap",
-    "Vyper Shroom",
-    "Naughty Spanker#Relic_SK_4_4"
+    "Makeshift Spork#Relic_SK_4_8",
+    "Stinky Sock#Relic_SK_4_2",
+    "Tricksta Vuvuzela",
+    "Naughty Spanker#Relic_SK_4_10"
    ],
    "loadout": [
     {
@@ -3593,10 +3667,10 @@
     "Borka Whitefang"
    ],
    "relics": [
-    "Makeshift Spork#Relic_SK_4_1",
-    "Training Cap",
-    "Vyper Shroom",
-    "Naughty Spanker#Relic_SK_4_4"
+    "Makeshift Spork#Relic_SK_4_8",
+    "Stinky Sock#Relic_SK_4_2",
+    "Tricksta Vuvuzela",
+    "Naughty Spanker#Relic_SK_4_10"
    ],
    "loadout": [
     {

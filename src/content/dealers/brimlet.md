@@ -6,7 +6,7 @@ order: 8
 
 [[dealer:brimlet]] is the Demon dealer (official id `SK_5`). His pool has 117 cards spread over 20 unit slots: 3 at Tier 1, 4 each at Tiers 2–4, and 5 at Tier 5. He also has 40 heroes and one token, the Graham, which several Hollowed cards create. This page goes through the whole kit. Card text and stats come from the official wiki. Effect text and tiers come from the community planner at arcanerushed.app, and community grades are marked as opinion.
 
-**Balance note:** the official 30 Nov 2026 balance update changed Demon cards. Our effect text comes from community data synced on 1 Oct 2026 (app 2.11.10) and our stats from the official wiki (patch 2.8.2), so both predate it, and every Demon card page on this site carries a "Check in game" note. The individual changes have not been collected yet ([Unknowns](/guides/unknowns)).
+**Data note:** card text here was checked against the data of 1 January 2027 (Season 10). The official 30 Nov 2026 balance update changed Demon cards without a list of changes we could collect, so Demon card pages still carry a "Check in game" note ([Unknowns](/guides/unknowns)). Community grades are still votes from before Season 10.
 
 ## Identity & how this faction wins
 
@@ -71,7 +71,7 @@ Each table picks out the standout versions, so one slot can appear twice and oth
 | [[unit:Bird-Scarer Hellspawn]] | 3/4 | B | Grows by +2/+2 each discard and returns an exact copy. Festival Of Frights pack |
 | [[unit:Expressive Imp Poster]] | 4/3 | B | End Turn: discard a unit to give your units +2/+2. Discards every turn with no extra cards needed |
 | [[unit:Greedy Imp Poster]] | 4/3 | C | End Turn: discard a unit, then gain +2/+2 for each card in your hand. A hand-size payoff |
-| [[unit:Eternal Invoker]] | 3/3 | C | Play: discard a unit to get a Demon, and it returns to your hand at Start Turn. A discard you can replay every turn |
+| [[unit:Eternal Invoker]] | 3/3 | C | Play: discard a unit to get a Demon (1 use), and it returns to your hand at Start Turn. A discard you can replay every turn, assuming the use resets when it returns (the card doesn't say) |
 | [[unit:Versatile Hollowed]] | 2/4 | B | Play: get a Graham for each different faction on your board. Strong in mixed boards |
 
 ### Tier 3
@@ -107,7 +107,7 @@ Each table picks out the standout versions, so one slot can appear twice and oth
 | [[unit:Soulkeeper Balrock]] | 5/8 | A | Play: discard your hand, then your Demons in hand and on board get +2/+2 per card discarded |
 | [[unit:Hardented Wrath]] / [[unit:Eternal Wrath]] | 5/5 | A | Discard payoffs for Demons. Hardented gives 2 Demons +6/+6 permanently and returns an exact copy; Eternal gives your Demons Cleave and +4/+4 and improves its own bonus instead of returning a copy |
 | [[unit:Starboy Wrath]] | 5/5 | A | If discarded in combat, gives its stats to a random Demon ally, and you get an exact copy back |
-| [[unit:Maestro Soulflame]] | 11/6 | A | Taunt. Death: your hand gets +4/+4, then is discarded. This fires every combat-discard payoff at once |
+| [[unit:Maestro Soulflame]] | 11/6 | A | Taunt. Death: your hand gets +4/+4 (improving by +2/+1 each time), then is discarded. This fires every combat-discard payoff at once |
 | [[unit:MVP Lucifair]] | 7/4 | A | Kickstart: discard your whole hand and gain its stats. A combat discard plus a huge attacker |
 
 Golden versions double the numbers, with a few changes worth knowing. [[unit:Balrock the Fallen]] golden fetches a Demon of your Shop Tier instead of Tier 4–5. [[unit:Demonologist Cheerleader]] golden discards your whole hand.
@@ -168,28 +168,32 @@ Avoid the D-grade actives, such as [[hero:Belzebob]] and [[hero:Armando Magnus]]
 
 Relics are no longer owned or upgraded. The official Overhaul FAQ says they rotate each season. Each month every faction dealer offers 4 relics at Epic level. In Brimlet's rotations so far there has been exactly one relic per shop tier (2–5), and you choose one each time you upgrade into that tier.
 
-**December 2026 (current rotation):**
+**January 2027 (Season 10, current rotation, 1 January to 1 February):**
 
 | Tier | Relic | Effect (official, Epic) | Verdict |
 |---|---|---|---|
-| 2 | [[relic:Bad Omen]] | Give an ally and the next unit you buy +4/+4 | Simple tempo: +4/+4 now and +4/+4 on your next buy |
-| 3 | [[relic:Minion Spawner]] | Start Turn: get a Tier 2–3 unit from your most common faction (3 uses) | 3 extra cards. If Demons are your most common faction, that is also 3 extra discard fodder |
-| 4 | [[relic:Book of Doom]] | When you play a unit, give units of its faction everywhere stats equal to its Tier (3 uses) | Scales with how many Demons you have "everywhere", so it is best in a Demon-heavy run |
-| 5 | [[relic:Devil's Gauntlet#Relic_S6_53]] | After 2 turns: when you have a card in hand, get an extra plain copy of it (2 uses) | Copies of discard cards; watch your hand space |
+| 2 | [[relic:Sinister Charm]] | Get 2 Coin Spells and give two allies +2/+2 | Early coins and a little tempo. The spells take hand slots until you cast them |
+| 3 | [[relic:Infernal Codex#Relic_SK_5_3]] | When any card is added to your hand by an ability, give your units +3/+3 (2 uses) | Brimlet triggers it almost at once, so take it with a full board for +6/+6 each |
+| 4 | [[relic:Voidcaller’s Sigil]] | After you discard 4 units, get 6 Coins at the start of your next turn (1 use) | 4 discards fit in one or two turns with Fading cards and [[unit:Expressive Imp Poster]]. 6 Coins speeds up Tier 5 |
+| 5 | [[relic:Archdemon's Ruby]] | After 1 turn, Discover a Tier 4–5 unit (3 uses) | The best of the set in our view: three looks for [[unit:Mild Gorgon Zola]] or [[unit:Balrock the Fallen]] |
 
-**Name collision:** two different relics are both named "Devil's Gauntlet". The T5 relic in December's rotation is `Relic_S6_53`. Brimlet's signature relic `Relic_SK_5_2` (rotated in October) reads "Start Turn: Discard the strongest unit in your hand to give its stats to a random ally" (2 uses), which is a free discard. "All-Seer's Codex" is likewise shared: the signature version (August) makes your front-left unit attack immediately at Kickstart and gives it Flying if it's a Demon.
+Our view: this is a good month for the discard plan, because three of the four relics reward what Brimlet already does or digs for its payoffs.
+
+**Name collision:** two different relics are both named "Devil's Gauntlet". The T5 relic from December's rotation is `Relic_S6_53`. Neither is offered in January. Brimlet's signature relic `Relic_SK_5_2` (rotated in October) reads "Start Turn: Discard the strongest unit in your hand to give its stats to a random ally" (2 uses), which is a free discard. "All-Seer's Codex" is likewise shared: the signature version (August) makes your front-left unit attack immediately at Kickstart and gives it Flying if it's a Demon. [[relic:Infernal Codex#Relic_SK_5_3]] is the signature version too; an older relic of that name counts only units.
 
 **Strong relics from earlier rotations.** These may return in a future rotation:
 
+- [[relic:Book of Doom]] (T4; June, December): when you play a unit, give units of its faction everywhere stats equal to its Tier (3 uses). Best in a Demon-heavy run.
+- [[relic:Minion Spawner]] (T3; Season 1, September, December): Start Turn, get a Tier 2–3 unit from your most common faction (3 uses).
 - [[relic:Fiendish Soulstone]] (T4; May, July, October): a spell that gives 2 Coins and a copy of the last unit you discarded.
 - [[relic:Abyssal Edge]] (T5; September): a spell that gives 3 random Demons, each with +2/+2 per unit discarded this game.
 - [[relic:Mystical Vial]] (T2; Season 1, August, November): after each unit you play, its faction gets +2/+2 everywhere (3 uses).
 
 ## Spells
 
-Brimlet has no Demon-specific spells. **Dealer Spells** are an official shared pool of 18 that every player draws from, used only in **Clan War and Gauntlet**, and the official keyword page says the pool changes each season (the rotation data shows weekly changes since June 2026). In December 2026 it has offered Legendary spells such as [[spell:Golden Scarab]] (week 4) and [[spell:Jingle-Go-Round]] (all four weeks), plus [[spell:Anvil of Fates]] and [[spell:Unyielding Helmet]] earlier in the month. Their text, transcribed from the official card art: Golden Scarab "Choose a unit. Double its stats.", Jingle-Go-Round "The first (1) unit you summon each combat gains DMG equal to your strongest unit.", Anvil of Fates "The next time you would lose a heart, prevent it and make a random ally Golden next turn." and Unyielding Helmet "Start Turn: Gain Coins equal to your Shop Tier." The full list is on the [Spells](/spells) page.
+Brimlet has no Demon-specific spells. **Dealer Spells** are an official shared pool of 18 that every player draws from, used only in **Clan War and Gauntlet**, and the official keyword page says the pool changes each season (the rotation data shows weekly changes since June 2026). The January 2027 week 1 pool includes [[spell:Triggered Demise]] ("Trigger an ally's Death ability."), which on [[unit:Maestro Soulflame]] discards your whole hand in the shop. December 2026 offered Legendary spells that are not in that pool: [[spell:Golden Scarab]], [[spell:Jingle-Go-Round]], [[spell:Anvil of Fates]] and [[spell:Unyielding Helmet]]. Their text, transcribed from the official card art: Golden Scarab "Choose a unit. Double its stats.", Jingle-Go-Round "The first (1) unit you summon each combat gains DMG equal to your strongest unit.", Anvil of Fates "The next time you would lose a heart, prevent it and make a random ally Golden next turn." and Unyielding Helmet "Start Turn: Gain Coins equal to your Shop Tier." The full list is on the [Spells](/spells) page.
 
-In normal runs, Brimlet's "spells" are relic-generated: Coin Spells from [[relic:Sinister Charm]] and [[relic:Abyssal Fang]], plus the spells from Fiendish Soulstone and Abyssal Edge. Spells take hand slots too. Keep that in mind: most enablers say "discard a unit", so a hand full of spells leaves them nothing to discard.
+In normal runs, Brimlet's "spells" are relic-generated: Coin Spells from [[relic:Sinister Charm]] (offered in January) and [[relic:Abyssal Fang]], plus the spells from Fiendish Soulstone and Abyssal Edge. Spells take hand slots too. Keep that in mind: most enablers say "discard a unit", so a hand full of spells leaves them nothing to discard.
 
 ## Positioning
 

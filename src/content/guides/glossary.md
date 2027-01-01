@@ -170,7 +170,7 @@ These words appear in card text all the time but have no entry in the official k
 | **Gems / Gold** | The premium currency and the account currency. |
 | **Ranked Path / Divisions / Leagues** | Ranked progression. Some Division thresholds unlock Dealers. |
 | **Soft reset** | At each monthly season start, players at Masters League or above drop to Masters 10. |
-| **Season** | One calendar month since the 2026 overhaul. Season 1 = April 2026; Season 9 = December 2026. |
+| **Season** | One calendar month since the 2026 overhaul. Season 1 = April 2026; Season 10 = January 2027. |
 | **Overhaul** | The spring 2026 rework ("Season 1: New Beginning"). It brought faction Dealers and card versions, removed owned relics and spells, and made seasons monthly. |
 
 ### Clan War

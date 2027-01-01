@@ -1,7 +1,7 @@
 {
  "dealer": "saya",
  "faction": "Ninja",
- "asOfSeason": 9,
+ "asOfSeason": 10,
  "summary": "Saya's Ninjas win by summoning units in the middle of combat: every Ambush entry, Death summon, hand pull or Capture release fires payoffs that make the board permanently bigger (Shuriken Savant +6/+6 to allies per Ninja summoned, Nightclaw Posse +8/+8 per summon at End Turn, Saya's Fist, Sensei Oni-chan, Iron-Grip Ambushido). The three combo axes are summon count (Waylayer Lotus, Straw Hat Outcast, Purr-fect Phantom, Front-loaded Shadybunny with Personal Trainer), Ambush stacking (Whirling Raijin, Iron-Grip Ambushido, Shinobro Alliance, Saya's Deep-Squat Disciple, Oni Spirit captures) and the hand carry (Kunoichi Twinblade kept in hand and copied onto the board by Scarlet Ruse and Kabukingpin).",
  "triggers": [
   {
@@ -414,7 +414,7 @@
     "Tengu Yoshi",
     "Unity Unleashed"
    ],
-   "notes": "Saya has no Sell or Start Turn units of its own; economy comes from heroes (Hana Uchita, The Yojimbo, Tengu Yoshi) and Jingle Jack units. The Dec week 1 dealer coin spells listed here add coins only in Clan War prep runs and Gauntlet."
+   "notes": "Saya has no Sell or Start Turn units of its own; economy comes from heroes (Hana Uchita, The Yojimbo, Tengu Yoshi) and Jingle Jack units. The dealer coin spells listed here are not in the Jan week 1 pool, and they add coins only in Clan War prep runs and Gauntlet."
   }
  ],
  "combos": [
@@ -645,7 +645,7 @@
     "Tempo loss: replaying costs coins and actions while you are behind on board",
     "Hand clog: returned units take hand slots (6 max)"
    ],
-   "notes": "Mastermind is one use '(1 left!)'; Undercover Collector (Epic) is the single-target budget. Triggered Squire (Jingle Jack) is an extra replay, and so is the dealer spell Rebounding Trinket (Dec week 1) in Clan War prep runs and Gauntlet. Alliance is the best golden target in the dealer (+4/+4, improving by +4/+4)."
+   "notes": "Mastermind is one use '(1 left!)'; Undercover Collector (Epic) is the single-target budget. Triggered Squire (Jingle Jack) is an extra replay, and so is the dealer spell Rebounding Trinket (last offered Dec week 4) in Clan War prep runs and Gauntlet. Alliance is the best golden target in the dealer (+4/+4, improving by +4/+4)."
   },
   {
    "id": "capture-release",
@@ -682,7 +682,7 @@
    ],
    "howItWorks": [
     "Capture means 'Remove a unit. When I die, summon it.' Releasing a captured Ninja is an in-combat summon: its Ambush fires and Savant, Fist and Posse count it. No hand slot is needed.",
-    "Oni Spirit (Saya's signature T5 relic, in the December rotation): 'Kickstart: Your front-left unit captures the ally to its right.' Slot 1 grabs slot 2.",
+    "Oni Spirit, capture version (Saya's signature T5 relic, NOT in the January rotation; last offered December 2026): 'Kickstart: Your front-left unit captures the ally to its right.' Slot 1 grabs slot 2.",
     "Drop-Set Tekko: 'Stealth. Play and Attack: Capture an ally with Ambush and give it half my DMG. If there's none, get 1 instead.' It captures in Recruit (Play) and again in combat (Attack), and gives the captured unit half of Tekko's DMG (3-4 from the base 7; rounding isn't stated).",
     "Gym-Rat Shuriken: 'Revive. Ambush: Capture a different ally to gain its DMG and attack immediately. (1 left!)'"
    ],
@@ -697,7 +697,7 @@
     "Opponents slow to kill the capturer delay the release (put the capturer where it is hit: front row or Taunt)",
     "Damage the capturer takes is also dealt to the captured unit (official Capture example), so a big killing blow on the capturer can kill the captured unit before it is released"
    ],
-   "notes": "Do not confuse the December Oni Spirit (capture) with Saya's other relic also named Oni Spirit (Kickstart: summon plain copies of a unit in hand; June and November rotations). Plate-Stacker Tekko (Epic) is the Play-only budget Drop-Set. Official Capture example (Maw): 'The damage Maw takes is also dealt to the captured unit which can kill the captured unit before it is released. If the captured unit has Barrier it is still applied while being captured.' If your capturer dies to a big hit, a low-HP captured unit can die inside with it: capture a unit with more HP than the capturer, or one with Barrier (Shay the Warden, or the dealer spell Safeguard in Clan War prep runs and Gauntlet), and do not count on the release against heavy hitters."
+   "notes": "In January 2027 the engine runs on Drop-Set Tekko and Gym-Rat Shuriken alone. Do not confuse the capture Oni Spirit with Saya's other relic of the same name, which IS in the January rotation (Kickstart: summon a plain copy of a unit in your hand). Plate-Stacker Tekko (Epic) is the Play-only budget Drop-Set. Official Capture example (Maw): 'The damage Maw takes is also dealt to the captured unit which can kill the captured unit before it is released. If the captured unit has Barrier it is still applied while being captured.' If your capturer dies to a big hit, a low-HP captured unit can die inside with it: capture a unit with more HP than the capturer, or one with Barrier (Shay the Warden, or the dealer spell Safeguard in Clan War prep runs and Gauntlet), and do not count on the release against heavy hitters."
   },
   {
    "id": "death-chain-pouncing",
@@ -1527,7 +1527,7 @@
    "counters": [
     "The Revive grant is one use '(1 left!)'"
    ],
-   "notes": "Echo must itself be summoned in combat (pull it from hand). In Clan War prep runs and Gauntlet, the dealer spell Cursed Heartstone (Dec week 1) gives Revive to a RANDOM ally, with no 'until next turn'."
+   "notes": "Echo must itself be summoned in combat (pull it from hand). In Clan War prep runs and Gauntlet, the dealer spell Cursed Heartstone (last offered Dec week 2) gives Revive to a RANDOM ally, with no 'until next turn'."
   },
   {
    "id": "snowshade-taunt-wall",
@@ -1924,7 +1924,7 @@
    "id": "oni-spirit-kingpin-raijin",
    "name": "Oni Spirit Release",
    "category": "relic",
-   "rating": "A",
+   "rating": "B",
    "pieces": [
     {
      "type": "relic",
@@ -1944,7 +1944,7 @@
     }
    ],
    "howItWorks": [
-    "Oni Spirit (Saya signature, T5, DECEMBER ROTATION): 'Kickstart: Your front-left unit captures the ally to its right.'",
+    "Oni Spirit (Saya signature, T5, NOT in the January rotation; last offered December 2026): 'Kickstart: Your front-left unit captures the ally to its right.'",
     "Slot 1 = Kabukingpin (Taunt, dies first). Slot 2 = Whirling Raijin. When Kingpin dies, Raijin is summoned (Ambush: allies +4/+4 permanently per Ambush unit) AND Kingpin's Death copies a hand Ninja: two summons from one death."
    ],
    "timing": {
@@ -1958,13 +1958,13 @@
     "An opponent that doesn't kill slot 1 delays the release (Kingpin's Taunt fixes this)",
     "Kabukingpin has only 2 HP, but the hit that kills it is also dealt to the captured Raijin (official Capture example): a Raijin with less HP than that hit dies inside and never re-enters. Grow Raijin's HP first (Savant, Alliance, Posse are permanent) or give it Barrier"
    ],
-   "notes": "In rotation Aug, Sep, Dec 2026. Alternatives for slot 2: Shinobro Alliance (permanent buff), She-nobi Elite, Saya's Deep-Squat Disciple."
+   "notes": "In rotation Aug, Sep, Dec 2026, not January 2027. Rated B only because it isn't offered now; when it rotates back it is an A. Alternatives for slot 2: Shinobro Alliance (permanent buff), She-nobi Elite, Saya's Deep-Squat Disciple."
   },
   {
    "id": "fury-gloves-multistrike",
    "name": "Fury Gloves Double Swing",
    "category": "relic",
-   "rating": "A",
+   "rating": "B",
    "pieces": [
     {
      "type": "relic",
@@ -1988,7 +1988,7 @@
     }
    ],
    "howItWorks": [
-    "Fury Strike Gloves (T4, DECEMBER ROTATION, Epic level): 'Get a spell: Discover a unit, give it Multistrike.' Multistrike = attacks twice.",
+    "Fury Strike Gloves (T4, NOT in the January rotation; Epic level, last offered December 2026): 'Get a spell: Discover a unit, give it Multistrike.' Multistrike = attacks twice.",
     "Every attack by a Ninja fires Iron-Grip ('When a Ninja attacks, give allies +4/+4 permanently.'), so a Multistrike Ninja doubles those triggers. On Whirling Raijin it doubles the Attack half of 'Ambush and Attack' (Ambush still fires once per entry)."
    ],
    "timing": {
@@ -2002,13 +2002,13 @@
     "The Discover is 1 of 3 random units (Epic level: any faction); you may not see a Ninja",
     "Spell-granted keyword on the discovered unit only"
    ],
-   "notes": "In rotation June, Sep, Dec 2026. Saya's Chosen already has Multistrike. In Clan War prep runs and Gauntlet, the dealer spell Oaken Edge (Dec week 1) gives random Multistrike too."
+   "notes": "In rotation June, Sep, Dec 2026, not January 2027. Rated B only because it isn't offered now; when it rotates back it is an A. Saya's Chosen already has Multistrike. In Clan War prep runs and Gauntlet, the dealer spell Oaken Edge (last offered Dec week 4) gives random Multistrike too."
   },
   {
    "id": "bamboo-gear-t3-spike",
    "name": "Bamboo Gear T3 Spike",
    "category": "relic",
-   "rating": "A",
+   "rating": "B",
    "pieces": [
     {
      "type": "relic",
@@ -2027,7 +2027,7 @@
     }
    ],
    "howItWorks": [
-    "Bamboo Gear (T3, DECEMBER ROTATION, Epic level): 'Your next (2) Shop Refreshes include 3 Ninjas.' The shop shows 3 units, so 2 full Ninja shops.",
+    "Bamboo Gear (T3, NOT in the January rotation; Epic level, last offered December 2026): 'Your next (2) Shop Refreshes include 3 Ninjas.' The shop shows 3 units, so 2 full Ninja shops.",
     "You pick it on the upgrade to T3: spend both refreshes right away to find the T3 power units (Shinobro Alliance, Iron-Grip Ambushido, Kabukingpin, Undercover Mastermind) and pairs toward triples."
    ],
    "timing": {
@@ -2040,13 +2040,13 @@
    "counters": [
     "Only 6 copies of each unit are in the shop pool"
    ],
-   "notes": "In rotation July and Dec 2026."
+   "notes": "In rotation July and Dec 2026, not January 2027. Rated B only because it isn't offered now; when it rotates back it is an A."
   },
   {
    "id": "tiger-claw-t3-rush",
    "name": "Tiger Claw Rush",
    "category": "relic",
-   "rating": "A",
+   "rating": "B",
    "pieces": [
     {
      "type": "relic",
@@ -2060,8 +2060,8 @@
     }
    ],
    "howItWorks": [
-    "Tiger Claw (T2, DECEMBER ROTATION, Epic level): 'After (2) turns get 5 Coins. (1 use left!)'",
-    "Take it on the T2 upgrade; the coins arrive 2 turns later, timed for the T3 upgrade + Bamboo Gear refreshes."
+    "Tiger Claw (T2, NOT in the January rotation; Epic level, last offered December 2026): 'After (2) turns get 5 Coins. (1 use left!)'",
+    "Take it on the T2 upgrade; the coins arrive 2 turns later, timed for the T3 upgrade."
    ],
    "timing": {
     "shopTier": 2,
@@ -2073,13 +2073,92 @@
    "counters": [
     "A slow T2 upgrade delays the coins"
    ],
-   "notes": "In rotation Apr, Jul, Sep, Nov, Dec 2026."
+   "notes": "In rotation Apr, Jul, Sep, Nov, Dec 2026, not January 2027. Rated B only because it isn't offered now; when it rotates back it is an A."
+  },
+  {
+   "id": "scrolling-jutsu-replay",
+   "name": "Jutsu Replay",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Scrolling Jutsu",
+     "role": "enabler",
+     "id": "Relic_SK_7_4"
+    },
+    {
+     "type": "unit",
+     "name": "She-nobi Elite",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Shinobro Alliance",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Scrolling Jutsu (Saya version, T2, IN the January 2027 rotation at EPIC): 'After (1) turn, return a card to your hand and give it +3/+3. (2 uses left!)'",
+    "A returned She-nobi Elite can be played again: 'Play and Ambush: Give a random Ninja First Strike and your units +3/+3.'",
+    "If you reach T3 with a use left, Shinobro Alliance is the best target: each replay gives hand and board its buff permanently and improves it by +2/+2."
+   ],
+   "timing": {
+    "shopTier": 2,
+    "turn": "turns 3-5",
+    "stage": "Group Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "Up to 2 free replays of a Play ability, and +3/+3 on the card each time.",
+   "counters": [
+    "The card doesn't say which card returns, so a small board of Play units makes it more reliable",
+    "A full hand has no room for the returned card"
+   ],
+   "notes": "Rotation: January 2027. An older relic named Scrolling Jutsu has not been in a monthly rotation."
+  },
+  {
+   "id": "weekly-wages-t3-dig",
+   "name": "Payday Dig",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Weekly Wages",
+     "role": "economy"
+    },
+    {
+     "type": "unit",
+     "name": "Shinobro Alliance",
+     "role": "target"
+    },
+    {
+     "type": "unit",
+     "name": "Iron-Grip Ambushido",
+     "role": "target"
+    }
+   ],
+   "howItWorks": [
+    "Weekly Wages (T3, IN the January 2027 rotation at EPIC): 'After (1) turn get 2 Coins. (3 uses left!)'",
+    "Spend the 2 coins on refreshes while you hunt the two S-graded T3 cards, or save them toward the T4 upgrade for Shuriken Savant."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "turns 4-8",
+    "stage": "Group Stage"
+   },
+   "positioning": "n/a",
+   "payoff": "+6 coins over 3 turns.",
+   "counters": [
+    "Slow: nothing on the turn you take it"
+   ],
+   "notes": "Rotation: January 2027, its first so far."
   },
   {
    "id": "oni-spirit-copy-twinblade",
    "name": "Oni Spirit Hand Copy",
    "category": "relic",
-   "rating": "B",
+   "rating": "A",
    "pieces": [
     {
      "type": "relic",
@@ -2094,7 +2173,7 @@
     }
    ],
    "howItWorks": [
-    "NOT the December Oni Spirit: Saya's other T5 relic with the same name (June and November rotations): 'Kickstart: When you have space, summon a plain copy of a unit in your hand' (Epic: no use limit; Legendary: 2 copies).",
+    "The January Oni Spirit (T5, IN the January 2027 rotation at EPIC), not the capture relic of the same name: 'Kickstart: When you have space, summon a plain copy of a unit in your hand' (no use limit, so it works every fight).",
     "Copy Kunoichi Twinblade: the plain copy's Ambush counts the whole hand, and the original stays in hand."
    ],
    "timing": {
@@ -2107,7 +2186,7 @@
    "counters": [
     "Board full at combat start"
    ],
-   "notes": "Not in the December 2026 relic rotation (June and November). Check which Oni Spirit your rotation offers: the two share a name. Plain copy = base card, so the copy has no buffs, but its Ambush still reads the hand."
+   "notes": "Rotations so far: June and November 2026, January 2027. Check the text, because the two relics share a name. The card doesn't say which unit it picks, so if Twinblade must be the one, keep the other hand slots to units you would also accept. Plain copy = base card, so the copy has no buffs, but its Ambush still reads the hand."
   },
   {
    "id": "keychain-kunai-purrfect",
@@ -2139,7 +2218,7 @@
    "positioning": "n/a",
    "payoff": "2 free units over the next 2 fights.",
    "counters": [
-    "Not in the December rotation"
+    "Not in the January rotation"
    ],
    "notes": "'A copy' of a golden unit is golden (official copy terminology)."
   },
@@ -2173,7 +2252,7 @@
    "positioning": "n/a",
    "payoff": "A golden unit and a follow-up Discover for one relic pick.",
    "counters": [
-    "Not in the December rotation; Discover is random"
+    "Not in the January rotation; Discover is random"
    ],
    "notes": "The other Geisha Fan (T5, April rotation) works the same with a different timer."
   },
@@ -2195,7 +2274,7 @@
     }
    ],
    "howItWorks": [
-    "Rebounding Trinket (dealer spell, Dec week 1 Clan War/Gauntlet pool; not drawn in standard runs): 'Return an ally to your hand.'",
+    "Rebounding Trinket (dealer spell, not in the Jan week 1 Clan War/Gauntlet pool, last offered Dec week 4; not drawn in standard runs): 'Return an ally to your hand.'",
     "Return Shinobro Alliance (or Zen Protocol / She-nobi Elite) and replay it for another Play trigger; or leave it in hand as Ambush ammo."
    ],
    "timing": {
@@ -2208,7 +2287,7 @@
    "counters": [
     "Spell rotation: the pool changes weekly"
    ],
-   "notes": "Dealer spells are drawn only in Clan War prep runs and Gauntlet and rotate weekly; Trinket is in the 1-11 Dec 2026 pool."
+   "notes": "Dealer spells are drawn only in Clan War prep runs and Gauntlet and rotate weekly; Trinket was last offered in Dec week 4, so wait for it to return."
   },
   {
    "id": "jingle-go-round-first-summon",
@@ -2233,7 +2312,7 @@
     }
    ],
    "howItWorks": [
-    "Jingle-Go-Round (Legendary dealer spell, Dec week 1 Clan War/Gauntlet pool; not drawn in standard runs): 'The first (1) unit you summon each combat gains DMG equal to your strongest unit.'",
+    "Jingle-Go-Round (Legendary dealer spell, not in the Jan week 1 Clan War/Gauntlet pool, last offered Dec week 4; not drawn in standard runs): 'The first (1) unit you summon each combat gains DMG equal to your strongest unit.'",
     "Saya summons every fight, so it always fires. Purr-fect Phantom (summoned at the start of combat) usually gets it; if a Kickstart pull brings in Saya's Shadow first, its 'Ambush: Double my DMG' can double the copied DMG (order of the two effects is not stated)."
    ],
    "timing": {
@@ -2271,7 +2350,7 @@
     }
    ],
    "howItWorks": [
-    "Triggered Demise (dealer spell, Dec week 1 Clan War/Gauntlet pool; not drawn in standard runs): 'Trigger an ally's Death ability.' Used in Recruit, the Death resolves outside combat.",
+    "Triggered Demise (dealer spell, in the Jan week 1 Clan War/Gauntlet pool; not drawn in standard runs): 'Trigger an ally's Death ability.' Used in Recruit, the Death resolves outside combat.",
     "Scarlet Echo: 'Death: Summon a Ninja and get an exact copy of it' = 2 free units. Ambushido Aftershock: 'units in your hand +3/+3' as a Recruit buff, so permanent."
    ],
    "timing": {
@@ -2284,7 +2363,7 @@
    "counters": [
     "Summons in Recruit are not 'in combat': no Ambush or Savant"
    ],
-   "notes": "Spell rotation: Dec week 1."
+   "notes": "Spell rotation: Jan week 1."
   },
   {
    "id": "oaken-edge-irongrip",
@@ -2304,7 +2383,7 @@
     }
    ],
    "howItWorks": [
-    "Oaken Edge (dealer spell, Dec week 1 Clan War/Gauntlet pool; not drawn in standard runs): 'Give Multistrike to a random ally.'",
+    "Oaken Edge (dealer spell, not in the Jan week 1 Clan War/Gauntlet pool, last offered Dec week 4; not drawn in standard runs): 'Give Multistrike to a random ally.'",
     "The target is random, but Iron-Grip fires on ANY Ninja's attack ('When a Ninja attacks'), so on a mostly-Ninja board almost every outcome works: a Multistrike Ninja attacks twice and fires Iron-Grip twice. Cast it before you add Neutral units to keep the odds high."
    ],
    "timing": {
@@ -2316,7 +2395,7 @@
    "payoff": "Twice the Iron-Grip triggers from that unit's attacks.",
    "counters": [
     "Random target: it can land on a Neutral ally, which does not fire Iron-Grip",
-    "Spell rotation (Dec week 1 pool)"
+    "Not in the Jan week 1 pool"
    ],
    "notes": "Same idea as Fury Strike Gloves. Whether a spell-granted Multistrike stays for the run isn't stated on the card; it carries no 'until next turn'."
   },
@@ -2338,7 +2417,7 @@
     }
    ],
    "howItWorks": [
-    "Cursed Heartstone (dealer spell, Dec week 1 Clan War/Gauntlet pool; not drawn in standard runs): 'Give Revive to a random ally.' The target is random, so it is best on a board of mostly Death units (Kabukingpin, Waylayer Lotus, Straw Hat Outcast, Scarlet Ruse).",
+    "Cursed Heartstone (dealer spell, not in the Jan week 1 Clan War/Gauntlet pool, last offered Dec week 2; not drawn in standard runs): 'Give Revive to a random ally.' The target is random, so it is best on a board of mostly Death units (Kabukingpin, Waylayer Lotus, Straw Hat Outcast, Scarlet Ruse).",
     "If it lands on Kingpin: it dies (Death copy), revives with 1 HP and Taunt, dies again (second copy)."
    ],
    "timing": {
@@ -2390,7 +2469,7 @@
    "counters": [
     "Hand limit 6"
    ],
-   "notes": "Both in the Dec week 1 Clan War/Gauntlet spell pool. Avoid Yule Express on Saya: it fills the hand with spells and anything received at 6 cards is destroyed."
+   "notes": "Neither is in the Jan week 1 Clan War/Gauntlet spell pool (Spyglass was last offered in Dec week 1, Arcane Contract in Dec week 3). Avoid Yule Express on Saya: it fills the hand with spells and anything received at 6 cards is destroyed."
   },
   {
    "id": "cool-boots-lotus",
@@ -2426,9 +2505,9 @@
    "positioning": "n/a",
    "payoff": "+1 Kickstart summon (or +5/+5 permanently) every fight for the rest of the run.",
    "counters": [
-    "Not in the Dec week 1 pool"
+    "Not in the Jan week 1 pool"
    ],
-   "notes": "Out of the Dec week 1 pool (last seen 13 Nov 2026), so it is rated A, not S: pick it whenever it rotates back."
+   "notes": "Out of the Jan week 1 pool (last seen 13 Nov 2026), so it is rated A, not S: pick it whenever it rotates back."
   },
   {
    "id": "blade-of-fury-raijin",
@@ -2459,7 +2538,7 @@
    "positioning": "Raijin where it attacks early.",
    "payoff": "Doubled Raijin attack payouts (4 Ambush units: +32/+32 per attack instead of +16/+16).",
    "counters": [
-    "Not in the Dec week 1 pool"
+    "Not in the Jan week 1 pool"
    ],
    "notes": "Also good on Ephemeral Shade or Purr-fect Maven."
   },
@@ -2492,7 +2571,7 @@
    "positioning": "n/a",
    "payoff": "+1 Alliance trigger.",
    "counters": [
-    "Not in the Dec week 1 pool"
+    "Not in the Jan week 1 pool"
    ],
    "notes": "Triggered Squire (Jingle Jack) does the same as a unit."
   },
@@ -2615,7 +2694,7 @@
    "id": "helmet-claw-economy",
    "name": "Helmet and Claw",
    "category": "economy",
-   "rating": "A",
+   "rating": "B",
    "pieces": [
     {
      "type": "spell",
@@ -2629,7 +2708,7 @@
     }
    ],
    "howItWorks": [
-    "Unyielding Helmet (Legendary dealer spell, Dec week 1 Clan War/Gauntlet pool; not drawn in standard runs): 'Start Turn: Gain Coins equal to your Shop Tier.' Tiger Claw: +5 coins after 2 turns.",
+    "Unyielding Helmet (Legendary dealer spell, not in the Jan week 1 Clan War/Gauntlet pool, last offered Dec week 1; not drawn in standard runs): 'Start Turn: Gain Coins equal to your Shop Tier.' Tiger Claw: +5 coins after 2 turns.",
     "Early Helmet + Claw pay for T3 and T4 upgrades on time and fund Bamboo Gear refreshes."
    ],
    "timing": {
@@ -2642,7 +2721,7 @@
    "counters": [
     "Spell draws are random"
    ],
-   "notes": "The dealer spell Hodler's Fallacy (Dec week 1: 1 coin growing to 5) is the smaller version."
+   "notes": "Neither piece is on offer in January 2027: Tiger Claw is out of the relic rotation and Helmet out of the Jan week 1 spells. The dealer spell Hodler's Fallacy (last offered Dec week 2: 1 coin growing to 5) is the smaller version."
   },
   {
    "id": "golden-discover-chain",
@@ -2705,7 +2784,7 @@
     }
    ],
    "howItWorks": [
-    "Frost Purse (dealer spell, Dec week 1 Clan War/Gauntlet pool; not drawn in standard runs): 'Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.'",
+    "Frost Purse (dealer spell, not in the Jan week 1 Clan War/Gauntlet pool, last offered Dec week 4; not drawn in standard runs): 'Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.'",
     "Sell your Zen-generated spares, and use the dealer spell Staff of Devotion ('Sacrifice a unit, then give its stats to a random ally') on fodder, then cast Purse."
    ],
    "timing": {
@@ -2979,7 +3058,7 @@
     }
    ],
    "howItWorks": [
-    "Booker Bjorn: 'Ongoing: The ally in front of me triggers its Death abilities twice in combat. (5 left!)'",
+    "Booker Bjorn: 'Ongoing: The ally in front of me triggers its Death abilities twice in combat (6 left!).'",
     "Slot 4 Booker behind slot 1 Kabukingpin (column 1): 2 Twinblade copies per Kingpin death."
    ],
    "timing": {
@@ -3452,7 +3531,7 @@
    ],
    "howItWorks": [
     "Oni-man (active, 1 coin): 'Choose a Shop unit. Make it Golden until next turn. (No triple reward)'.",
-    "Use it on a Waylayer Lotus or Shuriken Savant in the shop and buy it the same turn: golden Lotus summons 2 First Strike Ambush Ninjas on Kickstart and Death (4 summons); golden Savant gives '+8/+8 permanently' per Ninja summon.",
+    "Use it on a Waylayer Lotus or Shuriken Savant in the shop and buy it the same turn: golden Lotus summons 2 First Strike Ambush Ninjas on Kickstart and Death (4 summons); golden Savant gives '+12/+12 permanently' per Ninja summon.",
     "'No triple reward' means you don't get the Discover of shop tier +1 that a merged golden gives."
    ],
    "timing": {
@@ -3509,15 +3588,15 @@
   }
  ],
  "economy": {
-  "summary": "Saya's profit comes from cards that create cards. Zen, Zen Script, Zen Code and Zen Protocol get a Ninja on Play (and on Ambush for Script, Code and Protocol); Scarlet Echo gets an exact copy every time it dies; Undercover Mastermind and Black Lotus Yumi (plus the dealer spell Rebounding Trinket in Clan War prep runs and Gauntlet) replay those Play effects. Each free unit is worth 3 coins of buying power: hold it for triples (a golden deploy gives a Discover of shop tier +1), feed it into Kunoichi Twinblade's hand count, or sell it for 1 coin. The December rotation adds Tiger Claw (+5 coins) and Bamboo Gear (2 all-Ninja refreshes).",
+  "summary": "Saya's profit comes from cards that create cards. Zen, Zen Script, Zen Code and Zen Protocol get a Ninja on Play (and on Ambush for Script, Code and Protocol); Scarlet Echo gets an exact copy every time it dies; Undercover Mastermind and Black Lotus Yumi (plus the dealer spell Rebounding Trinket in Clan War prep runs and Gauntlet) replay those Play effects. Each free unit is worth 3 coins of buying power: hold it for triples (a golden deploy gives a Discover of shop tier +1), feed it into Kunoichi Twinblade's hand count, or sell it for 1 coin. The January rotation adds Weekly Wages (2 coins a turn for 3 turns).",
   "loop": [
    "Turns 1-2 (3-4 coins): buy Purr-fect Phantom, Straw Hat Outcast or a Shade. Keep Purr-fect Phantom in HAND: it summons itself at combat start and never needs a board slot.",
-   "Upgrade to T2 as soon as the price drops and take Tiger Claw; its 5 coins arrive 2 turns later, timed for the T3 upgrade.",
+   "Upgrade to T2 as soon as the price drops and take Scrolling Jutsu: it returns a card to your hand twice, so you can replay a Play unit for free.",
    "At T2 buy Zen Protocol (or Zen) first: its Play gives a free Ninja, so a 3-coin buy is two units. Then Waylayer Lotus and She-nobi Elite.",
-   "Upgrade to T3 with the Tiger Claw coins, take Bamboo Gear and spend both Ninja-only refreshes right away hunting Shinobro Alliance, Iron-Grip Ambushido, Kabukingpin and Undercover Mastermind.",
+   "Upgrade to T3, take Weekly Wages and spend its 2 coins a turn on refreshes hunting Shinobro Alliance, Iron-Grip Ambushido, Kabukingpin and Undercover Mastermind.",
    "Play Undercover Mastermind into the row holding Zen and Shinobro Alliance: replay both for another free Ninja and another, bigger Alliance trigger.",
    "From T4 put Scarlet Echo in the front row: a free exact copy every fight. Merge the spares toward triples; each golden you deploy gives a Discover of tier +1.",
-   "Sell surplus generated Ninjas (1 coin each) to fund refreshes. In Clan War prep runs and Gauntlet only, the dealer spell Frost Purse (Dec week 1) pays back 1 coin per unit sold on a big sell turn, up to 12."
+   "Sell surplus generated Ninjas (1 coin each) to fund refreshes. In Clan War prep runs and Gauntlet only, the dealer spell Frost Purse (last offered Dec week 4) pays back 1 coin per unit sold on a big sell turn, up to 12."
   ],
   "bestCoinCards": [
    "Zen Protocol",
@@ -3532,15 +3611,15 @@
    "Unstable Shapeshifter"
   ],
   "refreshTips": [
-   "A refresh costs 1 coin and shows 3 units. With Bamboo Gear, spend both guaranteed-Ninja refreshes on the turn you take it, right after T3 unlocks.",
+   "A refresh costs 1 coin and shows 3 units. Weekly Wages pays for 2 extra refreshes a turn for 3 turns, right after T3 unlocks.",
    "Freeze a shop that holds a pair-completing copy you can't afford yet: the official rules put only 6 copies of each unit in the shop pool.",
    "Don't take free units with a full hand: anything you receive at 6 cards is destroyed (Zen, Scarlet Echo, Drop-Set Tekko 'get' effects).",
    "Count in threes: a unit costs 3 and sells for 1, so replacing a unit costs 2 net. Spend down to a multiple of 3 when you can't reach the upgrade.",
    "Generated Ninjas you won't use are refresh money: sell 1 for 1 refresh.",
    "Oni-man (hero, 1 coin) turns a shop unit golden for this turn: buying a golden key unit costs 4 coins instead of 9, but gives no Discover.",
-   "Clan War prep runs and Gauntlet only: the Dec week 1 dealer spells Unyielding Helmet ('Start Turn: Gain Coins equal to your Shop Tier.'), Hodler's Fallacy ('Get (1) Coin. This increases each turn, up to a max of 5.'), Frost Purse ('Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.'), Spyglass ('Get a unit of your shop tier.') and Arcane Contract ('Get a unit of your most common faction.') add value when drawn. Standard runs don't draw dealer spells, so the loop above doesn't count on them."
+   "Clan War prep runs and Gauntlet only: the dealer spells Unyielding Helmet ('Start Turn: Gain Coins equal to your Shop Tier.'), Hodler's Fallacy ('Get (1) Coin. This increases each turn, up to a max of 5.'), Frost Purse ('Gain 1 Coin for each unit you sold and 2 Coins for each unit you sacrificed this turn, up to 12 Coins.'), Spyglass ('Get a unit of your shop tier.') and Arcane Contract ('Get a unit of your most common faction.') add value when they are in the pool (none is in Jan week 1). Standard runs don't draw dealer spells, so the loop above doesn't count on them."
   ],
-  "upgradeTiming": "T2 on turn 2-3 (Tiger Claw is a T2 relic, so an earlier T2 means earlier coins). T3 by turn 4-5 with the Tiger Claw coins: Shinobro Alliance and Iron-Grip Ambushido are the dealer's first power spike, and Bamboo Gear finds them. T4 around turn 6-7, once Lotus and Outcast give you summons for Shuriken Savant or Sensei Oni-chan. T5 when the board can hold a turn: Nightclaw Posse, Front-loaded Shadybunny, Kunoichi Twinblade and the December Oni Spirit relic are all T5. Exact upgrade prices aren't published; each turn you skip lowers the price by 1. Spend the Group Stage (5 rounds) building economy and the engine; in the Final Stage every loss costs a heart, so stop stockpiling the hand once the board can't win."
+  "upgradeTiming": "T2 on turn 2-3. T3 by turn 4-5: Shinobro Alliance and Iron-Grip Ambushido are the dealer's first power spike, and Weekly Wages starts paying there. T4 around turn 6-7, once Lotus and Outcast give you summons for Shuriken Savant or Sensei Oni-chan. T5 when the board can hold a turn: Nightclaw Posse, Front-loaded Shadybunny, Kunoichi Twinblade and the January Oni Spirit relic are all T5. Exact upgrade prices aren't published; each turn you skip lowers the price by 1. Spend the Group Stage (5 rounds) building economy and the engine; in the Final Stage every loss costs a heart, so stop stockpiling the hand once the board can't win."
  },
  "goldenPriorities": [
   {
@@ -3591,9 +3670,9 @@
  "gamePlans": [
   {
    "name": "Summon Storm (board buff)",
-   "opener": "T1: Purr-fect Phantom kept in hand, Straw Hat Outcast and Ephemeral Shade on board. T2: Waylayer Lotus, She-nobi Elite, Zen Protocol; take Tiger Claw. Keep 1 slot open at combat start for the Kickstart summons.",
-   "midgame": "T3 with Bamboo Gear: Iron-Grip Ambushido, Kabukingpin, Shanubros. T4: Shuriken Savant first (the plan's core), then Sensei Oni-chan, Scarlet Echo. Count summons per fight; aim for 4+.",
-   "endgame": "T5: Nightclaw Posse (Taunt front), Saya's Fist in slot 6 with Rin Shadowstrike, Front-loaded Shadybunny with a cheap Ninja to its left (Ephemeral Shade or a Straw Hat; destroying it isn't stated to be a death) for 2 extra Kickstart summons (Personal Trainer + its exact copy), Tekko Reaper. With the December Oni Spirit relic (Relic_SK_7_1, capture): slot 1 Kabukingpin captures slot 2 She-nobi Elite, which re-enters with its Ambush when Kingpin dies. The captured unit shares the damage Kingpin takes (official Capture example), so make sure it has more HP than Kingpin's killing blow.",
+   "opener": "T1: Purr-fect Phantom kept in hand, Straw Hat Outcast and Ephemeral Shade on board. T2: Waylayer Lotus, She-nobi Elite, Zen Protocol; take Scrolling Jutsu. Keep 1 slot open at combat start for the Kickstart summons.",
+   "midgame": "T3 with Weekly Wages: Iron-Grip Ambushido, Kabukingpin, Shanubros. T4: Shuriken Savant first (the plan's core), then Sensei Oni-chan, Scarlet Echo. Count summons per fight; aim for 4+.",
+   "endgame": "T5: Nightclaw Posse (Taunt front), Saya's Fist in slot 6 with Rin Shadowstrike, Front-loaded Shadybunny with a cheap Ninja to its left (Ephemeral Shade or a Straw Hat; destroying it isn't stated to be a death) for 2 extra Kickstart summons (Personal Trainer + its exact copy), Tekko Reaper. With the January Oni Spirit relic (Relic_S8_32): a plain copy of a unit in your hand is summoned at every Kickstart when you have space. Keep an Ambush Ninja such as She-nobi Elite in hand and leave one seat of this board empty to use it.",
    "keyPieces": [
     "Waylayer Lotus",
     "Straw Hat Outcast",
@@ -3612,10 +3691,10 @@
     "Hana Uchita"
    ],
    "relics": [
-    "Tiger Claw",
-    "Bamboo Gear",
-    "Fury Strike Gloves",
-    "Oni Spirit#Relic_SK_7_1"
+    "Scrolling Jutsu#Relic_SK_7_4",
+    "Weekly Wages",
+    "No Mercy",
+    "Oni Spirit#Relic_S8_32"
    ],
    "loadout": [
     {
@@ -3738,9 +3817,9 @@
   },
   {
    "name": "Twinblade Hand Carry",
-   "opener": "T1: Purr-fect Phantom in hand, Straw Hat Outcast. T2: Phantom Invoker (pulls and buffs hand units), Zen Protocol for hand bodies, She-nobi Elite; take Tiger Claw. Start keeping 2-3 units in hand from turn 2 (Vargul Boneweaver feeds them every Kickstart).",
-   "midgame": "T3: Shinobro Alliance (hand +2/+2 permanently), Kabukingpin, Ambushido Aftershock; Bamboo Gear refreshes. T4: Raijin Surge into hand, Mentor Oni-chan, Scarlet Ruse. Fill the hand with high-DMG units of any faction.",
-   "endgame": "T5: Kunoichi Twinblade stays IN HAND; Scarlet Ruse and Kabukingpin put copies on the board each fight. Nightclaw Posse adds +4/+4 to hand per summon; Shadybunny Alpha and Saya's Deep-Squat Disciple as further hand-fed Ambush units. Cast spells immediately to keep hand slots for units. Relic: the December Oni Spirit is the capture version (slot 1 captures slot 2); the hand-copy Oni Spirit that copies Twinblade at Kickstart is not in the December rotation.",
+   "opener": "T1: Purr-fect Phantom in hand, Straw Hat Outcast. T2: Phantom Invoker (pulls and buffs hand units), Zen Protocol for hand bodies, She-nobi Elite; take Scrolling Jutsu. Start keeping 2-3 units in hand from turn 2 (Vargul Boneweaver feeds them every Kickstart).",
+   "midgame": "T3: Shinobro Alliance (hand +2/+2 permanently), Kabukingpin, Ambushido Aftershock; Weekly Wages for refreshes. T4: Raijin Surge into hand, Mentor Oni-chan, Scarlet Ruse. Fill the hand with high-DMG units of any faction.",
+   "endgame": "T5: Kunoichi Twinblade stays IN HAND; Scarlet Ruse and Kabukingpin put copies on the board each fight. Nightclaw Posse adds +4/+4 to hand per summon; Shadybunny Alpha and Saya's Deep-Squat Disciple as further hand-fed Ambush units. Cast spells immediately to keep hand slots for units. Relic: the January Oni Spirit is the hand-copy version, the best one for this plan. With a slot open at combat start it summons a plain copy of a unit in your hand every fight, and a Twinblade copy counts the whole hand.",
    "keyPieces": [
     "Kunoichi Twinblade",
     "Scarlet Ruse",
@@ -3759,10 +3838,10 @@
     "Daisuke Wada"
    ],
    "relics": [
-    "Tiger Claw",
-    "Bamboo Gear",
-    "Fury Strike Gloves",
-    "Oni Spirit#Relic_SK_7_1"
+    "Scrolling Jutsu#Relic_SK_7_4",
+    "Weekly Wages",
+    "No Mercy",
+    "Oni Spirit#Relic_S8_32"
    ],
    "loadout": [
     {
@@ -3885,9 +3964,9 @@
   },
   {
    "name": "Raijin Ambush Loop",
-   "opener": "T1: Purr-fect Phantom (hand), Straw Hat Outcast. T2: Waylayer Lotus, Zen Protocol, She-nobi Elite; Tiger Claw.",
-   "midgame": "T3: Iron-Grip Ambushido (priority), Shinobro Alliance, Undercover Mastermind; Bamboo Gear. Play Alliance + Mastermind for replays. T4: Whirling Raijin, Gym-Rat Shuriken, Scarlet Ruse; Fury Strike Gloves Multistrike for Iron-Grip.",
-   "endgame": "T5: Front-loaded Shadybunny right of Whirling Raijin (back row slots 4-5), Drop-Set Tekko capturing an Ambush ally, Saya's Deep-Squat Disciple to re-trigger Raijin, Pouncing Nightclaw. With the December Oni Spirit (capture version): slot 1 Kabutitan (or Kingpin) captures slot 2 Shinobro Alliance.",
+   "opener": "T1: Purr-fect Phantom (hand), Straw Hat Outcast. T2: Waylayer Lotus, Zen Protocol, She-nobi Elite; Scrolling Jutsu.",
+   "midgame": "T3: Iron-Grip Ambushido (priority), Shinobro Alliance, Undercover Mastermind; Weekly Wages. Play Alliance + Mastermind for replays. T4: Whirling Raijin, Gym-Rat Shuriken, Scarlet Ruse; No Mercy for a First Strike attacker.",
+   "endgame": "T5: Front-loaded Shadybunny right of Whirling Raijin (back row slots 4-5), Drop-Set Tekko capturing an Ambush ally, Saya's Deep-Squat Disciple to re-trigger Raijin, Pouncing Nightclaw. The January Oni Spirit copies a unit from your hand at Kickstart when you have space, so an Ambush unit in hand gives one more trigger if you leave a seat open.",
    "keyPieces": [
     "Whirling Raijin",
     "Front-loaded Shadybunny",
@@ -3905,10 +3984,10 @@
     "Scroll Merchant Kin"
    ],
    "relics": [
-    "Tiger Claw",
-    "Bamboo Gear",
-    "Fury Strike Gloves",
-    "Oni Spirit#Relic_SK_7_1"
+    "Scrolling Jutsu#Relic_SK_7_4",
+    "Weekly Wages",
+    "No Mercy",
+    "Oni Spirit#Relic_S8_32"
    ],
    "loadout": [
     {

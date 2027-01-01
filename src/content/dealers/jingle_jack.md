@@ -6,7 +6,7 @@ order: 3
 
 [[dealer:jingle_jack]] is the Neutral dealer (shopkeeper SK_3). He is currently the only neutral dealer, and he is locked into every player's lineup (official Overhaul FAQ). He has the standard 20 unit slots (3 at Tier 1, 4 each at Tiers 2–4, 5 at Tier 5) and 105 collectible cards. Unlike every other dealer, he has **no heroes and no relics** (official).
 
-> **How to read this page.** Stats, tiers and rarities come from the official wiki data. Card effect text comes from the community planner at arcanerushed.app, last synced to app 2.11.10 on 2026-10-01. A community creator reported a Bjorn nerf on 2026-10-16, which may not be reflected here. "Community tier" is the planner's grade. It is opinion, not official.
+> **How to read this page.** Stats, tiers and rarities come from the official wiki data. Card effect text comes from the community planner at arcanerushed.app, last refreshed on 2027-01-01 (Season 10), and it shows Double-Trouble Bjorn at 5 uses and Booker Bjorn at 6. Most grades are votes from before Season 10. "Community tier" is the planner's grade. It is opinion, not official.
 
 ## Identity & how neutrals win
 
@@ -88,7 +88,7 @@ Stats are the base DMG/HP of the slot. Every version in a slot shares them, and 
 
 | Slot | Unit (pick) | Stats | Why it matters |
 |---|---|---|---|
-| Bjorn | [[unit:Double-Trouble Bjorn]] (alt: [[unit:Booker Bjorn]]) | 12/4 | "Your Death abilities trigger twice in combat" (5 uses). Golden, they trigger three times. The strongest neutral card for Death-heavy factions. Community tier S. Booker doubles only the ally in front of it. |
+| Bjorn | [[unit:Double-Trouble Bjorn]] (alt: [[unit:Booker Bjorn]]) | 12/4 | "Your Death abilities trigger twice in combat" (5 uses). Golden, they trigger three times. The strongest neutral card for Death-heavy factions. Community tier S. Booker doubles only the ally in front of it but has 6 uses. Golden Booker covers the whole front row with 12 uses, which lasts far longer than either Double-Trouble version when three Death units stand in front. |
 | Shakka | [[unit:Sovereign Shakka]] (alts: [[unit:Pumped-Up Shakka]], [[unit:Vengeful Shakka]]) | 10/7 | Sovereign: End Turn, different allies +4/+4 for each different faction on the board. It grows every turn. Community tier S. Vengeful steals Taunt from all enemies at Kickstart. Pumped-Up has Revive and absorbs dead allies' DMG. |
 | Shay | [[unit:Shay Everlight]] **or** [[unit:Shay the Warden]] | 9/2 | These share a slot. Everlight: Taunt, and on death gives allies a random keyword (S). Warden: Taunt, and Kickstart gives Barrier to your Taunt units (A). Pick Warden for Taunt-heavy factions like the Vaultkeepers and Uruks. |
 | Death Metal | [[unit:Thrashing Death Metal]] | 8/5 | "Sell: get a Warhorse for each different faction on your board." It turns a mixed board into extra cards. Community tier S. Warhorse is a 2/3 Neutral token whose card art reads "Play: Give an ally of each faction and a different Neutral unit +4/+4." |
@@ -141,15 +141,24 @@ Avoid [[hero:Thickskin Milos]] (Gulfang) if you rely on neutrals: at Kickstart i
 
 ## Relics (from other dealers)
 
-Jack has no relics. Relics in the **December 2026** rotation of other dealers that interact with neutral cards:
+Jack has no relics. Relics in the **January 2027** rotation (1 January to 1 February) of other dealers that interact with neutral cards:
+
+- [[relic:Imperial Urn]] (Xochi, T3): when you sacrifice or sell a unit, other units get +2/+2. Doggos, Warhorses and other cheap sales all count.
+- [[relic:Soul Gem#Relic_SK_16_6]] (Mortimer, T4): at Start Turn, get a plain copy of the last ally that died last combat (2 uses). The text no longer asks for an Undead, so a neutral counts.
+- [[relic:Rejuvenate Elixir#Relic_S8_4]] (Mortimer, T3): 2 random allies get Revive and +3/+3. Revive gives a Death unit a second death.
+- [[relic:Tricksta Vuvuzela]] (Fiddle, T4): Kickstart: give an ally Revive.
+- [[relic:Naughty Spanker#Relic_SK_4_10]] (Fiddle, T5): at Start Turn, get a random Golden unit with a Death ability (1 use). The text doesn't limit it to Goblins.
+- [[relic:Lazer Pistol]] (Mimi, T4): when you sell a unit, the next unit you play gets 2 random keywords (3 uses). A Doggo is a cheap sale for it.
+
+December 2026 offered these instead, and they may return:
 
 - [[relic:Prohibited Rum#Relic_SK_9_3]] (Tuck, T4): get 2 Baewatch Treasures for each Neutral you sell this turn (the card shows "4 left this turn").
-- [[relic:Voidbound Blade]] (Mortimer, T4): the December rotation offers its Epic level, "Kickstart: Trigger the Death ability of a random ally." It may combine with Bjorn; not confirmed.
+- [[relic:Voidbound Blade]] (Mortimer, T4): Epic level, "Kickstart: Trigger the Death ability of a random ally." It may combine with Bjorn; not confirmed.
 - [[relic:Makeshift Spork#Relic_SK_4_1]] (Fiddle, T2): your first refresh each turn shows only units with Death abilities, including neutral ones. It helps you find the Death chain.
 
 ## Spells
 
-- Jack has no dealer spells. **Dealer Spells** for Clan War and Gauntlet come from one pool of 18 shared by all players (official Spells entry). The official Spells entry says the pool "changes each season"; the official rotation data shows it has changed weekly since June 2026. All 167 dealer spells have effect text on our [Spells](/spells) page, transcribed from the official card art (card-art transcription).
+- Jack has no dealer spells. **Dealer Spells** for Clan War and Gauntlet come from one pool of 18 shared by all players (official Spells entry). The official Spells entry says the pool "changes each season"; the official rotation data shows it has changed weekly since June 2026. All 173 dealer spells have effect text on our [Spells](/spells) page, transcribed from the official card art (card-art transcription).
 - Jack's in-run tools are the **Taunt keyword spell** from [[unit:Doubletime Battle Caster]] (also made by Barmund's [[unit:Inebriated Minstrel]]) and the Doggo and Warhorse tokens. The Taunt Spell gives a unit Taunt, the Doggo has no ability, and the Warhorse's Play buffs one ally of each faction plus a different Neutral by +4/+4 (token text transcribed from card art).
 
 ## Positioning
@@ -201,7 +210,7 @@ Collection advice: Jack appears in every run, and in Clan War too (9 factions pl
 
 - **No faction buffs.** Neutrals miss every race-locked buff, so a board that is mostly neutral falls behind a committed faction late.
 - **Fragile Tier 5 bodies.** Bjorn (12/4) and Shay (9/2) die quickly once reached. Flying attackers go for the back row once enemy Taunts are gone (community-recorded rule).
-- **Bjorn depends on its counter and its text.** Double-Trouble Bjorn's "(5 left!)" caps the doubled triggers. A Bjorn nerf was reported on 2026-10-16, so check the live card text.
+- **Bjorn depends on its counter and its text.** Double-Trouble Bjorn's "(5 left!)" caps the doubled triggers. Booker Bjorn has 6 (12 golden).
 - **Shared tools.** Every opponent also has Jack, so expect enemy Jokes. Attack them with a small unit first, or use Taunt-stealing ([[unit:Vengeful Shakka]]) and row-swapping ([[unit:Getova Here]]) to control what they hit.
 
 ## Common mistakes

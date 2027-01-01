@@ -1,8 +1,8 @@
 {
  "dealer": "elyra",
  "faction": "Arcanist",
- "asOfSeason": 9,
- "summary": "Elyra's Arcanists win by casting as many Focus Spells as possible each turn (every Focus unit on the board hands you its Fading spell at Start Turn and again when played) and turning the cast count into permanent stats: Harmonic Astrolabe (End Turn: +10/+10 to all, repeated once more per UNIQUE spell cast), Spellweaver Beatrix (+6/+6 to all per cast, on Kickstart and on every Attack) and Starbound Zephyr's spell cast last and recast by Recursive Fizzlewick. Secondary axes: Channel (Moonlit Strix, Elixir-Master Potioneer, Feather-Storm Zephyr, fed by Focus, Coin and keyword spells), 'this game' counters (Tempestuous Strix, Steadfast Auraweaver) and Core-Crystal Astrolabe making every cast on a unit +10/+10 permanent. The board holds only 6 units, so the real limit is how many Focus units plus payoffs fit at once.",
+ "asOfSeason": 10,
+ "summary": "Elyra's Arcanists win by casting as many Focus Spells as possible each turn (every Focus unit on the board hands you its Fading spell at Start Turn and again when played) and turning the cast count into permanent stats: Harmonic Astrolabe (End Turn: +12/+12 to all, repeated once more per UNIQUE spell cast), Spellweaver Beatrix (+6/+6 to all per cast, on Kickstart and on every Attack) and Starbound Zephyr's spell cast last and recast by Recursive Fizzlewick. Captain Beatrix is the steady alternative: +6/+5 to all, permanently, for every Focus, Keyword or Coin spell, already in the shop. Secondary axes: Channel (Moonlit Strix, Elixir-Master Potioneer, Zephyr Handler, fed by Focus, Coin and keyword spells), 'this game' counters (Tempestuous Strix, Steadfast Auraweaver) and Core-Crystal Astrolabe making every cast on a unit +10/+10 permanent. The board holds only 6 units, so the real limit is how many Focus units plus payoffs fit at once.",
  "triggers": [
   {
    "trigger": "Focus (Focus Spell generation)",
@@ -37,6 +37,11 @@
     "Monolithic Talos",
     "Attack-Mode Talos",
     "Titanic Talos",
+    "Hype-Man Talos",
+    "Captain Beatrix",
+    "Winger Beatrix",
+    "Goal-Horn Spire",
+    "Arena Spire",
     "Zephyr",
     "Zephyr Handler",
     "Feather-Storm Zephyr",
@@ -63,9 +68,7 @@
     "Timebender",
     "Astrid",
     "Mentor Hans",
-    "Lily",
-    "Beatrix's Decree",
-    "Tome of Wisdom"
+    "Lily"
    ],
    "payoffs": [
     "Harmonic Astrolabe",
@@ -89,9 +92,9 @@
     "Invincible Cartomancer",
     "Sir Hoots",
     "Errol Wilkins",
-    "Phantom Quill"
+    "Warm-Up Auraweaver"
    ],
-   "notes": "Focus: 'Get my Focus Spell with Fading when you play me and at the start of each turn.' Seven slots carry Focus (Scribe, Herbalist, Magister, Spellwhip, Conjurer, Talos, Zephyr). Only one version per slot can be equipped, so you can have at most 7 different 'unit' Focus Spells. Random sources (Neophyte, Cartomancer, Trio, Timebender, Whirling Conjurer, Astrid, Mentor Hans, Lily, Beatrix's Decree; in Clan War Prep Runs / Gauntlet also the Yule Express dealer spell) can roll any of the 35. Fading: uncast Focus-keyword spells are discarded at End Turn. Only Focus units that are ON THE BOARD at Start Turn hand out spells, and the board has 6 slots shared with your payoffs, so a realistic turn is 3-5 unit spells plus random extras."
+   "notes": "Focus: 'Get my Focus Spell with Fading when you play me and at the start of each turn.' Nine slots can carry Focus: Scribe, Herbalist, Magister, Spellwhip, Conjurer, Talos and Zephyr, plus Beatrix (Captain or Winger version) and Spire (Goal-Horn or Arena version). Only one version per slot can be equipped, so you can have at most 9 different 'unit' Focus Spells. Random sources (Neophyte, Cartomancer, Trio, Timebender, Whirling Conjurer, Astrid, Mentor Hans, Lily; the Beatrix's Decree relic when it is in rotation; in Clan War Prep Runs / Gauntlet also the Yule Express dealer spell) can roll any of the 40. Fading: uncast Focus-keyword spells are discarded at End Turn. Only Focus units that are ON THE BOARD at Start Turn hand out spells, and the board has 6 slots shared with your payoffs, so a realistic turn is 3-5 unit spells plus random extras."
   },
   {
    "trigger": "Channel (X) (Focus, Keyword or Coin spell cast)",
@@ -103,7 +106,9 @@
     "Warped Timebender",
     "Riposting Timebender",
     "Surging Spire",
-    "Surging Fizzlewick"
+    "Surging Fizzlewick",
+    "Top-Line Trio",
+    "Line-Change Trio"
    ],
    "payoffs": [
     "Moonlit Strix",
@@ -119,21 +124,23 @@
     "Warded Spire",
     "Hovering Spire",
     "Spire",
+    "Captain Beatrix",
+    "Winger Beatrix",
     "Supreme Beatrix",
     "Luminescent Beatrix",
     "Beatrix",
     "Zephyr",
+    "Britta Brighteyes",
     "Zephyr Handler",
     "Feather-Storm Zephyr",
-    "Britta Brighteyes"
+    "Dangler Fizzlewick"
    ],
-   "notes": "Channel (X): 'When you cast X Focus, Keyword or Coin spells, do something.' Coin Spells (Nocturnal/Slumbering Bubo; the Yule Express dealer spell in Clan War Prep Runs / Gauntlet) and keyword spells (Doubletime Battle Caster's Taunt Spell) count. Dealer spells (Rebounding Trinket, Oaken Edge, ...) are none of these, so they don't count. Strix and Potioneer Channel(1) payouts are permanent in the shop. Overseer Strix's triple lasts until next turn."
+   "notes": "Channel (X): 'When you cast X Focus, Keyword or Coin spells, do something.' Coin Spells (Nocturnal/Slumbering Bubo; the Yule Express dealer spell in Clan War Prep Runs / Gauntlet) and keyword spells (Doubletime Battle Caster's Taunt Spell) count. Dealer spells (Rebounding Trinket, Oaken Edge, ...) are none of these, so they don't count. Strix and Potioneer Channel(1) payouts are permanent in the shop. Overseer Strix's triple lasts until next turn. Captain and Winger Beatrix pay the whole team permanently on every tick. Feather-Storm Zephyr needs 3 casts per improvement (Channel(3): +2/+2), so the Epic Zephyr Handler (Channel(1): +1/+1) grows faster. Dangler Fizzlewick's Channel(2) only works in combat."
   },
   {
    "trigger": "Cast count: 'this turn' / 'unique this turn' / 'this game' / 'last turn'",
    "enablers": [
     "Whirling Conjurer",
-    "Beatrix's Decree",
     "Astrid",
     "Mentor Hans",
     "Transcendent Spire",
@@ -153,14 +160,17 @@
     "Muffled Auraweaver",
     "Tempestuous Strix",
     "Cosmic Astrolabe",
-    "Errol Wilkins"
+    "Errol Wilkins",
+    "Warm-Up Auraweaver",
+    "Ice-Doc Ambrose"
    ],
-   "notes": "UNIQUE this turn: Harmonic Astrolabe, Archmagus Fizzlewick (run different Focus units). ANY this turn: Spellweaver/Radiant Beatrix, Starbound Zephyr, Bound/Auraweaver (duplicates count). THIS GAME: Tempestuous Strix, Steadfast/Muffled Auraweaver, Errol Wilkins (every spell, cast early). LAST TURN: Cosmic Astrolabe. Check the (Cast: N) counter on the card. The Yule Express dealer spell (Clan War Prep Runs / Gauntlet only) fills the hand with spells to cast."
+   "notes": "UNIQUE this turn: Harmonic Astrolabe, Archmagus Fizzlewick (run different Focus units). ANY this turn: Spellweaver/Radiant Beatrix, Starbound Zephyr, Bound/Auraweaver (duplicates count). THIS GAME: Tempestuous Strix, Steadfast/Muffled Auraweaver, Errol Wilkins (every spell, cast early). LAST TURN: Cosmic Astrolabe, Warm-Up Auraweaver. THIS COMBAT: Ice-Doc Ambrose (needs 40 Spells in one combat). Check the (Cast: N) counter on the card. The Yule Express dealer spell (Clan War Prep Runs / Gauntlet only) fills the hand with spells to cast."
   },
   {
    "trigger": "End Turn",
    "enablers": [
-    "Mentor Hans"
+    "Mentor Hans",
+    "Number-One Hand"
    ],
    "payoffs": [
     "Harmonic Astrolabe",
@@ -173,7 +183,8 @@
     "Owlbert",
     "Maxwell",
     "Sovereign Shakka",
-    "Overseer Shakka"
+    "Overseer Shakka",
+    "Bench Boss V"
    ],
    "notes": "End Turn happens in the shop phase, so 'give' effects without 'until next turn' are permanent. The order of several End Turn effects isn't documented."
   },
@@ -181,8 +192,7 @@
    "trigger": "Start Turn",
    "enablers": [
     "Transcendent Spire",
-    "Astrid",
-    "Tome of Wisdom"
+    "Astrid"
    ],
    "payoffs": [
     "Cosmic Astrolabe",
@@ -204,8 +214,7 @@
     "Zephyr",
     "Astral Zephyr",
     "Voltimand",
-    "Dean Crystallos",
-    "Rune Pouch"
+    "Dean Crystallos"
    ],
    "payoffs": [
     "Spellweaver Beatrix",
@@ -220,14 +229,16 @@
     "Getova the Mighty",
     "Lightweaver Ambrose"
    ],
-   "notes": "Kickstart = start of combat. Focus Spells can GRANT Kickstart abilities: Titanic Talos ('Kickstart: Double my DMG'), Zephyr family ('Kickstart: Gain +2/+2', improved by Channel), Astral Zephyr ('Kickstart: Summon an exact copy of me'). Combat gains are temporary unless the text says 'permanently' (Spellweaver Beatrix does). Lightweaver Ambrose is listed as a payoff because Titanic Talos's spell gives it 'Kickstart: Double my DMG'; it has no Kickstart of its own."
+   "notes": "Kickstart = start of combat. Focus Spells can GRANT Kickstart abilities: Titanic Talos ('Kickstart: Double my DMG'), Zephyr family ('Kickstart: Gain +2/+2', improved by Channel), Astral Zephyr ('Kickstart: Summon a plain copy of me, then give it my DMG and keywords'). Combat gains are temporary unless the text says 'permanently' (Spellweaver Beatrix does). Lightweaver Ambrose is listed as a payoff because Titanic Talos's spell gives it 'Kickstart: Double my DMG'; it has no Kickstart of its own."
   },
   {
    "trigger": "Attack",
    "enablers": [
     "Attack-Mode Talos",
     "Warped Timebender",
-    "Lightweaver Ambrose"
+    "Lightweaver Ambrose",
+    "Top-Line Trio",
+    "Line-Change Trio"
    ],
    "payoffs": [
     "Spellweaver Beatrix",
@@ -236,7 +247,7 @@
     "Overseer Strix",
     "Lightweaver Ambrose"
    ],
-   "notes": "Attack: 'Something happens the moment before this unit attacks.' Multistrike (Warped Timebender, Lightweaver Ambrose, Attack-Mode Talos's spell; the Oaken Edge dealer spell in Clan War Prep Runs / Gauntlet) = 2 Attack triggers. Golden Lightweaver's text has no Multistrike."
+   "notes": "Attack: 'Something happens the moment before this unit attacks.' Multistrike (Warped Timebender, Lightweaver Ambrose, Attack-Mode Talos's spell; the Oaken Edge dealer spell in Clan War Prep Runs / Gauntlet) = 2 Attack triggers. Top-Line and Line-Change Trio cast a Focus unit's targetable Focus Spell when that unit attacks."
   },
   {
    "trigger": "Play",
@@ -257,7 +268,8 @@
   {
    "trigger": "Sell",
    "enablers": [
-    "Hustling Coinflipper"
+    "Hustling Coinflipper",
+    "Owl-Crest Jersey"
    ],
    "payoffs": [
     "Gleaming Neophyte",
@@ -289,7 +301,9 @@
     "Slumbering Bubo",
     "Pedantic Bubo",
     "Monolithic Talos",
-    "Triggered Doggo"
+    "Triggered Doggo",
+    "Warm-Up Auraweaver",
+    "Dangler Fizzlewick"
    ],
    "notes": "Scribe spells give 'Death: Summon a Triggered Doggo' to a unit (until next turn). Bubo Death gives Coin Spells or Coins next turn. Monolithic Talos's Death gives Mend. The Triggered Demise dealer spell (Clan War Prep Runs / Gauntlet only) fires a Death ability in the shop."
   },
@@ -306,9 +320,11 @@
     "Panicked Timebender",
     "Charging Timebender",
     "Timebender",
-    "Battlemage Valerie"
+    "Battlemage Valerie",
+    "Goal-Horn Spire",
+    "Arena Spire"
    ],
-   "notes": "Avenge counts ally deaths in combat. Doggos from Scribe spells are extra deaths."
+   "notes": "Avenge counts ally deaths in combat. Doggos from Scribe spells are extra deaths. Goal-Horn and Arena Spire only cast Focus Spells that other sources already cast in that combat, so they need another combat caster, such as Top-Line Trio or Warped Timebender."
   },
   {
    "trigger": "Hurt",
@@ -414,10 +430,10 @@
    ],
    "howItWorks": [
     "Focus (keyword): 'Get my Focus Spell with Fading when you play me and at the start of each turn.' Every Focus unit on the board puts one spell in your hand each Start Turn.",
-    "Harmonic Astrolabe: 'End Turn: Give your units +10/+10. Repeat for each unique Focus Spell you cast this turn.' The buff fires once, then once more per UNIQUE spell, so N unique casts = (N+1) x +10/+10. Duplicates add nothing: run one Focus unit per slot (Scribe, Herbalist, Magister, Spellwhip, Conjurer, Talos, Zephyr each give a different spell).",
+    "Harmonic Astrolabe: 'End Turn: Give your units +12/+12. Repeat for each unique Focus Spell you cast this turn.' The buff fires once, then once more per UNIQUE spell, so N unique casts = (N+1) x +12/+12. Duplicates add nothing: run one Focus unit per slot (Scribe, Herbalist, Magister, Spellwhip, Conjurer, Talos, Zephyr each give a different spell, and so do Captain Beatrix and Goal-Horn or Arena Spire).",
     "Whirling Conjurer's spell ('Get a different Focus Spell') is itself one unique cast AND hands you a second, different spell: 2 unique casts from one board slot.",
-    "Cast every spell before End Turn. With 5 unique casts that is 6 x +10/+10 = +60/+60 to EVERY unit, every turn, permanently (End Turn happens in the shop phase and the text has no 'until next turn').",
-    "Board math: only 6 board slots. Harmonic + a Taunt front unit leave 4 slots for Focus units, so the uniques beyond 4 come from random sources (Whirling Conjurer, Astrid, Mentor Hans, Beatrix's Decree, Tome of Wisdom's free Focus unit played that turn)."
+    "Cast every spell before End Turn. With 5 unique casts that is 6 x +12/+12 = +72/+72 to EVERY unit, every turn, permanently (End Turn happens in the shop phase and the text has no 'until next turn').",
+    "Board math: only 6 board slots. Harmonic + a Taunt front unit leave 4 slots for Focus units, so the uniques beyond 4 come from random sources (Whirling Conjurer, Astrid, Mentor Hans)."
    ],
    "timing": {
     "shopTier": 4,
@@ -425,13 +441,13 @@
     "stage": "Group Stage and Final Stage"
    },
    "positioning": "Astrolabe sits in the back row (slot 4-6) behind a Taunt unit. It does its work at End Turn, so it only has to survive to be on the board, not to win fights. The Focus units with low HP (Magister 2/1, Spellwhip 4/1) also go in the back row.",
-   "payoff": "(1 + unique casts) x +10/+10 to every unit per turn: 4 unique = +50/+50, 6 unique = +70/+70 (golden: (1 + N) x +20/+20).",
+   "payoff": "(1 + unique casts) x +12/+12 to every unit per turn: 4 unique = +60/+60, 6 unique = +84/+84 (golden: (1 + N) x +24/+24).",
    "counters": [
     "Fast aggro that kills you before Tier 4",
     "Running duplicate Focus units (copies of the same spell add nothing)",
     "A full hand: Start Turn spells that arrive into a full 6-card hand are destroyed"
    ],
-   "notes": "Golden Harmonic Astrolabe gives +20/+20 per unique spell. Random-spell sources (Beatrix's Decree, Astrid, Mentor Hans, Lily, Whirling Conjurer, Concentric Trio, Wall-Breaking Cartomancer) add more uniques because they can roll any of the 35 Focus Spells. Budget: Dormant Astrolabe (Epic, +6/+6 per cast on a unit) is a different effect, not a cheaper Harmonic. The order in which several End Turn abilities resolve is not documented. Check the (Cast: N) counters before you end the turn."
+   "notes": "Golden Harmonic Astrolabe gives +24/+24 per unique spell. Random-spell sources (Astrid, Mentor Hans, Lily, Whirling Conjurer, Concentric Trio, Wall-Breaking Cartomancer) add more uniques because they can roll any of the 40 Focus Spells. Budget: Dormant Astrolabe (Epic, +6/+6 per cast on a unit) is a different effect, not a cheaper Harmonic. End Turn abilities go off in slot order 1-6 (official). Check the (Cast: N) counters before you end the turn."
   },
   {
    "id": "engine-spellweaver-barrage",
@@ -482,18 +498,18 @@
     "stage": "Final Stage especially"
    },
    "positioning": "Beatrix in the back row (slot 4-6) so it survives long enough to attack. It is only 4/4 base. Slot 5 behind a Taunt unit (Archmagus Fizzlewick, Monolithic Talos or Binder Ambrose) in slot 2. Back-row units attack after the front row (order 1 to 6), so it needs to be alive when its turn comes.",
-   "payoff": "5 casts: Kickstart +30/+30 to all units. With Multistrike, 2 Attack triggers add +60/+60 more: +90/+90 permanently to every unit per combat. Golden: +8/+8 per cast, about +120/+120.",
+   "payoff": "5 casts: Kickstart +30/+30 to all units. With Multistrike, 2 Attack triggers add +60/+60 more: +90/+90 permanently to every unit per combat. Golden: +12/+12 per cast, +180/+180.",
    "counters": [
     "Burst or Piercing that kills Beatrix before she attacks (then only the Kickstart pays out)",
     "Snipers that hit the back row (Flying)"
    ],
-   "notes": "The golden upgrade is small (+6 to +8 per cast). Prioritise golden Recursive Fizzlewick or Harmonic Astrolabe first. Spellweaver shares the Beatrix slot with Radiant and Supreme Beatrix, so pick one per loadout. Budget: Luminescent Beatrix (Epic) is a different row-buff effect. Attack-Mode Talos's spell is 'until next turn', so recast it every turn on Beatrix."
+   "notes": "The golden version doubles every payout, so it is worth tripling right after Harmonic Astrolabe. Spellweaver shares the Beatrix slot with Captain, Radiant and Supreme Beatrix, so pick one per loadout. Captain pays less but pays in the shop, with no risk of dying first. Budget: Luminescent Beatrix (Epic) is a different row-buff effect. Attack-Mode Talos's spell is 'until next turn', so recast it every turn on Beatrix."
   },
   {
    "id": "engine-starbound-recursion",
    "name": "Starbound Recursion",
    "category": "engine",
-   "rating": "S",
+   "rating": "A",
    "pieces": [
     {
      "type": "unit",
@@ -517,7 +533,7 @@
     }
    ],
    "howItWorks": [
-    "Starbound Zephyr's Focus Spell: 'Give a unit +12/+12. Repeat for each Focus Spell you cast this turn.' It has no 'until next turn', so it is permanent.",
+    "Starbound Zephyr's Focus Spell: 'Give a unit +9/+9. Repeat for each Focus Spell you cast this turn.' It has no 'until next turn', so it is permanent.",
     "Cast your other Focus Spells first, then Starbound LAST so it counts every earlier cast.",
     "Recursive Fizzlewick: 'End Turn: Recast the last Focus Spell you cast this turn on to me 3 times.' The last spell was Starbound, so Fizzlewick gets three more Starbound casts.",
     "Core-Crystal Astrolabe: 'When you cast a Focus Spell on a unit, give it +10/+10 permanently.' The first cast clearly counts. Whether a Fizzlewick recast counts as 'you cast' is not stated; if it does, that is 4 x +10/+10."
@@ -528,13 +544,13 @@
     "stage": "Group Stage and Final Stage"
    },
    "positioning": "Fizzlewick is 6/9 with no Taunt, so put it in the back row behind a Taunt unit in the same column until it is huge. Once it has hundreds of stats, move it to the front as the wall.",
-   "payoff": "Starbound gives +12/+12 once plus once more per Focus Spell cast this turn: with 5 earlier casts that is about +72/+72 per cast, so 3 recasts put about +216/+216 on Fizzlewick per turn on top of the original cast (golden Fizzlewick: 6 recasts, about +430/+430).",
+   "payoff": "Starbound gives +9/+9 once plus once more per Focus Spell cast this turn: with 5 earlier casts that is about +54/+54 per cast, so 3 recasts put about +162/+162 on Fizzlewick per turn on top of the original cast (golden Fizzlewick: 6 recasts, about +324/+324).",
    "counters": [
     "Destroy or transform effects on a single carry (Deadly Joke: 'Destroy the enemy that killed me')",
     "Wide boards that ignore one big unit",
     "Forgetting the order: if the last spell is an 'until next turn' spell (Spellwhip Charmer, Herbalist buffs), the 3 recasts are temporary"
    ],
-   "notes": "Whether recasts also raise the 'cast this turn' count is not stated. Read the number on the spell. Recursive Fizzlewick and Archmagus Fizzlewick share a slot. The budget version Professor Fizzlewick (Epic) recasts a RANDOM spell you cast this turn 3 times, so to make it reliable cast mostly permanent spells. The order in which several End Turn abilities resolve is not documented. Check the (Cast: N) counters before you end the turn. Do not field Transcendent Spire with this line: it auto-casts Starbound's Start Turn copy immediately (with 0 earlier casts). With Mentor Hans, the order of his End Turn cast versus Fizzlewick's is undocumented: if Hans casts after you and before Fizzlewick, his random spell becomes 'the last Focus Spell'."
+   "notes": "Whether recasts also raise the 'cast this turn' count is not stated. Read the number on the spell. Recursive Fizzlewick and Archmagus Fizzlewick share a slot. The budget version Professor Fizzlewick (Epic) recasts a RANDOM spell you cast this turn 3 times, so to make it reliable cast mostly permanent spells. End Turn abilities go off in slot order 1-6 (official). Check the (Cast: N) counters before you end the turn. Do not field Transcendent Spire with this line: it auto-casts Starbound's Start Turn copy immediately (with 0 earlier casts). With Mentor Hans, the order of his End Turn cast versus Fizzlewick's is undocumented: if Hans casts after you and before Fizzlewick, his random spell becomes 'the last Focus Spell'."
   },
   {
    "id": "engine-core-crystal-lattice",
@@ -589,7 +605,7 @@
     "Losing Core-Crystal (it is the payoff, keep it out of reach)",
     "Spells that hit 'your units' or 'random' units may not count as 'cast on a unit'"
    ],
-   "notes": "Core-Crystal takes the Astrolabe slot (no Harmonic Astrolabe). It clearly works with single-target spells. For team spells ('Give your units ...') it is not stated whether each unit counts, so test before relying on it. Budget: Dormant Astrolabe (Epic) gives +6/+6 per cast on a unit (permanent). Astrolabe (Rare) gives only +6/+6 until next turn. Warded Spire's '(3 left!)' and Invincible Cartomancer's 'the first time' are not stated to reset each turn; treat them as limited."
+   "notes": "Core-Crystal takes the Astrolabe slot (no Harmonic Astrolabe). It clearly works with single-target spells. For team spells ('Give your units ...') it is not stated whether each unit counts, so test before relying on it. Budget: Dormant Astrolabe (Epic) gives +6/+6 per cast on a unit (permanent). Astrolabe (Rare) gives only +6/+6 until next turn. Warded Spire's '(3 left!)' and Invincible Cartomancer's 'the first time' are not stated to reset each turn; treat them as limited. Captain Beatrix's spell (Revive) and Goal-Horn or Arena Spire's spell (Piercing) also target one unit, so each adds +10/+10 to the carry on top of the keyword."
   },
   {
    "id": "engine-game-count-storm",
@@ -608,11 +624,6 @@
      "role": "payoff"
     },
     {
-     "type": "relic",
-     "name": "Beatrix's Decree",
-     "role": "enabler"
-    },
-    {
      "type": "hero",
      "name": "Astrid",
      "role": "enabler",
@@ -625,9 +636,9 @@
     }
    ],
    "howItWorks": [
-    "Tempestuous Strix: 'Has +8/+16 for each Focus Spell you cast this game.' This is a stat bonus that only grows. Channel(1) also gives it Revive, Mend or Taunt until next turn.",
+    "Tempestuous Strix: 'Ongoing: Has +8/+16 for each Focus Spell you cast this game.' This is a stat bonus that only grows. Channel(1) also gives it Revive, Mend or Taunt until next turn.",
     "Steadfast Auraweaver: 'Kickstart: Give me and the ally in front of me +5/+5 for each Focus Spell you cast this game.'",
-    "Every extra spell from Beatrix's Decree (first buy each turn), Astrid (Start Turn) and Concentric Trio (Focus units appearing in the Shop) is cast once and counts for the rest of the game."
+    "Every extra spell from Astrid (Start Turn) and Concentric Trio (Focus units appearing in the Shop) is cast once and counts for the rest of the game."
    ],
    "timing": {
     "shopTier": 4,
@@ -640,7 +651,7 @@
     "Early losses before the count is high",
     "'Destroy' effects on the Strix (Channel can give it Revive or Mend to answer this)"
    ],
-   "notes": "Golden Tempestuous: +16/+32 per cast this game. Golden Steadfast: +10/+10. Budget versions: Muffled Auraweaver (Epic, a random ally, combat) and Courier Strix (Epic, Piercing, +10 DMG permanently per Channel)."
+   "notes": "Golden Tempestuous: +16/+32 per cast this game. Golden Steadfast: +10/+10. Budget versions: Muffled Auraweaver (Epic, a random ally, combat) and Courier Strix (Epic, Piercing, +10 DMG permanently per Channel). The Beatrix's Decree relic adds a cast a turn when it is in rotation (not in January 2027)."
   },
   {
    "id": "engine-moonlit-channel",
@@ -660,7 +671,7 @@
     },
     {
      "type": "unit",
-     "name": "Feather-Storm Zephyr",
+     "name": "Zephyr Handler",
      "role": "payoff"
     },
     {
@@ -681,21 +692,21 @@
    ],
    "howItWorks": [
     "Channel (X): 'When you cast X Focus, Keyword or Coin spells, do something.' Coin Spells and keyword spells count, not only Focus Spells.",
-    "Moonlit Strix: 'Piercing. Channel(1): Give me +12/+6 permanently.' Elixir-Master Potioneer: 'Channel(1): Give your units +3 HP.' Feather-Storm Zephyr: 'Channel(1): Improve this by +2/+2 everywhere', so its Kickstart team buff grows with every cast all game.",
+    "Moonlit Strix: 'Piercing. Channel(1): Give me +12/+6 permanently.' Elixir-Master Potioneer: 'Channel(1): Give your units +3 HP.' Zephyr Handler: 'Channel(1): Improve this by +1/+1 everywhere', so its Kickstart team buff grows with every cast all game.",
     "Nocturnal Bubo: 'Play and Death: Get a Coin Spell.' A Coin Spell is one more Channel tick (Channel names Coin spells). Its card text is not in the data, but its card id is a gold-coin consumable. Fading comes from the Focus keyword, so nothing in the data makes Coin Spells fade: you can bank them for a big turn."
    ],
    "timing": {
     "shopTier": 4,
-    "turn": "Nocturnal Bubo turn 1, Elixir-Master at Tier 2, Moonlit Strix at Tier 4 (turns 6-7), Feather-Storm Zephyr at Tier 5",
+    "turn": "Nocturnal Bubo turn 1, Elixir-Master at Tier 2, Moonlit Strix at Tier 4 (turns 6-7), Zephyr Handler at Tier 5",
     "stage": "Group Stage and Final Stage"
    },
    "positioning": "Moonlit Strix (Piercing) in the front row, where its swings hit the enemy and the unit behind it in that column. Potioneer (3/1) and Zephyr in the back.",
-   "payoff": "6 casts in a turn: Moonlit +72/+36 permanently, every unit +18 HP permanently (Elixir-Master), and Feather-Storm's 'Kickstart: Gain +2/+2' grows by +12/+12.",
+   "payoff": "6 casts in a turn: Moonlit +72/+36 permanently, every unit +18 HP permanently (Elixir-Master), and Zephyr Handler's 'Kickstart: Gain +2/+2' grows by +6/+6.",
    "counters": [
     "Single-target removal on the Strix",
     "Taunt walls that absorb Piercing"
    ],
-   "notes": "Feather-Storm shares the Zephyr slot with Starbound and Astral Zephyr. Budget Zephyr Handler (Epic) improves by +1/+1 everywhere. Golden Moonlit gives +24/+12 per Channel."
+   "notes": "Zephyr Handler (Epic) beats the Legendary Feather-Storm here: Feather-Storm gains +2/+2 only every 3 casts, Handler +1/+1 on every cast. Both share the Zephyr slot with Starbound, which is the better pick if you want the stats on the Strix itself. Captain Beatrix fits the same spells: see Captain's Channel. Golden Moonlit gives +24/+12 per Channel."
   },
   {
    "id": "engine-arcane-surge-spiral",
@@ -740,7 +751,7 @@
     "stage": "Final Stage"
    },
    "positioning": "Surging Spire (3/7) in the front row where it gets hit and fires its Hurt. Surging Fizzlewick in the back row (Kickstart only needs it alive at the start of combat).",
-   "payoff": "After 10 casts Arcane Surge is +42/+42 (2 + 10 x 4). Surging Fizzlewick puts that on every unit at Kickstart (twice when golden).",
+   "payoff": "After 10 casts Arcane Surge is +42/+42 (2 + 10 x 4). Surging Fizzlewick puts that on every unit at Kickstart (golden casts Golden Arcane Surge).",
    "counters": [
     "Burst before the line matures",
     "It is all 'until next turn': the stats don't stay, the spell gets bigger"
@@ -772,7 +783,7 @@
    "howItWorks": [
     "Radiant Beatrix: 'End Turn: Give units in my row +10/+10. Repeat for each Focus Spell you cast this turn.' It counts ALL casts, not unique ones: N casts = (N+1) x +10/+10 to each unit in its row.",
     "Transcendent Spire: 'When you get a Focus Spell at the start of your turn, immediately cast it on Arcanist allies in my row.' Free casts that don't use hand space, onto the same row Beatrix buffs.",
-    "Cosmic Astrolabe in that row: 'Start Turn: Give me and the ally to my left +6/+12 for each Focus Spell you cast last turn.'",
+    "Cosmic Astrolabe in that row: 'Start Turn: Give me and the ally to my left +8/+16 for each Focus Spell you cast last turn.'",
     "Caveat: Transcendent Spire casts EVERY Start Turn Focus Spell immediately, so you lose control of targets and order (Ascending Spellwhip's absorb, Squeezing Conjurer's refresh and Starbound Zephyr's 'cast last' all fire at turn start). Run it with simple team/row spells, not with Starbound."
    ],
    "timing": {
@@ -786,13 +797,13 @@
     "Row-swap or column Piercing that kills the row",
     "It only buffs 3 units"
    ],
-   "notes": "Radiant Beatrix takes the same slot as Spellweaver Beatrix. Use Radiant when your casts are many but not unique (duplicate Focus units, random spells). Budget: Luminescent Beatrix (Epic: 'When you add a card, give allies in my row +1/+2')."
+   "notes": "Radiant Beatrix takes the same slot as Spellweaver Beatrix. Use Radiant when your casts are many but not unique (duplicate Focus units, random spells). Budget: Luminescent Beatrix (Epic: 'When you add a card, give allies in my row +1/+2'). Captain Beatrix is the whole-board alternative."
   },
   {
    "id": "engine-astral-mirror",
    "name": "Astral Mirror",
    "category": "engine",
-   "rating": "S",
+   "rating": "A",
    "pieces": [
     {
      "type": "unit",
@@ -816,8 +827,8 @@
     }
    ],
    "howItWorks": [
-    "Astral Zephyr's Focus Spell: 'Give an Arcanist +10/+10 and \"Kickstart: Summon an exact copy of me\" until next turn.'",
-    "Cast it on your biggest Arcanist (a Tempestuous Strix with its 'this game' bonus, or a Recursive Fizzlewick). At the start of combat a second, exact copy joins with all its stats and keywords.",
+    "Astral Zephyr's Focus Spell: 'Give an Arcanist +10/+10 and \"Kickstart: Summon a plain copy of me, then give it my DMG and keywords\" until next turn.'",
+    "Cast it on your highest-DMG Arcanist. At the start of combat a plain copy joins with that unit's DMG and keywords added, but not its built-up HP. Tempestuous Strix is the best target: its '+8/+16 for each Focus Spell you cast this game' is a printed Ongoing, so a plain copy should have the HP too (my reading; check it in game). A Recursive Fizzlewick copy has only 9 HP of its own.",
     "With Core-Crystal Astrolabe on the board, the cast itself also adds +10/+10 permanently to the carry."
    ],
    "timing": {
@@ -826,12 +837,119 @@
     "stage": "Final Stage"
    },
    "positioning": "Leave a board slot EMPTY so the copy has room to be summoned (6-slot board). The summoned copy takes that slot's place in the attack order, so keep the empty slot in the back row.",
-   "payoff": "Doubles your best unit every combat: a 300/500 carry becomes two.",
+   "payoff": "A second attacker with your carry's DMG every combat: a 300/500 Fizzlewick sends out a copy with 300 more DMG on a 6/9 body.",
    "counters": [
     "A full board (no space for the summon)",
-    "Single-target hard removal still only kills one copy"
+    "A copy without HP dies to the first hit unless it has Barrier, Revive or similar"
    ],
-   "notes": "Golden Astral Zephyr summons 2 copies (needs 2 empty slots). The text says 'an Arcanist', so it can't target neutral or other-faction carries. Astral Zephyr takes the Zephyr slot, so you cannot also equip Starbound Zephyr: Starbound's spell only comes from random sources (Whirling Conjurer, Astrid, Mentor Hans, Decree). If Astral's spell is the last one you cast, Recursive Fizzlewick recasts it 3 times on itself (+30/+30 until next turn); whether 3 copies of the granted Kickstart each summon is not stated. Community tier S."
+   "notes": "Golden Astral Zephyr summons one Golden copy with double the DMG (still one empty slot). The text says 'an Arcanist', so it can't target neutral or other-faction carries. Astral Zephyr takes the Zephyr slot, so you cannot also equip Starbound Zephyr: Starbound's spell only comes from random sources (Whirling Conjurer, Astrid, Mentor Hans). If Astral's spell is the last one you cast, Recursive Fizzlewick recasts it 3 times on itself (+30/+30 until next turn); whether 3 copies of the granted Kickstart each summon is not stated. Community tier S (voted before Season 10). Rated A here because the copy does not bring the carry's built-up HP."
+  },
+  {
+   "id": "engine-captain-channel",
+   "name": "Captain's Channel",
+   "category": "engine",
+   "rating": "A",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Captain Beatrix",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Nocturnal Bubo",
+     "role": "enabler"
+    },
+    {
+     "type": "item",
+     "name": "Coin Spell",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Whirling Conjurer",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Elixir-Master Potioneer",
+     "role": "payoff"
+    },
+    {
+     "type": "keyword",
+     "name": "Channel (X)",
+     "role": "engine"
+    }
+   ],
+   "howItWorks": [
+    "Captain Beatrix: 'Focus: Give an Arcanist Revive until next turn. Channel(1): Give your units +6/+5 permanently.' Every Focus, Keyword or Coin spell you cast is a permanent team buff, at once, in the shop.",
+    "She brings her own Focus Spell, so she also adds one cast (and one unique spell for Harmonic Astrolabe) every turn.",
+    "Nocturnal Bubo's Coin Spells count, and so do repeats of the same Focus Spell. Whirling Conjurer's spell hands you another spell: 2 casts from one seat.",
+    "Play her before you cast anything. Spells cast before she is on the board do nothing for her."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "turns 8+",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "Back row. Her work is done in the shop, so she does not have to survive the fight. Put her Revive on the unit you most need to live.",
+   "payoff": "6 casts in a turn = +36/+30 permanently to every unit (golden +72/+60), plus +18 HP from Elixir-Master Potioneer.",
+   "counters": [
+    "Arrives at Tier 5, so early aggression can get there first",
+    "Fading: casts you miss are gone"
+   ],
+   "notes": "Same slot as Spellweaver Beatrix, and the rating is my own (the planner grades her B). Spellweaver has the higher ceiling: with 6 casts and Multistrike she gives +108/+108, but only if she lives to attack. Captain is the safer pick and the better one with Coin and Keyword spells. Budget: Winger Beatrix (Epic) gives +3/+2 per cast and a Flying spell."
+  },
+  {
+   "id": "engine-top-line-power-play",
+   "name": "Power Play",
+   "category": "engine",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "unit",
+     "name": "Top-Line Trio",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Synchronized Magister",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Goal-Horn Spire",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Core-Crystal Astrolabe",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Captain Beatrix",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Top-Line Trio: 'When an Arcanist with Focus attacks, cast its targetable Focus Spell on a random Arcanist ally, once per different Focus Spell each combat. Repeat for every different keyword it has (up to 4).' Each Focus unit that gets to attack is 1 combat cast, plus 1 per keyword it has.",
+    "Use Focus units whose spell picks a target: Synchronized Magister (+3/+3), Draconic Scribe, Captain Beatrix (Revive), Goal-Horn Spire (Piercing). Team spells such as Lotus-Cutting Herbalist's are probably not 'targetable' (my reading).",
+    "If these count as your casts, each one is +10/+10 permanently on its target from Core-Crystal Astrolabe and +6/+5 permanently to the team from Captain Beatrix.",
+    "Goal-Horn Spire: 'Avenge(2): Cast all unique targetable Focus Spells cast this combat by other sources on myself 2 times.' It turns two ally deaths into another round of casts."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "Top-Line Trio at Tier 3, the payoffs at Tier 4-5 (turns 8+)",
+    "stage": "Final Stage"
+   },
+   "positioning": "Focus units in slots 1-3 so they attack before they die. Top-Line Trio (4/2) has to stay alive, so put it in the back row behind a sturdy unit.",
+   "payoff": "3 Focus units that attack with 1 keyword each = 6 combat casts: +60/+60 spread by Core-Crystal and +36/+30 to every unit still on the board.",
+   "counters": [
+    "Burst that kills the small Focus units before they attack",
+    "Losing Top-Line Trio early"
+   ],
+   "notes": "The card text does not say that combat casts by Top-Line Trio count as 'you cast', so watch Captain Beatrix after one fight before you commit. The planner grades both Top-Line Trio and Goal-Horn Spire C. Budget: Line-Change Trio (Epic) repeats once if the unit has any keyword, and Arena Spire (Epic) needs 3 deaths."
   },
   {
    "id": "pair-titanic-lightweaver",
@@ -857,21 +975,21 @@
    ],
    "howItWorks": [
     "Titanic Talos's Focus Spell: 'Give a unit Piercing and \"Kickstart: Double my DMG\" until next turn.'",
-    "Lightweaver Ambrose: 'Multistrike. Piercing. Attack: Double my DMG.' Kickstart doubles, then each of the 2 swings doubles again before hitting.",
-    "Piercing deals that damage to every enemy in the target's column, so each swing hits a front unit and the unit behind it."
+    "Lightweaver Ambrose: 'Multistrike. Attack: Double my DMG.' Kickstart doubles, then each of the 2 swings doubles again before hitting.",
+    "Lightweaver has no Piercing of its own, so Titanic's spell supplies it. Piercing deals that damage to every enemy in the target's column: each swing hits a front unit and the unit behind it."
    ],
    "timing": {
     "shopTier": 5,
     "turn": "turns 9+",
     "stage": "Final Stage"
    },
-   "positioning": "Lightweaver in a front-row slot (1-3) so it attacks early, ideally in front of the enemy column with a unit behind. It already has Piercing, so Dean Crystallos adds nothing to it; give Dean's Piercing to the other front units.",
+   "positioning": "Lightweaver in a front-row slot (1-3) so it attacks early, ideally in front of the enemy column with a unit behind. With Titanic's spell on it, Dean Crystallos adds nothing to it; without the spell, Dean is the easy way to give it Piercing (slots 1-2).",
    "payoff": "10 DMG base: Kickstart 20, first swing 40, second swing 80, each hitting 2 units in a column. A carry with 50 DMG swings for 200 then 400.",
    "counters": [
     "Taunt units with Barrier soaking the first hit",
     "Getting killed before attacking (Ambrose has no defensive keyword)"
    ],
-   "notes": "Golden Lightweaver's printed text is 'Piercing. Attack: Triple my DMG.', so it LOSES Multistrike (one swing: Kickstart x2, then x3 = x6 total). Attack-Mode Talos's Multistrike spell would restore it, but Attack-Mode and Titanic share the Talos slot, so that spell only comes from random sources; in Clan War Prep Runs / Gauntlet only, the Oaken Edge dealer spell (Dec week 1, 'Give Multistrike to a random ally') is the other way. Titanic shares the Talos slot with Attack-Mode/Monolithic Talos. Ominous Talos (Epic, Piercing and +10 DMG until next turn) is the budget version."
+   "notes": "Golden Lightweaver keeps Multistrike and triples: from its 20 base DMG, Kickstart 40, first swing 120, second swing 360. That makes it one of the better late goldens. Goal-Horn or Arena Spire's Focus Spell gives Piercing already at Tier 4. Titanic shares the Talos slot with Attack-Mode/Monolithic Talos. Ominous Talos (Epic, Piercing and +10 DMG until next turn) is the budget version."
   },
   {
    "id": "pair-attack-mode-strongest",
@@ -1082,7 +1200,7 @@
    ],
    "howItWorks": [
     "Invincible Cartomancer: 'Ongoing: The first time you cast a Focus Spell on me, I recast it.' (golden: 'recast it twice').",
-    "Cast Starbound Zephyr's spell LAST, on the Cartomancer: +12/+12 per cast this turn, twice. With Core-Crystal Astrolabe, each cast is another +10/+10 permanently."
+    "Cast Starbound Zephyr's spell LAST, on the Cartomancer: +9/+9 per cast this turn, twice. With Core-Crystal Astrolabe, each cast is another +10/+10 permanently."
    ],
    "timing": {
     "shopTier": 5,
@@ -1090,7 +1208,7 @@
     "stage": "Group Stage and Final Stage"
    },
    "positioning": "Cartomancer is 2/4, so keep it in the back row until it's large.",
-   "payoff": "5 earlier casts this turn: Starbound gives 6 x +12/+12 = +72/+72, and the recast gives it again: about +144/+144 on a Tier 2 body (golden Cartomancer recasts twice: about +216/+216), plus +10/+10 per cast with Core-Crystal.",
+   "payoff": "5 earlier casts this turn: Starbound gives 6 x +9/+9 = +54/+54, and the recast gives it again: about +108/+108 on a Tier 2 body (golden Cartomancer recasts twice: about +162/+162), plus +10/+10 per cast with Core-Crystal.",
    "counters": [
     "The text doesn't say if 'the first time' resets each turn. If it doesn't, it's a one-off: save it for Starbound",
     "Casting a cheaper spell on the Cartomancer first wastes the recast"
@@ -1115,8 +1233,8 @@
     }
    ],
    "howItWorks": [
-    "Cosmic Astrolabe: 'Start Turn: Give me and the ally to my left +6/+12 for each Focus Spell you cast last turn.' Shop-phase, so permanent.",
-    "Put your carry directly to its left. Every turn it gets 6/12 per spell from the turn before."
+    "Cosmic Astrolabe: 'Start Turn: Give me and the ally to my left +8/+16 for each Focus Spell you cast last turn.' Shop-phase, so permanent.",
+    "Put your carry directly to its left. Every turn it gets +8/+16 per spell from the turn before."
    ],
    "timing": {
     "shopTier": 4,
@@ -1124,7 +1242,7 @@
     "stage": "Group Stage and Final Stage"
    },
    "positioning": "Carry in slot N, Cosmic Astrolabe in slot N+1 of the same row (assumed: left = the lower slot number in that row, e.g. carry in 4 and Astrolabe in 5. The game doesn't define 'left', so check which unit gets the buff after one turn).",
-   "payoff": "5 casts last turn: +30/+60 permanently to both units every turn.",
+   "payoff": "5 casts last turn: +40/+80 permanently to both units every turn.",
    "counters": [
     "Losing the Astrolabe (7/7)"
    ],
@@ -1263,7 +1381,7 @@
    ],
    "howItWorks": [
     "Archmagus Fizzlewick: 'Taunt. End Turn: Recast each unique Focus Spell you cast this turn on your strongest Arcanist.'",
-    "Single-target permanent spells are doubled on the carry: Synchronized +3/+3, Draconic +Shop Tier stats, Starbound +12/+12 per cast."
+    "Single-target permanent spells are doubled on the carry: Synchronized +3/+3, Draconic +Shop Tier stats, Starbound +9/+9 per cast."
    ],
    "timing": {
     "shopTier": 5,
@@ -1271,7 +1389,7 @@
     "stage": "Group Stage and Final Stage"
    },
    "positioning": "Archmagus is your Taunt tank in the front row. It is a strong unit, so it might be the 'strongest Arcanist' itself. Keep it the strongest only if you want it to be the carry.",
-   "payoff": "At Tier 5 with 5 earlier casts: the Starbound recast adds about +72/+72, Draconic +5/+5 and Synchronized +3/+3 extra on the strongest Arcanist every turn.",
+   "payoff": "At Tier 5 with 5 earlier casts: the Starbound recast adds about +54/+54, Draconic +5/+5 and Synchronized +3/+3 extra on the strongest Arcanist every turn.",
    "counters": [
     "Spells that hit 'your units' are recast on one unit only, which wastes them"
    ],
@@ -1347,7 +1465,7 @@
     "stage": "Group Stage and Final Stage"
    },
    "positioning": "No positional requirement: it resolves in the shop phase (Recruit), outside combat.",
-   "payoff": "The strongest Shop unit's full stats and keywords per turn on one Arcanist (e.g. a Shop Lightweaver Ambrose adds +10/+10 plus Multistrike and Piercing). You don't choose the Shop unit: 'the strongest' is picked for you.",
+   "payoff": "The strongest Shop unit's full stats and keywords per turn on one Arcanist (e.g. a Shop Lightweaver Ambrose adds +10/+10 plus Multistrike). You don't choose the Shop unit: 'the strongest' is picked for you.",
    "counters": [
     "Shops at low tier have small units"
    ],
@@ -1357,7 +1475,7 @@
    "id": "pair-seeker-weakest",
    "name": "Seeker's Gift",
    "category": "pair",
-   "rating": "B",
+   "rating": "C",
    "pieces": [
     {
      "type": "unit",
@@ -1371,7 +1489,7 @@
     }
    ],
    "howItWorks": [
-    "Seeker Ambrose: 'Kickstart: Double my stats, then give my DMG to your weakest unit.'",
+    "Seeker Ambrose: 'Kickstart: Double my stats, then give half my DMG to your weakest unit.'",
     "Make sure the weakest unit can use the DMG: Warped Timebender (5/4, Multistrike) swings twice with it."
    ],
    "timing": {
@@ -1380,11 +1498,11 @@
     "stage": "Final Stage"
    },
    "positioning": "Seeker in the front row (big after doubling). The weakest unit should be one that attacks. Avoid a 1-HP token being the weakest.",
-   "payoff": "A 60/60 Seeker becomes 120/120 and adds 120 DMG to the weakest unit.",
+   "payoff": "A 60/60 Seeker becomes 120/120 and adds 60 DMG to the weakest unit.",
    "counters": [
     "Tokens or Doggos becoming the 'weakest unit'"
    ],
-   "notes": "August Ambrose doubles only DMG. Seeker shares the slot with Lightweaver and Binder Ambrose."
+   "notes": "For the gift alone, the Epic August Ambrose is better: it doubles only its DMG but passes on all of it (a 60/60 August gives 120). Take Seeker when you also want its HP doubled. Seeker shares the slot with Lightweaver and Binder Ambrose."
   },
   {
    "id": "pair-monolithic-anchor",
@@ -1422,7 +1540,7 @@
    "counters": [
     "Burst that kills from above half HP in one hit"
    ],
-   "notes": "Golden gives +40 HP and 'Death: Give allies Mend'."
+   "notes": "Golden gives +40 HP and 'Death: Give 2 allies Mend'."
   },
   {
    "id": "hero-sir-hoots",
@@ -1624,7 +1742,7 @@
    ],
    "howItWorks": [
     "Dean Crystallos: 'Kickstart: Give Piercing to your 2 front-left units.' Piercing: the attack also hits enemies in the target's column.",
-    "Give it to carries that lack Piercing: Tempestuous Strix and Overseer Strix (one Strix version per loadout), Attack-Mode Talos, Spellweaver Beatrix. Moonlit/Courier Strix, Ominous/Titanic Talos and Lightweaver Ambrose already have Piercing, so don't put them in slots 1-2 under Dean."
+    "Give it to carries that lack Piercing: Tempestuous Strix and Overseer Strix (one Strix version per loadout), Attack-Mode Talos, Lightweaver Ambrose, Spellweaver Beatrix. Moonlit/Courier Strix and Ominous/Titanic Talos already have Piercing, so don't put them in slots 1-2 under Dean."
    ],
    "timing": {
     "shopTier": 1,
@@ -1636,7 +1754,7 @@
    "counters": [
     "Enemy boards with empty back rows (nothing behind)"
    ],
-   "notes": "Hero slot 5 option for Tempestuous Strix / Attack-Mode Talos lines; dead weight in a Moonlit + Lightweaver (already Piercing) front row."
+   "notes": "Hero slot 5 option for Tempestuous Strix / Attack-Mode Talos / Lightweaver Ambrose lines; wasted on a front unit that already has Piercing."
   },
   {
    "id": "hero-voltimand-titanic",
@@ -1735,7 +1853,7 @@
     "stage": "Group Stage and Final Stage"
    },
    "positioning": "No positional requirement: it resolves in the shop phase (Recruit), outside combat.",
-   "payoff": "With Harmonic Astrolabe each new unique spell is +10/+10 to every unit for 1 Coin.",
+   "payoff": "With Harmonic Astrolabe each new unique spell is +12/+12 to every unit for 1 Coin.",
    "counters": [
     "Costs a coin each time"
    ],
@@ -1777,7 +1895,7 @@
    "counters": [
     "None"
    ],
-   "notes": "Current December rotation (Relic_Seasonal_Dec). All four Elyra relics are offered in both the Nov and Dec 2026 rotations. Always take it at Tier 2."
+   "notes": "Out of rotation in January 2027. It was offered in the November and December 2026 rotations; use this when it returns. Always take it at Tier 2 when offered."
   },
   {
    "id": "relic-phantom-quill",
@@ -1815,7 +1933,7 @@
    "counters": [
     "Random spread"
    ],
-   "notes": "Current December rotation (Relic_Seasonal_Dec). All four Elyra relics are offered in both the Nov and Dec 2026 rotations."
+   "notes": "Out of rotation in January 2027. It was offered in the November and December 2026 rotations; use this when it returns."
   },
   {
    "id": "relic-tome-of-wisdom",
@@ -1853,7 +1971,7 @@
    "counters": [
     "Hand space: keep a slot free at Start Turn"
    ],
-   "notes": "Current December rotation (Relic_Seasonal_Dec). All four Elyra relics are offered in both the Nov and Dec 2026 rotations."
+   "notes": "Out of rotation in January 2027. It was offered in the November and December 2026 rotations; use this when it returns."
   },
   {
    "id": "relic-rune-pouch-relentless",
@@ -1891,7 +2009,7 @@
    "counters": [
     "Burst that kills from above half HP"
    ],
-   "notes": "Current December rotation (Relic_Seasonal_Dec). All four Elyra relics are offered in both the Nov and Dec 2026 rotations."
+   "notes": "Out of rotation in January 2027. It was offered in the November and December 2026 rotations; use this when it returns."
   },
   {
    "id": "relic-decree-gamecount",
@@ -1928,7 +2046,7 @@
    "counters": [
     "None"
    ],
-   "notes": "Current December rotation (Relic_Seasonal_Dec). All four Elyra relics are offered in both the Nov and Dec 2026 rotations."
+   "notes": "Out of rotation in January 2027. It was offered in the November and December 2026 rotations; use this when it returns."
   },
   {
    "id": "relic-quill-hoots",
@@ -1965,7 +2083,131 @@
    "counters": [
     "None"
    ],
-   "notes": "Current December rotation (Relic_Seasonal_Dec). All four Elyra relics are offered in both the Nov and Dec 2026 rotations."
+   "notes": "Out of rotation in January 2027. It was offered in the November and December 2026 rotations; use this when it returns."
+  },
+  {
+   "id": "relic-number-one-hand",
+   "name": "Full-Bench Keywords",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Number-One Hand",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Top-Line Trio",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Dangler Fizzlewick",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Number-One Hand (Tier 4 relic): 'End Turn: Give your allies a random keyword until next turn.' It has no use limit, so the whole board fights with a free keyword every turn.",
+    "Top-Line Trio repeats a Focus unit's combat cast 'for every different keyword it has (up to 4)', so one keyword on each Focus unit is one more cast from each.",
+    "Dangler Fizzlewick: 'Channel(2): In combat, give one of my Keywords to 2 random allies.' A second keyword gives it more to pass on, and Top-Line's combat casts should feed its Channel."
+   ],
+   "timing": {
+    "shopTier": 4,
+    "turn": "pick at the Tier 4 upgrade (turn 6-7)",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "You see the keywords only at End Turn, so place units for their normal job.",
+   "payoff": "One keyword per ally per combat. With Top-Line Trio, 1 extra combat cast for each Focus unit that attacks.",
+   "counters": [
+    "The keywords are random, and a low-DMG unit wastes most of them"
+   ],
+   "notes": "January 2027 rotation (Relic_Seasonal_Jan, 1 Jan to 1 Feb 2027). Useful on any Elyra board, with or without the Trio."
+  },
+  {
+   "id": "relic-lucky-helmet",
+   "name": "Lucky First Cast",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Lucky Helmet",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Ascending Spellwhip",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Lotus-Cutting Herbalist",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Illuminated Conjurer",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Lucky Helmet (Tier 3 relic): 'The first Spell you cast each turn triggers twice. (3 uses left!)' That is your first spell on three turns.",
+    "Open those turns with your strongest spell that does not count earlier casts: Ascending Spellwhip (absorb twice), Lotus-Cutting Herbalist (+4 DMG to all), or Illuminated Conjurer at Tier 4 (2 free Arcanists).",
+    "Do not open with a Coin Spell or a small stat spell: it would use up the charge."
+   ],
+   "timing": {
+    "shopTier": 3,
+    "turn": "pick at the Tier 3 upgrade (turn 4-5)",
+    "stage": "Group Stage"
+   },
+   "positioning": "No positional requirement: it resolves in the shop phase (Recruit), outside combat.",
+   "payoff": "Three doubled spells. On Illuminated Conjurer that is 3 extra units.",
+   "counters": [
+    "Starbound Zephyr's spell wants to be cast last, so the two pull in opposite directions",
+    "Transcendent Spire casts your Start Turn spells for you and may use the charge on a weak one"
+   ],
+   "notes": "January 2027 rotation (Relic_Seasonal_Jan, 1 Jan to 1 Feb 2027). Whether the second trigger counts as another cast for Channel and the cast counters is not stated."
+  },
+  {
+   "id": "relic-owl-crest-cartomancer",
+   "name": "Jersey Swap",
+   "category": "relic",
+   "rating": "B",
+   "pieces": [
+    {
+     "type": "relic",
+     "name": "Owl-Crest Jersey",
+     "role": "enabler"
+    },
+    {
+     "type": "unit",
+     "name": "Wall-Breaking Cartomancer",
+     "role": "payoff"
+    },
+    {
+     "type": "unit",
+     "name": "Unbreakable Trio",
+     "role": "payoff"
+    }
+   ],
+   "howItWorks": [
+    "Owl-Crest Jersey (Tier 5 relic): 'When you sell a unit for the first time each turn, replace a unit in the Shop with a plain copy of it.'",
+    "Sell Wall-Breaking Cartomancer ('Play and Sell: Get a random Focus Spell from any Tier'): 1 spell. Buy the plain copy back and play it: another spell. Unbreakable Trio adds one more per sale (3 uses).",
+    "A Focus unit works too: sell it after casting, buy it back, and playing it gives its Focus Spell again."
+   ],
+   "timing": {
+    "shopTier": 5,
+    "turn": "pick at the Tier 5 upgrade (turn 8-9)",
+    "stage": "Group Stage and Final Stage"
+   },
+   "positioning": "No positional requirement: it resolves in the shop phase (Recruit), outside combat.",
+   "payoff": "2 Coins net (sell for 1, buy for 3) for 2 extra Focus Spells every turn, 3 with the Trio.",
+   "counters": [
+    "The copy is plain: never swap a unit that carries stats",
+    "You need a unit in the Shop to replace"
+   ],
+   "notes": "January 2027 rotation (Relic_Seasonal_Jan, 1 Jan to 1 Feb 2027)."
   },
   {
    "id": "spell-yule-express",
@@ -2008,13 +2250,13 @@
    "counters": [
     "A full hand (the overflow is destroyed)"
    ],
-   "notes": "In the Dec week-1 dealer spell pool (Spell_Seasonal_Dec_w1, 1-11 Dec 2026). Dealer spells rotate weekly and are a random offer, not something you can plan around, hence A. The Focus Spells it gives are random, so they often repeat: weaker for Harmonic Astrolabe (unique) than for Spellweaver/Radiant Beatrix and Channel (any cast). Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
+   "notes": "In the Dec week-1 dealer spell pool (Spell_Seasonal_Dec_w1, 1-11 Dec 2026). Not in the January week-1 pool. Dealer spells rotate weekly and are a random offer, not something you can plan around, hence A. The Focus Spells it gives are random, so they often repeat: weaker for Harmonic Astrolabe (unique) than for Spellweaver/Radiant Beatrix and Channel (any cast). Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
   },
   {
    "id": "spell-starbound-last",
    "name": "Last Word Starbound",
    "category": "spell",
-   "rating": "S",
+   "rating": "A",
    "pieces": [
     {
      "type": "spell",
@@ -2028,8 +2270,8 @@
     }
    ],
    "howItWorks": [
-    "Starbound Zephyr's Focus Spell: 'Give a unit +12/+12. Repeat for each Focus Spell you cast this turn. (Cast: N)'.",
-    "ALWAYS cast it last. Cast first, it counts 0 or 1. Cast after 5 others, it gives +72/+72 or so permanently."
+    "Starbound Zephyr's Focus Spell: 'Give a unit +9/+9. Repeat for each Focus Spell you cast this turn. (Cast: N)'.",
+    "ALWAYS cast it last. Cast first, it counts 0 or 1. Cast after 5 others, it gives +54/+54 or so permanently."
    ],
    "timing": {
     "shopTier": 5,
@@ -2037,12 +2279,12 @@
     "stage": "Group Stage and Final Stage"
    },
    "positioning": "No positional requirement: it resolves in the shop phase (Recruit), outside combat.",
-   "payoff": "+12/+12 per cast this turn on one unit, permanently.",
+   "payoff": "+9/+9 per cast this turn on one unit, permanently.",
    "counters": [
     "Casting it out of order",
     "Transcendent Spire on the board: it auto-casts Starbound's Start Turn copy at once, before any other cast"
    ],
-   "notes": "Focus Spells come from units, not the weekly dealer spell pool. Golden spell: +24/+24 per cast."
+   "notes": "Focus Spells come from units, not the weekly dealer spell pool. Golden spell: +18/+18 per cast."
   },
   {
    "id": "spell-rebounding-trinket",
@@ -2080,13 +2322,13 @@
    "counters": [
     "Uses a hand slot during the turn"
    ],
-   "notes": "In the Dec week-1 dealer spell pool (Spell_Seasonal_Dec_w1, 1-11 Dec 2026). Dealer spells rotate weekly, so check the current pool. Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
+   "notes": "In the Dec week-1 dealer spell pool (Spell_Seasonal_Dec_w1, 1-11 Dec 2026). Not in the January week-1 pool. Dealer spells rotate weekly, so check the current pool. Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
   },
   {
    "id": "spell-jingle-go-round-astral",
    "name": "Mirror Bell",
    "category": "spell",
-   "rating": "A",
+   "rating": "B",
    "pieces": [
     {
      "type": "spell",
@@ -2106,7 +2348,7 @@
    ],
    "howItWorks": [
     "Jingle-Go-Round: 'The first (1) unit you summon each combat gains DMG equal to your strongest unit.'",
-    "Astral Zephyr's spell gives your carry 'Kickstart: Summon an exact copy of me'. That copy is your first summon, so it gets your strongest unit's DMG on top: about double the carry's DMG.",
+    "Astral Zephyr's spell gives your carry 'Kickstart: Summon a plain copy of me, then give it my DMG and keywords'. That copy is your first summon, so it gets your strongest unit's DMG on top: about double the carry's DMG, but without the carry's HP.",
     "Without Astral, Erudite Scribe's Triggered Doggo is the first summon."
    ],
    "timing": {
@@ -2119,7 +2361,7 @@
    "counters": [
     "No board space for the summon"
    ],
-   "notes": "In the Dec week-1 dealer spell pool (Spell_Seasonal_Dec_w1, 1-11 Dec 2026). Dealer spells rotate weekly, so check the current pool. Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
+   "notes": "In the Dec week-1 dealer spell pool (Spell_Seasonal_Dec_w1, 1-11 Dec 2026). Not in the January week-1 pool. Dealer spells rotate weekly, so check the current pool. Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
   },
   {
    "id": "spell-oaken-edge-beatrix",
@@ -2156,7 +2398,7 @@
    "counters": [
     "Random target"
    ],
-   "notes": "In the Dec week-1 dealer spell pool (Spell_Seasonal_Dec_w1, 1-11 Dec 2026). Dealer spells rotate weekly, so check the current pool. Dealer spells are not Focus/Keyword/Coin spells, so they don't trigger Channel. They do count for 'cast a spell' (Sir Hoots, Phantom Quill, Errol Wilkins). Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
+   "notes": "In the Dec week-1 dealer spell pool (Spell_Seasonal_Dec_w1, 1-11 Dec 2026). Not in the January week-1 pool. Dealer spells rotate weekly, so check the current pool. Dealer spells are not Focus/Keyword/Coin spells, so they don't trigger Channel. They do count for 'cast a spell' (Sir Hoots, Phantom Quill, Errol Wilkins). Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
   },
   {
    "id": "spell-arcane-surge-recursive",
@@ -2246,7 +2488,7 @@
     "Only worth it on a turn you were going to sell anyway",
     "Random ally for Staff's stats"
    ],
-   "notes": "Both spells are in the Dec week-1 dealer spell pool (Spell_Seasonal_Dec_w1, 1-11 Dec 2026). Dealer spells rotate weekly. Sacrificing does not trigger Sell abilities. Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
+   "notes": "Both spells are in the Dec week-1 dealer spell pool (Spell_Seasonal_Dec_w1, 1-11 Dec 2026). Not in the January week-1 pool. Dealer spells rotate weekly. Sacrificing does not trigger Sell abilities. Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
   },
   {
    "id": "spell-unyielding-helmet",
@@ -2278,7 +2520,7 @@
    "counters": [
     "Cast late, it pays little"
    ],
-   "notes": "In the Dec week-1 dealer spell pool (Spell_Seasonal_Dec_w1, 1-11 Dec 2026). Dealer spells rotate weekly, so check the current pool. Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
+   "notes": "In the Dec week-1 dealer spell pool (Spell_Seasonal_Dec_w1, 1-11 Dec 2026). Not in the January week-1 pool. Dealer spells rotate weekly, so check the current pool. Dealer spells are only drawn in Clan War Prep Runs (1 Spell draw every other turn, up to 6) and Gauntlet, not in standard runs, so treat this as a bonus when it shows up, not a plan."
   },
   {
    "id": "eco-conjurer-free-units",
@@ -2295,7 +2537,7 @@
    "howItWorks": [
     "Illuminated Conjurer's spell: 'Get a different Arcanist unit.' Every Start Turn hands you a free unit (a 3-Coin value).",
     "Play it for its Focus Spell (if it has Focus), keep it for a triple, or sell it for 1 Coin (feeds Unbreakable Trio, or the Frost Purse dealer spell in Clan War Prep Runs / Gauntlet).",
-    "Same slot, one version: Grimoire Conjurer (Epic) gives a Tier 1-4 Arcanist (golden: 2 Tier 1-3 Arcanists); Conjurer (Rare) gives any Tier 1-3 unit. You equip only one of them."
+    "Same slot, one version: Grimoire Conjurer (Epic) gives a Tier 1-4 Arcanist (golden: 2 different ones); Conjurer (Rare) gives any Tier 1-3 unit. You equip only one of them."
    ],
    "timing": {
     "shopTier": 4,
@@ -2456,19 +2698,19 @@
      "role": "enabler"
     },
     {
-     "type": "relic",
-     "name": "Beatrix's Decree",
-     "role": "enabler"
+     "type": "unit",
+     "name": "Sage Bubo",
+     "role": "economy"
     },
     {
      "type": "relic",
-     "name": "Tome of Wisdom",
-     "role": "economy"
+     "name": "Lucky Helmet",
+     "role": "enabler"
     }
    ],
    "howItWorks": [
     "Official: units cost 3, sell for 1, refresh 1, and the upgrade cost drops by 1 each turn you don't upgrade.",
-    "Elyra wants Tier 2 early (Beatrix's Decree + Herbalist/Magister), Tier 4 by turn 6-7 (Harmonic Astrolabe, Tome of Wisdom) and Tier 5 by turn 8-9."
+    "Elyra wants Tier 2 early (Herbalist/Magister; Sage Bubo makes the upgrades cheaper), Tier 3 for Lucky Helmet, Tier 4 by turn 6-7 (Harmonic Astrolabe) and Tier 5 by turn 8-9."
    ],
    "timing": {
     "shopTier": 2,
@@ -2476,7 +2718,7 @@
     "stage": "Group Stage and Final Stage"
    },
    "positioning": "No positional requirement: it resolves in the shop phase (Recruit), outside combat.",
-   "payoff": "Scaling payoffs from Tier 4. Every turn earlier is another +40/+40 or more from Harmonic Astrolabe.",
+   "payoff": "Scaling payoffs from Tier 4. Every turn earlier is another +48/+48 or more (3 unique casts) from Harmonic Astrolabe.",
    "counters": [
     "Getting greedy against fast aggro: drop to tempo buys if you are losing Group Stage rounds"
    ],
@@ -2486,7 +2728,7 @@
    "id": "golden-recursive-fizzlewick",
    "name": "Golden Recursion",
    "category": "golden",
-   "rating": "S",
+   "rating": "A",
    "pieces": [
     {
      "type": "unit",
@@ -2508,11 +2750,11 @@
     "stage": "Final Stage"
    },
    "positioning": "Back row until it's huge.",
-   "payoff": "6 Starbound recasts per turn = about 6 x +72/+72 = +430/+430 with 5 earlier casts.",
+   "payoff": "6 Starbound recasts per turn = about 6 x +54/+54 = +324/+324 with 5 earlier casts.",
    "counters": [
     "Single-target removal"
    ],
-   "notes": "The best golden in the faction."
+   "notes": "Still the best golden for a single carry, but golden Harmonic Astrolabe gives more in total."
   },
   {
    "id": "golden-draconic-scribe",
@@ -2548,39 +2790,6 @@
    "notes": "Golden Falconer Neophyte (+4/+2 per cast) is the other early Tier 1 triple target."
   },
   {
-   "id": "golden-wall-breaking",
-   "name": "Golden Echo Deck",
-   "category": "golden",
-   "rating": "A",
-   "pieces": [
-    {
-     "type": "unit",
-     "name": "Wall-Breaking Cartomancer",
-     "role": "enabler"
-    },
-    {
-     "type": "spell",
-     "name": "Starbound Zephyr's Focus Spell",
-     "role": "payoff"
-    }
-   ],
-   "howItWorks": [
-    "Golden Wall-Breaking Cartomancer: 'Play and Sell: Get a Golden copy of the last Focus Spell you cast. If none, then get a random one.'",
-    "Cast Starbound, then play the golden Cartomancer: you get a Golden Starbound (+24/+24, repeated per Focus Spell cast this turn). Selling it later gives a golden copy of whatever you cast last on that turn. In Clan War Prep Runs / Gauntlet only, the Rebounding Trinket dealer spell (Dec week 1, 'Return an ally to your hand') lets you replay it for another Play trigger."
-   ],
-   "timing": {
-    "shopTier": 2,
-    "turn": "turns 5+",
-    "stage": "Group Stage and Final Stage"
-   },
-   "positioning": "No positional requirement: it resolves in the shop phase (Recruit), outside combat.",
-   "payoff": "A golden copy of your best spell on Play and again on Sell (more with the Rebounding Trinket dealer spell in Clan War Prep Runs / Gauntlet).",
-   "counters": [
-    "Getting the order wrong"
-   ],
-   "notes": "Golden Deck-Slinging Cartomancer: random Golden Focus Spell on Play and Sell."
-  },
-  {
    "id": "golden-harmonic",
    "name": "Golden Harmony",
    "category": "golden",
@@ -2593,7 +2802,7 @@
     }
    ],
    "howItWorks": [
-    "Golden Harmonic Astrolabe: 'End Turn: Give your units +20/+20. Repeat for each unique Focus Spell you cast this turn.'"
+    "Golden Harmonic Astrolabe: 'End Turn: Give your units +24/+24. Repeat for each unique Focus Spell you cast this turn.'"
    ],
    "timing": {
     "shopTier": 4,
@@ -2601,11 +2810,11 @@
     "stage": "Group Stage and Final Stage"
    },
    "positioning": "Back row.",
-   "payoff": "(1 + unique casts) x +20/+20 to every unit per turn: 5 unique = +120/+120.",
+   "payoff": "(1 + unique casts) x +24/+24 to every unit per turn: 5 unique = +144/+144.",
    "counters": [
     "None"
    ],
-   "notes": "The best place to put copies. With 6 copies in the pool, refresh with Squeezing Conjurer."
+   "notes": "The best golden in the faction. The best place to put copies. With 6 copies in the pool, refresh with Squeezing Conjurer."
   },
   {
    "id": "golden-transcendent-spire",
@@ -2657,19 +2866,19 @@
     }
    ],
    "howItWorks": [
-    "Golden Astral Zephyr's spell: '+20/+20 and \"Kickstart: Summon 2 exact copies of me\"'. 3 copies of the carry if you leave 2 slots open."
+    "Golden Astral Zephyr's spell: '+20/+20 and \"Kickstart: Summon a Golden copy of me, then give it double my DMG and keywords\"'. One Golden copy with double your carry's DMG, in one open slot."
    ],
    "timing": {
     "shopTier": 5,
     "turn": "turns 10+",
     "stage": "Final Stage"
    },
-   "positioning": "Keep 2 back-row slots empty.",
-   "payoff": "Triples the carry.",
+   "positioning": "Keep 1 back-row slot empty.",
+   "payoff": "A copy that hits for more than twice your carry's DMG. It does not get the carry's built-up HP.",
    "counters": [
     "Board space"
    ],
-   "notes": ""
+   "notes": "On Tempestuous Strix the Golden copy should also have the golden '+16/+32 for each Focus Spell you cast this game' (my reading of the printed Ongoing; check it in game)."
   },
   {
    "id": "neutral-doubletime-taunt-spells",
@@ -2907,16 +3116,11 @@
      "type": "unit",
      "name": "Lotus-Cutting Herbalist",
      "role": "enabler"
-    },
-    {
-     "type": "relic",
-     "name": "Tome of Wisdom",
-     "role": "enabler"
     }
    ],
    "howItWorks": [
     "Supreme Beatrix: 'Ongoing: When you add a card, give allies +1/+2. Channel(3): Improve this by +1/+2.' Every card entering your hand is a team buff, and every 3 Focus/Coin/keyword casts make each later card worth more.",
-    "Focus units hand you their spell at Start Turn and when played ('Get my Focus Spell'), Illuminated Conjurer's spell adds an extra Arcanist unit, Tome of Wisdom adds a Focus Arcanist at Start Turn, and every unit you buy goes to hand first.",
+    "Focus units hand you their spell at Start Turn and when played ('Get my Focus Spell'), Illuminated Conjurer's spell adds an extra Arcanist unit, and every unit you buy goes to hand first.",
     "Shop-phase gains with no 'until next turn' are permanent."
    ],
    "timing": {
@@ -2930,7 +3134,7 @@
     "Fast aggro before Tier 5",
     "A full hand (cards that would arrive into a 6-card hand are destroyed and are never 'added')"
    ],
-   "notes": "Takes the Beatrix slot (no Spellweaver/Radiant). Golden: '+2/+4' per card and Channel(2). Budget: Beatrix (Rare: 'a random ally +1/+2'). Sir Hoots ('When you cast a spell or add a card, give your units +1/+1') stacks on the same events."
+   "notes": "Takes the Beatrix slot (no Spellweaver/Captain/Radiant). Golden: '+2/+4' per card, improved by +2/+4 per Channel(3). Budget: Beatrix (Rare: 'a random ally +1/+2'). Sir Hoots ('When you cast a spell or add a card, give your units +1/+1') stacks on the same events."
   },
   {
    "id": "pair-binder-relay",
@@ -2996,7 +3200,7 @@
    ],
    "howItWorks": [
     "Triggered Squire (Jingle Jack, Tier 3): 'Play: Choose a different ally to trigger its Play ability. (1 left!)' (golden: twice).",
-    "Point it at Wall-Breaking Cartomancer ('Play and Sell: Get a random Focus Spell from any Tier (including above your current Tier)'): one more high-tier Focus Spell. With a golden Cartomancer it is 'a Golden copy of the last Focus Spell you cast', so cast Starbound or Relentless first.",
+    "Point it at Wall-Breaking Cartomancer ('Play and Sell: Get a random Focus Spell from any Tier (including above your current Tier)'): one more high-tier Focus Spell. With a golden Cartomancer it is a random Golden Focus Spell.",
     "Focus itself is not a Play ability, so the Squire does NOT re-give a Focus unit's spell; it only re-fires printed Play abilities (Cartomancers, Nocturnal Bubo's Coin Spell, Bubo's Coin next turn)."
    ],
    "timing": {
@@ -3005,7 +3209,7 @@
     "stage": "Group Stage"
    },
    "positioning": "No positional requirement: it resolves in the shop phase (Recruit), outside combat.",
-   "payoff": "One extra Focus Spell (or a golden copy of your best spell) for a Tier 3 neutral body.",
+   "payoff": "One extra Focus Spell (a Golden one from a golden Cartomancer) for a Tier 3 neutral body.",
    "counters": [
     "One use only ('1 left!')"
    ],
@@ -3126,17 +3330,17 @@
     "stage": "Mid game"
    },
    "payoff": "One buffed ally per unique spell, growing every turn.",
-   "notes": "New card (18 Dec 2026). Shares its slot with Harmonic Astrolabe, which gives +10/+10 to every unit per unique spell and is stronger on a full board. Use this one if you don't own Harmonic."
+   "notes": "The card caps the random keywords at 5. Shares its slot with Harmonic Astrolabe, which gives +12/+12 to every unit per unique spell and is stronger on a full board. Use this one if you don't own Harmonic."
   }
  ],
  "economy": {
-  "summary": "Official economy: 3 starting coins, +1 per turn, units cost 3 and sell for 1, a refresh costs 1, and the upgrade cost drops by 1 for each turn you don't upgrade. Elyra's 'max profit' comes from free cards rather than coins: Conjurers and Tome of Wisdom hand you free units every turn, Squeezing Conjurer and Sage Bubo give free refreshes, Bubo Coin Spells pay back and count for Channel, and Sell-for-spell units (Neophytes, Wall-Breaking Cartomancer, Unbreakable Trio) turn selling into casts. In Clan War Prep Runs and Gauntlet only, the December week-1 dealer spell pool adds Unyielding Helmet, Hodler's Fallacy, Frost Purse and Yule Express.",
+  "summary": "Official economy: 3 starting coins, +1 per turn, units cost 3 and sell for 1, a refresh costs 1, and the upgrade cost drops by 1 for each turn you don't upgrade. Elyra's 'max profit' comes from free cards rather than coins: Conjurers hand you free units every turn, Squeezing Conjurer and Sage Bubo give free refreshes, Bubo Coin Spells pay back and count for Channel, and Sell-for-spell units (Neophytes, Wall-Breaking Cartomancer, Unbreakable Trio) turn selling into casts. In Clan War Prep Runs and Gauntlet only, Unyielding Helmet, Hodler's Fallacy, Frost Purse and Yule Express help when they are in the weekly dealer spell pool (December 2026; not January week 1).",
   "loop": [
    "Turn 1: Sage Bubo (refresh and upgrade -1 every End Turn) or Nocturnal Bubo (Coin Spell). Draconic Scribe or Falconer Neophyte.",
-   "Turns 2-3: upgrade to Tier 2 and take Beatrix's Decree. Buy Lotus-Cutting Herbalist / Synchronized Magister / Surging Magister. Buy a unit every turn so Decree always fires.",
-   "Turns 4-5: Tier 3, take Phantom Quill. Relentless Spellwhip or Steadfast Auraweaver. Unbreakable Trio if you're selling.",
-   "Turns 6-7: Tier 4, take Tome of Wisdom. Harmonic Astrolabe first. Then the Conjurer (a free unit or refresh every turn) and Transcendent Spire.",
-   "Turns 8-10: Tier 5 (Spellweaver Beatrix, Starbound Zephyr, Recursive/Archmagus Fizzlewick). Rune Pouch. Use Squeezing refreshes to find triples (Harmonic, Fizzlewick).",
+   "Turns 2-3: upgrade to Tier 2 and take Iridescent Skates (one permanent keyword for a unit you will keep). Buy Lotus-Cutting Herbalist / Synchronized Magister / Surging Magister.",
+   "Turns 4-5: Tier 3, take Lucky Helmet and open each turn with your best spell. Relentless Spellwhip or Steadfast Auraweaver. Unbreakable Trio if you're selling.",
+   "Turns 6-7: Tier 4, take Number-One Hand. Harmonic Astrolabe first. Then the Conjurer (a free unit or refresh every turn) and Transcendent Spire.",
+   "Turns 8-10: Tier 5 (Spellweaver or Captain Beatrix, Starbound Zephyr, Recursive/Archmagus Fizzlewick). Owl-Crest Jersey. Use Squeezing refreshes to find triples (Harmonic, Fizzlewick).",
    "Every turn: cast every spell before buying with your last coins (Fading). Keep 1 hand slot free for Start Turn spells."
   ],
   "bestCoinCards": [
@@ -3152,32 +3356,40 @@
    "Concentric Trio gets you the Focus Spell of every Focus unit that appears in a refresh (3 uses), so refreshing is extra spells.",
    "With Ludovic Bags, refresh several times before casting Ascending Spellwhip's absorb."
   ],
-  "upgradeTiming": "Tier 2 on turn 2-3 (Decree), Tier 3 on turn 4-5, Tier 4 on turn 6-7 (Harmonic Astrolabe is the faction's power spike), Tier 5 on turn 8-9. Sage Bubo (and, in Clan War Prep Runs / Gauntlet, the Unyielding Helmet dealer spell) make the curve 1 turn faster. If you are losing several Group Stage rounds, buy tempo instead (Relentless Spellwhip, Steadfast Auraweaver)."
+  "upgradeTiming": "Tier 2 on turn 2-3, Tier 3 on turn 4-5, Tier 4 on turn 6-7 (Harmonic Astrolabe is the faction's power spike), Tier 5 on turn 8-9. Sage Bubo (and, in Clan War Prep Runs / Gauntlet, the Unyielding Helmet dealer spell) make the curve 1 turn faster. If you are losing several Group Stage rounds, buy tempo instead (Relentless Spellwhip, Steadfast Auraweaver)."
  },
  "goldenPriorities": [
   {
-   "name": "Recursive Fizzlewick",
-   "why": "Golden: 'Recast the last Focus Spell you cast this turn on to me 6 times' (instead of 3). With Starbound cast last after 5 other casts, that's about +430/+430 per turn."
+   "name": "Harmonic Astrolabe",
+   "why": "Golden: 'End Turn: Give your units +24/+24. Repeat for each unique Focus Spell you cast this turn.' Doubles the faction's main team buff: 5 unique casts = +144/+144 to every unit."
   },
   {
-   "name": "Harmonic Astrolabe",
-   "why": "Golden: 'End Turn: Give your units +20/+20. Repeat for each unique Focus Spell you cast this turn.' Doubles the faction's main team buff: 5 unique casts = +120/+120 to every unit."
+   "name": "Spellweaver Beatrix",
+   "why": "Golden: +12/+12 per cast (instead of +6/+6), on Kickstart and on every Attack."
+  },
+  {
+   "name": "Captain Beatrix",
+   "why": "Golden: 'Channel(1): Give your units +12/+10 permanently.' 5 casts = +60/+50 to every unit, in the shop."
+  },
+  {
+   "name": "Recursive Fizzlewick",
+   "why": "Golden: 'Recast the last Focus Spell you cast this turn on to me 6 times' (instead of 3). With Starbound cast last after 5 other casts, that's about +324/+324 per turn."
   },
   {
    "name": "Astral Zephyr",
-   "why": "Golden: '+20/+20 and \"Kickstart: Summon 2 exact copies of me\"'. Triples your carry (needs 2 empty slots)."
+   "why": "Golden: '+20/+20 and \"Kickstart: Summon a Golden copy of me, then give it double my DMG and keywords\"'. One very hard-hitting copy, in 1 empty slot."
   },
   {
    "name": "Draconic Scribe",
    "why": "Golden: 'stats equal to double your Shop Tier'. An easy Tier 1 triple, and the Triple Reward speeds up your curve."
   },
   {
-   "name": "Wall-Breaking Cartomancer",
-   "why": "Golden: 'Play and Sell: Get a Golden copy of the last Focus Spell you cast.' Golden Starbound twice."
-  },
-  {
    "name": "Tempestuous Strix",
    "why": "Golden: 'Has +16/+32 for each Focus Spell you cast this game.'"
+  },
+  {
+   "name": "Lightweaver Ambrose",
+   "why": "Golden: 'Multistrike. Attack: Triple my DMG.' Two swings at x3 and x9 its starting DMG."
   },
   {
    "name": "Transcendent Spire",
@@ -3190,18 +3402,14 @@
   {
    "name": "Moonlit Strix",
    "why": "Golden: 'Channel(1): Give me +24/+12 permanently.'"
-  },
-  {
-   "name": "Spellweaver Beatrix",
-   "why": "Golden: +8/+8 per cast (instead of +6/+6). A small upgrade, lower priority."
   }
  ],
  "gamePlans": [
   {
    "name": "Harmonic Spell-Count (default)",
-   "opener": "Tier 1: Draconic Scribe + Falconer Neophyte + Sage Bubo. Tier 2 (turn 2-3): Beatrix's Decree. Lotus-Cutting Herbalist, Synchronized Magister. Cast every spell every turn.",
-   "midgame": "Tier 3: Relentless Spellwhip, Steadfast Auraweaver behind your best front unit, Concentric Trio. Phantom Quill. Tier 4 (turn 6-7): Harmonic Astrolabe first. Whirling Conjurer for an extra unique. Tome of Wisdom.",
-   "endgame": "Tier 5: Spellweaver Beatrix (back row) + Attack-Mode Talos's Multistrike on it. Starbound Zephyr cast last. Archmagus Fizzlewick as Taunt and recaster. Heroes: if you own Elyra's Legendary Astrid (Start Turn: random Focus Spell), equip her over Dean Crystallos. With Transcendent Spire her spell is cast automatically. Board: Archmagus (slot 2), Tempestuous Strix / Attack-Mode Talos front, Harmonic + Spellweaver + one Focus unit back. Rune Pouch.",
+   "opener": "Tier 1: Draconic Scribe + Falconer Neophyte + Sage Bubo. Tier 2 (turn 2-3): Iridescent Skates. Lotus-Cutting Herbalist, Synchronized Magister. Cast every spell every turn.",
+   "midgame": "Tier 3: Relentless Spellwhip, Steadfast Auraweaver behind your best front unit, Concentric Trio. Lucky Helmet. Tier 4 (turn 6-7): Harmonic Astrolabe first. Whirling Conjurer for an extra unique, and Goal-Horn Spire for one more (its Piercing spell suits Tempestuous Strix). Number-One Hand.",
+   "endgame": "Tier 5: Spellweaver Beatrix (back row) + Attack-Mode Talos's Multistrike on it. Starbound Zephyr cast last. Archmagus Fizzlewick as Taunt and recaster. Heroes: if you own Elyra's Legendary Astrid (Start Turn: random Focus Spell), equip her over Dean Crystallos. Board: Archmagus (slot 2), Tempestuous Strix / Attack-Mode Talos front, Harmonic + Spellweaver + one Focus unit back. Owl-Crest Jersey. If Beatrix keeps dying before she attacks, equip Captain Beatrix in her slot next run: her buff lands in the shop.",
    "keyPieces": [
     "Harmonic Astrolabe",
     "Spellweaver Beatrix",
@@ -3220,10 +3428,10 @@
     "Dean Crystallos"
    ],
    "relics": [
-    "Beatrix's Decree",
-    "Phantom Quill",
-    "Tome of Wisdom",
-    "Rune Pouch"
+    "Iridescent Skates",
+    "Lucky Helmet",
+    "Number-One Hand",
+    "Owl-Crest Jersey"
    ],
    "loadout": [
     {
@@ -3287,9 +3495,9 @@
      "why": "+6/+6 permanently per cast, Kickstart + Attack"
     },
     {
-     "card": "Transcendent Spire",
-     "budget": "Hovering Spire",
-     "why": "Free Start Turn casts; do NOT field it on the same turn you want Starbound cast last (it auto-casts Starbound at turn start)"
+     "card": "Goal-Horn Spire",
+     "budget": "Arena Spire",
+     "why": "One more unique Focus Spell, gives Piercing"
     },
     {
      "card": "Relentless Spellwhip",
@@ -3309,7 +3517,7 @@
     {
      "card": "Harmonic Astrolabe",
      "budget": "Dormant Astrolabe",
-     "why": "+10/+10 per unique spell to all"
+     "why": "+12/+12 per unique spell to all"
     },
     {
      "card": "Binder Ambrose",
@@ -3324,7 +3532,7 @@
     {
      "card": "Starbound Zephyr",
      "budget": "Zephyr Handler",
-     "why": "+12/+12 per cast, cast last"
+     "why": "+9/+9 per cast, cast last"
     }
    ],
    "board": [
@@ -3351,13 +3559,14 @@
   {
    "name": "Recursion Carry (Core-Crystal + Starbound + Astral)",
    "opener": "Tier 1-2: Draconic Scribe, Nocturnal Bubo, Synchronized Magister, Invincible Cartomancer. Put every single-target spell on one unit.",
-   "midgame": "Tier 3-4: Steadfast Auraweaver behind the carry, Core-Crystal Astrolabe (every cast on a unit = +10/+10 permanently), Warded Spire for recasts, Illuminated Conjurer for free units.",
-   "endgame": "Tier 5: Recursive Fizzlewick + Starbound Zephyr (cast Starbound last, Fizzlewick recasts it 3x). Tempestuous Strix as the second carry. Hero note: Elyra's Legendary Astrid (Start Turn: random Focus Spell) is a strong alternative to Britta Brighteyes. The loadout is fixed for the run: Starbound and Astral Zephyr share the Zephyr slot, so choose before the game (Starbound for stats; Astral if you'd rather copy a huge carry and can leave a board slot empty). With Mentor Hans, cast Starbound and check that Fizzlewick's recast target is still Starbound (End Turn order is undocumented).",
+   "midgame": "Tier 3-4: Steadfast Auraweaver behind the carry, Core-Crystal Astrolabe (every cast on a unit = +10/+10 permanently), Warded Spire for recasts until Tier 5, Illuminated Conjurer for free units.",
+   "endgame": "Tier 5: Recursive Fizzlewick + Starbound Zephyr (cast Starbound last, Fizzlewick recasts it 3x). Captain Beatrix replaces Warded Spire: her Revive spell on the carry is also a Core-Crystal cast, and every cast gives the team +6/+5. Tempestuous Strix is the second carry. Once Fizzlewick is huge it belongs in the front row. Hero note: Elyra's Legendary Astrid (Start Turn: random Focus Spell) is a strong alternative to Britta Brighteyes. The loadout is fixed for the run: Starbound and Astral Zephyr share the Zephyr slot, so choose before the game (Starbound for stats; Astral if you'd rather add a copy with your carry's DMG, though not its HP, and can leave a board slot empty). With Mentor Hans, cast Starbound and check that Fizzlewick's recast target is still Starbound (End Turn order is undocumented).",
    "keyPieces": [
     "Recursive Fizzlewick",
     "Starbound Zephyr",
     "Core-Crystal Astrolabe",
     "Invincible Cartomancer",
+    "Captain Beatrix",
     "Tempestuous Strix",
     "Warded Spire"
    ],
@@ -3369,10 +3578,10 @@
     "Britta Brighteyes"
    ],
    "relics": [
-    "Beatrix's Decree",
-    "Phantom Quill",
-    "Tome of Wisdom",
-    "Rune Pouch"
+    "Iridescent Skates",
+    "Lucky Helmet",
+    "Number-One Hand",
+    "Owl-Crest Jersey"
    ],
    "loadout": [
     {
@@ -3431,9 +3640,9 @@
      "why": "Free unit every turn"
     },
     {
-     "card": "Supreme Beatrix",
-     "budget": "Beatrix",
-     "why": "+1/+2 to all per card added"
+     "card": "Captain Beatrix",
+     "budget": "Winger Beatrix",
+     "why": "Revive spell on the carry, +6/+5 to all per cast"
     },
     {
      "card": "Warded Spire",
@@ -3463,7 +3672,7 @@
     {
      "card": "Seeker Ambrose",
      "budget": "August Ambrose",
-     "why": "Double stats, DMG to weakest"
+     "why": "Double stats, half its DMG to weakest"
     },
     {
      "card": "Recursive Fizzlewick",
@@ -3473,7 +3682,7 @@
     {
      "card": "Starbound Zephyr",
      "budget": "Zephyr Handler",
-     "why": "+12/+12 per cast"
+     "why": "+9/+9 per cast"
     }
    ],
    "board": [
@@ -3484,10 +3693,10 @@
      "card": "Tempestuous Strix"
     },
     {
-     "card": "Warded Spire"
+     "card": "Recursive Fizzlewick"
     },
     {
-     "card": "Recursive Fizzlewick"
+     "card": "Captain Beatrix"
     },
     {
      "card": "Starbound Zephyr"
@@ -3501,10 +3710,11 @@
    "name": "Channel Piercing Lane (Strix + Coin Spells)",
    "opener": "Tier 1: Nocturnal Bubo, Draconic Scribe. Tier 2: Elixir-Master Potioneer, Surging Magister. Doubletime Battle Caster (Jingle Jack) for Taunt keyword spells.",
    "midgame": "Tier 3-4: Moonlit Strix in front with Steadfast Auraweaver behind it in the same column. Warded Spire for recasts, Riposting Timebender for Avenge casts. Bank Coin Spells for the turn you need them.",
-   "endgame": "Tier 5: Feather-Storm Zephyr (Channel improves the team Kickstart buff everywhere), Titanic Talos's spell on Lightweaver Ambrose with Voltimand (x4 DMG before the first swing). Moonlit Strix and Lightweaver already have Piercing, so Dean Crystallos is wasted here; Owlbert ('End Turn: front-row units +3 DMG, back-row units +3 HP') is the permanent alternative. Overseer Strix is the one-shot alternative to Moonlit in the Strix slot (pick one before the run).",
+   "endgame": "Tier 5: Captain Beatrix (+6/+5 to the team per Focus, Keyword or Coin spell), Zephyr Handler (every cast improves the team Kickstart buff everywhere), Titanic Talos's spell on Lightweaver Ambrose with Voltimand (x4 DMG before the first swing). Moonlit Strix has its own Piercing and Titanic's spell gives it to Lightweaver, so Dean Crystallos is wasted here; Owlbert ('End Turn: front-row units +3 DMG, back-row units +3 HP') is the permanent alternative. Overseer Strix is the one-shot alternative to Moonlit in the Strix slot (pick one before the run).",
    "keyPieces": [
     "Moonlit Strix",
-    "Feather-Storm Zephyr",
+    "Captain Beatrix",
+    "Zephyr Handler",
     "Elixir-Master Potioneer",
     "Nocturnal Bubo",
     "Lightweaver Ambrose",
@@ -3519,10 +3729,10 @@
     "Britta Brighteyes"
    ],
    "relics": [
-    "Beatrix's Decree",
-    "Phantom Quill",
-    "Tome of Wisdom",
-    "Rune Pouch"
+    "Iridescent Skates",
+    "Lucky Helmet",
+    "Number-One Hand",
+    "Owl-Crest Jersey"
    ],
    "loadout": [
     {
@@ -3581,9 +3791,9 @@
      "why": "Free refresh"
     },
     {
-     "card": "Radiant Beatrix",
-     "budget": "Luminescent Beatrix",
-     "why": "Row +10/+10 per cast"
+     "card": "Captain Beatrix",
+     "budget": "Winger Beatrix",
+     "why": "+6/+5 to all per Channel, permanent"
     },
     {
      "card": "Warded Spire",
@@ -3608,12 +3818,12 @@
     {
      "card": "Cosmic Astrolabe",
      "budget": "Astrolabe",
-     "why": "+6/+12 per cast last turn to 2 units"
+     "why": "+8/+16 per cast last turn to 2 units"
     },
     {
      "card": "Lightweaver Ambrose",
      "budget": "Ambrose",
-     "why": "Multistrike Piercing doubler"
+     "why": "Multistrike, doubles DMG per swing"
     },
     {
      "card": "Surging Fizzlewick",
@@ -3621,9 +3831,9 @@
      "why": "Kickstart Arcane Surge to all"
     },
     {
-     "card": "Feather-Storm Zephyr",
+     "card": "Zephyr Handler",
      "budget": "Zephyr",
-     "why": "Channel grows team Kickstart buff"
+     "why": "Every cast grows the team Kickstart buff"
     }
    ],
    "board": [
@@ -3634,16 +3844,16 @@
      "card": "Moonlit Strix"
     },
     {
-     "card": "Warded Spire"
-    },
-    {
      "card": "Lightweaver Ambrose"
     },
     {
-     "card": "Feather-Storm Zephyr"
+     "card": "Warded Spire"
     },
     {
-     "card": "Radiant Beatrix"
+     "card": "Zephyr Handler"
+    },
+    {
+     "card": "Captain Beatrix"
     }
    ]
   }

@@ -1,6 +1,6 @@
 ---
 title: Patch & Season History
-summary: A dated timeline of ARCANE RUSH, from the 2024 mobile launch and the 2025 Steam release through the spring 2026 overhaul to every monthly season, new Dealer and event pack up to Season 9.
+summary: A dated timeline of ARCANE RUSH, from the 2024 mobile launch and the 2025 Steam release through the spring 2026 overhaul to every monthly season, new Dealer and event pack up to Season 10.
 order: 14
 ---
 
@@ -10,7 +10,7 @@ order: 14
 
 ## At a glance: the 2026 seasons
 
-The current season is **Season 9 (December 2026)**. Season numbers are inferred: seasons are monthly, and the count is anchored on the community planner's "Season 9 started 2026-12-01". That agrees with the official FAQ, which put the first new Dealer in "Season 3 in June". **[I]**
+The current season is **Season 10 (January 2027)**. Season numbers are inferred: seasons are monthly, and the count is anchored on the community planner's "Season 9 started 2026-12-01" and "Season 10 started 2027-01-01". That agrees with the official FAQ, which put the first new Dealer in "Season 3 in June". **[I]**
 
 | Season | Window (relic rotation) | Faction Dealers with relics | Spell pool | New shop cards (release date) | Event pack |
 |---|---|---|---|---|---|
@@ -22,7 +22,8 @@ The current season is **Season 9 (December 2026)**. Season numbers are inferred:
 | **S6** | 1 Sep → 1 Oct | 12 | Weekly (4) | 17 (1 Sep: Roni 9, Saya 8), 12 (18 Sep: Barmund 5, Mimi 5, Jingle Jack 2) | Gainsville |
 | **S7** | 1 Oct → 1 Nov | 12 | Weekly (4) | 21 (1 Oct: Mortimer 11, Tuck 10), 9 (16 Oct: Thunk 5, Fiddle 2, Brimlet 2) | Festival Of Frights |
 | **S8 "The Arcanists"** | 1 Nov → 1 Dec | 13 (+Elyra) | Weekly (4) | **100 Arcanist** (1 Nov) | — |
-| **S9 (holiday)** | 1 Dec → 1 Jan 2027 | 13 | Weekly (4) | 22 (1 Dec: Xochi 12, Mimi 10), 10 (18 Dec: Gorm 5, Elyra 3, Jingle Jack 2), plus 9 Gnome MegaMods and 7 Aztec Paragons | Jingle Bell Brawl (active) |
+| **S9 (holiday)** | 1 Dec → 1 Jan 2027 | 13 | Weekly (4) | 22 (1 Dec: Xochi 12, Mimi 10), 10 (18 Dec: Gorm 5, Elyra 3, Jingle Jack 2), plus 9 Gnome MegaMods and 7 Aztec Paragons | Jingle Bell Brawl |
+| **S10** | 1 Jan → 1 Feb 2027 | 13 | Weekly (1 published so far) | 20 (1 Jan: Gulfang 10, Elyra 10) | Power Play (active) |
 
 **Where the numbers come from**
 
@@ -32,7 +33,7 @@ The current season is **Season 9 (December 2026)**. Season numbers are inferred:
   - "New Beginning" and "Baewatch" come from official posts **[O]**.
   - "Arcane Cup" comes from a Google Play listing snippet **[C]**.
   - "The Arcanists" comes from the official X profile, seen through a search snippet **[O]**.
-  - Seasons 3, 5, 6, 7 and 9 have no official name that we found.
+  - Seasons 3, 5, 6, 7, 9 and 10 have no official name that we found.
 
 ---
 
@@ -119,6 +120,19 @@ The current season is **Season 9 (December 2026)**. Season numbers are inferred:
   - **Gorm (5):** [[unit:Festive-Feast Winter Winds]], [[unit:Frost-Breeze Winter Winds]], [[unit:Snow-Day Testudo]], [[unit:Sparkling Yeti on the Rock]] and [[unit:Cozy Yeti on the Rock]]. *Takeaway:* they reward Survive and Berserk boards. Festive-Feast takes the Winter Winds slot in our Survive loadout.
   - **Elyra (3):** [[unit:Midnight-Spark Astrolabe]], [[unit:Jingle-Globe Astrolabe]] and [[unit:Starlight-Hour Timebender]]. *Takeaway:* side options; Harmonic Astrolabe and Warped Timebender keep their slots.
   - **Jingle Jack (2):** [[unit:Secret-Santa Recruit]] and [[unit:Getova the Avalanche]]. *Takeaway:* both pay out when sold, for decks that sell a lot.
+- **1 Jan 2027: Season 10 and the Power Play pack.** We found no official patch notes, so this comes from comparing card data and card art with the 20 December versions. **[O]/[I]**
+  - **Gulfang (10 cards):** a Barrier package for Dragons. [[unit:Frostbreath Ru]], [[unit:Frost-Flick Ru]] and [[unit:Superfan Lonewing]] give permanent stats when a Barrier breaks; [[unit:Slapshot Wyrm]], [[unit:Referee Drake Charmer]] and [[unit:Blue-Line Guardian]] supply the Barriers. *Takeaway:* a second way to play Dragons besides Devour.
+  - **Elyra (10 cards):** keyword and combat-cast cards, led by [[unit:Captain Beatrix]], [[unit:Hype-Man Talos]] and [[unit:Top-Line Trio]], plus the new Legendary hero [[hero:Bench Boss V]]. *Takeaway:* more Focus Spells cast during combat.
+  - **16 new relics and 6 new Dealer Spells.** Three of the spells are in the first January pool: [[spell:Final Save]], [[spell:Fresh Twig]] and [[spell:Puck Stack]].
+- **Between 20 Dec 2026 and 1 Jan 2027: card changes without patch notes.** These are the ones where the official card art changed too. **[O]/[I]**
+  - **Gorm, buffs:** [[unit:Rhino Juggernaut]] gives +4/+2 (was +2/+1); [[unit:Glacial Gains: Icebreaker]] +5/+5 (was +3/+3); [[unit:Glacial Gains: Permafrost]] gains Taunt and improves by +6 DMG (was +3); [[unit:Winter's Harbinger]] always attacks the weakest enemy and gains +5 DMG per weaker unit (was +3); [[unit:Winter's Calling]] also steals on Attack; [[unit:Hailwing Stormer]] also Frostbites an enemy at Kickstart; [[unit:Yeti Munchkin Posse]] also fires at Kickstart; [[unit:Ascendant Ice Queen]] also fires on Death.
+  - **Thunk, buffs:** [[unit:The Definitive Kaz]] doubles its stats at End Turn, not only its DMG; [[unit:Siphoning Orclops]] gains the strongest ally's stats (was DMG only), but 3 times at most; [[unit:Twinfang Vanguard]] is Avenge(2) (was 3); [[unit:Redfang Rampage]] gains Rage; [[unit:Post-Pounded Axer]] has 3 uses (was 2).
+  - **Tuck:** [[unit:Midas-Touched Booty]] **buff**, +4/+4 per Treasure (was +3/+3). [[unit:Zahara Niceshot]] **nerf**, hits 3 random enemies with a Bounty (was all of them).
+  - **Barmund:** [[unit:Barrel-Beat Thorim]] **buff**, +10/+10 to Brews (was +8/+8). [[unit:Self-Serving Alchemist]] **buff**, 5 uses (was 4). [[unit:Big-Spender Boima]] **change**, 2 Brews per 4 Coins with 5 uses (was 1 per 2 Coins with 8 uses): the same rate with a higher cap (10 Brews, was 8), but Coins must come in steps of 4.
+  - **Elyra, nerfs:** [[unit:Starbound Zephyr]] +9/+9 per step (was +12/+12); [[unit:Feather-Storm Zephyr]] improves on Channel(3) (was Channel(1)); [[unit:Seeker Ambrose]] passes on half its DMG (was all); [[unit:Lightweaver Ambrose]] loses Piercing; [[unit:Midnight-Spark Astrolabe]] is capped at 5 keywords.
+  - **Other nerfs:** [[unit:Raijin Thunder]] (Saya) starts at +2/+2 and improves by +2/+2 (was +4/+4 and +3/+2); [[unit:Johnny Octane]] (Mimi) +4/+4 per Module (was +6/+6); [[unit:Maw Incubator]] (Gulfang) +4/+4 per devoured unit (was +5/+5); [[unit:Joyride Cerberus]] (Brimlet) 2 DMG per discarded Demon (was 3); [[unit:Eternal Invoker]] (Brimlet) now has 1 use on its Play; [[unit:Xolotl Guardian]] (Xochi) deals a quarter of its DMG on Attack (was half; golden was all of it); [[hero:Torvyn the Brave]] (Gorm) is limited to 2 uses.
+  - **Corrections, not balance changes:** the community data also caught up with the card art on about 37 more cards, mostly golden text. Examples: [[unit:Harmonic Astrolabe]] gives +12/+12 per step, and [[unit:Booker Bjorn]] has 6 uses.
+  - *Takeaway:* Gorm gains the most. Elyra loses some single-carry power but gets new cards. No Dealer changes tier on card grades alone.
 
 ## Dealer arrival order
 
