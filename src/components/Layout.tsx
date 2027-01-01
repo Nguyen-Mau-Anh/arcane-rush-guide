@@ -2,6 +2,7 @@ import { useEffect, useState, type ReactNode } from 'react'
 import { NavLink, Link, useLocation, useNavigate } from 'react-router-dom'
 import { loadDealers, type Dealer } from '../lib/data'
 import { useAsync } from '../lib/hooks'
+import { BackToTop } from './BackToTop'
 import { RefPreview } from './RefPreview'
 
 const REFERENCE = [
@@ -136,6 +137,7 @@ export function Layout({ children }: { children: ReactNode }) {
           </p>
         </footer>
       </main>
+      <BackToTop />
       <RefPreview />
     </div>
   )
