@@ -49,6 +49,7 @@ Work from the repo root. When the work is finished and the checks pass, commit a
    ```bash
    python3 -I tools/check_refs.py
    python3 -I tools/check_combos.py
+   python3 -I tools/check_builds.py   # the My builds page
    npm run build
    ```
    `check_combos.py` fails when a combo or loadout names a card that no longer exists or moved dealers. That's expected after real changes and is fixed in the strategy-sync step; report the count.

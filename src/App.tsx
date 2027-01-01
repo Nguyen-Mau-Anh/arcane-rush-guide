@@ -22,6 +22,7 @@ const NotFound = lazy(() => import('./pages/Misc').then(m => ({ default: m.NotFo
 const Changes = lazy(() => import('./pages/Misc').then(m => ({ default: m.Changes })))
 const CombosPage = lazy(() => import('./pages/Combos').then(m => ({ default: m.CombosPage })))
 const MatchupsPage = lazy(() => import('./pages/Combos').then(m => ({ default: m.MatchupsPage })))
+const MyBuilds = lazy(() => import('./pages/MyBuilds'))
 const About = lazy(() => import('./pages/About'))
 
 export default function App() {
@@ -47,6 +48,7 @@ export default function App() {
           <Route path="/videos" element={<Videos />} />
           <Route path="/search" element={<Search />} />
           <Route path="/combos" element={<CombosPage />} />
+          <Route path="/my-builds" element={<MyBuilds />} />
           <Route path="/matchups" element={<MatchupsPage />} />
           <Route path="/changes" element={<Changes />} />
           <Route path="/about" element={<About />} />

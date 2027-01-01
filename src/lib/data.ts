@@ -192,6 +192,26 @@ export const loadLinks = loadFile<unknown>('links', [])
 export const loadChanges = loadFile<unknown[]>('changes', [])
 export const loadFamilies = loadFile<unknown[]>('unit_families', [])
 
+export interface MyBuild {
+  dealer: string
+  plan: string
+  goal: string
+  tiers: { tier: number; buys: { id: string; why: string; key?: boolean }[] }[]
+  snowball: string[]
+  /** six seats, 1-3 front row and 4-6 back row; null stays empty */
+  board: (string | null)[]
+  tips: string[]
+  relics: { id: string; why: string }[]
+  equipped: string[]
+}
+export interface MyBuilds {
+  updated: string
+  season: number
+  pairs: { dealers: string[]; why: string }[]
+  builds: MyBuild[]
+}
+export const loadMyBuilds = loadFile<MyBuilds>('my_builds', { updated: '', season: 0, pairs: [], builds: [] })
+
 // ---------- helpers ----------
 export const RARITY_ORDER: Record<string, number> = { common: 0, rare: 1, epic: 2, legendary: 3 }
 export function rarityKey(r: string | null | undefined): string {

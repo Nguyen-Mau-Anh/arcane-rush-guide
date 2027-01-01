@@ -14,6 +14,7 @@ const REFERENCE = [
   { to: '/keywords', label: 'Keywords' },
 ]
 const LEARN = [
+  { to: '/my-builds', label: 'My builds' },
   { to: '/guides', label: 'Strategy guides' },
   { to: '/combos', label: 'Combos' },
   { to: '/matchups', label: 'Matchups' },

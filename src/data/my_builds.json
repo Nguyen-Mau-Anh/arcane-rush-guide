@@ -1,0 +1,1025 @@
+{
+ "updated": "2027-01-01",
+ "season": 10,
+ "pairs": [
+  {
+   "dealers": [
+    "roni",
+    "barmund"
+   ],
+   "why": "Every Dromlim buff also grows Symbiotic Caedrel, once per ally."
+  },
+  {
+   "dealers": [
+    "roni",
+    "xochi"
+   ],
+   "why": "Flexing Cuicapicqui buffs every unit in the Shop, including Elves."
+  }
+ ],
+ "builds": [
+  {
+   "dealer": "roni",
+   "plan": "Replay Elves",
+   "goal": "Play the same Elves for free every turn, then get paid for each play at End Turn.",
+   "tiers": [
+    {
+     "tier": 1,
+     "buys": [
+      {
+       "id": "SK_2_3_3",
+       "why": "Returns to your hand every turn: a free Elf play",
+       "key": true
+      },
+      {
+       "id": "SK_2_1_3",
+       "why": "Free refresh and a cheaper next buy"
+      }
+     ]
+    },
+    {
+     "tier": 2,
+     "buys": [
+      {
+       "id": "SK_2_5_3",
+       "why": "+2/+2 to all allies when played"
+      },
+      {
+       "id": "SK_2_6_3",
+       "why": "Passes its Barrier on. Good early fighter"
+      }
+     ]
+    },
+    {
+     "tier": 3,
+     "buys": [
+      {
+       "id": "SK_2_11_3",
+       "why": "Gives you another Elf to play"
+      },
+      {
+       "id": "SK_2_10_3",
+       "why": "Buffs an ally on Combo plays"
+      }
+     ]
+    },
+    {
+     "tier": 4,
+     "buys": [
+      {
+       "id": "SK_2_14_2",
+       "why": "Returns an Elf with +6/+6 each turn: another free play",
+       "key": true
+      },
+      {
+       "id": "SK_2_12_1",
+       "why": "+2 DMG to your Elves for each Elf played"
+      }
+     ]
+    },
+    {
+     "tier": 5,
+     "buys": [
+      {
+       "id": "SK_2_19_4",
+       "why": "+3/+2 to your Elves per Elf played, and it replays itself",
+       "key": true
+      },
+      {
+       "id": "SK_2_20_1",
+       "why": "+2/+2 to all allies per Elf played",
+       "key": true
+      },
+      {
+       "id": "SK_2_18_4",
+       "why": "+3/+3 each time another ally gains stats. Your carry",
+       "key": true
+      }
+     ]
+    }
+   ],
+   "snowball": [
+    "Free plays each turn: Willow Sprout, Resplendant Weaver and the Elf that Melody returns.",
+    "3 Elves played = +9/+6 from Weaver and +6/+6 from Archivist: **+15/+12 to every Elf, every turn**.",
+    "Caedrel also gains about +30/+30 a turn, if each buffed ally counts separately."
+   ],
+   "board": [
+    "SK_2_18_4",
+    "SK_2_14_2",
+    "SK_2_3_3",
+    "SK_2_19_4",
+    "SK_2_20_1",
+    "SK_2_12_1"
+   ],
+   "tips": [
+    "Play bought Elves before your free ones, then sell the extras, so you always have room.",
+    "For the last fights, swap Sprout for Faelan the Versatile. Put him just right of Caedrel to give him Ranged and DMG.",
+    "Keep hand space: Sprout, Weaver and the returned Elf take 3 of your 6 hand slots each turn."
+   ],
+   "relics": [
+    {
+     "id": "Relic_34",
+     "why": "Each unit you play cuts the upgrade cost by 2. You play a lot of units"
+    }
+   ],
+   "equipped": [
+    "SK_2_19_4",
+    "SK_2_20_1",
+    "SK_2_16_2",
+    "SK_2_17_2",
+    "SK_2_18_4",
+    "SK_2_12_1",
+    "SK_2_13_1",
+    "SK_2_14_2",
+    "SK_2_15_2",
+    "SK_2_10_3",
+    "SK_2_11_3",
+    "SK_2_8_3",
+    "SK_2_9_2",
+    "SK_2_4_3",
+    "SK_2_5_3",
+    "SK_2_6_3",
+    "SK_2_7_3",
+    "SK_2_1_3",
+    "SK_2_2_2",
+    "SK_2_3_3"
+   ]
+  },
+  {
+   "dealer": "barmund",
+   "plan": "All Brews on Dromlim",
+   "goal": "Get Show-off Dromlim, then put every Brew you make on him.",
+   "tiers": [
+    {
+     "tier": 1,
+     "buys": [
+      {
+       "id": "SK_10_3_3",
+       "why": "A Brew for each ally plus 2 in hand. Good at every stage",
+       "key": true
+      },
+      {
+       "id": "SK_10_2_3",
+       "why": "Cheaper refreshes"
+      }
+     ]
+    },
+    {
+     "tier": 2,
+     "buys": [
+      {
+       "id": "SK_10_6_3",
+       "why": "Gives an ally a Brew every End Turn. Save one for Dromlim",
+       "key": true
+      },
+      {
+       "id": "SK_10_7_3",
+       "why": "A Brew when hurt"
+      }
+     ]
+    },
+    {
+     "tier": 3,
+     "buys": [
+      {
+       "id": "SK_10_10_3",
+       "why": "2 Brews at the start of every turn",
+       "key": true
+      },
+      {
+       "id": "SK_10_8_2",
+       "why": "Taunt, and Brews for its row"
+      }
+     ]
+    },
+    {
+     "tier": 4,
+     "buys": [
+      {
+       "id": "SK_10_15_2",
+       "why": "Passes Brews on, 3 uses"
+      },
+      {
+       "id": "SK_10_13_6",
+       "why": "Gives out Brews in combat when allies die"
+      }
+     ]
+    },
+    {
+     "tier": 5,
+     "buys": [
+      {
+       "id": "SK_10_16_6",
+       "why": "+2/+2 to your units per Brew, with no limit",
+       "key": true
+      },
+      {
+       "id": "SK_10_17_3",
+       "why": "2 Brews for each Dwarf you play",
+       "key": true
+      },
+      {
+       "id": "SK_10_20_2",
+       "why": "A Brew for everyone every End Turn",
+       "key": true
+      }
+     ]
+    }
+   ],
+   "snowball": [
+    "Every Brew on Dromlim gives your units +2/+2.",
+    "Brews Lee (2), Gunnar (1), Minstrel (1) and one Dwarf played with Boima (2) = 6 Brews: **+12/+12 to every unit, every turn**.",
+    "A Beverage Bearer played with Dromlim on board is 3 more Brews: +6/+6 to every unit."
+   ],
+   "board": [
+    "SK_10_17_3",
+    "SK_10_13_6",
+    "SK_10_19_6",
+    "SK_10_10_3",
+    "SK_10_16_6",
+    "SK_10_20_2"
+   ],
+   "tips": [
+    "Before you find Dromlim, spread Brews on the units you will keep.",
+    "With Boima on board, keep buying cheap Dwarves: play, use the Brews, sell.",
+    "Dromlim sits behind a front-row unit because he is your whole engine."
+   ],
+   "relics": [
+    {
+     "id": "Relic_3",
+     "why": "A Tier 1 unit and 4 Brews"
+    },
+    {
+     "id": "Relic_S9_23",
+     "why": "+1 maximum coins, 3 times"
+    }
+   ],
+   "equipped": [
+    "SK_10_19_6",
+    "SK_10_20_2",
+    "SK_10_16_6",
+    "SK_10_17_3",
+    "SK_10_18_7",
+    "SK_10_12_1",
+    "SK_10_13_6",
+    "SK_10_14_1",
+    "SK_10_15_2",
+    "SK_10_10_3",
+    "SK_10_11_3",
+    "SK_10_8_2",
+    "SK_10_9_3",
+    "SK_10_4_2",
+    "SK_10_5_2",
+    "SK_10_6_3",
+    "SK_10_7_3",
+    "SK_10_1_3",
+    "SK_10_2_3",
+    "SK_10_3_3"
+   ]
+  },
+  {
+   "dealer": "xochi",
+   "plan": "Sacrifice for the Ruler",
+   "goal": "Sacrifice small units all game, then let Bloodthirsty Ruler cash in the total.",
+   "tiers": [
+    {
+     "tier": 1,
+     "buys": [
+      {
+       "id": "SK_14_2_2",
+       "why": "Coins next turn",
+       "key": true
+      },
+      {
+       "id": "SK_14_1_2",
+       "why": "Offering Spells for playing Aztecs"
+      }
+     ]
+    },
+    {
+     "tier": 2,
+     "buys": [
+      {
+       "id": "SK_14_4_3",
+       "why": "Sacrifice a unit, get an Aztec back",
+       "key": true
+      },
+      {
+       "id": "SK_14_6_3",
+       "why": "Sell for 2 Offering Spells"
+      }
+     ]
+    },
+    {
+     "tier": 3,
+     "buys": [
+      {
+       "id": "SK_14_11_8",
+       "why": "+4/+4 per Ritual. Sacrifice it later for a Paragon",
+       "key": true
+      },
+      {
+       "id": "SK_14_9_3",
+       "why": "Sacrifice a unit for +5/+5 and a keyword"
+      }
+     ]
+    },
+    {
+     "tier": 4,
+     "buys": [
+      {
+       "id": "SK_14_13_6",
+       "why": "+4/+4 to Shop units this game per ally sacrificed",
+       "key": true
+      },
+      {
+       "id": "SK_14_12_5",
+       "why": "+3/+3 per Ritual, and gives her stats away at Kickstart"
+      },
+      {
+       "id": "SK_14_14_7",
+       "why": "Turns into a Paragon"
+      }
+     ]
+    },
+    {
+     "tier": 5,
+     "buys": [
+      {
+       "id": "SK_14_20_3",
+       "why": "Grows by your total sacrifices each time",
+       "key": true
+      },
+      {
+       "id": "SK_14_19_6",
+       "why": "+3/+3 to your front row per Ritual",
+       "key": true
+      }
+     ]
+    }
+   ],
+   "snowball": [
+    "Each sacrifice gives Ruler +3/+3 times your total this game. Sacrifices 6 to 10 alone give **+120/+120**.",
+    "Every sacrifice also lowers all Rituals by 1, so Host, Tonalli and Drummer fire each time.",
+    "**Test this:** Flexing also sacrifices the whole Shop. If those units count, one sacrifice becomes four and this is your best dealer."
+   ],
+   "board": [
+    "SK_14_20_3",
+    "SK_14_12_5",
+    "SK_14_11_8",
+    "SK_14_19_6",
+    "SK_14_13_6",
+    "SK_14_17_2"
+   ],
+   "tips": [
+    "Buy what you want before you sacrifice: Flexing wipes the current Shop.",
+    "Refresh after the wipe. New Shop units already have the buff.",
+    "Sacrifice early and often, because the total counts even before Ruler arrives."
+   ],
+   "relics": [
+    {
+     "id": "Relic_SK_14_4",
+     "why": "+2/+2 to other units when you sacrifice or sell"
+    }
+   ],
+   "equipped": [
+    "SK_14_19_6",
+    "SK_14_20_3",
+    "SK_14_16_2",
+    "SK_14_17_2",
+    "SK_14_18_2",
+    "SK_14_12_5",
+    "SK_14_13_6",
+    "SK_14_14_7",
+    "SK_14_15_1",
+    "SK_14_10_7",
+    "SK_14_11_8",
+    "SK_14_8_3",
+    "SK_14_9_3",
+    "SK_14_4_3",
+    "SK_14_5_3",
+    "SK_14_6_3",
+    "SK_14_7_2",
+    "SK_14_1_2",
+    "SK_14_2_2",
+    "SK_14_3_3"
+   ]
+  },
+  {
+   "dealer": "thunk",
+   "plan": "One huge Kaz",
+   "goal": "Build DMG all game, then put it behind Kaz Double-Strike.",
+   "tiers": [
+    {
+     "tier": 1,
+     "buys": [
+      {
+       "id": "SK_1_2_3",
+       "why": "An extra body each fight"
+      },
+      {
+       "id": "SK_1_1_3",
+       "why": "A coin next turn when it attacks"
+      }
+     ]
+    },
+    {
+     "tier": 2,
+     "buys": [
+      {
+       "id": "SK_1_6_2",
+       "why": "+1/+1 to your Orcs permanently every fight",
+       "key": true
+      },
+      {
+       "id": "SK_1_4_3",
+       "why": "Gives you another Orc"
+      }
+     ]
+    },
+    {
+     "tier": 3,
+     "buys": [
+      {
+       "id": "SK_1_10_5",
+       "why": "On death, your strongest Orc gets +6 DMG and attacks",
+       "key": true
+      },
+      {
+       "id": "SK_1_9_3",
+       "why": "Team buff at Kickstart and on death. Better every turn",
+       "key": true
+      }
+     ]
+    },
+    {
+     "tier": 4,
+     "buys": [
+      {
+       "id": "SK_1_12_1",
+       "why": "+4 DMG to all allies every End Turn",
+       "key": true
+      },
+      {
+       "id": "SK_1_15_1",
+       "why": "Gives an ally Multistrike. Save it for Kaz",
+       "key": true
+      },
+      {
+       "id": "SK_1_13_2",
+       "why": "Gives the Orc on its left Rage"
+      }
+     ]
+    },
+    {
+     "tier": 5,
+     "buys": [
+      {
+       "id": "SK_1_16_2",
+       "why": "Doubles his DMG before each attack",
+       "key": true
+      },
+      {
+       "id": "SK_1_17_2",
+       "why": "+4/+1 to all allies per Orc attack"
+      }
+     ]
+    }
+   ],
+   "snowball": [
+    "Grimsnout Rider gives every ally **+4 DMG, every turn**. That stays.",
+    "Kaz doubles before each hit. At 30 DMG with Multistrike he hits for **60, then 120**.",
+    "Sidekick Orclops makes Kaz attack an extra time, and Shieldbearer gives him Rage so he survives his own attacks."
+   ],
+   "board": [
+    "SK_1_14_2",
+    "SK_1_16_2",
+    "SK_1_13_2",
+    "SK_1_9_3",
+    "SK_1_17_2",
+    "SK_1_10_5"
+   ],
+   "tips": [
+    "Keep Rider while you scale. Sell him for the last fights.",
+    "Order matters: Sidekick left of Kaz, Shieldbearer right of Kaz.",
+    "If you find Double Trouble before Kaz, hold it in your hand."
+   ],
+   "relics": [
+    {
+     "id": "Relic_17",
+     "why": "2 Coin Spells, or 4 if you won the last fight"
+    },
+    {
+     "id": "Relic_S7_24",
+     "why": "Gives one ally the DMG of your strongest other ally"
+    }
+   ],
+   "equipped": [
+    "SK_1_19_1",
+    "SK_1_20_2",
+    "SK_1_16_2",
+    "SK_1_17_2",
+    "SK_1_18_1",
+    "SK_1_12_1",
+    "SK_1_13_2",
+    "SK_1_14_2",
+    "SK_1_15_1",
+    "SK_1_10_5",
+    "SK_1_11_3",
+    "SK_1_8_2",
+    "SK_1_9_3",
+    "SK_1_4_3",
+    "SK_1_5_3",
+    "SK_1_6_2",
+    "SK_1_7_2",
+    "SK_1_1_3",
+    "SK_1_2_3",
+    "SK_1_3_2"
+   ]
+  },
+  {
+   "dealer": "mimi",
+   "plan": "A MegaMod on every Gnome",
+   "goal": "Attach a MegaMod to each Gnome, then grow all of them at once.",
+   "tiers": [
+    {
+     "tier": 1,
+     "buys": [
+      {
+       "id": "SK_15_1_4",
+       "why": "2 Modules when played",
+       "key": true
+      },
+      {
+       "id": "SK_15_2_3",
+       "why": "An extra Buddy Bot"
+      }
+     ]
+    },
+    {
+     "tier": 2,
+     "buys": [
+      {
+       "id": "SK_15_7_5",
+       "why": "A Module and +4/+4 permanently on death",
+       "key": true
+      },
+      {
+       "id": "SK_15_6_5",
+       "why": "Modules for the next 2 Gnomes you play"
+      }
+     ]
+    },
+    {
+     "tier": 3,
+     "buys": [
+      {
+       "id": "SK_15_10_6",
+       "why": "A MegaMod now, and +5/+5 to all of them every turn",
+       "key": true
+      },
+      {
+       "id": "SK_15_8_3",
+       "why": "+4/+4 to your Gnomes permanently on death",
+       "key": true
+      }
+     ]
+    },
+    {
+     "tier": 4,
+     "buys": [
+      {
+       "id": "SK_15_12_6",
+       "why": "MegaMods get +5/+5 when a Gnome dies"
+      },
+      {
+       "id": "SK_15_13_7",
+       "why": "+2/+1 to its row per Module given"
+      }
+     ]
+    },
+    {
+     "tier": 5,
+     "buys": [
+      {
+       "id": "SK_15_18_6",
+       "why": "A new MegaMod every turn, and Modules for Gnomes that have one",
+       "key": true
+      },
+      {
+       "id": "SK_15_17_4",
+       "why": "+6/+6 when another Gnome gets a Module. Your carry",
+       "key": true
+      },
+      {
+       "id": "SK_15_20_6",
+       "why": "Dead Gnomes come back as their strongest MegaMod"
+      }
+     ]
+    }
+   ],
+   "snowball": [
+    "Cookie-Sass Lass gives your MegaMods **+5/+5 every turn**, so each Gnome carrying one grows.",
+    "Snow Day gives a Module to each Gnome with a MegaMod. With 5 of them, Invincibro gains up to **+30/+30 a turn**.",
+    "Those Modules also trigger Grinding Outmaneuver for its row."
+   ],
+   "board": [
+    "SK_15_17_4",
+    "SK_15_13_7",
+    "SK_15_12_6",
+    "SK_15_10_6",
+    "SK_15_18_6",
+    "SK_15_20_6"
+   ],
+   "tips": [
+    "Spread MegaMods: one per Gnome is better than two on the same one.",
+    "Omega Watts and Cardsmith carry the middle game. Sell them at Tier 5.",
+    "Mimi has 4 more Legendaries that are not equipped. Check those before changing this plan."
+   ],
+   "relics": [
+    {
+     "id": "Relic_S8_35",
+     "why": "A free Module for the next 4 Gnomes you buy"
+    }
+   ],
+   "equipped": [
+    "SK_15_19_3",
+    "SK_15_20_6",
+    "SK_15_16_6",
+    "SK_15_17_4",
+    "SK_15_18_6",
+    "SK_15_12_6",
+    "SK_15_13_7",
+    "SK_15_14_2",
+    "SK_15_15_5",
+    "SK_15_10_6",
+    "SK_15_11_3",
+    "SK_15_8_3",
+    "SK_15_9_3",
+    "SK_15_4_2",
+    "SK_15_5_2",
+    "SK_15_6_5",
+    "SK_15_7_5",
+    "SK_15_1_4",
+    "SK_15_2_3",
+    "SK_15_3_3"
+   ]
+  },
+  {
+   "dealer": "elyra",
+   "plan": "Cast every turn",
+   "goal": "Every Focus Spell you cast makes Courier Strix and Muffled Auraweaver stronger.",
+   "tiers": [
+    {
+     "tier": 1,
+     "buys": [
+      {
+       "id": "SK_17_1_3",
+       "why": "Sell it for a Focus Spell"
+      },
+      {
+       "id": "SK_17_3_3",
+       "why": "A Coin Spell on death, which also counts for Channel"
+      }
+     ]
+    },
+    {
+     "tier": 2,
+     "buys": [
+      {
+       "id": "SK_17_7_3",
+       "why": "A +2/+2 spell every turn that stays",
+       "key": true
+      },
+      {
+       "id": "SK_17_5_4",
+       "why": "A random Focus Spell"
+      }
+     ]
+    },
+    {
+     "tier": 3,
+     "buys": [
+      {
+       "id": "SK_17_9_3",
+       "why": "+5/+5 to an ally per spell cast this game, each fight",
+       "key": true
+      },
+      {
+       "id": "SK_17_8_4",
+       "why": "Spells when you sell, 2 uses"
+      }
+     ]
+    },
+    {
+     "tier": 4,
+     "buys": [
+      {
+       "id": "SK_17_16_4",
+       "why": "+10 DMG permanently per cast, with Piercing. Your carry",
+       "key": true
+      },
+      {
+       "id": "SK_17_13_5",
+       "why": "Recasts a spell you cast, 1 use"
+      }
+     ]
+    },
+    {
+     "tier": 5,
+     "buys": [
+      {
+       "id": "SK_17_12_4",
+       "why": "Buffs her row for every card you add, and keeps improving",
+       "key": true
+      },
+      {
+       "id": "SK_17_15_4",
+       "why": "Taunt, and a +20 HP spell for Strix",
+       "key": true
+      }
+     ]
+    }
+   ],
+   "snowball": [
+    "Each cast gives Strix **+10 DMG permanently**. 3 casts a turn is +30 DMG.",
+    "Auraweaver gives a random ally +5/+5 per spell cast this game: 20 casts = **+100/+100 every fight**.",
+    "Beatrix buffs her row each time a card reaches your hand, and every 3 casts improve that buff."
+   ],
+   "board": [
+    "SK_17_15_4",
+    "SK_17_20_1",
+    "SK_17_7_3",
+    "SK_17_9_3",
+    "SK_17_16_4",
+    "SK_17_12_4"
+   ],
+   "tips": [
+    "Strix has lots of DMG but little HP. Cast Talos's spell on it every turn.",
+    "Cast every spell before you end the turn: Focus Spells in hand are lost.",
+    "Keep Strix and Beatrix in the same row."
+   ],
+   "relics": [
+    {
+     "id": "Relic_SK_17_6",
+     "why": "The first Spell each turn triggers twice, 3 uses"
+    },
+    {
+     "id": "Relic_SK_17_7",
+     "why": "A random keyword for your allies every turn"
+    }
+   ],
+   "equipped": [
+    "SK_17_19_5",
+    "SK_17_12_4",
+    "SK_17_20_1",
+    "SK_17_15_4",
+    "SK_17_18_5",
+    "SK_17_11_5",
+    "SK_17_13_5",
+    "SK_17_16_4",
+    "SK_17_17_6",
+    "SK_17_10_6",
+    "SK_17_14_4",
+    "SK_17_8_4",
+    "SK_17_9_3",
+    "SK_17_4_4",
+    "SK_17_5_4",
+    "SK_17_6_4",
+    "SK_17_7_3",
+    "SK_17_1_3",
+    "SK_17_2_3",
+    "SK_17_3_3"
+   ]
+  },
+  {
+   "dealer": "mortimer",
+   "plan": "Cursed deaths for Finhead",
+   "goal": "Fill the fight with Cursed Spiders so Riptide Finhead grows from every death.",
+   "tiers": [
+    {
+     "tier": 1,
+     "buys": [
+      {
+       "id": "SK_16_1_2",
+       "why": "Cursed, and leaves another Cursed Spider",
+       "key": true
+      },
+      {
+       "id": "SK_16_3_3",
+       "why": "+3 DMG permanently when hurt"
+      }
+     ]
+    },
+    {
+     "tier": 2,
+     "buys": [
+      {
+       "id": "SK_16_4_5",
+       "why": "Leaves a second body",
+       "key": true
+      },
+      {
+       "id": "SK_16_6_3",
+       "why": "Leaves a random Undead"
+      }
+     ]
+    },
+    {
+     "tier": 3,
+     "buys": [
+      {
+       "id": "SK_16_8_3",
+       "why": "3 Cursed Spiders on death",
+       "key": true
+      },
+      {
+       "id": "SK_16_11_3",
+       "why": "2 Risen on death"
+      }
+     ]
+    },
+    {
+     "tier": 4,
+     "buys": [
+      {
+       "id": "SK_16_14_2",
+       "why": "+6/+6 permanently per Cursed ally that dies. Your carry",
+       "key": true
+      },
+      {
+       "id": "SK_16_15_2",
+       "why": "+7/+7 to each Undead you summon in combat",
+       "key": true
+      }
+     ]
+    },
+    {
+     "tier": 5,
+     "buys": [
+      {
+       "id": "SK_16_16_2",
+       "why": "Cursed, and leaves 3 more Cursed Spiders",
+       "key": true
+      },
+      {
+       "id": "SK_16_18_2",
+       "why": "3 DMG per Cursed ally that died this game"
+      }
+     ]
+    }
+   ],
+   "snowball": [
+    "Finhead gains **+6/+6 permanently** for each Cursed ally that dies while he is alive.",
+    "5 to 7 Cursed deaths is **+30 to +42 every fight**.",
+    "Booker Bjorn behind Triplet makes her Death ability trigger twice."
+   ],
+   "board": [
+    "SK_16_16_2",
+    "SK_16_8_3",
+    null,
+    "SK_3_17_6",
+    "SK_16_14_2",
+    "SK_16_15_2"
+   ],
+   "tips": [
+    "Leave slot 3 empty. Spiders need space to appear.",
+    "Finhead must outlive the Spiders, so keep him in the back row.",
+    "Late in the run, Soul Nuke Seti can replace Brood-Phobia as a finisher."
+   ],
+   "relics": [
+    {
+     "id": "Relic_SK_16_5",
+     "why": "+12/+12 and Taunt for the first 2 units you summon"
+    },
+    {
+     "id": "Relic_SK_16_6",
+     "why": "A copy of the last ally that died, 2 uses"
+    }
+   ],
+   "equipped": [
+    "SK_16_17_7",
+    "SK_16_16_2",
+    "SK_16_18_2",
+    "SK_16_19_1",
+    "SK_16_20_1",
+    "SK_16_12_1",
+    "SK_16_13_6",
+    "SK_16_14_2",
+    "SK_16_15_2",
+    "SK_16_8_3",
+    "SK_16_10_3",
+    "SK_16_11_3",
+    "SK_16_9_2",
+    "SK_16_4_5",
+    "SK_16_5_3",
+    "SK_16_6_3",
+    "SK_16_7_3",
+    "SK_16_2_2",
+    "SK_16_3_3",
+    "SK_16_1_2"
+   ]
+  },
+  {
+   "dealer": "jingle_jack",
+   "plan": "Support for every run",
+   "goal": "Jingle Jack is in every run. Use these cards next to your main dealer.",
+   "tiers": [
+    {
+     "tier": 1,
+     "buys": [
+      {
+       "id": "SK_3_3_3",
+       "why": "+2/+2 each time you upgrade the shop. Buy him early",
+       "key": true
+      },
+      {
+       "id": "SK_3_2_3",
+       "why": "Sell for another Tier 1 unit"
+      }
+     ]
+    },
+    {
+     "tier": 2,
+     "buys": [
+      {
+       "id": "SK_3_4_3",
+       "why": "+2/+2 when you sell a unit"
+      },
+      {
+       "id": "SK_3_5_4",
+       "why": "2 Taunt spells, which count for Elyra’s Channel"
+      }
+     ]
+    },
+    {
+     "tier": 3,
+     "buys": [
+      {
+       "id": "SK_3_11_3",
+       "why": "Shares its DMG with its row at Kickstart"
+      },
+      {
+       "id": "SK_3_10_3",
+       "why": "Grows in the Shop when you sell, then gives its stats away"
+      }
+     ]
+    },
+    {
+     "tier": 4,
+     "buys": [
+      {
+       "id": "SK_3_12_2",
+       "why": "Sell to refresh with units of your Shop Tier"
+      }
+     ]
+    },
+    {
+     "tier": 5,
+     "buys": [
+      {
+       "id": "SK_3_18_2",
+       "why": "+6/+6 to all allies every turn with 2 factions",
+       "key": true
+      },
+      {
+       "id": "SK_3_17_6",
+       "why": "Doubles Death abilities of the ally in front. For Mortimer"
+      }
+     ]
+    }
+   ],
+   "snowball": [
+    "Overseer Shakka gives all allies +3/+3 at End Turn, twice with 2 factions: **+6/+6 every turn**."
+   ],
+   "board": [],
+   "tips": [
+    "Shakka fits any plan, as long as you have 2 factions on board.",
+    "Booker Bjorn goes directly behind the unit whose Death ability you want twice."
+   ],
+   "relics": [],
+   "equipped": [
+    "SK_3_19_2",
+    "SK_3_20_2",
+    "SK_3_16_1",
+    "SK_3_17_6",
+    "SK_3_18_2",
+    "SK_3_12_2",
+    "SK_3_13_1",
+    "SK_3_14_2",
+    "SK_3_15_1",
+    "SK_3_10_3",
+    "SK_3_11_3",
+    "SK_3_8_3",
+    "SK_3_9_2",
+    "SK_3_4_3",
+    "SK_3_5_4",
+    "SK_3_6_3",
+    "SK_3_7_3",
+    "SK_3_1_2",
+    "SK_3_2_3",
+    "SK_3_3_3"
+   ]
+  }
+ ]
+}

@@ -1632,3 +1632,83 @@ button {
   display: block;
   color: var(--ink-soft);
 }
+
+/* ---------------- my builds ---------------- */
+.build-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0 0 1.25rem;
+}
+.build-tabs .chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.5rem;
+  cursor: pointer;
+}
+.build-tabs .chip[aria-pressed='true'] {
+  border-color: var(--brass-bright);
+  background: var(--brass);
+  color: var(--ink);
+}
+.build-tabs img {
+  width: 1.7rem;
+  height: 1.7rem;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 50%;
+}
+.build {
+  max-width: 46rem;
+}
+.build-rank {
+  color: var(--ink-soft);
+}
+.build .board-plan {
+  max-width: 30rem;
+}
+.sheet .buy-list,
+.sheet .equipped {
+  display: grid;
+  gap: 0.6rem 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(min(17rem, 100%), 1fr));
+  margin: 0.3rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-family: var(--font-ui);
+}
+.sheet .equipped {
+  grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
+  gap: 0.25rem 1rem;
+}
+.buy-list li {
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+  line-height: 1.3;
+}
+.buy-list img,
+.buy-list .art-missing {
+  flex: none;
+  width: 4.5rem;
+  margin: 0;
+}
+.buy-list p {
+  margin: 0.15rem 0 0;
+  font-size: 0.93rem;
+}
+.buy-key {
+  margin-left: 0.5rem;
+  padding: 0.05rem 0.4rem;
+  border-radius: 3px;
+  background: var(--brass);
+  color: var(--ink);
+  font-size: 0.75rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.build-pairs {
+  max-width: 46rem;
+  margin-top: 1.5rem;
+}
