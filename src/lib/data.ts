@@ -192,11 +192,18 @@ export const loadLinks = loadFile<unknown>('links', [])
 export const loadChanges = loadFile<unknown[]>('changes', [])
 export const loadFamilies = loadFile<unknown[]>('unit_families', [])
 
+export interface BuildCard {
+  id: string
+  why: string
+  key?: boolean
+}
 export interface MyBuild {
   dealer: string
   plan: string
   goal: string
-  tiers: { tier: number; buys: { id: string; why: string; key?: boolean }[] }[]
+  tiers: { tier: number; buys: BuildCard[] }[]
+  /** cards made during a run rather than equipped, such as Paragons */
+  extras?: { title: string; note: string; cards: BuildCard[] }
   snowball: string[]
   /** six seats, 1-3 front row and 4-6 back row; null stays empty */
   board: (string | null)[]

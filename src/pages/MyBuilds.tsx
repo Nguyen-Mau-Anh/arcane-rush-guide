@@ -2,7 +2,7 @@ import { Fragment } from 'react'
 import { Link } from 'react-router-dom'
 import { Img, NO_ART } from '../components/Details'
 import { refHref } from '../lib/content'
-import { loadMyBuilds, type Indexes, type MyBuild } from '../lib/data'
+import { loadMyBuilds, type BuildCard, type Indexes, type MyBuild } from '../lib/data'
 import { useAsync, useDocumentTitle, useIndexes, useQueryState } from '../lib/hooks'
 
 function CardRef({ id, idx }: { id: string; idx: Indexes }) {
@@ -23,6 +23,23 @@ function Rich({ text }: { text: string }) {
         <Fragment key={i}>{i % 2 ? <strong>{t}</strong> : t}</Fragment>
       ))}
     </>
+  )
+}
+
+function BuyList({ cards, idx }: { cards: BuildCard[]; idx: Indexes }) {
+  return (
+    <ul className="buy-list">
+      {cards.map(x => (
+        <li key={x.id}>
+          <Img src={idx.unitById.get(x.id)?.image} fallback={NO_ART} />
+          <div>
+            <CardRef id={x.id} idx={idx} />
+            {x.key && <span className="buy-key">Key card</span>}
+            <p>{x.why}</p>
+          </div>
+        </li>
+      ))}
+    </ul>
   )
 }
 
@@ -83,20 +100,17 @@ function BuildView({ b, rank, idx }: { b: MyBuild; rank: number | null; idx: Ind
       {b.tiers.map(t => (
         <section key={t.tier}>
           <h4>Tier {t.tier}</h4>
-          <ul className="buy-list">
-            {t.buys.map(x => (
-              <li key={x.id}>
-                <Img src={idx.unitById.get(x.id)?.image} fallback={NO_ART} />
-                <div>
-                  <CardRef id={x.id} idx={idx} />
-                  {x.key && <span className="buy-key">Key card</span>}
-                  <p>{x.why}</p>
-                </div>
-              </li>
-            ))}
-          </ul>
+          <BuyList cards={t.buys} idx={idx} />
         </section>
       ))}
+
+      {b.extras && (
+        <>
+          <h3>{b.extras.title}</h3>
+          {b.extras.note && <p>{b.extras.note}</p>}
+          <BuyList cards={b.extras.cards} idx={idx} />
+        </>
+      )}
 
       <h3>Tips</h3>
       <ul>

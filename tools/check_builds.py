@@ -24,15 +24,18 @@ for b in builds:
     for i in equipped:
         if i not in units or not units[i].get("inPool"):
             errors.append(f"{who}: {i} is not a shop card any more")
+    # cards you can't equip, only make during a run (Paragons, Spiders, spells); "extras" explains them
+    created = {x["id"] for x in b.get("extras", {}).get("cards", [])}
+    errors += [f"{who}: unknown card {i}" for i in created if i not in units]
     buys = [(t["tier"], x["id"]) for t in b["tiers"] for x in t["buys"]]
     for tier, i in buys:
         if i in units and units[i]["tier"] != tier:
             errors.append(f"{who}: {units[i]['name']} is listed at tier {tier} but is tier {units[i]['tier']}")
     board = [i for i in b["board"] if i]
     for i in board + [i for _, i in buys]:
-        if i not in equipped | neutral:
+        if i not in equipped | neutral | created:
             errors.append(f"{who}: {i} is used but not equipped")
-    families = [units[i]["family"] for i in board if i in units]
+    families = [units[i]["family"] for i in board if i in units and i not in created]
     if len(families) != len(set(families)):
         errors.append(f"{who}: two board cards share a unit slot")
     errors += [f"{who}: unknown relic {r['id']}" for r in b["relics"] if r["id"] not in relics]
