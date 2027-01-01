@@ -1,5 +1,2709 @@
 [
  {
+  "id": "20270101T093845Z",
+  "from": "20270101T092452Z",
+  "to": "2027-01-01T09:38:45+00:00",
+  "summary": {
+   "unit": {
+    "added": 25,
+    "rework": 68
+   },
+   "hero": {
+    "added": 1,
+    "rework": 1
+   },
+   "relic": {
+    "added": 16,
+    "rotation": 36
+   },
+   "spell": {
+    "added": 6,
+    "rotation": 15,
+    "rework": 5
+   },
+   "dealer": {
+    "changed": 2
+   },
+   "season": {
+    "added": 1
+   }
+  },
+  "changes": [
+   {
+    "entity": "unit",
+    "id": "SK_12_10_8",
+    "name": "Referee Drake Charmer",
+    "dealer": "gulfang",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "unit",
+    "id": "SK_12_10_9",
+    "name": "Linesman Drake Charmer",
+    "dealer": "gulfang",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "unit",
+    "id": "SK_12_12_7",
+    "name": "Trophy Chaos",
+    "dealer": "gulfang",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "unit",
+    "id": "SK_12_13_7",
+    "name": "Netminder Menace",
+    "dealer": "gulfang",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "unit",
+    "id": "SK_12_14_7",
+    "name": "Slapshot Wyrm",
+    "dealer": "gulfang",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "unit",
+    "id": "SK_12_14_8",
+    "name": "Rinkside Wyrm",
+    "dealer": "gulfang",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "unit",
+    "id": "SK_12_19_8",
+    "name": "Frostbreath Ru",
+    "dealer": "gulfang",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "unit",
+    "id": "SK_12_19_9",
+    "name": "Frost-Flick Ru",
+    "dealer": "gulfang",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "unit",
+    "id": "SK_12_4_7",
+    "name": "Superfan Lonewing",
+    "dealer": "gulfang",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "unit",
+    "id": "SK_12_8_8",
+    "name": "Blue-Line Guardian",
+    "dealer": "gulfang",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "unit",
+    "id": "SK_17_12_6",
+    "name": "Captain Beatrix",
+    "dealer": "elyra",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "unit",
+    "id": "SK_17_12_6_FS",
+    "name": "Captain Beatrix's Focus Spell",
+    "dealer": "elyra",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "unit",
+    "id": "SK_17_12_7",
+    "name": "Winger Beatrix",
+    "dealer": "elyra",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "unit",
+    "id": "SK_17_12_7_FS",
+    "name": "Winger Beatrix's Focus Spell",
+    "dealer": "elyra",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "unit",
+    "id": "SK_17_13_6",
+    "name": "Goal-Horn Spire",
+    "dealer": "elyra",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "unit",
+    "id": "SK_17_13_6_FS",
+    "name": "Goal-Horn Spire's Focus Spell",
+    "dealer": "elyra",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "unit",
+    "id": "SK_17_13_7",
+    "name": "Arena Spire",
+    "dealer": "elyra",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "unit",
+    "id": "SK_17_13_7_FS",
+    "name": "Arena Spire's Focus Spell",
+    "dealer": "elyra",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "unit",
+    "id": "SK_17_15_7",
+    "name": "Hype-Man Talos",
+    "dealer": "elyra",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "unit",
+    "id": "SK_17_15_7_FS",
+    "name": "Hype-Man Talos's Focus Spell",
+    "dealer": "elyra",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "unit",
+    "id": "SK_17_18_6",
+    "name": "Ice-Doc Ambrose",
+    "dealer": "elyra",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "unit",
+    "id": "SK_17_19_6",
+    "name": "Dangler Fizzlewick",
+    "dealer": "elyra",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "unit",
+    "id": "SK_17_8_6",
+    "name": "Top-Line Trio",
+    "dealer": "elyra",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "unit",
+    "id": "SK_17_8_7",
+    "name": "Line-Change Trio",
+    "dealer": "elyra",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "unit",
+    "id": "SK_17_9_6",
+    "name": "Warm-Up Auraweaver",
+    "dealer": "elyra",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "unit",
+    "id": "GD_3_1",
+    "name": "Xolotl Guardian",
+    "dealer": "xochi",
+    "kind": "rework",
+    "fields": {
+     "effect": [
+      "Ritual(2): Absorb the units in the Shop, keep half of their stats and Refresh it. Attack: Give an enemy Blood Bond, then deal half my DMG to it.",
+      "Ritual(2): Absorb the units in the Shop, keep half of their stats and Refresh it. Attack: Give an enemy Blood Bond, then deal quarter my DMG to it."
+     ],
+     "goldenEffect": [
+      "Ritual(2): Absorb the units in the Shop, keep half of their stats and Refresh it. Attack: Give two enemies Blood Bond, then deal my DMG to it.",
+      "Ritual(2): Absorb the units in the Shop, keep half of their stats and Refresh it. Attack: Give two enemies Blood Bond, then deal quarter my DMG to them."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_10_15_4",
+    "name": "Self-Serving Alchemist",
+    "dealer": "barmund",
+    "kind": "rework",
+    "fields": {
+     "effect": [
+      "Cheers: Get a Brew. (4 left!)",
+      "Cheers: Get a Brew. (5 left!)"
+     ],
+     "goldenEffect": [
+      "Cheers: Get 2 Brews. (4 left!)",
+      "Cheers: Get 2 Brews. (5 left!)"
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_10_17_4",
+    "name": "Big-Spender Boima",
+    "dealer": "barmund",
+    "kind": "rework",
+    "fields": {
+     "effect": [
+      "Ongoing: After you spend (2) Coins, get a Brew. (8 left!)",
+      "Ongoing: After you spend (4) Coins, get 2 Brews. (5 left!)"
+     ],
+     "goldenEffect": [
+      "Ongoing: After you spend (2) Coins, get 2 Brews. (8 left!)",
+      "Ongoing: After you spend (4) Coins, get 4 Brews. (5 left!)"
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_10_18_6",
+    "name": "Barrel-Beat Thorim",
+    "dealer": "barmund",
+    "kind": "rework",
+    "fields": {
+     "effect": [
+      "Kickstart: Give your Brews +8/+8 until next turn. Cheers: Improve this ability by +1/+1 permanently. (2 left!)",
+      "Kickstart: Give your Brews +10/+10 until next turn. Cheers: Improve this ability by +1/+1 permanently. (2 left!)"
+     ],
+     "goldenEffect": [
+      "Kickstart: Give your Brews +16/+16 until next turn. Cheers: Improve this ability by +1/+1 permanently. (4 left!)",
+      "Kickstart: Give your Brews +20/+20 until next turn. Cheers: Improve this ability by +1/+1 permanently. (4 left!)"
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_12_10_5",
+    "name": "Master Drake Charmer",
+    "dealer": "gulfang",
+    "kind": "rework",
+    "fields": {
+     "goldenEffect": [
+      "Kickstart: Trigger 2 random allies' Death abilities.",
+      "Kickstart: Trigger 2 random allies' Death abilities. (1 left!)"
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_12_14_6",
+    "name": "Wyrm Reanimator",
+    "dealer": "gulfang",
+    "kind": "rework",
+    "fields": {
+     "goldenEffect": [
+      "Kickstart: Summon the 2 strongest Dragons you devoured this game. Attack: Trigger 2 allies' Death abilities.",
+      "Kickstart: Summon the 2 different strongest Dragons you devoured this game. Attack: Trigger 2 allies' Death abilities."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_12_20_6",
+    "name": "Maw Incubator",
+    "dealer": "gulfang",
+    "kind": "rework",
+    "fields": {
+     "effect": [
+      "Play: Capture a different unit. Death: Give it my stats and give your Dragons +5/+5 for each unit devoured this game. (Devoured: 0)",
+      "Play: Capture a different unit. Death: Give it my stats and give your Dragons +4/+4 for each unit devoured this game. (Devoured: 0)"
+     ],
+     "goldenEffect": [
+      "Play: Capture a different unit. Death: Give it my stats and give your Dragons +10/+10 for each unit devoured this game. (Devoured: 0)",
+      "Play: Capture a different unit. Death: Give it my stats and give your Dragons +8/+8 for each unit devoured this game. (Devoured: 0)"
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_14_15_3",
+    "name": "Unmasked Weaver",
+    "dealer": "xochi",
+    "kind": "rework",
+    "fields": {
+     "goldenEffect": [
+      "Ritual(3): Gain 2 random keywords. Ongoing: When I am sacrificed give my keywords to a random ally.",
+      "Ritual(2): Gain 2 random keywords. Ongoing: When I am sacrificed, give my keywords to 2 allies."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_14_15_4",
+    "name": "Celestial Weaver",
+    "dealer": "xochi",
+    "kind": "rework",
+    "fields": {
+     "goldenEffect": [
+      "Ritual(3): Gain 2 random keywords. Ongoing: When you play an Aztec, give your units +8/+8.",
+      "Ritual(2): Give an ally 2 random keywords. Ongoing: When you play an Aztec, give your units +8/+8."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_14_2_5",
+    "name": "Papalotl Coinbearer",
+    "dealer": "xochi",
+    "kind": "rework",
+    "fields": {
+     "goldenEffect": [
+      "Ritual(2) and Sell: Get 2 Coins next turn. (3 left!)",
+      "Play, Ritual(2) and Sell: Get 2 Coins next turn. (3 left!)"
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_14_3_4",
+    "name": "Flowing Ameyalli",
+    "dealer": "xochi",
+    "kind": "rework",
+    "fields": {
+     "goldenEffect": [
+      "Ritual(2): Give me +8/+8.",
+      "Ritual(1): Give me +6/+6."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_14_5_4",
+    "name": "Acolmiztli Bloodblade",
+    "dealer": "xochi",
+    "kind": "rework",
+    "fields": {
+     "goldenEffect": [
+      "End Turn: Gain +4 HP. Kickstart: Give 3 enemies Blood Bond.",
+      "End Turn: Gain +4/+4. Kickstart: Give 3 enemies Blood Bond."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_14_5_5",
+    "name": "Acolmiztli Warcry",
+    "dealer": "xochi",
+    "kind": "rework",
+    "fields": {
+     "goldenEffect": [
+      "Ritual(1): Gain +6 DMG. Death: Give 3 enemies Blood Bond.",
+      "Ritual(1): Give allies +6 DMG. Death: Give 3 enemies Blood Bond."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_15_19_4",
+    "name": "Johnny Octane",
+    "dealer": "mimi",
+    "kind": "rework",
+    "fields": {
+     "effect": [
+      "End Turn: Give your Gnomes +6/+6 for each Module your units received last turn. (Modules: 0)",
+      "End Turn: Give your Gnomes +4/+4 for each Module your units received last turn. (Modules: 0)"
+     ],
+     "goldenEffect": [
+      "End Turn: Give your Gnomes +12/+12 for each Module your units received last turn. (Modules: 0)",
+      "End Turn: Give your Gnomes +8/+8 for each Module your units received last turn. (Modules: 0)"
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_16_17_3",
+    "name": "Baron Von Buffs",
+    "dealer": "mortimer",
+    "kind": "rework",
+    "fields": {
+     "goldenEffect": [
+      "Kickstart and Death: Give Undead units everywhere +16/+16 until next turn.",
+      "Kickstart and Death: Give Undead units everywhere +16/+16 until next turn and improve this by +8/+8."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_16_18_4",
+    "name": "Soul Blast Seti",
+    "dealer": "mortimer",
+    "kind": "rework",
+    "fields": {
+     "goldenEffect": [
+      "Kickstart: Trigger the Death abilities of allies in my row.",
+      "Kickstart: Trigger the Death abilities of allies in my row. (1 left!)"
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_16_6_5",
+    "name": "Zombie Frightful Baggins",
+    "dealer": "mortimer",
+    "kind": "rework",
+    "fields": {
+     "goldenEffect": [
+      "Kickstart and Death: Deal 1 DMG to your units, then give them +2 DMG (twice).",
+      "Kickstart and Death: Deal 1 DMG to your units, then give them +4 DMG."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_16_7_2",
+    "name": "Re-Jump Scare",
+    "dealer": "mortimer",
+    "kind": "rework",
+    "fields": {
+     "goldenEffect": [
+      "Death: Give an Undead ally +2/+2 and this Death ability.",
+      "Death: In combat, give an Undead ally +2/+2 and this Death ability."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_16_7_3",
+    "name": "Twofold Jump Scare",
+    "dealer": "mortimer",
+    "kind": "rework",
+    "fields": {
+     "goldenEffect": [
+      "Death: Give an Undead ally +4/+4 and this Death ability.",
+      "Death: In combat, give an Undead ally +4/+4 and this Death ability."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_17_11_4",
+    "name": "Grimoire Conjurer",
+    "dealer": "elyra",
+    "kind": "rework",
+    "fields": {
+     "goldenEffect": [
+      "Focus: Get 2 Tier 1-3 Arcanist units.",
+      "Focus: Get 2 different Tier 1-4 Arcanist units."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_17_12_1",
+    "name": "Spellweaver Beatrix",
+    "dealer": "elyra",
+    "kind": "rework",
+    "fields": {
+     "goldenEffect": [
+      "Kickstart and Attack: Give your units +8/+8 permanently for each Focus Spell you cast this turn. (Cast: 0)",
+      "Kickstart and Attack: Give your units +12/+12 permanently for each Focus Spell you cast this turn. (Cast: 0)"
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_17_12_3",
+    "name": "Supreme Beatrix",
+    "dealer": "elyra",
+    "kind": "rework",
+    "fields": {
+     "goldenEffect": [
+      "Ongoing: When you add a card, give allies +2/+4. Channel(2): Improve this by +2/+4.",
+      "Ongoing: When you add a card, give allies +2/+4. Channel(3): Improve this by +2/+4."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_17_12_4",
+    "name": "Luminescent Beatrix",
+    "dealer": "elyra",
+    "kind": "rework",
+    "fields": {
+     "goldenEffect": [
+      "Ongoing: When you add a card, give allies in my row +2/+4. Channel(1): Improve this by +2/+4.",
+      "Ongoing: When you add a card, give allies in my row +2/+4. Channel(3): Improve this by +2/+4."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_17_12_5",
+    "name": "Beatrix",
+    "dealer": "elyra",
+    "kind": "rework",
+    "fields": {
+     "goldenEffect": [
+      "Ongoing: When you add a card, give a random ally +2/+4. Channel(1): Improve this by +2/+4.",
+      "Ongoing: When you add a card, give a random ally +2/+4. Channel(3): Improve this by +2/+4."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_17_15_4",
+    "name": "Monolithic Talos",
+    "dealer": "elyra",
+    "kind": "rework",
+    "fields": {
+     "goldenEffect": [
+      "Taunt. Focus: Give a unit +40 HP and Mend until next turn. Death: Give allies Mend.",
+      "Taunt. Focus: Give a unit +40 HP and Mend until next turn. Death: Give 2 allies Mend."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_17_16_1",
+    "name": "Tempestuous Strix",
+    "dealer": "elyra",
+    "kind": "rework",
+    "fields": {
+     "keywords": [
+      [
+       "Channel (X)"
+      ],
+      [
+       "Channel (X)",
+       "Ongoing"
+      ]
+     ],
+     "effect": [
+      "Channel(1): Give me Revive, Mend, or Taunt until next turn. Has +8/+16 for each Focus Spell you cast this game. (Cast: 0)",
+      "Channel(1): Give me Revive, Mend, or Taunt until next turn. Ongoing: Has +8/+16 for each Focus Spell you cast this game. (Cast: 0)"
+     ],
+     "goldenEffect": [
+      "Channel(1): Give me Revive, Mend, or Taunt until next turn. Has +16/+32 for each Focus Spell you cast this game. (Cast: 0)",
+      "Channel(1): Give me Revive, Mend, or Taunt until next turn. Ongoing: Has +16/+32 for each Focus Spell you cast this game. (Cast: 0)"
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_17_17_1",
+    "name": "Harmonic Astrolabe",
+    "dealer": "elyra",
+    "kind": "rework",
+    "fields": {
+     "effect": [
+      "End Turn: Give your units +10/+10. Repeat for each unique Focus Spell you cast this turn. (Cast: 0)",
+      "End Turn: Give your units +12/+12. Repeat for each unique Focus Spell you cast this turn. (Cast: 0)"
+     ],
+     "goldenEffect": [
+      "End Turn: Give your units +20/+20. Repeat for each unique Focus Spell you cast this turn. (Cast: 0)",
+      "End Turn: Give your units +24/+24. Repeat for each unique Focus Spell you cast this turn. (Cast: 0)"
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_17_17_3",
+    "name": "Cosmic Astrolabe",
+    "dealer": "elyra",
+    "kind": "rework",
+    "fields": {
+     "effect": [
+      "Start Turn: Give me and the ally to my left +6/+12 for each Focus Spell you cast last turn. (Cast: 0)",
+      "Start Turn: Give me and the ally to my left +8/+16 for each Focus Spell you cast last turn. (Cast: 0)"
+     ],
+     "goldenEffect": [
+      "Start Turn: Give me and the ally to my left +12/+24 for each Focus Spell you cast last turn. (Cast: 0)",
+      "Start Turn: Give me and the ally to my left +16/+32 for each Focus Spell you cast last turn. (Cast: 0)"
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_17_17_4",
+    "name": "Dormant Astrolabe",
+    "dealer": "elyra",
+    "kind": "rework",
+    "fields": {
+     "effect": [
+      "Ongoing: When you cast a Focus Spell on a unit, give it +6/+6.",
+      "Ongoing: When you cast a Focus Spell on a unit, give it +6/+6 permanently."
+     ],
+     "goldenEffect": [
+      "Ongoing: When you cast a Focus Spell on a unit, give it +12/+12.",
+      "Ongoing: When you cast a Focus Spell on a unit, give it +12/+12 permanently."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_17_17_6",
+    "name": "Midnight-Spark Astrolabe",
+    "dealer": "elyra",
+    "kind": "rework",
+    "fields": {
+     "effect": [
+      "End Turn: For each Unique Focus Spell you cast this turn, give a random keyword to an ally until next turn and +2/+2. (Cast: 0) Channel(2): Improve this by +2/+2 everywhere.",
+      "End Turn: For each Unique Focus Spell you cast this turn, give a random keyword (up to 5) to an ally until next turn and +2/+2. (Cast: 0) Channel(2): Improve this by +2/+2 everywhere."
+     ],
+     "goldenEffect": [
+      "End Turn: For each Unique Focus Spell you cast this turn, give a random keyword to an ally until next turn and +4/+4. (Cast: 0) Channel(2): Improve this by +4/+4 everywhere.",
+      "End Turn: For each Unique Focus Spell you cast this turn, give a random keyword (up to 5) to an ally until next turn and +4/+4. (Cast: 0) Channel(2): Improve this by +4/+4 everywhere."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_17_18_2",
+    "name": "Lightweaver Ambrose",
+    "dealer": "elyra",
+    "kind": "rework",
+    "fields": {
+     "keywords": [
+      [
+       "Multistrike",
+       "Piercing",
+       "Attack"
+      ],
+      [
+       "Multistrike",
+       "Attack"
+      ]
+     ],
+     "effect": [
+      "Multistrike. Piercing. Attack: Double my DMG.",
+      "Multistrike. Attack: Double my DMG."
+     ],
+     "goldenEffect": [
+      "Piercing. Attack: Triple my DMG.",
+      "Multistrike. Attack: Triple my DMG."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_17_18_3",
+    "name": "Seeker Ambrose",
+    "dealer": "elyra",
+    "kind": "rework",
+    "fields": {
+     "effect": [
+      "Kickstart: Double my stats, then give my DMG to your weakest unit.",
+      "Kickstart: Double my stats, then give half my DMG to your weakest unit."
+     ],
+     "goldenEffect": [
+      "Kickstart: Triple my stats, then give my DMG to your weakest unit.",
+      "Kickstart: Triple my stats, then give half my DMG to your weakest unit."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_17_19_2",
+    "name": "Surging Fizzlewick",
+    "dealer": "elyra",
+    "kind": "rework",
+    "fields": {
+     "goldenEffect": [
+      "Kickstart: Cast Arcane Surge on your units twice.",
+      "Kickstart: Cast Golden Arcane Surge on your units."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_17_20_3",
+    "name": "Feather-Storm Zephyr",
+    "dealer": "elyra",
+    "kind": "rework",
+    "fields": {
+     "effect": [
+      "Focus: Give your units \"Kickstart: Gain +2/+2\" until next turn. Channel(1): Improve this by +2/+2 everywhere.",
+      "Focus: Give your units \"Kickstart: Gain +2/+2\" until next turn. Channel(3): Improve this by +2/+2 everywhere."
+     ],
+     "goldenEffect": [
+      "Focus: Give your units \"Kickstart: Gain +4/+4\" until next turn. Channel(1): Improve this by +4/+4 everywhere.",
+      "Focus: Give your units \"Kickstart: Gain +4/+4\" until next turn. Channel(3): Improve this by +4/+4 everywhere."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_17_20_4",
+    "name": "Starbound Zephyr",
+    "dealer": "elyra",
+    "kind": "rework",
+    "fields": {
+     "effect": [
+      "Focus: Give a unit +12/+12. Repeat for each Focus Spell you cast this turn. (Cast: 0)",
+      "Focus: Give a unit +9/+9. Repeat for each Focus Spell you cast this turn. (Cast: 0)"
+     ],
+     "goldenEffect": [
+      "Focus: Give a unit +24/+24. Repeat for each Focus Spell you cast this turn. (Cast: 0)",
+      "Focus: Give a unit +18/+18. Repeat for each Focus Spell you cast this turn. (Cast: 0)"
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_17_20_5",
+    "name": "Astral Zephyr",
+    "dealer": "elyra",
+    "kind": "rework",
+    "fields": {
+     "effect": [
+      "Focus: Give an Arcanist +10/+10 and \"Kickstart: Summon an exact copy of me\" until next turn.",
+      "Focus: Give an Arcanist +10/+10 and \"Kickstart: Summon a plain copy of me, then give it my DMG and keywords\" until next turn."
+     ],
+     "goldenEffect": [
+      "Focus: Give an Arcanist +20/+20 and \"Kickstart: Summon 2 exact copies of me\" until next turn.",
+      "Focus: Give an Arcanist +20/+20 and \"Kickstart: Summon a Golden copy of me, then give it double my DMG and keywords\" until next turn."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_17_5_2",
+    "name": "Wall-Breaking Cartomancer",
+    "dealer": "elyra",
+    "kind": "rework",
+    "fields": {
+     "goldenEffect": [
+      "Play and Sell: Get a Golden copy of the last Focus Spell you cast. If none, then get a random one.",
+      "Play and Sell: Get a random Golden Focus Spell from any Tier (including above your current Tier)."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_1_11_6",
+    "name": "Post-Pounded Axer",
+    "dealer": "thunk",
+    "kind": "rework",
+    "fields": {
+     "effect": [
+      "Overwhelm. Ongoing: Give my keywords to the next Orc you summon in combat. (2 left!)",
+      "Overwhelm. Ongoing: Give my keywords to the next Orc you summon in combat. (3 left!)"
+     ],
+     "goldenEffect": [
+      "Overwhelm. Ongoing: Give my keywords to the next Orc you summon in combat. (4 left!)",
+      "Overwhelm. Ongoing: Give my keywords to the next Orc you summon in combat. (6 left!)"
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_1_13_4",
+    "name": "Redfang Rampage",
+    "dealer": "thunk",
+    "kind": "rework",
+    "fields": {
+     "keywords": [
+      [
+       "Kickstart"
+      ],
+      [
+       "Rage",
+       "Kickstart"
+      ]
+     ],
+     "effect": [
+      "Kickstart: I attack immediately if no ally has attacked yet.",
+      "Rage. Kickstart: I attack immediately if no ally has attacked yet."
+     ],
+     "goldenEffect": [
+      "Kickstart: The Orc ally to my right and I attack immediately if no ally has attacked yet.",
+      "Rage. Kickstart: The Orc ally to my right and I attack immediately if no ally has attacked yet."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_1_14_3",
+    "name": "Siphoning Orclops",
+    "dealer": "thunk",
+    "kind": "rework",
+    "fields": {
+     "effect": [
+      "Attack: Gain the DMG of the ally with the highest DMG.",
+      "Attack: Gain the stats of the strongest ally. (3 left!)"
+     ],
+     "goldenEffect": [
+      "Attack: Gain the DMG of the 2 allies with the highest DMG.",
+      "Attack: Gain the stats of the 2 strongest allies. (3 left!)"
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_1_16_5",
+    "name": "The Definitive Kaz",
+    "dealer": "thunk",
+    "kind": "rework",
+    "fields": {
+     "effect": [
+      "End Turn: Double my DMG until next turn. Death: Give my DMG to a random Orc ally.",
+      "End Turn: Double my stats until next turn. Death: Give my DMG to a random Orc ally."
+     ],
+     "goldenEffect": [
+      "End Turn: Double my DMG until next turn. Death: Give my DMG to 2 random Orc allies.",
+      "End Turn: Double my stats until next turn. Death: Give my DMG to 2 random Orc allies."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_1_18_5",
+    "name": "Twinfang Vanguard",
+    "dealer": "thunk",
+    "kind": "rework",
+    "fields": {
+     "effect": [
+      "Avenge(3): The strongest Orc ally attacks immediately.",
+      "Avenge(2): The strongest Orc ally attacks immediately."
+     ],
+     "goldenEffect": [
+      "Avenge(3): The 2 strongest Orc allies attacks immediately.",
+      "Avenge(2): The 2 strongest Orc allies attack immediately."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_3_17_6",
+    "name": "Booker Bjorn",
+    "dealer": "jingle_jack",
+    "kind": "rework",
+    "fields": {
+     "effect": [
+      "Ongoing: The ally in front of me triggers its Death abilities twice in combat. (5 left!)",
+      "Ongoing: The ally in front of me triggers its Death abilities twice in combat (6 left!)."
+     ],
+     "goldenEffect": [
+      "Ongoing: Allies in the front row trigger their Death abilities twice in combat. (5 left!)",
+      "Ongoing: Allies in the front row trigger their Death abilities twice in combat (12 left!)."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_5_12_5",
+    "name": "Hellspawn Crusher",
+    "dealer": "brimlet",
+    "kind": "rework",
+    "fields": {
+     "goldenEffect": [
+      "Play: Discard your hand to give the discarded units +12/+12 everywhere.",
+      "Play: Discard your hand to give the discarded units +12/+12 everywhere and improve this everywhere by +8/+8."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_5_14_4",
+    "name": "Joyride Cerberus",
+    "dealer": "brimlet",
+    "kind": "rework",
+    "fields": {
+     "effect": [
+      "Death: Deal 3 DMG for each Demon you have discarded this game to an enemy. (Discarded: 0)",
+      "Death: Deal 2 DMG for each Demon you have discarded this game to an enemy. (Discarded: 0)"
+     ],
+     "goldenEffect": [
+      "Death: Deal 6 DMG for each Demon you have discarded this game to an enemy. (Discarded: 0)",
+      "Death: Deal 4 DMG for each Demon you have discarded this game to an enemy. (Discarded: 0)"
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_5_19_7",
+    "name": "Maestro Soulflame",
+    "dealer": "brimlet",
+    "kind": "rework",
+    "fields": {
+     "goldenEffect": [
+      "Taunt. Death: Give all units in your hand +4/+4 and improve this by +3/+1 then discard them (twice).",
+      "Taunt. Death: Give all units in your hand +4/+4 and improve this by +2/+1 then discard them (twice)."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_5_6_4",
+    "name": "Eternal Invoker",
+    "dealer": "brimlet",
+    "kind": "rework",
+    "fields": {
+     "effect": [
+      "Play: Discard a unit to get a Demon. Start Turn: Return me to your hand.",
+      "Play: Discard a unit to get a Demon. (1 left!) Start Turn: Return me to your hand."
+     ],
+     "goldenEffect": [
+      "Play: Discard a unit to get 2 Demons. Start Turn: Return me to your hand.",
+      "Play: Discard a unit to get 2 Demons. (1 left!) Start Turn: Return me to your hand."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_7_12_5",
+    "name": "Raijin Thunder",
+    "dealer": "saya",
+    "kind": "rework",
+    "fields": {
+     "effect": [
+      "Ambush and Death: Give Ninjas everywhere +4/+4 until next turn and improve this by +3/+2 everywhere.",
+      "Ambush and Death: Give Ninjas everywhere +2/+2 until next turn and improve this by +2/+2 everywhere."
+     ],
+     "goldenEffect": [
+      "Ambush and Death: Give Ninjas everywhere +8/+8 until next turn and improve this by 8/+8 everywhere.",
+      "Ambush and Death: Give Ninjas everywhere +4/+4 until next turn and improve this by +4/+4 everywhere."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_7_13_4",
+    "name": "Sensei Oni-chan",
+    "dealer": "saya",
+    "kind": "rework",
+    "fields": {
+     "goldenEffect": [
+      "Ongoing: When you summon a Ninja in combat, give it +6/+6, then improve this by +6/+6 everywhere.",
+      "Ongoing: When you summon a Ninja in combat, give it +10/+10, then improve this by +10/+10 everywhere."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_7_14_3",
+    "name": "Shuriken Savant",
+    "dealer": "saya",
+    "kind": "rework",
+    "fields": {
+     "goldenEffect": [
+      "Ongoing: When a Ninja is summoned in combat, give allies +8/+8 permanently.",
+      "Ongoing: When a Ninja is summoned in combat, give allies +12/+12 permanently."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_8_12_3",
+    "name": "Rhino Juggernaut",
+    "dealer": "gorm",
+    "kind": "rework",
+    "fields": {
+     "effect": [
+      "Kickstart and Attack: Give your Nord units +2/+1 permanently for every unit with less DMG than me.",
+      "Kickstart and Attack: Give your Nord units +4/+2 permanently for every unit with less DMG than me."
+     ],
+     "goldenEffect": [
+      "Kickstart and Attack: Give your Nord units +2/+2 permanently for every unit with less DMG than me.",
+      "Kickstart and Attack: Give your Nord units +8/+4 permanently for every unit with less DMG than me."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_8_12_4",
+    "name": "Rhino Ravager",
+    "dealer": "gorm",
+    "kind": "rework",
+    "fields": {
+     "goldenEffect": [
+      "Barrier. Kickstart and Survive: Give your units +8 DMG permanently for every ally with Survive on the board.",
+      "Barrier. Kickstart and Survive: Give your units +12 DMG permanently for each ally with Survive."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_8_12_5",
+    "name": "Riderless Rhino",
+    "dealer": "gorm",
+    "kind": "rework",
+    "fields": {
+     "goldenEffect": [
+      "Barrier. Survive: Give your units +6/+6 permanently. Improve this by +4/+4 each turn.",
+      "Barrier. Survive: Give your units +6/+6 permanently. Improve this by +6/+6 each turn."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_8_16_3",
+    "name": "Winter's Harbinger",
+    "dealer": "gorm",
+    "kind": "rework",
+    "fields": {
+     "keywords": [
+      [
+       "Berserk",
+       "Kickstart",
+       "Attack"
+      ],
+      [
+       "Berserk",
+       "Ongoing",
+       "Attack"
+      ]
+     ],
+     "effect": [
+      "Berserk. Kickstart: Attack the weakest enemy. Attack: Gain +3 DMG permanently for every unit weaker than me.",
+      "Berserk. Ongoing: I always attack the weakest enemy. Attack: Permanently gain +5 DMG for each unit weaker than me."
+     ],
+     "goldenEffect": [
+      "Berserk. Kickstart: Attack the weakest enemy. Attack: Gain +6 DMG permanently for every unit weaker than me.",
+      "Berserk. Ongoing: I always attack the weakest enemy. Attack: Permanently gain +10 DMG for each unit weaker than me."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_8_16_5",
+    "name": "Winter's Calling",
+    "dealer": "gorm",
+    "kind": "rework",
+    "fields": {
+     "keywords": [
+      [
+       "Berserk",
+       "Kickstart"
+      ],
+      [
+       "Berserk",
+       "Kickstart",
+       "Attack"
+      ]
+     ],
+     "effect": [
+      "Berserk. Kickstart: Steal the damage of the units in my row.",
+      "Berserk. Kickstart and Attack: Steal the damage of units in my row."
+     ],
+     "goldenEffect": [
+      "Berserk. Kickstart: Steal the damage of the units in my row then give me the same amount of damage.",
+      "Berserk. Kickstart and Attack: Steal the damage of units in my row, then give me the same amount of damage."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_8_17_3",
+    "name": "Glacial Gains: Permafrost",
+    "dealer": "gorm",
+    "kind": "rework",
+    "fields": {
+     "effect": [
+      "Death: Give me and your units +6 DMG permanently for each Nord on the board, then improve this by +3 DMG.",
+      "Taunt. Death: Give me and your units +6 DMG permanently for each Nord on the board, then improve this by +6 DMG."
+     ],
+     "goldenEffect": [
+      "Death: Give me and your units +10 DMG permanently for every Nord on the board, then improve this by +4 DMG.",
+      "Taunt. Death: Give me and your units +12 DMG permanently for each Nord on the board, then improve this by +12 DMG."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_8_17_4",
+    "name": "Glacial Gains: Icebreaker",
+    "dealer": "gorm",
+    "kind": "rework",
+    "fields": {
+     "effect": [
+      "Ongoing: When a unit's DMG is reduced to 0, give your units +3/+3 permanently.",
+      "Ongoing: When a unit's DMG is reduced to 0, give your units +5/+5 permanently."
+     ],
+     "goldenEffect": [
+      "Ongoing: When one of your unit's DMG is reduced to 0, give your units +4/+4 permanently.",
+      "Ongoing: When a unit's DMG is reduced to 0, give your units +10/+10 permanently."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_8_17_5",
+    "name": "Glacial Gains: Warcry",
+    "dealer": "gorm",
+    "kind": "rework",
+    "fields": {
+     "effect": [
+      "Ongoing: When a Nord attacks, give your units +3/+3 permanently for each time you applied Frostbite this turn. (Frostbites: 0)",
+      "Ongoing: When a Nord attacks, give your units +3/+3 permanently for every time you applied Frostbite this turn. (Frostbites: 0)"
+     ],
+     "goldenEffect": [
+      "Ongoing: When a Nord attacks, give your units +4/+4 permanently for every time you applied Frostbite this turn. (Frostbites: 0)",
+      "Ongoing: When a Nord attacks, give your units +6/+6 permanently for every time you applied Frostbite this turn. (Frostbites: 0)"
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_8_17_6",
+    "name": "Touchline Tantrum Glacial Gains",
+    "dealer": "gorm",
+    "kind": "rework",
+    "fields": {
+     "goldenEffect": [
+      "Death: Give me and your units +14 DMG permanently for every Nord on the board.",
+      "Death: Give me and your units +20 DMG permanently for every Nord on the board."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_8_18_3",
+    "name": "Hailwing Stormer",
+    "dealer": "gorm",
+    "kind": "rework",
+    "fields": {
+     "keywords": [
+      [
+       "Attack"
+      ],
+      [
+       "Kickstart",
+       "Attack"
+      ]
+     ],
+     "effect": [
+      "Attack: Deal half my DMG randomly split across enemy units with Frostbite, then Frostbite them and myself.",
+      "Kickstart: Frostbite an enemy. Attack: Deal half my DMG randomly split across enemy units with Frostbite, then Frostbite them and myself."
+     ],
+     "goldenEffect": [
+      "Attack: Deal my DMG randomly split across enemy units with Frostbite, then Frostbite them and myself.",
+      "Kickstart: Frostbite 2 enemies. Attack: Deal my DMG randomly split across enemy units with Frostbite, then Frostbite them and myself."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_8_19_4",
+    "name": "Charging Mama Yeti",
+    "dealer": "gorm",
+    "kind": "rework",
+    "fields": {
+     "effect": [
+      "Play: Absorb all different Yetis on the board. End Turn: Give Yetis everywhere +9/+9 for each Yeti I absorbed. (Absorbed: 0)",
+      "Play: Absorb all different Yeti on the board. End Turn: Give Yetis everywhere +9/+9 for every Yeti I have absorbed. (Absorbed: 0)"
+     ],
+     "goldenEffect": [
+      "Play: Absorb all the Yeti on the board. End Turn: Give Yetis everywhere +6/+6 for every Yeti I have absorbed. (Absorbed: 0)",
+      "Play: Absorb all different Yeti on the board. End Turn: Give Yetis everywhere +18/+18 for every Yeti I have absorbed. (Absorbed: 0)"
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_8_19_7",
+    "name": "Superfan Mama Yeti",
+    "dealer": "gorm",
+    "kind": "rework",
+    "fields": {
+     "goldenEffect": [
+      "Kickstart: Give double my stats to allies with Survive. Has +2/+2 for each Survive ability triggered this game (Survive: 0).",
+      "Kickstart: Give double my stats to allies with Survive. Has +3/+3 for each Survive ability triggered this game (Survive: 0)."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_8_6_4",
+    "name": "Yeti Munchkin Posse",
+    "dealer": "gorm",
+    "kind": "rework",
+    "fields": {
+     "keywords": [
+      [
+       "Death"
+      ],
+      [
+       "Kickstart",
+       "Death"
+      ]
+     ],
+     "effect": [
+      "Death: Give an ally +2/+2 permanently and a random keyword until next turn.",
+      "Kickstart and Death: Give an ally +2/+2 permanently and a random keyword until next turn."
+     ],
+     "goldenEffect": [
+      "Death: Give an ally +4/+4 permanently and 2 random keywords until next turn.",
+      "Kickstart and Death: Give an ally +4/+4 permanently and 2 random keywords until next turn."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_8_7_4",
+    "name": "Ascendant Ice Queen",
+    "dealer": "gorm",
+    "kind": "rework",
+    "fields": {
+     "keywords": [
+      [
+       "Barrier",
+       "Berserk",
+       "Kickstart"
+      ],
+      [
+       "Barrier",
+       "Berserk",
+       "Kickstart",
+       "Death"
+      ]
+     ],
+     "effect": [
+      "Barrier. Berserk. Kickstart: Frostbite the unit in front of me.",
+      "Barrier. Berserk. Kickstart and Death: Frostbite the unit in front of me."
+     ],
+     "goldenEffect": [
+      "Barrier. Berserk. Kickstart: Frostbite units in my column.",
+      "Barrier. Berserk. Kickstart and Death: Frostbite units in my column."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_9_14_4",
+    "name": "Tidal Soul-Seller",
+    "dealer": "tuck",
+    "kind": "rework",
+    "fields": {
+     "goldenEffect": [
+      "Sell: Get 2 Pirates and give them my stats.",
+      "Sell: Get 2 Pirates and split my stats across units on your board."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_9_14_6",
+    "name": "Tidal Flash-Sale",
+    "dealer": "tuck",
+    "kind": "rework",
+    "fields": {
+     "goldenEffect": [
+      "Sell: Get 2 Pirates and give them my DMG.",
+      "Sell: Get 2 Pirates and split my DMG across units on your board."
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_9_16_3",
+    "name": "Midas-Touched Booty",
+    "dealer": "tuck",
+    "kind": "rework",
+    "fields": {
+     "effect": [
+      "Kickstart and Attack: Gain +3/+3 for each Treasure you opened this game. (Treasures: 0)",
+      "Kickstart and Attack: Gain +4/+4 for each Treasure you opened this game. (Treasures: 0)"
+     ],
+     "goldenEffect": [
+      "Kickstart and Attack: Gain +6/+6 for each Treasure you opened this game. (Treasures: 0)",
+      "Kickstart and Attack: Gain +8/+8 for each Treasure you opened this game. (Treasures: 0)"
+     ]
+    }
+   },
+   {
+    "entity": "unit",
+    "id": "SK_9_18_2",
+    "name": "Zahara Niceshot",
+    "dealer": "tuck",
+    "kind": "rework",
+    "fields": {
+     "effect": [
+      "Attack: Deal my DMG to all enemies with a Bounty.",
+      "Attack: Deal my DMG to 3 random enemies with a Bounty."
+     ],
+     "goldenEffect": [
+      "Attack: Deal double my DMG to all enemies with a Bounty.",
+      "Attack: Deal my DMG to all enemies with a Bounty."
+     ]
+    }
+   },
+   {
+    "entity": "hero",
+    "id": "Commander_SK_17_32",
+    "name": "Bench Boss V",
+    "dealer": "elyra",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "hero",
+    "id": "Commander_110",
+    "name": "Torvyn the Brave",
+    "dealer": "gorm",
+    "kind": "rework",
+    "fields": {
+     "abilityText": [
+      "After (7) refreshes, get a random unit of your Shop Tier.",
+      "After (7) refreshes, get a random unit of your Shop Tier. (2 left!)"
+     ]
+    }
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_SK_12_4",
+    "name": "Dragonknight's Pauldron",
+    "dealer": "gulfang",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_SK_12_5",
+    "name": "Dragon-Crest Jersey",
+    "dealer": "gulfang",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_SK_15_8",
+    "name": "Vortex Gear",
+    "dealer": "mimi",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_SK_16_5",
+    "name": "Jinxed Juju",
+    "dealer": "mortimer",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_SK_16_6",
+    "name": "Soul Gem",
+    "dealer": "mortimer",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_SK_17_5",
+    "name": "Iridescent Skates",
+    "dealer": "elyra",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_SK_17_6",
+    "name": "Lucky Helmet",
+    "dealer": "elyra",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_SK_17_7",
+    "name": "Number-One Hand",
+    "dealer": "elyra",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_SK_17_8",
+    "name": "Owl-Crest Jersey",
+    "dealer": "elyra",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_SK_2_5",
+    "name": "Petal Crest",
+    "dealer": "roni",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_SK_2_6",
+    "name": "Verdant Oracle",
+    "dealer": "roni",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_SK_5_3",
+    "name": "Infernal Codex",
+    "dealer": "brimlet",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_SK_7_4",
+    "name": "Scrolling Jutsu",
+    "dealer": "saya",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_SK_8_3",
+    "name": "Ice Crown",
+    "dealer": "gorm",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_SK_8_4",
+    "name": "Chill Scalemail",
+    "dealer": "gorm",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_SK_9_9",
+    "name": "Captain’s Log",
+    "dealer": "tuck",
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_13",
+    "name": "Sinister Charm",
+    "dealer": "brimlet",
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Relic_Seasonal_Sep"
+      ],
+      [
+       "Relic_Seasonal_Sep",
+       "Relic_Seasonal_Jan"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_17",
+    "name": "Warforged Pauldrons",
+    "dealer": "thunk",
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [],
+      [
+       "Relic_Seasonal_Jan"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_23",
+    "name": "Warrior’s Mantle",
+    "dealer": "thunk",
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [],
+      [
+       "Relic_Seasonal_Jan"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_3",
+    "name": "Mithril Mead",
+    "dealer": "barmund",
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [],
+      [
+       "Relic_Seasonal_Jan"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_32",
+    "name": "Emberwing Pendant",
+    "dealer": "gulfang",
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Relic_Seasonal_June"
+      ],
+      [
+       "Relic_Seasonal_June",
+       "Relic_Seasonal_Jan"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_34",
+    "name": "Moon Dew",
+    "dealer": "roni",
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [],
+      [
+       "Relic_Seasonal_Jan"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_41",
+    "name": "Skullsplitter",
+    "dealer": "thunk",
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Relic_Seasonal_June"
+      ],
+      [
+       "Relic_Seasonal_June",
+       "Relic_Seasonal_Jan"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_43",
+    "name": "Voidcaller’s Sigil",
+    "dealer": "brimlet",
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [],
+      [
+       "Relic_Seasonal_Jan"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_50",
+    "name": "Emberking’s Visage",
+    "dealer": "gulfang",
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [],
+      [
+       "Relic_Seasonal_Jan"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_51",
+    "name": "Machinarium Codex",
+    "dealer": "barmund",
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Relic_Seasonal_Oct"
+      ],
+      [
+       "Relic_Seasonal_Oct",
+       "Relic_Seasonal_Jan"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_S2_10",
+    "name": "Corsair's Tricorne",
+    "dealer": "tuck",
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [],
+      [
+       "Relic_Seasonal_Jan"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_S3_11",
+    "name": "Fjordwarden's Armor",
+    "dealer": "gorm",
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [],
+      [
+       "Relic_Seasonal_Jan"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_S5_43",
+    "name": "Ocean Star",
+    "dealer": "tuck",
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Relic_Seasonal_1"
+      ],
+      [
+       "Relic_Seasonal_1",
+       "Relic_Seasonal_Jan"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_S6_36",
+    "name": "Berserker Armor",
+    "dealer": "gorm",
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Relic_Seasonal_1",
+       "Relic_Seasonal_July"
+      ],
+      [
+       "Relic_Seasonal_1",
+       "Relic_Seasonal_July",
+       "Relic_Seasonal_Jan"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_S6_48",
+    "name": "Special Gizmo",
+    "dealer": "mimi",
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Relic_Seasonal_June"
+      ],
+      [
+       "Relic_Seasonal_June",
+       "Relic_Seasonal_Jan"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_S7_24",
+    "name": "Shamanic Potion",
+    "dealer": "thunk",
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [],
+      [
+       "Relic_Seasonal_Jan"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_S7_25",
+    "name": "Sacred Incense",
+    "dealer": "roni",
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [],
+      [
+       "Relic_Seasonal_Jan"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_S7_36",
+    "name": "Weekly Wages",
+    "dealer": "saya",
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [],
+      [
+       "Relic_Seasonal_Jan"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_S7_37",
+    "name": "No Mercy",
+    "dealer": "saya",
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Relic_Seasonal_1",
+       "Relic_Seasonal_July",
+       "Relic_Seasonal_Oct"
+      ],
+      [
+       "Relic_Seasonal_1",
+       "Relic_Seasonal_July",
+       "Relic_Seasonal_Oct",
+       "Relic_Seasonal_Jan"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_S7_4",
+    "name": "Explorer's Lantern",
+    "dealer": "barmund",
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Relic_Seasonal_1",
+       "Relic_Seasonal_Aug",
+       "Relic_Seasonal_Oct"
+      ],
+      [
+       "Relic_Seasonal_1",
+       "Relic_Seasonal_Aug",
+       "Relic_Seasonal_Oct",
+       "Relic_Seasonal_Jan"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_S8_32",
+    "name": "Oni Spirit",
+    "dealer": "saya",
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Relic_Seasonal_June",
+       "Relic_Seasonal_Nov"
+      ],
+      [
+       "Relic_Seasonal_June",
+       "Relic_Seasonal_Nov",
+       "Relic_Seasonal_Jan"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_S8_35",
+    "name": "Power Core",
+    "dealer": "mimi",
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [],
+      [
+       "Relic_Seasonal_Jan"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_S8_4",
+    "name": "Rejuvenate Elixir",
+    "dealer": "mortimer",
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [],
+      [
+       "Relic_Seasonal_Jan"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_S9_1",
+    "name": "Witch Broom",
+    "dealer": "mortimer",
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [],
+      [
+       "Relic_Seasonal_Jan"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_S9_16",
+    "name": "Archdemon's Ruby",
+    "dealer": "brimlet",
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [],
+      [
+       "Relic_Seasonal_Jan"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_S9_23",
+    "name": "Bracer of Midas",
+    "dealer": "barmund",
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Relic_Seasonal_May",
+       "Relic_Seasonal_Sep"
+      ],
+      [
+       "Relic_Seasonal_May",
+       "Relic_Seasonal_Sep",
+       "Relic_Seasonal_Jan"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_S9_26",
+    "name": "Rocco's Dagger",
+    "dealer": "tuck",
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [],
+      [
+       "Relic_Seasonal_Jan"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_S9_38",
+    "name": "Lazer Pistol",
+    "dealer": "mimi",
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [],
+      [
+       "Relic_Seasonal_Jan"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_S9_53",
+    "name": "Skypiercer",
+    "dealer": "xochi",
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Relic_Seasonal_1",
+       "Relic_Seasonal_July",
+       "Relic_Seasonal_Sep",
+       "Relic_Seasonal_Nov"
+      ],
+      [
+       "Relic_Seasonal_1",
+       "Relic_Seasonal_July",
+       "Relic_Seasonal_Sep",
+       "Relic_Seasonal_Nov",
+       "Relic_Seasonal_Jan"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_SK_14_1",
+    "name": "Ritual Dagger",
+    "dealer": "xochi",
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Relic_Seasonal_July",
+       "Relic_Seasonal_Sep"
+      ],
+      [
+       "Relic_Seasonal_July",
+       "Relic_Seasonal_Sep",
+       "Relic_Seasonal_Jan"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_SK_14_2",
+    "name": "Radiant Idol",
+    "dealer": "xochi",
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Relic_Seasonal_Aug",
+       "Relic_Seasonal_Sep",
+       "Relic_Seasonal_Nov"
+      ],
+      [
+       "Relic_Seasonal_Aug",
+       "Relic_Seasonal_Sep",
+       "Relic_Seasonal_Nov",
+       "Relic_Seasonal_Jan"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_SK_14_4",
+    "name": "Imperial Urn",
+    "dealer": "xochi",
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Relic_Seasonal_Dec"
+      ],
+      [
+       "Relic_Seasonal_Dec",
+       "Relic_Seasonal_Jan"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_SK_4_10",
+    "name": "Naughty Spanker",
+    "dealer": "fiddle",
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Relic_Seasonal_Sep",
+       "Relic_Seasonal_Nov"
+      ],
+      [
+       "Relic_Seasonal_Sep",
+       "Relic_Seasonal_Nov",
+       "Relic_Seasonal_Jan"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_SK_4_2",
+    "name": "Stinky Sock",
+    "dealer": "fiddle",
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Relic_Seasonal_June"
+      ],
+      [
+       "Relic_Seasonal_June",
+       "Relic_Seasonal_Jan"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_SK_4_5",
+    "name": "Tricksta Vuvuzela",
+    "dealer": "fiddle",
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Relic_Seasonal_July",
+       "Relic_Seasonal_Sep",
+       "Relic_Seasonal_Nov"
+      ],
+      [
+       "Relic_Seasonal_July",
+       "Relic_Seasonal_Sep",
+       "Relic_Seasonal_Nov",
+       "Relic_Seasonal_Jan"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "relic",
+    "id": "Relic_SK_4_8",
+    "name": "Makeshift Spork",
+    "dealer": "fiddle",
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Relic_Seasonal_Aug",
+       "Relic_Seasonal_Oct"
+      ],
+      [
+       "Relic_Seasonal_Aug",
+       "Relic_Seasonal_Oct",
+       "Relic_Seasonal_Jan"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_40",
+    "name": "Champion's Cup",
+    "dealer": null,
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_41",
+    "name": "Final Save",
+    "dealer": null,
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_42",
+    "name": "Hat-Trick",
+    "dealer": null,
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_43",
+    "name": "Horn Blast",
+    "dealer": null,
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_44",
+    "name": "Fresh Twig",
+    "dealer": null,
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_45",
+    "name": "Puck Stack",
+    "dealer": null,
+    "kind": "added",
+    "fields": {}
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_13",
+    "name": "Momentum Mallet",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Spell_Seasonal_Aug_w1",
+       "Spell_Seasonal_Aug_w2",
+       "Spell_Seasonal_Aug_w3",
+       "Spell_Seasonal_Aug_w4",
+       "Spell_Seasonal_Nov_w1"
+      ],
+      [
+       "Spell_Seasonal_Aug_w1",
+       "Spell_Seasonal_Aug_w2",
+       "Spell_Seasonal_Aug_w3",
+       "Spell_Seasonal_Aug_w4",
+       "Spell_Seasonal_Nov_w1",
+       "Spell_Seasonal_Jan_w1"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_14",
+    "name": "Captain's Boon",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Spell_Seasonal_Aug_w1",
+       "Spell_Seasonal_Aug_w2",
+       "Spell_Seasonal_Aug_w3",
+       "Spell_Seasonal_Aug_w4",
+       "Spell_Seasonal_Sep_w1"
+      ],
+      [
+       "Spell_Seasonal_Aug_w1",
+       "Spell_Seasonal_Aug_w2",
+       "Spell_Seasonal_Aug_w3",
+       "Spell_Seasonal_Aug_w4",
+       "Spell_Seasonal_Sep_w1",
+       "Spell_Seasonal_Jan_w1"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_4",
+    "name": "Decayed Source",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Spell_Seasonal_June_w2",
+       "Spell_Seasonal_June_w3"
+      ],
+      [
+       "Spell_Seasonal_June_w2",
+       "Spell_Seasonal_June_w3",
+       "Spell_Seasonal_Jan_w1"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_7",
+    "name": "Epic Bracer",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Spell_Seasonal_Aug_w1",
+       "Spell_Seasonal_Aug_w2",
+       "Spell_Seasonal_Aug_w3",
+       "Spell_Seasonal_Aug_w4",
+       "Spell_Seasonal_Sep_w2",
+       "Spell_Seasonal_Sep_w3",
+       "Spell_Seasonal_Sep_w4"
+      ],
+      [
+       "Spell_Seasonal_Aug_w1",
+       "Spell_Seasonal_Aug_w2",
+       "Spell_Seasonal_Aug_w3",
+       "Spell_Seasonal_Aug_w4",
+       "Spell_Seasonal_Sep_w2",
+       "Spell_Seasonal_Sep_w3",
+       "Spell_Seasonal_Sep_w4",
+       "Spell_Seasonal_Jan_w1"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_S4_20",
+    "name": "Genie's Sleight",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Spell_Seasonal_June_w1",
+       "Spell_Seasonal_June_w2",
+       "Spell_Seasonal_June_w3",
+       "Spell_Seasonal_June_w4",
+       "Spell_Seasonal_July_w1",
+       "Spell_Seasonal_July_w2",
+       "Spell_Seasonal_July_w3",
+       "Spell_Seasonal_July_w4",
+       "Spell_Seasonal_Sep_w1",
+       "Spell_Seasonal_Sep_w2"
+      ],
+      [
+       "Spell_Seasonal_June_w1",
+       "Spell_Seasonal_June_w2",
+       "Spell_Seasonal_June_w3",
+       "Spell_Seasonal_June_w4",
+       "Spell_Seasonal_July_w1",
+       "Spell_Seasonal_July_w2",
+       "Spell_Seasonal_July_w3",
+       "Spell_Seasonal_July_w4",
+       "Spell_Seasonal_Sep_w1",
+       "Spell_Seasonal_Sep_w2",
+       "Spell_Seasonal_Jan_w1"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_S4_21",
+    "name": "Fiddle's Price",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Spell_Seasonal_1",
+       "Spell_Seasonal_Sep_w1",
+       "Spell_Seasonal_Sep_w2",
+       "Spell_Seasonal_Sep_w3"
+      ],
+      [
+       "Spell_Seasonal_1",
+       "Spell_Seasonal_Sep_w1",
+       "Spell_Seasonal_Sep_w2",
+       "Spell_Seasonal_Sep_w3",
+       "Spell_Seasonal_Jan_w1"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_S4_39",
+    "name": "Beginner's Luck",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Spell_Seasonal_1",
+       "Spell_Seasonal_July_w1",
+       "Spell_Seasonal_July_w2",
+       "Spell_Seasonal_July_w3",
+       "Spell_Seasonal_July_w4",
+       "Spell_Seasonal_Oct_w1",
+       "Spell_Seasonal_Oct_w2",
+       "Spell_Seasonal_Oct_w3",
+       "Spell_Seasonal_Oct_w4",
+       "Spell_Seasonal_Nov_w1",
+       "Spell_Seasonal_Nov_w2",
+       "Spell_Seasonal_Nov_w3",
+       "Spell_Seasonal_Nov_w4"
+      ],
+      [
+       "Spell_Seasonal_1",
+       "Spell_Seasonal_July_w1",
+       "Spell_Seasonal_July_w2",
+       "Spell_Seasonal_July_w3",
+       "Spell_Seasonal_July_w4",
+       "Spell_Seasonal_Oct_w1",
+       "Spell_Seasonal_Oct_w2",
+       "Spell_Seasonal_Oct_w3",
+       "Spell_Seasonal_Oct_w4",
+       "Spell_Seasonal_Nov_w1",
+       "Spell_Seasonal_Nov_w2",
+       "Spell_Seasonal_Nov_w3",
+       "Spell_Seasonal_Nov_w4",
+       "Spell_Seasonal_Jan_w1"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_S4_53",
+    "name": "Tuck's Last Shot",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Spell_Seasonal_1",
+       "Spell_Seasonal_Aug_w1",
+       "Spell_Seasonal_Aug_w2",
+       "Spell_Seasonal_Aug_w3",
+       "Spell_Seasonal_Aug_w4",
+       "Spell_Seasonal_Oct_w1",
+       "Spell_Seasonal_Oct_w2",
+       "Spell_Seasonal_Oct_w3",
+       "Spell_Seasonal_Oct_w4",
+       "Spell_Seasonal_Dec_w1",
+       "Spell_Seasonal_Dec_w2",
+       "Spell_Seasonal_Dec_w3"
+      ],
+      [
+       "Spell_Seasonal_1",
+       "Spell_Seasonal_Aug_w1",
+       "Spell_Seasonal_Aug_w2",
+       "Spell_Seasonal_Aug_w3",
+       "Spell_Seasonal_Aug_w4",
+       "Spell_Seasonal_Oct_w1",
+       "Spell_Seasonal_Oct_w2",
+       "Spell_Seasonal_Oct_w3",
+       "Spell_Seasonal_Oct_w4",
+       "Spell_Seasonal_Dec_w1",
+       "Spell_Seasonal_Dec_w2",
+       "Spell_Seasonal_Dec_w3",
+       "Spell_Seasonal_Jan_w1"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_S4_59",
+    "name": "Inventor's Insight",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Spell_Seasonal_May"
+      ],
+      [
+       "Spell_Seasonal_May",
+       "Spell_Seasonal_Jan_w1"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_S4_7",
+    "name": "Dealer's Pendant",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Spell_Seasonal_May",
+       "Spell_Seasonal_Aug_w1",
+       "Spell_Seasonal_Aug_w2",
+       "Spell_Seasonal_Aug_w3",
+       "Spell_Seasonal_Aug_w4",
+       "Spell_Seasonal_Nov_w1",
+       "Spell_Seasonal_Nov_w2",
+       "Spell_Seasonal_Nov_w3",
+       "Spell_Seasonal_Nov_w4"
+      ],
+      [
+       "Spell_Seasonal_May",
+       "Spell_Seasonal_Aug_w1",
+       "Spell_Seasonal_Aug_w2",
+       "Spell_Seasonal_Aug_w3",
+       "Spell_Seasonal_Aug_w4",
+       "Spell_Seasonal_Nov_w1",
+       "Spell_Seasonal_Nov_w2",
+       "Spell_Seasonal_Nov_w3",
+       "Spell_Seasonal_Nov_w4",
+       "Spell_Seasonal_Jan_w1"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_S4_8",
+    "name": "Triggered Demise",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Spell_Seasonal_July_w1",
+       "Spell_Seasonal_July_w2",
+       "Spell_Seasonal_July_w3",
+       "Spell_Seasonal_July_w4",
+       "Spell_Seasonal_Aug_w1",
+       "Spell_Seasonal_Aug_w2",
+       "Spell_Seasonal_Aug_w3",
+       "Spell_Seasonal_Oct_w1",
+       "Spell_Seasonal_Oct_w2",
+       "Spell_Seasonal_Oct_w3",
+       "Spell_Seasonal_Oct_w4",
+       "Spell_Seasonal_Dec_w1",
+       "Spell_Seasonal_Dec_w2",
+       "Spell_Seasonal_Dec_w3",
+       "Spell_Seasonal_Dec_w4"
+      ],
+      [
+       "Spell_Seasonal_July_w1",
+       "Spell_Seasonal_July_w2",
+       "Spell_Seasonal_July_w3",
+       "Spell_Seasonal_July_w4",
+       "Spell_Seasonal_Aug_w1",
+       "Spell_Seasonal_Aug_w2",
+       "Spell_Seasonal_Aug_w3",
+       "Spell_Seasonal_Oct_w1",
+       "Spell_Seasonal_Oct_w2",
+       "Spell_Seasonal_Oct_w3",
+       "Spell_Seasonal_Oct_w4",
+       "Spell_Seasonal_Dec_w1",
+       "Spell_Seasonal_Dec_w2",
+       "Spell_Seasonal_Dec_w3",
+       "Spell_Seasonal_Dec_w4",
+       "Spell_Seasonal_Jan_w1"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_S4_9",
+    "name": "Arcane Carver",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Spell_Seasonal_June_w1",
+       "Spell_Seasonal_June_w2",
+       "Spell_Seasonal_June_w3",
+       "Spell_Seasonal_June_w4"
+      ],
+      [
+       "Spell_Seasonal_June_w1",
+       "Spell_Seasonal_June_w2",
+       "Spell_Seasonal_June_w3",
+       "Spell_Seasonal_June_w4",
+       "Spell_Seasonal_Jan_w1"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_S5_2",
+    "name": "Binding Chest",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Spell_Seasonal_Aug_w4",
+       "Spell_Seasonal_Sep_w4"
+      ],
+      [
+       "Spell_Seasonal_Aug_w4",
+       "Spell_Seasonal_Sep_w4",
+       "Spell_Seasonal_Jan_w1"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_S6_17",
+    "name": "Spiked Bludgeon",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [
+       "Spell_Seasonal_Aug_w3",
+       "Spell_Seasonal_Aug_w4"
+      ],
+      [
+       "Spell_Seasonal_Aug_w3",
+       "Spell_Seasonal_Aug_w4",
+       "Spell_Seasonal_Jan_w1"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "Dealer_Spell_S8_1",
+    "name": "Jaguar's Aegis",
+    "dealer": null,
+    "kind": "rotation",
+    "fields": {
+     "rotations": [
+      [],
+      [
+       "Spell_Seasonal_Jan_w1"
+      ]
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "SK_17_12_6_FS",
+    "name": "Captain Beatrix's Focus Spell",
+    "dealer": "elyra",
+    "kind": "rework",
+    "fields": {
+     "text": [
+      null,
+      "Give an Arcanist Revive until next turn."
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "SK_17_12_7_FS",
+    "name": "Winger Beatrix's Focus Spell",
+    "dealer": "elyra",
+    "kind": "rework",
+    "fields": {
+     "text": [
+      null,
+      "Give an Arcanist Flying until next turn."
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "SK_17_13_6_FS",
+    "name": "Goal-Horn Spire's Focus Spell",
+    "dealer": "elyra",
+    "kind": "rework",
+    "fields": {
+     "text": [
+      null,
+      "Give a unit Piercing until next turn."
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "SK_17_13_7_FS",
+    "name": "Arena Spire's Focus Spell",
+    "dealer": "elyra",
+    "kind": "rework",
+    "fields": {
+     "text": [
+      null,
+      "Give a unit Piercing until next turn."
+     ]
+    }
+   },
+   {
+    "entity": "spell",
+    "id": "SK_17_15_7_FS",
+    "name": "Hype-Man Talos's Focus Spell",
+    "dealer": "elyra",
+    "kind": "rework",
+    "fields": {
+     "text": [
+      null,
+      "Give 2 Arcanist allies a random keyword until next turn."
+     ]
+    }
+   },
+   {
+    "entity": "dealer",
+    "id": "elyra",
+    "name": "Elyra",
+    "dealer": "elyra",
+    "kind": "changed",
+    "fields": {
+     "unitIds#": [
+      103,
+      113
+     ],
+     "heroIds#": [
+      31,
+      32
+     ]
+    }
+   },
+   {
+    "entity": "dealer",
+    "id": "gulfang",
+    "name": "Gulfang",
+    "dealer": "gulfang",
+    "kind": "changed",
+    "fields": {
+     "unitIds#": [
+      124,
+      134
+     ]
+    }
+   },
+   {
+    "entity": "season",
+    "id": "2027-01",
+    "name": "January 2027",
+    "dealer": null,
+    "kind": "added",
+    "fields": {
+     "seasonNumber": [
+      null,
+      10
+     ]
+    }
+   }
+  ]
+ },
+ {
   "id": "20261231T185004Z",
   "from": "20261231T184904Z",
   "to": "2026-12-31T18:50:04+00:00",

@@ -81,13 +81,15 @@
   "image": "/img/items/Card_Dealer_Spell_4.webp",
   "rotations": [
    "Spell_Seasonal_June_w2",
-   "Spell_Seasonal_June_w3"
+   "Spell_Seasonal_June_w3",
+   "Spell_Seasonal_Jan_w1"
   ],
   "months": [
-   "2026-06"
+   "2026-06",
+   "2027-01"
   ],
   "firstSeen": "2026-06-12T00:00:00Z",
-  "lastSeen": "2026-06-26T09:00:00Z"
+  "lastSeen": "2027-01-08T09:00:00Z"
  },
  {
   "id": "Dealer_Spell_5",
@@ -141,14 +143,16 @@
    "Spell_Seasonal_Aug_w4",
    "Spell_Seasonal_Sep_w2",
    "Spell_Seasonal_Sep_w3",
-   "Spell_Seasonal_Sep_w4"
+   "Spell_Seasonal_Sep_w4",
+   "Spell_Seasonal_Jan_w1"
   ],
   "months": [
    "2026-08",
-   "2026-09"
+   "2026-09",
+   "2027-01"
   ],
   "firstSeen": "2026-08-01T09:00:00Z",
-  "lastSeen": "2026-10-01T02:00:00Z"
+  "lastSeen": "2027-01-08T09:00:00Z"
  },
  {
   "id": "Dealer_Spell_8",
@@ -248,14 +252,16 @@
    "Spell_Seasonal_Aug_w2",
    "Spell_Seasonal_Aug_w3",
    "Spell_Seasonal_Aug_w4",
-   "Spell_Seasonal_Nov_w1"
+   "Spell_Seasonal_Nov_w1",
+   "Spell_Seasonal_Jan_w1"
   ],
   "months": [
    "2026-08",
-   "2026-11"
+   "2026-11",
+   "2027-01"
   ],
   "firstSeen": "2026-08-01T09:00:00Z",
-  "lastSeen": "2026-11-06T09:00:00Z"
+  "lastSeen": "2027-01-08T09:00:00Z"
  },
  {
   "id": "Dealer_Spell_14",
@@ -270,14 +276,16 @@
    "Spell_Seasonal_Aug_w2",
    "Spell_Seasonal_Aug_w3",
    "Spell_Seasonal_Aug_w4",
-   "Spell_Seasonal_Sep_w1"
+   "Spell_Seasonal_Sep_w1",
+   "Spell_Seasonal_Jan_w1"
   ],
   "months": [
    "2026-08",
-   "2026-09"
+   "2026-09",
+   "2027-01"
   ],
   "firstSeen": "2026-08-01T09:00:00Z",
-  "lastSeen": "2026-09-11T09:00:00Z"
+  "lastSeen": "2027-01-08T09:00:00Z"
  },
  {
   "id": "Dealer_Spell_15",
@@ -723,6 +731,96 @@
   "lastSeen": "2026-12-25T09:00:00Z"
  },
  {
+  "id": "Dealer_Spell_40",
+  "name": "Champion's Cup",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Give each ally a different random keyword. Then the strongest ally Absorbs all other allies.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_40.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_41",
+  "name": "Final Save",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Give an ally \"Death: Give Barrier to all other allies.\"",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_41.webp",
+  "rotations": [
+   "Spell_Seasonal_Jan_w1"
+  ],
+  "months": [
+   "2027-01"
+  ],
+  "firstSeen": "2027-01-01T02:00:00Z",
+  "lastSeen": "2027-01-08T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_42",
+  "name": "Hat-Trick",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Get a Triple Reward for each Golden ally on the board.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_42.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_43",
+  "name": "Horn Blast",
+  "category": "dealer-spell",
+  "rarity": "LEGENDARY",
+  "text": "Give Ranged to a unit.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_43.webp",
+  "rotations": [],
+  "months": [],
+  "firstSeen": null,
+  "lastSeen": null
+ },
+ {
+  "id": "Dealer_Spell_44",
+  "name": "Fresh Twig",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Return an ally to your hand. Give it +5/+5 for each keyword it has.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_44.webp",
+  "rotations": [
+   "Spell_Seasonal_Jan_w1"
+  ],
+  "months": [
+   "2027-01"
+  ],
+  "firstSeen": "2027-01-01T02:00:00Z",
+  "lastSeen": "2027-01-08T09:00:00Z"
+ },
+ {
+  "id": "Dealer_Spell_45",
+  "name": "Puck Stack",
+  "category": "dealer-spell",
+  "rarity": "EPIC",
+  "text": "Give an ally a random keyword.",
+  "textSource": "card-art transcription",
+  "image": "/img/items/Card_Dealer_Spell_45.webp",
+  "rotations": [
+   "Spell_Seasonal_Jan_w1"
+  ],
+  "months": [
+   "2027-01"
+  ],
+  "firstSeen": "2027-01-01T02:00:00Z",
+  "lastSeen": "2027-01-08T09:00:00Z"
+ },
+ {
   "id": "Dealer_Spell_S4_1",
   "name": "Safeguard",
   "category": "dealer-spell",
@@ -871,15 +969,17 @@
    "Spell_Seasonal_Nov_w1",
    "Spell_Seasonal_Nov_w2",
    "Spell_Seasonal_Nov_w3",
-   "Spell_Seasonal_Nov_w4"
+   "Spell_Seasonal_Nov_w4",
+   "Spell_Seasonal_Jan_w1"
   ],
   "months": [
    "2026-05",
    "2026-08",
-   "2026-11"
+   "2026-11",
+   "2027-01"
   ],
   "firstSeen": "2026-05-01T12:00:00Z",
-  "lastSeen": "2026-12-01T02:00:00Z"
+  "lastSeen": "2027-01-08T09:00:00Z"
  },
  {
   "id": "Dealer_Spell_S4_8",
@@ -904,16 +1004,18 @@
    "Spell_Seasonal_Dec_w1",
    "Spell_Seasonal_Dec_w2",
    "Spell_Seasonal_Dec_w3",
-   "Spell_Seasonal_Dec_w4"
+   "Spell_Seasonal_Dec_w4",
+   "Spell_Seasonal_Jan_w1"
   ],
   "months": [
    "2026-07",
    "2026-08",
    "2026-10",
-   "2026-12"
+   "2026-12",
+   "2027-01"
   ],
   "firstSeen": "2026-07-01T09:00:00Z",
-  "lastSeen": "2027-01-01T02:00:00Z"
+  "lastSeen": "2027-01-08T09:00:00Z"
  },
  {
   "id": "Dealer_Spell_S4_9",
@@ -927,13 +1029,15 @@
    "Spell_Seasonal_June_w1",
    "Spell_Seasonal_June_w2",
    "Spell_Seasonal_June_w3",
-   "Spell_Seasonal_June_w4"
+   "Spell_Seasonal_June_w4",
+   "Spell_Seasonal_Jan_w1"
   ],
   "months": [
-   "2026-06"
+   "2026-06",
+   "2027-01"
   ],
   "firstSeen": "2026-06-01T00:00:00Z",
-  "lastSeen": "2026-07-01T09:00:00Z"
+  "lastSeen": "2027-01-08T09:00:00Z"
  },
  {
   "id": "Dealer_Spell_S4_10",
@@ -1130,15 +1234,17 @@
    "Spell_Seasonal_July_w3",
    "Spell_Seasonal_July_w4",
    "Spell_Seasonal_Sep_w1",
-   "Spell_Seasonal_Sep_w2"
+   "Spell_Seasonal_Sep_w2",
+   "Spell_Seasonal_Jan_w1"
   ],
   "months": [
    "2026-06",
    "2026-07",
-   "2026-09"
+   "2026-09",
+   "2027-01"
   ],
   "firstSeen": "2026-06-01T00:00:00Z",
-  "lastSeen": "2026-09-18T09:00:00Z"
+  "lastSeen": "2027-01-08T09:00:00Z"
  },
  {
   "id": "Dealer_Spell_S4_21",
@@ -1152,14 +1258,16 @@
    "Spell_Seasonal_1",
    "Spell_Seasonal_Sep_w1",
    "Spell_Seasonal_Sep_w2",
-   "Spell_Seasonal_Sep_w3"
+   "Spell_Seasonal_Sep_w3",
+   "Spell_Seasonal_Jan_w1"
   ],
   "months": [
    "2026-04",
-   "2026-09"
+   "2026-09",
+   "2027-01"
   ],
   "firstSeen": "2026-03-28T00:00:00Z",
-  "lastSeen": "2026-09-25T09:00:00Z"
+  "lastSeen": "2027-01-08T09:00:00Z"
  },
  {
   "id": "Dealer_Spell_S4_22",
@@ -1511,16 +1619,18 @@
    "Spell_Seasonal_Nov_w1",
    "Spell_Seasonal_Nov_w2",
    "Spell_Seasonal_Nov_w3",
-   "Spell_Seasonal_Nov_w4"
+   "Spell_Seasonal_Nov_w4",
+   "Spell_Seasonal_Jan_w1"
   ],
   "months": [
    "2026-04",
    "2026-07",
    "2026-10",
-   "2026-11"
+   "2026-11",
+   "2027-01"
   ],
   "firstSeen": "2026-03-28T00:00:00Z",
-  "lastSeen": "2026-12-01T02:00:00Z"
+  "lastSeen": "2027-01-08T09:00:00Z"
  },
  {
   "id": "Dealer_Spell_S4_40",
@@ -1796,16 +1906,18 @@
    "Spell_Seasonal_Oct_w4",
    "Spell_Seasonal_Dec_w1",
    "Spell_Seasonal_Dec_w2",
-   "Spell_Seasonal_Dec_w3"
+   "Spell_Seasonal_Dec_w3",
+   "Spell_Seasonal_Jan_w1"
   ],
   "months": [
    "2026-04",
    "2026-08",
    "2026-10",
-   "2026-12"
+   "2026-12",
+   "2027-01"
   ],
   "firstSeen": "2026-03-28T00:00:00Z",
-  "lastSeen": "2026-12-25T09:00:00Z"
+  "lastSeen": "2027-01-08T09:00:00Z"
  },
  {
   "id": "Dealer_Spell_S4_54",
@@ -1929,13 +2041,15 @@
   "textSource": "card-art transcription",
   "image": "/img/items/Card_Dealer_Spell_S4_59.webp",
   "rotations": [
-   "Spell_Seasonal_May"
+   "Spell_Seasonal_May",
+   "Spell_Seasonal_Jan_w1"
   ],
   "months": [
-   "2026-05"
+   "2026-05",
+   "2027-01"
   ],
   "firstSeen": "2026-05-01T12:00:00Z",
-  "lastSeen": "2026-06-01T00:00:00Z"
+  "lastSeen": "2027-01-08T09:00:00Z"
  },
  {
   "id": "Dealer_Spell_S4_60",
@@ -2113,14 +2227,16 @@
   "image": "/img/items/Card_Dealer_Spell_S5_2.webp",
   "rotations": [
    "Spell_Seasonal_Aug_w4",
-   "Spell_Seasonal_Sep_w4"
+   "Spell_Seasonal_Sep_w4",
+   "Spell_Seasonal_Jan_w1"
   ],
   "months": [
    "2026-08",
-   "2026-09"
+   "2026-09",
+   "2027-01"
   ],
   "firstSeen": "2026-08-21T09:00:00Z",
-  "lastSeen": "2026-10-01T02:00:00Z"
+  "lastSeen": "2027-01-08T09:00:00Z"
  },
  {
   "id": "Dealer_Spell_S5_3",
@@ -2531,13 +2647,15 @@
   "image": "/img/items/Card_Dealer_Spell_S6_17.webp",
   "rotations": [
    "Spell_Seasonal_Aug_w3",
-   "Spell_Seasonal_Aug_w4"
+   "Spell_Seasonal_Aug_w4",
+   "Spell_Seasonal_Jan_w1"
   ],
   "months": [
-   "2026-08"
+   "2026-08",
+   "2027-01"
   ],
   "firstSeen": "2026-08-14T09:00:00Z",
-  "lastSeen": "2026-09-01T02:00:00Z"
+  "lastSeen": "2027-01-08T09:00:00Z"
  },
  {
   "id": "Dealer_Spell_S6_18",
@@ -2937,10 +3055,14 @@
   "text": "Get (2) Coins, this increases each turn by 2, up to 10.",
   "textSource": "card-art transcription",
   "image": "/img/items/Card_Dealer_Spell_S8_1.webp",
-  "rotations": [],
-  "months": [],
-  "firstSeen": null,
-  "lastSeen": null
+  "rotations": [
+   "Spell_Seasonal_Jan_w1"
+  ],
+  "months": [
+   "2027-01"
+  ],
+  "firstSeen": "2027-01-01T02:00:00Z",
+  "lastSeen": "2027-01-08T09:00:00Z"
  },
  {
   "id": "Dealer_Spell_S8_2",
@@ -3636,64 +3758,88 @@
   "name": "Captain Beatrix's Focus Spell",
   "category": "focus-spell",
   "rarity": null,
-  "text": null,
-  "textSource": null,
-  "image": null,
+  "text": "Give an Arcanist Revive until next turn.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_12_6_FS.webp",
   "rotations": [],
   "months": [],
   "firstSeen": null,
   "lastSeen": null,
   "relatedKeyword": "Focus",
   "parentUnit": "SK_17_12_6",
-  "dealer": "elyra"
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_12_6_FS_Gold.webp",
+  "goldenText": "Give an Arcanist Revive until next turn."
  },
  {
   "id": "SK_17_12_7_FS",
   "name": "Winger Beatrix's Focus Spell",
   "category": "focus-spell",
   "rarity": null,
-  "text": null,
-  "textSource": null,
-  "image": null,
+  "text": "Give an Arcanist Flying until next turn.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_12_7_FS.webp",
   "rotations": [],
   "months": [],
   "firstSeen": null,
   "lastSeen": null,
   "relatedKeyword": "Focus",
   "parentUnit": "SK_17_12_7",
-  "dealer": "elyra"
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_12_7_FS_Gold.webp",
+  "goldenText": "Give an Arcanist Flying until next turn."
  },
  {
   "id": "SK_17_13_6_FS",
   "name": "Goal-Horn Spire's Focus Spell",
   "category": "focus-spell",
   "rarity": null,
-  "text": null,
-  "textSource": null,
-  "image": null,
+  "text": "Give a unit Piercing until next turn.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_13_6_FS.webp",
   "rotations": [],
   "months": [],
   "firstSeen": null,
   "lastSeen": null,
   "relatedKeyword": "Focus",
   "parentUnit": "SK_17_13_6",
-  "dealer": "elyra"
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_13_6_FS_Gold.webp",
+  "goldenText": "Give a unit Piercing until next turn."
  },
  {
   "id": "SK_17_13_7_FS",
   "name": "Arena Spire's Focus Spell",
   "category": "focus-spell",
   "rarity": null,
-  "text": null,
-  "textSource": null,
-  "image": null,
+  "text": "Give a unit Piercing until next turn.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_13_7_FS.webp",
   "rotations": [],
   "months": [],
   "firstSeen": null,
   "lastSeen": null,
   "relatedKeyword": "Focus",
   "parentUnit": "SK_17_13_7",
-  "dealer": "elyra"
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_13_7_FS_Gold.webp",
+  "goldenText": "Give a unit Piercing until next turn."
  },
  {
   "id": "SK_17_14_1_FS",
@@ -3920,16 +4066,22 @@
   "name": "Hype-Man Talos's Focus Spell",
   "category": "focus-spell",
   "rarity": null,
-  "text": null,
-  "textSource": null,
-  "image": null,
+  "text": "Give 2 Arcanist allies a random keyword until next turn.",
+  "textSource": "card-art transcription",
+  "image": "/img/cards/SK_17_15_7_FS.webp",
   "rotations": [],
   "months": [],
   "firstSeen": null,
   "lastSeen": null,
   "relatedKeyword": "Focus",
   "parentUnit": "SK_17_15_7",
-  "dealer": "elyra"
+  "dealer": "elyra",
+  "race": "Arcanist",
+  "labels": [
+   "FocusSpell"
+  ],
+  "imageGold": "/img/cards/SK_17_15_7_FS_Gold.webp",
+  "goldenText": "Give 2 Arcanist allies 2 random keywords until next turn."
  },
  {
   "id": "SK_17_20_1_FS",
@@ -4205,7 +4357,7 @@
   "months": [],
   "firstSeen": null,
   "lastSeen": null,
-  "relatedRelic": null
+  "relatedRelic": "Relic_SK_17_5"
  },
  {
   "id": "Spell_Toggle_Link",

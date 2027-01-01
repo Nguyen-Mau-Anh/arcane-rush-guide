@@ -177,7 +177,10 @@
     "level": 5,
     "rarity": "EPIC",
     "text": "Get a Tier 1 unit and 4 Brews.",
-    "tier": 2
+    "tier": 2,
+    "rotations": [
+     "Relic_Seasonal_Jan"
+    ]
    },
    {
     "id": "Relic_3_lvl6",
@@ -195,10 +198,23 @@
    }
   ],
   "image": "/img/Relic/S5/Relic_3.webp",
-  "rotations": [],
-  "rotationDetail": [],
+  "rotations": [
+   "Relic_Seasonal_Jan"
+  ],
+  "rotationDetail": [
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "barmund",
+    "levelId": "Relic_3_lvl5"
+   }
+  ],
   "community": {
    "source": "https://arcanerushed.app",
+   "plannerId": 1409,
+   "tier": 2,
+   "shopTier": 2,
+   "cost": null,
    "bookTier": 2,
    "tags": [],
    "periods": [
@@ -1006,6 +1022,7 @@
     "text": "Get 2 Coin Spells and give two allies +2/+2.",
     "tier": 2,
     "rotations": [
+     "Relic_Seasonal_Jan",
      "Relic_Seasonal_Sep"
     ]
    },
@@ -1026,7 +1043,8 @@
   ],
   "image": "/img/Relic/S5/Relic_13.webp",
   "rotations": [
-   "Relic_Seasonal_Sep"
+   "Relic_Seasonal_Sep",
+   "Relic_Seasonal_Jan"
   ],
   "rotationDetail": [
    {
@@ -1034,10 +1052,20 @@
     "month": "2026-09",
     "dealer": "brimlet",
     "levelId": "Relic_13_lvl5"
+   },
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "brimlet",
+    "levelId": "Relic_13_lvl5"
    }
   ],
   "community": {
    "source": "https://arcanerushed.app",
+   "plannerId": 1413,
+   "tier": 2,
+   "shopTier": 2,
+   "cost": null,
    "bookTier": 2,
    "tags": [],
    "periods": [
@@ -1328,7 +1356,10 @@
     "level": 5,
     "rarity": "EPIC",
     "text": "Give an ally +3/+3 and get 2 Coin Spells. If you won the last combat, get 4 Coin Spells instead.",
-    "tier": 2
+    "tier": 2,
+    "rotations": [
+     "Relic_Seasonal_Jan"
+    ]
    },
    {
     "id": "Relic_17_lvl6",
@@ -1346,9 +1377,24 @@
    }
   ],
   "image": "/img/Relic/S5/Relic_17.webp",
-  "rotations": [],
-  "rotationDetail": [],
-  "community": null,
+  "rotations": [
+   "Relic_Seasonal_Jan"
+  ],
+  "rotationDetail": [
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "thunk",
+    "levelId": "Relic_17_lvl5"
+   }
+  ],
+  "community": {
+   "source": "https://arcanerushed.app",
+   "plannerId": 1687,
+   "tier": 2,
+   "shopTier": 2,
+   "cost": null
+  },
   "sameNameAs": []
  },
  {
@@ -1822,7 +1868,10 @@
     "level": 5,
     "rarity": "EPIC",
     "text": "Get a Tier 3 Orc and give it +6 DMG.",
-    "tier": 3
+    "tier": 3,
+    "rotations": [
+     "Relic_Seasonal_Jan"
+    ]
    },
    {
     "id": "Relic_23_lvl6",
@@ -1840,9 +1889,24 @@
    }
   ],
   "image": "/img/Relic/S5/Relic_23.webp",
-  "rotations": [],
-  "rotationDetail": [],
-  "community": null,
+  "rotations": [
+   "Relic_Seasonal_Jan"
+  ],
+  "rotationDetail": [
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "thunk",
+    "levelId": "Relic_23_lvl5"
+   }
+  ],
+  "community": {
+   "source": "https://arcanerushed.app",
+   "plannerId": 1688,
+   "tier": 3,
+   "shopTier": 3,
+   "cost": null
+  },
   "sameNameAs": []
  },
  {
@@ -2491,6 +2555,7 @@
     "text": "End Turn: If an ally has over 20 DMG, give it +25 HP. (1 use left!)",
     "tier": 3,
     "rotations": [
+     "Relic_Seasonal_Jan",
      "Relic_Seasonal_June"
     ]
    },
@@ -2511,7 +2576,8 @@
   ],
   "image": "/img/Relic/S5/Relic_32.webp",
   "rotations": [
-   "Relic_Seasonal_June"
+   "Relic_Seasonal_June",
+   "Relic_Seasonal_Jan"
   ],
   "rotationDetail": [
    {
@@ -2519,10 +2585,20 @@
     "month": "2026-06",
     "dealer": "gulfang",
     "levelId": "Relic_32_lvl5"
+   },
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "gulfang",
+    "levelId": "Relic_32_lvl5"
    }
   ],
   "community": {
    "source": "https://arcanerushed.app",
+   "plannerId": 1706,
+   "tier": 3,
+   "shopTier": 3,
+   "cost": null,
    "bookTier": 3,
    "tags": [],
    "periods": [
@@ -2620,10 +2696,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1410,
-   "tier": 3,
-   "shopTier": 3,
-   "cost": null,
    "bookTier": 3,
    "tags": [],
    "periods": [
@@ -2679,7 +2751,10 @@
     "level": 5,
     "rarity": "EPIC",
     "text": "When you play a unit, reduce the cost of upgrading the Shop by 2 Coins. (4 uses left!)",
-    "tier": 3
+    "tier": 3,
+    "rotations": [
+     "Relic_Seasonal_Jan"
+    ]
    },
    {
     "id": "Relic_34_lvl6",
@@ -2697,9 +2772,24 @@
    }
   ],
   "image": "/img/Relic/S5/Relic_34.webp",
-  "rotations": [],
-  "rotationDetail": [],
-  "community": null,
+  "rotations": [
+   "Relic_Seasonal_Jan"
+  ],
+  "rotationDetail": [
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "roni",
+    "levelId": "Relic_34_lvl5"
+   }
+  ],
+  "community": {
+   "source": "https://arcanerushed.app",
+   "plannerId": 1691,
+   "tier": 3,
+   "shopTier": 3,
+   "cost": null
+  },
   "sameNameAs": []
  },
  {
@@ -3061,10 +3151,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1359,
-   "tier": 4,
-   "shopTier": 4,
-   "cost": null,
    "bookTier": 4,
    "tags": [],
    "periods": [
@@ -3257,6 +3343,7 @@
     "text": "After you win (1) combats, get a Tier 5 Orc. (1 use left!)",
     "tier": 4,
     "rotations": [
+     "Relic_Seasonal_Jan",
      "Relic_Seasonal_June"
     ]
    },
@@ -3277,7 +3364,8 @@
   ],
   "image": "/img/Relic/S5/Relic_41.webp",
   "rotations": [
-   "Relic_Seasonal_June"
+   "Relic_Seasonal_June",
+   "Relic_Seasonal_Jan"
   ],
   "rotationDetail": [
    {
@@ -3285,10 +3373,20 @@
     "month": "2026-06",
     "dealer": "thunk",
     "levelId": "Relic_41_lvl5"
+   },
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "thunk",
+    "levelId": "Relic_41_lvl5"
    }
   ],
   "community": {
    "source": "https://arcanerushed.app",
+   "plannerId": 1689,
+   "tier": 4,
+   "shopTier": 4,
+   "cost": null,
    "bookTier": 4,
    "tags": [],
    "periods": [
@@ -3411,7 +3509,10 @@
     "level": 5,
     "rarity": "EPIC",
     "text": "After you discard (4) units, get 6 Coins at the start of your next turn. (1 use left!)",
-    "tier": 4
+    "tier": 4,
+    "rotations": [
+     "Relic_Seasonal_Jan"
+    ]
    },
    {
     "id": "Relic_43_lvl6",
@@ -3429,9 +3530,24 @@
    }
   ],
   "image": "/img/Relic/S5/Relic_43.webp",
-  "rotations": [],
-  "rotationDetail": [],
-  "community": null,
+  "rotations": [
+   "Relic_Seasonal_Jan"
+  ],
+  "rotationDetail": [
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "brimlet",
+    "levelId": "Relic_43_lvl5"
+   }
+  ],
+  "community": {
+   "source": "https://arcanerushed.app",
+   "plannerId": 1695,
+   "tier": 4,
+   "shopTier": 4,
+   "cost": null
+  },
   "sameNameAs": []
  },
  {
@@ -3914,7 +4030,10 @@
     "level": 5,
     "rarity": "EPIC",
     "text": "Give your strongest unit +12/+12. If it was a Dragon, give it Cleave.",
-    "tier": 4
+    "tier": 4,
+    "rotations": [
+     "Relic_Seasonal_Jan"
+    ]
    },
    {
     "id": "Relic_50_lvl6",
@@ -3932,9 +4051,24 @@
    }
   ],
   "image": "/img/Relic/S5/Relic_50.webp",
-  "rotations": [],
-  "rotationDetail": [],
-  "community": null,
+  "rotations": [
+   "Relic_Seasonal_Jan"
+  ],
+  "rotationDetail": [
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "gulfang",
+    "levelId": "Relic_50_lvl5"
+   }
+  ],
+  "community": {
+   "source": "https://arcanerushed.app",
+   "plannerId": 1707,
+   "tier": 4,
+   "shopTier": 4,
+   "cost": null
+  },
   "sameNameAs": []
  },
  {
@@ -3983,6 +4117,7 @@
     "text": "Get spell: \"Give your units +5 DMG. Give Overwhelm to a random Dwarf ally.\"",
     "tier": 4,
     "rotations": [
+     "Relic_Seasonal_Jan",
      "Relic_Seasonal_Oct"
     ]
    },
@@ -4003,7 +4138,8 @@
   ],
   "image": "/img/Relic/S5/Relic_51.webp",
   "rotations": [
-   "Relic_Seasonal_Oct"
+   "Relic_Seasonal_Oct",
+   "Relic_Seasonal_Jan"
   ],
   "rotationDetail": [
    {
@@ -4011,10 +4147,20 @@
     "month": "2026-10",
     "dealer": "barmund",
     "levelId": "Relic_51_lvl5"
+   },
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "barmund",
+    "levelId": "Relic_51_lvl5"
    }
   ],
   "community": {
    "source": "https://arcanerushed.app",
+   "plannerId": 1498,
+   "tier": 4,
+   "shopTier": 4,
+   "cost": null,
    "bookTier": 4,
    "tags": [
     "Generate"
@@ -4093,7 +4239,9 @@
   "rotations": [],
   "rotationDetail": [],
   "community": null,
-  "sameNameAs": []
+  "sameNameAs": [
+   "Relic_SK_2_6"
+  ]
  },
  {
   "id": "Relic_53",
@@ -5478,10 +5626,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1371,
-   "tier": 5,
-   "shopTier": 5,
-   "cost": null,
    "bookTier": 5,
    "tags": [
     "Enhance"
@@ -5564,7 +5708,9 @@
   "rotations": [],
   "rotationDetail": [],
   "community": null,
-  "sameNameAs": []
+  "sameNameAs": [
+   "Relic_SK_16_5"
+  ]
  },
  {
   "id": "Relic_S2_1",
@@ -6037,7 +6183,9 @@
   "rotations": [],
   "rotationDetail": [],
   "community": null,
-  "sameNameAs": []
+  "sameNameAs": [
+   "Relic_SK_9_9"
+  ]
  },
  {
   "id": "Relic_S2_7",
@@ -6284,7 +6432,10 @@
     "level": 5,
     "rarity": "EPIC",
     "text": "Open (12) Treasures to get a Golden Pirate. (1 use left!)",
-    "tier": 5
+    "tier": 5,
+    "rotations": [
+     "Relic_Seasonal_Jan"
+    ]
    },
    {
     "id": "Relic_S2_10_lvl6",
@@ -6302,9 +6453,24 @@
    }
   ],
   "image": "/img/Relic/S5/Relic_S2_10.webp",
-  "rotations": [],
-  "rotationDetail": [],
-  "community": null,
+  "rotations": [
+   "Relic_Seasonal_Jan"
+  ],
+  "rotationDetail": [
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "tuck",
+    "levelId": "Relic_S2_10_lvl5"
+   }
+  ],
+  "community": {
+   "source": "https://arcanerushed.app",
+   "plannerId": 1703,
+   "tier": 5,
+   "shopTier": 5,
+   "cost": null
+  },
   "sameNameAs": []
  },
  {
@@ -7093,10 +7259,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1494,
-   "tier": 4,
-   "shopTier": 4,
-   "cost": null,
    "bookTier": 4,
    "tags": [
     "Generate"
@@ -7221,7 +7383,10 @@
     "level": 5,
     "rarity": "EPIC",
     "text": "Get a Tier 1 unit and give it +8 HP.",
-    "tier": 2
+    "tier": 2,
+    "rotations": [
+     "Relic_Seasonal_Jan"
+    ]
    },
    {
     "id": "Relic_S3_11_lvl6",
@@ -7239,9 +7404,24 @@
    }
   ],
   "image": "/img/Relic/S5/Relic_S3_11.webp",
-  "rotations": [],
-  "rotationDetail": [],
-  "community": null,
+  "rotations": [
+   "Relic_Seasonal_Jan"
+  ],
+  "rotationDetail": [
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "gorm",
+    "levelId": "Relic_S3_11_lvl5"
+   }
+  ],
+  "community": {
+   "source": "https://arcanerushed.app",
+   "plannerId": 1700,
+   "tier": 2,
+   "shopTier": 2,
+   "cost": null
+  },
   "sameNameAs": []
  },
  {
@@ -8272,7 +8452,9 @@
   "rotations": [],
   "rotationDetail": [],
   "community": null,
-  "sameNameAs": []
+  "sameNameAs": [
+   "Relic_SK_15_8"
+  ]
  },
  {
   "id": "Relic_S5_3",
@@ -9145,10 +9327,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1619,
-   "tier": 2,
-   "shopTier": 2,
-   "cost": null,
    "bookTier": 2,
    "tags": [],
    "periods": [
@@ -9445,10 +9623,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1433,
-   "tier": 3,
-   "shopTier": 3,
-   "cost": null,
    "bookTier": 3,
    "tags": [],
    "periods": [
@@ -9955,10 +10129,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1437,
-   "tier": 3,
-   "shopTier": 3,
-   "cost": null,
    "bookTier": 3,
    "tags": [],
    "periods": [
@@ -10109,7 +10279,9 @@
    "bookDealer": "gorm",
    "bookSource": "https://arcanerushbook.vercel.app"
   },
-  "sameNameAs": []
+  "sameNameAs": [
+   "Relic_SK_8_4"
+  ]
  },
  {
   "id": "Relic_S5_29",
@@ -11048,7 +11220,8 @@
     "text": "Get a spell: Steal 2 random units from the Shop.",
     "tier": 4,
     "rotations": [
-     "Relic_Seasonal_1"
+     "Relic_Seasonal_1",
+     "Relic_Seasonal_Jan"
     ]
    },
    {
@@ -11068,7 +11241,8 @@
   ],
   "image": "/img/Relic/S5/Relic_S5_43.webp",
   "rotations": [
-   "Relic_Seasonal_1"
+   "Relic_Seasonal_1",
+   "Relic_Seasonal_Jan"
   ],
   "rotationDetail": [
    {
@@ -11076,9 +11250,21 @@
     "month": "2026-04",
     "dealer": "tuck",
     "levelId": "Relic_S5_43_lvl5"
+   },
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "tuck",
+    "levelId": "Relic_S5_43_lvl5"
    }
   ],
-  "community": null,
+  "community": {
+   "source": "https://arcanerushed.app",
+   "plannerId": 1704,
+   "tier": 4,
+   "shopTier": 4,
+   "cost": null
+  },
   "sameNameAs": []
  },
  {
@@ -11197,7 +11383,9 @@
   "rotations": [],
   "rotationDetail": [],
   "community": null,
-  "sameNameAs": []
+  "sameNameAs": [
+   "Relic_SK_8_3"
+  ]
  },
  {
   "id": "Relic_S5_46",
@@ -12105,7 +12293,9 @@
   "rotations": [],
   "rotationDetail": [],
   "community": null,
-  "sameNameAs": []
+  "sameNameAs": [
+   "Relic_SK_7_4"
+  ]
  },
  {
   "id": "Relic_S6_4",
@@ -12209,10 +12399,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1439,
-   "tier": 2,
-   "shopTier": 2,
-   "cost": null,
    "bookTier": 2,
    "tags": [],
    "periods": [
@@ -12670,10 +12856,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1357,
-   "tier": 2,
-   "shopTier": 2,
-   "cost": null,
    "bookTier": 2,
    "tags": [
     "Generate"
@@ -13003,10 +13185,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1656,
-   "tier": 2,
-   "shopTier": 2,
-   "cost": null,
    "bookTier": 2,
    "tags": [],
    "periods": [
@@ -13775,7 +13953,9 @@
   "rotations": [],
   "rotationDetail": [],
   "community": null,
-  "sameNameAs": []
+  "sameNameAs": [
+   "Relic_SK_5_3"
+  ]
  },
  {
   "id": "Relic_S6_26",
@@ -14178,10 +14358,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1441,
-   "tier": 4,
-   "shopTier": 4,
-   "cost": null,
    "bookTier": 4,
    "tags": [],
    "periods": [
@@ -14530,6 +14706,7 @@
     "tier": 4,
     "rotations": [
      "Relic_Seasonal_1",
+     "Relic_Seasonal_Jan",
      "Relic_Seasonal_July"
     ]
    },
@@ -14551,7 +14728,8 @@
   "image": "/img/Relic/S5/Relic_S6_36.webp",
   "rotations": [
    "Relic_Seasonal_1",
-   "Relic_Seasonal_July"
+   "Relic_Seasonal_July",
+   "Relic_Seasonal_Jan"
   ],
   "rotationDetail": [
    {
@@ -14565,10 +14743,20 @@
     "month": "2026-07",
     "dealer": "gorm",
     "levelId": "Relic_S6_36_lvl5"
+   },
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "gorm",
+    "levelId": "Relic_S6_36_lvl5"
    }
   ],
   "community": {
    "source": "https://arcanerushed.app",
+   "plannerId": 1335,
+   "tier": 4,
+   "shopTier": 4,
+   "cost": null,
    "bookTier": 4,
    "tags": [],
    "periods": [
@@ -15152,10 +15340,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1650,
-   "tier": 5,
-   "shopTier": 5,
-   "cost": null,
    "bookTier": 5,
    "tags": [],
    "periods": [
@@ -15406,6 +15590,7 @@
     "text": "Next turn, your first 2 refreshes in a turn are free, they contain 3 units of your most common faction. (2 uses left!)",
     "tier": 5,
     "rotations": [
+     "Relic_Seasonal_Jan",
      "Relic_Seasonal_June"
     ]
    },
@@ -15426,7 +15611,8 @@
   ],
   "image": "/img/Relic/S5/Relic_S6_48.webp",
   "rotations": [
-   "Relic_Seasonal_June"
+   "Relic_Seasonal_June",
+   "Relic_Seasonal_Jan"
   ],
   "rotationDetail": [
    {
@@ -15434,10 +15620,20 @@
     "month": "2026-06",
     "dealer": "mimi",
     "levelId": "Relic_S6_48_lvl5"
+   },
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "mimi",
+    "levelId": "Relic_S6_48_lvl5"
    }
   ],
   "community": {
    "source": "https://arcanerushed.app",
+   "plannerId": 1710,
+   "tier": 5,
+   "shopTier": 5,
+   "cost": null,
    "bookTier": 5,
    "tags": [],
    "periods": [
@@ -15632,10 +15828,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1423,
-   "tier": 5,
-   "shopTier": 5,
-   "cost": null,
    "bookTier": 5,
    "tags": [],
    "periods": [
@@ -15894,13 +16086,7 @@
     "levelId": "Relic_S6_53_lvl5"
    }
   ],
-  "community": {
-   "source": "https://arcanerushed.app",
-   "plannerId": 1348,
-   "tier": 5,
-   "shopTier": 5,
-   "cost": null
-  },
+  "community": null,
   "sameNameAs": [
    "Relic_SK_5_2"
   ]
@@ -16411,6 +16597,7 @@
     "rotations": [
      "Relic_Seasonal_1",
      "Relic_Seasonal_Aug",
+     "Relic_Seasonal_Jan",
      "Relic_Seasonal_Oct"
     ]
    },
@@ -16433,7 +16620,8 @@
   "rotations": [
    "Relic_Seasonal_1",
    "Relic_Seasonal_Aug",
-   "Relic_Seasonal_Oct"
+   "Relic_Seasonal_Oct",
+   "Relic_Seasonal_Jan"
   ],
   "rotationDetail": [
    {
@@ -16453,10 +16641,20 @@
     "month": "2026-10",
     "dealer": "barmund",
     "levelId": "Relic_S7_4_lvl5"
+   },
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "barmund",
+    "levelId": "Relic_S7_4_lvl5"
    }
   ],
   "community": {
    "source": "https://arcanerushed.app",
+   "plannerId": 1391,
+   "tier": 3,
+   "shopTier": 3,
+   "cost": null,
    "bookTier": 3,
    "tags": [
     "Generate"
@@ -16557,10 +16755,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1411,
-   "tier": 4,
-   "shopTier": 4,
-   "cost": null,
    "bookTier": 4,
    "tags": [],
    "periods": [
@@ -16730,10 +16924,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1393,
-   "tier": 5,
-   "shopTier": 5,
-   "cost": null,
    "bookTier": 5,
    "tags": [
     "Generate"
@@ -17551,10 +17741,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1321,
-   "tier": 2,
-   "shopTier": 2,
-   "cost": null,
    "bookTier": 2,
    "tags": [],
    "periods": [
@@ -17712,10 +17898,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1443,
-   "tier": 3,
-   "shopTier": 3,
-   "cost": null,
    "bookTier": 3,
    "tags": [],
    "periods": [
@@ -17906,10 +18088,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1444,
-   "tier": 4,
-   "shopTier": 4,
-   "cost": null,
    "bookTier": 4,
    "tags": [],
    "periods": [
@@ -18016,7 +18194,10 @@
     "level": 5,
     "rarity": "EPIC",
     "text": "After (3) turns get a spell: Choose an ally, it gains the DMG of your strongest different ally. (1 use left!)",
-    "tier": 5
+    "tier": 5,
+    "rotations": [
+     "Relic_Seasonal_Jan"
+    ]
    },
    {
     "id": "Relic_S7_24_lvl6",
@@ -18034,9 +18215,24 @@
    }
   ],
   "image": "/img/Relic/S5/Relic_S7_24.webp",
-  "rotations": [],
-  "rotationDetail": [],
-  "community": null,
+  "rotations": [
+   "Relic_Seasonal_Jan"
+  ],
+  "rotationDetail": [
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "thunk",
+    "levelId": "Relic_S7_24_lvl5"
+   }
+  ],
+  "community": {
+   "source": "https://arcanerushed.app",
+   "plannerId": 1690,
+   "tier": 5,
+   "shopTier": 5,
+   "cost": null
+  },
   "sameNameAs": []
  },
  {
@@ -18075,7 +18271,10 @@
     "level": 5,
     "rarity": "EPIC",
     "text": "Kickstart: Give your strongest unit Barrier. (3 uses left!)",
-    "tier": 2
+    "tier": 2,
+    "rotations": [
+     "Relic_Seasonal_Jan"
+    ]
    },
    {
     "id": "Relic_S7_25_lvl6",
@@ -18093,9 +18292,24 @@
    }
   ],
   "image": "/img/Relic/S5/Relic_S7_25.webp",
-  "rotations": [],
-  "rotationDetail": [],
-  "community": null,
+  "rotations": [
+   "Relic_Seasonal_Jan"
+  ],
+  "rotationDetail": [
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "roni",
+    "levelId": "Relic_S7_25_lvl5"
+   }
+  ],
+  "community": {
+   "source": "https://arcanerushed.app",
+   "plannerId": 1692,
+   "tier": 2,
+   "shopTier": 2,
+   "cost": null
+  },
   "sameNameAs": []
  },
  {
@@ -18888,7 +19102,10 @@
     "level": 5,
     "rarity": "EPIC",
     "text": "After (1) turn get 2 Coins. (3 uses left!)",
-    "tier": 3
+    "tier": 3,
+    "rotations": [
+     "Relic_Seasonal_Jan"
+    ]
    },
    {
     "id": "Relic_S7_36_lvl6",
@@ -18906,9 +19123,24 @@
    }
   ],
   "image": "/img/Relic/S5/Relic_S7_36.webp",
-  "rotations": [],
-  "rotationDetail": [],
-  "community": null,
+  "rotations": [
+   "Relic_Seasonal_Jan"
+  ],
+  "rotationDetail": [
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "saya",
+    "levelId": "Relic_S7_36_lvl5"
+   }
+  ],
+  "community": {
+   "source": "https://arcanerushed.app",
+   "plannerId": 1698,
+   "tier": 3,
+   "shopTier": 3,
+   "cost": null
+  },
   "sameNameAs": []
  },
  {
@@ -18950,6 +19182,7 @@
     "tier": 4,
     "rotations": [
      "Relic_Seasonal_1",
+     "Relic_Seasonal_Jan",
      "Relic_Seasonal_July",
      "Relic_Seasonal_Oct"
     ]
@@ -18973,7 +19206,8 @@
   "rotations": [
    "Relic_Seasonal_1",
    "Relic_Seasonal_July",
-   "Relic_Seasonal_Oct"
+   "Relic_Seasonal_Oct",
+   "Relic_Seasonal_Jan"
   ],
   "rotationDetail": [
    {
@@ -18993,10 +19227,20 @@
     "month": "2026-10",
     "dealer": "saya",
     "levelId": "Relic_S7_37_lvl5"
+   },
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "saya",
+    "levelId": "Relic_S7_37_lvl5"
    }
   ],
   "community": {
    "source": "https://arcanerushed.app",
+   "plannerId": 1339,
+   "tier": 4,
+   "shopTier": 4,
+   "cost": null,
    "bookTier": 4,
    "tags": [
     "Generate"
@@ -20627,7 +20871,10 @@
     "level": 5,
     "rarity": "EPIC",
     "text": "Give 2 random allies Revive and +3/+3.",
-    "tier": 3
+    "tier": 3,
+    "rotations": [
+     "Relic_Seasonal_Jan"
+    ]
    },
    {
     "id": "Relic_S8_4_lvl6",
@@ -20645,10 +20892,23 @@
    }
   ],
   "image": "/img/Relic/S5/Relic_S8_4.webp",
-  "rotations": [],
-  "rotationDetail": [],
+  "rotations": [
+   "Relic_Seasonal_Jan"
+  ],
+  "rotationDetail": [
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "mortimer",
+    "levelId": "Relic_S8_4_lvl5"
+   }
+  ],
   "community": {
    "source": "https://arcanerushed.app",
+   "plannerId": 1405,
+   "tier": 3,
+   "shopTier": 3,
+   "cost": null,
    "bookTier": 3,
    "tags": [],
    "periods": [
@@ -20756,10 +21016,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1363,
-   "tier": 4,
-   "shopTier": 4,
-   "cost": null,
    "bookTier": 4,
    "tags": [
     "Combat"
@@ -20832,7 +21088,9 @@
   "rotations": [],
   "rotationDetail": [],
   "community": null,
-  "sameNameAs": []
+  "sameNameAs": [
+   "Relic_SK_16_6"
+  ]
  },
  {
   "id": "Relic_S8_7",
@@ -21972,10 +22230,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1421,
-   "tier": 3,
-   "shopTier": 3,
-   "cost": null,
    "bookTier": 3,
    "tags": [],
    "periods": [
@@ -22583,10 +22837,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1338,
-   "tier": 3,
-   "shopTier": 3,
-   "cost": null,
    "bookTier": 3,
    "tags": [],
    "periods": [
@@ -22866,6 +23116,7 @@
     "text": "Kickstart: When you have space, summon a plain copy of a unit in your hand.",
     "tier": 5,
     "rotations": [
+     "Relic_Seasonal_Jan",
      "Relic_Seasonal_June",
      "Relic_Seasonal_Nov"
     ]
@@ -22888,7 +23139,8 @@
   "image": "/img/Relic/S5/Relic_S8_32.webp",
   "rotations": [
    "Relic_Seasonal_June",
-   "Relic_Seasonal_Nov"
+   "Relic_Seasonal_Nov",
+   "Relic_Seasonal_Jan"
   ],
   "rotationDetail": [
    {
@@ -22902,10 +23154,20 @@
     "month": "2026-11",
     "dealer": "saya",
     "levelId": "Relic_S8_32_lvl5"
+   },
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "saya",
+    "levelId": "Relic_S8_32_lvl5"
    }
   ],
   "community": {
    "source": "https://arcanerushed.app",
+   "plannerId": 1382,
+   "tier": 5,
+   "shopTier": 5,
+   "cost": null,
    "bookTier": 5,
    "tags": [],
    "periods": [
@@ -23105,7 +23367,10 @@
     "level": 5,
     "rarity": "EPIC",
     "text": "When you buy a Gnome give it a random Module. (4 uses left!)",
-    "tier": 3
+    "tier": 3,
+    "rotations": [
+     "Relic_Seasonal_Jan"
+    ]
    },
    {
     "id": "Relic_S8_35_lvl6",
@@ -23123,9 +23388,24 @@
    }
   ],
   "image": "/img/Relic/S5/Relic_S8_35.webp",
-  "rotations": [],
-  "rotationDetail": [],
-  "community": null,
+  "rotations": [
+   "Relic_Seasonal_Jan"
+  ],
+  "rotationDetail": [
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "mimi",
+    "levelId": "Relic_S8_35_lvl5"
+   }
+  ],
+  "community": {
+   "source": "https://arcanerushed.app",
+   "plannerId": 1711,
+   "tier": 3,
+   "shopTier": 3,
+   "cost": null
+  },
   "sameNameAs": []
  },
  {
@@ -23981,10 +24261,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1491,
-   "tier": 4,
-   "shopTier": 4,
-   "cost": null,
    "bookTier": 4,
    "tags": [
     "Generate"
@@ -24114,7 +24390,9 @@
   "rotations": [],
   "rotationDetail": [],
   "community": null,
-  "sameNameAs": []
+  "sameNameAs": [
+   "Relic_SK_2_5"
+  ]
  },
  {
   "id": "Relic_S8_49",
@@ -24596,10 +24874,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1399,
-   "tier": 4,
-   "shopTier": 4,
-   "cost": null,
    "bookTier": 4,
    "tags": [
     "Generate"
@@ -24812,7 +25086,10 @@
     "level": 5,
     "rarity": "EPIC",
     "text": "When you upgrade the Shop, the first unit you buy is free and get 1 Coin spell.",
-    "tier": 2
+    "tier": 2,
+    "rotations": [
+     "Relic_Seasonal_Jan"
+    ]
    },
    {
     "id": "Relic_S9_1_lvl6",
@@ -24830,9 +25107,24 @@
    }
   ],
   "image": "/img/Relic/S5/Relic_S9_1.webp",
-  "rotations": [],
-  "rotationDetail": [],
-  "community": null,
+  "rotations": [
+   "Relic_Seasonal_Jan"
+  ],
+  "rotationDetail": [
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "mortimer",
+    "levelId": "Relic_S9_1_lvl5"
+   }
+  ],
+  "community": {
+   "source": "https://arcanerushed.app",
+   "plannerId": 1714,
+   "tier": 2,
+   "shopTier": 2,
+   "cost": null
+  },
   "sameNameAs": []
  },
  {
@@ -25428,10 +25720,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1345,
-   "tier": 2,
-   "shopTier": 2,
-   "cost": null,
    "bookTier": 2,
    "tags": [
     "Generate"
@@ -25672,10 +25960,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1414,
-   "tier": 3,
-   "shopTier": 3,
-   "cost": null,
    "bookTier": 3,
    "tags": [],
    "periods": [
@@ -25854,10 +26138,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1649,
-   "tier": 4,
-   "shopTier": 4,
-   "cost": null,
    "bookTier": 4,
    "tags": [],
    "periods": [
@@ -25964,7 +26244,10 @@
     "level": 5,
     "rarity": "EPIC",
     "text": "After (1) turn, discover a Tier 4-5 unit. (3 uses left!)",
-    "tier": 5
+    "tier": 5,
+    "rotations": [
+     "Relic_Seasonal_Jan"
+    ]
    },
    {
     "id": "Relic_S9_16_lvl6",
@@ -25982,9 +26265,24 @@
    }
   ],
   "image": "/img/Relic/S5/Relic_S9_16.webp",
-  "rotations": [],
-  "rotationDetail": [],
-  "community": null,
+  "rotations": [
+   "Relic_Seasonal_Jan"
+  ],
+  "rotationDetail": [
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "brimlet",
+    "levelId": "Relic_S9_16_lvl5"
+   }
+  ],
+  "community": {
+   "source": "https://arcanerushed.app",
+   "plannerId": 1696,
+   "tier": 5,
+   "shopTier": 5,
+   "cost": null
+  },
   "sameNameAs": []
  },
  {
@@ -26432,6 +26730,7 @@
     "text": "After (1) turn, increase the maximum Coin by 1. (3 uses left!)",
     "tier": 5,
     "rotations": [
+     "Relic_Seasonal_Jan",
      "Relic_Seasonal_May",
      "Relic_Seasonal_Sep"
     ]
@@ -26454,7 +26753,8 @@
   "image": "/img/Relic/S5/Relic_S9_23.webp",
   "rotations": [
    "Relic_Seasonal_May",
-   "Relic_Seasonal_Sep"
+   "Relic_Seasonal_Sep",
+   "Relic_Seasonal_Jan"
   ],
   "rotationDetail": [
    {
@@ -26468,10 +26768,20 @@
     "month": "2026-09",
     "dealer": "barmund",
     "levelId": "Relic_S9_23_lvl5"
+   },
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "barmund",
+    "levelId": "Relic_S9_23_lvl5"
    }
   ],
   "community": {
    "source": "https://arcanerushed.app",
+   "plannerId": 1412,
+   "tier": 5,
+   "shopTier": 5,
+   "cost": null,
    "bookTier": 5,
    "tags": [],
    "periods": [
@@ -26650,7 +26960,10 @@
     "level": 5,
     "rarity": "EPIC",
     "text": "When you play a unit, give units of same faction to it +2/+2 everywhere. (2 uses left!)",
-    "tier": 2
+    "tier": 2,
+    "rotations": [
+     "Relic_Seasonal_Jan"
+    ]
    },
    {
     "id": "Relic_S9_26_lvl6",
@@ -26668,9 +26981,24 @@
    }
   ],
   "image": "/img/Relic/S5/Relic_S9_26.webp",
-  "rotations": [],
-  "rotationDetail": [],
-  "community": null,
+  "rotations": [
+   "Relic_Seasonal_Jan"
+  ],
+  "rotationDetail": [
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "tuck",
+    "levelId": "Relic_S9_26_lvl5"
+   }
+  ],
+  "community": {
+   "source": "https://arcanerushed.app",
+   "plannerId": 1446,
+   "tier": 2,
+   "shopTier": 2,
+   "cost": null
+  },
   "sameNameAs": [
    "Relic_SK_9_5"
   ]
@@ -26753,10 +27081,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1342,
-   "tier": 3,
-   "shopTier": 3,
-   "cost": null,
    "bookTier": 3,
    "tags": [],
    "periods": [
@@ -27507,7 +27831,10 @@
     "level": 5,
     "rarity": "EPIC",
     "text": "When you sell a unit, give the next unit you play 2 random keywords.(3 uses left!)",
-    "tier": 4
+    "tier": 4,
+    "rotations": [
+     "Relic_Seasonal_Jan"
+    ]
    },
    {
     "id": "Relic_S9_38_lvl6",
@@ -27525,9 +27852,24 @@
    }
   ],
   "image": "/img/Relic/S5/Relic_S9_38.webp",
-  "rotations": [],
-  "rotationDetail": [],
-  "community": null,
+  "rotations": [
+   "Relic_Seasonal_Jan"
+  ],
+  "rotationDetail": [
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "mimi",
+    "levelId": "Relic_S9_38_lvl5"
+   }
+  ],
+  "community": {
+   "source": "https://arcanerushed.app",
+   "plannerId": 1712,
+   "tier": 4,
+   "shopTier": 4,
+   "cost": null
+  },
   "sameNameAs": []
  },
  {
@@ -27727,7 +28069,9 @@
   "rotations": [],
   "rotationDetail": [],
   "community": null,
-  "sameNameAs": []
+  "sameNameAs": [
+   "Relic_SK_12_4"
+  ]
  },
  {
   "id": "Relic_S9_42",
@@ -28570,6 +28914,7 @@
     "tier": 4,
     "rotations": [
      "Relic_Seasonal_1",
+     "Relic_Seasonal_Jan",
      "Relic_Seasonal_July",
      "Relic_Seasonal_Nov",
      "Relic_Seasonal_Sep"
@@ -28595,7 +28940,8 @@
    "Relic_Seasonal_1",
    "Relic_Seasonal_July",
    "Relic_Seasonal_Sep",
-   "Relic_Seasonal_Nov"
+   "Relic_Seasonal_Nov",
+   "Relic_Seasonal_Jan"
   ],
   "rotationDetail": [
    {
@@ -28621,10 +28967,20 @@
     "month": "2026-11",
     "dealer": "xochi",
     "levelId": "Relic_S9_53_lvl5"
+   },
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "xochi",
+    "levelId": "Relic_S9_53_lvl5"
    }
   ],
   "community": {
    "source": "https://arcanerushed.app",
+   "plannerId": 1452,
+   "tier": 4,
+   "shopTier": 4,
+   "cost": null,
    "bookTier": 4,
    "tags": [],
    "periods": [
@@ -29080,10 +29436,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1438,
-   "tier": 5,
-   "shopTier": 5,
-   "cost": null,
    "bookTier": 5,
    "tags": [],
    "periods": [
@@ -29138,10 +29490,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1489,
-   "tier": 2,
-   "shopTier": 2,
-   "cost": null,
    "bookTier": 2,
    "tags": [
     "Enhance"
@@ -29206,6 +29554,94 @@
   },
   "sameNameAs": [
    "Relic_S5_49"
+  ]
+ },
+ {
+  "id": "Relic_SK_2_5",
+  "name": "Petal Crest",
+  "race": "Elf",
+  "dealer": "roni",
+  "dealerName": "Roni",
+  "shopTier": 5,
+  "kind": "dealer-exclusive",
+  "idPrefix": null,
+  "levels": [
+   {
+    "id": "Relic_SK_2_5",
+    "level": null,
+    "rarity": "EPIC",
+    "text": "The first unit you buy each turn gains Ranged and +8/+4. If it already has Ranged, give it Barrier instead. (2 uses left!)",
+    "tier": 5,
+    "rotations": [
+     "Relic_Seasonal_Jan"
+    ]
+   }
+  ],
+  "image": "/img/Relic/S5/Relic_S8_48.webp",
+  "rotations": [
+   "Relic_Seasonal_Jan"
+  ],
+  "rotationDetail": [
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "roni",
+    "levelId": "Relic_SK_2_5"
+   }
+  ],
+  "community": {
+   "source": "https://arcanerushed.app",
+   "plannerId": 1693,
+   "tier": 5,
+   "shopTier": 5,
+   "cost": null
+  },
+  "sameNameAs": [
+   "Relic_S8_48"
+  ]
+ },
+ {
+  "id": "Relic_SK_2_6",
+  "name": "Verdant Oracle",
+  "race": "Elf",
+  "dealer": "roni",
+  "dealerName": "Roni",
+  "shopTier": 4,
+  "kind": "dealer-exclusive",
+  "idPrefix": null,
+  "levels": [
+   {
+    "id": "Relic_SK_2_6",
+    "level": null,
+    "rarity": "EPIC",
+    "text": "Give your units +3/+3. Give Barrier to a random ally.",
+    "tier": 4,
+    "rotations": [
+     "Relic_Seasonal_Jan"
+    ]
+   }
+  ],
+  "image": "/img/Relic/S5/Relic_52.webp",
+  "rotations": [
+   "Relic_Seasonal_Jan"
+  ],
+  "rotationDetail": [
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "roni",
+    "levelId": "Relic_SK_2_6"
+   }
+  ],
+  "community": {
+   "source": "https://arcanerushed.app",
+   "plannerId": 1694,
+   "tier": 4,
+   "shopTier": 4,
+   "cost": null
+  },
+  "sameNameAs": [
+   "Relic_52"
   ]
  },
  {
@@ -29275,10 +29711,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1365,
-   "tier": 2,
-   "shopTier": 2,
-   "cost": null,
    "bookTier": 2,
    "tags": [
     "Generate"
@@ -29315,13 +29747,15 @@
     "text": "After (3) turns Discover a Tier 5 Goblin (2 uses left).",
     "tier": 3,
     "rotations": [
+     "Relic_Seasonal_Jan",
      "Relic_Seasonal_June"
     ]
    }
   ],
   "image": "/img/Relic/S5/Relic_SK_4_2.webp",
   "rotations": [
-   "Relic_Seasonal_June"
+   "Relic_Seasonal_June",
+   "Relic_Seasonal_Jan"
   ],
   "rotationDetail": [
    {
@@ -29329,10 +29763,20 @@
     "month": "2026-06",
     "dealer": "fiddle",
     "levelId": "Relic_SK_4_2"
+   },
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "fiddle",
+    "levelId": "Relic_SK_4_2"
    }
   ],
   "community": {
    "source": "https://arcanerushed.app",
+   "plannerId": 1417,
+   "tier": 3,
+   "shopTier": 3,
+   "cost": null,
    "bookTier": 3,
    "tags": [
     "Generate"
@@ -29409,10 +29853,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1408,
-   "tier": 4,
-   "shopTier": 4,
-   "cost": null,
    "bookTier": 4,
    "tags": [
     "Combat"
@@ -29479,10 +29919,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1419,
-   "tier": 5,
-   "shopTier": 5,
-   "cost": null,
    "bookTier": 5,
    "tags": [
     "Combat"
@@ -29517,6 +29953,7 @@
     "text": "Kickstart: Give an ally Revive.",
     "tier": 4,
     "rotations": [
+     "Relic_Seasonal_Jan",
      "Relic_Seasonal_July",
      "Relic_Seasonal_Nov",
      "Relic_Seasonal_Sep"
@@ -29527,7 +29964,8 @@
   "rotations": [
    "Relic_Seasonal_July",
    "Relic_Seasonal_Sep",
-   "Relic_Seasonal_Nov"
+   "Relic_Seasonal_Nov",
+   "Relic_Seasonal_Jan"
   ],
   "rotationDetail": [
    {
@@ -29547,10 +29985,20 @@
     "month": "2026-11",
     "dealer": "fiddle",
     "levelId": "Relic_SK_4_5"
+   },
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "fiddle",
+    "levelId": "Relic_SK_4_5"
    }
   ],
   "community": {
    "source": "https://arcanerushed.app",
+   "plannerId": 1418,
+   "tier": 4,
+   "shopTier": 4,
+   "cost": null,
    "bookTier": 4,
    "tags": [],
    "periods": [
@@ -29614,10 +30062,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1366,
-   "tier": 3,
-   "shopTier": 3,
-   "cost": null,
    "bookTier": 3,
    "tags": [],
    "periods": [
@@ -29703,6 +30147,7 @@
     "tier": 2,
     "rotations": [
      "Relic_Seasonal_Aug",
+     "Relic_Seasonal_Jan",
      "Relic_Seasonal_Oct"
     ]
    }
@@ -29710,7 +30155,8 @@
   "image": "/img/Relic/S5/Relic_SK_4_1.webp",
   "rotations": [
    "Relic_Seasonal_Aug",
-   "Relic_Seasonal_Oct"
+   "Relic_Seasonal_Oct",
+   "Relic_Seasonal_Jan"
   ],
   "rotationDetail": [
    {
@@ -29724,9 +30170,21 @@
     "month": "2026-10",
     "dealer": "fiddle",
     "levelId": "Relic_SK_4_8"
+   },
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "fiddle",
+    "levelId": "Relic_SK_4_8"
    }
   ],
-  "community": null,
+  "community": {
+   "source": "https://arcanerushed.app",
+   "plannerId": 1365,
+   "tier": 2,
+   "shopTier": 2,
+   "cost": null
+  },
   "sameNameAs": [
    "Relic_SK_4_1"
   ]
@@ -29802,6 +30260,7 @@
     "text": "Start Turn: Get a random Golden unit with a Death ability. (1 use left!)",
     "tier": 5,
     "rotations": [
+     "Relic_Seasonal_Jan",
      "Relic_Seasonal_Nov",
      "Relic_Seasonal_Sep"
     ]
@@ -29810,7 +30269,8 @@
   "image": "/img/Relic/S5/Relic_SK_4_4.webp",
   "rotations": [
    "Relic_Seasonal_Sep",
-   "Relic_Seasonal_Nov"
+   "Relic_Seasonal_Nov",
+   "Relic_Seasonal_Jan"
   ],
   "rotationDetail": [
    {
@@ -29824,9 +30284,21 @@
     "month": "2026-11",
     "dealer": "fiddle",
     "levelId": "Relic_SK_4_10"
+   },
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "fiddle",
+    "levelId": "Relic_SK_4_10"
    }
   ],
-  "community": null,
+  "community": {
+   "source": "https://arcanerushed.app",
+   "plannerId": 1419,
+   "tier": 5,
+   "shopTier": 5,
+   "cost": null
+  },
   "sameNameAs": [
    "Relic_SK_4_4"
   ]
@@ -29921,6 +30393,50 @@
   ]
  },
  {
+  "id": "Relic_SK_5_3",
+  "name": "Infernal Codex",
+  "race": "Demon",
+  "dealer": "brimlet",
+  "dealerName": "Brimlet",
+  "shopTier": 3,
+  "kind": "dealer-exclusive",
+  "idPrefix": null,
+  "levels": [
+   {
+    "id": "Relic_SK_5_3",
+    "level": null,
+    "rarity": "EPIC",
+    "text": "When any card is added to your hand by an ability, give your units +3/+3. (2 uses left!)",
+    "tier": 3,
+    "rotations": [
+     "Relic_Seasonal_Jan"
+    ]
+   }
+  ],
+  "image": "/img/Relic/S5/Relic_S6_25.webp",
+  "rotations": [
+   "Relic_Seasonal_Jan"
+  ],
+  "rotationDetail": [
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "brimlet",
+    "levelId": "Relic_SK_5_3"
+   }
+  ],
+  "community": {
+   "source": "https://arcanerushed.app",
+   "plannerId": 1697,
+   "tier": 3,
+   "shopTier": 3,
+   "cost": null
+  },
+  "sameNameAs": [
+   "Relic_S6_25"
+  ]
+ },
+ {
   "id": "Relic_SK_7_1",
   "name": "Oni Spirit",
   "race": "Ninja",
@@ -29969,13 +30485,7 @@
     "levelId": "Relic_SK_7_1"
    }
   ],
-  "community": {
-   "source": "https://arcanerushed.app",
-   "plannerId": 1382,
-   "tier": 5,
-   "shopTier": 5,
-   "cost": null
-  },
+  "community": null,
   "sameNameAs": [
    "Relic_S8_32"
   ]
@@ -30081,6 +30591,50 @@
   ]
  },
  {
+  "id": "Relic_SK_7_4",
+  "name": "Scrolling Jutsu",
+  "race": "Ninja",
+  "dealer": "saya",
+  "dealerName": "Saya",
+  "shopTier": 2,
+  "kind": "dealer-exclusive",
+  "idPrefix": null,
+  "levels": [
+   {
+    "id": "Relic_SK_7_4",
+    "level": null,
+    "rarity": "EPIC",
+    "text": "After (1) turn, return a card to your hand and give it +3/+3. (2 uses left!)",
+    "tier": 2,
+    "rotations": [
+     "Relic_Seasonal_Jan"
+    ]
+   }
+  ],
+  "image": "/img/Relic/S5/Relic_S6_3.webp",
+  "rotations": [
+   "Relic_Seasonal_Jan"
+  ],
+  "rotationDetail": [
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "saya",
+    "levelId": "Relic_SK_7_4"
+   }
+  ],
+  "community": {
+   "source": "https://arcanerushed.app",
+   "plannerId": 1699,
+   "tier": 2,
+   "shopTier": 2,
+   "cost": null
+  },
+  "sameNameAs": [
+   "Relic_S6_3"
+  ]
+ },
+ {
   "id": "Relic_SK_8_1",
   "name": "Yeti Fur",
   "race": "Nord",
@@ -30129,13 +30683,7 @@
     "levelId": "Relic_SK_8_1"
    }
   ],
-  "community": {
-   "source": "https://arcanerushed.app",
-   "plannerId": 1383,
-   "tier": 2,
-   "shopTier": 2,
-   "cost": null
-  },
+  "community": null,
   "sameNameAs": [
    "Relic_S5_13"
   ]
@@ -30176,6 +30724,94 @@
   "community": null,
   "sameNameAs": [
    "Relic_S5_38"
+  ]
+ },
+ {
+  "id": "Relic_SK_8_3",
+  "name": "Ice Crown",
+  "race": "Nord",
+  "dealer": "gorm",
+  "dealerName": "Gorm",
+  "shopTier": 5,
+  "kind": "dealer-exclusive",
+  "idPrefix": null,
+  "levels": [
+   {
+    "id": "Relic_SK_8_3",
+    "level": null,
+    "rarity": "EPIC",
+    "text": "After your units survive damage (3) times, get 3 random Keyword Spells. (1 use left!)",
+    "tier": 5,
+    "rotations": [
+     "Relic_Seasonal_Jan"
+    ]
+   }
+  ],
+  "image": "/img/Relic/S5/Relic_S5_45.webp",
+  "rotations": [
+   "Relic_Seasonal_Jan"
+  ],
+  "rotationDetail": [
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "gorm",
+    "levelId": "Relic_SK_8_3"
+   }
+  ],
+  "community": {
+   "source": "https://arcanerushed.app",
+   "plannerId": 1701,
+   "tier": 5,
+   "shopTier": 5,
+   "cost": null
+  },
+  "sameNameAs": [
+   "Relic_S5_45"
+  ]
+ },
+ {
+  "id": "Relic_SK_8_4",
+  "name": "Chill Scalemail",
+  "race": "Nord",
+  "dealer": "gorm",
+  "dealerName": "Gorm",
+  "shopTier": 3,
+  "kind": "dealer-exclusive",
+  "idPrefix": null,
+  "levels": [
+   {
+    "id": "Relic_SK_8_4",
+    "level": null,
+    "rarity": "EPIC",
+    "text": "Kickstart: Give your front-left unit Berserk until next turn and +4/+4 permanently. (3 uses left!)",
+    "tier": 3,
+    "rotations": [
+     "Relic_Seasonal_Jan"
+    ]
+   }
+  ],
+  "image": "/img/Relic/S5/Relic_S5_28.webp",
+  "rotations": [
+   "Relic_Seasonal_Jan"
+  ],
+  "rotationDetail": [
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "gorm",
+    "levelId": "Relic_SK_8_4"
+   }
+  ],
+  "community": {
+   "source": "https://arcanerushed.app",
+   "plannerId": 1702,
+   "tier": 3,
+   "shopTier": 3,
+   "cost": null
+  },
+  "sameNameAs": [
+   "Relic_S5_28"
   ]
  },
  {
@@ -30227,13 +30863,7 @@
     "levelId": "Relic_SK_9_1"
    }
   ],
-  "community": {
-   "source": "https://arcanerushed.app",
-   "plannerId": 1341,
-   "tier": 2,
-   "shopTier": 2,
-   "cost": null
-  },
+  "community": null,
   "sameNameAs": [
    "Relic_S2_1"
   ]
@@ -30341,13 +30971,7 @@
     "levelId": "Relic_SK_9_3"
    }
   ],
-  "community": {
-   "source": "https://arcanerushed.app",
-   "plannerId": 1388,
-   "tier": 4,
-   "shopTier": 4,
-   "cost": null
-  },
+  "community": null,
   "sameNameAs": [
    "Relic_S9_29"
   ]
@@ -30591,6 +31215,50 @@
   "sameNameAs": []
  },
  {
+  "id": "Relic_SK_9_9",
+  "name": "Captain’s Log",
+  "race": "Pirate",
+  "dealer": "tuck",
+  "dealerName": "Tuck",
+  "shopTier": 3,
+  "kind": "dealer-exclusive",
+  "idPrefix": null,
+  "levels": [
+   {
+    "id": "Relic_SK_9_9",
+    "level": null,
+    "rarity": "EPIC",
+    "text": "When you open a Treasure or cast a Spell, double its effect. (5 uses left!)",
+    "tier": 3,
+    "rotations": [
+     "Relic_Seasonal_Jan"
+    ]
+   }
+  ],
+  "image": "/img/Relic/S5/Relic_S2_6.webp",
+  "rotations": [
+   "Relic_Seasonal_Jan"
+  ],
+  "rotationDetail": [
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "tuck",
+    "levelId": "Relic_SK_9_9"
+   }
+  ],
+  "community": {
+   "source": "https://arcanerushed.app",
+   "plannerId": 1705,
+   "tier": 3,
+   "shopTier": 3,
+   "cost": null
+  },
+  "sameNameAs": [
+   "Relic_S2_6"
+  ]
+ },
+ {
   "id": "Relic_SK_10_1",
   "name": "Mithril Mead",
   "race": "Dwarf",
@@ -30639,13 +31307,7 @@
     "levelId": "Relic_SK_10_1"
    }
   ],
-  "community": {
-   "source": "https://arcanerushed.app",
-   "plannerId": 1409,
-   "tier": 2,
-   "shopTier": 2,
-   "cost": null
-  },
+  "community": null,
   "sameNameAs": [
    "Relic_3"
   ]
@@ -30989,10 +31651,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1427,
-   "tier": 5,
-   "shopTier": 5,
-   "cost": null,
    "bookTier": 5,
    "tags": [
     "Generate"
@@ -31052,10 +31710,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1499,
-   "tier": 3,
-   "shopTier": 3,
-   "cost": null,
    "bookTier": 3,
    "tags": [
     "Enhance"
@@ -31066,6 +31720,92 @@
    "activeInBook": true,
    "bookDealer": "gulfang",
    "bookSource": "https://arcanerushbook.vercel.app"
+  },
+  "sameNameAs": []
+ },
+ {
+  "id": "Relic_SK_12_4",
+  "name": "Dragonknight's Pauldron",
+  "race": "Dragon",
+  "dealer": "gulfang",
+  "dealerName": "Gulfang",
+  "shopTier": 2,
+  "kind": "dealer-exclusive",
+  "idPrefix": null,
+  "levels": [
+   {
+    "id": "Relic_SK_12_4",
+    "level": null,
+    "rarity": "EPIC",
+    "text": "Start Turn: Get a plain copy of the unit that killed the most last combat. (2 uses left!)",
+    "tier": 2,
+    "rotations": [
+     "Relic_Seasonal_Jan"
+    ]
+   }
+  ],
+  "image": "/img/Relic/S5/Relic_S9_41.webp",
+  "rotations": [
+   "Relic_Seasonal_Jan"
+  ],
+  "rotationDetail": [
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "gulfang",
+    "levelId": "Relic_SK_12_4"
+   }
+  ],
+  "community": {
+   "source": "https://arcanerushed.app",
+   "plannerId": 1708,
+   "tier": 2,
+   "shopTier": 2,
+   "cost": null
+  },
+  "sameNameAs": [
+   "Relic_S9_41"
+  ]
+ },
+ {
+  "id": "Relic_SK_12_5",
+  "name": "Dragon-Crest Jersey",
+  "race": "Dragon",
+  "dealer": "gulfang",
+  "dealerName": "Gulfang",
+  "shopTier": 5,
+  "kind": "dealer-exclusive",
+  "idPrefix": null,
+  "levels": [
+   {
+    "id": "Relic_SK_12_5",
+    "level": null,
+    "rarity": "EPIC",
+    "text": "After your units attack (4) times, give a random ally Barrier. (2 left!)",
+    "tier": 5,
+    "rotations": [
+     "Relic_Seasonal_Jan"
+    ]
+   }
+  ],
+  "image": "/img/Relic/S5/Relic_SK_12_5.webp",
+  "rotations": [
+   "Relic_Seasonal_Jan"
+  ],
+  "rotationDetail": [
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "gulfang",
+    "levelId": "Relic_SK_12_5"
+   }
+  ],
+  "community": {
+   "source": "https://arcanerushed.app",
+   "plannerId": 1709,
+   "tier": 5,
+   "shopTier": 5,
+   "cost": null
   },
   "sameNameAs": []
  },
@@ -31086,6 +31826,7 @@
     "text": "Shop units gain +3/+3 this game.",
     "tier": 2,
     "rotations": [
+     "Relic_Seasonal_Jan",
      "Relic_Seasonal_July",
      "Relic_Seasonal_Sep"
     ]
@@ -31094,7 +31835,8 @@
   "image": "/img/Relic/S5/Relic_S9_50.webp",
   "rotations": [
    "Relic_Seasonal_July",
-   "Relic_Seasonal_Sep"
+   "Relic_Seasonal_Sep",
+   "Relic_Seasonal_Jan"
   ],
   "rotationDetail": [
    {
@@ -31108,9 +31850,21 @@
     "month": "2026-09",
     "dealer": "xochi",
     "levelId": "Relic_SK_14_1"
+   },
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "xochi",
+    "levelId": "Relic_SK_14_1"
    }
   ],
-  "community": null,
+  "community": {
+   "source": "https://arcanerushed.app",
+   "plannerId": 1450,
+   "tier": 2,
+   "shopTier": 2,
+   "cost": null
+  },
   "sameNameAs": [
    "Relic_S9_50"
   ]
@@ -31133,6 +31887,7 @@
     "tier": 5,
     "rotations": [
      "Relic_Seasonal_Aug",
+     "Relic_Seasonal_Jan",
      "Relic_Seasonal_Nov",
      "Relic_Seasonal_Sep"
     ]
@@ -31142,7 +31897,8 @@
   "rotations": [
    "Relic_Seasonal_Aug",
    "Relic_Seasonal_Sep",
-   "Relic_Seasonal_Nov"
+   "Relic_Seasonal_Nov",
+   "Relic_Seasonal_Jan"
   ],
   "rotationDetail": [
    {
@@ -31162,9 +31918,21 @@
     "month": "2026-11",
     "dealer": "xochi",
     "levelId": "Relic_SK_14_2"
+   },
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "xochi",
+    "levelId": "Relic_SK_14_2"
    }
   ],
-  "community": null,
+  "community": {
+   "source": "https://arcanerushed.app",
+   "plannerId": 1400,
+   "tier": 5,
+   "shopTier": 5,
+   "cost": null
+  },
   "sameNameAs": [
    "Relic_S9_56"
   ]
@@ -31202,13 +31970,7 @@
     "levelId": "Relic_SK_14_3"
    }
   ],
-  "community": {
-   "source": "https://arcanerushed.app",
-   "plannerId": 1651,
-   "tier": 5,
-   "shopTier": 5,
-   "cost": null
-  },
+  "community": null,
   "sameNameAs": []
  },
  {
@@ -31228,18 +31990,26 @@
     "text": "When you sacrifice or sell a unit, give other units +2/+2.",
     "tier": 3,
     "rotations": [
-     "Relic_Seasonal_Dec"
+     "Relic_Seasonal_Dec",
+     "Relic_Seasonal_Jan"
     ]
    }
   ],
   "image": "/img/Relic/S5/Relic_SK_14_4.webp",
   "rotations": [
-   "Relic_Seasonal_Dec"
+   "Relic_Seasonal_Dec",
+   "Relic_Seasonal_Jan"
   ],
   "rotationDetail": [
    {
     "rotation": "Relic_Seasonal_Dec",
     "month": "2026-12",
+    "dealer": "xochi",
+    "levelId": "Relic_SK_14_4"
+   },
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
     "dealer": "xochi",
     "levelId": "Relic_SK_14_4"
    }
@@ -31286,13 +32056,7 @@
     "levelId": "Relic_SK_14_5"
    }
   ],
-  "community": {
-   "source": "https://arcanerushed.app",
-   "plannerId": 1653,
-   "tier": 2,
-   "shopTier": 2,
-   "cost": null
-  },
+  "community": null,
   "sameNameAs": []
  },
  {
@@ -31472,10 +32236,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1431,
-   "tier": 5,
-   "shopTier": 5,
-   "cost": null,
    "bookTier": 5,
    "tags": [
     "Generate"
@@ -31571,13 +32331,7 @@
     "levelId": "Relic_SK_15_6"
    }
   ],
-  "community": {
-   "source": "https://arcanerushed.app",
-   "plannerId": 1654,
-   "tier": 4,
-   "shopTier": 4,
-   "cost": null
-  },
+  "community": null,
   "sameNameAs": []
  },
  {
@@ -31613,14 +32367,52 @@
     "levelId": "Relic_SK_15_7"
    }
   ],
+  "community": null,
+  "sameNameAs": []
+ },
+ {
+  "id": "Relic_SK_15_8",
+  "name": "Vortex Gear",
+  "race": "Gnome",
+  "dealer": "mimi",
+  "dealerName": "Mimi",
+  "shopTier": 2,
+  "kind": "dealer-exclusive",
+  "idPrefix": null,
+  "levels": [
+   {
+    "id": "Relic_SK_15_8",
+    "level": null,
+    "rarity": "EPIC",
+    "text": "After (1) turn, get a plain copy of a random unit in your Shop. (2 uses left!)",
+    "tier": 2,
+    "rotations": [
+     "Relic_Seasonal_Jan"
+    ]
+   }
+  ],
+  "image": "/img/Relic/S5/Relic_S5_2.webp",
+  "rotations": [
+   "Relic_Seasonal_Jan"
+  ],
+  "rotationDetail": [
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "mimi",
+    "levelId": "Relic_SK_15_8"
+   }
+  ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1655,
-   "tier": 3,
-   "shopTier": 3,
+   "plannerId": 1713,
+   "tier": 2,
+   "shopTier": 2,
    "cost": null
   },
-  "sameNameAs": []
+  "sameNameAs": [
+   "Relic_S5_2"
+  ]
  },
  {
   "id": "Relic_SK_16_1",
@@ -31749,10 +32541,6 @@
   ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1504,
-   "tier": 5,
-   "shopTier": 5,
-   "cost": null,
    "bookTier": 5,
    "tags": [
     "Generate"
@@ -31815,6 +32603,94 @@
   "sameNameAs": []
  },
  {
+  "id": "Relic_SK_16_5",
+  "name": "Jinxed Juju",
+  "race": "Undead",
+  "dealer": "mortimer",
+  "dealerName": "Mortimer",
+  "shopTier": 5,
+  "kind": "dealer-exclusive",
+  "idPrefix": null,
+  "levels": [
+   {
+    "id": "Relic_SK_16_5",
+    "level": null,
+    "rarity": "EPIC",
+    "text": "Give the first two units you summon in combat +12/+12 and Taunt.",
+    "tier": 5,
+    "rotations": [
+     "Relic_Seasonal_Jan"
+    ]
+   }
+  ],
+  "image": "/img/Relic/S5/Relic_72.webp",
+  "rotations": [
+   "Relic_Seasonal_Jan"
+  ],
+  "rotationDetail": [
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "mortimer",
+    "levelId": "Relic_SK_16_5"
+   }
+  ],
+  "community": {
+   "source": "https://arcanerushed.app",
+   "plannerId": 1715,
+   "tier": 5,
+   "shopTier": 5,
+   "cost": null
+  },
+  "sameNameAs": [
+   "Relic_72"
+  ]
+ },
+ {
+  "id": "Relic_SK_16_6",
+  "name": "Soul Gem",
+  "race": "Undead",
+  "dealer": "mortimer",
+  "dealerName": "Mortimer",
+  "shopTier": 4,
+  "kind": "dealer-exclusive",
+  "idPrefix": null,
+  "levels": [
+   {
+    "id": "Relic_SK_16_6",
+    "level": null,
+    "rarity": "EPIC",
+    "text": "Start Turn: Get a plain copy of the last ally that died last combat. (2 uses left!)",
+    "tier": 4,
+    "rotations": [
+     "Relic_Seasonal_Jan"
+    ]
+   }
+  ],
+  "image": "/img/Relic/S5/Relic_S8_6.webp",
+  "rotations": [
+   "Relic_Seasonal_Jan"
+  ],
+  "rotationDetail": [
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "mortimer",
+    "levelId": "Relic_SK_16_6"
+   }
+  ],
+  "community": {
+   "source": "https://arcanerushed.app",
+   "plannerId": 1716,
+   "tier": 4,
+   "shopTier": 4,
+   "cost": null
+  },
+  "sameNameAs": [
+   "Relic_S8_6"
+  ]
+ },
+ {
   "id": "Relic_SK_17_1",
   "name": "Phantom Quill",
   "race": "Arcanist",
@@ -31855,13 +32731,7 @@
     "levelId": "Relic_SK_17_1"
    }
   ],
-  "community": {
-   "source": "https://arcanerushed.app",
-   "plannerId": 1623,
-   "tier": 3,
-   "shopTier": 3,
-   "cost": null
-  },
+  "community": null,
   "sameNameAs": []
  },
  {
@@ -31905,13 +32775,7 @@
     "levelId": "Relic_SK_17_2"
    }
   ],
-  "community": {
-   "source": "https://arcanerushed.app",
-   "plannerId": 1624,
-   "tier": 2,
-   "shopTier": 2,
-   "cost": null
-  },
+  "community": null,
   "sameNameAs": []
  },
  {
@@ -31955,13 +32819,7 @@
     "levelId": "Relic_SK_17_3"
    }
   ],
-  "community": {
-   "source": "https://arcanerushed.app",
-   "plannerId": 1625,
-   "tier": 5,
-   "shopTier": 5,
-   "cost": null
-  },
+  "community": null,
   "sameNameAs": []
  },
  {
@@ -32005,11 +32863,173 @@
     "levelId": "Relic_SK_17_4"
    }
   ],
+  "community": null,
+  "sameNameAs": []
+ },
+ {
+  "id": "Relic_SK_17_5",
+  "name": "Iridescent Skates",
+  "race": "Arcanist",
+  "dealer": "elyra",
+  "dealerName": "Elyra",
+  "shopTier": 2,
+  "kind": "dealer-exclusive",
+  "idPrefix": null,
+  "levels": [
+   {
+    "id": "Relic_SK_17_5",
+    "level": null,
+    "rarity": "EPIC",
+    "text": "Get a Spell: Give an ally a random keyword.",
+    "tier": 2,
+    "rotations": [
+     "Relic_Seasonal_Jan"
+    ]
+   }
+  ],
+  "image": "/img/Relic/S5/Relic_SK_17_5.webp",
+  "rotations": [
+   "Relic_Seasonal_Jan"
+  ],
+  "rotationDetail": [
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "elyra",
+    "levelId": "Relic_SK_17_5"
+   }
+  ],
   "community": {
    "source": "https://arcanerushed.app",
-   "plannerId": 1626,
+   "plannerId": 1717,
+   "tier": 2,
+   "shopTier": 2,
+   "cost": null
+  },
+  "sameNameAs": []
+ },
+ {
+  "id": "Relic_SK_17_6",
+  "name": "Lucky Helmet",
+  "race": "Arcanist",
+  "dealer": "elyra",
+  "dealerName": "Elyra",
+  "shopTier": 3,
+  "kind": "dealer-exclusive",
+  "idPrefix": null,
+  "levels": [
+   {
+    "id": "Relic_SK_17_6",
+    "level": null,
+    "rarity": "EPIC",
+    "text": "The first Spell you cast each turn triggers twice. (3 uses left!)",
+    "tier": 3,
+    "rotations": [
+     "Relic_Seasonal_Jan"
+    ]
+   }
+  ],
+  "image": "/img/Relic/S5/Relic_SK_17_6.webp",
+  "rotations": [
+   "Relic_Seasonal_Jan"
+  ],
+  "rotationDetail": [
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "elyra",
+    "levelId": "Relic_SK_17_6"
+   }
+  ],
+  "community": {
+   "source": "https://arcanerushed.app",
+   "plannerId": 1718,
+   "tier": 3,
+   "shopTier": 3,
+   "cost": null
+  },
+  "sameNameAs": []
+ },
+ {
+  "id": "Relic_SK_17_7",
+  "name": "Number-One Hand",
+  "race": "Arcanist",
+  "dealer": "elyra",
+  "dealerName": "Elyra",
+  "shopTier": 4,
+  "kind": "dealer-exclusive",
+  "idPrefix": null,
+  "levels": [
+   {
+    "id": "Relic_SK_17_7",
+    "level": null,
+    "rarity": "EPIC",
+    "text": "End Turn: Give your allies a random keyword until next turn.",
+    "tier": 4,
+    "rotations": [
+     "Relic_Seasonal_Jan"
+    ]
+   }
+  ],
+  "image": "/img/Relic/S5/Relic_SK_17_7.webp",
+  "rotations": [
+   "Relic_Seasonal_Jan"
+  ],
+  "rotationDetail": [
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "elyra",
+    "levelId": "Relic_SK_17_7"
+   }
+  ],
+  "community": {
+   "source": "https://arcanerushed.app",
+   "plannerId": 1719,
    "tier": 4,
    "shopTier": 4,
+   "cost": null
+  },
+  "sameNameAs": []
+ },
+ {
+  "id": "Relic_SK_17_8",
+  "name": "Owl-Crest Jersey",
+  "race": "Arcanist",
+  "dealer": "elyra",
+  "dealerName": "Elyra",
+  "shopTier": 5,
+  "kind": "dealer-exclusive",
+  "idPrefix": null,
+  "levels": [
+   {
+    "id": "Relic_SK_17_8",
+    "level": null,
+    "rarity": "EPIC",
+    "text": "When you sell a unit for the first time each turn, replace a unit in the Shop with a plain copy of it.",
+    "tier": 5,
+    "rotations": [
+     "Relic_Seasonal_Jan"
+    ]
+   }
+  ],
+  "image": "/img/Relic/S5/Relic_SK_17_8.webp",
+  "rotations": [
+   "Relic_Seasonal_Jan"
+  ],
+  "rotationDetail": [
+   {
+    "rotation": "Relic_Seasonal_Jan",
+    "month": "2027-01",
+    "dealer": "elyra",
+    "levelId": "Relic_SK_17_8"
+   }
+  ],
+  "community": {
+   "source": "https://arcanerushed.app",
+   "plannerId": 1720,
+   "tier": 5,
+   "shopTier": 5,
    "cost": null
   },
   "sameNameAs": []

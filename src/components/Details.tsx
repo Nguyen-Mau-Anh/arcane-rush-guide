@@ -209,6 +209,7 @@ export function HeroDetail({ h, idx }: { h: Hero; idx: Indexes }) {
               <dt>Community tier</dt>
               <dd>
                 <span className={`tier-badge ctier-${h.community.tier}`}>{h.community.tier}</span>
+                {h.community.tierStale ? ' · voted before this season' : ''}
                 {h.community.recommended ? ' · recommended' : ''}
               </dd>
             </>

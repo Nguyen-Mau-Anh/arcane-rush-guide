@@ -36,6 +36,8 @@ export interface HeroCommunity {
   score?: number | null
   why?: string[]
   recommended?: boolean
+  /** the planner has no votes for the current season; this is the last known tier */
+  tierStale?: boolean
   pickNote?: string | null
 }
 

@@ -75,6 +75,14 @@ def main():
             comm[(clean(x["name"]).lower(), route)] = x
     picks = planner.get("heroPicks") or {}
 
+    # Hero grades are player votes and the planner can ship them all blank (seen on the first day of Season 10).
+    # Then keep the last grades we built, marked tierStale, instead of wiping them.
+    kept_tiers = {}
+    if comm and not any(x.get("htier") for x in comm.values()) and OUT.exists():
+        kept_tiers = {h["id"]: h["community"]["tier"] for h in json.loads(OUT.read_text(encoding="utf-8"))["heroes"]
+                      if (h.get("community") or {}).get("tier")}
+        print(f"planner has no hero grades: kept {len(kept_tiers)} earlier ones, marked tierStale")
+
     heroes, problems = [], []
     used_comm = set()
     for h in JK:
@@ -100,6 +108,9 @@ def main():
                 "recommended": bool(x.get("rec")),
                 "pickNote": picks.get(str(x["id"])),
             }
+            if h["id"] in kept_tiers:
+                community["tier"] = kept_tiers[h["id"]]
+                community["tierStale"] = True
             if PLACEHOLDER in text and x.get("text"):
                 # official text keeps a template slot; the community tool shows the resolved card name
                 community["resolvedText"] = clean(x["text"])

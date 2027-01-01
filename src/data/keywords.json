@@ -2299,40 +2299,40 @@
     "title": "Rare Spells",
     "rarity": "RARE",
     "spellIds": [
-     "Dealer_Spell_S4_3",
+     "Dealer_Spell_13",
+     "Dealer_Spell_14",
+     "Dealer_Spell_S4_7",
      "Dealer_Spell_S4_8",
-     "Dealer_Spell_S4_25",
-     "Dealer_Spell_S4_43"
+     "Dealer_Spell_S4_9",
+     "Dealer_Spell_S4_20",
+     "Dealer_Spell_S4_39"
     ]
    },
    {
     "title": "Epic Spells",
     "rarity": "EPIC",
     "spellIds": [
-     "Dealer_Spell_3",
-     "Dealer_Spell_11",
-     "Dealer_Spell_38",
-     "Dealer_Spell_S4_1",
-     "Dealer_Spell_S9_5"
+     "Dealer_Spell_7",
+     "Dealer_Spell_44",
+     "Dealer_Spell_45",
+     "Dealer_Spell_S4_21",
+     "Dealer_Spell_S4_53",
+     "Dealer_Spell_S4_59",
+     "Dealer_Spell_S6_17"
     ]
    },
    {
     "title": "Legendary Spells",
     "rarity": "LEGENDARY",
     "spellIds": [
-     "Dealer_Spell_34",
-     "Dealer_Spell_35",
-     "Dealer_Spell_36",
-     "Dealer_Spell_37",
-     "Dealer_Spell_S4_64",
-     "Dealer_Spell_S6_9",
-     "Dealer_Spell_S6_11",
-     "Dealer_Spell_S6_15",
-     "Dealer_Spell_S7_4"
+     "Dealer_Spell_4",
+     "Dealer_Spell_41",
+     "Dealer_Spell_S5_2",
+     "Dealer_Spell_S8_1"
     ]
    }
   ],
-  "spellRotationId": "Spell_Seasonal_Dec_w4"
+  "spellRotationId": "Spell_Seasonal_Jan_w1"
  },
  {
   "name": "Ambush",

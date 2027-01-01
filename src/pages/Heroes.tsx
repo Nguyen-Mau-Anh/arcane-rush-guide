@@ -100,7 +100,7 @@ export default function Heroes() {
     <>
       <div className="page-head">
         <h1>Heroes</h1>
-        <p>Every hero and their ability. Each faction dealer brings its own heroes; community tiers come from player votes on arcanerushed.app.</p>
+        <p>Every hero and their ability. Each faction dealer brings its own heroes; community tiers come from player votes on arcanerushed.app.{idx?.heroes.some(h => h.community?.tierStale) && ' There are no votes for the current season yet, so the tiers shown are from before it started.'}</p>
       </div>
       <div className="filters">
         <label className="field">

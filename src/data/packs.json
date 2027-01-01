@@ -329,7 +329,7 @@
   "name": "Jingle Bell Brawl",
   "route": "jingle-bell-brawl",
   "icon": "/img/gacha/JingleBellBrawl.webp",
-  "active": true,
+  "active": false,
   "cardIds": [
    "SK_14_20_7",
    "SK_14_18_8",
@@ -374,5 +374,40 @@
   ],
   "note": "Featured Units have a 50% chance to appear when you pull from this pack (official wiki).",
   "sourceUrl": "https://wiki.arcanerush.geargames.com/gacha-pack/jingle-bell-brawl"
+ },
+ {
+  "name": "Power Play",
+  "route": "power-play",
+  "icon": "/img/gacha/PowerPlay.webp",
+  "active": true,
+  "cardIds": [
+   "SK_12_14_8",
+   "SK_12_10_9",
+   "SK_12_19_9",
+   "SK_17_12_7",
+   "SK_17_13_7",
+   "SK_17_8_7",
+   "SK_12_14_7",
+   "SK_12_10_8",
+   "SK_12_19_8",
+   "SK_12_12_7",
+   "SK_12_13_7",
+   "SK_12_8_8",
+   "SK_12_4_7",
+   "SK_17_19_6",
+   "SK_17_15_7",
+   "SK_17_12_6",
+   "SK_17_18_6",
+   "SK_17_13_6",
+   "SK_17_8_6",
+   "SK_17_9_6"
+  ],
+  "cardCount": 20,
+  "dealers": [
+   "gulfang",
+   "elyra"
+  ],
+  "note": "Featured Units have a 50% chance to appear when you pull from this pack (official wiki).",
+  "sourceUrl": "https://wiki.arcanerush.geargames.com/gacha-pack/power-play"
  }
 ]

@@ -129,9 +129,9 @@
    "attackGold": 50,
    "hpGold": 50
   },
-  "text": "Ritual(2): Absorb the units in the Shop, keep half of their stats and Refresh it. Attack: Give an enemy Blood Bond, then deal half my DMG to it.",
+  "text": "Ritual(2): Absorb the units in the Shop, keep half of their stats and Refresh it. Attack: Give an enemy Blood Bond, then deal quarter my DMG to it.",
   "textSource": "card-art transcription",
-  "goldenText": "Ritual(2): Absorb the units in the Shop, keep half of their stats and Refresh it. Attack: Give two enemies Blood Bond, then deal my DMG to it."
+  "goldenText": "Ritual(2): Absorb the units in the Shop, keep half of their stats and Refresh it. Attack: Give two enemies Blood Bond, then deal quarter my DMG to them."
  },
  {
   "id": "GD_4_1",

@@ -851,11 +851,11 @@
   },
   "unit:GD_3_1": {
    "name": "Xolotl Guardian",
-   "text": "Ritual(2): Absorb the units in the Shop, keep half of their stats and Refresh it. Attack: Give an enemy Blood Bond, then deal half my DMG to it."
+   "text": "Ritual(2): Absorb the units in the Shop, keep half of their stats and Refresh it. Attack: Give an enemy Blood Bond, then deal quarter my DMG to it."
   },
   "unit:GD_3_1_Gold": {
    "name": "Xolotl Guardian",
-   "text": "Ritual(2): Absorb the units in the Shop, keep half of their stats and Refresh it. Attack: Give two enemies Blood Bond, then deal my DMG to it."
+   "text": "Ritual(2): Absorb the units in the Shop, keep half of their stats and Refresh it. Attack: Give two enemies Blood Bond, then deal quarter my DMG to them."
   },
   "unit:GD_4_1": {
    "name": "Tezcatlipoca Guardian",
@@ -2129,6 +2129,90 @@
    "name": "Augment Spell",
    "text": "Augment a Gnome.",
    "note": "Card art wording; the data text 'Discover a Module to attach to a Gnome.' is the official Augment keyword definition."
+  },
+  "spell:Dealer_Spell_40": {
+   "name": "Champion's Cup",
+   "text": "Give each ally a different random keyword. Then the strongest ally Absorbs all other allies."
+  },
+  "spell:Dealer_Spell_41": {
+   "name": "Final Save",
+   "text": "Give an ally \"Death: Give Barrier to all other allies.\""
+  },
+  "spell:Dealer_Spell_42": {
+   "name": "Hat-Trick",
+   "text": "Get a Triple Reward for each Golden ally on the board."
+  },
+  "spell:Dealer_Spell_43": {
+   "name": "Horn Blast",
+   "text": "Give Ranged to a unit."
+  },
+  "spell:Dealer_Spell_44": {
+   "name": "Fresh Twig",
+   "text": "Return an ally to your hand. Give it +5/+5 for each keyword it has."
+  },
+  "spell:Dealer_Spell_45": {
+   "name": "Puck Stack",
+   "text": "Give an ally a random keyword."
+  },
+  "spell:SK_17_12_6_FS": {
+   "name": "Captain Beatrix's Focus Spell",
+   "text": "Give an Arcanist Revive until next turn."
+  },
+  "unit:SK_17_12_6_FS": {
+   "name": "Captain Beatrix's Focus Spell",
+   "text": "Give an Arcanist Revive until next turn."
+  },
+  "unit:SK_17_12_6_FS_Gold": {
+   "name": "Captain Beatrix's Focus Spell",
+   "text": "Give an Arcanist Revive until next turn."
+  },
+  "spell:SK_17_12_7_FS": {
+   "name": "Winger Beatrix's Focus Spell",
+   "text": "Give an Arcanist Flying until next turn."
+  },
+  "unit:SK_17_12_7_FS": {
+   "name": "Winger Beatrix's Focus Spell",
+   "text": "Give an Arcanist Flying until next turn."
+  },
+  "unit:SK_17_12_7_FS_Gold": {
+   "name": "Winger Beatrix's Focus Spell",
+   "text": "Give an Arcanist Flying until next turn."
+  },
+  "spell:SK_17_13_6_FS": {
+   "name": "Goal-Horn Spire's Focus Spell",
+   "text": "Give a unit Piercing until next turn."
+  },
+  "unit:SK_17_13_6_FS": {
+   "name": "Goal-Horn Spire's Focus Spell",
+   "text": "Give a unit Piercing until next turn."
+  },
+  "unit:SK_17_13_6_FS_Gold": {
+   "name": "Goal-Horn Spire's Focus Spell",
+   "text": "Give a unit Piercing until next turn."
+  },
+  "spell:SK_17_13_7_FS": {
+   "name": "Arena Spire's Focus Spell",
+   "text": "Give a unit Piercing until next turn."
+  },
+  "unit:SK_17_13_7_FS": {
+   "name": "Arena Spire's Focus Spell",
+   "text": "Give a unit Piercing until next turn."
+  },
+  "unit:SK_17_13_7_FS_Gold": {
+   "name": "Arena Spire's Focus Spell",
+   "text": "Give a unit Piercing until next turn."
+  },
+  "spell:SK_17_15_7_FS": {
+   "name": "Hype-Man Talos's Focus Spell",
+   "text": "Give 2 Arcanist allies a random keyword until next turn."
+  },
+  "unit:SK_17_15_7_FS": {
+   "name": "Hype-Man Talos's Focus Spell",
+   "text": "Give 2 Arcanist allies a random keyword until next turn."
+  },
+  "unit:SK_17_15_7_FS_Gold": {
+   "name": "Hype-Man Talos's Focus Spell",
+   "text": "Give 2 Arcanist allies 2 random keywords until next turn."
   }
  },
  "overrides": [

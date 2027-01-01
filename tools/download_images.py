@@ -9,6 +9,7 @@ import concurrent.futures as cf
 import glob
 import io
 import json
+import multiprocessing as mp
 import os
 import re
 import sys
@@ -150,7 +151,9 @@ def run(item):
 items = list(jobs.items())
 print(f"{len(items)} image jobs", flush=True)
 manifest, missing, errors = {}, [], []
-with cf.ThreadPoolExecutor(max_workers=10) as ex:
+# processes, not threads: decoding and encoding is the slow part, and threads would share one Python lock.
+# fork, because this file has no __main__ guard for spawned workers to import safely.
+with cf.ProcessPoolExecutor(max_workers=min(10, os.cpu_count() or 1), mp_context=mp.get_context("fork")) as ex:
     for n, (key, rel, how) in enumerate(ex.map(run, items), 1):
         if rel:
             manifest[key] = rel

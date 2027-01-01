@@ -7,7 +7,7 @@
    "abilityText is the official wording; community.resolvedText fills {specific_card_name} templates as shown by the community tool.",
    "season = the season prefix in the hero id (Commander_S<season>_<n>), i.e. the release batch, not a rotation window."
   ],
-  "total": 546,
+  "total": 547,
   "byDealer": {
    "thunk": 38,
    "roni": 39,
@@ -21,14 +21,14 @@
    "gulfang": 39,
    "mortimer": 38,
    "fiddle": 31,
-   "elyra": 31,
+   "elyra": 32,
    "_unassigned": 49
   },
   "byRarity": {
    "COMMON": 114,
    "RARE": 200,
    "EPIC": 153,
-   "LEGENDARY": 79
+   "LEGENDARY": 80
   },
   "byDealerRarity": {
    "thunk": {
@@ -107,20 +107,20 @@
     "COMMON": 5,
     "RARE": 10,
     "EPIC": 10,
-    "LEGENDARY": 6
+    "LEGENDARY": 7
    },
    "_unassigned": {
     "COMMON": 49
    }
   },
   "byAbilityType": {
-   "Passive": 406,
+   "Passive": 407,
    "Active": 140
   },
   "byIdGroup": {
    "base": 145,
    "season": 361,
-   "dealer": 40
+   "dealer": 41
   },
   "bySeason": {
    "4": 60,
@@ -131,7 +131,7 @@
    "9": 60,
    "10": 1
   },
-  "withCommunity": 497,
+  "withCommunity": 498,
   "withPickNote": 0,
   "imageCheck": "manifest",
   "imagesMissing": [],
@@ -165,7 +165,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -194,7 +195,8 @@
      "Free refresh (cond.)"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -224,7 +226,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -253,7 +256,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -282,7 +286,8 @@
      "Coins"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -309,7 +314,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -338,7 +344,8 @@
      "Golden"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -367,7 +374,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -397,7 +405,8 @@
      "High threshold"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -427,7 +436,8 @@
      "Scales up"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -457,7 +467,8 @@
      "Scales up"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -487,7 +498,8 @@
      "Faction-fit"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -514,7 +526,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -544,7 +557,8 @@
      "High threshold"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -571,7 +585,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -600,7 +615,8 @@
      "Tutor value"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -630,7 +646,8 @@
      "Loss-gated"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -657,7 +674,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -687,7 +705,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -716,7 +735,8 @@
      "Discover"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -745,7 +765,8 @@
      "Tutor value"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -772,7 +793,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -802,7 +824,8 @@
      "Faction-fit"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -832,7 +855,8 @@
      "Faction-fit"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -861,7 +885,8 @@
      "Coin burst"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -888,7 +913,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -918,7 +944,8 @@
      "Faction-fit"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -972,7 +999,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -999,7 +1027,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -1026,7 +1055,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -1056,7 +1086,8 @@
      "Golden"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -1083,7 +1114,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -1110,7 +1142,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -1137,7 +1170,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -1166,7 +1200,8 @@
      "Board buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -1196,7 +1231,8 @@
      "Kickstart burst"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -1223,7 +1259,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -1252,7 +1289,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -1281,7 +1319,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -1310,7 +1349,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -1339,7 +1379,8 @@
      "Board buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -1369,7 +1410,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -1399,7 +1441,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -1428,7 +1471,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -1457,7 +1501,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -1484,7 +1529,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -1514,7 +1560,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -1543,7 +1590,8 @@
      "Free refresh / turn"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -1573,7 +1621,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -1600,7 +1649,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -1630,7 +1680,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -1659,7 +1710,8 @@
      "Coin burst"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -1689,7 +1741,8 @@
      "Copies"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -1719,7 +1772,8 @@
      "Copies"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -1748,7 +1802,8 @@
      "Board buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -1777,7 +1832,8 @@
      "Tutor value"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -1804,7 +1860,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -1834,7 +1891,8 @@
      "Cheaper upgrades"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -1864,7 +1922,8 @@
      "Expensive"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -1894,7 +1953,8 @@
      "Golden"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -1921,7 +1981,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -1950,7 +2011,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -1981,7 +2043,8 @@
      "Expensive"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -2010,7 +2073,8 @@
      "Coins"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -2037,7 +2101,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -2064,7 +2129,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -2093,7 +2159,8 @@
      "Discover"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -2122,7 +2189,8 @@
      "Golden"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -2149,7 +2217,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -2179,7 +2248,8 @@
      "Faction-fit"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -2206,7 +2276,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -2233,7 +2304,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -2262,7 +2334,8 @@
      "Cheaper units"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -2292,7 +2365,8 @@
      "Scales up"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -2322,7 +2396,8 @@
      "Faction-fit"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -2352,7 +2427,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -2382,7 +2458,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -2409,7 +2486,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -2438,7 +2516,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -2467,7 +2546,8 @@
      "Cheaper upgrades"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -2496,7 +2576,8 @@
      "Free refresh / turn"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -2526,7 +2607,8 @@
      "High threshold"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -2555,7 +2637,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -2584,7 +2667,8 @@
      "Cheaper upgrades"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -2613,7 +2697,8 @@
      "Board buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -2640,7 +2725,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -2669,7 +2755,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -2698,7 +2785,8 @@
      "Board buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -2725,7 +2813,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -2754,7 +2843,8 @@
      "Tutor value"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -2781,7 +2871,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -2808,7 +2899,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -2837,7 +2929,8 @@
      "Summon payoff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -2867,7 +2960,8 @@
      "Board buff"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -2896,7 +2990,8 @@
      "Tutor value"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -2927,7 +3022,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -2957,7 +3053,8 @@
      "Faction-fit"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -2984,7 +3081,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -3014,7 +3112,8 @@
      "Coins"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -3043,7 +3142,8 @@
      "Cheaper units"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -3070,7 +3170,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -3099,7 +3200,8 @@
      "Once/game"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -3126,7 +3228,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -3153,7 +3256,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -3180,7 +3284,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -3210,7 +3315,8 @@
      "Scales up"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -3237,7 +3343,8 @@
     "score": -1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -3266,7 +3373,8 @@
      "Board buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -3295,7 +3403,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -3322,7 +3431,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -3351,7 +3461,8 @@
      "Multi free refresh"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -3380,7 +3491,8 @@
      "Board buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -3410,7 +3522,8 @@
      "High threshold"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -3439,7 +3552,8 @@
      "Discover"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -3468,7 +3582,8 @@
      "Copies"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -3498,6 +3613,7 @@
     ],
     "recommended": false,
     "pickNote": null,
+    "tierStale": true,
     "resolvedText": "After (3) turns, get a plain copy of your equipped Testy Noble."
    }
   },
@@ -3527,7 +3643,8 @@
      "Discover"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -3556,7 +3673,8 @@
      "Coins"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -3586,7 +3704,8 @@
      "Keyword grant"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -3615,7 +3734,8 @@
      "Copies"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -3644,7 +3764,8 @@
      "Board buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -3673,7 +3794,8 @@
      "Tutor value"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -3702,7 +3824,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -3729,7 +3852,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -3758,7 +3882,8 @@
      "Tutor value"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -3788,7 +3913,8 @@
      "Once/game"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -3817,7 +3943,8 @@
      "Coins"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -3846,7 +3973,8 @@
      "Discount buy"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -3873,7 +4001,8 @@
     "score": -1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -3903,7 +4032,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -3932,7 +4062,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -3961,7 +4092,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -3990,7 +4122,8 @@
      "Keyword grant"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -4019,7 +4152,8 @@
      "Board buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -4049,7 +4183,8 @@
      "Faction-fit"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -4079,7 +4214,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -4108,7 +4244,8 @@
      "Golden"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -4138,7 +4275,8 @@
      "Scales up"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -4168,7 +4306,8 @@
      "Loss-gated"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -4198,7 +4337,8 @@
      "Scales up"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -4227,7 +4367,8 @@
      "Golden"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -4257,6 +4398,7 @@
     ],
     "recommended": false,
     "pickNote": null,
+    "tierStale": true,
     "resolvedText": "After (4) turns, get a plain copy of your equipped Adventurous Couple."
    }
   },
@@ -4287,7 +4429,8 @@
      "Discount buy"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -4314,7 +4457,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -4344,7 +4488,8 @@
      "Board buff"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -4374,7 +4519,8 @@
      "Once/game"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -4401,7 +4547,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -4430,7 +4577,8 @@
      "Kickstart burst"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -4459,7 +4607,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -4471,7 +4620,7 @@
    "race": "Nord",
    "abilityType": "Passive",
    "abilityName": "Grinder's Keeper",
-   "abilityText": "After (7) refreshes, get a random unit of your Shop Tier.",
+   "abilityText": "After (7) refreshes, get a random unit of your Shop Tier. (2 left!)",
    "hasCardPlaceholder": false,
    "goldCost": 0,
    "abilityIcon": "Ability_1",
@@ -4489,7 +4638,8 @@
      "High threshold"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -4518,7 +4668,8 @@
      "Coins"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -4548,7 +4699,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -4579,7 +4731,8 @@
      "Faction-fit"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -4609,7 +4762,8 @@
      "Keyword grant"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -4666,7 +4820,8 @@
      "Copies"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -4695,7 +4850,8 @@
      "Once/game"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -4724,7 +4880,8 @@
      "Copies"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -4754,7 +4911,8 @@
      "Faction-fit"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -4783,7 +4941,8 @@
      "Board buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -4810,7 +4969,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -4840,7 +5000,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -4869,7 +5030,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -4898,7 +5060,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -4928,7 +5091,8 @@
      "Faction-fit"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -4955,7 +5119,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -4986,7 +5151,8 @@
      "Board buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -5016,7 +5182,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -5043,7 +5210,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -5073,7 +5241,8 @@
      "Board buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -5102,7 +5271,8 @@
      "Coins"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -5131,7 +5301,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -5160,7 +5331,8 @@
      "Coins"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -5190,7 +5362,8 @@
      "Summon payoff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -5219,7 +5392,8 @@
      "Keyword grant"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -5248,7 +5422,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -5277,7 +5452,8 @@
      "Keyword grant"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -5306,7 +5482,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -5336,7 +5513,8 @@
      "Golden"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -5366,7 +5544,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -5395,7 +5574,8 @@
      "Keyword grant"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -5425,7 +5605,8 @@
      "Faction-fit"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -5454,7 +5635,8 @@
      "Keyword grant"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -5485,7 +5667,8 @@
      "Summon payoff"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -5516,7 +5699,8 @@
      "Faction-fit"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -5546,7 +5730,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -5573,7 +5758,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -5603,7 +5789,8 @@
      "Once/game"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -5631,6 +5818,7 @@
     "why": [],
     "recommended": false,
     "pickNote": null,
+    "tierStale": true,
     "resolvedText": "When you upgrade the Shop, get a Fortunate Son."
    }
   },
@@ -5658,7 +5846,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -5687,7 +5876,8 @@
      "Tutor value"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -5716,7 +5906,8 @@
      "Coins"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -5743,7 +5934,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -5774,7 +5966,8 @@
      "Summon payoff"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -5804,7 +5997,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -5833,7 +6027,8 @@
      "Keyword grant"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -5862,7 +6057,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -5892,7 +6088,8 @@
      "Copies"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -5921,7 +6118,8 @@
      "Discover"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -5950,7 +6148,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -5979,7 +6178,8 @@
      "Board buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -6010,7 +6210,8 @@
      "Faction-fit"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -6040,7 +6241,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -6069,7 +6271,8 @@
      "Board buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -6098,7 +6301,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -6127,7 +6331,8 @@
      "Keyword grant"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -6156,7 +6361,8 @@
      "Cheaper units"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -6185,7 +6391,8 @@
      "Multi free refresh"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -6214,7 +6421,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -6244,7 +6452,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -6273,7 +6482,8 @@
      "Free refresh (cond.)"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -6303,7 +6513,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -6332,7 +6543,8 @@
      "Coins"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -6363,7 +6575,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -6394,7 +6607,8 @@
      "Summon payoff"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -6423,7 +6637,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -6454,7 +6669,8 @@
      "Faction-fit"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -6481,7 +6697,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -6508,7 +6725,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -6537,7 +6755,8 @@
      "Coins"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -6566,7 +6785,8 @@
      "Summon payoff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -6596,7 +6816,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -6623,7 +6844,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -6653,7 +6875,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -6684,7 +6907,8 @@
      "Faction-fit"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -6713,7 +6937,8 @@
      "Coins"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -6743,7 +6968,8 @@
      "Copies"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -6773,7 +6999,8 @@
      "Loss-gated"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -6803,7 +7030,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -6830,7 +7058,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -6857,7 +7086,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -6884,7 +7114,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -6911,7 +7142,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -6938,7 +7170,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -6968,7 +7201,8 @@
      "Faction mix"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -6997,7 +7231,8 @@
      "Summon payoff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -7026,7 +7261,8 @@
      "Discover"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -7055,7 +7291,8 @@
      "Coins"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -7084,7 +7321,8 @@
      "Kickstart burst"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -7113,7 +7351,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -7142,7 +7381,8 @@
      "Free refresh / turn"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -7171,7 +7411,8 @@
      "Coins"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -7200,7 +7441,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -7230,7 +7472,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -7259,7 +7502,8 @@
      "Board buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -7290,7 +7534,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -7320,7 +7565,8 @@
      "Coins"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -7349,7 +7595,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -7376,7 +7623,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -7406,7 +7654,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -7436,7 +7685,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -7466,7 +7716,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -7494,6 +7745,7 @@
     "why": [],
     "recommended": false,
     "pickNote": null,
+    "tierStale": true,
     "resolvedText": "Choose a unit to give it \"Death: Summon a 1/1 Joke\"until next turn."
    }
   },
@@ -7525,7 +7777,8 @@
      "Loss-gated"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -7554,7 +7807,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -7584,7 +7838,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -7614,7 +7869,8 @@
      "Loss-gated"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -7644,6 +7900,7 @@
     ],
     "recommended": false,
     "pickNote": null,
+    "tierStale": true,
     "resolvedText": "Start with a plain copy of your equipped Trader."
    }
   },
@@ -7675,7 +7932,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -7705,7 +7963,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -7735,7 +7994,8 @@
      "Cheaper upgrades"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -7762,7 +8022,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -7792,7 +8053,8 @@
      "Faction-fit"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -7819,7 +8081,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -7850,7 +8113,8 @@
      "Copies"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -7879,7 +8143,8 @@
      "Tutor value"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -7909,7 +8174,8 @@
      "Faction-fit"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -7939,7 +8205,8 @@
      "Copies"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -7968,7 +8235,8 @@
      "Free refresh / turn"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -7997,7 +8265,8 @@
      "Board buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -8027,7 +8296,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -8054,7 +8324,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -8081,7 +8352,8 @@
     "score": -1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -8108,7 +8380,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -8137,7 +8410,8 @@
      "Tutor value"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -8168,7 +8442,8 @@
      "High Avenge"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -8195,7 +8470,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -8224,7 +8500,8 @@
      "Cheaper upgrades"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -8278,7 +8555,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -8307,7 +8585,8 @@
      "Free refresh (cond.)"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -8338,7 +8617,8 @@
      "Faction-fit"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -8367,7 +8647,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -8397,7 +8678,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -8426,7 +8708,8 @@
      "Cheaper units"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -8457,7 +8740,8 @@
      "Faction-fit"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -8487,6 +8771,7 @@
     ],
     "recommended": false,
     "pickNote": null,
+    "tierStale": true,
     "resolvedText": "When you lose a combat, get a plain copy of your equipped Dogsitter. (2 left this game!)"
    }
   },
@@ -8517,7 +8802,8 @@
      "Board buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -8547,7 +8833,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -8576,7 +8863,8 @@
      "Shop-tier skip"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -8606,7 +8894,8 @@
      "Discover"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -8633,7 +8922,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -8663,7 +8953,8 @@
      "Keyword grant"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -8692,7 +8983,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -8719,7 +9011,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -8748,7 +9041,8 @@
      "Tutor value"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -8778,7 +9072,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -8809,7 +9104,8 @@
      "Faction-fit"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -8840,7 +9136,8 @@
      "Once/game"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -8869,7 +9166,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -8898,7 +9196,8 @@
      "Keyword grant"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -8925,7 +9224,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -8952,7 +9252,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -8982,7 +9283,8 @@
      "Once/game"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -9011,7 +9313,8 @@
      "Tutor value"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -9038,7 +9341,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -9067,7 +9371,8 @@
      "Board buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -9094,7 +9399,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -9124,7 +9430,8 @@
      "Loss-gated"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -9151,7 +9458,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -9180,7 +9488,8 @@
      "Coins"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -9207,7 +9516,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -9237,7 +9547,8 @@
      "Transform"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -9266,7 +9577,8 @@
      "Coins"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -9297,6 +9609,7 @@
     ],
     "recommended": false,
     "pickNote": null,
+    "tierStale": true,
     "resolvedText": "Avenge(4): Summon a 1/1 Shakka and give it DMG of different allies that died this combat. (2 left!)"
    }
   },
@@ -9327,7 +9640,8 @@
      "Faction-fit"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -9354,7 +9668,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -9383,7 +9698,8 @@
      "Coins"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -9410,7 +9726,8 @@
     "score": -1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -9440,7 +9757,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -9469,7 +9787,8 @@
      "Coins"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -9498,7 +9817,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -9527,7 +9847,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -9554,7 +9875,8 @@
     "score": 2,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -9583,7 +9905,8 @@
      "Keyword grant"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -9612,7 +9935,8 @@
      "Coins"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -9641,7 +9965,8 @@
      "Discount buy"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -9670,7 +9995,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -9699,7 +10025,8 @@
      "Cheaper upgrades"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -9728,7 +10055,8 @@
      "Discount buy"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -9757,7 +10085,8 @@
      "Permanent board buff"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -9786,7 +10115,8 @@
      "High threshold"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -9815,7 +10145,8 @@
      "Tutor value"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -9844,7 +10175,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -9873,7 +10205,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -9900,7 +10233,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -9927,7 +10261,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -9954,7 +10289,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -9984,7 +10320,8 @@
      "Copies"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -10011,7 +10348,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -10040,7 +10378,8 @@
      "Golden"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -10069,7 +10408,8 @@
      "Coins"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -10096,7 +10436,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -10123,7 +10464,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -10150,7 +10492,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -10181,7 +10524,8 @@
      "Scales up"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -10210,7 +10554,8 @@
      "Board buff"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -10241,7 +10586,8 @@
      "Expensive"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -10270,7 +10616,8 @@
      "Golden"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -10299,7 +10646,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -10326,7 +10674,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -10353,7 +10702,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -10380,7 +10730,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -10411,7 +10762,8 @@
      "Board buff"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -10440,7 +10792,8 @@
      "Coins"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -10469,7 +10822,8 @@
      "Copies"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -10496,7 +10850,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -10525,7 +10880,8 @@
      "Cheaper upgrades"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -10554,7 +10910,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -10581,7 +10938,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -10610,7 +10968,8 @@
      "Golden"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -10639,7 +10998,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -10668,7 +11028,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -10697,7 +11058,8 @@
      "Golden"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -10724,7 +11086,8 @@
     "score": -1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -10754,7 +11117,8 @@
      "Expensive"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -10783,7 +11147,8 @@
      "Coins"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -10813,7 +11178,8 @@
      "Copies"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -10842,7 +11208,8 @@
      "Keyword grant"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -10871,7 +11238,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -10898,7 +11266,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -10930,6 +11299,7 @@
     ],
     "recommended": true,
     "pickNote": null,
+    "tierStale": true,
     "resolvedText": "When you reach Shop Tier 5and have 3factions on the board, get a golden copy of your equipped Keeper of Unity.(1 left this game!)"
    }
   },
@@ -10959,7 +11329,8 @@
      "Tutor value"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -10988,7 +11359,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -11017,7 +11389,8 @@
      "Discover"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -11044,7 +11417,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -11073,7 +11447,8 @@
      "Coins"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -11100,7 +11475,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -11130,7 +11506,8 @@
      "Keyword grant"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -11159,7 +11536,8 @@
      "Golden"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -11188,7 +11566,8 @@
      "Loss-gated"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -11217,7 +11596,8 @@
      "Cheaper upgrades"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -11246,7 +11626,8 @@
      "Keyword grant"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -11273,7 +11654,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -11302,7 +11684,8 @@
      "Golden"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -11331,7 +11714,8 @@
      "Keyword grant"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -11360,7 +11744,8 @@
      "Keyword grant"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -11387,7 +11772,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -11416,7 +11802,8 @@
      "Tutor value"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -11447,7 +11834,8 @@
      "Scales up"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -11474,7 +11862,8 @@
     "score": -1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -11503,7 +11892,8 @@
      "Discover"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -11533,7 +11923,8 @@
      "Faction-fit"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -11560,7 +11951,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -11589,7 +11981,8 @@
      "Discover"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -11616,7 +12009,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -11646,7 +12040,8 @@
      "Summon payoff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -11675,7 +12070,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -11705,7 +12101,8 @@
      "Faction-fit"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -11732,7 +12129,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -11762,7 +12160,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -11789,7 +12188,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -11818,7 +12218,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -11848,7 +12249,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -11875,7 +12277,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -11905,7 +12308,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -11934,7 +12338,8 @@
      "Cheaper upgrades"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -11963,7 +12368,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -11994,7 +12400,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -12024,7 +12431,8 @@
      "Golden"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -12055,7 +12463,8 @@
      "Discount buy"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -12085,7 +12494,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -12116,7 +12526,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -12145,7 +12556,8 @@
      "Copies"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -12172,7 +12584,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -12202,7 +12615,8 @@
      "Faction-fit"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -12231,7 +12645,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -12260,7 +12675,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -12290,7 +12706,8 @@
      "Faction-fit"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -12319,7 +12736,8 @@
      "Gold carryover"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -12348,7 +12766,8 @@
      "Golden"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -12378,7 +12797,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -12407,7 +12827,8 @@
      "Summon payoff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -12437,7 +12858,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -12468,6 +12890,7 @@
     ],
     "recommended": false,
     "pickNote": null,
+    "tierStale": true,
     "resolvedText": "After you trigger Death abilities (10) times: Get Bjorn, the Small. (Once per game)"
    }
   },
@@ -12499,6 +12922,7 @@
     ],
     "recommended": false,
     "pickNote": null,
+    "tierStale": true,
     "resolvedText": "Avenge(6): Summon a Joke. (Twice per combat)"
    }
   },
@@ -12528,7 +12952,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -12558,7 +12983,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -12589,7 +13015,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -12619,7 +13046,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -12648,7 +13076,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -12677,7 +13106,8 @@
      "Copies"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -12707,7 +13137,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -12737,7 +13168,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -12764,7 +13196,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -12795,7 +13228,8 @@
      "Faction-fit"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -12824,7 +13258,8 @@
      "Board buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -12853,7 +13288,8 @@
      "Free refresh / turn"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -12882,7 +13318,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -12912,7 +13349,8 @@
      "Golden"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -12942,7 +13380,8 @@
      "Faction-fit"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -12971,7 +13410,8 @@
      "Keyword grant"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -13000,7 +13440,8 @@
      "Keyword grant"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -13029,7 +13470,8 @@
      "Discover"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -13058,7 +13500,8 @@
      "Keyword grant"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -13087,7 +13530,8 @@
      "Board buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -13116,7 +13560,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -13145,7 +13590,8 @@
      "Keyword grant"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -13174,7 +13620,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -13203,7 +13650,8 @@
      "Loss-gated"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -13232,7 +13680,8 @@
      "Kickstart burst"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -13261,7 +13710,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -13290,7 +13740,8 @@
      "Tutor value"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -13319,7 +13770,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -13348,7 +13800,8 @@
      "Tutor value"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -13378,7 +13831,8 @@
     ],
     "recommended": false,
     "pickNote": null,
-    "resolvedText": "(4): Summon a plain copy of Avenge your equipped Shakka and set its stats to 1/1. (2 left!)."
+    "tierStale": true,
+    "resolvedText": "Avenge (4): Summon a plain copy of your equipped Shakka and set its stats to 1/1. (2 left!)."
    }
   },
   {
@@ -13405,7 +13859,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -13434,7 +13889,8 @@
      "Coins"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -13464,7 +13920,8 @@
      "High Avenge"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -13494,7 +13951,8 @@
      "Kickstart burst"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -13521,7 +13979,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -13551,7 +14010,8 @@
      "Scales up"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -13578,7 +14038,8 @@
     "score": 1,
     "why": [],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -13608,7 +14069,8 @@
      "Kickstart burst"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -13639,7 +14101,8 @@
      "Copies"
     ],
     "recommended": true,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -13669,7 +14132,8 @@
      "Loss-gated"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -13698,7 +14162,8 @@
      "Keyword grant"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -13727,7 +14192,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -13757,7 +14223,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -13786,7 +14253,8 @@
      "Kickstart burst"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -13815,7 +14283,8 @@
      "Coins"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -13845,7 +14314,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -13875,7 +14345,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -13904,7 +14375,8 @@
      "Tutor value"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -13934,7 +14406,8 @@
      "Loss-gated"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -13964,7 +14437,8 @@
      "Scales up"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -13993,7 +14467,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -14023,7 +14498,8 @@
      "Scales up"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -14053,7 +14529,8 @@
      "Once/game"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -14082,7 +14559,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -14111,7 +14589,8 @@
      "Tutor value"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -14140,7 +14619,8 @@
      "Keyword grant"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -14170,7 +14650,8 @@
      "Once/game"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -14199,7 +14680,8 @@
      "Board buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -14229,7 +14711,8 @@
      "Scales up"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -14258,7 +14741,8 @@
      "Coins"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -14287,7 +14771,8 @@
      "Board buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -14317,7 +14802,8 @@
      "Once/game"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -14346,7 +14832,8 @@
      "Kickstart burst"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -14375,7 +14862,8 @@
      "Stat buff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -14404,7 +14892,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -14432,6 +14921,36 @@
     "why": [
      "Keyword grant",
      "High Avenge"
+    ],
+    "recommended": false,
+    "pickNote": null,
+    "tierStale": true
+   }
+  },
+  {
+   "id": "Commander_SK_17_32",
+   "name": "Bench Boss V",
+   "rarity": "LEGENDARY",
+   "dealer": "elyra",
+   "dealerName": "Elyra",
+   "race": "Arcanist",
+   "abilityType": "Passive",
+   "abilityName": "Counter-Hit",
+   "abilityText": "End Turn: Give an ally Barrier until next turn. First time a Barrier breaks in combat, deal half the DMG that broke it to a random enemy.",
+   "hasCardPlaceholder": false,
+   "goldCost": 0,
+   "abilityIcon": "Ability_1",
+   "image": "/img/heroes/Commander_SK_17_32.webp",
+   "imageAvailable": true,
+   "idGroup": "dealer",
+   "season": null,
+   "dealerNo": 17,
+   "community": {
+    "plannerId": 498,
+    "tier": null,
+    "score": 3,
+    "why": [
+     "Keyword grant"
     ],
     "recommended": false,
     "pickNote": null
@@ -14464,7 +14983,8 @@
      "Summon payoff"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -14493,7 +15013,8 @@
      "Keyword grant"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -14522,7 +15043,8 @@
      "Coins"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
@@ -14552,7 +15074,8 @@
      "Faction-fit"
     ],
     "recommended": false,
-    "pickNote": null
+    "pickNote": null,
+    "tierStale": true
    }
   },
   {
