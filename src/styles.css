@@ -240,7 +240,7 @@ button {
     z-index: 30;
     background: var(--felt-deep);
     border-bottom: 1px solid var(--felt-line);
-    padding: 0 0.5rem;
+    padding: 0 0.5rem 0 0; /* the icon sits exactly where the frozen tabs show it */
   }
   .topbar .brand {
     margin: 0;
@@ -260,7 +260,7 @@ button {
     cursor: pointer;
   }
   .main {
-    padding: 1.25rem 1rem 3rem;
+    padding: 1rem 0.75rem 3rem;
   }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -1131,9 +1131,25 @@ html:has(.tabs) {
     position: static;
   }
   .tabs {
-    margin-inline: -1rem;
-    padding-inline: 0.5rem;
+    margin-inline: -0.75rem;
+    padding-inline: 0.25rem;
   }
+  .tabs .tabs-menu {
+    display: grid;
+    position: sticky;
+    left: -0.25rem; /* stays put while the tabs scroll sideways */
+    flex: none;
+    height: auto;
+    margin-left: -0.25rem;
+    background: var(--felt-deep);
+  }
+}
+.tabs-mark {
+  height: 1px;
+  margin-bottom: -1px;
+}
+.tabs-menu {
+  display: none;
 }
 .tabs a {
   display: flex;
@@ -1757,4 +1773,21 @@ html:has(.tabs) {
 }
 .sheet blockquote > :first-child {
   margin-top: 0;
+}
+
+/* smaller text on phones, so more fits; everything is sized in rem, so it all follows */
+@media (max-width: 900px) {
+  html {
+    font-size: 15px;
+  }
+  .sheet {
+    padding: 1rem;
+    line-height: 1.55;
+  }
+  /* iOS zooms the page when a field's text is under 16px */
+  input,
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
 }

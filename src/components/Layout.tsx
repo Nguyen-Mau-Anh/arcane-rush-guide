@@ -1,8 +1,9 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { NavLink, Link, useLocation, useNavigate } from 'react-router-dom'
 import { loadDealers, type Dealer } from '../lib/data'
 import { useAsync } from '../lib/hooks'
 import { BackToTop } from './BackToTop'
+import { MenuButton, MenuContext } from './Menu'
 import { RefPreview } from './RefPreview'
 
 const REFERENCE = [
@@ -68,9 +69,9 @@ export function Layout({ children }: { children: ReactNode }) {
     const sameDealer = !!dealer && dealer === lastDealer.current
     lastDealer.current = dealer
     if (loc.hash) return
-    // switching tabs from further down: start at the new tab's content, with the tabs still frozen, not at the page top
+    // switching tabs from further down: start at the new tab's content, with the tabs still frozen (2px past their edge), not at the page top
     const head = sameDealer ? document.querySelector('.dealer-head') : null
-    const tabsAt = head ? head.getBoundingClientRect().bottom + window.scrollY + parseFloat(getComputedStyle(head).marginBottom) : 0
+    const tabsAt = head ? head.getBoundingClientRect().bottom + window.scrollY + parseFloat(getComputedStyle(head).marginBottom) + 2 : 0
     window.scrollTo(0, Math.min(window.scrollY, tabsAt))
   }, [loc.pathname])
   useEffect(() => {
@@ -81,17 +82,16 @@ export function Layout({ children }: { children: ReactNode }) {
   const neutral = dealers.filter(d => d.neutral)
   const close = () => setOpen(false)
 
+  const menu = useMemo(() => ({ open, toggle: () => setOpen(o => !o) }), [open])
+
   return (
+    <MenuContext value={menu}>
     <div className={`shell${open ? ' nav-open' : ''}`}>
       <a className="skip-link" href="#main">
         Skip to content
       </a>
       <header className="topbar">
-        <button type="button" className="menu-btn" aria-label="Menu" aria-expanded={open} aria-controls="rail" onClick={() => setOpen(o => !o)}>
-          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" strokeWidth="2.25" strokeLinecap="round" aria-hidden="true">
-            <path d="M4 7h16M4 12h16M4 17h16" />
-          </svg>
-        </button>
+        <MenuButton />
         <Link to="/" className="brand">
           <span className="brand-name">Arcane Rush Field Guide</span>
         </Link>
@@ -151,5 +151,6 @@ export function Layout({ children }: { children: ReactNode }) {
       <BackToTop />
       <RefPreview />
     </div>
+    </MenuContext>
   )
 }

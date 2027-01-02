@@ -1,7 +1,8 @@
-import { useMemo } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, NavLink, useParams } from 'react-router-dom'
 import { Drawer, HeroDetail, Img, NO_ART, RelicDetail, SpellDetail, UnitDetail } from '../components/Details'
 import { Markdown } from '../components/Markdown'
+import { MenuButton } from '../components/Menu'
 import { headingsOf, loadDoc } from '../lib/content'
 import { rarityKey, rarityLabel } from '../lib/data'
 import { useAsync, useDocumentTitle, useIndexes } from '../lib/hooks'
@@ -54,6 +55,32 @@ const TABS = [
   { key: 'relics', label: 'Relics' },
   { key: 'spells', label: 'Spells' },
 ]
+
+/** Frozen at the top once you scroll past it. On small screens it then also holds the menu button, because the top bar is gone. */
+function DealerTabs({ route, name }: { route: string; name: string }) {
+  const above = useRef<HTMLDivElement>(null)
+  const [stuck, setStuck] = useState(false)
+  useEffect(() => {
+    const el = above.current
+    if (!el) return
+    const seen = new IntersectionObserver(([e]) => e && setStuck(!e.isIntersecting && e.boundingClientRect.top < 1))
+    seen.observe(el)
+    return () => seen.disconnect()
+  }, [])
+  return (
+    <>
+      <div ref={above} className="tabs-mark" />
+      <nav className="tabs" aria-label={`${name} sections`}>
+        {stuck && <MenuButton className="tabs-menu" />}
+        {TABS.map(t => (
+          <NavLink key={t.key} to={`/dealers/${route}${t.key ? `/${t.key}` : ''}`} end className={({ isActive }) => (isActive ? 'active' : '')}>
+            {t.label}
+          </NavLink>
+        ))}
+      </nav>
+    </>
+  )
+}
 
 export function DealerPage() {
   const { route = '', tab = '' } = useParams()
@@ -124,13 +151,7 @@ export function DealerPage() {
           </div>
         </div>
       </header>
-      <nav className="tabs" aria-label={`${d.name} sections`}>
-        {TABS.map(t => (
-          <NavLink key={t.key} to={`/dealers/${route}${t.key ? `/${t.key}` : ''}`} end className={({ isActive }) => (isActive ? 'active' : '')}>
-            {t.label}
-          </NavLink>
-        ))}
-      </nav>
+      <DealerTabs route={route} name={d.name} />
 
       {tab === '' &&
         (doc ? (
